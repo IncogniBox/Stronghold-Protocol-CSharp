@@ -1,0 +1,366 @@
+{
+ "checks": [
+  {
+   "name": "uiplugins",
+   "out": "{\"entries\":[[],[],[],[\"ui-a\",\"ui-b\",\"ui-g\"]],\"errors\":{\"PLUGIN_INTENT\":\"PLUGIN_INTENT\",\"PLUGIN_LIMIT\":\"PLUGIN_LIMIT\",\"PLUGIN_RATE\":\"PLUGIN_RATE\",\"PLUGIN_SHAPE\":\"PLUGIN_SHAPE\",\"PLUGIN_SLOT\":\"PLUGIN_SLOT\",\"PLUGIN_STORAGE\":\"PLUGIN_STORAGE\"},\"maxPlugins\":0x4020000000000000,\"pref\":\"ui-plugins\",\"recommend\":[{\"ids\":[\"ui-a\"],\"r\":{\"ok\":true}},{\"ids\":[],\"r\":{\"ok\":true}},{\"ids\":[\"ui-a\",\"ui-b\",\"ui-c\"],\"r\":{\"ok\":true}},{\"ids\":[\"ui-a\"],\"r\":{\"error\":\"PLUGIN_SHAPE\"}},{\"ids\":[],\"r\":{\"ok\":true}},{\"ids\":[\"ui-x\"],\"r\":{\"ok\":true}}],\"recommendPref\":\"ui-recommend\",\"server\":[[],[],[],[\"ui-a\"],[\"ui-b\",\"ui-a\"],[\"ui-c\"],[\"ui-d\",\"ui-a\"],[\"ui-a\",\"ui-c\",\"ui-b\"],[\"ui-e\"],[]],\"set\":[{\"ids\":[\"ui-a\"],\"r\":{\"ok\":true}},{\"ids\":[\"ui-a\",\"ui-b\"],\"r\":{\"ok\":true}},{\"ids\":[\"ui-c\"],\"r\":{\"ok\":true}},{\"ids\":[\"ui-b\",\"ui-c\"],\"r\":{\"error\":\"PLUGIN_SHAPE\"}},{\"ids\":[\"ui-b\"],\"r\":{\"ok\":true}},{\"ids\":[\"p1\",\"p2\",\"p3\",\"p4\",\"p5\",\"p6\",\"p7\",\"p8\"],\"r\":{\"error\":\"PLUGIN_LIMIT\"}},{\"ids\":[\"p1\",\"p2\",\"p3\",\"p4\",\"p5\",\"p6\",\"p7\",\"p8\"],\"r\":{\"ok\":true}},{\"ids\":[\"ui-a\"],\"r\":{\"ok\":true}},{\"ids\":[],\"r\":{\"ok\":true}}],\"visible\":[[\"ui-a\"],[\"ui-z\",\"ui-a\"],[\"ui-z\",\"ui-a\"],[\"ui-z\",\"ui-c\"],[\"ui-d\",\"ui-a\"],[\"ui-z\",\"ui-a\",\"ui-d\"],[\"ui-a\"],[\"ui-a\"]]}",
+   "spec": {
+    "plugins": [
+     null,
+     [],
+     "x",
+     [
+      {
+       "id": "ui-a",
+       "class": "ui",
+       "status": "loaded",
+       "scope": [
+        "personal"
+       ]
+      },
+      {
+       "id": "ui-b",
+       "class": "ui",
+       "status": "loaded",
+       "scope": [
+        "room",
+        "personal"
+       ]
+      },
+      {
+       "id": "ui-c",
+       "class": "ui",
+       "status": "loaded",
+       "scope": [
+        "room"
+       ]
+      },
+      {
+       "id": "ui-d",
+       "class": "server",
+       "status": "loaded",
+       "scope": [
+        "personal"
+       ]
+      },
+      {
+       "id": "ui-e",
+       "class": "ui",
+       "status": "disabled",
+       "scope": [
+        "personal"
+       ]
+      },
+      {
+       "id": "BAD",
+       "class": "ui",
+       "status": "loaded",
+       "scope": [
+        "personal"
+       ]
+      },
+      null,
+      "x",
+      {
+       "id": "ui-f",
+       "class": "ui",
+       "status": "loaded",
+       "scope": "personal"
+      },
+      {
+       "id": "ui-g",
+       "class": "ui",
+       "status": "loaded",
+       "scope": [
+        "personal"
+       ],
+       "extra": 1
+      }
+     ]
+    ],
+    "setCases": [
+     [
+      [],
+      "ui-a",
+      true
+     ],
+     [
+      [
+       "ui-b"
+      ],
+      "ui-a",
+      true
+     ],
+     [
+      [
+       "ui-a",
+       "ui-c"
+      ],
+      "ui-a",
+      false
+     ],
+     [
+      [
+       "ui-b",
+       "ui-c"
+      ],
+      "bad id",
+      true
+     ],
+     [
+      [
+       "ui-b"
+      ],
+      "ui-b",
+      true
+     ],
+     [
+      [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8"
+      ],
+      "p9",
+      true
+     ],
+     [
+      [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7"
+      ],
+      "p8",
+      true
+     ],
+     [
+      null,
+      "ui-a",
+      true
+     ],
+     [
+      [
+       "ui-a"
+      ],
+      "ui-a",
+      false
+     ]
+    ],
+    "recCases": [
+     [
+      [],
+      "ui-a",
+      true
+     ],
+     [
+      [
+       "ui-a"
+      ],
+      "ui-a",
+      false
+     ],
+     [
+      [
+       "ui-b",
+       "ui-a"
+      ],
+      "ui-c",
+      true
+     ],
+     [
+      [
+       "ui-a"
+      ],
+      "BAD",
+      true
+     ],
+     [
+      [],
+      "ui-a",
+      false
+     ],
+     [
+      null,
+      "ui-x",
+      true
+     ]
+    ],
+    "rooms": [
+     null,
+     {},
+     [],
+     {
+      "uiRecommend": [
+       "ui-a",
+       "bad id",
+       "ui-a"
+      ]
+     },
+     {
+      "content": {
+       "uiRecommend": [
+        "ui-b",
+        "ui-a"
+       ]
+      }
+     },
+     {
+      "state": {
+       "uiRecommend": [
+        "ui-c"
+       ]
+      }
+     },
+     {
+      "state": {
+       "content": {
+        "uiRecommend": [
+         "ui-d",
+         "ui-a"
+        ]
+       }
+      }
+     },
+     {
+      "uiRecommend": [
+       "ui-a"
+      ],
+      "state": {
+       "uiRecommend": [
+        "ui-b"
+       ]
+      },
+      "content": {
+       "uiRecommend": [
+        "ui-a",
+        "ui-c"
+       ]
+      }
+     },
+     {
+      "uiRecommend": "x",
+      "state": {
+       "uiRecommend": [
+        5,
+        "bad id",
+        "ui-e"
+       ]
+      }
+     },
+     {
+      "state": "x",
+      "content": "y"
+     }
+    ],
+    "visible": [
+     [
+      {
+       "uiRecommend": [
+        "ui-a",
+        "bad id",
+        "ui-a"
+       ]
+      },
+      false,
+      []
+     ],
+     [
+      {
+       "uiRecommend": [
+        "ui-a",
+        "bad id",
+        "ui-a"
+       ]
+      },
+      true,
+      [
+       "ui-z",
+       "ui-a"
+      ]
+     ],
+     [
+      {
+       "uiRecommend": [
+        "ui-a",
+        "bad id",
+        "ui-a"
+       ]
+      },
+      true,
+      [
+       "ui-z"
+      ]
+     ],
+     [
+      {
+       "state": {
+        "uiRecommend": [
+         "ui-c"
+        ]
+       }
+      },
+      true,
+      [
+       "ui-z"
+      ]
+     ],
+     [
+      {
+       "state": {
+        "content": {
+         "uiRecommend": [
+          "ui-d",
+          "ui-a"
+         ]
+        }
+       }
+      },
+      false,
+      [
+       "ui-z"
+      ]
+     ],
+     [
+      {
+       "state": {
+        "content": {
+         "uiRecommend": [
+          "ui-d",
+          "ui-a"
+         ]
+        }
+       }
+      },
+      true,
+      [
+       "ui-z",
+       "ui-a"
+      ]
+     ],
+     [
+      null,
+      true,
+      [
+       "ui-a"
+      ]
+     ],
+     [
+      {},
+      true,
+      [
+       "ui-a",
+       "BAD"
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

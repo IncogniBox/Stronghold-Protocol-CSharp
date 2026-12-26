@@ -1,0 +1,245 @@
+{
+ "checks": [
+  {
+   "name": "seatart",
+   "out": "{\"cards\":[{\"charId\":\"strRarity\",\"name\":\"字符串稀有\",\"rarity\":\"7\"},{\"charId\":\"chen\",\"isGolden\":true,\"name\":\"陈\",\"rarity\":0x4018000000000000},{\"charId\":\"silver\",\"name\":\"银灰\",\"rarity\":0x4018000000000000},{\"charId\":\"w\",\"name\":\"W\",\"rarity\":0x4018000000000000},{\"charId\":\"amiya\",\"name\":\"阿米娅\",\"rarity\":0x4014000000000000},{\"charId\":\"plain\",\"name\":\"普通\",\"rarity\":0x4010000000000000},{\"charId\":\"sameA\",\"name\":\"同名\",\"rarity\":0x4010000000000000},{\"charId\":\"sameB\",\"name\":\"同名\",\"rarity\":0x4010000000000000},{\"charId\":\"f12\",\"name\":\"12F\",\"rarity\":0x4008000000000000},{\"charId\":\"nanRarity\",\"name\":\"NaN稀有\",\"rarity\":\"x\"},{\"charId\":\"noname\",\"rarity\":0x4000000000000000},{\"charId\":\"noid\"}],\"hash\":[0x41e409dacf400000,0x41e3e9da9ce00000,0x41ebadd475400000,0x41e02393b8a00000,0x41e984c5dee00000,0x4199429c7c000000,0x41d398d474800000,0x41ddc1d2e9000000,0x41c90651fb000000],\"pref\":\"room.card\",\"seats\":[null,null,null,{\"chess\":{\"assets\":{\"portrait\":\"charA\"},\"charId\":\"charA\",\"name\":\"A\",\"rarity\":0x4018000000000000},\"picked\":true},{\"chess\":{\"assets\":{\"portrait\":\"charB\"},\"charId\":\"charB\",\"name\":\"B\",\"rarity\":0x4014000000000000},\"picked\":false},{\"chess\":{\"assets\":{\"portrait\":\"charA\"},\"charId\":\"charA\",\"name\":\"A\",\"rarity\":0x4018000000000000},\"picked\":true},{\"chess\":{\"assets\":{\"portrait\":\"charB\"},\"charId\":\"charB\",\"name\":\"B\",\"rarity\":0x4014000000000000},\"picked\":true},{\"chess\":{\"assets\":{\"portrait\":\"charA\"},\"charId\":\"charA\",\"name\":\"A\",\"rarity\":0x4018000000000000},\"picked\":false},{\"chess\":{\"assets\":{\"portrait\":\"charB\"},\"charId\":\"charB\",\"name\":\"B\",\"rarity\":0x4014000000000000},\"picked\":false},{\"chess\":{\"assets\":{\"portrait\":\"charC\"},\"charId\":\"charC\",\"name\":\"C\",\"rarity\":0x4014000000000000},\"picked\":false},{\"chess\":{\"assets\":{\"portrait\":\"charC\"},\"charId\":\"charC\",\"name\":\"C\",\"rarity\":0x4014000000000000},\"picked\":true}],\"srcs\":[\"/a.png\",\"/b.png\",null,null]}",
+   "spec": {
+    "chess": [
+     {
+      "charId": "chen",
+      "name": "陈",
+      "rarity": 6
+     },
+     {
+      "charId": "chen",
+      "name": "陈",
+      "rarity": 6,
+      "isGolden": true
+     },
+     {
+      "charId": "chen",
+      "name": "陈",
+      "rarity": 6,
+      "isGolden": true,
+      "visible": false
+     },
+     {
+      "charId": "amiya",
+      "name": "阿米娅",
+      "rarity": 5
+     },
+     {
+      "charId": "silver",
+      "name": "银灰",
+      "rarity": 6
+     },
+     {
+      "charId": "w",
+      "name": "W",
+      "rarity": 6
+     },
+     {
+      "charId": "f12",
+      "name": "12F",
+      "rarity": 3
+     },
+     {
+      "charId": "diy",
+      "name": "自制",
+      "rarity": 6,
+      "isDiy": true
+     },
+     {
+      "charId": "noid"
+     },
+     {
+      "name": "无charId",
+      "rarity": 6
+     },
+     {
+      "charId": "noname",
+      "rarity": 2
+     },
+     {
+      "charId": "strRarity",
+      "name": "字符串稀有",
+      "rarity": "7"
+     },
+     {
+      "charId": "nanRarity",
+      "name": "NaN稀有",
+      "rarity": "x"
+     },
+     {
+      "charId": "plain",
+      "name": "普通",
+      "rarity": 4
+     },
+     {
+      "charId": "sameA",
+      "name": "同名",
+      "rarity": 4
+     },
+     {
+      "charId": "sameB",
+      "name": "同名",
+      "rarity": 4
+     },
+     null,
+     "x"
+    ],
+    "hashes": [
+     "p1",
+     "p2",
+     "player-9",
+     "",
+     "陈",
+     "😀",
+     "a😀b",
+     null,
+     7
+    ],
+    "chess2": [
+     {
+      "charId": "charA",
+      "name": "A",
+      "rarity": 6,
+      "assets": {
+       "portrait": "charA"
+      }
+     },
+     {
+      "charId": "charB",
+      "name": "B",
+      "rarity": 5,
+      "assets": {
+       "portrait": "charB"
+      }
+     },
+     {
+      "charId": "charC",
+      "name": "C",
+      "rarity": 5,
+      "assets": {
+       "portrait": "charC"
+      }
+     }
+    ],
+    "seats": [
+     [
+      null,
+      {}
+     ],
+     [
+      {},
+      {}
+     ],
+     [
+      {
+       "playerId": null
+      },
+      {}
+     ],
+     [
+      {
+       "playerId": "p1"
+      },
+      {
+       "myId": "p1",
+       "myCard": "charA"
+      }
+     ],
+     [
+      {
+       "playerId": "p1"
+      },
+      {
+       "myId": "p1",
+       "myCard": ""
+      }
+     ],
+     [
+      {
+       "playerId": "p1",
+       "card": "charB"
+      },
+      {
+       "myId": "p1",
+       "myCard": "charA"
+      }
+     ],
+     [
+      {
+       "playerId": "p2",
+       "card": "charB"
+      },
+      {
+       "myId": "p1",
+       "myCard": "charA"
+      }
+     ],
+     [
+      {
+       "playerId": "p3"
+      },
+      {}
+     ],
+     [
+      {
+       "playerId": "p4",
+       "card": "nope"
+      },
+      {}
+     ],
+     [
+      {
+       "playerId": "p5",
+       "card": ""
+      },
+      {}
+     ],
+     [
+      {
+       "playerId": "p6",
+       "card": "charC"
+      },
+      {}
+     ]
+    ],
+    "srcCases": [
+     [
+      [
+       null,
+       "",
+       "/a.png",
+       "/b.png"
+      ],
+      []
+     ],
+     [
+      [
+       "/a.png",
+       "/b.png"
+      ],
+      [
+       "/a.png"
+      ]
+     ],
+     [
+      [
+       "/a.png"
+      ],
+      [
+       "/a.png",
+       "/b.png"
+      ]
+     ],
+     [
+      null,
+      []
+     ]
+    ]
+   }
+  }
+ ]
+}

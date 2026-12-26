@@ -1,0 +1,2806 @@
+{
+ "checks": [
+  {
+   "name": "uiwatch",
+   "out": "{\"bubbles\":[[],[[\"p1\",{\"at\":0x408f400000000000,\"id\":\"a\",\"seq\":0x3ff0000000000000}]],[[\"p1\",{\"at\":0x4091300000000000,\"id\":\"b\",\"seq\":0x4000000000000000}]],[[\"p1\",{\"at\":0x408f400000000000,\"id\":\"a\",\"seq\":0x4000000000000000}]],[[\"p1\",{\"at\":0x4069000000000000,\"id\":\"a\",\"seq\":0x3ff0000000000000}],[\"p2\",{\"at\":0x408c200000000000,\"id\":\"c\",\"seq\":0x3ff0000000000000}]],[[\"p2\",{\"at\":0x408c200000000000,\"id\":\"c\",\"seq\":0x3ff0000000000000}]],[[\"p2\",{\"at\":0x408c200000000000,\"id\":\"c\",\"seq\":0x3ff0000000000000}],[\"p1\",{\"at\":0x4091300000000000,\"id\":\"b\",\"seq\":0x4008000000000000}]],[[\"p1\",{\"at\":0x408f400000000000,\"id\":\"a\",\"seq\":0x3ff0000000000000}]]],\"cycle\":[null,\"b\",\"c\",\"c\",\"a\",\"c\",null],\"home\":[\"n:u:1\",\"n:b:2\",\"n:n:p1\",\"n:n:p2\",\"n:n:p3\"],\"label\":[\"—\",\"联防（自己）\",\"联防阵地\",\"全景\",\"自己\",\"博士 · 丙\",\"领袖战场\",\"博士\",\"自己\",\"丙\",\"队友\",\"队友\"],\"own\":[\"n:p1\",\"n:5\",\"n:null\"],\"switch\":[\"联防（自己）\",\"全景\",\"丙 · 博士\",\"队友\",\"自己\",\"观战\",\"自己\",\"丙\"],\"target\":[{\"reason\":\"无效的目标\"},{\"reason\":\"该队友已被淘汰，无法查看其阵地\"},{\"fieldId\":\"u:1\"},{\"fieldId\":\"n:p1\"},{\"fieldId\":\"b:2\"},{\"fieldId\":\"b:1\"},{\"fieldId\":\"b:2\"},{\"fieldId\":\"b:1\"}]}",
+   "spec": {
+    "pub": {
+     "phase": "COMBAT",
+     "players": [
+      {
+       "playerId": "p1",
+       "seat": 0,
+       "name": "甲",
+       "alive": true,
+       "fieldId": "n:p1"
+      },
+      {
+       "playerId": "p2",
+       "seat": 1,
+       "name": "",
+       "alive": true
+      },
+      {
+       "playerId": "p3",
+       "seat": 2,
+       "name": "丙",
+       "alive": false
+      }
+     ],
+     "fields": [
+      {
+       "fieldId": "n:p1",
+       "kind": "normal",
+       "players": [
+        "p1"
+       ],
+       "live": true
+      },
+      {
+       "fieldId": "u:1",
+       "kind": "unite",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "live": true
+      },
+      {
+       "fieldId": "b:1",
+       "kind": "boss",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "live": true
+      },
+      {
+       "fieldId": "b:2",
+       "kind": "boss",
+       "players": [
+        "p3",
+        "p4"
+       ],
+       "live": true
+      },
+      {
+       "fieldId": "h:1",
+       "kind": "hidden",
+       "players": [
+        "p3"
+       ],
+       "live": false
+      },
+      5
+     ]
+    },
+    "pubPrep": {
+     "phase": "PREP",
+     "players": [
+      {
+       "playerId": "p1",
+       "seat": 0,
+       "name": "甲",
+       "alive": true,
+       "fieldId": "n:p1"
+      },
+      {
+       "playerId": "p2",
+       "seat": 1,
+       "name": "",
+       "alive": true
+      },
+      {
+       "playerId": "p3",
+       "seat": 2,
+       "name": "丙",
+       "alive": false
+      }
+     ],
+     "fields": [
+      {
+       "fieldId": "n:p1",
+       "kind": "normal",
+       "players": [
+        "p1"
+       ],
+       "live": true
+      },
+      {
+       "fieldId": "u:1",
+       "kind": "unite",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "live": true
+      },
+      {
+       "fieldId": "b:1",
+       "kind": "boss",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "live": true
+      },
+      {
+       "fieldId": "b:2",
+       "kind": "boss",
+       "players": [
+        "p3",
+        "p4"
+       ],
+       "live": true
+      },
+      {
+       "fieldId": "h:1",
+       "kind": "hidden",
+       "players": [
+        "p3"
+       ],
+       "live": false
+      },
+      5
+     ]
+    },
+    "home": [
+     [
+      "u:1",
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      }
+     ],
+     [
+      "b:2",
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      }
+     ],
+     [
+      "n:p1",
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      }
+     ],
+     [
+      "n:p2",
+      {
+       "phase": "PREP",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      }
+     ],
+     [
+      "n:p3",
+      {
+       "players": [
+        {
+         "playerId": "p3",
+         "fieldId": "x"
+        }
+       ]
+      }
+     ]
+    ],
+    "cycles": [
+     [
+      [],
+      "a",
+      1
+     ],
+     [
+      [
+       {
+        "fieldId": "a"
+       },
+       {
+        "fieldId": "b"
+       },
+       {
+        "fieldId": "c"
+       }
+      ],
+      "a",
+      1
+     ],
+     [
+      [
+       {
+        "fieldId": "a"
+       },
+       {
+        "fieldId": "b"
+       },
+       {
+        "fieldId": "c"
+       }
+      ],
+      "b",
+      1
+     ],
+     [
+      [
+       {
+        "fieldId": "a"
+       },
+       {
+        "fieldId": "b"
+       },
+       {
+        "fieldId": "c"
+       }
+      ],
+      "a",
+      -1
+     ],
+     [
+      [
+       {
+        "fieldId": "a"
+       },
+       {
+        "fieldId": "b"
+       },
+       {
+        "fieldId": "c"
+       }
+      ],
+      "zz",
+      1
+     ],
+     [
+      [
+       {
+        "fieldId": "a"
+       },
+       {
+        "fieldId": "b",
+        "live": false
+       },
+       {
+        "fieldId": "c",
+        "live": true
+       }
+      ],
+      "a",
+      1
+     ],
+     [
+      null,
+      "a",
+      1
+     ]
+    ],
+    "targets": [
+     [
+      null,
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "playerId": "p3",
+       "alive": false
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "playerId": "p1",
+       "alive": true,
+       "fieldId": "u:1"
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "playerId": "p1",
+       "alive": true
+      },
+      {
+       "phase": "PREP",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "playerId": "p3",
+       "alive": true,
+       "fieldId": "b:2"
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "playerId": "p3",
+       "alive": true,
+       "fieldId": "b:1"
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "playerId": "p3",
+       "alive": true,
+       "fieldId": "b:2"
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p2"
+     ],
+     [
+      {
+       "playerId": "p2",
+       "alive": true,
+       "fieldId": "b:1"
+      },
+      {
+       "phase": "FINAL_ASSAULT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ]
+    ],
+    "switch": [
+     [
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "u:1",
+      "p1",
+      false
+     ],
+     [
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "b:1",
+      "p1",
+      false
+     ],
+     [
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "b:2",
+      "p1",
+      false
+     ],
+     [
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "n:p2",
+      "p1",
+      false
+     ],
+     [
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "n:p1",
+      "p1",
+      false
+     ],
+     [
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "zz",
+      "p1",
+      true
+     ],
+     [
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "zz",
+      "p1",
+      false
+     ],
+     [
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "n:p3",
+      "p1",
+      false
+     ]
+    ],
+    "labels": [
+     [
+      null,
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "unite",
+       "players": [
+        "p1"
+       ]
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "unite",
+       "players": [
+        "p2"
+       ]
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "boss",
+       "players": [
+        "p1",
+        "p2"
+       ]
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "boss",
+       "players": [
+        "p1"
+       ]
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "boss",
+       "players": [
+        "p2",
+        "p3"
+       ]
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "hidden",
+       "players": []
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "normal",
+       "fieldId": "n:p2",
+       "players": [
+        "p2"
+       ]
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "normal",
+       "fieldId": "n:p1",
+       "players": [
+        "p1"
+       ]
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "normal",
+       "fieldId": "n:p3",
+       "players": []
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "normal",
+       "fieldId": "zz",
+       "players": []
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ],
+     [
+      {
+       "kind": "normal",
+       "fieldId": "n:p9",
+       "players": []
+      },
+      {
+       "phase": "COMBAT",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "fieldId": "n:p1"
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "b:2",
+         "kind": "boss",
+         "players": [
+          "p3",
+          "p4"
+         ],
+         "live": true
+        },
+        {
+         "fieldId": "h:1",
+         "kind": "hidden",
+         "players": [
+          "p3"
+         ],
+         "live": false
+        },
+        5
+       ]
+      },
+      "p1"
+     ]
+    ],
+    "emotes": [
+     null,
+     [
+      {
+       "playerId": "p1",
+       "id": "a",
+       "seq": 1,
+       "at": 1000
+      }
+     ],
+     [
+      {
+       "playerId": "p1",
+       "id": "a",
+       "seq": 1,
+       "at": 1000
+      },
+      {
+       "playerId": "p1",
+       "id": "b",
+       "seq": 2,
+       "at": 1100
+      }
+     ],
+     [
+      {
+       "playerId": "p1",
+       "id": "a",
+       "seq": 2,
+       "at": 1000
+      },
+      {
+       "playerId": "p1",
+       "id": "b",
+       "seq": 1,
+       "at": 1100
+      }
+     ],
+     [
+      {
+       "playerId": "p1",
+       "id": "a",
+       "seq": 1,
+       "at": 200
+      },
+      {
+       "playerId": "p2",
+       "id": "c",
+       "seq": 1,
+       "at": 900
+      }
+     ],
+     [
+      {
+       "playerId": "p1",
+       "id": "a",
+       "seq": 1,
+       "at": 5000
+      },
+      {
+       "playerId": "p2",
+       "id": "c",
+       "seq": 1,
+       "at": 900
+      }
+     ],
+     [
+      {
+       "playerId": "p2",
+       "id": "c",
+       "seq": 1,
+       "at": 900
+      },
+      {
+       "playerId": "p1",
+       "id": "a",
+       "seq": 1,
+       "at": 1000
+      },
+      {
+       "playerId": "p1",
+       "id": "b",
+       "seq": 3,
+       "at": 1100
+      }
+     ],
+     [
+      5,
+      {
+       "playerId": "p1",
+       "id": "a",
+       "seq": 1,
+       "at": 1000
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

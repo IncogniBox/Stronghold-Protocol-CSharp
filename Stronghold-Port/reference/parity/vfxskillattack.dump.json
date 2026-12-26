@@ -1,0 +1,317 @@
+{
+ "checks": [
+  {
+   "name": "vxsa.modes",
+   "out": "{\"outs\":[{\"label\":\"s1-s2\",\"ret\":{\"animKey\":\"Attack_Down\"}},{\"label\":\"s0\",\"ret\":null},{\"label\":\"s2-s3\",\"ret\":{\"animKey\":\"Skill_3\"}},{\"label\":\"s2-default\",\"ret\":{\"animKey\":\"Base\"}},{\"label\":\"s1-default\",\"ret\":{\"animKey\":\"Base\"}},{\"label\":\"s1-no-anim\",\"ret\":{\"animKey\":\"Attack\"}},{\"label\":\"s2-no-anim\",\"ret\":null},{\"label\":\"s1-bad-mode\",\"ret\":{\"animKey\":\"Attack\"}},{\"label\":\"s1-no-rec\",\"ret\":{\"animKey\":\"Attack\"}},{\"label\":\"slot5\",\"ret\":null},{\"label\":\"form\",\"ret\":null},{\"label\":\"other-skill\",\"ret\":{\"preserve\":true}},{\"label\":\"other-no-skill\",\"ret\":null},{\"label\":\"noskill\",\"ret\":null},{\"label\":\"rec-only\",\"ret\":null},{\"label\":\"frac-slot\",\"ret\":null},{\"label\":\"rec-slot2\",\"ret\":null},{\"label\":\"null-slot\",\"ret\":null},{\"label\":\"diy-char\",\"ret\":{\"animKey\":\"Attack\"}}]}",
+   "spec": {
+    "idx": {
+     "units": {
+      "char_423_blemsh": {
+       "kind": "operator",
+       "modes": [
+        {
+         "name": "Default",
+         "attack": {
+          "animKey": "Base"
+         }
+        },
+        {
+         "name": "S2",
+         "attack": {
+          "animKey": "Attack_Down"
+         }
+        },
+        {
+         "name": "S3",
+         "attack": {
+          "animKey": "Skill_3"
+         }
+        },
+        {
+         "name": "S4",
+         "attack": {}
+        }
+       ],
+       "skills": {
+        "ska": {
+         "mode": 1
+        },
+        "skb": {
+         "mode": 2
+        },
+        "skc": {},
+        "skd": {
+         "mode": 3
+        },
+        "ske": {
+         "mode": 9
+        }
+       }
+      },
+      "char_other": {
+       "kind": "operator",
+       "modes": [
+        {
+         "name": "Default",
+         "attack": {
+          "animKey": "X"
+         }
+        }
+       ],
+       "skills": {
+        "so": {
+         "mode": 0
+        }
+       }
+      },
+      "char_noskill": {
+       "kind": "operator",
+       "modes": [
+        {
+         "name": "Default",
+         "attack": {
+          "animKey": "Y"
+         }
+        }
+       ],
+       "skills": {}
+      }
+     },
+     "skills": {}
+    },
+    "cases": [
+     {
+      "label": "s1-s2",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 1
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 1,
+         "skillId": "ska"
+        }
+       ]
+      }
+     },
+     {
+      "label": "s0",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 0
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 0,
+         "skillId": "ska"
+        }
+       ]
+      }
+     },
+     {
+      "label": "s2-s3",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 2
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 2,
+         "skillId": "skb"
+        }
+       ]
+      }
+     },
+     {
+      "label": "s2-default",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 2
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 2,
+         "skillId": "skc"
+        }
+       ]
+      }
+     },
+     {
+      "label": "s1-default",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 1
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 1,
+         "skillId": "skc"
+        }
+       ]
+      }
+     },
+     {
+      "label": "s1-no-anim",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 1
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 1,
+         "skillId": "skd"
+        }
+       ]
+      }
+     },
+     {
+      "label": "s2-no-anim",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 2
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 2,
+         "skillId": "skd"
+        }
+       ]
+      }
+     },
+     {
+      "label": "s1-bad-mode",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 1
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 1,
+         "skillId": "ske"
+        }
+       ]
+      }
+     },
+     {
+      "label": "s1-no-rec",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 1
+      }
+     },
+     {
+      "label": "slot5",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 5
+      }
+     },
+     {
+      "label": "form",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 1,
+       "form": "husk"
+      }
+     },
+     {
+      "label": "other-skill",
+      "info": {
+       "spine": "char_other",
+       "skillIndex": 0
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 0,
+         "skillId": "so"
+        }
+       ]
+      }
+     },
+     {
+      "label": "other-no-skill",
+      "info": {
+       "spine": "char_other",
+       "skillIndex": 0
+      }
+     },
+     {
+      "label": "noskill",
+      "info": {
+       "spine": "char_noskill",
+       "skillIndex": 0
+      }
+     },
+     {
+      "label": "rec-only",
+      "info": null,
+      "rec": {
+       "charId": "char_423_blemsh",
+       "skills": [
+        {
+         "index": 1,
+         "skillId": "ska"
+        }
+       ]
+      }
+     },
+     {
+      "label": "frac-slot",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": 1.5
+      }
+     },
+     {
+      "label": "rec-slot2",
+      "info": {
+       "spine": "char_423_blemsh"
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 2,
+         "skillId": "skb"
+        }
+       ]
+      }
+     },
+     {
+      "label": "null-slot",
+      "info": {
+       "spine": "char_423_blemsh",
+       "skillIndex": null
+      },
+      "rec": {
+       "skills": [
+        {
+         "index": 1,
+         "skillId": "ska"
+        }
+       ]
+      }
+     },
+     {
+      "label": "diy-char",
+      "info": {
+       "diy": {
+        "charId": "char_423_blemsh"
+       },
+       "spine": "x",
+       "skillIndex": 1
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

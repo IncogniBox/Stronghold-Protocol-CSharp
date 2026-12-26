@@ -1,0 +1,802 @@
+{
+ "checks": [
+  {
+   "name": "workshopextras",
+   "spec": {
+    "constants": {
+     "PACK_UNKNOWN_FIELD_CODE": "PACK_UNKNOWN_FIELD",
+     "WORKSHOP_RESOURCE_PREFIX": "/workshop-resources/",
+     "WORKSHOP_CONTENT_FILES": [
+      "chess",
+      "units",
+      "items",
+      "enemies",
+      "stages",
+      "waves",
+      "tokens",
+      "bosses",
+      "factions",
+      "garrisons",
+      "bands",
+      "bonds",
+      "effects",
+      "choices",
+      "variants"
+     ],
+     "UNIT_REQUIRED_FIELDS": [
+      {
+       "key": "charId",
+       "code": "UNIT_MISSING_CHAR_ID",
+       "detail": "must be a non-empty string (it is how the client asks for this operator's data)"
+      },
+      {
+       "key": "name",
+       "code": "UNIT_MISSING_NAME",
+       "detail": "must be a non-empty string (the operator shows up nameless otherwise)"
+      },
+      {
+       "key": "rarity",
+       "code": "UNIT_BAD_RARITY",
+       "detail": "must be an integer (the star rating; the 自选池 screen draws it)"
+      },
+      {
+       "key": "profession",
+       "code": "UNIT_MISSING_PROFESSION",
+       "detail": "must be a non-empty string (WARRIOR / SNIPER / … — the project's own profession names, not DEFENDER/VANGUARD)"
+      },
+      {
+       "key": "subProfessionId",
+       "code": "UNIT_MISSING_SUB_PROFESSION",
+       "detail": "must be a non-empty string (the branch; `assets.prof.sub` carries its icon)"
+      },
+      {
+       "key": "forms",
+       "code": "UNIT_BAD_FORMS",
+       "detail": "must be a non-empty object of \"elite/level/skill/module\" ranks (the operator has no stats without one)"
+      }
+     ],
+     "VARIANT_AXIS_NAMES": [
+      "training",
+      "form",
+      "deploy"
+     ],
+     "ART_SPINE_URLS": [
+      "skel",
+      "atlas"
+     ],
+     "ART_SPINE_LISTS": [
+      "textures"
+     ],
+     "ART_SPINE_PASSTHROUGH": {
+      "pma": [
+       "boolean"
+      ],
+      "anims": [
+       "object"
+      ],
+      "animations": [
+       "object"
+      ],
+      "events": [
+       "array"
+      ],
+      "hits": [
+       "object"
+      ],
+      "bounds": [
+       "object",
+       "array"
+      ]
+     },
+     "ASSETS_FILE_CODES": {
+      "CONTAINER": "ASSETS_BAD_CONTAINER",
+      "MANIFEST": "ASSETS_BAD_MANIFEST",
+      "VERIFY_FAILED": "ASSETS_VERIFY_FAILED",
+      "VERIFY_UNAVAILABLE": "ASSETS_VERIFY_UNAVAILABLE"
+     },
+     "VOICE_CDN_SHA256_RE": {},
+     "ASSETS_MIRROR_SHA256_RE": {},
+     "PACK_CHANNEL_RE": {},
+     "CLIENT_MAX_PANEL_DATA_TABLES": 14
+    },
+    "assetUrls": [
+     {
+      "packId": "abc",
+      "rel": "a.png",
+      "out": "/workshop-assets/abc/a.png"
+     },
+     {
+      "packId": "abc",
+      "rel": "dir/a.png",
+      "out": "/workshop-assets/abc/dir/a.png"
+     },
+     {
+      "packId": "abc",
+      "rel": "中文/图 1.png",
+      "out": "/workshop-assets/abc/%E4%B8%AD%E6%96%87/%E5%9B%BE%201.png"
+     },
+     {
+      "packId": "a b",
+      "rel": "x",
+      "out": "/workshop-assets/a%20b/x"
+     },
+     {
+      "packId": "a/b",
+      "rel": "x",
+      "out": "/workshop-assets/a%2Fb/x"
+     },
+     {
+      "packId": "abc",
+      "rel": "",
+      "out": "/workshop-assets/abc/"
+     },
+     {
+      "packId": "abc",
+      "rel": null,
+      "out": "/workshop-assets/abc/null"
+     },
+     {
+      "packId": null,
+      "rel": "x",
+      "out": "/workshop-assets/null/x"
+     },
+     {
+      "packId": "",
+      "rel": "x",
+      "out": "/workshop-assets//x"
+     },
+     {
+      "packId": "abc",
+      "rel": "a%b?c#d",
+      "out": "/workshop-assets/abc/a%25b%3Fc%23d"
+     }
+    ],
+    "assetUrlsPrefix": [
+     {
+      "packId": "abc",
+      "rel": "a/b",
+      "prefix": "/x/",
+      "out": "/x/abc/a/b"
+     }
+    ],
+    "deadLinks": [
+     {
+      "decl": null,
+      "out": null
+     },
+     {
+      "decl": "x",
+      "out": null
+     },
+     {
+      "decl": {},
+      "out": null
+     },
+     {
+      "decl": {
+       "t": {
+        "spine": {
+         "walk": {
+          "next": "run"
+         },
+         "run": {}
+        }
+       }
+      },
+      "out": null
+     },
+     {
+      "decl": {
+       "t": {
+        "spine": {
+         "walk": {
+          "next": "nope"
+         }
+        }
+       }
+      },
+      "out": {
+       "table": "t",
+       "id": "spine",
+       "kind": "walk",
+       "next": "nope"
+      }
+     },
+     {
+      "decl": {
+       "t": {
+        "enemy_1288_duskls": {
+         "husk": {
+          "next": "revived"
+         }
+        }
+       }
+      },
+      "out": null
+     },
+     {
+      "decl": {
+       "t": {
+        "enemy_1288_duskls": {
+         "husk": {
+          "next": "nope"
+         }
+        }
+       }
+      },
+      "out": {
+       "table": "t",
+       "id": "enemy_1288_duskls",
+       "kind": "husk",
+       "next": "nope"
+      }
+     },
+     {
+      "decl": {
+       "t": {
+        "spine": {
+         "walk": null
+        }
+       }
+      },
+      "out": null
+     },
+     {
+      "decl": {
+       "t": {
+        "spine": {
+         "walk": {
+          "next": 5
+         }
+        }
+       }
+      },
+      "out": null
+     },
+     {
+      "decl": {
+       "t": {
+        "a": {
+         "s": {
+          "k": {
+           "next": "x"
+          }
+         }
+        },
+        "b": {
+         "s2": {
+          "k2": {
+           "next": "y"
+          }
+         }
+        }
+       }
+      },
+      "out": null
+     }
+    ],
+    "playtest": [
+     {
+      "declared": [
+       "a",
+       "b",
+       "a",
+       "",
+       1,
+       "c"
+      ],
+      "overrides": [
+       "chess:c"
+      ],
+      "own": [
+       "a"
+      ],
+      "out": [
+       "b"
+      ]
+     },
+     {
+      "declared": null,
+      "overrides": null,
+      "own": null,
+      "out": []
+     },
+     {
+      "declared": [
+       "x"
+      ],
+      "overrides": [],
+      "own": [
+       "y"
+      ],
+      "out": [
+       "x"
+      ]
+     }
+    ],
+    "variantNorm": [
+     {
+      "json": null,
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_BAD_SHAPE",
+       "detail": "variants.json must be a JSON object of { \"<axis>\": { \"<file>\": { \"<id>\": { …patch } } } } — it holds 口径 values, not records"
+      }
+     },
+     {
+      "json": "x",
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_BAD_SHAPE",
+       "detail": "variants.json must be a JSON object of { \"<axis>\": { \"<file>\": { \"<id>\": { …patch } } } } — it holds 口径 values, not records"
+      }
+     },
+     {
+      "json": [],
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_BAD_SHAPE",
+       "detail": "variants.json must be a JSON object of { \"<axis>\": { \"<file>\": { \"<id>\": { …patch } } } } — it holds 口径 values, not records"
+      }
+     },
+     {
+      "json": {},
+      "out": {
+       "ok": false,
+       "error": "EMPTY_CONTENT",
+       "detail": "variants.json declares no 口径 axis — a file that patches nothing is exactly the failure mode this channel exists to prevent"
+      }
+     },
+     {
+      "json": {
+       "training": {
+        "chess": {
+         "c1": {
+          "a": 1
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "records": {
+        "training": {
+         "chess": {
+          "c1": {
+           "a": 1
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "json": {
+       "training": {}
+      },
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_BAD_SHAPE",
+       "detail": "variants.json[\"training\"] must be an object of { \"<file>\": { \"<id>\": patch } } with at least one data file"
+      }
+     },
+     {
+      "json": {
+       "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": {
+        "chess": {
+         "c1": {
+          "a": 1
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_UNKNOWN_AXIS",
+       "detail": "variants.json[\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx…\"] is not an axis of this 口径 format. Known axes: \"training\", \"form\", \"deploy\" — a table the loader does not know is never applied, so it is refused instead of ignored (declare the axis in pack.json.variants and name it here, DESIGN §28.51)"
+      }
+     },
+     {
+      "json": {
+       "training": {
+        "config": {
+         "c1": {
+          "a": 1
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_UNKNOWN_FILE",
+       "detail": "variants.json[\"training\"][\"config\"] is not a data file of this pack format (chess, units, items, enemies, stages, waves, tokens, bosses, factions, garrisons, bands, bonds, effects, choices). A patch can only target a record of a table this format really merges; a name the loader does not know would patch nothing"
+      }
+     },
+     {
+      "json": {
+       "training": {
+        "variants": {
+         "c1": {
+          "a": 1
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_UNKNOWN_FILE",
+       "detail": "variants.json[\"training\"][\"variants\"] is not a data file of this pack format (chess, units, items, enemies, stages, waves, tokens, bosses, factions, garrisons, bands, bonds, effects, choices). A patch can only target a record of a table this format really merges; a name the loader does not know would patch nothing"
+      }
+     },
+     {
+      "json": {
+       "training": {
+        "chess": {}
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_BAD_SHAPE",
+       "detail": "variants.json[\"training\"][\"chess\"] must be an object of { \"<id>\": patch } with at least one record"
+      }
+     },
+     {
+      "json": {
+       "training": {
+        "chess": {
+         "bad id": {
+          "a": 1
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_BAD_SHAPE",
+       "detail": "variants.json[\"training\"][\"chess\"] key \"bad id\" is not a valid record id"
+      }
+     },
+     {
+      "json": {
+       "training": {
+        "chess": {
+         "c1": {}
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_BAD_SHAPE",
+       "detail": "variants.json[\"training\"][\"chess\"][\"c1\"] must be a non-empty object of the fields to patch"
+      }
+     },
+     {
+      "json": {
+       "training": {
+        "chess": {
+         "c1": "x"
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "VARIANTS_BAD_SHAPE",
+       "detail": "variants.json[\"training\"][\"chess\"][\"c1\"] must be a non-empty object of the fields to patch"
+      }
+     }
+    ],
+    "contentNorm": [
+     {
+      "file": "chess",
+      "json": {
+       "a": {
+        "chessId": "a",
+        "name": "x"
+       }
+      },
+      "out": {
+       "ok": true,
+       "records": {
+        "a": {
+         "chessId": "a",
+         "name": "x"
+        }
+       }
+      }
+     },
+     {
+      "file": "chess",
+      "json": {
+       "a": {
+        "chessId": "b"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ID_MISMATCH",
+       "detail": "chess.json[\"a\"].chessId is \"b\" — it must equal the key"
+      }
+     },
+     {
+      "file": "chess",
+      "json": {
+       "a": {
+        "chessId": 5
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ID_MISMATCH",
+       "detail": "chess.json[\"a\"].chessId is \"5\" — it must equal the key"
+      }
+     },
+     {
+      "file": "chess",
+      "json": "x",
+      "out": {
+       "ok": false,
+       "error": "BAD_CONTENT",
+       "detail": "chess.json must be a JSON object of { id: record }"
+      }
+     },
+     {
+      "file": "chess",
+      "json": {},
+      "out": {
+       "ok": false,
+       "error": "EMPTY_CONTENT",
+       "detail": "chess.json has no records"
+      }
+     },
+     {
+      "file": "chess",
+      "json": {
+       "bad id": {}
+      },
+      "out": {
+       "ok": false,
+       "error": "BAD_RECORD_ID",
+       "detail": "chess.json key \"bad id\" is not a valid id"
+      }
+     },
+     {
+      "file": "chess",
+      "json": {
+       "a": 5
+      },
+      "out": {
+       "ok": false,
+       "error": "BAD_RECORD",
+       "detail": "chess.json[\"a\"] must be a JSON object"
+      }
+     },
+     {
+      "file": "items",
+      "json": {
+       "i": {
+        "id": "i"
+       }
+      },
+      "out": {
+       "ok": true,
+       "records": {
+        "i": {
+         "id": "i"
+        }
+       }
+      }
+     },
+     {
+      "file": "bosses",
+      "json": {
+       "b": {
+        "bossId": "b"
+       }
+      },
+      "out": {
+       "ok": true,
+       "records": {
+        "b": {
+         "bossId": "b"
+        }
+       }
+      }
+     },
+     {
+      "file": "variants",
+      "json": {
+       "training": {
+        "chess": {
+         "c": {
+          "a": 1
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "records": {
+        "training": {
+         "chess": {
+          "c": {
+           "a": 1
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "file": "units",
+      "json": {
+       "u": {
+        "charId": "u",
+        "name": "n",
+        "rarity": 5,
+        "profession": "WARRIOR",
+        "subProfessionId": "s",
+        "forms": {
+         "f": {}
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "records": {
+        "u": {
+         "charId": "u",
+         "name": "n",
+         "rarity": 5,
+         "profession": "WARRIOR",
+         "subProfessionId": "s",
+         "forms": {
+          "f": {}
+         }
+        }
+       }
+      }
+     },
+     {
+      "file": "units",
+      "json": {
+       "u": {
+        "charId": "u",
+        "name": "n",
+        "rarity": 5,
+        "profession": "WARRIOR",
+        "subProfessionId": "s"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "UNIT_BAD_FORMS",
+       "detail": "units.json[\"u\"].forms must be a non-empty object of \"elite/level/skill/module\" ranks (the operator has no stats without one)"
+      }
+     },
+     {
+      "file": "units",
+      "json": {
+       "u": {
+        "charId": "u",
+        "name": "n",
+        "rarity": 5.5,
+        "profession": "WARRIOR",
+        "subProfessionId": "s",
+        "forms": {}
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "UNIT_BAD_RARITY",
+       "detail": "units.json[\"u\"].rarity must be an integer (the star rating; the 自选池 screen draws it)"
+      }
+     },
+     {
+      "file": "units",
+      "json": {
+       "u": {
+        "charId": "u",
+        "name": "",
+        "rarity": 5,
+        "profession": "WARRIOR",
+        "subProfessionId": "s",
+        "forms": {
+         "f": {}
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "UNIT_MISSING_NAME",
+       "detail": "units.json[\"u\"].name must be a non-empty string (the operator shows up nameless otherwise)"
+      }
+     },
+     {
+      "file": "units",
+      "json": {
+       "u": {
+        "charId": "u",
+        "name": "n",
+        "rarity": 5,
+        "profession": "",
+        "subProfessionId": "s",
+        "forms": {
+         "f": {}
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "UNIT_MISSING_PROFESSION",
+       "detail": "units.json[\"u\"].profession must be a non-empty string (WARRIOR / SNIPER / … — the project's own profession names, not DEFENDER/VANGUARD)"
+      }
+     },
+     {
+      "file": "units",
+      "json": {
+       "u": {
+        "charId": "u",
+        "name": "n",
+        "rarity": 5,
+        "profession": "WARRIOR",
+        "subProfessionId": "",
+        "forms": {
+         "f": {}
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "UNIT_MISSING_SUB_PROFESSION",
+       "detail": "units.json[\"u\"].subProfessionId must be a non-empty string (the branch; `assets.prof.sub` carries its icon)"
+      }
+     }
+    ],
+    "overridable": [
+     {
+      "f": null,
+      "out": false
+     },
+     {
+      "f": "",
+      "out": false
+     },
+     {
+      "f": "variants",
+      "out": false
+     },
+     {
+      "f": "config",
+      "out": false
+     },
+     {
+      "f": "chess",
+      "out": true
+     },
+     {
+      "f": "units",
+      "out": true
+     },
+     {
+      "f": "notices",
+      "out": false
+     },
+     {
+      "f": 5,
+      "out": false
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"ART_SPINE_LISTS\":[\"textures\"],\"ART_SPINE_PASSTHROUGH\":{\"animations\":[\"object\"],\"anims\":[\"object\"],\"bounds\":[\"object\",\"array\"],\"events\":[\"array\"],\"hits\":[\"object\"],\"pma\":[\"boolean\"]},\"ART_SPINE_URLS\":[\"skel\",\"atlas\"],\"ASSETS_FILE_CODES\":{\"CONTAINER\":\"ASSETS_BAD_CONTAINER\",\"MANIFEST\":\"ASSETS_BAD_MANIFEST\",\"VERIFY_FAILED\":\"ASSETS_VERIFY_FAILED\",\"VERIFY_UNAVAILABLE\":\"ASSETS_VERIFY_UNAVAILABLE\"},\"ASSETS_MIRROR_SHA256_RE\":{\"__re\":\"^[0-9a-f]{64}$/\"},\"CLIENT_MAX_PANEL_DATA_TABLES\":0x402c000000000000,\"PACK_CHANNEL_RE\":{\"__re\":\"^[a-z][a-z0-9_-]{0,63}$/\"},\"PACK_UNKNOWN_FIELD_CODE\":\"PACK_UNKNOWN_FIELD\",\"UNIT_REQUIRED_FIELDS\":[{\"code\":\"UNIT_MISSING_CHAR_ID\",\"detail\":\"must be a non-empty string (it is how the client asks for this operator's data)\",\"key\":\"charId\"},{\"code\":\"UNIT_MISSING_NAME\",\"detail\":\"must be a non-empty string (the operator shows up nameless otherwise)\",\"key\":\"name\"},{\"code\":\"UNIT_BAD_RARITY\",\"detail\":\"must be an integer (the star rating; the 自选池 screen draws it)\",\"key\":\"rarity\"},{\"code\":\"UNIT_MISSING_PROFESSION\",\"detail\":\"must be a non-empty string (WARRIOR / SNIPER / … — the project's own profession names, not DEFENDER/VANGUARD)\",\"key\":\"profession\"},{\"code\":\"UNIT_MISSING_SUB_PROFESSION\",\"detail\":\"must be a non-empty string (the branch; `assets.prof.sub` carries its icon)\",\"key\":\"subProfessionId\"},{\"code\":\"UNIT_BAD_FORMS\",\"detail\":\"must be a non-empty object of \\\"elite/level/skill/module\\\" ranks (the operator has no stats without one)\",\"key\":\"forms\"}],\"VARIANT_AXIS_NAMES\":[\"training\",\"form\",\"deploy\"],\"VOICE_CDN_SHA256_RE\":{\"__re\":\"^[0-9a-f]{64}$/\"},\"WORKSHOP_CONTENT_FILES\":[\"chess\",\"units\",\"items\",\"enemies\",\"stages\",\"waves\",\"tokens\",\"bosses\",\"factions\",\"garrisons\",\"bands\",\"bonds\",\"effects\",\"choices\",\"variants\"],\"WORKSHOP_RESOURCE_PREFIX\":\"/workshop-resources/\"}",
+    "assetUrls": "[{\"out\":\"/workshop-assets/abc/a.png\",\"packId\":\"abc\",\"rel\":\"a.png\"},{\"out\":\"/workshop-assets/abc/dir/a.png\",\"packId\":\"abc\",\"rel\":\"dir/a.png\"},{\"out\":\"/workshop-assets/abc/%E4%B8%AD%E6%96%87/%E5%9B%BE%201.png\",\"packId\":\"abc\",\"rel\":\"中文/图 1.png\"},{\"out\":\"/workshop-assets/a%20b/x\",\"packId\":\"a b\",\"rel\":\"x\"},{\"out\":\"/workshop-assets/a%2Fb/x\",\"packId\":\"a/b\",\"rel\":\"x\"},{\"out\":\"/workshop-assets/abc/\",\"packId\":\"abc\",\"rel\":\"\"},{\"out\":\"/workshop-assets/abc/null\",\"packId\":\"abc\",\"rel\":null},{\"out\":\"/workshop-assets/null/x\",\"packId\":null,\"rel\":\"x\"},{\"out\":\"/workshop-assets//x\",\"packId\":\"\",\"rel\":\"x\"},{\"out\":\"/workshop-assets/abc/a%25b%3Fc%23d\",\"packId\":\"abc\",\"rel\":\"a%b?c#d\"}]",
+    "assetUrlsPrefix": "[{\"out\":\"/x/abc/a/b\",\"packId\":\"abc\",\"prefix\":\"/x/\",\"rel\":\"a/b\"}]",
+    "deadLinks": "[{\"decl\":null,\"out\":null},{\"decl\":\"x\",\"out\":null},{\"decl\":{},\"out\":null},{\"decl\":{\"t\":{\"spine\":{\"run\":{},\"walk\":{\"next\":\"run\"}}}},\"out\":null},{\"decl\":{\"t\":{\"spine\":{\"walk\":{\"next\":\"nope\"}}}},\"out\":{\"id\":\"spine\",\"kind\":\"walk\",\"next\":\"nope\",\"table\":\"t\"}},{\"decl\":{\"t\":{\"enemy_1288_duskls\":{\"husk\":{\"next\":\"revived\"}}}},\"out\":null},{\"decl\":{\"t\":{\"enemy_1288_duskls\":{\"husk\":{\"next\":\"nope\"}}}},\"out\":{\"id\":\"enemy_1288_duskls\",\"kind\":\"husk\",\"next\":\"nope\",\"table\":\"t\"}},{\"decl\":{\"t\":{\"spine\":{\"walk\":null}}},\"out\":null},{\"decl\":{\"t\":{\"spine\":{\"walk\":{\"next\":0x4014000000000000}}}},\"out\":null},{\"decl\":{\"t\":{\"a\":{\"s\":{\"k\":{\"next\":\"x\"}}},\"b\":{\"s2\":{\"k2\":{\"next\":\"y\"}}}}},\"out\":null}]",
+    "playtest": "[{\"declared\":[\"a\",\"b\",\"a\",\"\",0x3ff0000000000000,\"c\"],\"out\":[\"b\"],\"overrides\":[\"chess:c\"],\"own\":[\"a\"]},{\"declared\":null,\"out\":[],\"overrides\":null,\"own\":null},{\"declared\":[\"x\"],\"out\":[\"x\"],\"overrides\":[],\"own\":[\"y\"]}]",
+    "variantNorm": "[{\"json\":null,\"out\":{\"detail\":\"variants.json must be a JSON object of { \\\"<axis>\\\": { \\\"<file>\\\": { \\\"<id>\\\": { …patch } } } } — it holds 口径 values, not records\",\"error\":\"VARIANTS_BAD_SHAPE\",\"ok\":false}},{\"json\":\"x\",\"out\":{\"detail\":\"variants.json must be a JSON object of { \\\"<axis>\\\": { \\\"<file>\\\": { \\\"<id>\\\": { …patch } } } } — it holds 口径 values, not records\",\"error\":\"VARIANTS_BAD_SHAPE\",\"ok\":false}},{\"json\":[],\"out\":{\"detail\":\"variants.json must be a JSON object of { \\\"<axis>\\\": { \\\"<file>\\\": { \\\"<id>\\\": { …patch } } } } — it holds 口径 values, not records\",\"error\":\"VARIANTS_BAD_SHAPE\",\"ok\":false}},{\"json\":{},\"out\":{\"detail\":\"variants.json declares no 口径 axis — a file that patches nothing is exactly the failure mode this channel exists to prevent\",\"error\":\"EMPTY_CONTENT\",\"ok\":false}},{\"json\":{\"training\":{\"chess\":{\"c1\":{\"a\":0x3ff0000000000000}}}},\"out\":{\"ok\":true,\"records\":{\"training\":{\"chess\":{\"c1\":{\"a\":0x3ff0000000000000}}}}}},{\"json\":{\"training\":{}},\"out\":{\"detail\":\"variants.json[\\\"training\\\"] must be an object of { \\\"<file>\\\": { \\\"<id>\\\": patch } } with at least one data file\",\"error\":\"VARIANTS_BAD_SHAPE\",\"ok\":false}},{\"json\":{\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\":{\"chess\":{\"c1\":{\"a\":0x3ff0000000000000}}}},\"out\":{\"detail\":\"variants.json[\\\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx…\\\"] is not an axis of this 口径 format. Known axes: \\\"training\\\", \\\"form\\\", \\\"deploy\\\" — a table the loader does not know is never applied, so it is refused instead of ignored (declare the axis in pack.json.variants and name it here, DESIGN §28.51)\",\"error\":\"VARIANTS_UNKNOWN_AXIS\",\"ok\":false}},{\"json\":{\"training\":{\"config\":{\"c1\":{\"a\":0x3ff0000000000000}}}},\"out\":{\"detail\":\"variants.json[\\\"training\\\"][\\\"config\\\"] is not a data file of this pack format (chess, units, items, enemies, stages, waves, tokens, bosses, factions, garrisons, bands, bonds, effects, choices). A patch can only target a record of a table this format really merges; a name the loader does not know would patch nothing\",\"error\":\"VARIANTS_UNKNOWN_FILE\",\"ok\":false}},{\"json\":{\"training\":{\"variants\":{\"c1\":{\"a\":0x3ff0000000000000}}}},\"out\":{\"detail\":\"variants.json[\\\"training\\\"][\\\"variants\\\"] is not a data file of this pack format (chess, units, items, enemies, stages, waves, tokens, bosses, factions, garrisons, bands, bonds, effects, choices). A patch can only target a record of a table this format really merges; a name the loader does not know would patch nothing\",\"error\":\"VARIANTS_UNKNOWN_FILE\",\"ok\":false}},{\"json\":{\"training\":{\"chess\":{}}},\"out\":{\"detail\":\"variants.json[\\\"training\\\"][\\\"chess\\\"] must be an object of { \\\"<id>\\\": patch } with at least one record\",\"error\":\"VARIANTS_BAD_SHAPE\",\"ok\":false}},{\"json\":{\"training\":{\"chess\":{\"bad id\":{\"a\":0x3ff0000000000000}}}},\"out\":{\"detail\":\"variants.json[\\\"training\\\"][\\\"chess\\\"] key \\\"bad id\\\" is not a valid record id\",\"error\":\"VARIANTS_BAD_SHAPE\",\"ok\":false}},{\"json\":{\"training\":{\"chess\":{\"c1\":{}}}},\"out\":{\"detail\":\"variants.json[\\\"training\\\"][\\\"chess\\\"][\\\"c1\\\"] must be a non-empty object of the fields to patch\",\"error\":\"VARIANTS_BAD_SHAPE\",\"ok\":false}},{\"json\":{\"training\":{\"chess\":{\"c1\":\"x\"}}},\"out\":{\"detail\":\"variants.json[\\\"training\\\"][\\\"chess\\\"][\\\"c1\\\"] must be a non-empty object of the fields to patch\",\"error\":\"VARIANTS_BAD_SHAPE\",\"ok\":false}}]",
+    "contentNorm": "[{\"file\":\"chess\",\"json\":{\"a\":{\"chessId\":\"a\",\"name\":\"x\"}},\"out\":{\"ok\":true,\"records\":{\"a\":{\"chessId\":\"a\",\"name\":\"x\"}}}},{\"file\":\"chess\",\"json\":{\"a\":{\"chessId\":\"b\"}},\"out\":{\"detail\":\"chess.json[\\\"a\\\"].chessId is \\\"b\\\" — it must equal the key\",\"error\":\"ID_MISMATCH\",\"ok\":false}},{\"file\":\"chess\",\"json\":{\"a\":{\"chessId\":0x4014000000000000}},\"out\":{\"detail\":\"chess.json[\\\"a\\\"].chessId is \\\"5\\\" — it must equal the key\",\"error\":\"ID_MISMATCH\",\"ok\":false}},{\"file\":\"chess\",\"json\":\"x\",\"out\":{\"detail\":\"chess.json must be a JSON object of { id: record }\",\"error\":\"BAD_CONTENT\",\"ok\":false}},{\"file\":\"chess\",\"json\":{},\"out\":{\"detail\":\"chess.json has no records\",\"error\":\"EMPTY_CONTENT\",\"ok\":false}},{\"file\":\"chess\",\"json\":{\"bad id\":{}},\"out\":{\"detail\":\"chess.json key \\\"bad id\\\" is not a valid id\",\"error\":\"BAD_RECORD_ID\",\"ok\":false}},{\"file\":\"chess\",\"json\":{\"a\":0x4014000000000000},\"out\":{\"detail\":\"chess.json[\\\"a\\\"] must be a JSON object\",\"error\":\"BAD_RECORD\",\"ok\":false}},{\"file\":\"items\",\"json\":{\"i\":{\"id\":\"i\"}},\"out\":{\"ok\":true,\"records\":{\"i\":{\"id\":\"i\"}}}},{\"file\":\"bosses\",\"json\":{\"b\":{\"bossId\":\"b\"}},\"out\":{\"ok\":true,\"records\":{\"b\":{\"bossId\":\"b\"}}}},{\"file\":\"variants\",\"json\":{\"training\":{\"chess\":{\"c\":{\"a\":0x3ff0000000000000}}}},\"out\":{\"ok\":true,\"records\":{\"training\":{\"chess\":{\"c\":{\"a\":0x3ff0000000000000}}}}}},{\"file\":\"units\",\"json\":{\"u\":{\"charId\":\"u\",\"forms\":{\"f\":{}},\"name\":\"n\",\"profession\":\"WARRIOR\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"s\"}},\"out\":{\"ok\":true,\"records\":{\"u\":{\"charId\":\"u\",\"forms\":{\"f\":{}},\"name\":\"n\",\"profession\":\"WARRIOR\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"s\"}}}},{\"file\":\"units\",\"json\":{\"u\":{\"charId\":\"u\",\"name\":\"n\",\"profession\":\"WARRIOR\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"s\"}},\"out\":{\"detail\":\"units.json[\\\"u\\\"].forms must be a non-empty object of \\\"elite/level/skill/module\\\" ranks (the operator has no stats without one)\",\"error\":\"UNIT_BAD_FORMS\",\"ok\":false}},{\"file\":\"units\",\"json\":{\"u\":{\"charId\":\"u\",\"forms\":{},\"name\":\"n\",\"profession\":\"WARRIOR\",\"rarity\":0x4016000000000000,\"subProfessionId\":\"s\"}},\"out\":{\"detail\":\"units.json[\\\"u\\\"].rarity must be an integer (the star rating; the 自选池 screen draws it)\",\"error\":\"UNIT_BAD_RARITY\",\"ok\":false}},{\"file\":\"units\",\"json\":{\"u\":{\"charId\":\"u\",\"forms\":{\"f\":{}},\"name\":\"\",\"profession\":\"WARRIOR\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"s\"}},\"out\":{\"detail\":\"units.json[\\\"u\\\"].name must be a non-empty string (the operator shows up nameless otherwise)\",\"error\":\"UNIT_MISSING_NAME\",\"ok\":false}},{\"file\":\"units\",\"json\":{\"u\":{\"charId\":\"u\",\"forms\":{\"f\":{}},\"name\":\"n\",\"profession\":\"\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"s\"}},\"out\":{\"detail\":\"units.json[\\\"u\\\"].profession must be a non-empty string (WARRIOR / SNIPER / … — the project's own profession names, not DEFENDER/VANGUARD)\",\"error\":\"UNIT_MISSING_PROFESSION\",\"ok\":false}},{\"file\":\"units\",\"json\":{\"u\":{\"charId\":\"u\",\"forms\":{\"f\":{}},\"name\":\"n\",\"profession\":\"WARRIOR\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"\"}},\"out\":{\"detail\":\"units.json[\\\"u\\\"].subProfessionId must be a non-empty string (the branch; `assets.prof.sub` carries its icon)\",\"error\":\"UNIT_MISSING_SUB_PROFESSION\",\"ok\":false}}]",
+    "overridable": "[{\"f\":null,\"out\":false},{\"f\":\"\",\"out\":false},{\"f\":\"variants\",\"out\":false},{\"f\":\"config\",\"out\":false},{\"f\":\"chess\",\"out\":true},{\"f\":\"units\",\"out\":true},{\"f\":\"notices\",\"out\":false},{\"f\":0x4014000000000000,\"out\":false}]"
+   }
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "items": [
+  {
+   "name": "progress.0",
+   "want": "{\"log\":[],\"progress\":{\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"lastProgressAt\":0x0000000000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":null,\"total\":0x4008000000000000},\"ret\":{\"detail\":\"server-run combat\",\"error\":\"WRONG_PHASE\"}}"
+  },
+  {
+   "name": "progress.1",
+   "want": "{\"log\":[],\"progress\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.2",
+   "want": "{\"log\":[],\"progress\":{\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"lastProgressAt\":0x0000000000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":null,\"total\":0x4008000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.3",
+   "want": "{\"log\":[],\"progress\":{\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"lastProgressAt\":0x0000000000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":null,\"total\":0x4008000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.4",
+   "want": "{\"log\":[],\"progress\":{\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"lastProgressAt\":0x0000000000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":null,\"total\":0x4008000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.5",
+   "want": "{\"log\":[],\"progress\":{\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"lastProgressAt\":0x0000000000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":null,\"total\":0x4008000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.6",
+   "want": "{\"log\":[[\"markPublic\"]],\"progress\":{\"gt\":0x4029000000000000,\"killed\":0x4034000000000000,\"lastProgressAt\":0x40bb580000000000,\"leaks\":0x4000000000000000,\"left\":null,\"resolved\":0x401c000000000000,\"total\":0x4049000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.7",
+   "want": "{\"log\":[[\"markPublic\"]],\"progress\":{\"gt\":0x40ace80000000000,\"killed\":0x4092c00000000000,\"lastProgressAt\":0x40bb580000000000,\"leaks\":0x3ff0000000000000,\"left\":null,\"resolved\":null,\"total\":0x4092c00000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.8",
+   "want": "{\"log\":[[\"markPublic\"]],\"progress\":{\"gt\":0x3ff0000000000000,\"killed\":0x3ff0000000000000,\"lastProgressAt\":0x40bb580000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":0x0000000000000000,\"total\":0x4008000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.9",
+   "want": "{\"log\":[[\"markPublic\"]],\"progress\":{\"gt\":0x3ff0000000000000,\"killed\":0x3ff0000000000000,\"lastProgressAt\":0x40bb580000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":0x40f86a0000000000,\"total\":0x4008000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.10",
+   "want": "{\"log\":[[\"markPublic\"]],\"progress\":{\"gt\":0x3ff0000000000000,\"killed\":0x3ff0000000000000,\"lastProgressAt\":0x40bb580000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":null,\"total\":0x4008000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.11",
+   "want": "{\"log\":[[\"markPublic\"]],\"progress\":{\"gt\":0x4010000000000000,\"killed\":0x4000000000000000,\"lastProgressAt\":0x40bb580000000000,\"leaks\":0x4008000000000000,\"left\":{\"p0\":0x4008000000000000,\"p1\":0x0000000000000000},\"resolved\":null,\"total\":0x4018000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.12",
+   "want": "{\"log\":[[\"markPublic\"]],\"progress\":{\"gt\":0x4000000000000000,\"killed\":0x3ff0000000000000,\"lastProgressAt\":0x40bb580000000000,\"leaks\":0x0000000000000000,\"left\":{\"p0\":0x4000000000000000},\"resolved\":null,\"total\":0x4008000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.13",
+   "want": "{\"log\":[[\"creditBoss\",\"b1\",0x405e000000000000,{\"p0\":0x405e000000000000}],[\"creditLp\",\"b1\",0x4014000000000000,true],[\"noteLeaksBy\",\"b1\",{\"p1\":0x4000000000000000}],[\"checkFinalEnd\"],[\"broadcastPool\",false],[\"bossPublic\"]],\"progress\":{\"gt\":0x403e000000000000,\"killed\":0x4018000000000000,\"lastProgressAt\":0x40bb580000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":null,\"total\":0x4028000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "progress.14",
+   "want": "{\"log\":[[\"creditBoss\",\"h1\",null,null],[\"creditLp\",\"h1\",null,true],[\"noteLeaksBy\",\"h1\",null],[\"checkFinalEnd\"],[\"broadcastPool\",false],[\"bossPublic\"]],\"progress\":{\"gt\":0x4020000000000000,\"killed\":0x3ff0000000000000,\"lastProgressAt\":0x40bb580000000000,\"leaks\":0x0000000000000000,\"left\":null,\"resolved\":null,\"total\":0x4022000000000000},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "bossDamage.0",
+   "want": "{\"p0\":{\"bossDamage\":0x403e000000000000},\"p1\":{\"bossDamage\":0x401c000000000000}}"
+  },
+  {
+   "name": "bossDamage.1",
+   "want": "{\"p0\":{\"bossDamage\":0x403e000000000000},\"p1\":{\"bossDamage\":0x0000000000000000}}"
+  },
+  {
+   "name": "bossDamage.2",
+   "want": "{}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "serverRun",
+   "msg": {
+    "battleId": "b.n1",
+    "gt": 3
+   },
+   "clientCombat": false
+  },
+  {
+   "name": "missing",
+   "msg": {
+    "battleId": "b.zz",
+    "gt": 3
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "staleBattle",
+   "msg": {
+    "battleId": "b.other",
+    "gt": 3
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "done",
+   "msg": {
+    "battleId": "b.n1",
+    "gt": 3,
+    "total": 9
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "serverMode",
+   "msg": {
+    "battleId": "b.n1",
+    "gt": 3
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "notAuthority",
+   "msg": {
+    "battleId": "b.n1",
+    "gt": 3
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "normal",
+   "msg": {
+    "battleId": "b.n1",
+    "gt": 12.5,
+    "total": 50,
+    "killed": 20,
+    "resolved": 7,
+    "leaks": 2
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "clamp",
+   "msg": {
+    "battleId": "b.n2",
+    "gt": 99999,
+    "total": 9999,
+    "killed": 5000,
+    "leaks": 1
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "resolvedFloor",
+   "msg": {
+    "battleId": "b.n3",
+    "gt": 1,
+    "total": 3,
+    "killed": 1,
+    "resolved": -5
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "resolvedCeil",
+   "msg": {
+    "battleId": "b.n4",
+    "gt": 1,
+    "total": 3,
+    "killed": 1,
+    "resolved": 200000
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "resolvedFraction",
+   "msg": {
+    "battleId": "b.n5",
+    "gt": 1,
+    "total": 3,
+    "killed": 1,
+    "resolved": 2.5
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "uniteLeft",
+   "msg": {
+    "battleId": "b.u1",
+    "gt": 4,
+    "total": 6,
+    "killed": 2,
+    "leaks": 3,
+    "left": {
+     "p0": 3,
+     "p1": 0
+    }
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "uniteNullLeft",
+   "msg": {
+    "battleId": "b.u2",
+    "gt": 2,
+    "total": 3,
+    "killed": 1,
+    "left": null
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "boss",
+   "msg": {
+    "battleId": "b.b1",
+    "gt": 30,
+    "total": 12,
+    "killed": 6,
+    "leaks": 5,
+    "bossDmg": 120,
+    "by": {
+     "p0": 120
+    },
+    "leaksBy": {
+     "p1": 2
+    }
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "hidden",
+   "msg": {
+    "battleId": "b.h1",
+    "gt": 8,
+    "total": 9,
+    "killed": 1
+   },
+   "clientCombat": true
+  },
+  {
+   "name": "bossDamage.0",
+   "players": [
+    "p0",
+    "p1"
+   ],
+   "bossBy": {
+    "p0": 30,
+    "p1": 0
+   },
+   "perPlayer": {
+    "p0": {
+     "bossDamage": 10
+    },
+    "p1": {
+     "bossDamage": 7
+    }
+   }
+  },
+  {
+   "name": "bossDamage.1",
+   "players": [
+    "p0",
+    "p1"
+   ],
+   "bossBy": {
+    "p0": 30
+   },
+   "perPlayer": {
+    "p0": {},
+    "p1": {}
+   }
+  },
+  {
+   "name": "bossDamage.2",
+   "players": [
+    "p0"
+   ],
+   "bossBy": {
+    "p0": 12
+   },
+   "perPlayer": {}
+  }
+ ]
+}

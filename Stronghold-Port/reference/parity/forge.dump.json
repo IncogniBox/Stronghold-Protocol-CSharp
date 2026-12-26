@@ -1,0 +1,703 @@
+{
+  "checks": [
+    {
+      "spec": {
+        "kind": "stableJson",
+        "values": [
+          {
+            "b": 1,
+            "a": {
+              "d": 4,
+              "c": [
+                3,
+                {
+                  "z": 1,
+                  "y": 2
+                }
+              ]
+            }
+          },
+          [
+            {
+              "x": 1
+            },
+            "str",
+            2,
+            true,
+            null
+          ],
+          {}
+        ]
+      },
+      "out": "[\"{\\\"a\\\":{\\\"c\\\":[3,{\\\"y\\\":2,\\\"z\\\":1}],\\\"d\\\":4},\\\"b\\\":1}\",\"[{\\\"x\\\":1},\\\"str\\\",2,true,null]\",\"{}\"]"
+    },
+    {
+      "spec": {
+        "kind": "ids",
+        "raws": [
+          null,
+          "",
+          "Demo_Pack",
+          "My Great Pack!",
+          "---a---",
+          "A_B__C",
+          "ok-id",
+          "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "中文",
+          42
+        ]
+      },
+      "out": "[null,null,\"demo-pack\",\"my-great-pack\",null,\"a-b-c\",\"ok-id\",null,null,\"42\"]"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "正常包（store + deflate）",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwMEFAAAAAAAAAAAAKK1U1EJAAAACQAAAAsAAABjaGFycy9hLnBuZ3BuZy1ieXRlc1BLAwQUAAAACAAAAAAAoUBOAwgAAAAGAAAACQAAAGtpdHMveC5qc9PXV8jOLAEAUEsBAhQAFAAAAAAAAAAAAEkvorwgAAAAIAAAAAkAAAAAAAAAAAAAAAAAAAAAAHBhY2suanNvblBLAQIUABQAAAAAAAAAAACitVNRCQAAAAkAAAALAAAAAAAAAAAAAAAAAEcAAABjaGFycy9hLnBuZ1BLAQIUABQAAAAIAAAAAAChQE4DCAAAAAYAAAAJAAAAAAAAAAAAAAAAAHkAAABraXRzL3guanNQSwUGAAAAAAMAAwCnAAAAqAAAAAAA"
+      },
+      "out": "{\"files\":[[\"pack.json\",\"f7a2b35083385af4a548b199e36edf7e4bafb73808a5cd9f8c46fb3500c0f1ee\"],[\"chars/a.png\",\"ea80334363eed145dfeee51ebae7dc3f1cd7d0c7879f8bfd2070c061d3c33f56\"],[\"kits/x.js\",\"2599f08914e6329fa2eb9ef00046fe4dcef1c747a398548acd103e28e4927f5b\"]],\"ok\":true}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "包装目录",
+        "b64": "UEsDBBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAcGFjay9QSwMEFAAAAAAAAAAAAEkvorwgAAAAIAAAAA4AAABwYWNrL3BhY2suanNvbnsiaWQiOiJEZW1vX1BhY2siLCJuYW1lIjoiRGVtbyJ9UEsDBBQAAAAAAAAAAACsKpPYAgAAAAIAAAAOAAAAcGFjay9zdWIvYi50eHRoaVBLAQIUABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAAAAAAAABwYWNrL1BLAQIUABQAAAAAAAAAAABJL6K8IAAAACAAAAAOAAAAAAAAAAAAAAAAACMAAABwYWNrL3BhY2suanNvblBLAQIUABQAAAAAAAAAAACsKpPYAgAAAAIAAAAOAAAAAAAAAAAAAAAAAG8AAABwYWNrL3N1Yi9iLnR4dFBLBQYAAAAAAwADAKsAAACdAAAAAAA="
+      },
+      "out": "{\"files\":[[\"pack.json\",\"f7a2b35083385af4a548b199e36edf7e4bafb73808a5cd9f8c46fb3500c0f1ee\"],[\"sub/b.txt\",\"8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4\"]],\"ok\":true}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "重名条目",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwMEFAAAAAAAAAAAALfv3IMBAAAAAQAAAAUAAABhLnR4dDFQSwMEFAAAAAAAAAAAAA2+1RoBAAAAAQAAAAUAAABhLnR4dDJQSwECFAAUAAAAAAAAAAAASS+ivCAAAAAgAAAACQAAAAAAAAAAAAAAAAAAAAAAcGFjay5qc29uUEsBAhQAFAAAAAAAAAAAALfv3IMBAAAAAQAAAAUAAAAAAAAAAAAAAAAARwAAAGEudHh0UEsBAhQAFAAAAAAAAAAAAA2+1RoBAAAAAQAAAAUAAAAAAAAAAAAAAAAAawAAAGEudHh0UEsFBgAAAAADAAMAnQAAAI8AAAAAAA=="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"a.txt: duplicate name\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "大小写冲突",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwMEFAAAAAAAAAAAALfv3IMBAAAAAQAAAAcAAABBcnQucG5nMVBLAwQUAAAAAAAAAAAADb7VGgEAAAABAAAABwAAAGFydC5wbmcyUEsBAhQAFAAAAAAAAAAAAEkvorwgAAAAIAAAAAkAAAAAAAAAAAAAAAAAAAAAAHBhY2suanNvblBLAQIUABQAAAAAAAAAAAC379yDAQAAAAEAAAAHAAAAAAAAAAAAAAAAAEcAAABBcnQucG5nUEsBAhQAFAAAAAAAAAAAAA2+1RoBAAAAAQAAAAcAAAAAAAAAAAAAAAAAbQAAAGFydC5wbmdQSwUGAAAAAAMAAwChAAAAkwAAAAAA"
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"art.png: another entry differs only by case\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "文件路径是另一个的前缀",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwMEFAAAAAAAAAAAALfv3IMBAAAAAQAAAAEAAABhMVBLAwQUAAAAAAAAAAAADb7VGgEAAAABAAAAAwAAAGEvYjJQSwECFAAUAAAAAAAAAAAASS+ivCAAAAAgAAAACQAAAAAAAAAAAAAAAAAAAAAAcGFjay5qc29uUEsBAhQAFAAAAAAAAAAAALfv3IMBAAAAAQAAAAEAAAAAAAAAAAAAAAAARwAAAGFQSwECFAAUAAAAAAAAAAAADb7VGgEAAAABAAAAAwAAAAAAAAAAAAAAAABnAAAAYS9iUEsFBgAAAAADAAMAlwAAAIkAAAAAAA=="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"a: a file path is a prefix of a/b\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "路径穿越",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwMEFAAAAAAAAAAAAIMW3IwBAAAAAQAAAAcAAAAuLi9ldmlseFBLAQIUABQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAAAAAAAAAAAAAAAAAAABwYWNrLmpzb25QSwECFAAUAAAAAAAAAAAAgxbcjAEAAAABAAAABwAAAAAAAAAAAAAAAABHAAAALi4vZXZpbFBLBQYAAAAAAgACAGwAAABtAAAAAAA="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"../evil: path escapes the pack\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "绝对路径",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwMEFAAAAAAAAAAAAIMW3IwBAAAAAQAAAAgAAAAvYWJzLnR4dHhQSwECFAAUAAAAAAAAAAAASS+ivCAAAAAgAAAACQAAAAAAAAAAAAAAAAAAAAAAcGFjay5qc29uUEsBAhQAFAAAAAAAAAAAAIMW3IwBAAAAAQAAAAgAAAAAAAAAAAAAAAAARwAAAC9hYnMudHh0UEsFBgAAAAACAAIAbQAAAG4AAAAAAA=="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"/abs.txt: absolute path\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "加密标记",
+        "b64": "UEsDBBQAAQAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwECFAAUAAEAAAAAAAAASS+ivCAAAAAgAAAACQAAAAAAAAAAAAAAAAAAAAAAcGFjay5qc29uUEsFBgAAAAABAAEANwAAAEcAAAAAAA=="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"pack.json: encrypted\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "数据描述符标记",
+        "b64": "UEsDBBQACAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwECFAAUAAgAAAAAAAAASS+ivCAAAAAgAAAACQAAAAAAAAAAAAAAAAAAAAAAcGFjay5qc29uUEsFBgAAAAABAAEANwAAAEcAAAAAAA=="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"pack.json: data descriptor (size not in the header)\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "链接模式",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwMEFAAAAAAAAAAAAIMW3IwBAAAAAQAAAAQAAABsaW5reFBLAQIUABQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAAAAAAAAAAAAAAAAAAABwYWNrLmpzb25QSwECFAAUAAAAAAAAAAAAgxbcjAEAAAABAAAABAAAAAAAAAAAAAAAAKBHAAAAbGlua1BLBQYAAAAAAgACAGkAAABqAAAAAAA="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"link: symbolic link\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "未知压缩方法",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwMEFAAAAAkAAAAAAIMW3IwBAAAAAQAAAAUAAAB6LmJpbnhQSwECFAAUAAAAAAAAAAAASS+ivCAAAAAgAAAACQAAAAAAAAAAAAAAAAAAAAAAcGFjay5qc29uUEsBAhQAFAAAAAkAAAAAAIMW3IwBAAAAAQAAAAUAAAAAAAAAAAAAAAAARwAAAHouYmluUEsFBgAAAAACAAIAagAAAGsAAAAAAA=="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"z.bin: compression method 9 is not supported\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "CRC 不符",
+        "b64": "UEsDBBQAAAAAAAAAAAB4VjQSIAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwECFAAUAAAAAAAAAAAAeFY0EiAAAAAgAAAACQAAAAAAAAAAAAAAAAAAAAAAcGFjay5qc29uUEsFBgAAAAABAAEANwAAAEcAAAAAAA=="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"pack.json: CRC mismatch\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "ZIP64 locator",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwECFAAUAAAAAAAAAAAASS+ivCAAAAAgAAAACQAAAAAAAAAAAAAAAAAAAAAAcGFjay5qc29uUEsGBwAAAAAAAAAAAAAAAAAAAABQSwUGAAAAAAEAAQA3AAAARwAAAAAA"
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"ZIP64 is not accepted\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "EOCD 注释长度不落末尾",
+        "b64": "UEsDBBQAAAAAAAAAAABJL6K8IAAAACAAAAAJAAAAcGFjay5qc29ueyJpZCI6IkRlbW9fUGFjayIsIm5hbWUiOiJEZW1vIn1QSwECFAAUAAAAAAAAAAAASS+ivCAAAAAgAAAACQAAAAAAAAAAAAAAAAAAAAAAcGFjay5qc29uUEsFBgAAAAABAAEANwAAAEcAAAAJAA=="
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"not a zip archive\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "zip",
+        "label": "空字节",
+        "b64": ""
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"not a zip archive\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "rewrite",
+        "ids": [
+          [
+            "old_bond",
+            "bond_x_demo_old_bond"
+          ],
+          [
+            "chess_1_a",
+            "chess_x_demo_1_a"
+          ],
+          [
+            "sk_1",
+            "skx_demo_1"
+          ]
+        ],
+        "values": [
+          {
+            "name": "old_bond",
+            "desc": "see old_bond",
+            "effectKey": "old_bond",
+            "base": "chess_1_a"
+          },
+          {
+            "variants": {
+              "old_bond": {
+                "id": "sk_1"
+              }
+            },
+            "list": [
+              "old_bond",
+              "keep",
+              "chess_1_a,sk_1"
+            ]
+          },
+          [
+            "old_bond",
+            {
+              "nested": "chess_1_a"
+            }
+          ],
+          {
+            "note": "old_bond",
+            "flavor": "chess_1_a"
+          }
+        ]
+      },
+      "out": "[\"{\\\"name\\\":\\\"old_bond\\\",\\\"desc\\\":\\\"see old_bond\\\",\\\"effectKey\\\":\\\"old_bond\\\",\\\"base\\\":\\\"chess_x_demo_1_a\\\"}\",\"{\\\"variants\\\":{\\\"bond_x_demo_old_bond\\\":{\\\"id\\\":\\\"skx_demo_1\\\"}},\\\"list\\\":[\\\"bond_x_demo_old_bond\\\",\\\"keep\\\",\\\"chess_x_demo_1_a,skx_demo_1\\\"]}\",\"[\\\"bond_x_demo_old_bond\\\",{\\\"nested\\\":\\\"chess_x_demo_1_a\\\"}]\",\"{\\\"note\\\":\\\"old_bond\\\",\\\"flavor\\\":\\\"chess_1_a\\\"}\"]"
+    },
+    {
+      "spec": {
+        "kind": "records",
+        "pack": {
+          "bonds": {
+            "bond_ok": {
+              "name": "Bond OK",
+              "desc": "d",
+              "thresholds": [
+                {
+                  "count": 2
+                }
+              ]
+            },
+            "bond_behavior": {
+              "name": "B",
+              "thresholds": [
+                1
+              ],
+              "buffs": [
+                {
+                  "key": "atk",
+                  "bbStr": {
+                    "key": "atk"
+                  }
+                }
+              ],
+              "bb": {
+                "x": 1
+              },
+              "desc": "dd"
+            },
+            "bond_bad": {
+              "name": "No thresholds"
+            },
+            "bond_official": {
+              "name": "skip because official"
+            }
+          },
+          "effects": {
+            "effect_ok": {
+              "effectId": "effect_ok",
+              "name": "E",
+              "buffs": [
+                {
+                  "key": "atk"
+                }
+              ]
+            },
+            "effect_bad": {
+              "effectId": "effect_bad",
+              "name": "E2",
+              "buffs": [
+                {
+                  "key": "zzz"
+                }
+              ]
+            }
+          },
+          "garrisons": {
+            "grant": {
+              "garrisonId": "grant",
+              "effectKey": "custom_grant_item_on_acquire",
+              "eventType": "SERVER_GAIN",
+              "bb": {
+                "count": 2
+              },
+              "bbStr": {
+                "item": "item_official"
+              }
+            },
+            "grant_bad_count": {
+              "garrisonId": "g2",
+              "effectKey": "custom_grant_item_on_acquire",
+              "eventType": "SERVER_GAIN",
+              "bb": {
+                "count": 0
+              },
+              "bbStr": {
+                "item": "x"
+              }
+            },
+            "via_base": {
+              "garrisonId": "g3",
+              "effectRef": "g_official"
+            },
+            "missing": {
+              "garrisonId": "g4",
+              "name": "none"
+            }
+          },
+          "traits": {
+            "trait_ok": {
+              "garrisonId": "t1",
+              "effectRef": "g_official",
+              "name": "T"
+            }
+          },
+          "items": {
+            "item_by_buffs": {
+              "id": "i1",
+              "name": "I",
+              "buffs": [
+                {
+                  "key": "atk",
+                  "bbStr": {
+                    "key": "atk"
+                  }
+                }
+              ],
+              "params": {
+                "p": 1
+              }
+            },
+            "item_bad_buff": {
+              "id": "i2",
+              "name": "I2",
+              "buffs": [
+                {
+                  "key": "atk",
+                  "bbStr": {
+                    "key": "nope"
+                  }
+                }
+              ]
+            },
+            "item_with_base": {
+              "id": "i3",
+              "effectRef": "eff_atk",
+              "name": "I3"
+            },
+            "item_official": {
+              "id": "item_official",
+              "buffs": []
+            }
+          },
+          "bands": {
+            "band_ok": {
+              "bandId": "b1",
+              "base": "band_official",
+              "name": "B1"
+            },
+            "band_bad": {
+              "bandId": "b2",
+              "base": "missing_base",
+              "buffs": [
+                {
+                  "key": "atk"
+                }
+              ]
+            }
+          },
+          "tokens": {
+            "token_ok": {
+              "tokenId": "t1",
+              "stats": {
+                "maxHp": 1
+              },
+              "rangeGrid": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "token_bad": {
+              "tokenId": "t2",
+              "stats": {
+                "maxHp": 1
+              }
+            }
+          }
+        },
+        "official": {
+          "effects": {
+            "eff_atk": {
+              "effectId": "eff_atk",
+              "buffs": [
+                {
+                  "key": "atk"
+                },
+                {
+                  "key": "def"
+                }
+              ]
+            }
+          },
+          "garrisons": {
+            "g_official": {
+              "garrisonId": "g_official",
+              "effectKey": "eff_atk"
+            }
+          },
+          "items": {
+            "item_official": {
+              "id": "item_official",
+              "buffs": [
+                {
+                  "key": "atk",
+                  "bbStr": {
+                    "key": "atk"
+                  }
+                },
+                {
+                  "key": "def",
+                  "bbStr": {
+                    "key": "def"
+                  }
+                }
+              ]
+            }
+          },
+          "bands": {
+            "band_official": {
+              "bandId": "band_official",
+              "buffs": [
+                {
+                  "key": "atk"
+                }
+              ]
+            }
+          },
+          "bonds": {
+            "bond_official": {
+              "bondId": "bond_official",
+              "thresholds": [
+                1
+              ]
+            }
+          }
+        }
+      },
+      "out": "{\"additions\":[[\"bonds\",{\"bond_behavior\":{\"bb\":{\"x\":0x3ff0000000000000},\"bondId\":\"bond_x_bond_behavior\",\"countMode\":\"BOARD\",\"desc\":\"dd\",\"effectId\":\"effect_x_bond_bond_behavior\",\"members\":[],\"name\":\"B\",\"thresholds\":[0x3ff0000000000000],\"visibleMembers\":[]},\"bond_ok\":{\"bondId\":\"bond_x_bond_ok\",\"countMode\":\"BOARD\",\"desc\":\"d\",\"effectId\":\"effect_x_bond_bond_ok\",\"members\":[],\"name\":\"Bond OK\",\"thresholds\":[{\"count\":0x4000000000000000}],\"visibleMembers\":[]}}],[\"items\",{\"item_by_buffs\":{\"buffs\":[{\"bbStr\":{\"key\":\"atk\"},\"key\":\"atk\"}],\"effectId\":\"effect_x_item_item_by_buffs\",\"id\":\"item_x_item_by_buffs\",\"name\":\"I\",\"params\":{\"p\":0x3ff0000000000000}},\"item_with_base\":{\"effectId\":\"effect_x_item_item_with_base\",\"effectRef\":\"eff_atk\",\"id\":\"item_x_item_with_base\",\"name\":\"I3\"}}],[\"bands\",{\"band_ok\":{\"bandId\":\"band_x_band_ok\",\"name\":\"B1\"}}],[\"effects\",{\"effect_ok\":{\"buffs\":[{\"key\":\"atk\"}],\"effectId\":\"effect_x_effect_ok\",\"name\":\"E\"}}],[\"garrisons\",{\"trait_ok\":{\"effectRef\":\"g_official\",\"garrisonId\":\"garrison_x_trait_ok\",\"name\":\"T\"},\"via_base\":{\"effectRef\":\"g_official\",\"garrisonId\":\"garrison_x_via_base\"}}],[\"tokens\",{\"token_ok\":{\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"stats\":{\"maxHp\":0x3ff0000000000000},\"tokenId\":\"token_x_token_ok\"}}]],\"assumed\":[[\"item-effect\",\"缺少的物品效果由该物品已有的受支持 buff 构成。\",\"Missing item effects are built only from the item’s supported buffs.\"],[\"item-effect\",\"缺少的物品效果由该物品已有的受支持 buff 构成。\",\"Missing item effects are built only from the item’s supported buffs.\"]],\"handled\":[\"bonds:bond_ok\",\"bonds:bond_behavior\",\"bonds:bond_bad\",\"items:item_by_buffs\",\"items:item_bad_buff\",\"items:item_with_base\",\"bands:band_ok\",\"bands:band_bad\",\"effects:effect_ok\",\"effects:effect_bad\",\"garrisons:grant\",\"garrisons:grant_bad_count\",\"garrisons:via_base\",\"garrisons:missing\",\"tokens:token_ok\",\"tokens:token_bad\",\"traits:trait_ok\"],\"ids\":[[\"bond_ok\",\"bond_x_bond_ok\"],[\"bond_behavior\",\"bond_x_bond_behavior\"],[\"item_by_buffs\",\"item_x_item_by_buffs\"],[\"item_with_base\",\"item_x_item_with_base\"],[\"band_ok\",\"band_x_band_ok\"],[\"effect_ok\",\"effect_x_effect_ok\"],[\"via_base\",\"garrison_x_via_base\"],[\"token_ok\",\"token_x_token_ok\"],[\"trait_ok\",\"garrison_x_trait_ok\"]],\"records\":[{\"file\":\"effects\",\"id\":\"effect_x_bond_bond_ok\",\"value\":{\"buffs\":[],\"desc\":\"d\",\"effectId\":\"effect_x_bond_bond_ok\",\"name\":\"Bond OK\",\"params\":{}}},{\"file\":\"bonds\",\"id\":\"bond_x_bond_ok\",\"value\":{\"bondId\":\"bond_x_bond_ok\",\"countMode\":\"BOARD\",\"desc\":\"d\",\"effectId\":\"effect_x_bond_bond_ok\",\"members\":[],\"name\":\"Bond OK\",\"thresholds\":[{\"count\":0x4000000000000000}],\"visibleMembers\":[]}},{\"file\":\"effects\",\"id\":\"effect_x_bond_bond_behavior\",\"value\":{\"buffs\":[],\"desc\":\"dd\",\"effectId\":\"effect_x_bond_bond_behavior\",\"name\":\"B\",\"params\":{}}},{\"file\":\"bonds\",\"id\":\"bond_x_bond_behavior\",\"value\":{\"bb\":{\"x\":0x3ff0000000000000},\"bondId\":\"bond_x_bond_behavior\",\"countMode\":\"BOARD\",\"desc\":\"dd\",\"effectId\":\"effect_x_bond_bond_behavior\",\"members\":[],\"name\":\"B\",\"thresholds\":[0x3ff0000000000000],\"visibleMembers\":[]}},{\"file\":\"effects\",\"id\":\"effect_x_item_item_by_buffs\",\"value\":{\"buffs\":[{\"bbStr\":{\"key\":\"atk\"},\"key\":\"atk\"}],\"desc\":\"\",\"effectId\":\"effect_x_item_item_by_buffs\",\"name\":\"I\",\"params\":{\"p\":0x3ff0000000000000}}},{\"file\":\"items\",\"id\":\"item_x_item_by_buffs\",\"value\":{\"buffs\":[{\"bbStr\":{\"key\":\"atk\"},\"key\":\"atk\"}],\"effectId\":\"effect_x_item_item_by_buffs\",\"id\":\"item_x_item_by_buffs\",\"name\":\"I\",\"params\":{\"p\":0x3ff0000000000000}}},{\"file\":\"effects\",\"id\":\"effect_x_item_item_with_base\",\"value\":{\"buffs\":null,\"desc\":\"\",\"effectId\":\"effect_x_item_item_with_base\",\"name\":\"I3\",\"params\":{}}},{\"base\":\"eff_atk\",\"file\":\"items\",\"id\":\"item_x_item_with_base\",\"value\":{\"effectId\":\"effect_x_item_item_with_base\",\"effectRef\":\"eff_atk\",\"id\":\"item_x_item_with_base\",\"name\":\"I3\"}},{\"base\":\"band_official\",\"file\":\"bands\",\"id\":\"band_x_band_ok\",\"value\":{\"bandId\":\"band_x_band_ok\",\"name\":\"B1\"}},{\"file\":\"effects\",\"id\":\"effect_x_effect_ok\",\"value\":{\"buffs\":[{\"key\":\"atk\"}],\"effectId\":\"effect_x_effect_ok\",\"name\":\"E\"}},{\"base\":\"g_official\",\"file\":\"garrisons\",\"id\":\"garrison_x_via_base\",\"value\":{\"effectRef\":\"g_official\",\"garrisonId\":\"garrison_x_via_base\"}},{\"file\":\"tokens\",\"id\":\"token_x_token_ok\",\"value\":{\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"stats\":{\"maxHp\":0x3ff0000000000000},\"tokenId\":\"token_x_token_ok\"}},{\"base\":\"g_official\",\"file\":\"garrisons\",\"id\":\"garrison_x_trait_ok\",\"value\":{\"effectRef\":\"g_official\",\"garrisonId\":\"garrison_x_trait_ok\",\"name\":\"T\"}}],\"skipped\":[[\"bonds:bond_behavior#behavior\",\"Bond metadata imported; custom behavior requires DSL or a script kit.\",\"Bond metadata imported; unmapped behavior fields: buffs (atk), bb (x). Supply DSL or a script kit.\",null,null],[\"bonds:bond_bad#thresholds\",\"Bond thresholds are required.\",\"Bond thresholds are required.\",null,\"bonds\"],[\"items:item_bad_buff#buffs\",\"Unsupported item buffs: atk/nope; needs an official effectRef.\",\"Unsupported item buffs: atk/nope; needs an official effectRef.\",null,\"items\"],[\"bands:band_bad#base/effectRef\",\"Band requires an official behavior base; unsupported buffs: atk.\",\"Band requires an official behavior base; unsupported buffs: atk.\",null,\"bands\"],[\"effects:effect_bad#buffs\",\"Unsupported effect keys: zzz.\",\"Unsupported effect keys: zzz.\",null,null],[\"garrisons:grant#effectKey\",\"No faithful mapping for SERVER_GAIN_EQUIP; requires a DSL talent or sandbox script kit.\",\"No faithful mapping for SERVER_GAIN_EQUIP; requires a DSL talent or sandbox script kit.\",null,\"traits\"],[\"garrisons:grant_bad_count#effectKey\",\"No faithful mapping for custom_grant_item_on_acquire; requires a DSL talent or sandbox script kit.\",\"No faithful mapping for custom_grant_item_on_acquire; requires a DSL talent or sandbox script kit.\",null,\"traits\"],[\"garrisons:missing#effectKey\",\"No faithful mapping for (missing effectKey); requires a DSL talent or sandbox script kit.\",\"No faithful mapping for (missing effectKey); requires a DSL talent or sandbox script kit.\",null,\"traits\"],[\"tokens:token_ok#behavior\",\"Token data imported; spawning and custom behavior require a kit.\",\"Token data imported; spawning and custom behavior require a kit.\",null,null],[\"tokens:token_bad#stats/rangeGrid\",\"Complete token stats and rangeGrid required.\",\"Complete token stats and rangeGrid required.\",null,\"tokens\"]]}"
+    },
+    {
+      "spec": {
+        "kind": "dir",
+        "label": "普通目录",
+        "entries": [
+          {
+            "kind": "file",
+            "name": "pack.json",
+            "text": "{\"id\":\"Demo_Pack\"}"
+          },
+          {
+            "kind": "dir",
+            "name": "chars"
+          },
+          {
+            "kind": "file",
+            "name": "chars/a.png",
+            "text": "png"
+          },
+          {
+            "kind": "dir",
+            "name": "chars/sub"
+          },
+          {
+            "kind": "file",
+            "name": "chars/sub/note.txt",
+            "text": "hi"
+          }
+        ]
+      },
+      "out": "{\"files\":[[\"chars/a.png\",\"8f8cbb7dcf46e0bc7d53265749a6c17d116093a6ba95e442764060c76fd4a86c\"],[\"chars/sub/note.txt\",\"8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4\"],[\"pack.json\",\"5d92da8ac3271ceb84cb00df96d1c3819d9c50cf2a0a85578362e10bb88f8bd5\"]],\"ok\":true}"
+    },
+    {
+      "spec": {
+        "kind": "dir",
+        "label": "单层包装目录",
+        "entries": [
+          {
+            "kind": "dir",
+            "name": "wrap"
+          },
+          {
+            "kind": "file",
+            "name": "wrap/pack.json",
+            "text": "{\"id\":\"W\"}"
+          },
+          {
+            "kind": "file",
+            "name": "wrap/x.txt",
+            "text": "x"
+          }
+        ]
+      },
+      "out": "{\"files\":[[\"pack.json\",\"39f872fdc69a595678dc269f0a1ec5eaa219c3233e0d89f0c4afd1e8549c41e3\"],[\"x.txt\",\"2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881\"]],\"ok\":true}"
+    },
+    {
+      "spec": {
+        "kind": "dir",
+        "label": "硬链接",
+        "entries": [
+          {
+            "kind": "file",
+            "name": "a.txt",
+            "text": "a"
+          },
+          {
+            "kind": "hardlink",
+            "name": "y.txt",
+            "target": "a.txt"
+          }
+        ]
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"a.txt: hard link\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "dir",
+        "label": "目录太深",
+        "entries": [
+          {
+            "kind": "dir",
+            "name": "d0"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25/d26"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25/d26/d27"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25/d26/d27/d28"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25/d26/d27/d28/d29"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25/d26/d27/d28/d29/d30"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25/d26/d27/d28/d29/d30/d31"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25/d26/d27/d28/d29/d30/d31/d32"
+          },
+          {
+            "kind": "dir",
+            "name": "d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25/d26/d27/d28/d29/d30/d31/d32/d33"
+          }
+        ]
+      },
+      "out": "{\"code\":\"PLUGIN_FORGE_ZIP\",\"detail\":\"d0/d1/d2/d3/d4/d5/d6/d7/d8/d9/d10/d11/d12/d13/d14/d15/d16/d17/d18/d19/d20/d21/d22/d23/d24/d25/d26/d27/d28/d29/d30/d31/d32: nested too deep\",\"ok\":false}"
+    },
+    {
+      "spec": {
+        "kind": "dir",
+        "label": "空目录",
+        "entries": []
+      },
+      "out": "{\"files\":[],\"ok\":true}"
+    },
+    {
+      "spec": {
+        "kind": "dir",
+        "label": "符号链接",
+        "entries": [
+          {
+            "kind": "file",
+            "name": "pack.json",
+            "text": "{}"
+          },
+          {
+            "kind": "symlink",
+            "name": "link",
+            "target": "pack.json"
+          }
+        ]
+      },
+      "out": "{\"skipped\":\"symlink not permitted\"}"
+    }
+  ]
+}

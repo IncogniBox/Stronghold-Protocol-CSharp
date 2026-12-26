@@ -1,0 +1,156 @@
+{
+  "id": "quassusShip",
+  "iconFile": "quassusShip.png",
+  "members": {
+    "mode": "explicit",
+    "ids": [
+      "chess_x_stardust_4185amoris_a",
+      "chess_x_stardust_301cutter_a",
+      "chess_x_stardust_163hpsts_a",
+      "chess_x_stardust_340shwaz_a",
+      "chess_x_stardust_311mudrok_a",
+      "chess_x_stardust_2013cerber_a",
+      "chess_x_stardust_1035wisdel_a"
+    ]
+  },
+  "bond": {
+    "bondId": "quassusShip",
+    "name": "崩解",
+    "identifier": 29,
+    "isCore": false,
+    "bondType": "REGULAR",
+    "bondOrder": 2,
+    "powerIdList": [],
+    "iconId": "icon_quassusShip",
+    "activeCount": 2,
+    "thresholds": [
+      2,
+      3
+    ],
+    "maxCount": null,
+    "thresholdTemplate": "count_threshold_upward",
+    "countMode": "BOARD",
+    "countsHand": false,
+    "countsGoldenOnly": false,
+    "activeType": "BATTLE",
+    "isActiveInDeck": false,
+    "noStack": false,
+    "weight": 10,
+    "maxInactiveBondCount": -1,
+    "layerMilestones": [],
+    "phaseType": "PEOPLE_COUNT",
+    "phaseCounts": [
+      2,
+      3
+    ],
+    "desc": "【崩解】干员攻击力＜敌方目标防御力时，造成的物理伤害不会低于正常伤害的一定比例（受层数影响）；干员攻击力≥敌方目标防御力时，造成物理伤害时使敌方目标受到的物理伤害提升一定比例（受层数影响），持续3秒\n\n<在场3名不同【崩解】干员>【崩解】干员对防御力＞自身攻击力的敌方目标造成伤害时，使其防御力降低（受层数影响）；对防御力＜自身攻击力的敌方目标造成伤害时，额外造成一次基于自身攻击力一定比例的物理伤害（受层数影响）",
+    "descRaw": "【崩解】干员攻击力＜敌方目标防御力时，造成的物理伤害不会低于正常伤害的<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>；干员攻击力≥敌方目标防御力时，造成物理伤害时使敌方目标受到的物理伤害提升<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>，持续<@autochess.dgreen>3</>秒\n\n<在场<@autochess.dgreen>3</>名不同【崩解】干员>【崩解】干员对防御力＞自身攻击力的敌方目标造成伤害时，使其防御力<@ba.vup>降低</><@autochess.gray>（受层数影响）</>；对防御力＜自身攻击力的敌方目标造成伤害时，额外造成一次<@ba.vup>基于自身攻击力一定比例的物理伤害</><@autochess.gray>（受层数影响）</>",
+    "effectId": "bondeffect_quassus",
+    "effectName": "崩解",
+    "effectDesc": "【崩解】干员攻击力＜敌方目标防御力时，造成的物理伤害不会低于正常伤害的{0:0.0%}（受层数影响）；攻击力≥敌方目标防御力时，造成物理伤害时使目标受到的物理伤害提升{1:0.0%}（受层数影响），持续3秒\n在场3名不同【崩解】干员时，额外获得防御力削减与追加物理伤害",
+    "effectDescRaw": "【崩解】干员攻击力＜敌方目标防御力时，造成的物理伤害不会低于正常伤害的<@ba.vup>{0:0.0%}</><@ba.acrem>（受层数影响）</>；攻击力≥敌方目标防御力时，造成物理伤害时使目标受到的物理伤害提升<@ba.vup>{1:0.0%}</><@ba.acrem>（受层数影响）</>，持续<@autochess.dgreen>3</>秒\n<在场<@autochess.dgreen>3</>名不同【崩解】干员时，额外获得防御力削减与追加物理伤害",
+    "effectDescParams": [
+      {
+        "index": 0,
+        "format": "0.#%",
+        "base": "floor_base",
+        "perStack": "floor_per_stack"
+      },
+      {
+        "index": 1,
+        "format": "0.#%",
+        "base": "vuln_base",
+        "perStack": "vuln_per_stack"
+      }
+    ],
+    "bb": {
+      "floor_base": 0.05,
+      "floor_per_stack": 0.005,
+      "vuln_base": 0.1,
+      "vuln_per_stack": 0.005,
+      "vuln_duration": 3,
+      "def_shred": 5,
+      "def_shred_per_stack": 0.05,
+      "extra_base": 0.25,
+      "extra_atk_scale": 0.01
+    },
+    "bbStr": {
+      "key": "stardust_bond_eff_quassus"
+    },
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "bb": {
+          "floor_base": 0.05,
+          "floor_per_stack": 0.005,
+          "vuln_base": 0.1,
+          "vuln_per_stack": 0.005,
+          "vuln_duration": 3,
+          "def_shred": 5,
+          "def_shred_per_stack": 0.05,
+          "extra_base": 0.25,
+          "extra_atk_scale": 0.01
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_quassus"
+        }
+      }
+    ],
+    "baseParams": [],
+    "perStackParams": [],
+    "members": [],
+    "visibleMembers": [],
+    "spec": {
+      "source": "新增盟约文档 4",
+      "tiers": [
+        {
+          "need": "2 distinct",
+          "effect": "Physical damage floor (5+0.5*L)% when ATK < DEF; phys vulnerability (10+0.5*L)% for 3s when ATK >= DEF"
+        },
+        {
+          "need": "3 distinct",
+          "effect": "DEF shred and an extra physical hit (deferred to a later batch)"
+        }
+      ]
+    }
+  },
+  "effect": {
+    "effectId": "bondeffect_quassus",
+    "effectType": "BOND",
+    "name": "崩解",
+    "desc": "【崩解】干员攻击力＜敌方目标防御力时，造成的物理伤害不会低于正常伤害的一定比例（受层数影响）；干员攻击力≥敌方目标防御力时，造成物理伤害时使敌方目标受到的物理伤害提升一定比例（受层数影响），持续3秒\n\n<在场3名不同【崩解】干员>【崩解】干员对防御力＞自身攻击力的敌方目标造成伤害时，使其防御力降低（受层数影响）；对防御力＜自身攻击力的敌方目标造成伤害时，额外造成一次基于自身攻击力一定比例的物理伤害（受层数影响）",
+    "descRaw": "【崩解】干员攻击力＜敌方目标防御力时，造成的物理伤害不会低于正常伤害的<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>；干员攻击力≥敌方目标防御力时，造成物理伤害时使敌方目标受到的物理伤害提升<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>，持续<@autochess.dgreen>3</>秒\n\n<在场<@autochess.dgreen>3</>名不同【崩解】干员>【崩解】干员对防御力＞自身攻击力的敌方目标造成伤害时，使其防御力<@ba.vup>降低</><@autochess.gray>（受层数影响）</>；对防御力＜自身攻击力的敌方目标造成伤害时，额外造成一次<@ba.vup>基于自身攻击力一定比例的物理伤害</><@autochess.gray>（受层数影响）</>",
+    "phaseType": "PEOPLE_COUNT",
+    "phaseCounts": [
+      2,
+      3
+    ],
+    "counterType": "NONE",
+    "continuedRound": -1,
+    "decoIconId": null,
+    "enemyPrice": 0,
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "countType": "NONE",
+        "bb": {
+          "floor_base": 0.05,
+          "floor_per_stack": 0.005,
+          "vuln_base": 0.1,
+          "vuln_per_stack": 0.005,
+          "vuln_duration": 3
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_quassus"
+        }
+      }
+    ],
+    "params": {
+      "floor_base": 0.05,
+      "floor_per_stack": 0.005,
+      "vuln_base": 0.1,
+      "vuln_per_stack": 0.005,
+      "vuln_duration": 3
+    }
+  }
+}

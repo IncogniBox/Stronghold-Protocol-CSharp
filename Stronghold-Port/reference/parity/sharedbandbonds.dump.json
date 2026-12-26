@@ -1,0 +1,116 @@
+{
+ "checks": [
+  {
+   "name": "sharedbandbonds",
+   "out": "{\"emptyBonds\":[],\"list\":[[\"lateranoShip\",\"kazimierzShip\",\"egirShip\"],[\"lateranoShip\",\"other\",\"noName\"],[\"lateranoShip\"],[\"lateranoShip\"],[],[]],\"map\":[[\"lateranoShip\",\"kazimierzShip\",\"egirShip\"],[\"lateranoShip\",\"other\",\"noName\"],[\"lateranoShip\"],[\"lateranoShip\"],[],[]],\"noBonds\":[],\"nullCtx\":[]}",
+   "spec": {
+    "bondList": [
+     {
+      "bondId": "lateranoShip",
+      "name": "拉特兰"
+     },
+     {
+      "bondId": "kazimierzShip",
+      "name": "卡西米尔"
+     },
+     {
+      "bondId": "egirShip",
+      "name": "阿戈尔"
+     },
+     {
+      "bondId": "other",
+      "name": "其他"
+     },
+     {
+      "bondId": "noName"
+     },
+     {
+      "name": "无 id"
+     }
+    ],
+    "bondMap": {
+     "lateranoShip": {
+      "bondId": "lateranoShip",
+      "name": "拉特兰"
+     },
+     "kazimierzShip": {
+      "bondId": "kazimierzShip",
+      "name": "卡西米尔"
+     },
+     "egirShip": {
+      "bondId": "egirShip",
+      "name": "阿戈尔"
+     },
+     "other": {
+      "bondId": "other",
+      "name": "其他"
+     },
+     "noName": {
+      "bondId": "noName"
+     }
+    },
+    "pools": {
+     "pool_a": {
+      "bond": "lateranoShip"
+     },
+     "pool_b": {},
+     "pool_c": {
+      "bond": "nope"
+     },
+     "pool_d": "x"
+    },
+    "bands": [
+     {
+      "desc": "在<拉特兰>部分干员缺席时体验可能不完整；< 卡西米尔 >亦同；<寻呼模块>无意义",
+      "buffs": [
+       {
+        "bb": {
+         "a": "lateranoShip, kazimierzShip",
+         "b": "x"
+        }
+       },
+       {
+        "bbStr": {
+         "bond": "egirShip"
+        }
+       }
+      ]
+     },
+     {
+      "desc": "在<未知>与< 其他 >",
+      "buffs": [
+       {
+        "bb": {
+         "a": "other, noName, nope"
+        },
+        "bbStr": {
+         "pool": "pool_a"
+        }
+       }
+      ]
+     },
+     {
+      "buffs": [
+       {
+        "bb": {
+         "p": "pool_a,pool_d"
+        },
+        "bbStr": {
+         "q": "pool_c"
+        }
+       }
+      ]
+     },
+     {
+      "desc": "<拉特兰>"
+     },
+     null,
+     {
+      "desc": 5,
+      "buffs": null
+     }
+    ]
+   }
+  }
+ ]
+}

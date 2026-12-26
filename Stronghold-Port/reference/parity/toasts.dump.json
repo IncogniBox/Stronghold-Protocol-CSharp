@@ -1,0 +1,109 @@
+{
+ "checks": [
+  {
+   "name": "toasts",
+   "out": "{\"returns\":[0x3ff0000000000000,0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4010000000000000,0x4014000000000000,0xbff0000000000000,0x4018000000000000,0x401c000000000000,0x4020000000000000],\"snaps\":[{\"emits\":0x4018000000000000,\"toasts\":[{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4000000000000000,\"kind\":\"success\",\"leaving\":false,\"text\":\"b\",\"ttl\":0x40a2c00000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4008000000000000,\"kind\":\"warn\",\"leaving\":false,\"text\":\"a\",\"ttl\":0x40a9000000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4010000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"c\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4014000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"d\",\"ttl\":0x40a4500000000000}]},{\"emits\":0x4022000000000000,\"toasts\":[{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4014000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"d\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4018000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"x\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x401c000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4020000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"t1\",\"ttl\":0x407f400000000000}]},{\"emits\":0x4024000000000000,\"toasts\":[{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4014000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"d\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4018000000000000,\"kind\":\"info\",\"leaving\":true,\"text\":\"x\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x401c000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4020000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"t1\",\"ttl\":0x407f400000000000}]},{\"emits\":0x4024000000000000,\"toasts\":[{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4014000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"d\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4018000000000000,\"kind\":\"info\",\"leaving\":true,\"text\":\"x\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x401c000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4020000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"t1\",\"ttl\":0x407f400000000000}]},{\"emits\":0x4026000000000000,\"toasts\":[{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4014000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"d\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4018000000000000,\"kind\":\"info\",\"leaving\":true,\"text\":\"x\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x401c000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4020000000000000,\"kind\":\"info\",\"leaving\":true,\"text\":\"t1\",\"ttl\":0x407f400000000000}]},{\"emits\":0x4028000000000000,\"toasts\":[{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4014000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"d\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4018000000000000,\"kind\":\"info\",\"leaving\":true,\"text\":\"x\",\"ttl\":0x40a4500000000000},{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x401c000000000000,\"kind\":\"info\",\"leaving\":false,\"text\":\"LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL\",\"ttl\":0x40a4500000000000}]},{\"emits\":0x4030000000000000,\"toasts\":[{\"at\":0x4092c00000000000,\"count\":0x3ff0000000000000,\"id\":0x4018000000000000,\"kind\":\"info\",\"leaving\":true,\"text\":\"x\",\"ttl\":0x40a4500000000000}]}]}",
+   "spec": {
+    "ops": [
+     {
+      "op": "toast",
+      "text": "a"
+     },
+     {
+      "op": "clock",
+      "ms": 1200
+     },
+     {
+      "op": "toast",
+      "text": "a"
+     },
+     {
+      "op": "toast",
+      "text": "b",
+      "kind": "success"
+     },
+     {
+      "op": "toast",
+      "text": "a",
+      "kind": "warn"
+     },
+     {
+      "op": "toast",
+      "text": "c"
+     },
+     {
+      "op": "toast",
+      "text": "d"
+     },
+     {
+      "op": "snap"
+     },
+     {
+      "op": "toast",
+      "text": "   "
+     },
+     {
+      "op": "toast",
+      "text": "x",
+      "kind": "bogus"
+     },
+     {
+      "op": "toast",
+      "text": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+     },
+     {
+      "op": "toast",
+      "text": "t1",
+      "ttl": 500
+     },
+     {
+      "op": "snap"
+     },
+     {
+      "op": "dismiss",
+      "id": 6
+     },
+     {
+      "op": "dismiss",
+      "id": 6
+     },
+     {
+      "op": "snap"
+     },
+     {
+      "op": "advance",
+      "ms": 200
+     },
+     {
+      "op": "snap"
+     },
+     {
+      "op": "advance",
+      "ms": 500
+     },
+     {
+      "op": "snap"
+     },
+     {
+      "op": "advance",
+      "ms": 200
+     },
+     {
+      "op": "snap"
+     },
+     {
+      "op": "advance",
+      "ms": 10000
+     },
+     {
+      "op": "advance",
+      "ms": 200
+     },
+     {
+      "op": "snap"
+     }
+    ]
+   }
+  }
+ ]
+}

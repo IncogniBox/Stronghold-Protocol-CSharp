@@ -1,0 +1,146 @@
+{
+ "checks": [
+  {
+   "name": "itemtext",
+   "out": "[[\"编\",true],[\"选\",true],[\"raw\",true],[\"ok\",false],[\"null\",false],[\"number\",false],[\"empty\",false]]",
+   "spec": [
+    [
+     "编",
+     "无法装备给自编干员",
+     null
+    ],
+    [
+     "选",
+     "无法装备给自选干员。其他效果",
+     null
+    ],
+    [
+     "raw",
+     null,
+     "测试：无法装备给自选干员"
+    ],
+    [
+     "ok",
+     "正常装备说明",
+     ""
+    ],
+    [
+     "null",
+     null,
+     null
+    ],
+    [
+     "number",
+     5,
+     6
+    ],
+    [
+     "empty",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "itemforbids",
+   "out": "[[\"flag\",true],[\"flag-false\",true],[\"flag-one\",false],[\"desc\",true],[\"desc-raw\",true],[\"plain\",false],[\"empty\",false],[\"null\",false],[\"string\",false]]",
+   "spec": [
+    [
+     "flag",
+     {
+      "noDiy": true
+     }
+    ],
+    [
+     "flag-false",
+     {
+      "noDiy": false,
+      "desc": "无法装备给自编干员"
+     }
+    ],
+    [
+     "flag-one",
+     {
+      "noDiy": 1
+     }
+    ],
+    [
+     "desc",
+     {
+      "desc": "无法装备给自选干员"
+     }
+    ],
+    [
+     "desc-raw",
+     {
+      "descRaw": "无法装备给自编干员"
+     }
+    ],
+    [
+     "plain",
+     {
+      "desc": "攻击力 +10%"
+     }
+    ],
+    [
+     "empty",
+     {}
+    ],
+    [
+     "null",
+     null
+    ],
+    [
+     "string",
+     "x"
+    ]
+   ]
+  },
+  {
+   "name": "chessisdiy",
+   "out": "[[\"isDiy-true\",true],[\"isDiy-one\",false],[\"diyFor\",true],[\"diyFor-empty\",true],[\"diyFor-num\",false],[\"plain\",false],[\"null\",false]]",
+   "spec": [
+    [
+     "isDiy-true",
+     {
+      "isDiy": true
+     }
+    ],
+    [
+     "isDiy-one",
+     {
+      "isDiy": 1
+     }
+    ],
+    [
+     "diyFor",
+     {
+      "diyFor": "chess_x"
+     }
+    ],
+    [
+     "diyFor-empty",
+     {
+      "diyFor": ""
+     }
+    ],
+    [
+     "diyFor-num",
+     {
+      "diyFor": 3
+     }
+    ],
+    [
+     "plain",
+     {
+      "id": "chess_x"
+     }
+    ],
+    [
+     "null",
+     null
+    ]
+   ]
+  }
+ ]
+}

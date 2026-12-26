@@ -1,0 +1,92 @@
+{
+ "checks": [
+  {
+   "name": "uibanners",
+   "out": "{\"visible\":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true,false,true,false,true,false,true,true,true,false,false,true,true,true,true,false,false,true,false,true,false,true,false,true,true,true,true,true,true,true,true,true,false,false,true,false,true,false,true,false,true,true,true,true,true,true,true,true,true,false,false,true,false,true,false,true,false,true,true,true,true,true,true,true,true,true]}",
+   "spec": {
+    "conns": [
+     null,
+     null,
+     {},
+     {
+      "status": "idle"
+     },
+     {
+      "status": "idle",
+      "everOnline": true
+     },
+     {
+      "status": "connecting"
+     },
+     {
+      "status": "connecting",
+      "everOnline": true
+     },
+     {
+      "status": "handshaking"
+     },
+     {
+      "status": "handshaking",
+      "everOnline": true
+     },
+     {
+      "status": "connected"
+     },
+     {
+      "status": "connected",
+      "everOnline": true
+     },
+     {
+      "status": "online"
+     },
+     {
+      "status": "online",
+      "everOnline": true
+     },
+     {
+      "status": "reconnecting",
+      "everOnline": true
+     },
+     {
+      "status": "closed"
+     },
+     {
+      "status": "closed",
+      "everOnline": true
+     },
+     {
+      "status": "weird",
+      "everOnline": true
+     }
+    ],
+    "flags": [
+     [
+      false,
+      false,
+      false
+     ],
+     [
+      true,
+      false,
+      false
+     ],
+     [
+      true,
+      true,
+      false
+     ],
+     [
+      true,
+      false,
+      true
+     ],
+     [
+      true,
+      true,
+      true
+     ]
+    ]
+   }
+  }
+ ]
+}

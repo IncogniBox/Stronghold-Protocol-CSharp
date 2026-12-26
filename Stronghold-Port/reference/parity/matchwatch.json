@@ -1,0 +1,769 @@
+{
+ "items": [
+  {
+   "name": "scenario.spectator-seat",
+   "want": "{\"final\":{\"fields\":[],\"spectators\":[],\"watchPref\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"resync\",\"s1\"],[\"state\",{\"fields\":[],\"spectators\":[\"s1\"],\"watchPref\":[],\"watchers\":[]}],[\"guard\"],[\"resync\",\"s1\"],[\"state\",{\"fields\":[],\"spectators\":[],\"watchPref\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "scenario.watch-normal",
+   "want": "{\"final\":{\"fields\":[{\"cc\":true,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p1\"]}],\"spectators\":[],\"watchPref\":[[\"p1\",\"p0\"],[\"p0\",\"p1\"]],\"watchers\":[[\"p0\",\"f2\"],[\"p1\",\"f1\"]]},\"log\":[[\"send\",\"p0\",{\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"rect\":null,\"t\":\"m.field\",\"units\":[0x3ff0000000000000]}],[\"send\",\"p0\",{\"fieldId\":\"f1\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[0x3ff0000000000000]}],[\"watch\",\"p0\",{\"ok\":true}],[\"state\",{\"fields\":[{\"cc\":true,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p1\"]}],\"spectators\":[],\"watchPref\":[],\"watchers\":[[\"p0\",\"f1\"]]}],[\"send\",\"p1\",{\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"rect\":null,\"t\":\"m.field\",\"units\":[0x3ff0000000000000]}],[\"send\",\"p1\",{\"fieldId\":\"f1\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[0x3ff0000000000000]}],[\"watch\",\"p1\",{\"ok\":true}],[\"state\",{\"fields\":[{\"cc\":true,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p1\"]}],\"spectators\":[],\"watchPref\":[[\"p1\",\"p0\"]],\"watchers\":[[\"p0\",\"f1\"],[\"p1\",\"f1\"]]}],[\"send\",\"p0\",{\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"rect\":null,\"t\":\"m.field\",\"units\":[0x4000000000000000]}],[\"send\",\"p0\",{\"fieldId\":\"f2\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[]}],[\"watch\",\"p0\",{\"ok\":true}],[\"state\",{\"fields\":[{\"cc\":true,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p1\"]}],\"spectators\":[],\"watchPref\":[[\"p1\",\"p0\"],[\"p0\",\"p1\"]],\"watchers\":[[\"p0\",\"f2\"],[\"p1\",\"f1\"]]}],[\"watch\",\"p0\",{\"error\":\"BAD_TARGET\"}],[\"watch\",\"p0\",{\"error\":\"BAD_TARGET\"}],[\"state\",{\"fields\":[{\"cc\":true,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p1\"]}],\"spectators\":[],\"watchPref\":[[\"p1\",\"p0\"],[\"p0\",\"p1\"]],\"watchers\":[[\"p0\",\"f2\"],[\"p1\",\"f1\"]]}]]}"
+  },
+  {
+   "name": "scenario.boss-hidden",
+   "want": "{\"final\":{\"fields\":[{\"cc\":false,\"fieldId\":\"bossA\",\"kind\":\"boss\",\"live\":true,\"players\":[\"p0\",\"p1\"]},{\"cc\":false,\"fieldId\":\"bossB\",\"kind\":\"boss\",\"live\":true,\"players\":[\"p2\",\"p3\"]},{\"cc\":false,\"fieldId\":\"fNorm\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]}],\"spectators\":[],\"watchPref\":[],\"watchers\":[[\"p0\",\"fNorm\"],[\"p9\",\"bossB\"]]},\"log\":[[\"send\",\"p0\",{\"fieldId\":\"bossB\",\"kind\":\"boss\",\"live\":true,\"rect\":null,\"t\":\"m.field\",\"units\":[0x4000000000000000]}],[\"send\",\"p0\",{\"fieldId\":\"bossB\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[]}],[\"watch\",\"p0\",{\"ok\":true}],[\"send\",\"p0\",{\"fieldId\":\"bossA\",\"kind\":\"boss\",\"live\":true,\"rect\":null,\"t\":\"m.field\",\"units\":[0x3ff0000000000000]}],[\"send\",\"p0\",{\"fieldId\":\"bossA\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[]}],[\"watch\",\"p0\",{\"ok\":true}],[\"send\",\"p9\",{\"fieldId\":\"bossB\",\"kind\":\"boss\",\"live\":true,\"rect\":null,\"t\":\"m.field\",\"units\":[0x4000000000000000]}],[\"send\",\"p9\",{\"fieldId\":\"bossB\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[]}],[\"watch\",\"p9\",{\"ok\":true}],[\"send\",\"p0\",{\"fieldId\":\"fNorm\",\"kind\":\"normal\",\"live\":true,\"rect\":null,\"t\":\"m.field\",\"units\":[0x4008000000000000]}],[\"send\",\"p0\",{\"fieldId\":\"fNorm\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[]}],[\"watch\",\"p0\",{\"ok\":true}],[\"state\",{\"fields\":[{\"cc\":false,\"fieldId\":\"bossA\",\"kind\":\"boss\",\"live\":true,\"players\":[\"p0\",\"p1\"]},{\"cc\":false,\"fieldId\":\"bossB\",\"kind\":\"boss\",\"live\":true,\"players\":[\"p2\",\"p3\"]},{\"cc\":false,\"fieldId\":\"fNorm\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]}],\"spectators\":[],\"watchPref\":[],\"watchers\":[[\"p0\",\"fNorm\"],[\"p9\",\"bossB\"]]}]]}"
+  },
+  {
+   "name": "scenario.prep-scout",
+   "want": "{\"final\":{\"fields\":[],\"spectators\":[],\"watchPref\":[[\"p9\",\"p0\"]],\"watchers\":[[\"p9\",\"n:p0\"]]},\"log\":[[\"send\",\"p9\",{\"playerId\":\"p0\",\"t\":\"m.field\",\"view\":0x3ff0000000000000}],[\"watch\",\"p9\",{\"ok\":true}],[\"send\",\"p9\",{\"playerId\":\"p0\",\"t\":\"m.field\",\"view\":0x3ff0000000000000}],[\"watch\",\"p9\",{\"ok\":true}],[\"state\",{\"fields\":[],\"spectators\":[],\"watchPref\":[[\"p9\",\"p0\"]],\"watchers\":[[\"p9\",\"n:p0\"]]}],[\"setPrepMeta\",\"p0\"],[\"send\",\"p9\",{\"playerId\":\"p0\",\"t\":\"m.field\",\"view\":0x4000000000000000}],[\"watch\",\"p9\",{\"ok\":true}],[\"watch\",\"p9\",{\"error\":\"BAD_TARGET\"}],[\"state\",{\"fields\":[],\"spectators\":[],\"watchPref\":[[\"p9\",\"p0\"]],\"watchers\":[[\"p9\",\"n:p0\"]]}]]}"
+  },
+  {
+   "name": "scenario.default-watch",
+   "want": "{\"final\":{\"fields\":[{\"cc\":false,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"players\":[\"p0\"]},{\"cc\":false,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":false,\"players\":[\"p1\"]}],\"spectators\":[\"s1\"],\"watchPref\":[],\"watchers\":[[\"p0\",\"f1\"],[\"p3\",\"f1\"],[\"s1\",\"f1\"]]},\"log\":[[\"guard\"],[\"resync\",\"s1\"],[\"send\",\"p0\",{\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"rect\":null,\"t\":\"m.field\",\"units\":[0x3ff0000000000000]}],[\"send\",\"p0\",{\"fieldId\":\"f1\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[]}],[\"send\",\"p3\",{\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"rect\":null,\"t\":\"m.field\",\"units\":[0x3ff0000000000000]}],[\"send\",\"p3\",{\"fieldId\":\"f1\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[]}],[\"send\",\"s1\",{\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"rect\":null,\"t\":\"m.field\",\"units\":[0x3ff0000000000000]}],[\"send\",\"s1\",{\"fieldId\":\"f1\",\"gt\":0x3ff8000000000000,\"t\":\"b.snap\",\"units\":[]}],[\"defaultWatch\"],[\"state\",{\"fields\":[{\"cc\":false,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"players\":[\"p0\"]},{\"cc\":false,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":false,\"players\":[\"p1\"]}],\"spectators\":[\"s1\"],\"watchPref\":[],\"watchers\":[[\"p0\",\"f1\"],[\"p3\",\"f1\"],[\"s1\",\"f1\"]]}],[\"humans\",0x0000000000000000,[\"p0\",\"p3\",\"s1\"]],[\"humans\",0x3ff0000000000000,[]],[\"watchersOf\",\"f1\",[\"p0\",\"p3\",\"s1\"]],[\"target\",\"p3\",\"p0\"]]}"
+  },
+  {
+   "name": "scenario.resend",
+   "want": "{\"final\":{\"fields\":[{\"cc\":false,\"fieldId\":\"n0\",\"kind\":\"normal\",\"live\":false,\"players\":[]}],\"spectators\":[],\"watchPref\":[],\"watchers\":[[\"p0\",\"f1\"],[\"p3\",\"g1\"]]},\"log\":[[\"send\",\"p0\",{\"fieldId\":\"f1\",\"playerId\":\"p0\",\"t\":\"b.start\",\"watch\":false}],[\"resend\",\"p0\"],[\"send\",\"p3\",{\"fieldId\":\"f1\",\"playerId\":\"p3\",\"t\":\"b.start\",\"watch\":true}],[\"resend\",\"p3\"],[\"state\",{\"fields\":[{\"cc\":true,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"unite\",\"live\":true,\"players\":[\"p1\"]}],\"spectators\":[],\"watchPref\":[],\"watchers\":[[\"p0\",\"f1\"],[\"p3\",\"f1\"]]}],[\"setFields\",[\"g1\"]],[\"setPhase\",\"UNITE\"],[\"send\",\"p3\",{\"fieldId\":\"g1\",\"playerId\":\"p3\",\"t\":\"b.start\",\"watch\":true}],[\"resend\",\"p3\"],[\"state\",{\"fields\":[{\"cc\":true,\"fieldId\":\"g1\",\"kind\":\"unite\",\"live\":true,\"players\":[\"p1\"]}],\"spectators\":[],\"watchPref\":[],\"watchers\":[[\"p0\",\"f1\"],[\"p3\",\"g1\"]]}],[\"setFields\",[\"n0\"]],[\"resend\",\"p3\"],[\"state\",{\"fields\":[{\"cc\":false,\"fieldId\":\"n0\",\"kind\":\"normal\",\"live\":false,\"players\":[]}],\"spectators\":[],\"watchPref\":[],\"watchers\":[[\"p0\",\"f1\"],[\"p3\",\"g1\"]]}]]}"
+  },
+  {
+   "name": "scenario.watch-client",
+   "want": "{\"final\":{\"fields\":[{\"cc\":true,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p1\"]},{\"cc\":true,\"fieldId\":\"b1\",\"kind\":\"boss\",\"live\":true,\"players\":[\"p1\"]}],\"spectators\":[],\"watchPref\":[[\"p0\",\"p1\"],[\"p9\",\"p1\"]],\"watchers\":[[\"p0\",\"b1\"],[\"p9\",\"b1\"]]},\"log\":[[\"send\",\"p0\",{\"fieldId\":\"f1\",\"playerId\":\"p0\",\"t\":\"b.start\",\"watch\":false}],[\"watch\",\"p0\",{\"ok\":true}],[\"send\",\"p0\",{\"fieldId\":\"f2\",\"playerId\":\"p0\",\"t\":\"b.start\",\"watch\":true}],[\"watch\",\"p0\",{\"ok\":true}],[\"send\",\"p0\",{\"fieldId\":\"b1\",\"playerId\":\"p0\",\"t\":\"b.start\",\"watch\":true}],[\"watch\",\"p0\",{\"ok\":true}],[\"send\",\"p9\",{\"fieldId\":\"b1\",\"playerId\":\"p9\",\"t\":\"b.start\",\"watch\":true}],[\"watch\",\"p9\",{\"ok\":true}],[\"watch\",\"p9\",{\"detail\":\"no such field\",\"error\":\"BAD_TARGET\"}],[\"state\",{\"fields\":[{\"cc\":true,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"]},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p1\"]},{\"cc\":true,\"fieldId\":\"b1\",\"kind\":\"boss\",\"live\":true,\"players\":[\"p1\"]}],\"spectators\":[],\"watchPref\":[[\"p0\",\"p1\"],[\"p9\",\"p1\"]],\"watchers\":[[\"p0\",\"b1\"],[\"p9\",\"b1\"]]}]]}"
+  },
+  {
+   "name": "scenario.spectator-spec",
+   "want": "{\"final\":{\"fields\":[{\"cc\":false,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"players\":[\"p0\"]}],\"spectators\":[],\"watchPref\":[],\"watchers\":[]},\"log\":[[\"spec\",{\"players\":[{\"contentInfo\":{\"gainedChess\":0x4000000000000000,\"handUnits\":0x4010000000000000},\"playerId\":\"p0\"},{\"contentInfo\":{\"handUnits\":0x3ff0000000000000},\"playerId\":\"p1\"},{\"playerId\":\"p2\"}]}],[\"spec\",{\"players\":[{\"contentInfo\":{\"gainedChess\":0x4000000000000000,\"handUnits\":0x4010000000000000},\"playerId\":\"p0\"},{\"contentInfo\":{\"handUnits\":0x3ff0000000000000},\"playerId\":\"p1\"},{\"playerId\":\"p2\"}]}]]}"
+  },
+  {
+   "name": "scenario.follow-scout",
+   "want": "{\"final\":{\"fields\":[],\"spectators\":[],\"watchPref\":[[\"p9\",\"p1\"]],\"watchers\":[[\"p9\",\"n:p1\"]]},\"log\":[[\"send\",\"p9\",{\"playerId\":\"p1\",\"t\":\"m.field\",\"view\":0x0000000000000000}],[\"watch\",\"p9\",{\"ok\":true}],[\"send\",\"p9\",{\"playerId\":\"p1\",\"t\":\"m.field\",\"view\":0x0000000000000000}],[\"followScout\",\"p9\",false],[\"state\",{\"fields\":[],\"spectators\":[],\"watchPref\":[[\"p9\",\"p1\"]],\"watchers\":[[\"p9\",\"n:p1\"]]}],[\"send\",\"p9\",{\"playerId\":\"p1\",\"t\":\"m.field\",\"view\":0x0000000000000000}],[\"watch\",\"p9\",{\"ok\":true}],[\"send\",\"p9\",{\"playerId\":\"p1\",\"t\":\"m.field\",\"view\":0x0000000000000000}],[\"followScout\",\"p9\",true],[\"state\",{\"fields\":[],\"spectators\":[],\"watchPref\":[[\"p9\",\"p1\"]],\"watchers\":[[\"p9\",\"n:p1\"]]}],[\"followScout\",\"p0\",false],[\"state\",{\"fields\":[],\"spectators\":[],\"watchPref\":[[\"p9\",\"p1\"]],\"watchers\":[[\"p9\",\"n:p1\"]]}]]}"
+  }
+ ],
+ "probes": {
+  "scenarios": [
+   {
+    "name": "spectator-seat",
+    "disposed": false,
+    "clientCombat": false,
+    "phase": "PREP",
+    "order": [
+     "p0",
+     "p1"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "fieldId": "f1"
+     },
+     {
+      "playerId": "p1",
+      "fieldId": "f2"
+     },
+     {
+      "playerId": "p2",
+      "fieldId": null
+     },
+     {
+      "playerId": "p3",
+      "fieldId": null,
+      "alive": false
+     },
+     {
+      "playerId": "p4",
+      "isBot": true,
+      "fieldId": "f1"
+     }
+    ],
+    "fields": [],
+    "ops": [
+     {
+      "op": "addSpectator",
+      "pid": "s1"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "addSpectator",
+      "pid": "s1"
+     },
+     {
+      "op": "addSpectator",
+      "pid": "p0"
+     },
+     {
+      "op": "addSpectator",
+      "pid": ""
+     },
+     {
+      "op": "removeSpectator",
+      "pid": "s1"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "watch-normal",
+    "disposed": false,
+    "clientCombat": false,
+    "phase": "PREP",
+    "order": [
+     "p0",
+     "p1"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "fieldId": "f1"
+     },
+     {
+      "playerId": "p1",
+      "fieldId": "f2"
+     },
+     {
+      "playerId": "p2",
+      "fieldId": null
+     },
+     {
+      "playerId": "p3",
+      "fieldId": null,
+      "alive": false
+     },
+     {
+      "playerId": "p4",
+      "isBot": true,
+      "fieldId": "f1"
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "f1",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "cc": true,
+      "live": true,
+      "units": [
+       1
+      ],
+      "snapUnits": [
+       1
+      ]
+     },
+     {
+      "fieldId": "f2",
+      "kind": "normal",
+      "players": [
+       "p1"
+      ],
+      "cc": true,
+      "live": true,
+      "units": [
+       2
+      ]
+     }
+    ],
+    "ops": [
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": "f1"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "watch",
+      "pid": "p1",
+      "fieldId": "f1"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": "f2",
+      "playerId": "p1"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": "nope"
+     },
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": 7
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "boss-hidden",
+    "disposed": false,
+    "clientCombat": false,
+    "phase": "PREP",
+    "order": [
+     "p0",
+     "p9"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "fieldId": "f1"
+     },
+     {
+      "playerId": "p1",
+      "fieldId": "f2"
+     },
+     {
+      "playerId": "p2",
+      "fieldId": null
+     },
+     {
+      "playerId": "p3",
+      "fieldId": null,
+      "alive": false
+     },
+     {
+      "playerId": "p4",
+      "isBot": true,
+      "fieldId": "f1"
+     },
+     {
+      "playerId": "p9",
+      "alive": false,
+      "fieldId": null
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "bossA",
+      "kind": "boss",
+      "players": [
+       "p0",
+       "p1"
+      ],
+      "live": true,
+      "units": [
+       1
+      ]
+     },
+     {
+      "fieldId": "bossB",
+      "kind": "boss",
+      "players": [
+       "p2",
+       "p3"
+      ],
+      "live": true,
+      "units": [
+       2
+      ]
+     },
+     {
+      "fieldId": "fNorm",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "live": true,
+      "units": [
+       3
+      ]
+     }
+    ],
+    "ops": [
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": "bossB"
+     },
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": "bossA"
+     },
+     {
+      "op": "watch",
+      "pid": "p9",
+      "fieldId": "bossB"
+     },
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": "fNorm"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "prep-scout",
+    "disposed": false,
+    "clientCombat": false,
+    "phase": "PREP",
+    "order": [
+     "p0",
+     "p1",
+     "p9"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "fieldId": null,
+      "prepMeta": {
+       "t": "m.field",
+       "playerId": "p0",
+       "view": 1
+      }
+     },
+     {
+      "playerId": "p1",
+      "fieldId": null
+     },
+     {
+      "playerId": "p9",
+      "fieldId": null,
+      "alive": false
+     }
+    ],
+    "fields": [],
+    "ops": [
+     {
+      "op": "watch",
+      "pid": "p9",
+      "fieldId": "n:p0"
+     },
+     {
+      "op": "watch",
+      "pid": "p9",
+      "fieldId": "n:p0"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "setPrepMeta",
+      "pid": "p0",
+      "meta": {
+       "t": "m.field",
+       "playerId": "p0",
+       "view": 2
+      }
+     },
+     {
+      "op": "watch",
+      "pid": "p9",
+      "fieldId": "n:p0"
+     },
+     {
+      "op": "watch",
+      "pid": "p9",
+      "fieldId": "n:p2"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "default-watch",
+    "disposed": false,
+    "clientCombat": false,
+    "phase": "PREP",
+    "order": [
+     "p0",
+     "p1",
+     "p2",
+     "p3"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "fieldId": "f1"
+     },
+     {
+      "playerId": "p1",
+      "fieldId": "f2",
+      "isBot": true
+     },
+     {
+      "playerId": "p2",
+      "fieldId": null,
+      "left": true
+     },
+     {
+      "playerId": "p3",
+      "fieldId": null,
+      "alive": false
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "f1",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "units": [
+       1
+      ]
+     },
+     {
+      "fieldId": "f2",
+      "kind": "normal",
+      "players": [
+       "p1"
+      ],
+      "units": [
+       2
+      ]
+     }
+    ],
+    "ops": [
+     {
+      "op": "addSpectator",
+      "pid": "s1"
+     },
+     {
+      "op": "defaultWatch"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "humans",
+      "idx": 0
+     },
+     {
+      "op": "humans",
+      "idx": 1
+     },
+     {
+      "op": "watchersOf",
+      "fieldId": "f1"
+     },
+     {
+      "op": "target",
+      "pid": "p3"
+     }
+    ]
+   },
+   {
+    "name": "resend",
+    "disposed": false,
+    "clientCombat": true,
+    "phase": "PREP",
+    "order": [
+     "p0",
+     "p3"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "fieldId": "f1"
+     },
+     {
+      "playerId": "p3",
+      "fieldId": null,
+      "alive": false
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "f1",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "cc": true,
+      "live": true,
+      "units": [
+       1
+      ]
+     },
+     {
+      "fieldId": "f2",
+      "kind": "unite",
+      "players": [
+       "p1"
+      ],
+      "cc": true,
+      "live": true,
+      "units": [
+       2
+      ]
+     }
+    ],
+    "ops": [
+     {
+      "op": "resend",
+      "pid": "p0"
+     },
+     {
+      "op": "resend",
+      "pid": "p3"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "setFields",
+      "fields": [
+       {
+        "fieldId": "g1",
+        "kind": "unite",
+        "players": [
+         "p1"
+        ],
+        "cc": true,
+        "live": true
+       }
+      ]
+     },
+     {
+      "op": "setPhase",
+      "value": "UNITE"
+     },
+     {
+      "op": "resend",
+      "pid": "p3"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "setFields",
+      "fields": [
+       {
+        "fieldId": "n0",
+        "kind": "normal",
+        "players": [],
+        "cc": false
+       }
+      ]
+     },
+     {
+      "op": "resend",
+      "pid": "p3"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "watch-client",
+    "disposed": false,
+    "clientCombat": true,
+    "phase": "PREP",
+    "order": [
+     "p0",
+     "p1",
+     "p9"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "fieldId": "f1"
+     },
+     {
+      "playerId": "p1",
+      "fieldId": "f2"
+     },
+     {
+      "playerId": "p9",
+      "fieldId": null,
+      "alive": false
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "f1",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "cc": true,
+      "live": true
+     },
+     {
+      "fieldId": "f2",
+      "kind": "normal",
+      "players": [
+       "p1"
+      ],
+      "cc": true,
+      "live": true
+     },
+     {
+      "fieldId": "b1",
+      "kind": "boss",
+      "players": [
+       "p1"
+      ],
+      "cc": true,
+      "live": true
+     }
+    ],
+    "ops": [
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": "f1"
+     },
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": "f2"
+     },
+     {
+      "op": "watch",
+      "pid": "p0",
+      "fieldId": "b1"
+     },
+     {
+      "op": "watch",
+      "pid": "p9",
+      "fieldId": "b1"
+     },
+     {
+      "op": "watch",
+      "pid": "p9",
+      "fieldId": "zzz"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "spectator-spec",
+    "disposed": false,
+    "clientCombat": false,
+    "phase": "PREP",
+    "order": [
+     "p0"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "fieldId": "f1"
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "f1",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "spec": {
+       "players": [
+        {
+         "playerId": "p0",
+         "contentInfo": {
+          "funds": 33,
+          "handUnits": 4,
+          "gainedChess": 2
+         }
+        },
+        {
+         "playerId": "p1",
+         "contentInfo": {
+          "handUnits": 1
+         }
+        },
+        {
+         "playerId": "p2"
+        }
+       ]
+      }
+     }
+    ],
+    "ops": [
+     {
+      "op": "spec",
+      "idx": 0
+     },
+     {
+      "op": "spec",
+      "idx": 0
+     }
+    ]
+   },
+   {
+    "name": "follow-scout",
+    "disposed": false,
+    "clientCombat": false,
+    "phase": "PREP",
+    "order": [
+     "p0",
+     "p1",
+     "p9"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "fieldId": null
+     },
+     {
+      "playerId": "p1",
+      "fieldId": null
+     },
+     {
+      "playerId": "p9",
+      "fieldId": null,
+      "alive": false
+     }
+    ],
+    "fields": [],
+    "ops": [
+     {
+      "op": "watch",
+      "pid": "p9",
+      "fieldId": "n:p1"
+     },
+     {
+      "op": "followScout",
+      "pid": "p9",
+      "keep": false
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "watch",
+      "pid": "p9",
+      "fieldId": "n:p1"
+     },
+     {
+      "op": "followScout",
+      "pid": "p9",
+      "keep": true
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "followScout",
+      "pid": "p0",
+      "keep": false
+     },
+     {
+      "op": "state"
+     }
+    ]
+   }
+  ]
+ }
+}

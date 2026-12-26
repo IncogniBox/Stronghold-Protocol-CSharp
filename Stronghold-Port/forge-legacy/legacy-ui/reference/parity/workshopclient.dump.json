@@ -1,0 +1,1636 @@
+{
+ "checks": [
+  {
+   "name": "workshopclient",
+   "spec": {
+    "cases": [
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [
+         {
+          "id": "p1",
+          "slot": "root.overlays",
+          "module": "ui/p.js"
+         }
+        ],
+        "requires": []
+       }
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p2",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        },
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [
+         {
+          "id": "p1",
+          "slot": "root.overlays",
+          "module": "ui/p.js"
+         },
+         {
+          "id": "p2",
+          "slot": "root.overlays",
+          "module": "ui/p.js"
+         }
+        ],
+        "requires": []
+       }
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "order": 2,
+         "gate": "session.preloadRequired",
+         "styles": [
+          "ui/b.css",
+          "ui/a.css"
+         ],
+         "data": [
+          "notices",
+          "chess"
+         ],
+         "messages": [
+          "hello",
+          "bye"
+         ],
+         "scope": "lobby",
+         "wraps": [
+          {
+           "component": "game.shopCard",
+           "mode": "wrap"
+          },
+          {
+           "component": "loadout.detail",
+           "mode": "replace"
+          }
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [
+         {
+          "id": "p1",
+          "slot": "root.overlays",
+          "module": "ui/p.js",
+          "order": 2,
+          "gate": "session.preloadRequired",
+          "styles": [
+           "ui/a.css",
+           "ui/b.css"
+          ],
+          "data": [
+           "chess",
+           "notices"
+          ],
+          "messages": [
+           "bye",
+           "hello"
+          ],
+          "scope": "lobby",
+          "wraps": [
+           {
+            "component": "game.shopCard",
+            "mode": "wrap"
+           },
+           {
+            "component": "loadout.detail",
+            "mode": "replace"
+           }
+          ]
+         }
+        ],
+        "requires": []
+       }
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "scope": "room"
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [
+         {
+          "id": "p1",
+          "slot": "root.overlays",
+          "module": "ui/p.js"
+         }
+        ],
+        "requires": []
+       }
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [
+         {
+          "id": "p1",
+          "slot": "root.overlays",
+          "module": "ui/p.js"
+         }
+        ],
+        "screens": [
+         {
+          "id": "s1",
+          "route": "lobby",
+          "module": "screens/s.js"
+         }
+        ],
+        "requires": []
+       }
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js"
+        },
+        {
+         "id": "s2",
+         "route": "game",
+         "module": "screens/g.js",
+         "order": 1,
+         "styles": [
+          "s/b.css",
+          "s/a.css"
+         ],
+         "data": [
+          "items"
+         ],
+         "messages": [
+          "m1"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [
+         {
+          "id": "p1",
+          "slot": "root.overlays",
+          "module": "ui/p.js"
+         }
+        ],
+        "screens": [
+         {
+          "id": "s1",
+          "route": "lobby",
+          "module": "screens/s.js"
+         },
+         {
+          "id": "s2",
+          "route": "game",
+          "module": "screens/g.js",
+          "order": 1,
+          "styles": [
+           "s/a.css",
+           "s/b.css"
+          ],
+          "data": [
+           "items"
+          ],
+          "messages": [
+           "m1"
+          ]
+         }
+        ],
+        "requires": []
+       }
+      }
+     },
+     {
+      "client": {
+       "panels": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANELS",
+       "detail": "client.panels must be an array of panel declarations"
+      }
+     },
+     {
+      "client": {
+       "panels": []
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANELS",
+       "detail": "client.panels must declare at least one panel (drop the key instead of sending [])"
+      }
+     },
+     {
+      "client": {
+       "requires": [
+        "webCrypto"
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANELS",
+       "detail": "client must declare at least one of: panels, screens (whole-screen routes), theme (CSS variables) — a client block that declares neither, or only requires, says nothing at all"
+      }
+     },
+     {
+      "client": {
+       "theme": {
+        "vars": {
+         "--sp-accent": "#c33",
+         "--z": 5
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [],
+        "requires": [],
+        "theme": {
+         "vars": {
+          "--sp-accent": "#c33",
+          "--z": "5"
+         }
+        }
+       }
+      }
+     },
+     {
+      "client": {
+       "theme": {
+        "vars": {
+         "--x": "a;b"
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_THEME_BAD_VAR_VALUE",
+       "detail": "client.theme.vars[\"--x\"] may not contain ; { } < > or a newline, and is limited to 400 characters — a variable value must not be able to end its own declaration and start another"
+      }
+     },
+     {
+      "client": {
+       "theme": {
+        "vars": {}
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_THEME_BAD_VARS",
+       "detail": "client.theme.vars must be a non-empty object of CSS custom properties (e.g. { \"--sp-accent\": \"#c33\" })"
+      }
+     },
+     {
+      "client": {
+       "theme": {
+        "extra": 1,
+        "vars": {
+         "--x": "y"
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_THEME_UNKNOWN_FIELD",
+       "detail": "client.theme: \"extra\" is not a declared field (vars)"
+      }
+     },
+     {
+      "client": {
+       "theme": null
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_THEME_BAD_SHAPE",
+       "detail": "client.theme must be an object: { vars }"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "extra": 1
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_UNKNOWN_FIELD",
+       "detail": "client: \"extra\" is not a declared field (panels, screens, requires, theme)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "bad id",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_ID",
+       "detail": "client.panels[0].id: \"bad id\" is not a valid panel id"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        },
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_PANEL_DUPLICATE_ID",
+       "detail": "client.panels: \"p1\" is declared twice (one id, one panel: the second would overwrite the first)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "nope",
+         "module": "ui/p.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_SLOT",
+       "detail": "client.panels[\"p1\"].slot must be one of: root.overlays, root.guide, screen.game.aside, screen.result.footer, screen.game.shopCard, screen.game.bondStrip, screen.game.hud, screen.game.overlay, screen.loadout.detail, screen.loadout.card, screen.diy.card, screen.room.aside, screen.lobby.aside, screen.room.chat, screen.title.entry, screen.stats.profile"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.html"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_MODULE",
+       "detail": "client.panels[\"p1\"].module must be a relative path inside the pack (e.g. \"resources/preloadModal.js\")"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": ".hidden/p.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_MODULE",
+       "detail": "client.panels[\"p1\"].module must be a relative path inside the pack (e.g. \"resources/preloadModal.js\")"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "https://x/p.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_MODULE",
+       "detail": "client.panels[\"p1\"].module must be a relative path inside the pack (e.g. \"resources/preloadModal.js\")"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "order": 1.5
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_ORDER",
+       "detail": "client.panels[\"p1\"].order must be an integer"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "gate": ""
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_GATE",
+       "detail": "client.panels[\"p1\"].gate must be a non-empty string (e.g. \"session.preloadRequired\")"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "styles": []
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_STYLES",
+       "detail": "client.panels[\"p1\"].styles must be a non-empty array of pack-relative \".css\" paths (drop the key instead of sending [])"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "styles": [
+          "u/0.css",
+          "u/1.css",
+          "u/2.css",
+          "u/3.css",
+          "u/4.css",
+          "u/5.css",
+          "u/6.css",
+          "u/7.css",
+          "u/8.css"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_STYLES",
+       "detail": "client.panels[\"p1\"].styles: at most 8 stylesheets per panel (got 9)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "styles": [
+          "u/x.txt"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_STYLE",
+       "detail": "client.panels[\"p1\"].styles: \"u/x.txt\" must be a pack-relative \".css\" path (e.g. \"ui/chat.css\")"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "styles": [
+          "u/a.css",
+          "u/a.css"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_DUPLICATE_PANEL_STYLE",
+       "detail": "client.panels[\"p1\"].styles: \"u/a.css\" is listed twice (a stylesheet injected twice is not a thing to reason about)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "data": []
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_DATA",
+       "detail": "client.panels[\"p1\"].data must be a non-empty array of table names (drop the key instead of sending [])"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "data": [
+          "nope"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_DATA",
+       "detail": "client.panels[\"p1\"].data: \"nope\" is not a data table this page can read (one of: chess, bonds, items, bands, enemies, bosses, stages, tokens, choices, config, assets, backups, local, notices)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "data": [
+          "chess",
+          "chess"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_DUPLICATE_PANEL_DATA",
+       "detail": "client.panels[\"p1\"].data lists the same table twice"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "data": [
+          "chess",
+          "bonds",
+          "items",
+          "bands",
+          "enemies",
+          "bosses",
+          "stages",
+          "tokens",
+          "choices",
+          "config",
+          "assets",
+          "backups",
+          "local",
+          "notices"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [
+         {
+          "id": "p1",
+          "slot": "root.overlays",
+          "module": "ui/p.js",
+          "data": [
+           "chess",
+           "bonds",
+           "items",
+           "bands",
+           "enemies",
+           "bosses",
+           "stages",
+           "tokens",
+           "choices",
+           "config",
+           "assets",
+           "backups",
+           "local",
+           "notices"
+          ]
+         }
+        ],
+        "requires": []
+       }
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "messages": []
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_MESSAGES",
+       "detail": "client.panels[\"p1\"].messages must be a non-empty array of channel names (drop the key instead of sending [])"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "messages": [
+          "Bad"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_CHANNEL",
+       "detail": "client.panels[\"p1\"].messages: \"Bad\" is not a channel name (lowercase letter first, then a-z 0-9 _ -, at most 64 — the wire name is \"<this pack's id>.<channel>\")"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "messages": [
+          "a",
+          "a"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_DUPLICATE_PANEL_CHANNEL",
+       "detail": "client.panels[\"p1\"].messages lists the same channel twice"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "messages": [
+          "c0",
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5",
+          "c6",
+          "c7",
+          "c8"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_MESSAGES",
+       "detail": "client.panels[\"p1\"].messages: at most 8 channels per panel"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "scope": "server"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_PANEL_SCOPE",
+       "detail": "client.panels[\"p1\"].scope must be \"room\" or \"lobby\" (got \"server\")"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "wraps": []
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_WRAP_BAD_SHAPE",
+       "detail": "client.panels[\"p1\"].wraps must be a non-empty array of { component, mode } (drop the key instead of sending [])"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "wraps": [
+          {
+           "component": "nope",
+           "mode": "wrap"
+          }
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_WRAP_UNKNOWN_COMPONENT",
+       "detail": "client.panels[\"p1\"].wraps: \"nope\" is not an engine component this build renders (one of: game.bondStrip, game.hud.topBar, game.shopCard, loadout.detail, lobby.modPicker, lobby.modManager, room.modManager, briefing.bonds, briefing.banned, sweep.bonds)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "wraps": [
+          {
+           "component": "game.shopCard",
+           "mode": "nope"
+          }
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_WRAP_BAD_MODE",
+       "detail": "client.panels[\"p1\"].wraps[\"game.shopCard\"].mode must be one of: wrap, replace (got \"nope\")"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "wraps": [
+          {
+           "component": "game.shopCard",
+           "mode": "wrap"
+          },
+          {
+           "component": "game.shopCard",
+           "mode": "wrap"
+          }
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_WRAP_BAD_SHAPE",
+       "detail": "client.panels[\"p1\"].wraps names the same component twice (one component, one link: two links would be two wrappers nobody can tell apart)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js",
+         "wraps": [
+          {
+           "component": "game.shopCard",
+           "mode": "wrap",
+           "extra": 1
+          }
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_WRAP_BAD_SHAPE",
+       "detail": "client.panels[\"p1\"].wraps: every entry must be an object { component, mode } (got {\"component\":\"game.shopCard\",\"mode\":\"wrap\",\"extra\":1})"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_SCREENS",
+       "detail": "client.screens must be an array of whole-screen declarations"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": []
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_SCREENS",
+       "detail": "client.screens must declare at least one screen (drop the key instead of sending [])"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js",
+         "extra": 1
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_SCREEN_UNKNOWN_FIELD",
+       "detail": "client.screens[0]: \"extra\" is not a screen field (id, route, module, order, styles, data, messages)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "p1",
+         "route": "lobby",
+         "module": "screens/s.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_SCREEN_DUPLICATE_ID",
+       "detail": "client.screens: \"p1\" is already used by a panel or screen (ids share one pack namespace)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js"
+        },
+        {
+         "id": "s2",
+         "route": "lobby",
+         "module": "screens/s.js"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_SCREEN_DUPLICATE_ROUTE",
+       "detail": "client.screens: route \"lobby\" is declared twice in one pack (one pack may provide at most one screen per route)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.html"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_SCREEN_MODULE",
+       "detail": "client.screens[\"s1\"].module must be a relative path inside the pack ending in .js (e.g. \"screens/lobby.js\")"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js",
+         "order": 0.5
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_SCREEN_ORDER",
+       "detail": "client.screens[\"s1\"].order must be an integer"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js",
+         "styles": []
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_SCREEN_STYLES",
+       "detail": "client.screens[\"s1\"].styles must be a non-empty array of pack-relative .css paths (drop the key instead of sending [])"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js",
+         "styles": [
+          "a.css",
+          "a.css"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_DUPLICATE_SCREEN_STYLE",
+       "detail": "client.screens[\"s1\"].styles lists a stylesheet twice"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js",
+         "data": []
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_SCREEN_DATA",
+       "detail": "client.screens[\"s1\"].data must be a non-empty list of readable table names"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js",
+         "data": [
+          "nope"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_SCREEN_DATA",
+       "detail": "client.screens[\"s1\"].data: \"nope\" is not a readable data table"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js",
+         "messages": []
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_SCREEN_MESSAGES",
+       "detail": "client.screens[\"s1\"].messages must be a non-empty list of at most 8 pack channels"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "screens": [
+        {
+         "id": "s1",
+         "route": "lobby",
+         "module": "screens/s.js",
+         "messages": [
+          "BAD"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_SCREEN_CHANNEL",
+       "detail": "client.screens[\"s1\"].messages: \"BAD\" is not a valid pack channel name"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "requires": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_BAD_REQUIRES",
+       "detail": "client.requires must be an array (one of: serviceWorker, cacheStorage, webCrypto)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "requires": [
+        "nope"
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_UNKNOWN_REQUIRE",
+       "detail": "client.requires: \"nope\" is not a capability this layer knows (one of: serviceWorker, cacheStorage, webCrypto)"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "requires": [
+        "webCrypto",
+        "serviceWorker",
+        "cacheStorage"
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [
+         {
+          "id": "p1",
+          "slot": "root.overlays",
+          "module": "ui/p.js"
+         }
+        ],
+        "requires": [
+         "serviceWorker",
+         "cacheStorage",
+         "webCrypto"
+        ]
+       }
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "theme": {
+        "vars": {
+         "bad": "x"
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_THEME_BAD_VAR_NAME",
+       "detail": "client.theme.vars: \"bad\" is not a CSS custom property name — it must start with \"--\", or writing it would do nothing at all"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "theme": {
+        "vars": {
+         "--x": "   "
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_THEME_BAD_VAR_VALUE",
+       "detail": "client.theme.vars[\"--x\"] must be a non-empty string or a finite number"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "theme": {
+        "vars": {
+         "--x": 5.5
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "panels": [
+         {
+          "id": "p1",
+          "slot": "root.overlays",
+          "module": "ui/p.js"
+         }
+        ],
+        "requires": [],
+        "theme": {
+         "vars": {
+          "--x": "5.5"
+         }
+        }
+       }
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "theme": {
+        "vars": {
+         "--x": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_THEME_BAD_VAR_VALUE",
+       "detail": "client.theme.vars[\"--x\"] may not contain ; { } < > or a newline, and is limited to 400 characters — a variable value must not be able to end its own declaration and start another"
+      }
+     },
+     {
+      "client": {
+       "panels": [
+        {
+         "id": "p1",
+         "slot": "root.overlays",
+         "module": "ui/p.js"
+        }
+       ],
+       "theme": {
+        "vars": {
+         "--v0": "x",
+         "--v1": "x",
+         "--v2": "x",
+         "--v3": "x",
+         "--v4": "x",
+         "--v5": "x",
+         "--v6": "x",
+         "--v7": "x",
+         "--v8": "x",
+         "--v9": "x",
+         "--v10": "x",
+         "--v11": "x",
+         "--v12": "x",
+         "--v13": "x",
+         "--v14": "x",
+         "--v15": "x",
+         "--v16": "x",
+         "--v17": "x",
+         "--v18": "x",
+         "--v19": "x",
+         "--v20": "x",
+         "--v21": "x",
+         "--v22": "x",
+         "--v23": "x",
+         "--v24": "x",
+         "--v25": "x",
+         "--v26": "x",
+         "--v27": "x",
+         "--v28": "x",
+         "--v29": "x",
+         "--v30": "x",
+         "--v31": "x",
+         "--v32": "x",
+         "--v33": "x",
+         "--v34": "x",
+         "--v35": "x",
+         "--v36": "x",
+         "--v37": "x",
+         "--v38": "x",
+         "--v39": "x",
+         "--v40": "x",
+         "--v41": "x",
+         "--v42": "x",
+         "--v43": "x",
+         "--v44": "x",
+         "--v45": "x",
+         "--v46": "x",
+         "--v47": "x",
+         "--v48": "x",
+         "--v49": "x",
+         "--v50": "x",
+         "--v51": "x",
+         "--v52": "x",
+         "--v53": "x",
+         "--v54": "x",
+         "--v55": "x",
+         "--v56": "x",
+         "--v57": "x",
+         "--v58": "x",
+         "--v59": "x",
+         "--v60": "x",
+         "--v61": "x",
+         "--v62": "x",
+         "--v63": "x",
+         "--v64": "x",
+         "--v65": "x",
+         "--v66": "x",
+         "--v67": "x",
+         "--v68": "x",
+         "--v69": "x",
+         "--v70": "x",
+         "--v71": "x",
+         "--v72": "x",
+         "--v73": "x",
+         "--v74": "x",
+         "--v75": "x",
+         "--v76": "x",
+         "--v77": "x",
+         "--v78": "x",
+         "--v79": "x",
+         "--v80": "x",
+         "--v81": "x",
+         "--v82": "x",
+         "--v83": "x",
+         "--v84": "x",
+         "--v85": "x",
+         "--v86": "x",
+         "--v87": "x",
+         "--v88": "x",
+         "--v89": "x",
+         "--v90": "x",
+         "--v91": "x",
+         "--v92": "x",
+         "--v93": "x",
+         "--v94": "x",
+         "--v95": "x",
+         "--v96": "x",
+         "--v97": "x",
+         "--v98": "x",
+         "--v99": "x",
+         "--v100": "x",
+         "--v101": "x",
+         "--v102": "x",
+         "--v103": "x",
+         "--v104": "x",
+         "--v105": "x",
+         "--v106": "x",
+         "--v107": "x",
+         "--v108": "x",
+         "--v109": "x",
+         "--v110": "x",
+         "--v111": "x",
+         "--v112": "x",
+         "--v113": "x",
+         "--v114": "x",
+         "--v115": "x",
+         "--v116": "x",
+         "--v117": "x",
+         "--v118": "x",
+         "--v119": "x",
+         "--v120": "x",
+         "--v121": "x",
+         "--v122": "x",
+         "--v123": "x",
+         "--v124": "x",
+         "--v125": "x",
+         "--v126": "x",
+         "--v127": "x",
+         "--v128": "x",
+         "--v129": "x",
+         "--v130": "x",
+         "--v131": "x",
+         "--v132": "x",
+         "--v133": "x",
+         "--v134": "x",
+         "--v135": "x",
+         "--v136": "x",
+         "--v137": "x",
+         "--v138": "x",
+         "--v139": "x",
+         "--v140": "x",
+         "--v141": "x",
+         "--v142": "x",
+         "--v143": "x",
+         "--v144": "x",
+         "--v145": "x",
+         "--v146": "x",
+         "--v147": "x",
+         "--v148": "x",
+         "--v149": "x",
+         "--v150": "x",
+         "--v151": "x",
+         "--v152": "x",
+         "--v153": "x",
+         "--v154": "x",
+         "--v155": "x",
+         "--v156": "x",
+         "--v157": "x",
+         "--v158": "x",
+         "--v159": "x",
+         "--v160": "x",
+         "--v161": "x",
+         "--v162": "x",
+         "--v163": "x",
+         "--v164": "x",
+         "--v165": "x",
+         "--v166": "x",
+         "--v167": "x",
+         "--v168": "x",
+         "--v169": "x",
+         "--v170": "x",
+         "--v171": "x",
+         "--v172": "x",
+         "--v173": "x",
+         "--v174": "x",
+         "--v175": "x",
+         "--v176": "x",
+         "--v177": "x",
+         "--v178": "x",
+         "--v179": "x",
+         "--v180": "x",
+         "--v181": "x",
+         "--v182": "x",
+         "--v183": "x",
+         "--v184": "x",
+         "--v185": "x",
+         "--v186": "x",
+         "--v187": "x",
+         "--v188": "x",
+         "--v189": "x",
+         "--v190": "x",
+         "--v191": "x",
+         "--v192": "x",
+         "--v193": "x",
+         "--v194": "x",
+         "--v195": "x",
+         "--v196": "x",
+         "--v197": "x",
+         "--v198": "x",
+         "--v199": "x",
+         "--v200": "x"
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "CLIENT_THEME_TOO_MANY_VARS",
+       "detail": "client.theme.vars: at most 200 variables (got 201)"
+      }
+     }
+    ]
+   },
+   "outs": {
+    "cases": "[{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"decl\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[]},\"ok\":true}},{\"client\":{\"panels\":[{\"id\":\"p2\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"},{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"decl\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"},{\"id\":\"p2\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[]},\"ok\":true}},{\"client\":{\"panels\":[{\"data\":[\"notices\",\"chess\"],\"gate\":\"session.preloadRequired\",\"id\":\"p1\",\"messages\":[\"hello\",\"bye\"],\"module\":\"ui/p.js\",\"order\":0x4000000000000000,\"scope\":\"lobby\",\"slot\":\"root.overlays\",\"styles\":[\"ui/b.css\",\"ui/a.css\"],\"wraps\":[{\"component\":\"game.shopCard\",\"mode\":\"wrap\"},{\"component\":\"loadout.detail\",\"mode\":\"replace\"}]}]},\"out\":{\"decl\":{\"panels\":[{\"data\":[\"chess\",\"notices\"],\"gate\":\"session.preloadRequired\",\"id\":\"p1\",\"messages\":[\"bye\",\"hello\"],\"module\":\"ui/p.js\",\"order\":0x4000000000000000,\"scope\":\"lobby\",\"slot\":\"root.overlays\",\"styles\":[\"ui/a.css\",\"ui/b.css\"],\"wraps\":[{\"component\":\"game.shopCard\",\"mode\":\"wrap\"},{\"component\":\"loadout.detail\",\"mode\":\"replace\"}]}],\"requires\":[]},\"ok\":true}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"scope\":\"room\",\"slot\":\"root.overlays\"}]},\"out\":{\"decl\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[]},\"ok\":true}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\"}]},\"out\":{\"decl\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[],\"screens\":[{\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\"}]},\"ok\":true}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\"},{\"data\":[\"items\"],\"id\":\"s2\",\"messages\":[\"m1\"],\"module\":\"screens/g.js\",\"order\":0x3ff0000000000000,\"route\":\"game\",\"styles\":[\"s/b.css\",\"s/a.css\"]}]},\"out\":{\"decl\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[],\"screens\":[{\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\"},{\"data\":[\"items\"],\"id\":\"s2\",\"messages\":[\"m1\"],\"module\":\"screens/g.js\",\"order\":0x3ff0000000000000,\"route\":\"game\",\"styles\":[\"s/a.css\",\"s/b.css\"]}]},\"ok\":true}},{\"client\":{\"panels\":\"x\"},\"out\":{\"detail\":\"client.panels must be an array of panel declarations\",\"error\":\"CLIENT_BAD_PANELS\",\"ok\":false}},{\"client\":{\"panels\":[]},\"out\":{\"detail\":\"client.panels must declare at least one panel (drop the key instead of sending [])\",\"error\":\"CLIENT_BAD_PANELS\",\"ok\":false}},{\"client\":{\"requires\":[\"webCrypto\"]},\"out\":{\"detail\":\"client must declare at least one of: panels, screens (whole-screen routes), theme (CSS variables) — a client block that declares neither, or only requires, says nothing at all\",\"error\":\"CLIENT_BAD_PANELS\",\"ok\":false}},{\"client\":{\"theme\":{\"vars\":{\"--sp-accent\":\"#c33\",\"--z\":0x4014000000000000}}},\"out\":{\"decl\":{\"panels\":[],\"requires\":[],\"theme\":{\"vars\":{\"--sp-accent\":\"#c33\",\"--z\":\"5\"}}},\"ok\":true}},{\"client\":{\"theme\":{\"vars\":{\"--x\":\"a;b\"}}},\"out\":{\"detail\":\"client.theme.vars[\\\"--x\\\"] may not contain ; { } < > or a newline, and is limited to 400 characters — a variable value must not be able to end its own declaration and start another\",\"error\":\"CLIENT_THEME_BAD_VAR_VALUE\",\"ok\":false}},{\"client\":{\"theme\":{\"vars\":{}}},\"out\":{\"detail\":\"client.theme.vars must be a non-empty object of CSS custom properties (e.g. { \\\"--sp-accent\\\": \\\"#c33\\\" })\",\"error\":\"CLIENT_THEME_BAD_VARS\",\"ok\":false}},{\"client\":{\"theme\":{\"extra\":0x3ff0000000000000,\"vars\":{\"--x\":\"y\"}}},\"out\":{\"detail\":\"client.theme: \\\"extra\\\" is not a declared field (vars)\",\"error\":\"CLIENT_THEME_UNKNOWN_FIELD\",\"ok\":false}},{\"client\":{\"theme\":null},\"out\":{\"detail\":\"client.theme must be an object: { vars }\",\"error\":\"CLIENT_THEME_BAD_SHAPE\",\"ok\":false}},{\"client\":{\"extra\":0x3ff0000000000000,\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client: \\\"extra\\\" is not a declared field (panels, screens, requires, theme)\",\"error\":\"CLIENT_UNKNOWN_FIELD\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"bad id\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[0].id: \\\"bad id\\\" is not a valid panel id\",\"error\":\"CLIENT_BAD_PANEL_ID\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"},{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels: \\\"p1\\\" is declared twice (one id, one panel: the second would overwrite the first)\",\"error\":\"CLIENT_PANEL_DUPLICATE_ID\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"nope\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].slot must be one of: root.overlays, root.guide, screen.game.aside, screen.result.footer, screen.game.shopCard, screen.game.bondStrip, screen.game.hud, screen.game.overlay, screen.loadout.detail, screen.loadout.card, screen.diy.card, screen.room.aside, screen.lobby.aside, screen.room.chat, screen.title.entry, screen.stats.profile\",\"error\":\"CLIENT_BAD_PANEL_SLOT\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.html\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].module must be a relative path inside the pack (e.g. \\\"resources/preloadModal.js\\\")\",\"error\":\"CLIENT_BAD_PANEL_MODULE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\".hidden/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].module must be a relative path inside the pack (e.g. \\\"resources/preloadModal.js\\\")\",\"error\":\"CLIENT_BAD_PANEL_MODULE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"https://x/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].module must be a relative path inside the pack (e.g. \\\"resources/preloadModal.js\\\")\",\"error\":\"CLIENT_BAD_PANEL_MODULE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"order\":0x3ff8000000000000,\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].order must be an integer\",\"error\":\"CLIENT_BAD_PANEL_ORDER\",\"ok\":false}},{\"client\":{\"panels\":[{\"gate\":\"\",\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].gate must be a non-empty string (e.g. \\\"session.preloadRequired\\\")\",\"error\":\"CLIENT_BAD_PANEL_GATE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\",\"styles\":[]}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].styles must be a non-empty array of pack-relative \\\".css\\\" paths (drop the key instead of sending [])\",\"error\":\"CLIENT_BAD_PANEL_STYLES\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\",\"styles\":[\"u/0.css\",\"u/1.css\",\"u/2.css\",\"u/3.css\",\"u/4.css\",\"u/5.css\",\"u/6.css\",\"u/7.css\",\"u/8.css\"]}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].styles: at most 8 stylesheets per panel (got 9)\",\"error\":\"CLIENT_BAD_PANEL_STYLES\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\",\"styles\":[\"u/x.txt\"]}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].styles: \\\"u/x.txt\\\" must be a pack-relative \\\".css\\\" path (e.g. \\\"ui/chat.css\\\")\",\"error\":\"CLIENT_BAD_PANEL_STYLE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\",\"styles\":[\"u/a.css\",\"u/a.css\"]}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].styles: \\\"u/a.css\\\" is listed twice (a stylesheet injected twice is not a thing to reason about)\",\"error\":\"CLIENT_DUPLICATE_PANEL_STYLE\",\"ok\":false}},{\"client\":{\"panels\":[{\"data\":[],\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].data must be a non-empty array of table names (drop the key instead of sending [])\",\"error\":\"CLIENT_BAD_PANEL_DATA\",\"ok\":false}},{\"client\":{\"panels\":[{\"data\":[\"nope\"],\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].data: \\\"nope\\\" is not a data table this page can read (one of: chess, bonds, items, bands, enemies, bosses, stages, tokens, choices, config, assets, backups, local, notices)\",\"error\":\"CLIENT_BAD_PANEL_DATA\",\"ok\":false}},{\"client\":{\"panels\":[{\"data\":[\"chess\",\"chess\"],\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].data lists the same table twice\",\"error\":\"CLIENT_DUPLICATE_PANEL_DATA\",\"ok\":false}},{\"client\":{\"panels\":[{\"data\":[\"chess\",\"bonds\",\"items\",\"bands\",\"enemies\",\"bosses\",\"stages\",\"tokens\",\"choices\",\"config\",\"assets\",\"backups\",\"local\",\"notices\"],\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"decl\":{\"panels\":[{\"data\":[\"chess\",\"bonds\",\"items\",\"bands\",\"enemies\",\"bosses\",\"stages\",\"tokens\",\"choices\",\"config\",\"assets\",\"backups\",\"local\",\"notices\"],\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[]},\"ok\":true}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"messages\":[],\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].messages must be a non-empty array of channel names (drop the key instead of sending [])\",\"error\":\"CLIENT_BAD_PANEL_MESSAGES\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"messages\":[\"Bad\"],\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].messages: \\\"Bad\\\" is not a channel name (lowercase letter first, then a-z 0-9 _ -, at most 64 — the wire name is \\\"<this pack's id>.<channel>\\\")\",\"error\":\"CLIENT_BAD_PANEL_CHANNEL\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"messages\":[\"a\",\"a\"],\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].messages lists the same channel twice\",\"error\":\"CLIENT_DUPLICATE_PANEL_CHANNEL\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"messages\":[\"c0\",\"c1\",\"c2\",\"c3\",\"c4\",\"c5\",\"c6\",\"c7\",\"c8\"],\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].messages: at most 8 channels per panel\",\"error\":\"CLIENT_BAD_PANEL_MESSAGES\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"scope\":\"server\",\"slot\":\"root.overlays\"}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].scope must be \\\"room\\\" or \\\"lobby\\\" (got \\\"server\\\")\",\"error\":\"CLIENT_BAD_PANEL_SCOPE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\",\"wraps\":[]}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].wraps must be a non-empty array of { component, mode } (drop the key instead of sending [])\",\"error\":\"CLIENT_WRAP_BAD_SHAPE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\",\"wraps\":[{\"component\":\"nope\",\"mode\":\"wrap\"}]}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].wraps: \\\"nope\\\" is not an engine component this build renders (one of: game.bondStrip, game.hud.topBar, game.shopCard, loadout.detail, lobby.modPicker, lobby.modManager, room.modManager, briefing.bonds, briefing.banned, sweep.bonds)\",\"error\":\"CLIENT_WRAP_UNKNOWN_COMPONENT\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\",\"wraps\":[{\"component\":\"game.shopCard\",\"mode\":\"nope\"}]}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].wraps[\\\"game.shopCard\\\"].mode must be one of: wrap, replace (got \\\"nope\\\")\",\"error\":\"CLIENT_WRAP_BAD_MODE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\",\"wraps\":[{\"component\":\"game.shopCard\",\"mode\":\"wrap\"},{\"component\":\"game.shopCard\",\"mode\":\"wrap\"}]}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].wraps names the same component twice (one component, one link: two links would be two wrappers nobody can tell apart)\",\"error\":\"CLIENT_WRAP_BAD_SHAPE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\",\"wraps\":[{\"component\":\"game.shopCard\",\"extra\":0x3ff0000000000000,\"mode\":\"wrap\"}]}]},\"out\":{\"detail\":\"client.panels[\\\"p1\\\"].wraps: every entry must be an object { component, mode } (got {\\\"component\\\":\\\"game.shopCard\\\",\\\"mode\\\":\\\"wrap\\\",\\\"extra\\\":1})\",\"error\":\"CLIENT_WRAP_BAD_SHAPE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":\"x\"},\"out\":{\"detail\":\"client.screens must be an array of whole-screen declarations\",\"error\":\"CLIENT_BAD_SCREENS\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[]},\"out\":{\"detail\":\"client.screens must declare at least one screen (drop the key instead of sending [])\",\"error\":\"CLIENT_BAD_SCREENS\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"extra\":0x3ff0000000000000,\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\"}]},\"out\":{\"detail\":\"client.screens[0]: \\\"extra\\\" is not a screen field (id, route, module, order, styles, data, messages)\",\"error\":\"CLIENT_SCREEN_UNKNOWN_FIELD\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"p1\",\"module\":\"screens/s.js\",\"route\":\"lobby\"}]},\"out\":{\"detail\":\"client.screens: \\\"p1\\\" is already used by a panel or screen (ids share one pack namespace)\",\"error\":\"CLIENT_SCREEN_DUPLICATE_ID\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\"},{\"id\":\"s2\",\"module\":\"screens/s.js\",\"route\":\"lobby\"}]},\"out\":{\"detail\":\"client.screens: route \\\"lobby\\\" is declared twice in one pack (one pack may provide at most one screen per route)\",\"error\":\"CLIENT_SCREEN_DUPLICATE_ROUTE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"s1\",\"module\":\"screens/s.html\",\"route\":\"lobby\"}]},\"out\":{\"detail\":\"client.screens[\\\"s1\\\"].module must be a relative path inside the pack ending in .js (e.g. \\\"screens/lobby.js\\\")\",\"error\":\"CLIENT_BAD_SCREEN_MODULE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"s1\",\"module\":\"screens/s.js\",\"order\":0x3fe0000000000000,\"route\":\"lobby\"}]},\"out\":{\"detail\":\"client.screens[\\\"s1\\\"].order must be an integer\",\"error\":\"CLIENT_BAD_SCREEN_ORDER\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\",\"styles\":[]}]},\"out\":{\"detail\":\"client.screens[\\\"s1\\\"].styles must be a non-empty array of pack-relative .css paths (drop the key instead of sending [])\",\"error\":\"CLIENT_BAD_SCREEN_STYLES\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\",\"styles\":[\"a.css\",\"a.css\"]}]},\"out\":{\"detail\":\"client.screens[\\\"s1\\\"].styles lists a stylesheet twice\",\"error\":\"CLIENT_DUPLICATE_SCREEN_STYLE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"data\":[],\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\"}]},\"out\":{\"detail\":\"client.screens[\\\"s1\\\"].data must be a non-empty list of readable table names\",\"error\":\"CLIENT_BAD_SCREEN_DATA\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"data\":[\"nope\"],\"id\":\"s1\",\"module\":\"screens/s.js\",\"route\":\"lobby\"}]},\"out\":{\"detail\":\"client.screens[\\\"s1\\\"].data: \\\"nope\\\" is not a readable data table\",\"error\":\"CLIENT_BAD_SCREEN_DATA\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"s1\",\"messages\":[],\"module\":\"screens/s.js\",\"route\":\"lobby\"}]},\"out\":{\"detail\":\"client.screens[\\\"s1\\\"].messages must be a non-empty list of at most 8 pack channels\",\"error\":\"CLIENT_BAD_SCREEN_MESSAGES\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"screens\":[{\"id\":\"s1\",\"messages\":[\"BAD\"],\"module\":\"screens/s.js\",\"route\":\"lobby\"}]},\"out\":{\"detail\":\"client.screens[\\\"s1\\\"].messages: \\\"BAD\\\" is not a valid pack channel name\",\"error\":\"CLIENT_BAD_SCREEN_CHANNEL\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":\"x\"},\"out\":{\"detail\":\"client.requires must be an array (one of: serviceWorker, cacheStorage, webCrypto)\",\"error\":\"CLIENT_BAD_REQUIRES\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[\"nope\"]},\"out\":{\"detail\":\"client.requires: \\\"nope\\\" is not a capability this layer knows (one of: serviceWorker, cacheStorage, webCrypto)\",\"error\":\"CLIENT_UNKNOWN_REQUIRE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[\"webCrypto\",\"serviceWorker\",\"cacheStorage\"]},\"out\":{\"decl\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[\"serviceWorker\",\"cacheStorage\",\"webCrypto\"]},\"ok\":true}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"theme\":{\"vars\":{\"bad\":\"x\"}}},\"out\":{\"detail\":\"client.theme.vars: \\\"bad\\\" is not a CSS custom property name — it must start with \\\"--\\\", or writing it would do nothing at all\",\"error\":\"CLIENT_THEME_BAD_VAR_NAME\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"theme\":{\"vars\":{\"--x\":\"   \"}}},\"out\":{\"detail\":\"client.theme.vars[\\\"--x\\\"] must be a non-empty string or a finite number\",\"error\":\"CLIENT_THEME_BAD_VAR_VALUE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"theme\":{\"vars\":{\"--x\":0x4016000000000000}}},\"out\":{\"decl\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"requires\":[],\"theme\":{\"vars\":{\"--x\":\"5.5\"}}},\"ok\":true}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"theme\":{\"vars\":{\"--x\":\"yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\"}}},\"out\":{\"detail\":\"client.theme.vars[\\\"--x\\\"] may not contain ; { } < > or a newline, and is limited to 400 characters — a variable value must not be able to end its own declaration and start another\",\"error\":\"CLIENT_THEME_BAD_VAR_VALUE\",\"ok\":false}},{\"client\":{\"panels\":[{\"id\":\"p1\",\"module\":\"ui/p.js\",\"slot\":\"root.overlays\"}],\"theme\":{\"vars\":{\"--v0\":\"x\",\"--v1\":\"x\",\"--v10\":\"x\",\"--v100\":\"x\",\"--v101\":\"x\",\"--v102\":\"x\",\"--v103\":\"x\",\"--v104\":\"x\",\"--v105\":\"x\",\"--v106\":\"x\",\"--v107\":\"x\",\"--v108\":\"x\",\"--v109\":\"x\",\"--v11\":\"x\",\"--v110\":\"x\",\"--v111\":\"x\",\"--v112\":\"x\",\"--v113\":\"x\",\"--v114\":\"x\",\"--v115\":\"x\",\"--v116\":\"x\",\"--v117\":\"x\",\"--v118\":\"x\",\"--v119\":\"x\",\"--v12\":\"x\",\"--v120\":\"x\",\"--v121\":\"x\",\"--v122\":\"x\",\"--v123\":\"x\",\"--v124\":\"x\",\"--v125\":\"x\",\"--v126\":\"x\",\"--v127\":\"x\",\"--v128\":\"x\",\"--v129\":\"x\",\"--v13\":\"x\",\"--v130\":\"x\",\"--v131\":\"x\",\"--v132\":\"x\",\"--v133\":\"x\",\"--v134\":\"x\",\"--v135\":\"x\",\"--v136\":\"x\",\"--v137\":\"x\",\"--v138\":\"x\",\"--v139\":\"x\",\"--v14\":\"x\",\"--v140\":\"x\",\"--v141\":\"x\",\"--v142\":\"x\",\"--v143\":\"x\",\"--v144\":\"x\",\"--v145\":\"x\",\"--v146\":\"x\",\"--v147\":\"x\",\"--v148\":\"x\",\"--v149\":\"x\",\"--v15\":\"x\",\"--v150\":\"x\",\"--v151\":\"x\",\"--v152\":\"x\",\"--v153\":\"x\",\"--v154\":\"x\",\"--v155\":\"x\",\"--v156\":\"x\",\"--v157\":\"x\",\"--v158\":\"x\",\"--v159\":\"x\",\"--v16\":\"x\",\"--v160\":\"x\",\"--v161\":\"x\",\"--v162\":\"x\",\"--v163\":\"x\",\"--v164\":\"x\",\"--v165\":\"x\",\"--v166\":\"x\",\"--v167\":\"x\",\"--v168\":\"x\",\"--v169\":\"x\",\"--v17\":\"x\",\"--v170\":\"x\",\"--v171\":\"x\",\"--v172\":\"x\",\"--v173\":\"x\",\"--v174\":\"x\",\"--v175\":\"x\",\"--v176\":\"x\",\"--v177\":\"x\",\"--v178\":\"x\",\"--v179\":\"x\",\"--v18\":\"x\",\"--v180\":\"x\",\"--v181\":\"x\",\"--v182\":\"x\",\"--v183\":\"x\",\"--v184\":\"x\",\"--v185\":\"x\",\"--v186\":\"x\",\"--v187\":\"x\",\"--v188\":\"x\",\"--v189\":\"x\",\"--v19\":\"x\",\"--v190\":\"x\",\"--v191\":\"x\",\"--v192\":\"x\",\"--v193\":\"x\",\"--v194\":\"x\",\"--v195\":\"x\",\"--v196\":\"x\",\"--v197\":\"x\",\"--v198\":\"x\",\"--v199\":\"x\",\"--v2\":\"x\",\"--v20\":\"x\",\"--v200\":\"x\",\"--v21\":\"x\",\"--v22\":\"x\",\"--v23\":\"x\",\"--v24\":\"x\",\"--v25\":\"x\",\"--v26\":\"x\",\"--v27\":\"x\",\"--v28\":\"x\",\"--v29\":\"x\",\"--v3\":\"x\",\"--v30\":\"x\",\"--v31\":\"x\",\"--v32\":\"x\",\"--v33\":\"x\",\"--v34\":\"x\",\"--v35\":\"x\",\"--v36\":\"x\",\"--v37\":\"x\",\"--v38\":\"x\",\"--v39\":\"x\",\"--v4\":\"x\",\"--v40\":\"x\",\"--v41\":\"x\",\"--v42\":\"x\",\"--v43\":\"x\",\"--v44\":\"x\",\"--v45\":\"x\",\"--v46\":\"x\",\"--v47\":\"x\",\"--v48\":\"x\",\"--v49\":\"x\",\"--v5\":\"x\",\"--v50\":\"x\",\"--v51\":\"x\",\"--v52\":\"x\",\"--v53\":\"x\",\"--v54\":\"x\",\"--v55\":\"x\",\"--v56\":\"x\",\"--v57\":\"x\",\"--v58\":\"x\",\"--v59\":\"x\",\"--v6\":\"x\",\"--v60\":\"x\",\"--v61\":\"x\",\"--v62\":\"x\",\"--v63\":\"x\",\"--v64\":\"x\",\"--v65\":\"x\",\"--v66\":\"x\",\"--v67\":\"x\",\"--v68\":\"x\",\"--v69\":\"x\",\"--v7\":\"x\",\"--v70\":\"x\",\"--v71\":\"x\",\"--v72\":\"x\",\"--v73\":\"x\",\"--v74\":\"x\",\"--v75\":\"x\",\"--v76\":\"x\",\"--v77\":\"x\",\"--v78\":\"x\",\"--v79\":\"x\",\"--v8\":\"x\",\"--v80\":\"x\",\"--v81\":\"x\",\"--v82\":\"x\",\"--v83\":\"x\",\"--v84\":\"x\",\"--v85\":\"x\",\"--v86\":\"x\",\"--v87\":\"x\",\"--v88\":\"x\",\"--v89\":\"x\",\"--v9\":\"x\",\"--v90\":\"x\",\"--v91\":\"x\",\"--v92\":\"x\",\"--v93\":\"x\",\"--v94\":\"x\",\"--v95\":\"x\",\"--v96\":\"x\",\"--v97\":\"x\",\"--v98\":\"x\",\"--v99\":\"x\"}}},\"out\":{\"detail\":\"client.theme.vars: at most 200 variables (got 201)\",\"error\":\"CLIENT_THEME_TOO_MANY_VARS\",\"ok\":false}}]"
+   }
+  }
+ ]
+}

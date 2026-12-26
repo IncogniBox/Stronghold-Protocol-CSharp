@@ -1,0 +1,157 @@
+{
+ "checks": [
+  {
+   "name": "panelsend",
+   "spec": {
+    "cases": [
+     [
+      "room.appearance",
+      {
+       "picks": {
+        "char_a": {
+         "skinId": "s"
+        }
+       }
+      },
+      true,
+      false
+     ],
+     [
+      "room.appearance",
+      {
+       "picks": {}
+      },
+      true,
+      false
+     ],
+     [
+      "room.appearance",
+      {
+       "picks": null
+      },
+      true,
+      false
+     ],
+     [
+      "room.appearance",
+      {
+       "picks": "x"
+      },
+      true,
+      false
+     ],
+     [
+      "room.appearance",
+      {
+       "chat": "hi",
+       "picks": {
+        "char_b": {
+         "avatar": "/a.png"
+        }
+       }
+      },
+      true,
+      false
+     ],
+     [
+      "room.appearance",
+      {
+       "t": "override"
+      },
+      true,
+      false
+     ],
+     [
+      "room.appearance",
+      {
+       "picks": {
+        "char_a": {
+         "skinId": "s"
+        }
+       }
+      },
+      false,
+      false
+     ],
+     [
+      "room.mods",
+      {
+       "packs": [
+        "a"
+       ]
+      },
+      true,
+      false
+     ],
+     [
+      "room.chat",
+      {
+       "text": "hi"
+      },
+      true,
+      true
+     ],
+     [
+      "room.appearance",
+      {
+       "picks": {}
+      },
+      true,
+      true
+     ],
+     [
+      "g.leave",
+      {},
+      true,
+      false
+     ],
+     [
+      "",
+      {},
+      true,
+      false
+     ],
+     [
+      null,
+      {},
+      true,
+      false
+     ],
+     [
+      5,
+      {},
+      true,
+      false
+     ],
+     [
+      "room.chat",
+      null,
+      true,
+      false
+     ],
+     [
+      "room.chat",
+      [],
+      true,
+      false
+     ],
+     [
+      "room.chat",
+      [
+       "a"
+      ],
+      true,
+      false
+     ],
+     [
+      "room.chat",
+      5,
+      true,
+      false
+     ]
+    ]
+   },
+   "out": "[{\"changed\":0x3ff0000000000000,\"mergedCalls\":0x3ff0000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.appearance\",{\"picks\":{\"char_a\":{\"skinId\":\"s\"},\"char_z\":{\"skinId\":\"z\"}}}]},{\"changed\":0x3ff0000000000000,\"mergedCalls\":0x3ff0000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.appearance\",{\"picks\":{\"char_z\":{\"skinId\":\"z\"}}}]},{\"changed\":0x3ff0000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.appearance\",{\"picks\":null}]},{\"changed\":0x3ff0000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.appearance\",{\"picks\":\"x\"}]},{\"changed\":0x3ff0000000000000,\"mergedCalls\":0x3ff0000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.appearance\",{\"chat\":\"hi\",\"picks\":{\"char_b\":{\"avatar\":\"/a.png\"},\"char_z\":{\"skinId\":\"z\"}}}]},{\"changed\":0x3ff0000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.appearance\",{\"t\":\"override\"}]},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":false,\"refused\":[],\"sent\":null},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.mods\",{\"packs\":[\"a\"]}]},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":false,\"refused\":[{\"code\":\"CLIENT_SEND_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" send(\\\"room.chat\\\") has a bad shape: bad shape\"}],\"sent\":null},{\"changed\":0x0000000000000000,\"mergedCalls\":0x3ff0000000000000,\"ok\":false,\"refused\":[{\"code\":\"CLIENT_SEND_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" send(\\\"room.appearance\\\") has a bad shape: bad shape\"}],\"sent\":null},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":false,\"refused\":[{\"code\":\"CLIENT_SEND_NOT_ALLOWED\",\"detail\":\"panel \\\"p/a\\\" send(\\\"g.leave\\\") — a panel may only send \\\"room.appearance\\\", \\\"room.mods\\\", \\\"room.chat\\\" (the closed list of engine messages a panel may originate; everything else is not a display action)\"}],\"sent\":null},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":false,\"refused\":[{\"code\":\"CLIENT_SEND_NOT_ALLOWED\",\"detail\":\"panel \\\"p/a\\\" send(\\\"\\\") — a panel may only send \\\"room.appearance\\\", \\\"room.mods\\\", \\\"room.chat\\\" (the closed list of engine messages a panel may originate; everything else is not a display action)\"}],\"sent\":null},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":false,\"refused\":[{\"code\":\"CLIENT_SEND_NOT_ALLOWED\",\"detail\":\"panel \\\"p/a\\\" send(\\\"null\\\") — a panel may only send \\\"room.appearance\\\", \\\"room.mods\\\", \\\"room.chat\\\" (the closed list of engine messages a panel may originate; everything else is not a display action)\"}],\"sent\":null},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":false,\"refused\":[{\"code\":\"CLIENT_SEND_NOT_ALLOWED\",\"detail\":\"panel \\\"p/a\\\" send(\\\"5\\\") — a panel may only send \\\"room.appearance\\\", \\\"room.mods\\\", \\\"room.chat\\\" (the closed list of engine messages a panel may originate; everything else is not a display action)\"}],\"sent\":null},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.chat\",{}]},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.chat\",[]]},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.chat\",[\"a\"]]},{\"changed\":0x0000000000000000,\"mergedCalls\":0x0000000000000000,\"ok\":true,\"refused\":[],\"sent\":[\"room.chat\",{}]}]"
+  }
+ ]
+}

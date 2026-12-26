@@ -1,0 +1,2542 @@
+{
+ "checks": [
+  {
+   "name": "bondauthoring",
+   "spec": {
+    "constants": {
+     "BOND_COUNT_MODES": [
+      "BOARD",
+      "BOARD_AND_DECK",
+      "BOARD_ALL_CHESS"
+     ],
+     "BOND_THRESHOLD_TEMPLATES": [
+      "count_threshold_upward",
+      "count_threshold_downward",
+      "count_threshold_upward_golden"
+     ],
+     "BOND_ACTIVE_TYPES": [
+      "BATTLE",
+      "ALL",
+      "MANI"
+     ],
+     "BOND_TYPES": [
+      "SEASON",
+      "REGULAR"
+     ],
+     "GENERIC_BB_KEYS": [
+      "base_atk",
+      "atk_per_stack",
+      "base_def",
+      "def_per_stack",
+      "base_max_hp",
+      "max_hp_per_stack"
+     ],
+     "OFFICIAL_ONLY_BB_KEYS": [
+      "power_bond_char_cnt",
+      "ex_bond_char_cnt",
+      "base_prob",
+      "prob_per_stack",
+      "power_def_penetrate",
+      "power_magic_resist_penetrate",
+      "respawn_time",
+      "sp",
+      "atk",
+      "def",
+      "max_hp",
+      "power_atk"
+     ]
+    },
+    "looksLike": [
+     {
+      "id": null,
+      "out": false
+     },
+     {
+      "id": "",
+      "out": false
+     },
+     {
+      "id": "yanShip",
+      "out": true
+     },
+     {
+      "id": "Yan Ship",
+      "out": false
+     },
+     {
+      "id": "a",
+      "out": true
+     },
+     {
+      "id": "1abc",
+      "out": false
+     },
+     {
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "out": true
+     },
+     {
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "out": false
+     },
+     {
+      "id": "a-b.c:d",
+      "out": true
+     },
+     {
+      "id": "中文",
+      "out": false
+     }
+    ],
+    "derive": [
+     {
+      "name": "min",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d"
+      },
+      "ctx": {},
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 50,
+        "isCore": false,
+        "bondType": "REGULAR",
+        "bondOrder": 50,
+        "weight": 10,
+        "iconId": "icon_myShip",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": null,
+        "thresholdTemplate": "count_threshold_upward",
+        "countMode": "BOARD",
+        "countsHand": false,
+        "countsGoldenOnly": false,
+        "activeType": "BATTLE",
+        "isActiveInDeck": false,
+        "noStack": false,
+        "maxInactiveBondCount": -1,
+        "layerMilestones": [],
+        "desc": "d",
+        "descRaw": "d",
+        "effectId": null,
+        "effectName": "我的盟约",
+        "effectDesc": "d",
+        "effectDescRaw": "d",
+        "effectDescParams": [],
+        "bb": {},
+        "bbStr": {},
+        "buffs": [],
+        "baseParams": [],
+        "perStackParams": [],
+        "members": [],
+        "visibleMembers": []
+       },
+       "warnings": []
+      }
+     },
+     {
+      "name": "full",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d",
+       "countMode": "BOARD_AND_DECK",
+       "thresholdTemplate": "count_threshold_downward",
+       "activeType": "ALL",
+       "bondType": "SEASON",
+       "weight": 3.7,
+       "maxCount": 5,
+       "countsHand": true,
+       "countsGoldenOnly": true,
+       "isActiveInDeck": true,
+       "noStack": true,
+       "maxInactiveBondCount": 2,
+       "layerMilestones": [
+        1,
+        2
+       ],
+       "iconId": " icon ",
+       "effectId": " eff ",
+       "effectName": "效果名",
+       "effectDesc": "效果说明",
+       "effectDescParams": [
+        1
+       ],
+       "bb": {
+        "base_atk": 0.1,
+        "x": 2
+       },
+       "bbStr": {
+        "base_atk": "10%"
+       },
+       "genericBuffs": true,
+       "baseParams": [
+        "a"
+       ],
+       "perStackParams": [
+        "b"
+       ],
+       "identifier": 3.6,
+       "bondOrder": 4.4
+      },
+      "ctx": {
+       "memberIds": [
+        "b",
+        "a",
+        "b",
+        ""
+       ],
+       "iconIds": [
+        "other"
+       ],
+       "effectIds": [
+        "other"
+       ]
+      },
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 4,
+        "isCore": false,
+        "bondType": "SEASON",
+        "bondOrder": 4,
+        "weight": 4,
+        "iconId": "icon",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": 5,
+        "thresholdTemplate": "count_threshold_downward",
+        "countMode": "BOARD_AND_DECK",
+        "countsHand": true,
+        "countsGoldenOnly": true,
+        "activeType": "ALL",
+        "isActiveInDeck": true,
+        "noStack": true,
+        "maxInactiveBondCount": 2,
+        "layerMilestones": [
+         1,
+         2
+        ],
+        "desc": "d",
+        "descRaw": "d",
+        "effectId": "eff",
+        "effectName": "效果名",
+        "effectDesc": "效果说明",
+        "effectDescRaw": "效果说明",
+        "effectDescParams": [
+         1
+        ],
+        "bb": {
+         "base_atk": 0.1,
+         "x": 2
+        },
+        "bbStr": {
+         "base_atk": "10%"
+        },
+        "buffs": [
+         {
+          "key": "env_gbuff_new",
+          "bb": {
+           "base_atk": 0.1,
+           "x": 2
+          },
+          "bbStr": {
+           "base_atk": "10%"
+          }
+         }
+        ],
+        "baseParams": [
+         "a"
+        ],
+        "perStackParams": [
+         "b"
+        ],
+        "members": [
+         "a",
+         "b"
+        ],
+        "visibleMembers": [
+         "a",
+         "b"
+        ],
+        "genericBuffs": true
+       },
+       "warnings": [
+        "bb[\"x\"] 不是本模块认识的键：覆盖官方盟约时可能仍被官方处理器读到，新盟约里它什么也不做",
+        "盟约 id \"myShip\" 在本机的盟约图标清单里没有条目（data/assets.json 的 bonds）：盟约条与详情面板会显示一个圆点。覆盖官方盟约时沿用官方图标。",
+        "效果 \"eff\" 不在 data/effects.json 里：效果说明那段文字仍然会显示，但没有对应的效果记录"
+       ]
+      }
+     },
+     {
+      "name": "icon-known",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d"
+      },
+      "ctx": {
+       "iconIds": [
+        "myShip"
+       ],
+       "effectIds": [
+        "eff"
+       ]
+      },
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 50,
+        "isCore": false,
+        "bondType": "REGULAR",
+        "bondOrder": 50,
+        "weight": 10,
+        "iconId": "icon_myShip",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": null,
+        "thresholdTemplate": "count_threshold_upward",
+        "countMode": "BOARD",
+        "countsHand": false,
+        "countsGoldenOnly": false,
+        "activeType": "BATTLE",
+        "isActiveInDeck": false,
+        "noStack": false,
+        "maxInactiveBondCount": -1,
+        "layerMilestones": [],
+        "desc": "d",
+        "descRaw": "d",
+        "effectId": null,
+        "effectName": "我的盟约",
+        "effectDesc": "d",
+        "effectDescRaw": "d",
+        "effectDescParams": [],
+        "bb": {},
+        "bbStr": {},
+        "buffs": [],
+        "baseParams": [],
+        "perStackParams": [],
+        "members": [],
+        "visibleMembers": []
+       },
+       "warnings": []
+      }
+     },
+     {
+      "name": "icon-empty-set",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d"
+      },
+      "ctx": {
+       "iconIds": [],
+       "effectIds": []
+      },
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 50,
+        "isCore": false,
+        "bondType": "REGULAR",
+        "bondOrder": 50,
+        "weight": 10,
+        "iconId": "icon_myShip",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": null,
+        "thresholdTemplate": "count_threshold_upward",
+        "countMode": "BOARD",
+        "countsHand": false,
+        "countsGoldenOnly": false,
+        "activeType": "BATTLE",
+        "isActiveInDeck": false,
+        "noStack": false,
+        "maxInactiveBondCount": -1,
+        "layerMilestones": [],
+        "desc": "d",
+        "descRaw": "d",
+        "effectId": null,
+        "effectName": "我的盟约",
+        "effectDesc": "d",
+        "effectDescRaw": "d",
+        "effectDescParams": [],
+        "bb": {},
+        "bbStr": {},
+        "buffs": [],
+        "baseParams": [],
+        "perStackParams": [],
+        "members": [],
+        "visibleMembers": []
+       },
+       "warnings": []
+      }
+     },
+     {
+      "name": "not-object",
+      "spec": "x",
+      "ctx": {},
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "",
+         "code": "NOT_AN_OBJECT",
+         "message": "spec must be a JSON object"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-id",
+      "spec": {
+       "id": "1bad",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d"
+      },
+      "ctx": {},
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "id",
+         "code": "BAD_ID",
+         "message": "id must start with a letter and use only letters, digits, _ - . :",
+         "hint": "e.g. \"myShip\""
+        }
+       ]
+      }
+     },
+     {
+      "name": "no-name",
+      "spec": {
+       "id": "myShip",
+       "name": " ",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d"
+      },
+      "ctx": {},
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "name",
+         "code": "MISSING",
+         "message": "name is required"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-enums",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d",
+       "countMode": "X",
+       "thresholdTemplate": "X",
+       "activeType": "X",
+       "bondType": "X"
+      },
+      "ctx": {},
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "countMode",
+         "code": "BAD_ENUM",
+         "message": "countMode must be one of BOARD, BOARD_AND_DECK, BOARD_ALL_CHESS"
+        },
+        {
+         "field": "thresholdTemplate",
+         "code": "BAD_ENUM",
+         "message": "thresholdTemplate must be one of count_threshold_upward, count_threshold_downward, count_threshold_upward_golden"
+        },
+        {
+         "field": "activeType",
+         "code": "BAD_ENUM",
+         "message": "activeType must be one of BATTLE, ALL, MANI"
+        },
+        {
+         "field": "bondType",
+         "code": "BAD_ENUM",
+         "message": "bondType must be one of SEASON, REGULAR"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-thresholds",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        0,
+        2,
+        2,
+        "x",
+        3.5
+       ],
+       "desc": "d"
+      },
+      "ctx": {},
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "thresholds",
+         "code": "NOT_ASCENDING",
+         "message": "thresholds must be strictly ascending",
+         "hint": "got 2, 2"
+        }
+       ]
+      }
+     },
+     {
+      "name": "no-thresholds",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [],
+       "desc": "d"
+      },
+      "ctx": {},
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "thresholds",
+         "code": "MISSING",
+         "message": "thresholds needs at least one positive integer",
+         "hint": "e.g. [2, 4, 6]"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-weight",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d",
+       "weight": -1
+      },
+      "ctx": {},
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "weight",
+         "code": "BAD_NUMBER",
+         "message": "weight must be a number >= 0"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-bb",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d",
+       "bb": {
+        "a": "x",
+        "b": null,
+        "c": 1
+       }
+      },
+      "ctx": {},
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "bb.a",
+         "code": "BAD_NUMBER",
+         "message": "bb[\"a\"] must be a number"
+        },
+        {
+         "field": "bb.b",
+         "code": "BAD_NUMBER",
+         "message": "bb[\"b\"] must be a number"
+        }
+       ]
+      }
+     },
+     {
+      "name": "generic-no-keys",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d",
+       "genericBuffs": true,
+       "bb": {
+        "other": 1
+       }
+      },
+      "ctx": {},
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 50,
+        "isCore": false,
+        "bondType": "REGULAR",
+        "bondOrder": 50,
+        "weight": 10,
+        "iconId": "icon_myShip",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": null,
+        "thresholdTemplate": "count_threshold_upward",
+        "countMode": "BOARD",
+        "countsHand": false,
+        "countsGoldenOnly": false,
+        "activeType": "BATTLE",
+        "isActiveInDeck": false,
+        "noStack": false,
+        "maxInactiveBondCount": -1,
+        "layerMilestones": [],
+        "desc": "d",
+        "descRaw": "d",
+        "effectId": null,
+        "effectName": "我的盟约",
+        "effectDesc": "d",
+        "effectDescRaw": "d",
+        "effectDescParams": [],
+        "bb": {
+         "other": 1
+        },
+        "bbStr": {},
+        "buffs": [
+         {
+          "key": "env_gbuff_new",
+          "bb": {
+           "other": 1
+          },
+          "bbStr": {}
+         }
+        ],
+        "baseParams": [],
+        "perStackParams": [],
+        "members": [],
+        "visibleMembers": [],
+        "genericBuffs": true
+       },
+       "warnings": [
+        "打开了通用加成，但 base_atk / atk_per_stack / base_def / def_per_stack / base_max_hp / max_hp_per_stack 一个都没写 —— 战斗里不会有任何加成",
+        "bb[\"other\"] 不是本模块认识的键：覆盖官方盟约时可能仍被官方处理器读到，新盟约里它什么也不做"
+       ]
+      }
+     },
+     {
+      "name": "bb-keys",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d",
+       "bb": {
+        "base_atk": 1,
+        "power_bond_char_cnt": 2,
+        "mystery": 3
+       }
+      },
+      "ctx": {},
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 50,
+        "isCore": false,
+        "bondType": "REGULAR",
+        "bondOrder": 50,
+        "weight": 10,
+        "iconId": "icon_myShip",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": null,
+        "thresholdTemplate": "count_threshold_upward",
+        "countMode": "BOARD",
+        "countsHand": false,
+        "countsGoldenOnly": false,
+        "activeType": "BATTLE",
+        "isActiveInDeck": false,
+        "noStack": false,
+        "maxInactiveBondCount": -1,
+        "layerMilestones": [],
+        "desc": "d",
+        "descRaw": "d",
+        "effectId": null,
+        "effectName": "我的盟约",
+        "effectDesc": "d",
+        "effectDescRaw": "d",
+        "effectDescParams": [],
+        "bb": {
+         "base_atk": 1,
+         "power_bond_char_cnt": 2,
+         "mystery": 3
+        },
+        "bbStr": {},
+        "buffs": [
+         {
+          "key": "env_gbuff_new",
+          "bb": {
+           "base_atk": 1,
+           "power_bond_char_cnt": 2,
+           "mystery": 3
+          },
+          "bbStr": {}
+         }
+        ],
+        "baseParams": [],
+        "perStackParams": [],
+        "members": [],
+        "visibleMembers": []
+       },
+       "warnings": [
+        "bb[\"power_bond_char_cnt\"] 只有官方盟约的处理器读它：覆盖官方盟约时它照样生效，**新盟约写了没用**",
+        "bb[\"mystery\"] 不是本模块认识的键：覆盖官方盟约时可能仍被官方处理器读到，新盟约里它什么也不做"
+       ]
+      }
+     },
+     {
+      "name": "no-desc",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ]
+      },
+      "ctx": {},
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 50,
+        "isCore": false,
+        "bondType": "REGULAR",
+        "bondOrder": 50,
+        "weight": 10,
+        "iconId": "icon_myShip",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": null,
+        "thresholdTemplate": "count_threshold_upward",
+        "countMode": "BOARD",
+        "countsHand": false,
+        "countsGoldenOnly": false,
+        "activeType": "BATTLE",
+        "isActiveInDeck": false,
+        "noStack": false,
+        "maxInactiveBondCount": -1,
+        "layerMilestones": [],
+        "desc": "",
+        "descRaw": "",
+        "effectId": null,
+        "effectName": "我的盟约",
+        "effectDesc": "",
+        "effectDescRaw": "",
+        "effectDescParams": [],
+        "bb": {},
+        "bbStr": {},
+        "buffs": [],
+        "baseParams": [],
+        "perStackParams": [],
+        "members": [],
+        "visibleMembers": []
+       },
+       "warnings": [
+        "desc 是空的：盟约条与详情面板会显示一个没有说明的盟约"
+       ]
+      }
+     },
+     {
+      "name": "ident-only",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d",
+       "identifier": 7.5
+      },
+      "ctx": {},
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 8,
+        "isCore": false,
+        "bondType": "REGULAR",
+        "bondOrder": 8,
+        "weight": 10,
+        "iconId": "icon_myShip",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": null,
+        "thresholdTemplate": "count_threshold_upward",
+        "countMode": "BOARD",
+        "countsHand": false,
+        "countsGoldenOnly": false,
+        "activeType": "BATTLE",
+        "isActiveInDeck": false,
+        "noStack": false,
+        "maxInactiveBondCount": -1,
+        "layerMilestones": [],
+        "desc": "d",
+        "descRaw": "d",
+        "effectId": null,
+        "effectName": "我的盟约",
+        "effectDesc": "d",
+        "effectDescRaw": "d",
+        "effectDescParams": [],
+        "bb": {},
+        "bbStr": {},
+        "buffs": [],
+        "baseParams": [],
+        "perStackParams": [],
+        "members": [],
+        "visibleMembers": []
+       },
+       "warnings": []
+      }
+     },
+     {
+      "name": "order-only",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d",
+       "bondOrder": 8.5
+      },
+      "ctx": {},
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 9,
+        "isCore": false,
+        "bondType": "REGULAR",
+        "bondOrder": 9,
+        "weight": 10,
+        "iconId": "icon_myShip",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": null,
+        "thresholdTemplate": "count_threshold_upward",
+        "countMode": "BOARD",
+        "countsHand": false,
+        "countsGoldenOnly": false,
+        "activeType": "BATTLE",
+        "isActiveInDeck": false,
+        "noStack": false,
+        "maxInactiveBondCount": -1,
+        "layerMilestones": [],
+        "desc": "d",
+        "descRaw": "d",
+        "effectId": null,
+        "effectName": "我的盟约",
+        "effectDesc": "d",
+        "effectDescRaw": "d",
+        "effectDescParams": [],
+        "bb": {},
+        "bbStr": {},
+        "buffs": [],
+        "baseParams": [],
+        "perStackParams": [],
+        "members": [],
+        "visibleMembers": []
+       },
+       "warnings": []
+      }
+     },
+     {
+      "name": "bad-counters",
+      "spec": {
+       "id": "myShip",
+       "name": "我的盟约",
+       "thresholds": [
+        2,
+        4
+       ],
+       "desc": "d",
+       "requirements": []
+      },
+      "ctx": {},
+      "out": {
+       "ok": true,
+       "bond": {
+        "bondId": "myShip",
+        "name": "我的盟约",
+        "identifier": 50,
+        "isCore": false,
+        "bondType": "REGULAR",
+        "bondOrder": 50,
+        "weight": 10,
+        "iconId": "icon_myShip",
+        "activeCount": 2,
+        "thresholds": [
+         2,
+         4
+        ],
+        "maxCount": null,
+        "thresholdTemplate": "count_threshold_upward",
+        "countMode": "BOARD",
+        "countsHand": false,
+        "countsGoldenOnly": false,
+        "activeType": "BATTLE",
+        "isActiveInDeck": false,
+        "noStack": false,
+        "maxInactiveBondCount": -1,
+        "layerMilestones": [],
+        "desc": "d",
+        "descRaw": "d",
+        "effectId": null,
+        "effectName": "我的盟约",
+        "effectDesc": "d",
+        "effectDescRaw": "d",
+        "effectDescParams": [],
+        "bb": {},
+        "bbStr": {},
+        "buffs": [],
+        "baseParams": [],
+        "perStackParams": [],
+        "members": [],
+        "visibleMembers": []
+       },
+       "warnings": []
+      }
+     }
+    ],
+    "specFrom": [
+     {
+      "rec": null,
+      "out": null
+     },
+     {
+      "rec": "x",
+      "out": null
+     },
+     {
+      "rec": {},
+      "out": {
+       "id": "",
+       "name": "",
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "identifier": 50,
+       "weight": 10,
+       "iconId": "",
+       "thresholds": [
+        2
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "",
+       "effectId": "",
+       "effectName": "",
+       "effectDesc": "",
+       "effectDescParams": [],
+       "bb": {},
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "genericBuffs": false
+      }
+     },
+     {
+      "rec": {
+       "name": "n",
+       "isCore": true,
+       "bondType": "SEASON",
+       "bondOrder": 3,
+       "identifier": 4,
+       "weight": 2,
+       "iconId": "i",
+       "thresholds": [
+        1,
+        2
+       ],
+       "maxCount": 3,
+       "thresholdTemplate": "t",
+       "countMode": "c",
+       "countsHand": true,
+       "countsGoldenOnly": true,
+       "activeType": "a",
+       "isActiveInDeck": true,
+       "noStack": true,
+       "maxInactiveBondCount": 1,
+       "layerMilestones": [
+        1
+       ],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "en",
+       "effectDesc": "ed",
+       "effectDescParams": [
+        1
+       ],
+       "bb": {
+        "a": 1
+       },
+       "bbStr": {
+        "a": "1"
+       },
+       "baseParams": [
+        1
+       ],
+       "perStackParams": [
+        2
+       ],
+       "genericBuffs": true
+      },
+      "out": {
+       "id": "",
+       "name": "n",
+       "isCore": true,
+       "bondType": "SEASON",
+       "bondOrder": 3,
+       "identifier": 4,
+       "weight": 2,
+       "iconId": "i",
+       "thresholds": [
+        1,
+        2
+       ],
+       "maxCount": 3,
+       "thresholdTemplate": "t",
+       "countMode": "c",
+       "countsHand": true,
+       "countsGoldenOnly": true,
+       "activeType": "a",
+       "isActiveInDeck": true,
+       "noStack": true,
+       "maxInactiveBondCount": 1,
+       "layerMilestones": [
+        1
+       ],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "en",
+       "effectDesc": "ed",
+       "effectDescParams": [
+        1
+       ],
+       "bb": {
+        "a": 1
+       },
+       "bbStr": {
+        "a": "1"
+       },
+       "baseParams": [
+        1
+       ],
+       "perStackParams": [
+        2
+       ],
+       "genericBuffs": true
+      }
+     },
+     {
+      "rec": {
+       "activeCount": 3,
+       "thresholds": []
+      },
+      "out": {
+       "id": "",
+       "name": "",
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "identifier": 50,
+       "weight": 10,
+       "iconId": "",
+       "thresholds": [
+        3
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "",
+       "effectId": "",
+       "effectName": "",
+       "effectDesc": "",
+       "effectDescParams": [],
+       "bb": {},
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "genericBuffs": false
+      }
+     },
+     {
+      "rec": {
+       "activeCount": 4,
+       "thresholds": "x"
+      },
+      "out": {
+       "id": "",
+       "name": "",
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "identifier": 50,
+       "weight": 10,
+       "iconId": "",
+       "thresholds": [
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "",
+       "effectId": "",
+       "effectName": "",
+       "effectDesc": "",
+       "effectDescParams": [],
+       "bb": {},
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "genericBuffs": false
+      }
+     },
+     {
+      "rec": {
+       "identifier": 9.5
+      },
+      "out": {
+       "id": "",
+       "name": "",
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 9.5,
+       "identifier": 9.5,
+       "weight": 10,
+       "iconId": "",
+       "thresholds": [
+        2
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "",
+       "effectId": "",
+       "effectName": "",
+       "effectDesc": "",
+       "effectDescParams": [],
+       "bb": {},
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "genericBuffs": false
+      }
+     }
+    ],
+    "validate": [
+     {
+      "name": "ok",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "not-object",
+      "rec": "x",
+      "opts": {},
+      "out": [
+       {
+        "field": "",
+        "code": "NOT_AN_OBJECT",
+        "message": "record must be a JSON object",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "bad-id",
+      "rec": {
+       "bondId": "1bad",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "bondId",
+        "code": "BAD_ID",
+        "message": "\"1bad\" is not a usable bond id",
+        "severity": "error"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "id-mismatch",
+      "rec": {
+       "bondId": "other",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {
+       "id": "key"
+      },
+      "out": [
+       {
+        "field": "bondId",
+        "code": "ID_MISMATCH",
+        "message": "bondId \"other\" does not equal its key \"key\"",
+        "severity": "error"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "official",
+      "rec": {
+       "bondId": "off",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {
+       "officialIds": [
+        "off"
+       ]
+      },
+      "out": [
+       {
+        "field": "bondId",
+        "code": "OFFICIAL_ID_COLLISION",
+        "message": "\"off\" already exists in the official data",
+        "severity": "error",
+        "hint": "replace it only on purpose: add \"bonds:off\" to the pack's overrides"
+       }
+      ]
+     },
+     {
+      "name": "official-engine",
+      "rec": {
+       "bondId": "off",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": [],
+       "genericBuffs": false
+      },
+      "opts": {
+       "officialIds": [
+        "off"
+       ],
+       "engineIds": [
+        "off"
+       ]
+      },
+      "out": [
+       {
+        "field": "bondId",
+        "code": "OFFICIAL_ID_COLLISION",
+        "message": "\"off\" already exists in the official data",
+        "severity": "error",
+        "hint": "replace it only on purpose: add \"bonds:off\" to the pack's overrides"
+       }
+      ]
+     },
+     {
+      "name": "new-no-generic",
+      "rec": {
+       "bondId": "new",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "new-generic",
+      "rec": {
+       "bondId": "new",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": [],
+       "genericBuffs": true
+      },
+      "opts": {},
+      "out": []
+     },
+     {
+      "name": "no-name",
+      "rec": {
+       "bondId": "myShip",
+       "name": " ",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "name",
+        "code": "MISSING",
+        "message": "name is required",
+        "severity": "error"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "enums",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "X",
+       "countMode": "X",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "X",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "countMode",
+        "code": "BAD_ENUM",
+        "message": "countMode must be one of BOARD, BOARD_AND_DECK, BOARD_ALL_CHESS",
+        "severity": "error"
+       },
+       {
+        "field": "thresholdTemplate",
+        "code": "BAD_ENUM",
+        "message": "thresholdTemplate must be one of count_threshold_upward, count_threshold_downward, count_threshold_upward_golden",
+        "severity": "error"
+       },
+       {
+        "field": "activeType",
+        "code": "BAD_ENUM",
+        "message": "activeType must be one of BATTLE, ALL, MANI",
+        "severity": "error"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "thresholds-bad",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 9,
+       "thresholds": [
+        0,
+        2,
+        2,
+        3.5
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "thresholds",
+        "code": "BAD_NUMBER",
+        "message": "every threshold must be an integer >= 1",
+        "severity": "error"
+       },
+       {
+        "field": "thresholds",
+        "code": "BAD_NUMBER",
+        "message": "every threshold must be an integer >= 1",
+        "severity": "error"
+       },
+       {
+        "field": "thresholds",
+        "code": "NOT_ASCENDING",
+        "message": "thresholds must be strictly ascending",
+        "severity": "error"
+       },
+       {
+        "field": "activeCount",
+        "code": "MISMATCH",
+        "message": "activeCount 9 must equal the first threshold 0",
+        "severity": "error",
+        "hint": "the editor derives it"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "thresholds-empty",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "thresholds",
+        "code": "MISSING",
+        "message": "thresholds needs at least one positive integer",
+        "severity": "error"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "weight",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 0,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "weight",
+        "code": "NEVER_BANNED",
+        "message": "weight 0 means this bond is never drawn into the 本局禁用 set",
+        "severity": "warning"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "weight-bad",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": -1,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "weight",
+        "code": "BAD_NUMBER",
+        "message": "weight must be a number >= 0",
+        "severity": "error"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "members-missing",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "members",
+        "code": "MISSING",
+        "message": "members is missing: the bond popup lists no members",
+        "severity": "warning"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "effect-missing",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": null,
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "base_atk": 0.1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "effectId",
+        "code": "NO_EFFECT",
+        "message": "no effectId: 效果说明 still shows, but no effect record is attached",
+        "severity": "warning"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "bb-empty",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {},
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": []
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "bb",
+        "code": "NO_BB",
+        "message": "no blackboard numbers: neither the official handler nor the generic one has anything to read",
+        "severity": "warning"
+       },
+       {
+        "field": "genericBuffs",
+        "code": "NO_IMPLEMENTATION",
+        "message": "this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "generic-no-keys",
+      "rec": {
+       "bondId": "myShip",
+       "name": "n",
+       "identifier": 50,
+       "isCore": false,
+       "bondType": "REGULAR",
+       "bondOrder": 50,
+       "weight": 10,
+       "iconId": "icon_myShip",
+       "activeCount": 2,
+       "thresholds": [
+        2,
+        4
+       ],
+       "maxCount": null,
+       "thresholdTemplate": "count_threshold_upward",
+       "countMode": "BOARD",
+       "countsHand": false,
+       "countsGoldenOnly": false,
+       "activeType": "BATTLE",
+       "isActiveInDeck": false,
+       "noStack": false,
+       "maxInactiveBondCount": -1,
+       "layerMilestones": [],
+       "desc": "d",
+       "effectId": "e",
+       "effectName": "n",
+       "effectDesc": "d",
+       "effectDescParams": [],
+       "bb": {
+        "x": 1
+       },
+       "bbStr": {},
+       "baseParams": [],
+       "perStackParams": [],
+       "members": [
+        "a"
+       ],
+       "visibleMembers": [
+        "a"
+       ],
+       "buffs": [],
+       "genericBuffs": true
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "genericBuffs",
+        "code": "NO_GENERIC_KEYS",
+        "message": "genericBuffs is on but no base_atk / atk_per_stack / base_def / def_per_stack / base_max_hp / max_hp_per_stack is set: nothing happens in battle",
+        "severity": "warning"
+       }
+      ]
+     }
+    ],
+    "errorsCases": [
+     {
+      "issues": [
+       {
+        "severity": "error"
+       },
+       {
+        "severity": "warning"
+       }
+      ],
+      "out": [
+       {
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "issues": [],
+      "out": []
+     },
+     {
+      "issues": null,
+      "out": []
+     },
+     {
+      "issues": "x",
+      "out": []
+     }
+    ],
+    "format": [
+     {
+      "issues": [
+       {
+        "severity": "error",
+        "field": "f",
+        "code": "C",
+        "message": "m"
+       },
+       {
+        "severity": "warning",
+        "field": "",
+        "code": "D",
+        "message": "n",
+        "hint": "h"
+       }
+      ],
+      "out": "✘ f [C] m\n⚠ (record) [D] n — h"
+     },
+     {
+      "issues": [],
+      "out": ""
+     },
+     {
+      "issues": null,
+      "out": ""
+     },
+     {
+      "issues": "x",
+      "out": ""
+     },
+     {
+      "issues": [
+       {}
+      ],
+      "out": "⚠ (record) [undefined] undefined"
+     }
+    ],
+    "threshold": [
+     {
+      "input": null,
+      "out": ""
+     },
+     {
+      "input": [],
+      "out": ""
+     },
+     {
+      "input": [
+       0,
+       2,
+       4,
+       "x"
+      ],
+      "out": "2 名 / 4 名"
+     },
+     {
+      "input": [
+       1
+      ],
+      "out": "1 名"
+     },
+     {
+      "input": [
+       3.5,
+       2
+      ],
+      "out": "2 名"
+     }
+    ],
+    "bonus": [
+     {
+      "bb": null,
+      "out": ""
+     },
+     {
+      "bb": {},
+      "out": ""
+     },
+     {
+      "bb": {
+       "base_atk": 0.1
+      },
+      "out": "攻击力 +10%"
+     },
+     {
+      "bb": {
+       "atk_per_stack": 0.01
+      },
+      "out": "攻击力 0% +1%/层"
+     },
+     {
+      "bb": {
+       "base_atk": 0.1,
+       "atk_per_stack": 0.01,
+       "base_def": 0.2,
+       "def_per_stack": 0.02,
+       "base_max_hp": 0.3,
+       "max_hp_per_stack": 0.03
+      },
+      "out": "攻击力 +10% +1%/层 · 防御力 +20% +2%/层 · 生命上限 +30% +3%/层"
+     },
+     {
+      "bb": {
+       "base_atk": -0.05,
+       "atk_per_stack": -0.01
+      },
+      "out": "攻击力 -5% -1%/层"
+     },
+     {
+      "bb": {
+       "base_atk": null,
+       "atk_per_stack": 1
+      },
+      "out": "攻击力 0% +100%/层"
+     },
+     {
+      "bb": {
+       "base_atk": 0.1234
+      },
+      "out": "攻击力 +12.3%"
+     }
+    ],
+    "verdict": [
+     {
+      "rec": null,
+      "opts": {},
+      "out": {
+       "kind": "none",
+       "text": "没有记录"
+      }
+     },
+     {
+      "rec": {},
+      "opts": {},
+      "out": {
+       "kind": "none",
+       "text": "新盟约且没有通用加成：只有计数、阈值、禁用抽签与界面，战斗里不加任何东西"
+      }
+     },
+     {
+      "rec": {},
+      "opts": {
+       "isOfficialId": true
+      },
+      "out": {
+       "kind": "official",
+       "text": "官方盟约：效果由引擎里逐条实现，数值从这条记录读 —— 改 bb 立刻生效"
+      }
+     },
+     {
+      "rec": {
+       "genericBuffs": true,
+       "bb": {
+        "base_atk": 1
+       }
+      },
+      "opts": {},
+      "out": {
+       "kind": "generic",
+       "text": "新盟约：走通用加成（按 bb 的 base_*/*_per_stack 给成员加百分比）"
+      }
+     },
+     {
+      "rec": {
+       "genericBuffs": false,
+       "bb": {
+        "base_atk": 1
+       }
+      },
+      "opts": {},
+      "out": {
+       "kind": "none",
+       "text": "新盟约且没有通用加成：只有计数、阈值、禁用抽签与界面，战斗里不加任何东西"
+      }
+     },
+     {
+      "rec": {
+       "genericBuffs": true,
+       "bb": {}
+      },
+      "opts": {},
+      "out": {
+       "kind": "none",
+       "text": "新盟约且没有通用加成：只有计数、阈值、禁用抽签与界面，战斗里不加任何东西"
+      }
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"BOND_ACTIVE_TYPES\":[\"BATTLE\",\"ALL\",\"MANI\"],\"BOND_COUNT_MODES\":[\"BOARD\",\"BOARD_AND_DECK\",\"BOARD_ALL_CHESS\"],\"BOND_THRESHOLD_TEMPLATES\":[\"count_threshold_upward\",\"count_threshold_downward\",\"count_threshold_upward_golden\"],\"BOND_TYPES\":[\"SEASON\",\"REGULAR\"],\"GENERIC_BB_KEYS\":[\"base_atk\",\"atk_per_stack\",\"base_def\",\"def_per_stack\",\"base_max_hp\",\"max_hp_per_stack\"],\"OFFICIAL_ONLY_BB_KEYS\":[\"power_bond_char_cnt\",\"ex_bond_char_cnt\",\"base_prob\",\"prob_per_stack\",\"power_def_penetrate\",\"power_magic_resist_penetrate\",\"respawn_time\",\"sp\",\"atk\",\"def\",\"max_hp\",\"power_atk\"]}",
+    "looksLike": "[{\"id\":null,\"out\":false},{\"id\":\"\",\"out\":false},{\"id\":\"yanShip\",\"out\":true},{\"id\":\"Yan Ship\",\"out\":false},{\"id\":\"a\",\"out\":true},{\"id\":\"1abc\",\"out\":false},{\"id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"out\":true},{\"id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"out\":false},{\"id\":\"a-b.c:d\",\"out\":true},{\"id\":\"中文\",\"out\":false}]",
+    "derive": "[{\"ctx\":{},\"name\":\"min\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"descRaw\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectDescRaw\":\"d\",\"effectId\":null,\"effectName\":\"我的盟约\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[],\"name\":\"我的盟约\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[],\"weight\":0x4024000000000000},\"ok\":true,\"warnings\":[]},\"spec\":{\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{\"effectIds\":[\"other\"],\"iconIds\":[\"other\"],\"memberIds\":[\"b\",\"a\",\"b\",\"\"]},\"name\":\"full\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"ALL\",\"baseParams\":[\"a\"],\"bb\":{\"base_atk\":0x3fb999999999999a,\"x\":0x4000000000000000},\"bbStr\":{\"base_atk\":\"10%\"},\"bondId\":\"myShip\",\"bondOrder\":0x4010000000000000,\"bondType\":\"SEASON\",\"buffs\":[{\"bb\":{\"base_atk\":0x3fb999999999999a,\"x\":0x4000000000000000},\"bbStr\":{\"base_atk\":\"10%\"},\"key\":\"env_gbuff_new\"}],\"countMode\":\"BOARD_AND_DECK\",\"countsGoldenOnly\":true,\"countsHand\":true,\"desc\":\"d\",\"descRaw\":\"d\",\"effectDesc\":\"效果说明\",\"effectDescParams\":[0x3ff0000000000000],\"effectDescRaw\":\"效果说明\",\"effectId\":\"eff\",\"effectName\":\"效果名\",\"genericBuffs\":true,\"iconId\":\"icon\",\"identifier\":0x4010000000000000,\"isActiveInDeck\":true,\"isCore\":false,\"layerMilestones\":[0x3ff0000000000000,0x4000000000000000],\"maxCount\":0x4014000000000000,\"maxInactiveBondCount\":0x4000000000000000,\"members\":[\"a\",\"b\"],\"name\":\"我的盟约\",\"noStack\":true,\"perStackParams\":[\"b\"],\"thresholdTemplate\":\"count_threshold_downward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\",\"b\"],\"weight\":0x4010000000000000},\"ok\":true,\"warnings\":[\"bb[\\\"x\\\"] 不是本模块认识的键：覆盖官方盟约时可能仍被官方处理器读到，新盟约里它什么也不做\",\"盟约 id \\\"myShip\\\" 在本机的盟约图标清单里没有条目（data/assets.json 的 bonds）：盟约条与详情面板会显示一个圆点。覆盖官方盟约时沿用官方图标。\",\"效果 \\\"eff\\\" 不在 data/effects.json 里：效果说明那段文字仍然会显示，但没有对应的效果记录\"]},\"spec\":{\"activeType\":\"ALL\",\"baseParams\":[\"a\"],\"bb\":{\"base_atk\":0x3fb999999999999a,\"x\":0x4000000000000000},\"bbStr\":{\"base_atk\":\"10%\"},\"bondOrder\":0x401199999999999a,\"bondType\":\"SEASON\",\"countMode\":\"BOARD_AND_DECK\",\"countsGoldenOnly\":true,\"countsHand\":true,\"desc\":\"d\",\"effectDesc\":\"效果说明\",\"effectDescParams\":[0x3ff0000000000000],\"effectId\":\" eff \",\"effectName\":\"效果名\",\"genericBuffs\":true,\"iconId\":\" icon \",\"id\":\"myShip\",\"identifier\":0x400ccccccccccccd,\"isActiveInDeck\":true,\"layerMilestones\":[0x3ff0000000000000,0x4000000000000000],\"maxCount\":0x4014000000000000,\"maxInactiveBondCount\":0x4000000000000000,\"name\":\"我的盟约\",\"noStack\":true,\"perStackParams\":[\"b\"],\"thresholdTemplate\":\"count_threshold_downward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"weight\":0x400d99999999999a}},{\"ctx\":{\"effectIds\":[\"eff\"],\"iconIds\":[\"myShip\"]},\"name\":\"icon-known\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"descRaw\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectDescRaw\":\"d\",\"effectId\":null,\"effectName\":\"我的盟约\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[],\"name\":\"我的盟约\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[],\"weight\":0x4024000000000000},\"ok\":true,\"warnings\":[]},\"spec\":{\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{\"effectIds\":[],\"iconIds\":[]},\"name\":\"icon-empty-set\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"descRaw\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectDescRaw\":\"d\",\"effectId\":null,\"effectName\":\"我的盟约\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[],\"name\":\"我的盟约\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[],\"weight\":0x4024000000000000},\"ok\":true,\"warnings\":[]},\"spec\":{\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"not-object\",\"out\":{\"errors\":[{\"code\":\"NOT_AN_OBJECT\",\"field\":\"\",\"message\":\"spec must be a JSON object\"}],\"ok\":false},\"spec\":\"x\"},{\"ctx\":{},\"name\":\"bad-id\",\"out\":{\"errors\":[{\"code\":\"BAD_ID\",\"field\":\"id\",\"hint\":\"e.g. \\\"myShip\\\"\",\"message\":\"id must start with a letter and use only letters, digits, _ - . :\"}],\"ok\":false},\"spec\":{\"desc\":\"d\",\"id\":\"1bad\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"no-name\",\"out\":{\"errors\":[{\"code\":\"MISSING\",\"field\":\"name\",\"message\":\"name is required\"}],\"ok\":false},\"spec\":{\"desc\":\"d\",\"id\":\"myShip\",\"name\":\" \",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"bad-enums\",\"out\":{\"errors\":[{\"code\":\"BAD_ENUM\",\"field\":\"countMode\",\"message\":\"countMode must be one of BOARD, BOARD_AND_DECK, BOARD_ALL_CHESS\"},{\"code\":\"BAD_ENUM\",\"field\":\"thresholdTemplate\",\"message\":\"thresholdTemplate must be one of count_threshold_upward, count_threshold_downward, count_threshold_upward_golden\"},{\"code\":\"BAD_ENUM\",\"field\":\"activeType\",\"message\":\"activeType must be one of BATTLE, ALL, MANI\"},{\"code\":\"BAD_ENUM\",\"field\":\"bondType\",\"message\":\"bondType must be one of SEASON, REGULAR\"}],\"ok\":false},\"spec\":{\"activeType\":\"X\",\"bondType\":\"X\",\"countMode\":\"X\",\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholdTemplate\":\"X\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"bad-thresholds\",\"out\":{\"errors\":[{\"code\":\"NOT_ASCENDING\",\"field\":\"thresholds\",\"hint\":\"got 2, 2\",\"message\":\"thresholds must be strictly ascending\"}],\"ok\":false},\"spec\":{\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x0000000000000000,0x4000000000000000,0x4000000000000000,\"x\",0x400c000000000000]}},{\"ctx\":{},\"name\":\"no-thresholds\",\"out\":{\"errors\":[{\"code\":\"MISSING\",\"field\":\"thresholds\",\"hint\":\"e.g. [2, 4, 6]\",\"message\":\"thresholds needs at least one positive integer\"}],\"ok\":false},\"spec\":{\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[]}},{\"ctx\":{},\"name\":\"bad-weight\",\"out\":{\"errors\":[{\"code\":\"BAD_NUMBER\",\"field\":\"weight\",\"message\":\"weight must be a number >= 0\"}],\"ok\":false},\"spec\":{\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"weight\":0xbff0000000000000}},{\"ctx\":{},\"name\":\"bad-bb\",\"out\":{\"errors\":[{\"code\":\"BAD_NUMBER\",\"field\":\"bb.a\",\"message\":\"bb[\\\"a\\\"] must be a number\"},{\"code\":\"BAD_NUMBER\",\"field\":\"bb.b\",\"message\":\"bb[\\\"b\\\"] must be a number\"}],\"ok\":false},\"spec\":{\"bb\":{\"a\":\"x\",\"b\":null,\"c\":0x3ff0000000000000},\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"generic-no-keys\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"other\":0x3ff0000000000000},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[{\"bb\":{\"other\":0x3ff0000000000000},\"bbStr\":{},\"key\":\"env_gbuff_new\"}],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"descRaw\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectDescRaw\":\"d\",\"effectId\":null,\"effectName\":\"我的盟约\",\"genericBuffs\":true,\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[],\"name\":\"我的盟约\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[],\"weight\":0x4024000000000000},\"ok\":true,\"warnings\":[\"打开了通用加成，但 base_atk / atk_per_stack / base_def / def_per_stack / base_max_hp / max_hp_per_stack 一个都没写 —— 战斗里不会有任何加成\",\"bb[\\\"other\\\"] 不是本模块认识的键：覆盖官方盟约时可能仍被官方处理器读到，新盟约里它什么也不做\"]},\"spec\":{\"bb\":{\"other\":0x3ff0000000000000},\"desc\":\"d\",\"genericBuffs\":true,\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"bb-keys\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3ff0000000000000,\"mystery\":0x4008000000000000,\"power_bond_char_cnt\":0x4000000000000000},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[{\"bb\":{\"base_atk\":0x3ff0000000000000,\"mystery\":0x4008000000000000,\"power_bond_char_cnt\":0x4000000000000000},\"bbStr\":{},\"key\":\"env_gbuff_new\"}],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"descRaw\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectDescRaw\":\"d\",\"effectId\":null,\"effectName\":\"我的盟约\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[],\"name\":\"我的盟约\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[],\"weight\":0x4024000000000000},\"ok\":true,\"warnings\":[\"bb[\\\"power_bond_char_cnt\\\"] 只有官方盟约的处理器读它：覆盖官方盟约时它照样生效，**新盟约写了没用**\",\"bb[\\\"mystery\\\"] 不是本模块认识的键：覆盖官方盟约时可能仍被官方处理器读到，新盟约里它什么也不做\"]},\"spec\":{\"bb\":{\"base_atk\":0x3ff0000000000000,\"mystery\":0x4008000000000000,\"power_bond_char_cnt\":0x4000000000000000},\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"no-desc\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"\",\"descRaw\":\"\",\"effectDesc\":\"\",\"effectDescParams\":[],\"effectDescRaw\":\"\",\"effectId\":null,\"effectName\":\"我的盟约\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[],\"name\":\"我的盟约\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[],\"weight\":0x4024000000000000},\"ok\":true,\"warnings\":[\"desc 是空的：盟约条与详情面板会显示一个没有说明的盟约\"]},\"spec\":{\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"ident-only\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4020000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"descRaw\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectDescRaw\":\"d\",\"effectId\":null,\"effectName\":\"我的盟约\",\"iconId\":\"icon_myShip\",\"identifier\":0x4020000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[],\"name\":\"我的盟约\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[],\"weight\":0x4024000000000000},\"ok\":true,\"warnings\":[]},\"spec\":{\"desc\":\"d\",\"id\":\"myShip\",\"identifier\":0x401e000000000000,\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"order-only\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4022000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"descRaw\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectDescRaw\":\"d\",\"effectId\":null,\"effectName\":\"我的盟约\",\"iconId\":\"icon_myShip\",\"identifier\":0x4022000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[],\"name\":\"我的盟约\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[],\"weight\":0x4024000000000000},\"ok\":true,\"warnings\":[]},\"spec\":{\"bondOrder\":0x4021000000000000,\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"thresholds\":[0x4000000000000000,0x4010000000000000]}},{\"ctx\":{},\"name\":\"bad-counters\",\"out\":{\"bond\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"descRaw\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectDescRaw\":\"d\",\"effectId\":null,\"effectName\":\"我的盟约\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[],\"name\":\"我的盟约\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[],\"weight\":0x4024000000000000},\"ok\":true,\"warnings\":[]},\"spec\":{\"desc\":\"d\",\"id\":\"myShip\",\"name\":\"我的盟约\",\"requirements\":[],\"thresholds\":[0x4000000000000000,0x4010000000000000]}}]",
+    "specFrom": "[{\"out\":null,\"rec\":null},{\"out\":null,\"rec\":\"x\"},{\"out\":{\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"\",\"effectDesc\":\"\",\"effectDescParams\":[],\"effectId\":\"\",\"effectName\":\"\",\"genericBuffs\":false,\"iconId\":\"\",\"id\":\"\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"name\":\"\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000],\"weight\":0x4024000000000000},\"rec\":{}},{\"out\":{\"activeType\":\"a\",\"baseParams\":[0x3ff0000000000000],\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{\"a\":\"1\"},\"bondOrder\":0x4008000000000000,\"bondType\":\"SEASON\",\"countMode\":\"c\",\"countsGoldenOnly\":true,\"countsHand\":true,\"desc\":\"d\",\"effectDesc\":\"ed\",\"effectDescParams\":[0x3ff0000000000000],\"effectId\":\"e\",\"effectName\":\"en\",\"genericBuffs\":true,\"iconId\":\"i\",\"id\":\"\",\"identifier\":0x4010000000000000,\"isActiveInDeck\":true,\"isCore\":true,\"layerMilestones\":[0x3ff0000000000000],\"maxCount\":0x4008000000000000,\"maxInactiveBondCount\":0x3ff0000000000000,\"name\":\"n\",\"noStack\":true,\"perStackParams\":[0x4000000000000000],\"thresholdTemplate\":\"t\",\"thresholds\":[0x3ff0000000000000,0x4000000000000000],\"weight\":0x4000000000000000},\"rec\":{\"activeType\":\"a\",\"baseParams\":[0x3ff0000000000000],\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{\"a\":\"1\"},\"bondOrder\":0x4008000000000000,\"bondType\":\"SEASON\",\"countMode\":\"c\",\"countsGoldenOnly\":true,\"countsHand\":true,\"desc\":\"d\",\"effectDesc\":\"ed\",\"effectDescParams\":[0x3ff0000000000000],\"effectId\":\"e\",\"effectName\":\"en\",\"genericBuffs\":true,\"iconId\":\"i\",\"identifier\":0x4010000000000000,\"isActiveInDeck\":true,\"isCore\":true,\"layerMilestones\":[0x3ff0000000000000],\"maxCount\":0x4008000000000000,\"maxInactiveBondCount\":0x3ff0000000000000,\"name\":\"n\",\"noStack\":true,\"perStackParams\":[0x4000000000000000],\"thresholdTemplate\":\"t\",\"thresholds\":[0x3ff0000000000000,0x4000000000000000],\"weight\":0x4000000000000000}},{\"out\":{\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"\",\"effectDesc\":\"\",\"effectDescParams\":[],\"effectId\":\"\",\"effectName\":\"\",\"genericBuffs\":false,\"iconId\":\"\",\"id\":\"\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"name\":\"\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4008000000000000],\"weight\":0x4024000000000000},\"rec\":{\"activeCount\":0x4008000000000000,\"thresholds\":[]}},{\"out\":{\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"\",\"effectDesc\":\"\",\"effectDescParams\":[],\"effectId\":\"\",\"effectName\":\"\",\"genericBuffs\":false,\"iconId\":\"\",\"id\":\"\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"name\":\"\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4010000000000000],\"weight\":0x4024000000000000},\"rec\":{\"activeCount\":0x4010000000000000,\"thresholds\":\"x\"}},{\"out\":{\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondOrder\":0x4023000000000000,\"bondType\":\"REGULAR\",\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"\",\"effectDesc\":\"\",\"effectDescParams\":[],\"effectId\":\"\",\"effectName\":\"\",\"genericBuffs\":false,\"iconId\":\"\",\"id\":\"\",\"identifier\":0x4023000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"name\":\"\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000],\"weight\":0x4024000000000000},\"rec\":{\"identifier\":0x4023000000000000}}]",
+    "validate": "[{\"name\":\"ok\",\"opts\":{},\"out\":[{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"not-object\",\"opts\":{},\"out\":[{\"code\":\"NOT_AN_OBJECT\",\"field\":\"\",\"message\":\"record must be a JSON object\",\"severity\":\"error\"}],\"rec\":\"x\"},{\"name\":\"bad-id\",\"opts\":{},\"out\":[{\"code\":\"BAD_ID\",\"field\":\"bondId\",\"message\":\"\\\"1bad\\\" is not a usable bond id\",\"severity\":\"error\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"1bad\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"id-mismatch\",\"opts\":{\"id\":\"key\"},\"out\":[{\"code\":\"ID_MISMATCH\",\"field\":\"bondId\",\"message\":\"bondId \\\"other\\\" does not equal its key \\\"key\\\"\",\"severity\":\"error\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"other\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"official\",\"opts\":{\"officialIds\":[\"off\"]},\"out\":[{\"code\":\"OFFICIAL_ID_COLLISION\",\"field\":\"bondId\",\"hint\":\"replace it only on purpose: add \\\"bonds:off\\\" to the pack's overrides\",\"message\":\"\\\"off\\\" already exists in the official data\",\"severity\":\"error\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"off\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"official-engine\",\"opts\":{\"engineIds\":[\"off\"],\"officialIds\":[\"off\"]},\"out\":[{\"code\":\"OFFICIAL_ID_COLLISION\",\"field\":\"bondId\",\"hint\":\"replace it only on purpose: add \\\"bonds:off\\\" to the pack's overrides\",\"message\":\"\\\"off\\\" already exists in the official data\",\"severity\":\"error\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"off\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"genericBuffs\":false,\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"new-no-generic\",\"opts\":{},\"out\":[{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"new\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"new-generic\",\"opts\":{},\"out\":[],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"new\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"genericBuffs\":true,\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"no-name\",\"opts\":{},\"out\":[{\"code\":\"MISSING\",\"field\":\"name\",\"message\":\"name is required\",\"severity\":\"error\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\" \",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"enums\",\"opts\":{},\"out\":[{\"code\":\"BAD_ENUM\",\"field\":\"countMode\",\"message\":\"countMode must be one of BOARD, BOARD_AND_DECK, BOARD_ALL_CHESS\",\"severity\":\"error\"},{\"code\":\"BAD_ENUM\",\"field\":\"thresholdTemplate\",\"message\":\"thresholdTemplate must be one of count_threshold_upward, count_threshold_downward, count_threshold_upward_golden\",\"severity\":\"error\"},{\"code\":\"BAD_ENUM\",\"field\":\"activeType\",\"message\":\"activeType must be one of BATTLE, ALL, MANI\",\"severity\":\"error\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"X\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"X\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"X\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"thresholds-bad\",\"opts\":{},\"out\":[{\"code\":\"BAD_NUMBER\",\"field\":\"thresholds\",\"message\":\"every threshold must be an integer >= 1\",\"severity\":\"error\"},{\"code\":\"BAD_NUMBER\",\"field\":\"thresholds\",\"message\":\"every threshold must be an integer >= 1\",\"severity\":\"error\"},{\"code\":\"NOT_ASCENDING\",\"field\":\"thresholds\",\"message\":\"thresholds must be strictly ascending\",\"severity\":\"error\"},{\"code\":\"MISMATCH\",\"field\":\"activeCount\",\"hint\":\"the editor derives it\",\"message\":\"activeCount 9 must equal the first threshold 0\",\"severity\":\"error\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4022000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x0000000000000000,0x4000000000000000,0x4000000000000000,0x400c000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"thresholds-empty\",\"opts\":{},\"out\":[{\"code\":\"MISSING\",\"field\":\"thresholds\",\"message\":\"thresholds needs at least one positive integer\",\"severity\":\"error\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"weight\",\"opts\":{},\"out\":[{\"code\":\"NEVER_BANNED\",\"field\":\"weight\",\"message\":\"weight 0 means this bond is never drawn into the 本局禁用 set\",\"severity\":\"warning\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x0000000000000000}},{\"name\":\"weight-bad\",\"opts\":{},\"out\":[{\"code\":\"BAD_NUMBER\",\"field\":\"weight\",\"message\":\"weight must be a number >= 0\",\"severity\":\"error\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0xbff0000000000000}},{\"name\":\"members-missing\",\"opts\":{},\"out\":[{\"code\":\"MISSING\",\"field\":\"members\",\"message\":\"members is missing: the bond popup lists no members\",\"severity\":\"warning\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"effect-missing\",\"opts\":{},\"out\":[{\"code\":\"NO_EFFECT\",\"field\":\"effectId\",\"message\":\"no effectId: 效果说明 still shows, but no effect record is attached\",\"severity\":\"warning\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"base_atk\":0x3fb999999999999a},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":null,\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"bb-empty\",\"opts\":{},\"out\":[{\"code\":\"NO_BB\",\"field\":\"bb\",\"message\":\"no blackboard numbers: neither the official handler nor the generic one has anything to read\",\"severity\":\"warning\"},{\"code\":\"NO_IMPLEMENTATION\",\"field\":\"genericBuffs\",\"message\":\"this is a NEW bond and genericBuffs is off: it has no battle effect at all (only counting / bans / UI)\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}},{\"name\":\"generic-no-keys\",\"opts\":{},\"out\":[{\"code\":\"NO_GENERIC_KEYS\",\"field\":\"genericBuffs\",\"message\":\"genericBuffs is on but no base_atk / atk_per_stack / base_def / def_per_stack / base_max_hp / max_hp_per_stack is set: nothing happens in battle\",\"severity\":\"warning\"}],\"rec\":{\"activeCount\":0x4000000000000000,\"activeType\":\"BATTLE\",\"baseParams\":[],\"bb\":{\"x\":0x3ff0000000000000},\"bbStr\":{},\"bondId\":\"myShip\",\"bondOrder\":0x4049000000000000,\"bondType\":\"REGULAR\",\"buffs\":[],\"countMode\":\"BOARD\",\"countsGoldenOnly\":false,\"countsHand\":false,\"desc\":\"d\",\"effectDesc\":\"d\",\"effectDescParams\":[],\"effectId\":\"e\",\"effectName\":\"n\",\"genericBuffs\":true,\"iconId\":\"icon_myShip\",\"identifier\":0x4049000000000000,\"isActiveInDeck\":false,\"isCore\":false,\"layerMilestones\":[],\"maxCount\":null,\"maxInactiveBondCount\":0xbff0000000000000,\"members\":[\"a\"],\"name\":\"n\",\"noStack\":false,\"perStackParams\":[],\"thresholdTemplate\":\"count_threshold_upward\",\"thresholds\":[0x4000000000000000,0x4010000000000000],\"visibleMembers\":[\"a\"],\"weight\":0x4024000000000000}}]",
+    "errorsCases": "[{\"issues\":[{\"severity\":\"error\"},{\"severity\":\"warning\"}],\"out\":[{\"severity\":\"error\"}]},{\"issues\":[],\"out\":[]},{\"issues\":null,\"out\":[]},{\"issues\":\"x\",\"out\":[]}]",
+    "format": "[{\"issues\":[{\"code\":\"C\",\"field\":\"f\",\"message\":\"m\",\"severity\":\"error\"},{\"code\":\"D\",\"field\":\"\",\"hint\":\"h\",\"message\":\"n\",\"severity\":\"warning\"}],\"out\":\"✘ f [C] m\\n⚠ (record) [D] n — h\"},{\"issues\":[],\"out\":\"\"},{\"issues\":null,\"out\":\"\"},{\"issues\":\"x\",\"out\":\"\"},{\"issues\":[{}],\"out\":\"⚠ (record) [undefined] undefined\"}]",
+    "threshold": "[{\"input\":null,\"out\":\"\"},{\"input\":[],\"out\":\"\"},{\"input\":[0x0000000000000000,0x4000000000000000,0x4010000000000000,\"x\"],\"out\":\"2 名 / 4 名\"},{\"input\":[0x3ff0000000000000],\"out\":\"1 名\"},{\"input\":[0x400c000000000000,0x4000000000000000],\"out\":\"2 名\"}]",
+    "bonus": "[{\"bb\":null,\"out\":\"\"},{\"bb\":{},\"out\":\"\"},{\"bb\":{\"base_atk\":0x3fb999999999999a},\"out\":\"攻击力 +10%\"},{\"bb\":{\"atk_per_stack\":0x3f847ae147ae147b},\"out\":\"攻击力 0% +1%/层\"},{\"bb\":{\"atk_per_stack\":0x3f847ae147ae147b,\"base_atk\":0x3fb999999999999a,\"base_def\":0x3fc999999999999a,\"base_max_hp\":0x3fd3333333333333,\"def_per_stack\":0x3f947ae147ae147b,\"max_hp_per_stack\":0x3f9eb851eb851eb8},\"out\":\"攻击力 +10% +1%/层 · 防御力 +20% +2%/层 · 生命上限 +30% +3%/层\"},{\"bb\":{\"atk_per_stack\":0xbf847ae147ae147b,\"base_atk\":0xbfa999999999999a},\"out\":\"攻击力 -5% -1%/层\"},{\"bb\":{\"atk_per_stack\":0x3ff0000000000000,\"base_atk\":null},\"out\":\"攻击力 0% +100%/层\"},{\"bb\":{\"base_atk\":0x3fbf972474538ef3},\"out\":\"攻击力 +12.3%\"}]",
+    "verdict": "[{\"opts\":{},\"out\":{\"kind\":\"none\",\"text\":\"没有记录\"},\"rec\":null},{\"opts\":{},\"out\":{\"kind\":\"none\",\"text\":\"新盟约且没有通用加成：只有计数、阈值、禁用抽签与界面，战斗里不加任何东西\"},\"rec\":{}},{\"opts\":{\"isOfficialId\":true},\"out\":{\"kind\":\"official\",\"text\":\"官方盟约：效果由引擎里逐条实现，数值从这条记录读 —— 改 bb 立刻生效\"},\"rec\":{}},{\"opts\":{},\"out\":{\"kind\":\"generic\",\"text\":\"新盟约：走通用加成（按 bb 的 base_*/*_per_stack 给成员加百分比）\"},\"rec\":{\"bb\":{\"base_atk\":0x3ff0000000000000},\"genericBuffs\":true}},{\"opts\":{},\"out\":{\"kind\":\"none\",\"text\":\"新盟约且没有通用加成：只有计数、阈值、禁用抽签与界面，战斗里不加任何东西\"},\"rec\":{\"bb\":{\"base_atk\":0x3ff0000000000000},\"genericBuffs\":false}},{\"opts\":{},\"out\":{\"kind\":\"none\",\"text\":\"新盟约且没有通用加成：只有计数、阈值、禁用抽签与界面，战斗里不加任何东西\"},\"rec\":{\"bb\":{},\"genericBuffs\":true}}]"
+   }
+  }
+ ]
+}

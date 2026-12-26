@@ -1,0 +1,850 @@
+{
+ "checks": [
+  {
+   "name": "pluginindex",
+   "out": "{\"entries\":[{\"class\":\"lang\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"lang-ja\",\"lang\":\"ja\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"pack\",\"status\":\"loaded\",\"version\":\"1.0.0\"},{\"class\":\"lang\",\"compatible\":true,\"description\":{\"en\":\"d\"},\"englishName\":\"N\",\"id\":\"lang-en\",\"lang\":\"en\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{\"en\":\"E\"},\"scope\":[\"personal\"],\"source\":\"pack\",\"status\":\"loaded\",\"version\":\"1.0.0\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[\"x\",\"y\"],\"bytes\":0x4059000000000000,\"class\":\"cosmetic\",\"compatible\":true,\"credits\":\"c\",\"description\":{\"en\":\"d\"},\"englishName\":\"N\",\"files\":0x4008000000000000,\"homepage\":\"https://e.x\",\"id\":\"cos-theme\",\"license\":\"MIT\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{\"en\":\"A\"},\"permissions\":[\"theme\"],\"scope\":[\"room\",\"personal\"],\"source\":\"plugin\",\"status\":\"loaded\",\"theme\":{\"vars\":{\"--bg-0\":\"#000\"}},\"unofficial\":true,\"version\":\"1.0.0\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"artBytes\":0x407f400000000000,\"bytes\":0x0000000000000000,\"class\":\"cosmetic\",\"compatible\":true,\"englishName\":\"N\",\"files\":0x0000000000000000,\"id\":\"cos-art\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"loaded\",\"unofficial\":true,\"version\":\"1.0.0\",\"vs\":\"vs2\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"artBytes\":0x0000000000000000,\"class\":\"cosmetic\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"cos-ref\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"notices\":[{\"body\":\"B\",\"id\":\"n-9\",\"title\":\"T\"}],\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"loaded\",\"unofficial\":true,\"version\":\"1.0.0\",\"vs\":\"vs3\"},{\"api\":0x4000000000000000,\"app\":\">=0.3.0\",\"bytes\":0x4045000000000000,\"class\":\"content\",\"compatible\":true,\"conflicts\":{\"c-d\":\"*\"},\"englishName\":\"N\",\"files\":0x4000000000000000,\"id\":\"cont\",\"loadAfter\":[\"a-b\"],\"loadBefore\":[\"e-f\"],\"manifest\":0x4000000000000000,\"name\":\"N\",\"permissions\":[\"data.add\"],\"priority\":0xc014000000000000,\"requires\":{\"a-b\":\">=1.0.0\"},\"scope\":[\"personal\"],\"settings\":{\"n\":{\"default\":0x3ff0000000000000,\"label\":{},\"max\":0x4000000000000000,\"min\":0x0000000000000000,\"type\":\"integer\"}},\"source\":\"plugin\",\"status\":\"planned\",\"unofficial\":true,\"version\":\"1.0.0\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"bytes\":0x401c000000000000,\"class\":\"ui\",\"compatible\":true,\"englishName\":\"N\",\"entry\":\"frame/index.html\",\"files\":0x4010000000000000,\"frameBytes\":0x4093480000000000,\"frameFiles\":{\"index.html\":\"h1\"},\"id\":\"ui-one\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"slots\":[\"hud.right\"],\"source\":\"plugin\",\"status\":\"loaded\",\"unofficial\":true,\"version\":\"1.0.0\",\"vs\":\"vs4\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"class\":\"ui\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"ui-two\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"slots\":[],\"source\":\"plugin\",\"status\":\"loaded\",\"unofficial\":true,\"version\":\"1.0.0\"},{\"api\":0x4000000000000000,\"app\":\"*\",\"class\":\"script\",\"compatible\":true,\"englishName\":\"N\",\"execution\":\"worker\",\"hash\":\"h1\",\"id\":\"scr\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"sandboxable\":true,\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"unsupported\",\"unofficial\":true,\"version\":\"1.0.0\"},{\"api\":0x4000000000000000,\"app\":\"*\",\"class\":\"script\",\"compatible\":true,\"englishName\":\"N\",\"execution\":null,\"hash\":null,\"id\":\"scr2\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"sandboxable\":false,\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"unsupported\",\"unofficial\":true,\"version\":\"1.0.0\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"class\":\"trusted\",\"compatible\":true,\"disabled\":{\"code\":\"PLUGIN_TRUST_PIN\"},\"englishName\":\"N\",\"id\":\"tr\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"unsupported\",\"unofficial\":true,\"version\":\"1.0.0\"},{\"class\":\"nope\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"odd\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"priority\":0x4008000000000000,\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"loaded\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"class\":\"content\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"notice-off\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"notices\":[{\"body\":\"B\",\"id\":\"n-2\",\"title\":\"T\"}],\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"loaded\",\"unofficial\":true,\"version\":\"1.0.0\"}],\"indexes\":[{\"api\":{\"current\":0x4000000000000000,\"min\":0x3ff0000000000000},\"app\":\"0.4.2\",\"plugins\":[],\"version\":0x3ff0000000000000},{\"api\":{\"current\":0x4000000000000000,\"min\":0x3ff0000000000000},\"app\":\"0.4.2\",\"plugins\":[{\"class\":\"lang\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"a-lang\",\"lang\":\"en\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"pack\",\"status\":\"loaded\",\"version\":\"1.0.0\"},{\"class\":\"lang\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"b-lang\",\"lang\":\"ja\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"pack\",\"status\":\"loaded\",\"version\":\"1.0.0\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"class\":\"cosmetic\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"c-cos\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"loaded\",\"unofficial\":true,\"version\":\"1.0.0\"},{\"api\":0x4000000000000000,\"app\":\"*\",\"class\":\"script\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"a-scr\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"unsupported\",\"unofficial\":true,\"version\":\"1.0.0\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"class\":\"ui\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"m-ui\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"loaded\",\"unofficial\":true,\"version\":\"1.0.0\"},{\"api\":0x3ff0000000000000,\"app\":\"*\",\"class\":\"trusted\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"z-tr\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"unsupported\",\"unofficial\":true,\"version\":\"1.0.0\"}],\"version\":0x3ff0000000000000},{\"api\":{\"current\":0x4008000000000000,\"min\":0x4000000000000000},\"app\":\"0.4.0\",\"content\":{\"vanilla\":\"vh\"},\"plugins\":[{\"api\":0x4000000000000000,\"app\":\"*\",\"bytes\":0x4008000000000000,\"class\":\"content\",\"compatible\":true,\"englishName\":\"N\",\"files\":0x3ff0000000000000,\"id\":\"n-c\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"notices\":[{\"body\":\"B\",\"id\":\"n-1\",\"title\":\"T\"},{\"body\":\"B2\",\"id\":\"n-2\",\"title\":\"T2\"}],\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"loaded\",\"unofficial\":true,\"version\":\"1.0.0\"}],\"version\":0x3ff0000000000000},{\"api\":{\"current\":0x4000000000000000,\"min\":0x3ff0000000000000},\"app\":\"0.4.2\",\"plugins\":[{\"api\":0x4000000000000000,\"app\":\"*\",\"class\":\"content\",\"compatible\":true,\"englishName\":\"N\",\"id\":\"q1\",\"manifest\":0x4000000000000000,\"name\":\"N\",\"scope\":[\"personal\"],\"source\":\"plugin\",\"status\":\"planned\",\"unofficial\":true,\"version\":\"1.0.0\"}],\"version\":0x3ff0000000000000}]}",
+   "spec": {
+    "entries": [
+     {
+      "id": "lang-ja",
+      "class": "lang",
+      "status": "loaded",
+      "source": "pack",
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": "",
+       "compatible": true,
+       "api": null,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": [],
+       "lang": "ja"
+      }
+     },
+     {
+      "id": "lang-en",
+      "class": "lang",
+      "status": "loaded",
+      "source": "pack",
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {
+        "en": "E"
+       },
+       "description": {
+        "en": "d"
+       },
+       "version": "1.0.0",
+       "app": "",
+       "compatible": true,
+       "api": null,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": [],
+       "lang": "en"
+      }
+     },
+     {
+      "id": "cos-theme",
+      "class": "cosmetic",
+      "status": "loaded",
+      "source": "plugin",
+      "bytes": 100,
+      "count": 3,
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {
+        "en": "A"
+       },
+       "description": {
+        "en": "d"
+       },
+       "version": "1.0.0",
+       "app": "*",
+       "compatible": true,
+       "api": 1,
+       "scope": [
+        "room",
+        "personal"
+       ],
+       "authors": [
+        "x",
+        "y"
+       ],
+       "credits": "c",
+       "license": "MIT",
+       "homepage": "https://e.x",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": [
+        "theme"
+       ],
+       "themeVars": {
+        "--bg-0": "#000"
+       }
+      },
+      "visual": {
+       "vs": "vs1",
+       "bytes": 0,
+       "ops": []
+      }
+     },
+     {
+      "id": "cos-art",
+      "class": "cosmetic",
+      "status": "loaded",
+      "source": "plugin",
+      "bytes": 0,
+      "count": 0,
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": "*",
+       "compatible": true,
+       "api": 1,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": []
+      },
+      "visual": {
+       "vs": "vs2",
+       "bytes": 500,
+       "ops": [
+        {
+         "op": "a"
+        }
+       ]
+      }
+     },
+     {
+      "id": "cos-ref",
+      "class": "cosmetic",
+      "status": "loaded",
+      "source": "plugin",
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": "*",
+       "compatible": true,
+       "api": 1,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": [],
+       "notices": [
+        {
+         "id": "n-9",
+         "title": "T",
+         "body": "B"
+        }
+       ]
+      },
+      "visual": {
+       "vs": "vs3",
+       "bytes": 0,
+       "ops": [
+        {
+         "op": "ref"
+        }
+       ]
+      }
+     },
+     {
+      "id": "cont",
+      "class": "content",
+      "status": "planned",
+      "source": "plugin",
+      "bytes": 42,
+      "count": 2,
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": ">=0.3.0",
+       "compatible": true,
+       "api": 2,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {
+        "a-b": ">=1.0.0"
+       },
+       "optional": {},
+       "conflicts": {
+        "c-d": "*"
+       },
+       "loadAfter": [
+        "a-b"
+       ],
+       "loadBefore": [
+        "e-f"
+       ],
+       "priority": -5,
+       "settings": {
+        "n": {
+         "type": "integer",
+         "default": 1,
+         "min": 0,
+         "max": 2,
+         "label": {}
+        }
+       },
+       "permissions": [
+        "data.add"
+       ],
+       "notices": [
+        {
+         "id": "n-1",
+         "title": "T",
+         "body": "B"
+        }
+       ]
+      }
+     },
+     {
+      "id": "ui-one",
+      "class": "ui",
+      "status": "loaded",
+      "source": "plugin",
+      "bytes": 7,
+      "count": 4,
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": "*",
+       "compatible": true,
+       "api": 1,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": []
+      },
+      "ui": {
+       "slots": [
+        "hud.right"
+       ],
+       "entry": "frame/index.html",
+       "vs": "vs4",
+       "bytes": 1234,
+       "frameFiles": {
+        "index.html": "h1"
+       }
+      }
+     },
+     {
+      "id": "ui-two",
+      "class": "ui",
+      "status": "loaded",
+      "source": "plugin",
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": "*",
+       "compatible": true,
+       "api": 1,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": []
+      },
+      "ui": {
+       "slots": [],
+       "entry": null,
+       "vs": null,
+       "bytes": "x"
+      }
+     },
+     {
+      "id": "scr",
+      "class": "script",
+      "status": "unsupported",
+      "source": "plugin",
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": "*",
+       "compatible": true,
+       "api": 2,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": []
+      },
+      "script": {
+       "sandboxable": true,
+       "lockHash": "h1",
+       "execution": "worker"
+      }
+     },
+     {
+      "id": "scr2",
+      "class": "script",
+      "status": "unsupported",
+      "source": "plugin",
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": "*",
+       "compatible": true,
+       "api": 2,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": []
+      },
+      "script": {
+       "sandboxable": false,
+       "lockHash": null
+      }
+     },
+     {
+      "id": "tr",
+      "class": "trusted",
+      "status": "unsupported",
+      "source": "plugin",
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": "*",
+       "compatible": true,
+       "api": 1,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": []
+      },
+      "disabled": {
+       "code": "PLUGIN_TRUST_PIN"
+      }
+     },
+     {
+      "id": "odd",
+      "class": "nope",
+      "status": "loaded",
+      "source": "plugin",
+      "bytes": "x",
+      "count": "y",
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "",
+       "app": "",
+       "compatible": true,
+       "api": null,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 3,
+       "settings": {},
+       "permissions": []
+      }
+     },
+     {
+      "id": "notice-off",
+      "class": "content",
+      "status": "loaded",
+      "source": "plugin",
+      "manifest": {
+       "manifest": 2,
+       "name": "N",
+       "englishName": "N",
+       "names": {},
+       "description": {},
+       "version": "1.0.0",
+       "app": "*",
+       "compatible": true,
+       "api": 1,
+       "scope": [
+        "personal"
+       ],
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "homepage": "",
+       "requires": {},
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": 0,
+       "settings": {},
+       "permissions": [],
+       "notices": [
+        {
+         "id": "n-2",
+         "title": "T",
+         "body": "B"
+        }
+       ]
+      }
+     }
+    ],
+    "indexes": [
+     [
+      [],
+      null
+     ],
+     [
+      [
+       {
+        "id": "z-tr",
+        "class": "trusted",
+        "status": "unsupported",
+        "source": "plugin",
+        "manifest": {
+         "manifest": 2,
+         "name": "N",
+         "englishName": "N",
+         "names": {},
+         "description": {},
+         "version": "1.0.0",
+         "app": "*",
+         "compatible": true,
+         "api": 1,
+         "scope": [
+          "personal"
+         ],
+         "authors": [],
+         "credits": "",
+         "license": "",
+         "homepage": "",
+         "requires": {},
+         "optional": {},
+         "conflicts": {},
+         "loadAfter": [],
+         "loadBefore": [],
+         "priority": 0,
+         "settings": {},
+         "permissions": []
+        }
+       },
+       {
+        "id": "b-lang",
+        "class": "lang",
+        "status": "loaded",
+        "source": "pack",
+        "manifest": {
+         "manifest": 2,
+         "name": "N",
+         "englishName": "N",
+         "names": {},
+         "description": {},
+         "version": "1.0.0",
+         "app": "",
+         "compatible": true,
+         "api": null,
+         "scope": [
+          "personal"
+         ],
+         "authors": [],
+         "credits": "",
+         "license": "",
+         "homepage": "",
+         "requires": {},
+         "optional": {},
+         "conflicts": {},
+         "loadAfter": [],
+         "loadBefore": [],
+         "priority": 0,
+         "settings": {},
+         "permissions": [],
+         "lang": "ja"
+        }
+       },
+       {
+        "id": "a-lang",
+        "class": "lang",
+        "status": "loaded",
+        "source": "pack",
+        "manifest": {
+         "manifest": 2,
+         "name": "N",
+         "englishName": "N",
+         "names": {},
+         "description": {},
+         "version": "1.0.0",
+         "app": "",
+         "compatible": true,
+         "api": null,
+         "scope": [
+          "personal"
+         ],
+         "authors": [],
+         "credits": "",
+         "license": "",
+         "homepage": "",
+         "requires": {},
+         "optional": {},
+         "conflicts": {},
+         "loadAfter": [],
+         "loadBefore": [],
+         "priority": 0,
+         "settings": {},
+         "permissions": [],
+         "lang": "en"
+        }
+       },
+       {
+        "id": "m-ui",
+        "class": "ui",
+        "status": "loaded",
+        "source": "plugin",
+        "manifest": {
+         "manifest": 2,
+         "name": "N",
+         "englishName": "N",
+         "names": {},
+         "description": {},
+         "version": "1.0.0",
+         "app": "*",
+         "compatible": true,
+         "api": 1,
+         "scope": [
+          "personal"
+         ],
+         "authors": [],
+         "credits": "",
+         "license": "",
+         "homepage": "",
+         "requires": {},
+         "optional": {},
+         "conflicts": {},
+         "loadAfter": [],
+         "loadBefore": [],
+         "priority": 0,
+         "settings": {},
+         "permissions": []
+        }
+       },
+       {
+        "id": "c-cos",
+        "class": "cosmetic",
+        "status": "loaded",
+        "source": "plugin",
+        "manifest": {
+         "manifest": 2,
+         "name": "N",
+         "englishName": "N",
+         "names": {},
+         "description": {},
+         "version": "1.0.0",
+         "app": "*",
+         "compatible": true,
+         "api": 1,
+         "scope": [
+          "personal"
+         ],
+         "authors": [],
+         "credits": "",
+         "license": "",
+         "homepage": "",
+         "requires": {},
+         "optional": {},
+         "conflicts": {},
+         "loadAfter": [],
+         "loadBefore": [],
+         "priority": 0,
+         "settings": {},
+         "permissions": []
+        }
+       },
+       {
+        "id": "a-scr",
+        "class": "script",
+        "status": "unsupported",
+        "source": "plugin",
+        "manifest": {
+         "manifest": 2,
+         "name": "N",
+         "englishName": "N",
+         "names": {},
+         "description": {},
+         "version": "1.0.0",
+         "app": "*",
+         "compatible": true,
+         "api": 2,
+         "scope": [
+          "personal"
+         ],
+         "authors": [],
+         "credits": "",
+         "license": "",
+         "homepage": "",
+         "requires": {},
+         "optional": {},
+         "conflicts": {},
+         "loadAfter": [],
+         "loadBefore": [],
+         "priority": 0,
+         "settings": {},
+         "permissions": []
+        }
+       }
+      ],
+      {}
+     ],
+     [
+      [
+       {
+        "id": "n-c",
+        "class": "content",
+        "status": "loaded",
+        "source": "plugin",
+        "bytes": 3,
+        "count": 1,
+        "manifest": {
+         "manifest": 2,
+         "name": "N",
+         "englishName": "N",
+         "names": {},
+         "description": {},
+         "version": "1.0.0",
+         "app": "*",
+         "compatible": true,
+         "api": 2,
+         "scope": [
+          "personal"
+         ],
+         "authors": [],
+         "credits": "",
+         "license": "",
+         "homepage": "",
+         "requires": {},
+         "optional": {},
+         "conflicts": {},
+         "loadAfter": [],
+         "loadBefore": [],
+         "priority": 0,
+         "settings": {},
+         "permissions": [],
+         "notices": [
+          {
+           "id": "n-1",
+           "title": "T",
+           "body": "B"
+          },
+          {
+           "id": "n-2",
+           "title": "T2",
+           "body": "B2"
+          }
+         ]
+        }
+       }
+      ],
+      {
+       "app": "0.4.0",
+       "api": {
+        "current": 3,
+        "min": 2
+       },
+       "vanilla": "vh"
+      }
+     ],
+     [
+      [
+       {
+        "id": "q1",
+        "class": "content",
+        "status": "planned",
+        "source": "plugin",
+        "manifest": {
+         "manifest": 2,
+         "name": "N",
+         "englishName": "N",
+         "names": {},
+         "description": {},
+         "version": "1.0.0",
+         "app": "*",
+         "compatible": true,
+         "api": 2,
+         "scope": [
+          "personal"
+         ],
+         "authors": [],
+         "credits": "",
+         "license": "",
+         "homepage": "",
+         "requires": {},
+         "optional": {},
+         "conflicts": {},
+         "loadAfter": [],
+         "loadBefore": [],
+         "priority": 0,
+         "settings": {},
+         "permissions": []
+        }
+       }
+      ],
+      {
+       "vanilla": ""
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

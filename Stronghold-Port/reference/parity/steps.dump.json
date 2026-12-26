@@ -1,0 +1,1141 @@
+{
+ "checks": [
+  {
+   "name": "steps",
+   "out": "{\"bursts\":[{\"out\":\"0x4050000000000000\",\"value\":null},{\"out\":\"0x4050000000000000\",\"value\":0x0000000000000000},{\"out\":\"0x4050000000000000\",\"value\":0x4014000000000000},{\"out\":\"0x4059000000000000\",\"value\":0x4024000000000000},{\"out\":\"0x4050000000000000\",\"value\":0xbff0000000000000},{\"out\":\"0x4050000000000000\",\"value\":0x401999999999999a},{\"out\":\"0x4084000000000000\",\"value\":0x4050000000000000},{\"out\":\"0x40c3880000000000\",\"value\":0x408f400000000000},{\"out\":\"0x4050000000000000\",\"value\":\"5\"},{\"out\":\"0x4050000000000000\",\"value\":\"abc\"},{\"out\":\"0x4050000000000000\",\"value\":true},{\"out\":\"0x4050000000000000\",\"value\":false},{\"out\":\"0x4050000000000000\",\"value\":\"Infinity\"},{\"out\":\"0x4050000000000000\",\"value\":{}}],\"constants\":\"{\\\"STEP_PER_TICK\\\":0x4020000000000000,\\\"STEP_TICK\\\":0x3fa1111111111111}\",\"stepKeys\":[{\"key\":\"interval\",\"out\":\"true\"},{\"key\":\"a.interval\",\"out\":\"true\"},{\"key\":\"a@interval\",\"out\":\"true\"},{\"key\":\"interval2\",\"out\":\"false\"},{\"key\":\"xinterval\",\"out\":\"false\"},{\"key\":\".interval\",\"out\":\"true\"},{\"key\":\"interval.\",\"out\":\"false\"},{\"key\":\"INTERVAL\",\"out\":\"false\"},{\"key\":\"cost\",\"out\":\"true\"},{\"key\":\"a.cost\",\"out\":\"true\"},{\"key\":\"a@cost\",\"out\":\"false\"},{\"key\":\"cost2\",\"out\":\"false\"},{\"key\":\"xcost\",\"out\":\"false\"},{\"key\":\".cost\",\"out\":\"true\"},{\"key\":\"cost.\",\"out\":\"false\"},{\"key\":\"costly\",\"out\":\"false\"},{\"key\":\"coin_cnt\",\"out\":\"true\"},{\"key\":\"coin_cnt2\",\"out\":\"false\"},{\"key\":\"period\",\"out\":\"true\"},{\"key\":\"a.period\",\"out\":\"true\"},{\"key\":\"a@period\",\"out\":\"true\"},{\"key\":\"periods\",\"out\":\"false\"},{\"key\":\"\",\"out\":\"false\"},{\"key\":null,\"out\":\"false\"},{\"key\":0x4014000000000000,\"out\":\"false\"},{\"key\":true,\"out\":\"false\"}],\"steps\":[{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":0x0000000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0xbff0000000000000\",\"value\":0xbff0000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fb999999999999a\",\"value\":0x3fb999999999999a},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3f9eb851eb851eb8\",\"value\":0x3f9eb851eb851eb8},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f9e9e1b089a0275},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f9999999999999a},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f947ae147ae147b},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f847ae147ae147b},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f689374bc6a7efa},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3fa1111111111111},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f6b4784230fcf81},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x4000000000000000\",\"value\":0x4000000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x41cdcd6500000000\",\"value\":0x41cdcd6500000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":\"0\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0xbff0000000000000\",\"value\":\"-1\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"0.02\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x4030000000000000\",\"value\":\"0x10\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":\" 0.02 \"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"abc\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":\"\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":\"  \"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"Infinity\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"-Infinity\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3ff0000000000000\",\"value\":true},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":false},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":null},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":[]},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x4014000000000000\",\"value\":[0x4014000000000000]},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":{}},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x0000000000000000\",\"value\":0x0000000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0xbff0000000000000\",\"value\":0xbff0000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fb999999999999a\",\"value\":0x3fb999999999999a},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3f9eb851eb851eb8\",\"value\":0x3f9eb851eb851eb8},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3f9e9e1b089a0275\",\"value\":0x3f9e9e1b089a0275},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3f9999999999999a\",\"value\":0x3f9999999999999a},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f947ae147ae147b},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f847ae147ae147b},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f689374bc6a7efa},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3fa1111111111111},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f6b4784230fcf81},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x4000000000000000\",\"value\":0x4000000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x41cdcd6500000000\",\"value\":0x41cdcd6500000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x0000000000000000\",\"value\":\"0\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0xbff0000000000000\",\"value\":\"-1\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"0.02\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x4030000000000000\",\"value\":\"0x10\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":\" 0.02 \"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"abc\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x0000000000000000\",\"value\":\"\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x0000000000000000\",\"value\":\"  \"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"Infinity\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"-Infinity\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3ff0000000000000\",\"value\":true},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x0000000000000000\",\"value\":false},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x0000000000000000\",\"value\":null},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x0000000000000000\",\"value\":[]},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x4014000000000000\",\"value\":[0x4014000000000000]},{\"fallback\":null,\"hasFallback\":false,\"key\":\"atk_interval\",\"out\":\"0x3fa1111111111111\",\"value\":{}},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x0000000000000000\",\"value\":0x0000000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0xbff0000000000000\",\"value\":0xbff0000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fb999999999999a\",\"value\":0x3fb999999999999a},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":0x3f9eb851eb851eb8},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":0x3f9e9e1b089a0275},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":0x3f9999999999999a},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":0x3f947ae147ae147b},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":0x3f847ae147ae147b},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":0x3f689374bc6a7efa},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":0x3fa1111111111111},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":0x3f6b4784230fcf81},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x4000000000000000\",\"value\":0x4000000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x41cdcd6500000000\",\"value\":0x41cdcd6500000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x0000000000000000\",\"value\":\"0\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0xbff0000000000000\",\"value\":\"-1\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":\"0.02\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x4030000000000000\",\"value\":\"0x10\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa999999999999a\",\"value\":\" 0.02 \"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa1111111111111\",\"value\":\"abc\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x0000000000000000\",\"value\":\"\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x0000000000000000\",\"value\":\"  \"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa1111111111111\",\"value\":\"Infinity\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa1111111111111\",\"value\":\"-Infinity\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3ff0000000000000\",\"value\":true},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x0000000000000000\",\"value\":false},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x0000000000000000\",\"value\":null},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x0000000000000000\",\"value\":[]},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x4014000000000000\",\"value\":[0x4014000000000000]},{\"fallback\":null,\"hasFallback\":false,\"key\":\"cost\",\"out\":\"0x3fa1111111111111\",\"value\":{}},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x0000000000000000\",\"value\":0x0000000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0xbff0000000000000\",\"value\":0xbff0000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3fb999999999999a\",\"value\":0x3fb999999999999a},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3f9eb851eb851eb8\",\"value\":0x3f9eb851eb851eb8},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3f9e9e1b089a0275\",\"value\":0x3f9e9e1b089a0275},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3f9999999999999a\",\"value\":0x3f9999999999999a},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3f947ae147ae147b\",\"value\":0x3f947ae147ae147b},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3f847ae147ae147b\",\"value\":0x3f847ae147ae147b},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f689374bc6a7efa},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3fa1111111111111\",\"value\":0x3fa1111111111111},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3fa1111111111111\",\"value\":0x3f6b4784230fcf81},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x4000000000000000\",\"value\":0x4000000000000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x41cdcd6500000000\",\"value\":0x41cdcd6500000000},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x0000000000000000\",\"value\":\"0\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0xbff0000000000000\",\"value\":\"-1\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3f947ae147ae147b\",\"value\":\"0.02\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x4030000000000000\",\"value\":\"0x10\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3f947ae147ae147b\",\"value\":\" 0.02 \"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3fa1111111111111\",\"value\":\"abc\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x0000000000000000\",\"value\":\"\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x0000000000000000\",\"value\":\"  \"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3fa1111111111111\",\"value\":\"Infinity\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3fa1111111111111\",\"value\":\"-Infinity\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3ff0000000000000\",\"value\":true},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x0000000000000000\",\"value\":false},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x0000000000000000\",\"value\":null},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x0000000000000000\",\"value\":[]},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x4014000000000000\",\"value\":[0x4014000000000000]},{\"fallback\":null,\"hasFallback\":false,\"key\":\"unknown\",\"out\":\"0x3fa1111111111111\",\"value\":{}},{\"fallback\":0x3fe0000000000000,\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fe0000000000000\",\"value\":\"abc\"},{\"fallback\":\"0.2\",\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fc999999999999a\",\"value\":\"abc\"},{\"fallback\":\"x\",\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"abc\"},{\"fallback\":null,\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":\"abc\"},{\"fallback\":{},\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"abc\"},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":\"abc\"},{\"fallback\":0x3fe0000000000000,\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fe0000000000000\",\"value\":{}},{\"fallback\":\"0.2\",\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fc999999999999a\",\"value\":{}},{\"fallback\":\"x\",\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":{}},{\"fallback\":null,\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":{}},{\"fallback\":{},\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":{}},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":{}},{\"fallback\":0x3fe0000000000000,\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fe0000000000000\",\"value\":[0x3ff0000000000000,0x4000000000000000]},{\"fallback\":\"0.2\",\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fc999999999999a\",\"value\":[0x3ff0000000000000,0x4000000000000000]},{\"fallback\":\"x\",\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":[0x3ff0000000000000,0x4000000000000000]},{\"fallback\":null,\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x0000000000000000\",\"value\":[0x3ff0000000000000,0x4000000000000000]},{\"fallback\":{},\"hasFallback\":true,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":[0x3ff0000000000000,0x4000000000000000]},{\"fallback\":null,\"hasFallback\":false,\"key\":\"interval\",\"out\":\"0x3fa1111111111111\",\"value\":[0x3ff0000000000000,0x4000000000000000]}]}",
+   "spec": {
+    "constants": "{\"STEP_PER_TICK\":0x4020000000000000,\"STEP_TICK\":0x3fa1111111111111}",
+    "stepKeys": [
+     {
+      "key": "interval",
+      "out": "true"
+     },
+     {
+      "key": "a.interval",
+      "out": "true"
+     },
+     {
+      "key": "a@interval",
+      "out": "true"
+     },
+     {
+      "key": "interval2",
+      "out": "false"
+     },
+     {
+      "key": "xinterval",
+      "out": "false"
+     },
+     {
+      "key": ".interval",
+      "out": "true"
+     },
+     {
+      "key": "interval.",
+      "out": "false"
+     },
+     {
+      "key": "INTERVAL",
+      "out": "false"
+     },
+     {
+      "key": "cost",
+      "out": "true"
+     },
+     {
+      "key": "a.cost",
+      "out": "true"
+     },
+     {
+      "key": "a@cost",
+      "out": "false"
+     },
+     {
+      "key": "cost2",
+      "out": "false"
+     },
+     {
+      "key": "xcost",
+      "out": "false"
+     },
+     {
+      "key": ".cost",
+      "out": "true"
+     },
+     {
+      "key": "cost.",
+      "out": "false"
+     },
+     {
+      "key": "costly",
+      "out": "false"
+     },
+     {
+      "key": "coin_cnt",
+      "out": "true"
+     },
+     {
+      "key": "coin_cnt2",
+      "out": "false"
+     },
+     {
+      "key": "period",
+      "out": "true"
+     },
+     {
+      "key": "a.period",
+      "out": "true"
+     },
+     {
+      "key": "a@period",
+      "out": "true"
+     },
+     {
+      "key": "periods",
+      "out": "false"
+     },
+     {
+      "key": "",
+      "out": "false"
+     },
+     {
+      "key": null,
+      "out": "false"
+     },
+     {
+      "key": 5,
+      "out": "false"
+     },
+     {
+      "key": true,
+      "out": "false"
+     }
+    ],
+    "steps": [
+     {
+      "key": "interval",
+      "value": 0,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": -1,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0xbff0000000000000"
+     },
+     {
+      "key": "interval",
+      "value": 0.1,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fb999999999999a"
+     },
+     {
+      "key": "interval",
+      "value": 0.03,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f9eb851eb851eb8"
+     },
+     {
+      "key": "interval",
+      "value": 0.0299,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": 0.025,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": 0.02,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": 0.01,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": 0.003,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": 0.03333333333333333,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": 0.00333,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": 2,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": 1000000000,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x41cdcd6500000000"
+     },
+     {
+      "key": "interval",
+      "value": "0",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": "-1",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0xbff0000000000000"
+     },
+     {
+      "key": "interval",
+      "value": "0.02",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": "0x10",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4030000000000000"
+     },
+     {
+      "key": "interval",
+      "value": " 0.02 ",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": "abc",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": "",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": "  ",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": "Infinity",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": "-Infinity",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": true,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3ff0000000000000"
+     },
+     {
+      "key": "interval",
+      "value": false,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": null,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": [],
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": [
+       5
+      ],
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4014000000000000"
+     },
+     {
+      "key": "interval",
+      "value": {},
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": -1,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0xbff0000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0.1,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fb999999999999a"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0.03,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f9eb851eb851eb8"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0.0299,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f9e9e1b089a0275"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0.025,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f9999999999999a"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0.02,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0.01,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0.003,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0.03333333333333333,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": 0.00333,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": 2,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4000000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": 1000000000,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x41cdcd6500000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": "0",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": "-1",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0xbff0000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": "0.02",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": "0x10",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4030000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": " 0.02 ",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": "abc",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": "",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": "  ",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": "Infinity",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": "-Infinity",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "atk_interval",
+      "value": true,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3ff0000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": false,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": null,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": [],
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": [
+       5
+      ],
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4014000000000000"
+     },
+     {
+      "key": "atk_interval",
+      "value": {},
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "cost",
+      "value": 0,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "cost",
+      "value": -1,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0xbff0000000000000"
+     },
+     {
+      "key": "cost",
+      "value": 0.1,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fb999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": 0.03,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": 0.0299,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": 0.025,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": 0.02,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": 0.01,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": 0.003,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": 0.03333333333333333,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": 0.00333,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": 2,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4000000000000000"
+     },
+     {
+      "key": "cost",
+      "value": 1000000000,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x41cdcd6500000000"
+     },
+     {
+      "key": "cost",
+      "value": "0",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "cost",
+      "value": "-1",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0xbff0000000000000"
+     },
+     {
+      "key": "cost",
+      "value": "0.02",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": "0x10",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4030000000000000"
+     },
+     {
+      "key": "cost",
+      "value": " 0.02 ",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa999999999999a"
+     },
+     {
+      "key": "cost",
+      "value": "abc",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "cost",
+      "value": "",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "cost",
+      "value": "  ",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "cost",
+      "value": "Infinity",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "cost",
+      "value": "-Infinity",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "cost",
+      "value": true,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3ff0000000000000"
+     },
+     {
+      "key": "cost",
+      "value": false,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "cost",
+      "value": null,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "cost",
+      "value": [],
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "cost",
+      "value": [
+       5
+      ],
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4014000000000000"
+     },
+     {
+      "key": "cost",
+      "value": {},
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "unknown",
+      "value": 0,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": -1,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0xbff0000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": 0.1,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fb999999999999a"
+     },
+     {
+      "key": "unknown",
+      "value": 0.03,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f9eb851eb851eb8"
+     },
+     {
+      "key": "unknown",
+      "value": 0.0299,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f9e9e1b089a0275"
+     },
+     {
+      "key": "unknown",
+      "value": 0.025,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f9999999999999a"
+     },
+     {
+      "key": "unknown",
+      "value": 0.02,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f947ae147ae147b"
+     },
+     {
+      "key": "unknown",
+      "value": 0.01,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f847ae147ae147b"
+     },
+     {
+      "key": "unknown",
+      "value": 0.003,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "unknown",
+      "value": 0.03333333333333333,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "unknown",
+      "value": 0.00333,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "unknown",
+      "value": 2,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4000000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": 1000000000,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x41cdcd6500000000"
+     },
+     {
+      "key": "unknown",
+      "value": "0",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": "-1",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0xbff0000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": "0.02",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f947ae147ae147b"
+     },
+     {
+      "key": "unknown",
+      "value": "0x10",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4030000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": " 0.02 ",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3f947ae147ae147b"
+     },
+     {
+      "key": "unknown",
+      "value": "abc",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "unknown",
+      "value": "",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": "  ",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": "Infinity",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "unknown",
+      "value": "-Infinity",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "unknown",
+      "value": true,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3ff0000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": false,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": null,
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": [],
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": [
+       5
+      ],
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x4014000000000000"
+     },
+     {
+      "key": "unknown",
+      "value": {},
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": "abc",
+      "hasFallback": true,
+      "fallback": 0.5,
+      "out": "0x3fe0000000000000"
+     },
+     {
+      "key": "interval",
+      "value": "abc",
+      "hasFallback": true,
+      "fallback": "0.2",
+      "out": "0x3fc999999999999a"
+     },
+     {
+      "key": "interval",
+      "value": "abc",
+      "hasFallback": true,
+      "fallback": "x",
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": "abc",
+      "hasFallback": true,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": "abc",
+      "hasFallback": true,
+      "fallback": {},
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": "abc",
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": {},
+      "hasFallback": true,
+      "fallback": 0.5,
+      "out": "0x3fe0000000000000"
+     },
+     {
+      "key": "interval",
+      "value": {},
+      "hasFallback": true,
+      "fallback": "0.2",
+      "out": "0x3fc999999999999a"
+     },
+     {
+      "key": "interval",
+      "value": {},
+      "hasFallback": true,
+      "fallback": "x",
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": {},
+      "hasFallback": true,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": {},
+      "hasFallback": true,
+      "fallback": {},
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": {},
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": [
+       1,
+       2
+      ],
+      "hasFallback": true,
+      "fallback": 0.5,
+      "out": "0x3fe0000000000000"
+     },
+     {
+      "key": "interval",
+      "value": [
+       1,
+       2
+      ],
+      "hasFallback": true,
+      "fallback": "0.2",
+      "out": "0x3fc999999999999a"
+     },
+     {
+      "key": "interval",
+      "value": [
+       1,
+       2
+      ],
+      "hasFallback": true,
+      "fallback": "x",
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": [
+       1,
+       2
+      ],
+      "hasFallback": true,
+      "fallback": null,
+      "out": "0x0000000000000000"
+     },
+     {
+      "key": "interval",
+      "value": [
+       1,
+       2
+      ],
+      "hasFallback": true,
+      "fallback": {},
+      "out": "0x3fa1111111111111"
+     },
+     {
+      "key": "interval",
+      "value": [
+       1,
+       2
+      ],
+      "hasFallback": false,
+      "fallback": null,
+      "out": "0x3fa1111111111111"
+     }
+    ],
+    "bursts": [
+     {
+      "value": null,
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": 0,
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": 5,
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": 10,
+      "out": "0x4059000000000000"
+     },
+     {
+      "value": -1,
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": 6.4,
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": 64,
+      "out": "0x4084000000000000"
+     },
+     {
+      "value": 1000,
+      "out": "0x40c3880000000000"
+     },
+     {
+      "value": "5",
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": "abc",
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": true,
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": false,
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": "Infinity",
+      "out": "0x4050000000000000"
+     },
+     {
+      "value": {},
+      "out": "0x4050000000000000"
+     }
+    ]
+   }
+  }
+ ]
+}

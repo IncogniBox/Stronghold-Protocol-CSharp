@@ -1,0 +1,1151 @@
+{
+ "items": [
+  {
+   "name": "sp.0.pick.0",
+   "want": "{\"error\":\"WRONG_PHASE\"}"
+  },
+  {
+   "name": "sp.0.state",
+   "want": "{\"picks\":[],\"taken\":[]}"
+  },
+  {
+   "name": "sp.1.pick.0",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "sp.1.state",
+   "want": "{\"picks\":[[\"p0\",0x0000000000000000]],\"taken\":[[\"0\",\"p0\"]]}"
+  },
+  {
+   "name": "sp.2.pick.0",
+   "want": "{\"error\":\"ELIMINATED\"}"
+  },
+  {
+   "name": "sp.2.state",
+   "want": "{\"picks\":[],\"taken\":[]}"
+  },
+  {
+   "name": "sp.3.pick.0",
+   "want": "{\"error\":\"ALREADY\"}"
+  },
+  {
+   "name": "sp.3.state",
+   "want": "{\"picks\":[[\"p0\",0x3ff0000000000000]],\"taken\":[[\"1\",\"p0\"]]}"
+  },
+  {
+   "name": "sp.4.pick.0",
+   "want": "{\"error\":\"NOT_YOUR_TURN\"}"
+  },
+  {
+   "name": "sp.4.state",
+   "want": "{\"picks\":[],\"taken\":[]}"
+  },
+  {
+   "name": "sp.5.pick.0",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "sp.5.pick.1",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "sp.5.pick.2",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "sp.5.state",
+   "want": "{\"picks\":[],\"taken\":[]}"
+  },
+  {
+   "name": "sp.6.available.0",
+   "want": "true"
+  },
+  {
+   "name": "sp.6.available.1",
+   "want": "false"
+  },
+  {
+   "name": "sp.6.pick.2",
+   "want": "{\"error\":\"SOLD_OUT\"}"
+  },
+  {
+   "name": "sp.6.state",
+   "want": "{\"picks\":[],\"taken\":[]}"
+  },
+  {
+   "name": "sp.7.available.0",
+   "want": "true"
+  },
+  {
+   "name": "sp.7.pick.1",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "sp.7.pick.2",
+   "want": "{\"error\":\"ALREADY\"}"
+  },
+  {
+   "name": "sp.7.state",
+   "want": "{\"picks\":[[\"p0\",0x3ff0000000000000]],\"taken\":[[\"1\",\"p0\"]]}"
+  },
+  {
+   "name": "sp.8.available.0",
+   "want": "false"
+  },
+  {
+   "name": "sp.8.pick.1",
+   "want": "{\"error\":\"SOLD_OUT\"}"
+  },
+  {
+   "name": "sp.8.state",
+   "want": "{\"picks\":[],\"taken\":[[\"0\",\"p1\"]]}"
+  },
+  {
+   "name": "sp.9.pick.0",
+   "want": "{\"error\":\"NOT_YOUR_TURN\"}"
+  },
+  {
+   "name": "sp.9.state",
+   "want": "{\"picks\":[],\"taken\":[]}"
+  },
+  {
+   "name": "bounty.0",
+   "want": "{\"bounties\":[{\"card\":{\"coin\":0x4008000000000000,\"count\":0x4014000000000000,\"desc\":\"描述\",\"effectId\":null,\"enemyKey\":\"enemy_1422_lrsldr\",\"multiRound\":false,\"name\":\"悬赏A\",\"payout\":\"perfect\",\"rounds\":0x3ff0000000000000,\"tier\":0x4000000000000000},\"id\":\"bounty:51\",\"roundsLeft\":0x3ff0000000000000}],\"ret\":\"bounty:51\"}"
+  },
+  {
+   "name": "bounty.1",
+   "want": "{\"bounties\":[{\"card\":{\"coin\":0x0000000000000000,\"count\":0x3ff0000000000000,\"desc\":\"\",\"effectId\":null,\"enemyKey\":\"enemy_1422_lrsldr\",\"multiRound\":true,\"name\":\"悬赏\",\"payout\":\"kill\",\"rounds\":0x4000000000000000,\"tier\":0x3ff0000000000000},\"id\":\"bounty:51\",\"roundsLeft\":0x4000000000000000}],\"ret\":\"bounty:51\"}"
+  },
+  {
+   "name": "bounty.2",
+   "want": "{\"bounties\":[{\"card\":{\"coin\":0x0000000000000000,\"count\":0x4034000000000000,\"desc\":\"\",\"effectId\":null,\"enemyKey\":\"enemy_1005_yokai\",\"multiRound\":true,\"name\":\"悬赏\",\"payout\":\"kill\",\"rounds\":0x4000000000000000,\"tier\":0x3ff0000000000000},\"id\":\"bounty:51\",\"roundsLeft\":0x4000000000000000}],\"ret\":\"bounty:51\"}"
+  },
+  {
+   "name": "bounty.3",
+   "want": "{\"bounties\":[],\"ret\":null}"
+  },
+  {
+   "name": "bounty.4",
+   "want": "{\"bounties\":[{\"card\":{\"coin\":0x0000000000000000,\"count\":0x3ff0000000000000,\"desc\":\"\",\"effectId\":null,\"enemyKey\":\"enemy_1422_lrsldr\",\"multiRound\":false,\"name\":\"悬赏\",\"payout\":\"kill\",\"rounds\":0x3ff0000000000000,\"tier\":0x3ff0000000000000},\"id\":\"bounty:51\",\"roundsLeft\":0x3ff0000000000000}],\"ret\":\"bounty:51\"}"
+  },
+  {
+   "name": "rollItem.0",
+   "want": "\"chess_item_6_01_e_a\""
+  },
+  {
+   "name": "rollItem.1",
+   "want": "\"chess_item_2_01_e_a\""
+  },
+  {
+   "name": "rollItem.2",
+   "want": "\"chess_item_3_07_e_a\""
+  },
+  {
+   "name": "rollItem.3",
+   "want": "null"
+  },
+  {
+   "name": "rollItem.4",
+   "want": "null"
+  },
+  {
+   "name": "rollItem.5",
+   "want": "\"chess_item_2_05_e_a\""
+  },
+  {
+   "name": "rollItem.6",
+   "want": "\"chess_item_3_07_e_a\""
+  },
+  {
+   "name": "rollItem.7",
+   "want": "\"chess_item_2_06_e_a\""
+  },
+  {
+   "name": "rollItem.8",
+   "want": "\"chess_item_1_04_e_a\""
+  },
+  {
+   "name": "rollItem.9",
+   "want": "\"chess_item_5_05_e_a\""
+  },
+  {
+   "name": "rollItem.10",
+   "want": "\"chess_item_3_09_e_a\""
+  },
+  {
+   "name": "rollItem.11",
+   "want": "\"chess_item_6_07_e_a\""
+  },
+  {
+   "name": "rollItem.12",
+   "want": "\"chess_item_1_01_e_a\""
+  },
+  {
+   "name": "rollItem.13",
+   "want": "\"chess_item_2_01_e_a\""
+  },
+  {
+   "name": "rollPool.0",
+   "want": "{\"id\":\"chess_item_1_05_e_a\",\"kind\":\"item\"}"
+  },
+  {
+   "name": "rollPool.1",
+   "want": "{\"id\":\"chess_item_2_02_e_a\",\"kind\":\"item\"}"
+  },
+  {
+   "name": "rollPool.2",
+   "want": "{\"golden\":false,\"id\":\"chess_char_3_05_a\",\"kind\":\"chess\"}"
+  },
+  {
+   "name": "rollPool.3",
+   "want": "{\"golden\":false,\"id\":\"chess_char_1_19_a\",\"kind\":\"chess\"}"
+  },
+  {
+   "name": "rollPool.4",
+   "want": "{\"golden\":false,\"id\":\"chess_char_1_07_a\",\"kind\":\"chess\"}"
+  },
+  {
+   "name": "rollPool.5",
+   "want": "{\"golden\":false,\"id\":\"chess_char_3_11_a\",\"kind\":\"chess\"}"
+  },
+  {
+   "name": "rollPool.6",
+   "want": "{\"golden\":true,\"id\":\"chess_char_4_01_b\",\"kind\":\"chess\"}"
+  },
+  {
+   "name": "rollPool.7",
+   "want": "null"
+  },
+  {
+   "name": "rollPool.8",
+   "want": "{\"golden\":false,\"id\":\"chess_char_3_05_a\",\"kind\":\"chess\"}"
+  },
+  {
+   "name": "rollPool.9",
+   "want": "{\"golden\":false,\"id\":\"chess_char_3_05_a\",\"kind\":\"chess\"}"
+  },
+  {
+   "name": "pc.0",
+   "want": "{\"bounties\":[],\"log\":[[\"dirty\",\"p0\"]],\"personalChoice\":{\"cards\":[{\"coin\":0x4014000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"id\":\"bc_4\"},{\"coin\":0x4010000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"id\":\"bc_3\"},{\"coin\":0x4008000000000000,\"enemyKey\":\"enemy_1005_yokai\",\"id\":\"bc_2\"}],\"id\":\"M1.choice.1\",\"round\":0x4014000000000000,\"sourceItemId\":\"item_whip\"},\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "pc.1",
+   "want": "{\"bounties\":[],\"log\":[],\"personalChoice\":null,\"ret\":{\"error\":\"WRONG_PHASE\"}}"
+  },
+  {
+   "name": "pc.2",
+   "want": "{\"bounties\":[],\"log\":[],\"personalChoice\":null,\"ret\":{\"detail\":\"ready\",\"error\":\"WRONG_PHASE\"}}"
+  },
+  {
+   "name": "pc.3",
+   "want": "{\"bounties\":[],\"log\":[],\"personalChoice\":{\"cards\":[],\"id\":\"x\",\"round\":0x4014000000000000},\"ret\":{\"detail\":\"请先完成当前教鞭选择\",\"error\":\"BAD_TARGET\"}}"
+  },
+  {
+   "name": "pc.4",
+   "want": "{\"bounties\":[],\"log\":[],\"personalChoice\":null,\"ret\":{\"detail\":\"当前没有可用的战术特训\",\"error\":\"BAD_TARGET\"}}"
+  },
+  {
+   "name": "pc.5",
+   "want": "{\"bounties\":[],\"log\":[],\"personalChoice\":{\"cards\":[{\"coin\":0x4000000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"id\":\"bc_1\"},{\"coin\":0x4008000000000000,\"enemyKey\":\"enemy_1005_yokai\",\"id\":\"bc_2\"},{\"coin\":0x4010000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"id\":\"bc_3\"}],\"id\":\"M1.choice.1\",\"round\":0x4014000000000000},\"ret\":{\"error\":\"BAD_TARGET\"}}"
+  },
+  {
+   "name": "pc.6",
+   "want": "{\"bounties\":[],\"log\":[],\"personalChoice\":{\"cards\":[{\"coin\":0x4000000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"id\":\"bc_1\"},{\"coin\":0x4008000000000000,\"enemyKey\":\"enemy_1005_yokai\",\"id\":\"bc_2\"},{\"coin\":0x4010000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"id\":\"bc_3\"}],\"id\":\"M1.choice.1\",\"round\":0x4010000000000000},\"ret\":{\"error\":\"BAD_TARGET\"}}"
+  },
+  {
+   "name": "pc.7",
+   "want": "{\"bounties\":[],\"log\":[],\"personalChoice\":{\"cards\":[{\"coin\":0x4000000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"id\":\"bc_1\"},{\"coin\":0x4008000000000000,\"enemyKey\":\"enemy_1005_yokai\",\"id\":\"bc_2\"},{\"coin\":0x4010000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"id\":\"bc_3\"}],\"id\":\"M1.choice.1\",\"round\":0x4014000000000000},\"ret\":{\"error\":\"BAD_TARGET\"}}"
+  },
+  {
+   "name": "pc.8",
+   "want": "{\"bounties\":[{\"card\":{\"coin\":0x4008000000000000,\"count\":0x3ff0000000000000,\"desc\":\"\",\"effectId\":\"bc_2\",\"enemyKey\":\"enemy_1005_yokai\",\"multiRound\":false,\"name\":\"悬赏\",\"payout\":\"kill\",\"rounds\":0x3ff0000000000000,\"tier\":0x3ff0000000000000},\"id\":\"bounty:1\",\"roundsLeft\":0x3ff0000000000000}],\"log\":[[\"dirty\",\"p0\"],[\"dirty\",\"p0\"]],\"personalChoice\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "pc.9",
+   "want": "{\"bounties\":[],\"log\":[],\"personalChoice\":null,\"ret\":null}"
+  },
+  {
+   "name": "pc.10",
+   "want": "{\"bounties\":[{\"card\":{\"coin\":0x4010000000000000,\"count\":0x3ff0000000000000,\"desc\":\"\",\"effectId\":\"bc_3\",\"enemyKey\":\"enemy_1422_lrsldr\",\"multiRound\":false,\"name\":\"悬赏\",\"payout\":\"kill\",\"rounds\":0x3ff0000000000000,\"tier\":0x3ff0000000000000},\"id\":\"bounty:1\",\"roundsLeft\":0x3ff0000000000000}],\"log\":[[\"dirty\",\"p0\"],[\"dirty\",\"p0\"]],\"personalChoice\":null,\"ret\":{\"ok\":true}}"
+  }
+ ],
+ "probes": {
+  "sp": [
+   {
+    "phase": "PREP",
+    "alive": true,
+    "sp": null,
+    "canGain": [],
+    "ops": [
+     {
+      "op": "pick",
+      "idx": 0
+     }
+    ]
+   },
+   {
+    "phase": "SP_DRAFT",
+    "alive": true,
+    "sp": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 0,
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a"
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a"
+      },
+      {
+       "idx": 2,
+       "kind": "tactic",
+       "id": "ch_b"
+      }
+     ],
+     "picks": {},
+     "taken": {}
+    },
+    "canGain": [],
+    "ops": [
+     {
+      "op": "pick",
+      "idx": 0
+     }
+    ]
+   },
+   {
+    "phase": "SP_DRAFT",
+    "alive": false,
+    "sp": {
+     "order": [
+      "p0"
+     ],
+     "idx": 0,
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a"
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a"
+      },
+      {
+       "idx": 2,
+       "kind": "tactic",
+       "id": "ch_b"
+      }
+     ],
+     "picks": {},
+     "taken": {}
+    },
+    "canGain": [],
+    "ops": [
+     {
+      "op": "pick",
+      "idx": 0
+     }
+    ]
+   },
+   {
+    "phase": "SP_DRAFT",
+    "alive": true,
+    "sp": {
+     "order": [
+      "p0"
+     ],
+     "idx": 0,
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a"
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a"
+      },
+      {
+       "idx": 2,
+       "kind": "tactic",
+       "id": "ch_b"
+      }
+     ],
+     "picks": {
+      "p0": 1
+     },
+     "taken": {
+      "1": "p0"
+     }
+    },
+    "canGain": [],
+    "ops": [
+     {
+      "op": "pick",
+      "idx": 0
+     }
+    ]
+   },
+   {
+    "phase": "SP_DRAFT",
+    "alive": true,
+    "sp": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 0,
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a"
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a"
+      },
+      {
+       "idx": 2,
+       "kind": "tactic",
+       "id": "ch_b"
+      }
+     ],
+     "picks": {},
+     "taken": {}
+    },
+    "canGain": [],
+    "ops": [
+     {
+      "op": "pick",
+      "pid": "p1",
+      "idx": 0
+     }
+    ]
+   },
+   {
+    "phase": "SP_DRAFT",
+    "alive": true,
+    "sp": {
+     "order": [
+      "p0"
+     ],
+     "idx": 0,
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a"
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a"
+      },
+      {
+       "idx": 2,
+       "kind": "tactic",
+       "id": "ch_b"
+      }
+     ],
+     "picks": {},
+     "taken": {}
+    },
+    "canGain": [],
+    "ops": [
+     {
+      "op": "pick",
+      "idx": 9
+     },
+     {
+      "op": "pick",
+      "idx": -1
+     },
+     {
+      "op": "pick",
+      "idx": 0.5
+     }
+    ]
+   },
+   {
+    "phase": "SP_DRAFT",
+    "alive": true,
+    "sp": {
+     "order": [
+      "p0"
+     ],
+     "idx": 0,
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a"
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a"
+      },
+      {
+       "idx": 2,
+       "kind": "tactic",
+       "id": "ch_b"
+      }
+     ],
+     "picks": {},
+     "taken": {}
+    },
+    "canGain": [],
+    "ops": [
+     {
+      "op": "available",
+      "idx": 0
+     },
+     {
+      "op": "available",
+      "idx": 1
+     },
+     {
+      "op": "pick",
+      "idx": 1
+     }
+    ]
+   },
+   {
+    "phase": "SP_DRAFT",
+    "alive": true,
+    "sp": {
+     "order": [
+      "p0"
+     ],
+     "idx": 0,
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a"
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a"
+      },
+      {
+       "idx": 2,
+       "kind": "tactic",
+       "id": "ch_b"
+      }
+     ],
+     "picks": {},
+     "taken": {}
+    },
+    "canGain": [
+     "item_a"
+    ],
+    "ops": [
+     {
+      "op": "available",
+      "idx": 1
+     },
+     {
+      "op": "pick",
+      "idx": 1
+     },
+     {
+      "op": "pick",
+      "idx": 2
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "phase": "SP_DRAFT",
+    "alive": true,
+    "sp": {
+     "order": [
+      "p0"
+     ],
+     "idx": 0,
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a"
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a"
+      },
+      {
+       "idx": 2,
+       "kind": "tactic",
+       "id": "ch_b"
+      }
+     ],
+     "picks": {},
+     "taken": {
+      "0": "p1"
+     }
+    },
+    "canGain": [],
+    "ops": [
+     {
+      "op": "available",
+      "idx": 0
+     },
+     {
+      "op": "pick",
+      "idx": 0
+     }
+    ]
+   },
+   {
+    "phase": "SP_DRAFT",
+    "alive": true,
+    "sp": {
+     "order": [],
+     "idx": 0,
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a"
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a"
+      },
+      {
+       "idx": 2,
+       "kind": "tactic",
+       "id": "ch_b"
+      }
+     ],
+     "picks": {},
+     "taken": {}
+    },
+    "canGain": [],
+    "ops": [
+     {
+      "op": "pick",
+      "idx": 2
+     }
+    ]
+   }
+  ],
+  "bounty": [
+   {
+    "enemyKey": "enemy_1422_lrsldr",
+    "coin": 3.7,
+    "payout": "perfect",
+    "name": "悬赏A",
+    "desc": "描述",
+    "tier": 2,
+    "count": 5
+   },
+   {
+    "enemyKey": "enemy_1422_lrsldr",
+    "multiRound": true,
+    "coin": -2
+   },
+   {
+    "enemyKey": "enemy_1005_yokai",
+    "rounds": 120,
+    "payout": "kill",
+    "count": 99
+   },
+   {
+    "enemyKey": "nope",
+    "coin": 1
+   },
+   {
+    "enemyKey": "enemy_1422_lrsldr"
+   }
+  ],
+  "rollItem": [
+   {
+    "opts": {},
+    "seed": 1000
+   },
+   {
+    "opts": {
+     "tier": 2
+    },
+    "seed": 1001
+   },
+   {
+    "opts": {
+     "minTier": 3,
+     "maxTier": 5
+    },
+    "seed": 1002
+   },
+   {
+    "opts": {
+     "tier": 9
+    },
+    "seed": 1003
+   },
+   {
+    "opts": {
+     "tier": 0
+    },
+    "seed": 1004
+   },
+   {
+    "opts": {
+     "maxTier": 3
+    },
+    "seed": 1005
+   },
+   {
+    "opts": {
+     "pool": "pool_equip_normal"
+    },
+    "seed": 1006
+   },
+   {
+    "opts": {
+     "pool": "pool_equip_normal",
+     "shopLevel": 2
+    },
+    "seed": 1007
+   },
+   {
+    "opts": {
+     "pool": "pool_equip_shop_1"
+    },
+    "seed": 1008
+   },
+   {
+    "opts": {
+     "pool": "pool_equip_kathe"
+    },
+    "seed": 1009
+   },
+   {
+    "opts": {
+     "pool": "pool_equip_vict"
+    },
+    "seed": 1010
+   },
+   {
+    "opts": {
+     "pool": "pool_equip_pepe"
+    },
+    "seed": 1011
+   },
+   {
+    "opts": {
+     "pool": "pool_equip_rockr"
+    },
+    "seed": 1012
+   },
+   {
+    "opts": {
+     "tier": 2,
+     "exclude": [
+      "item_1001",
+      "item_1002"
+     ]
+    },
+    "seed": 1013
+   }
+  ],
+  "rollPool": [
+   {
+    "poolId": "pool_equip_shop_1",
+    "opts": {},
+    "seed": 2000
+   },
+   {
+    "poolId": "pool_equip_kathe",
+    "opts": {
+     "shopLevel": 3
+    },
+    "seed": 2001
+   },
+   {
+    "poolId": "pool_chess_glady",
+    "opts": {},
+    "seed": 2002
+   },
+   {
+    "poolId": "pool_char_pinus",
+    "opts": {},
+    "seed": 2003
+   },
+   {
+    "poolId": "pool_chess_shop_1_reward",
+    "opts": {},
+    "seed": 2004
+   },
+   {
+    "poolId": "pool_chess_shop_3_reward",
+    "opts": {},
+    "seed": 2005
+   },
+   {
+    "poolId": "pool_char_later",
+    "opts": {},
+    "seed": 2006
+   },
+   {
+    "poolId": "nope",
+    "opts": {},
+    "seed": 2007
+   },
+   {
+    "poolId": "pool_chess_glady",
+    "opts": {
+     "pool": "empty"
+    },
+    "seed": 2008
+   },
+   {
+    "poolId": "pool_chess_glady",
+    "opts": {
+     "exclude": []
+    },
+    "seed": 2009
+   }
+  ],
+  "pc": [
+   {
+    "phase": "PREP",
+    "op": "offerBounty",
+    "ready": false,
+    "pending": null,
+    "candidates": [
+     {
+      "id": "bc_1",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 2
+     },
+     {
+      "id": "bc_2",
+      "enemyKey": "enemy_1005_yokai",
+      "coin": 3
+     },
+     {
+      "id": "bc_3",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 4
+     },
+     {
+      "id": "bc_4",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 5
+     }
+    ],
+    "cards": null,
+    "idx": null,
+    "choiceId": null,
+    "mode": null,
+    "seed": 5000
+   },
+   {
+    "phase": "COMBAT",
+    "op": "offerBounty",
+    "ready": false,
+    "pending": null,
+    "candidates": [
+     {
+      "id": "bc_1",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 2
+     },
+     {
+      "id": "bc_2",
+      "enemyKey": "enemy_1005_yokai",
+      "coin": 3
+     },
+     {
+      "id": "bc_3",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 4
+     },
+     {
+      "id": "bc_4",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 5
+     }
+    ],
+    "cards": null,
+    "idx": null,
+    "choiceId": null,
+    "mode": null,
+    "seed": 5001
+   },
+   {
+    "phase": "PREP",
+    "op": "offerBounty",
+    "ready": true,
+    "pending": null,
+    "candidates": [
+     {
+      "id": "bc_1",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 2
+     },
+     {
+      "id": "bc_2",
+      "enemyKey": "enemy_1005_yokai",
+      "coin": 3
+     },
+     {
+      "id": "bc_3",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 4
+     },
+     {
+      "id": "bc_4",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 5
+     }
+    ],
+    "cards": null,
+    "idx": null,
+    "choiceId": null,
+    "mode": null,
+    "seed": 5002
+   },
+   {
+    "phase": "PREP",
+    "op": "offerBounty",
+    "ready": false,
+    "pending": {
+     "id": "x",
+     "round": 5,
+     "cards": []
+    },
+    "candidates": [
+     {
+      "id": "bc_1",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 2
+     },
+     {
+      "id": "bc_2",
+      "enemyKey": "enemy_1005_yokai",
+      "coin": 3
+     },
+     {
+      "id": "bc_3",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 4
+     },
+     {
+      "id": "bc_4",
+      "enemyKey": "enemy_1422_lrsldr",
+      "coin": 5
+     }
+    ],
+    "cards": null,
+    "idx": null,
+    "choiceId": null,
+    "mode": null,
+    "seed": 5003
+   },
+   {
+    "phase": "PREP",
+    "op": "offerBounty",
+    "ready": false,
+    "pending": null,
+    "candidates": [],
+    "cards": null,
+    "idx": null,
+    "choiceId": null,
+    "mode": null,
+    "seed": 5004
+   },
+   {
+    "phase": "PREP",
+    "op": "pick",
+    "ready": false,
+    "pending": {
+     "id": "M1.choice.1",
+     "round": 5,
+     "cards": [
+      {
+       "id": "bc_1",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 2
+      },
+      {
+       "id": "bc_2",
+       "enemyKey": "enemy_1005_yokai",
+       "coin": 3
+      },
+      {
+       "id": "bc_3",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 4
+      }
+     ]
+    },
+    "candidates": null,
+    "cards": null,
+    "idx": 0,
+    "choiceId": "wrong",
+    "mode": null,
+    "seed": 5005
+   },
+   {
+    "phase": "PREP",
+    "op": "pick",
+    "ready": false,
+    "pending": {
+     "id": "M1.choice.1",
+     "round": 4,
+     "cards": [
+      {
+       "id": "bc_1",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 2
+      },
+      {
+       "id": "bc_2",
+       "enemyKey": "enemy_1005_yokai",
+       "coin": 3
+      },
+      {
+       "id": "bc_3",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 4
+      }
+     ]
+    },
+    "candidates": null,
+    "cards": null,
+    "idx": 0,
+    "choiceId": "M1.choice.1",
+    "mode": null,
+    "seed": 5006
+   },
+   {
+    "phase": "PREP",
+    "op": "pick",
+    "ready": false,
+    "pending": {
+     "id": "M1.choice.1",
+     "round": 5,
+     "cards": [
+      {
+       "id": "bc_1",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 2
+      },
+      {
+       "id": "bc_2",
+       "enemyKey": "enemy_1005_yokai",
+       "coin": 3
+      },
+      {
+       "id": "bc_3",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 4
+      }
+     ]
+    },
+    "candidates": null,
+    "cards": null,
+    "idx": 9,
+    "choiceId": "M1.choice.1",
+    "mode": null,
+    "seed": 5007
+   },
+   {
+    "phase": "PREP",
+    "op": "pick",
+    "ready": false,
+    "pending": {
+     "id": "M1.choice.1",
+     "round": 5,
+     "cards": [
+      {
+       "id": "bc_1",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 2
+      },
+      {
+       "id": "bc_2",
+       "enemyKey": "enemy_1005_yokai",
+       "coin": 3
+      },
+      {
+       "id": "bc_3",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 4
+      }
+     ]
+    },
+    "candidates": null,
+    "cards": null,
+    "idx": 1,
+    "choiceId": "M1.choice.1",
+    "mode": null,
+    "seed": 5008
+   },
+   {
+    "phase": "PREP",
+    "op": "auto",
+    "ready": false,
+    "pending": null,
+    "candidates": null,
+    "cards": null,
+    "idx": null,
+    "choiceId": null,
+    "mode": "random",
+    "seed": 5009
+   },
+   {
+    "phase": "PREP",
+    "op": "auto",
+    "ready": false,
+    "pending": {
+     "id": "M1.choice.1",
+     "round": 5,
+     "cards": [
+      {
+       "id": "bc_1",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 2
+      },
+      {
+       "id": "bc_2",
+       "enemyKey": "enemy_1005_yokai",
+       "coin": 3
+      },
+      {
+       "id": "bc_3",
+       "enemyKey": "enemy_1422_lrsldr",
+       "coin": 4
+      }
+     ]
+    },
+    "candidates": null,
+    "cards": null,
+    "idx": null,
+    "choiceId": null,
+    "mode": "random",
+    "seed": 5010
+   }
+  ]
+ }
+}

@@ -1,0 +1,336 @@
+{
+ "items": [
+  {
+   "name": "trait.0.onTraitGain",
+   "want": "{\"ev\":{},\"keys\":[\"onTraitGain\"],\"log\":[[\"item\",\"chess_item_1_01_e_a\",\"plugin:fx\"],[\"item\",\"chess_item_1_01_e_a\",\"plugin:fx\"],[\"item\",\"chess_item_1_01_e_a\",\"plugin:fx\"],[\"funds\",0x4000000000000000]]}"
+  },
+  {
+   "name": "trait.0.onTraitDeploy",
+   "want": "{\"ev\":{},\"keys\":[\"onTraitDeploy\"],\"log\":[[\"layers\",\"yanShip\",0x3ff0000000000000,\"plugin:fx\"]]}"
+  },
+  {
+   "name": "trait.0.onRoundStart",
+   "want": "{\"ev\":{},\"keys\":[\"onRoundStart\"],\"log\":[[\"funds\",0x4008000000000000]]}"
+  },
+  {
+   "name": "trait.0.onBuy",
+   "want": "{\"ev\":{},\"keys\":[\"onBuy\"],\"log\":[[\"item\",\"chess_item_1_01_e_a\",\"plugin:fx\"]]}"
+  },
+  {
+   "name": "trait.0.onSold",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.0.onMerge",
+   "want": "{\"ev\":{},\"keys\":[\"onMerge\"],\"log\":[[\"item\",\"chess_item_1_01_e_a\",\"plugin:fx\"],[\"item\",\"chess_item_1_01_e_a\",\"plugin:fx\"]]}"
+  },
+  {
+   "name": "trait.0.onLevelUp",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.0.onBattleResult",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.0.onUnknown",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.1.onTraitGain",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.1.onTraitDeploy",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.1.onRoundStart",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.1.onBuy",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.1.onSold",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.1.onMerge",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.1.onLevelUp",
+   "want": "{\"ev\":{},\"keys\":[\"onLevelUp\"],\"log\":[[\"funds\",0x3ff0000000000000]]}"
+  },
+  {
+   "name": "trait.1.onBattleResult",
+   "want": "{\"ev\":{},\"keys\":[\"onBattleResult\"],\"log\":[[\"layers\",\"yanShip\",0x4000000000000000,\"plugin:fx\"]]}"
+  },
+  {
+   "name": "trait.1.onUnknown",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.2.onTraitGain",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.2.onTraitDeploy",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.2.onRoundStart",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.2.onBuy",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.2.onSold",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.2.onMerge",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.2.onLevelUp",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.2.onBattleResult",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.2.onUnknown",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.3.onTraitGain",
+   "want": "{\"error\":{\"code\":\"PLUGIN_DSL_PLUGIN_ID\",\"message\":\"PLUGIN_DSL_PLUGIN_ID pluginId: 编译需要宿主给出的插件 id，不能省略，也不能默认合成共用的 dsl\"}}"
+  },
+  {
+   "name": "trait.3.onTraitDeploy",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.3.onRoundStart",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.3.onBuy",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.3.onSold",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.3.onMerge",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.3.onLevelUp",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.3.onBattleResult",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "trait.3.onUnknown",
+   "want": "{\"ev\":{},\"keys\":[],\"log\":[]}"
+  },
+  {
+   "name": "hasTraitFor",
+   "want": "[false,false]"
+  },
+  {
+   "name": "hasTraitFor.synthetic",
+   "want": "[true,false]"
+  }
+ ],
+ "probes": {
+  "traits": [
+   {
+    "charId": "char_fx_a",
+    "elite": false,
+    "pluginId": "fx",
+    "spec": {
+     "meta": {
+      "on": [
+       {
+        "when": "gain",
+        "do": [
+         {
+          "gainItem": {
+           "item": "chess_item_1_01_e_a",
+           "count": 3
+          }
+         },
+         {
+          "funds": {
+           "amount": 2
+          }
+         }
+        ]
+       },
+       {
+        "when": "deploy",
+        "if": {
+         "round": 3
+        },
+        "do": [
+         {
+          "layers": {
+           "bond": "yanShip",
+           "amount": 1
+          }
+         }
+        ]
+       },
+       {
+        "when": "roundStart",
+        "do": [
+         {
+          "funds": {
+           "amount": {
+            "add": [
+             1,
+             2
+            ]
+           }
+          }
+         }
+        ]
+       },
+       {
+        "when": "buy",
+        "if": {
+         "chance": 1
+        },
+        "do": [
+         {
+          "gainItem": {
+           "item": "chess_item_1_01_e_a"
+          }
+         }
+        ]
+       },
+       {
+        "when": "sold",
+        "do": [
+         {
+          "gainItem": {
+           "item": "chess_item_1_01_e_a",
+           "count": 0
+          }
+         }
+        ]
+       },
+       {
+        "when": "merge",
+        "do": [
+         {
+          "gainItem": {
+           "item": "chess_item_1_01_e_a",
+           "count": 2.7
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "charId": "char_fx_b",
+    "elite": true,
+    "pluginId": "fx",
+    "spec": {
+     "meta": {
+      "on": [
+       {
+        "when": "battleResult",
+        "do": [
+         {
+          "layers": {
+           "bond": "yanShip",
+           "amount": 2
+          }
+         }
+        ]
+       },
+       {
+        "when": "levelUp",
+        "do": [
+         {
+          "funds": {
+           "amount": 1
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "charId": "char_fx_c",
+    "elite": false,
+    "pluginId": "fx",
+    "spec": {}
+   },
+   {
+    "charId": "char_fx_d",
+    "elite": false,
+    "spec": {
+     "meta": {
+      "on": [
+       {
+        "when": "gain",
+        "do": [
+         {
+          "funds": {
+           "amount": 1
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "hooks": [
+   "onTraitGain",
+   "onTraitDeploy",
+   "onRoundStart",
+   "onBuy",
+   "onSold",
+   "onMerge",
+   "onLevelUp",
+   "onBattleResult",
+   "onUnknown"
+  ],
+  "ctx": {
+   "round": 3,
+   "seed": 7
+  },
+  "traitGarrison": {
+   "id": "g_fx",
+   "rec": {
+    "garrisonId": "g_fx",
+    "operatorTrait": {
+     "charId": "char_fx_z",
+     "elite": false,
+     "pluginId": "fx",
+     "spec": {}
+    }
+   }
+  }
+ }
+}

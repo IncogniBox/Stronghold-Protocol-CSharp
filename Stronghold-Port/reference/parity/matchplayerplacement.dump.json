@@ -1,0 +1,296 @@
+{
+ "items": [
+  {
+   "name": "board.move",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "board.moveState",
+   "want": "{\"board\":[[\"10,4\",0x4000000000000000,\"c1\",\"DOWN\",null],[\"10,6\",0x3ff0000000000000,\"c1\",\"RIGHT\",null]],\"hand\":[null,null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "board.reorient",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "board.reorientState",
+   "want": "{\"board\":[[\"10,4\",0x4000000000000000,\"c1\",\"DOWN\",null],[\"10,6\",0x3ff0000000000000,\"c1\",\"UP\",null]],\"hand\":[null,null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "board.same",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "board.swap",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "board.swapState",
+   "want": "{\"board\":[[\"10,4\",0x4000000000000000,\"c1\",\"DOWN\",null],[\"10,5\",0x3ff0000000000000,\"c1\",\"LEFT\",null]],\"hand\":[null,null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "deploy.cap",
+   "want": "{\"error\":\"BOARD_FULL\"}"
+  },
+  {
+   "name": "deploy.capState",
+   "want": "{\"board\":[[\"9,2\",0x3ff0000000000000,\"c1\",null,null],[\"9,3\",0x4000000000000000,\"c1\",null,null],[\"9,4\",0x4008000000000000,\"c1\",null,null],[\"9,5\",0x4010000000000000,\"c1\",null,null],[\"9,6\",0x4014000000000000,\"c1\",null,null],[\"9,7\",0x4018000000000000,\"c1\",null,null],[\"9,8\",0x401c000000000000,\"c1\",null,null],[\"9,9\",0x4020000000000000,\"c1\",null,null]],\"hand\":[[0x4022000000000000,\"c1\",null],null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "deploy.chessSwap",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "deploy.chessSwapState",
+   "want": "{\"board\":[[\"10,5\",0x4014000000000000,\"c1\",\"RIGHT\",null]],\"hand\":[null,null,[0x4010000000000000,\"c2\",null],null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "deploy.log",
+   "want": "[[\"recompute\"]]"
+  },
+  {
+   "name": "deploy.ok",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "deploy.state",
+   "want": "{\"board\":[[\"10,4\",0x3ff0000000000000,\"c1\",\"UP\",null]],\"hand\":[null,null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "deploy.tokenSwap",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "deploy.tokenSwapState",
+   "want": "{\"board\":[[\"11,7\",0x3ff0000000000000,\"c5\",null,null],[\"10,4\",0x4008000000000000,\"c1\",\"RIGHT\",null]],\"hand\":[null,null,null,[0x4000000000000000,\"tk2\",0x4000000000000000],null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "gate.allow",
+   "want": "null"
+  },
+  {
+   "name": "gate.dead",
+   "want": "{\"error\":\"ELIMINATED\"}"
+  },
+  {
+   "name": "gate.ok",
+   "want": "null"
+  },
+  {
+   "name": "gate.phase",
+   "want": "{\"error\":\"WRONG_PHASE\"}"
+  },
+  {
+   "name": "gate.ready",
+   "want": "{\"detail\":\"ready\",\"error\":\"WRONG_PHASE\"}"
+  },
+  {
+   "name": "inField",
+   "want": "[true,false,false]"
+  },
+  {
+   "name": "legal.melee",
+   "want": "[true,false]"
+  },
+  {
+   "name": "legal.ranged",
+   "want": "[true,true]"
+  },
+  {
+   "name": "legal.tokenAdj",
+   "want": "[true,true,true,true,false]"
+  },
+  {
+   "name": "legal.tokenOut",
+   "want": "[false,true]"
+  },
+  {
+   "name": "legal.tokenRange",
+   "want": "[true,false,false]"
+  },
+  {
+   "name": "lift.count",
+   "want": "0x4008000000000000"
+  },
+  {
+   "name": "lift.log",
+   "want": "[[\"toast\",\"warn\",{\"msgid\":\"{names}只能部署在召唤者攻击范围内，已退回整备区\",\"params\":{\"names\":[{\"dn\":\"TK\"}]}}],[\"toast\",\"warn\",{\"msgid\":\"{names}只能部署在召唤者攻击范围外，已退回整备区\",\"params\":{\"names\":[{\"dn\":\"OUT\"}]}}],[\"toast\",\"warn\",{\"msgid\":\"{names}只能部署在召唤者相邻四格，已退回整备区\",\"params\":{\"names\":[{\"dn\":\"SHIELD\"}]}}]]"
+  },
+  {
+   "name": "lift.state",
+   "want": "{\"board\":[[\"11,7\",0x3ff0000000000000,\"c5\",null,null],[\"11,9\",0x4000000000000000,\"tk\",null,0x3ff0000000000000],[\"11,6\",0x4018000000000000,\"token_10032_jesca2_jckshd\",null,0x3ff0000000000000]],\"hand\":[null,null,null,null,null,null,null,[0x4014000000000000,\"token_10032_jesca2_jckshd\",0x3ff0000000000000],[0x4010000000000000,\"out1\",0x3ff0000000000000],[0x4008000000000000,\"tk\",0x3ff0000000000000]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "move.badArea",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "move.badDir",
+   "want": "{\"detail\":\"bad dir\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "move.equipped",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "move.handBad",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "move.handFloat",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "move.itemToBoard",
+   "want": "{\"detail\":\"items are equipped, not placed\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "move.missing",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "move.noTarget",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "reorient.full",
+   "want": "{\"error\":\"HAND_FULL\"}"
+  },
+  {
+   "name": "reorient.fullState",
+   "want": "{\"board\":[[\"11,7\",0x3ff0000000000000,\"c5\",\"RIGHT\",null],[\"11,9\",0x4000000000000000,\"tk\",null,0x3ff0000000000000]],\"hand\":[[0x4028000000000000,\"c3\",null],[0x4026000000000000,\"c3\",null],[0x4024000000000000,\"c3\",null],[0x4022000000000000,\"c3\",null],[0x4020000000000000,\"c3\",null],[0x401c000000000000,\"c3\",null],[0x4018000000000000,\"c3\",null],[0x4014000000000000,\"c3\",null],[0x4010000000000000,\"c3\",null],[0x4008000000000000,\"c3\",null]],\"temp\":[[0x402a000000000000,\"c3\",null],[0x402c000000000000,\"c3\",null],[0x402e000000000000,\"c3\",null],[0x4030000000000000,\"c3\",null],[0x4031000000000000,\"c3\",null]]}"
+  },
+  {
+   "name": "room.free",
+   "want": "true"
+  },
+  {
+   "name": "room.full",
+   "want": "false"
+  },
+  {
+   "name": "room.sameDir",
+   "want": "true"
+  },
+  {
+   "name": "slots.swapHand",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "slots.swapHandState",
+   "want": "{\"board\":[],\"hand\":[[0x4000000000000000,\"c2\",null],null,null,[0x3ff0000000000000,\"c1\",null],null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "slots.tempToHand",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "slots.tempToHandState",
+   "want": "{\"board\":[],\"hand\":[[0x4000000000000000,\"c2\",null],null,null,[0x3ff0000000000000,\"c1\",null],null,[0x4008000000000000,\"c3\",null],null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "token.handFull",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "token.handFullState",
+   "want": "{\"board\":[[\"11,7\",0x3ff0000000000000,\"c5\",null,null]],\"hand\":[[0x4026000000000000,\"c3\",null],[0x4024000000000000,\"c3\",null],[0x4022000000000000,\"c3\",null],[0x4020000000000000,\"c3\",null],[0x4000000000000000,\"tk\",0x4008000000000000],[0x401c000000000000,\"c3\",null],[0x4018000000000000,\"c3\",null],[0x4014000000000000,\"c3\",null],[0x4010000000000000,\"c3\",null],[0x4008000000000000,\"c3\",null]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "token.last",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "token.lastState",
+   "want": "{\"board\":[[\"11,7\",0x3ff0000000000000,\"c5\",null,null],[\"11,8\",0x4008000000000000,\"tk\",\"DOWN\",0x3ff0000000000000],[\"11,9\",0x4000000000000000,\"tk\",\"RIGHT\",0x3ff0000000000000]],\"hand\":[null,null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "token.noOwner",
+   "want": "{\"detail\":\"owner not deployed\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "token.occupied",
+   "want": "{\"detail\":\"occupied\",\"error\":\"BAD_TILE\"}"
+  },
+  {
+   "name": "token.outOfField",
+   "want": "{\"error\":\"BAD_TILE\"}"
+  },
+  {
+   "name": "token.outOfRange",
+   "want": "{\"error\":\"BAD_TILE\"}"
+  },
+  {
+   "name": "token.split",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "token.splitState",
+   "want": "{\"board\":[[\"11,7\",0x3ff0000000000000,\"c5\",null,null],[\"11,8\",0x4008000000000000,\"tk\",\"DOWN\",0x3ff0000000000000]],\"hand\":[null,[0x4000000000000000,\"tk\",0x3ff0000000000000],null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "token.stack",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "token.stackState",
+   "want": "{\"board\":[[\"11,7\",0x3ff0000000000000,\"c5\",null,null]],\"hand\":[[0x4026000000000000,\"c3\",null],[0x4024000000000000,\"c3\",null],[0x402a000000000000,\"tk\",0x4008000000000000],[0x4020000000000000,\"c3\",null],[0x4000000000000000,\"tk\",0x4008000000000000],[0x401c000000000000,\"c3\",null],[0x4018000000000000,\"c3\",null],[0x4014000000000000,\"c3\",null],[0x4010000000000000,\"c3\",null],[0x4008000000000000,\"c3\",null]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "token.swapOwner",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "token.swapOwnerState",
+   "want": "{\"board\":[[\"11,7\",0x4000000000000000,\"tk2\",\"UP\",0x3ff0000000000000],[\"11,8\",0x3ff0000000000000,\"c7\",null,null]],\"hand\":[null,null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "token.toHand",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "token.toHandState",
+   "want": "{\"board\":[[\"11,7\",0x3ff0000000000000,\"c5\",null,null]],\"hand\":[null,null,null,null,[0x4000000000000000,\"tk\",0x4000000000000000],null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "withdraw.chess",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "withdraw.chessState",
+   "want": "{\"board\":[[\"10,4\",0x4000000000000000,\"c2\",\"LEFT\",null]],\"hand\":[null,[0x3ff0000000000000,\"c1\",null],null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "withdraw.empty",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "withdraw.full",
+   "want": "{\"error\":\"HAND_FULL\"}"
+  },
+  {
+   "name": "withdraw.fullState",
+   "want": "{\"board\":[[\"10,4\",0x3ff0000000000000,\"c1\",null,null]],\"hand\":[[0x4028000000000000,\"i1\",null],[0x4024000000000000,\"c3\",null],[0x4022000000000000,\"c3\",null],[0x4020000000000000,\"c3\",null],[0x401c000000000000,\"c3\",null],[0x4018000000000000,\"c3\",null],[0x4014000000000000,\"c3\",null],[0x4010000000000000,\"c3\",null],[0x4008000000000000,\"c3\",null],[0x4000000000000000,\"c3\",null]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "withdraw.item",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "withdraw.itemState",
+   "want": "{\"board\":[],\"hand\":[null,null,[0x4000000000000000,\"i1\",null],null,null,null,null,null,null,[0x3ff0000000000000,\"c1\",null]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "withdraw.ownStack",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "withdraw.ownStackState",
+   "want": "{\"board\":[],\"hand\":[[0x3ff0000000000000,\"c1\",null],null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "withdraw.state",
+   "want": "{\"board\":[],\"hand\":[[0x3ff0000000000000,\"c1\",null],null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  }
+ ]
+}

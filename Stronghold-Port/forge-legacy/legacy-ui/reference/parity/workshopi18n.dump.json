@@ -1,0 +1,899 @@
+{
+ "checks": [
+  {
+   "name": "workshopi18n",
+   "spec": {
+    "byCases": [
+     {
+      "a": {
+       "id": "a"
+      },
+      "b": {
+       "id": "b"
+      },
+      "out": -1
+     },
+     {
+      "a": {
+       "id": "b"
+      },
+      "b": {
+       "id": "a"
+      },
+      "out": 1
+     },
+     {
+      "a": {
+       "id": "a"
+      },
+      "b": {
+       "id": "a"
+      },
+      "out": 0
+     },
+     {
+      "a": {
+       "id": "a-b"
+      },
+      "b": {
+       "id": "a_b"
+      },
+      "out": -1
+     },
+     {
+      "a": {
+       "id": "10"
+      },
+      "b": {
+       "id": "2"
+      },
+      "out": -1
+     },
+     {
+      "a": {
+       "id": ""
+      },
+      "b": {
+       "id": "a"
+      },
+      "out": -1
+     }
+    ],
+    "parseI18n": [
+     {
+      "packs": [
+       {
+        "id": "b",
+        "i18n": {
+         "en": "en.json",
+         "zh-TW": "tw.json"
+        }
+       },
+       {
+        "id": "a",
+        "i18n": {
+         "en": "a-en.json",
+         "ja": "a-ja.json",
+         "_meta": "x"
+        }
+       },
+       {
+        "id": "c",
+        "i18n": [
+         "x"
+        ]
+       },
+       {
+        "id": "d",
+        "i18n": {
+         "en": ""
+        }
+       },
+       {
+        "i18n": {
+         "en": "no-id.json"
+        }
+       },
+       null,
+       "x"
+      ],
+      "langs": [
+       [
+        "_meta",
+        {
+         "pack": "a",
+         "file": "x"
+        }
+       ],
+       [
+        "en",
+        {
+         "pack": "a",
+         "file": "a-en.json"
+        }
+       ],
+       [
+        "ja",
+        {
+         "pack": "a",
+         "file": "a-ja.json"
+        }
+       ],
+       [
+        "zh-TW",
+        {
+         "pack": "b",
+         "file": "tw.json"
+        }
+       ]
+      ],
+      "overridden": [
+       {
+        "pack": "b",
+        "lang": "en",
+        "definedBy": "a",
+        "reason": "i18n[\"en\"] is already contributed by pack \"a\" — the pack with the smaller id keeps it (DESIGN §28.3). Drop this file, or let \"a\" drop it"
+       }
+      ]
+     },
+     {
+      "packs": null,
+      "langs": [],
+      "overridden": []
+     },
+     {
+      "packs": "x",
+      "langs": [],
+      "overridden": []
+     }
+    ],
+    "merges": [
+     {
+      "base": {
+       "a": "甲",
+       "b": "乙"
+      },
+      "entries": {
+       "a": "A",
+       "c": "C"
+      },
+      "hasEntries": true,
+      "out": {
+       "ok": true,
+       "merged": {
+        "a": "甲",
+        "b": "乙",
+        "c": "C"
+       },
+       "added": [
+        "c"
+       ],
+       "conflicts": [
+        {
+         "pack": "p",
+         "lang": "en",
+         "key": "a",
+         "official": "甲",
+         "packValue": "A"
+        }
+       ],
+       "skippedSame": 0
+      }
+     },
+     {
+      "base": {
+       "a": "甲"
+      },
+      "entries": {
+       "a": "甲",
+       "b": "B"
+      },
+      "hasEntries": true,
+      "out": {
+       "ok": true,
+       "merged": {
+        "a": "甲",
+        "b": "B"
+       },
+       "added": [
+        "b"
+       ],
+       "conflicts": [],
+       "skippedSame": 1
+      }
+     },
+     {
+      "base": null,
+      "entries": {
+       "b": "B"
+      },
+      "hasEntries": true,
+      "out": {
+       "ok": true,
+       "merged": {
+        "b": "B"
+       },
+       "added": [
+        "b"
+       ],
+       "conflicts": [],
+       "skippedSame": 0
+      }
+     },
+     {
+      "base": "x",
+      "entries": {
+       "b": "B"
+      },
+      "hasEntries": true,
+      "out": {
+       "ok": true,
+       "merged": {
+        "b": "B"
+       },
+       "added": [
+        "b"
+       ],
+       "conflicts": [],
+       "skippedSame": 0
+      }
+     },
+     {
+      "base": {},
+      "entries": {
+       "_meta": "x",
+       "a": "A"
+      },
+      "hasEntries": true,
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_KEY",
+       "detail": "i18n[\"en\"]: \"_meta\" is not a valid msgid (a non-empty key that does not start with \"_\" — the \"_\"-prefixed keys are a language file's metadata block)"
+      }
+     },
+     {
+      "base": {},
+      "entries": {
+       "": "x"
+      },
+      "hasEntries": true,
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_KEY",
+       "detail": "i18n[\"en\"]: \"\" is not a valid msgid (a non-empty key that does not start with \"_\" — the \"_\"-prefixed keys are a language file's metadata block)"
+      }
+     },
+     {
+      "base": {},
+      "entries": {
+       "a": 5
+      },
+      "hasEntries": true,
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_VALUE",
+       "detail": "i18n[\"en\"]: \"a\" must map to a string (got number) — t() would print the raw value, and the broken interface could never be traced back to this pack"
+      }
+     },
+     {
+      "base": {},
+      "entries": [
+       "x"
+      ],
+      "hasEntries": true,
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_FILE",
+       "detail": "i18n[\"en\"] must be a JSON object of { \"<msgid>\": \"<translation>\" } (got an array)"
+      }
+     },
+     {
+      "base": {},
+      "entries": null,
+      "hasEntries": true,
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_FILE",
+       "detail": "i18n[\"en\"] must be a JSON object of { \"<msgid>\": \"<translation>\" } (got object)"
+      }
+     },
+     {
+      "base": {},
+      "entries": null,
+      "hasEntries": false,
+      "out": {
+       "ok": true,
+       "merged": {},
+       "added": [],
+       "conflicts": [],
+       "skippedSame": 0
+      }
+     }
+    ],
+    "i18nFiles": [
+     {
+      "packs": [
+       {
+        "id": "b",
+        "i18n": {
+         "en": "en.json",
+         "zh-TW": "tw.json"
+        }
+       },
+       {
+        "id": "a",
+        "i18n": {
+         "en": "a-en.json",
+         "ja": "a-ja.json",
+         "_meta": "x"
+        }
+       },
+       {
+        "id": "c",
+        "i18n": [
+         "x"
+        ]
+       },
+       {
+        "id": "d",
+        "i18n": {
+         "en": ""
+        }
+       },
+       {
+        "i18n": {
+         "en": "no-id.json"
+        }
+       },
+       null,
+       "x"
+      ],
+      "files": {
+       "a/en.json": {
+        "a": "A",
+        "x": "X"
+       },
+       "a/ja.json": {
+        "j": "J"
+       },
+       "b/en.json": null,
+       "b/zh-TW.json": {
+        "t": "T"
+       },
+       "c/en.json": {
+        "c": 5
+       }
+      },
+      "bases": {
+       "en": {
+        "a": "甲"
+       },
+       "ja": {},
+       "zh-TW": null
+      },
+      "out": {
+       "files": [],
+       "added": {},
+       "conflicts": [
+        {
+         "pack": "b",
+         "lang": "en",
+         "definedBy": "a",
+         "reason": "i18n[\"en\"] is already contributed by pack \"a\" — the pack with the smaller id keeps it (DESIGN §28.3). Drop this file, or let \"a\" drop it"
+        }
+       ],
+       "skippedSame": {},
+       "errors": [
+        {
+         "pack": "a",
+         "lang": "_meta",
+         "code": "I18N_BAD_FILE",
+         "reason": "i18n[\"_meta\"] names \"x\", which is not a readable JSON object inside the pack"
+        },
+        {
+         "pack": "a",
+         "lang": "en",
+         "code": "I18N_BAD_FILE",
+         "reason": "i18n[\"en\"] names \"a-en.json\", which is not a readable JSON object inside the pack"
+        },
+        {
+         "pack": "a",
+         "lang": "ja",
+         "code": "I18N_BAD_FILE",
+         "reason": "i18n[\"ja\"] names \"a-ja.json\", which is not a readable JSON object inside the pack"
+        },
+        {
+         "pack": "b",
+         "lang": "zh-TW",
+         "code": "I18N_BAD_FILE",
+         "reason": "i18n[\"zh-TW\"] names \"tw.json\", which is not a readable JSON object inside the pack"
+        }
+       ]
+      }
+     }
+    ],
+    "voiceIndex": [
+     {
+      "packs": [
+       {
+        "id": "b",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "v/1.mp3",
+           "v/2 #.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_1_a": {
+           "CN_1": [
+            "e/1.mp3"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "a",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "a.mp3"
+          ],
+          "CN_2": [
+           "b.mp3"
+          ]
+         },
+         "char_2_b": {
+          "CN_1": [
+           "c.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_2_b": {
+           "CN_1": [
+            "e2.mp3"
+           ]
+          }
+         },
+         "cn": {},
+         "jp": {
+          "x": {
+           "y": [
+            "z"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "c",
+        "voices": "x"
+       },
+       null
+      ],
+      "opts": {},
+      "out": {
+       "char_1_a": {
+        "CN_1": [
+         "/workshop-assets/a/a.mp3",
+         "/workshop-assets/b/v/1.mp3",
+         "/workshop-assets/b/v/2%20%23.mp3"
+        ],
+        "CN_2": [
+         "/workshop-assets/a/b.mp3"
+        ]
+       },
+       "char_2_b": {
+        "CN_1": [
+         "/workshop-assets/a/c.mp3"
+        ]
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "b",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "v/1.mp3",
+           "v/2 #.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_1_a": {
+           "CN_1": [
+            "e/1.mp3"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "a",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "a.mp3"
+          ],
+          "CN_2": [
+           "b.mp3"
+          ]
+         },
+         "char_2_b": {
+          "CN_1": [
+           "c.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_2_b": {
+           "CN_1": [
+            "e2.mp3"
+           ]
+          }
+         },
+         "cn": {},
+         "jp": {
+          "x": {
+           "y": [
+            "z"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "c",
+        "voices": "x"
+       },
+       null
+      ],
+      "opts": {
+       "lang": "en"
+      },
+      "out": {
+       "char_2_b": {
+        "CN_1": [
+         "/workshop-assets/a/e2.mp3"
+        ]
+       },
+       "char_1_a": {
+        "CN_1": [
+         "/workshop-assets/b/e/1.mp3"
+        ]
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "b",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "v/1.mp3",
+           "v/2 #.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_1_a": {
+           "CN_1": [
+            "e/1.mp3"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "a",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "a.mp3"
+          ],
+          "CN_2": [
+           "b.mp3"
+          ]
+         },
+         "char_2_b": {
+          "CN_1": [
+           "c.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_2_b": {
+           "CN_1": [
+            "e2.mp3"
+           ]
+          }
+         },
+         "cn": {},
+         "jp": {
+          "x": {
+           "y": [
+            "z"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "c",
+        "voices": "x"
+       },
+       null
+      ],
+      "opts": {
+       "prefix": "/x/"
+      },
+      "out": {
+       "char_1_a": {
+        "CN_1": [
+         "/x/a/a.mp3",
+         "/x/b/v/1.mp3",
+         "/x/b/v/2%20%23.mp3"
+        ],
+        "CN_2": [
+         "/x/a/b.mp3"
+        ]
+       },
+       "char_2_b": {
+        "CN_1": [
+         "/x/a/c.mp3"
+        ]
+       }
+      }
+     }
+    ],
+    "voiceLangIndex": [
+     {
+      "packs": [
+       {
+        "id": "b",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "v/1.mp3",
+           "v/2 #.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_1_a": {
+           "CN_1": [
+            "e/1.mp3"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "a",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "a.mp3"
+          ],
+          "CN_2": [
+           "b.mp3"
+          ]
+         },
+         "char_2_b": {
+          "CN_1": [
+           "c.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_2_b": {
+           "CN_1": [
+            "e2.mp3"
+           ]
+          }
+         },
+         "cn": {},
+         "jp": {
+          "x": {
+           "y": [
+            "z"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "c",
+        "voices": "x"
+       },
+       null
+      ],
+      "opts": {},
+      "out": {
+       "en": {
+        "char_2_b": {
+         "CN_1": [
+          "/workshop-assets/a/e2.mp3"
+         ]
+        },
+        "char_1_a": {
+         "CN_1": [
+          "/workshop-assets/b/e/1.mp3"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "b",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "v/1.mp3",
+           "v/2 #.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_1_a": {
+           "CN_1": [
+            "e/1.mp3"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "a",
+        "voices": {
+         "char_1_a": {
+          "CN_1": [
+           "a.mp3"
+          ],
+          "CN_2": [
+           "b.mp3"
+          ]
+         },
+         "char_2_b": {
+          "CN_1": [
+           "c.mp3"
+          ]
+         }
+        },
+        "voiceLangs": {
+         "en": {
+          "char_2_b": {
+           "CN_1": [
+            "e2.mp3"
+           ]
+          }
+         },
+         "cn": {},
+         "jp": {
+          "x": {
+           "y": [
+            "z"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "id": "c",
+        "voices": "x"
+       },
+       null
+      ],
+      "opts": {
+       "prefix": "/y/"
+      },
+      "out": {
+       "en": {
+        "char_2_b": {
+         "CN_1": [
+          "/y/a/e2.mp3"
+         ]
+        },
+        "char_1_a": {
+         "CN_1": [
+          "/y/b/e/1.mp3"
+         ]
+        }
+       }
+      }
+     }
+    ],
+    "playtestIndex": [
+     {
+      "packs": [
+       {
+        "id": "b",
+        "playtest": {
+         "directToHand": [
+          "x",
+          "y",
+          ""
+         ]
+        }
+       },
+       {
+        "id": "a",
+        "playtest": {
+         "directToHand": [
+          "y",
+          "z",
+          "x",
+          5
+         ]
+        }
+       },
+       {
+        "id": "a",
+        "playtest": {
+         "directToHand": [
+          "w"
+         ]
+        }
+       },
+       {
+        "id": "c"
+       },
+       null
+      ],
+      "out": {
+       "ids": [
+        "y",
+        "z",
+        "x",
+        "w"
+       ],
+       "errors": [
+        {
+         "pack": "b",
+         "id": "x",
+         "code": "PLAYTEST_ID_COLLISION",
+         "definedBy": "a",
+         "reason": "\"x\" is already declared by pack \"a\" — the pack with the smaller id keeps it (DESIGN §28.3). Remove it from this pack, or rename the record; an \"overrides\" entry does not win against another pack"
+        },
+        {
+         "pack": "b",
+         "id": "y",
+         "code": "PLAYTEST_ID_COLLISION",
+         "definedBy": "a",
+         "reason": "\"y\" is already declared by pack \"a\" — the pack with the smaller id keeps it (DESIGN §28.3). Remove it from this pack, or rename the record; an \"overrides\" entry does not win against another pack"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "outs": {
+    "byCases": "[{\"a\":{\"id\":\"a\"},\"b\":{\"id\":\"b\"},\"out\":0xbff0000000000000},{\"a\":{\"id\":\"b\"},\"b\":{\"id\":\"a\"},\"out\":0x3ff0000000000000},{\"a\":{\"id\":\"a\"},\"b\":{\"id\":\"a\"},\"out\":0x0000000000000000},{\"a\":{\"id\":\"a-b\"},\"b\":{\"id\":\"a_b\"},\"out\":0xbff0000000000000},{\"a\":{\"id\":\"10\"},\"b\":{\"id\":\"2\"},\"out\":0xbff0000000000000},{\"a\":{\"id\":\"\"},\"b\":{\"id\":\"a\"},\"out\":0xbff0000000000000}]",
+    "parseI18n": "[{\"langs\":[[\"_meta\",{\"file\":\"x\",\"pack\":\"a\"}],[\"en\",{\"file\":\"a-en.json\",\"pack\":\"a\"}],[\"ja\",{\"file\":\"a-ja.json\",\"pack\":\"a\"}],[\"zh-TW\",{\"file\":\"tw.json\",\"pack\":\"b\"}]],\"overridden\":[{\"definedBy\":\"a\",\"lang\":\"en\",\"pack\":\"b\",\"reason\":\"i18n[\\\"en\\\"] is already contributed by pack \\\"a\\\" — the pack with the smaller id keeps it (DESIGN §28.3). Drop this file, or let \\\"a\\\" drop it\"}],\"packs\":[{\"i18n\":{\"en\":\"en.json\",\"zh-TW\":\"tw.json\"},\"id\":\"b\"},{\"i18n\":{\"_meta\":\"x\",\"en\":\"a-en.json\",\"ja\":\"a-ja.json\"},\"id\":\"a\"},{\"i18n\":[\"x\"],\"id\":\"c\"},{\"i18n\":{\"en\":\"\"},\"id\":\"d\"},{\"i18n\":{\"en\":\"no-id.json\"}},null,\"x\"]},{\"langs\":[],\"overridden\":[],\"packs\":null},{\"langs\":[],\"overridden\":[],\"packs\":\"x\"}]",
+    "merges": "[{\"base\":{\"a\":\"甲\",\"b\":\"乙\"},\"entries\":{\"a\":\"A\",\"c\":\"C\"},\"hasEntries\":true,\"out\":{\"added\":[\"c\"],\"conflicts\":[{\"key\":\"a\",\"lang\":\"en\",\"official\":\"甲\",\"pack\":\"p\",\"packValue\":\"A\"}],\"merged\":{\"a\":\"甲\",\"b\":\"乙\",\"c\":\"C\"},\"ok\":true,\"skippedSame\":0x0000000000000000}},{\"base\":{\"a\":\"甲\"},\"entries\":{\"a\":\"甲\",\"b\":\"B\"},\"hasEntries\":true,\"out\":{\"added\":[\"b\"],\"conflicts\":[],\"merged\":{\"a\":\"甲\",\"b\":\"B\"},\"ok\":true,\"skippedSame\":0x3ff0000000000000}},{\"base\":null,\"entries\":{\"b\":\"B\"},\"hasEntries\":true,\"out\":{\"added\":[\"b\"],\"conflicts\":[],\"merged\":{\"b\":\"B\"},\"ok\":true,\"skippedSame\":0x0000000000000000}},{\"base\":\"x\",\"entries\":{\"b\":\"B\"},\"hasEntries\":true,\"out\":{\"added\":[\"b\"],\"conflicts\":[],\"merged\":{\"b\":\"B\"},\"ok\":true,\"skippedSame\":0x0000000000000000}},{\"base\":{},\"entries\":{\"_meta\":\"x\",\"a\":\"A\"},\"hasEntries\":true,\"out\":{\"detail\":\"i18n[\\\"en\\\"]: \\\"_meta\\\" is not a valid msgid (a non-empty key that does not start with \\\"_\\\" — the \\\"_\\\"-prefixed keys are a language file's metadata block)\",\"error\":\"I18N_BAD_KEY\",\"ok\":false}},{\"base\":{},\"entries\":{\"\":\"x\"},\"hasEntries\":true,\"out\":{\"detail\":\"i18n[\\\"en\\\"]: \\\"\\\" is not a valid msgid (a non-empty key that does not start with \\\"_\\\" — the \\\"_\\\"-prefixed keys are a language file's metadata block)\",\"error\":\"I18N_BAD_KEY\",\"ok\":false}},{\"base\":{},\"entries\":{\"a\":0x4014000000000000},\"hasEntries\":true,\"out\":{\"detail\":\"i18n[\\\"en\\\"]: \\\"a\\\" must map to a string (got number) — t() would print the raw value, and the broken interface could never be traced back to this pack\",\"error\":\"I18N_BAD_VALUE\",\"ok\":false}},{\"base\":{},\"entries\":[\"x\"],\"hasEntries\":true,\"out\":{\"detail\":\"i18n[\\\"en\\\"] must be a JSON object of { \\\"<msgid>\\\": \\\"<translation>\\\" } (got an array)\",\"error\":\"I18N_BAD_FILE\",\"ok\":false}},{\"base\":{},\"entries\":null,\"hasEntries\":true,\"out\":{\"detail\":\"i18n[\\\"en\\\"] must be a JSON object of { \\\"<msgid>\\\": \\\"<translation>\\\" } (got object)\",\"error\":\"I18N_BAD_FILE\",\"ok\":false}},{\"base\":{},\"entries\":null,\"hasEntries\":false,\"out\":{\"added\":[],\"conflicts\":[],\"merged\":{},\"ok\":true,\"skippedSame\":0x0000000000000000}}]",
+    "i18nFiles": "[{\"bases\":{\"en\":{\"a\":\"甲\"},\"ja\":{},\"zh-TW\":null},\"files\":{\"a/en.json\":{\"a\":\"A\",\"x\":\"X\"},\"a/ja.json\":{\"j\":\"J\"},\"b/en.json\":null,\"b/zh-TW.json\":{\"t\":\"T\"},\"c/en.json\":{\"c\":0x4014000000000000}},\"out\":{\"added\":{},\"conflicts\":[{\"definedBy\":\"a\",\"lang\":\"en\",\"pack\":\"b\",\"reason\":\"i18n[\\\"en\\\"] is already contributed by pack \\\"a\\\" — the pack with the smaller id keeps it (DESIGN §28.3). Drop this file, or let \\\"a\\\" drop it\"}],\"errors\":[{\"code\":\"I18N_BAD_FILE\",\"lang\":\"_meta\",\"pack\":\"a\",\"reason\":\"i18n[\\\"_meta\\\"] names \\\"x\\\", which is not a readable JSON object inside the pack\"},{\"code\":\"I18N_BAD_FILE\",\"lang\":\"en\",\"pack\":\"a\",\"reason\":\"i18n[\\\"en\\\"] names \\\"a-en.json\\\", which is not a readable JSON object inside the pack\"},{\"code\":\"I18N_BAD_FILE\",\"lang\":\"ja\",\"pack\":\"a\",\"reason\":\"i18n[\\\"ja\\\"] names \\\"a-ja.json\\\", which is not a readable JSON object inside the pack\"},{\"code\":\"I18N_BAD_FILE\",\"lang\":\"zh-TW\",\"pack\":\"b\",\"reason\":\"i18n[\\\"zh-TW\\\"] names \\\"tw.json\\\", which is not a readable JSON object inside the pack\"}],\"files\":[],\"skippedSame\":{}},\"packs\":[{\"i18n\":{\"en\":\"en.json\",\"zh-TW\":\"tw.json\"},\"id\":\"b\"},{\"i18n\":{\"_meta\":\"x\",\"en\":\"a-en.json\",\"ja\":\"a-ja.json\"},\"id\":\"a\"},{\"i18n\":[\"x\"],\"id\":\"c\"},{\"i18n\":{\"en\":\"\"},\"id\":\"d\"},{\"i18n\":{\"en\":\"no-id.json\"}},null,\"x\"]}]",
+    "voiceIndex": "[{\"opts\":{},\"out\":{\"char_1_a\":{\"CN_1\":[\"/workshop-assets/a/a.mp3\",\"/workshop-assets/b/v/1.mp3\",\"/workshop-assets/b/v/2%20%23.mp3\"],\"CN_2\":[\"/workshop-assets/a/b.mp3\"]},\"char_2_b\":{\"CN_1\":[\"/workshop-assets/a/c.mp3\"]}},\"packs\":[{\"id\":\"b\",\"voiceLangs\":{\"en\":{\"char_1_a\":{\"CN_1\":[\"e/1.mp3\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"v/1.mp3\",\"v/2 #.mp3\"]}}},{\"id\":\"a\",\"voiceLangs\":{\"cn\":{},\"en\":{\"char_2_b\":{\"CN_1\":[\"e2.mp3\"]}},\"jp\":{\"x\":{\"y\":[\"z\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"a.mp3\"],\"CN_2\":[\"b.mp3\"]},\"char_2_b\":{\"CN_1\":[\"c.mp3\"]}}},{\"id\":\"c\",\"voices\":\"x\"},null]},{\"opts\":{\"lang\":\"en\"},\"out\":{\"char_1_a\":{\"CN_1\":[\"/workshop-assets/b/e/1.mp3\"]},\"char_2_b\":{\"CN_1\":[\"/workshop-assets/a/e2.mp3\"]}},\"packs\":[{\"id\":\"b\",\"voiceLangs\":{\"en\":{\"char_1_a\":{\"CN_1\":[\"e/1.mp3\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"v/1.mp3\",\"v/2 #.mp3\"]}}},{\"id\":\"a\",\"voiceLangs\":{\"cn\":{},\"en\":{\"char_2_b\":{\"CN_1\":[\"e2.mp3\"]}},\"jp\":{\"x\":{\"y\":[\"z\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"a.mp3\"],\"CN_2\":[\"b.mp3\"]},\"char_2_b\":{\"CN_1\":[\"c.mp3\"]}}},{\"id\":\"c\",\"voices\":\"x\"},null]},{\"opts\":{\"prefix\":\"/x/\"},\"out\":{\"char_1_a\":{\"CN_1\":[\"/x/a/a.mp3\",\"/x/b/v/1.mp3\",\"/x/b/v/2%20%23.mp3\"],\"CN_2\":[\"/x/a/b.mp3\"]},\"char_2_b\":{\"CN_1\":[\"/x/a/c.mp3\"]}},\"packs\":[{\"id\":\"b\",\"voiceLangs\":{\"en\":{\"char_1_a\":{\"CN_1\":[\"e/1.mp3\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"v/1.mp3\",\"v/2 #.mp3\"]}}},{\"id\":\"a\",\"voiceLangs\":{\"cn\":{},\"en\":{\"char_2_b\":{\"CN_1\":[\"e2.mp3\"]}},\"jp\":{\"x\":{\"y\":[\"z\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"a.mp3\"],\"CN_2\":[\"b.mp3\"]},\"char_2_b\":{\"CN_1\":[\"c.mp3\"]}}},{\"id\":\"c\",\"voices\":\"x\"},null]}]",
+    "voiceLangIndex": "[{\"opts\":{},\"out\":{\"en\":{\"char_1_a\":{\"CN_1\":[\"/workshop-assets/b/e/1.mp3\"]},\"char_2_b\":{\"CN_1\":[\"/workshop-assets/a/e2.mp3\"]}}},\"packs\":[{\"id\":\"b\",\"voiceLangs\":{\"en\":{\"char_1_a\":{\"CN_1\":[\"e/1.mp3\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"v/1.mp3\",\"v/2 #.mp3\"]}}},{\"id\":\"a\",\"voiceLangs\":{\"cn\":{},\"en\":{\"char_2_b\":{\"CN_1\":[\"e2.mp3\"]}},\"jp\":{\"x\":{\"y\":[\"z\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"a.mp3\"],\"CN_2\":[\"b.mp3\"]},\"char_2_b\":{\"CN_1\":[\"c.mp3\"]}}},{\"id\":\"c\",\"voices\":\"x\"},null]},{\"opts\":{\"prefix\":\"/y/\"},\"out\":{\"en\":{\"char_1_a\":{\"CN_1\":[\"/y/b/e/1.mp3\"]},\"char_2_b\":{\"CN_1\":[\"/y/a/e2.mp3\"]}}},\"packs\":[{\"id\":\"b\",\"voiceLangs\":{\"en\":{\"char_1_a\":{\"CN_1\":[\"e/1.mp3\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"v/1.mp3\",\"v/2 #.mp3\"]}}},{\"id\":\"a\",\"voiceLangs\":{\"cn\":{},\"en\":{\"char_2_b\":{\"CN_1\":[\"e2.mp3\"]}},\"jp\":{\"x\":{\"y\":[\"z\"]}}},\"voices\":{\"char_1_a\":{\"CN_1\":[\"a.mp3\"],\"CN_2\":[\"b.mp3\"]},\"char_2_b\":{\"CN_1\":[\"c.mp3\"]}}},{\"id\":\"c\",\"voices\":\"x\"},null]}]",
+    "playtestIndex": "[{\"out\":{\"errors\":[{\"code\":\"PLAYTEST_ID_COLLISION\",\"definedBy\":\"a\",\"id\":\"x\",\"pack\":\"b\",\"reason\":\"\\\"x\\\" is already declared by pack \\\"a\\\" — the pack with the smaller id keeps it (DESIGN §28.3). Remove it from this pack, or rename the record; an \\\"overrides\\\" entry does not win against another pack\"},{\"code\":\"PLAYTEST_ID_COLLISION\",\"definedBy\":\"a\",\"id\":\"y\",\"pack\":\"b\",\"reason\":\"\\\"y\\\" is already declared by pack \\\"a\\\" — the pack with the smaller id keeps it (DESIGN §28.3). Remove it from this pack, or rename the record; an \\\"overrides\\\" entry does not win against another pack\"}],\"ids\":[\"y\",\"z\",\"x\",\"w\"]},\"packs\":[{\"id\":\"b\",\"playtest\":{\"directToHand\":[\"x\",\"y\",\"\"]}},{\"id\":\"a\",\"playtest\":{\"directToHand\":[\"y\",\"z\",\"x\",0x4014000000000000]}},{\"id\":\"a\",\"playtest\":{\"directToHand\":[\"w\"]}},{\"id\":\"c\"},null]}]"
+   }
+  }
+ ]
+}

@@ -1,0 +1,888 @@
+{
+ "checks": [
+  {
+   "name": "workshopoperators",
+   "spec": {
+    "operators": [
+     {
+      "data": {
+       "backups": {
+        "units": {
+         "op1": {
+          "name": "Op One",
+          "rarity": 6,
+          "profession": "WARRIOR",
+          "subProfessionId": "sub1",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op2": {
+          "name": "Op Two",
+          "rarity": 5,
+          "profession": "SNIPER",
+          "subProfessionId": "sub2",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op3": {
+          "name": "Op Three",
+          "rarity": 6,
+          "profession": "CASTER",
+          "subProfessionId": "sub3",
+          "forms": {
+           "0/1/1/0": {}
+          }
+         },
+         "op4": {
+          "name": "Op Four",
+          "rarity": 6,
+          "profession": "TANK",
+          "subProfessionId": "sub4",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op5": {
+          "name": "Op Five",
+          "profession": "MEDIC",
+          "subProfessionId": "sub5",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op6": "nope"
+        },
+        "diy": {
+         "slots": {
+          "slot_a": {
+           "tier": 6,
+           "goldenId": "slot_b"
+          },
+          "slot_b": {
+           "tier": 6
+          }
+         },
+         "ownedPool": [
+          "op1"
+         ]
+        }
+       },
+       "chess": {
+        "slot_a": {
+         "status": {
+          "phase": 0,
+          "level": 1,
+          "skillLevel": 1,
+          "equipLevel": 0
+         }
+        },
+        "slot_b": {
+         "status": {
+          "phase": 2,
+          "level": 60,
+          "skillLevel": 7,
+          "equipLevel": 3
+         }
+        }
+       },
+       "bonds": {
+        "egirShip": {}
+       }
+      },
+      "packs": [
+       {
+        "id": "b",
+        "operators": {
+         "op1": {
+          "powers": [
+           "p1"
+          ],
+          "bonds": [
+           "egirShip"
+          ]
+         },
+         "op2": {},
+         "op3": {},
+         "op4": {
+          "bonds": [
+           "nope"
+          ]
+         },
+         "op5": {},
+         "op6": {},
+         "missing": {}
+        }
+       },
+       {
+        "id": "a",
+        "operators": {
+         "op1": {
+          "powers": [
+           "dup"
+          ]
+         },
+         "op2": {}
+        }
+       },
+       {
+        "id": "c"
+       },
+       null
+      ],
+      "out": {
+       "entries": [
+        {
+         "pack": "a",
+         "id": "op1",
+         "rec": {
+          "name": "Op One",
+          "rarity": 6,
+          "profession": "WARRIOR",
+          "subProfessionId": "sub1",
+          "obtainable": true,
+          "powers": [
+           "dup"
+          ],
+          "bonds": []
+         }
+        }
+       ],
+       "errors": [
+        {
+         "pack": "a",
+         "file": "backups",
+         "id": "op2",
+         "code": "OPERATOR_NOT_SIX",
+         "reason": "\"op2\" is rarity 5, not 6 — the 自选池 is the 6★ path; a 5★ or lower operator goes through the workshop chess registry instead (content.chess + kits/<chessId>.js)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "missing",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"missing\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op1",
+         "code": "PACK_ID_COLLISION",
+         "definedBy": "a",
+         "reason": "\"op1\" is already contributed by pack \"a\" — the pack with the smaller id keeps it (DESIGN §28.3). Rename this record, or let \"a\" drop it; an \"overrides\" entry does not win against another pack"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op2",
+         "code": "OPERATOR_NOT_SIX",
+         "reason": "\"op2\" is rarity 5, not 6 — the 自选池 is the 6★ path; a 5★ or lower operator goes through the workshop chess registry instead (content.chess + kits/<chessId>.js)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op3",
+         "code": "OPERATOR_FORM_MISSING",
+         "reason": "\"op3\" has no unit form for \"2/60/7/3\" — the 自选 slots' normal and elite records both need one (data/backups.json diy.slots => chess status), and a pool member without them cannot be picked: `node tools/golden.mjs` throws and the golden / ci suites go down with it. Copy the missing form(s) from the operator record you derived this one from"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op4",
+         "code": "OPERATOR_BOND_UNKNOWN",
+         "reason": "\"op4\" declares the bond(s) \"nope\", which data/bonds.json does not have — that bond would simply never appear in a match (a mistyped id fails silently; check data/bonds.json for the exact id, e.g. \"egirShip\")"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op5",
+         "code": "OPERATOR_NOT_SIX",
+         "reason": "\"op5\" is rarity undefined, not 6 — the 自选池 is the 6★ path; a 5★ or lower operator goes through the workshop chess registry instead (content.chess + kits/<chessId>.js)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op6",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"op6\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        }
+       ]
+      }
+     },
+     {
+      "data": null,
+      "packs": [
+       {
+        "id": "b",
+        "operators": {
+         "op1": {
+          "powers": [
+           "p1"
+          ],
+          "bonds": [
+           "egirShip"
+          ]
+         },
+         "op2": {},
+         "op3": {},
+         "op4": {
+          "bonds": [
+           "nope"
+          ]
+         },
+         "op5": {},
+         "op6": {},
+         "missing": {}
+        }
+       },
+       {
+        "id": "a",
+        "operators": {
+         "op1": {
+          "powers": [
+           "dup"
+          ]
+         },
+         "op2": {}
+        }
+       },
+       {
+        "id": "c"
+       },
+       null
+      ],
+      "out": {
+       "entries": [],
+       "errors": [
+        {
+         "pack": "a",
+         "file": "backups",
+         "id": "op1",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"op1\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        },
+        {
+         "pack": "a",
+         "file": "backups",
+         "id": "op2",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"op2\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "missing",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"missing\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op1",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"op1\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op2",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"op2\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op3",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"op3\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op4",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"op4\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op5",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"op5\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        },
+        {
+         "pack": "b",
+         "file": "backups",
+         "id": "op6",
+         "code": "OPERATOR_NO_UNIT",
+         "reason": "\"op6\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)"
+        }
+       ]
+      }
+     },
+     {
+      "data": {
+       "backups": {
+        "units": {
+         "op1": {
+          "name": "Op One",
+          "rarity": 6,
+          "profession": "WARRIOR",
+          "subProfessionId": "sub1",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op2": {
+          "name": "Op Two",
+          "rarity": 5,
+          "profession": "SNIPER",
+          "subProfessionId": "sub2",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op3": {
+          "name": "Op Three",
+          "rarity": 6,
+          "profession": "CASTER",
+          "subProfessionId": "sub3",
+          "forms": {
+           "0/1/1/0": {}
+          }
+         },
+         "op4": {
+          "name": "Op Four",
+          "rarity": 6,
+          "profession": "TANK",
+          "subProfessionId": "sub4",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op5": {
+          "name": "Op Five",
+          "profession": "MEDIC",
+          "subProfessionId": "sub5",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op6": "nope"
+        },
+        "diy": {
+         "slots": {
+          "slot_a": {
+           "tier": 6,
+           "goldenId": "slot_b"
+          },
+          "slot_b": {
+           "tier": 6
+          }
+         },
+         "ownedPool": [
+          "op1"
+         ]
+        }
+       },
+       "chess": {
+        "slot_a": {
+         "status": {
+          "phase": 0,
+          "level": 1,
+          "skillLevel": 1,
+          "equipLevel": 0
+         }
+        },
+        "slot_b": {
+         "status": {
+          "phase": 2,
+          "level": 60,
+          "skillLevel": 7,
+          "equipLevel": 3
+         }
+        }
+       },
+       "bonds": {
+        "egirShip": {}
+       }
+      },
+      "packs": null,
+      "out": {
+       "entries": [],
+       "errors": []
+      }
+     }
+    ],
+    "support": [
+     {
+      "data": {
+       "backups": {
+        "units": {
+         "op1": {
+          "name": "Op One",
+          "rarity": 6,
+          "profession": "WARRIOR",
+          "subProfessionId": "sub1",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op2": {
+          "name": "Op Two",
+          "rarity": 5,
+          "profession": "SNIPER",
+          "subProfessionId": "sub2",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op3": {
+          "name": "Op Three",
+          "rarity": 6,
+          "profession": "CASTER",
+          "subProfessionId": "sub3",
+          "forms": {
+           "0/1/1/0": {}
+          }
+         },
+         "op4": {
+          "name": "Op Four",
+          "rarity": 6,
+          "profession": "TANK",
+          "subProfessionId": "sub4",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op5": {
+          "name": "Op Five",
+          "profession": "MEDIC",
+          "subProfessionId": "sub5",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op6": "nope"
+        },
+        "diy": {
+         "slots": {
+          "slot_a": {
+           "tier": 6,
+           "goldenId": "slot_b"
+          },
+          "slot_b": {
+           "tier": 6
+          }
+         },
+         "ownedPool": [
+          "op1"
+         ]
+        }
+       },
+       "chess": {
+        "slot_a": {
+         "status": {
+          "phase": 0,
+          "level": 1,
+          "skillLevel": 1,
+          "equipLevel": 0
+         }
+        },
+        "slot_b": {
+         "status": {
+          "phase": 2,
+          "level": 60,
+          "skillLevel": 7,
+          "equipLevel": 3
+         }
+        },
+        "sup1": {
+         "tier": 3
+        },
+        "sup2": {},
+        "sup3": {
+         "tier": 7
+        }
+       },
+       "bonds": {
+        "egirShip": {}
+       }
+      },
+      "packs": [
+       {
+        "id": "b",
+        "support": [
+         "sup1",
+         "foreign"
+        ],
+        "files": {
+         "chess": {
+          "sup1": {},
+          "foreignX": {}
+         }
+        }
+       },
+       {
+        "id": "a",
+        "support": [
+         "sup2",
+         "sup3",
+         "sup4"
+        ],
+        "files": {
+         "chess": {
+          "sup2": {},
+          "sup3": {},
+          "sup4": {
+           "tier": 4
+          }
+         }
+        }
+       },
+       {
+        "id": "d",
+        "support": [
+         "sup5"
+        ],
+        "files": {
+         "chess": {
+          "sup5": "x"
+         }
+        }
+       },
+       {
+        "id": "c",
+        "support": "nope",
+        "files": {
+         "chess": {}
+        }
+       },
+       null
+      ],
+      "out": {
+       "entries": [
+        {
+         "pack": "a",
+         "id": "sup4",
+         "tier": 4
+        },
+        {
+         "pack": "b",
+         "id": "sup1",
+         "tier": 3
+        }
+       ],
+       "errors": [
+        {
+         "pack": "a",
+         "id": "sup2",
+         "code": "SUPPORT_TIER_UNKNOWN",
+         "reason": "\"sup2\" has no integer tier 1–6 (got undefined), so it can never be a 助战"
+        },
+        {
+         "pack": "a",
+         "id": "sup3",
+         "code": "SUPPORT_TIER_UNKNOWN",
+         "reason": "\"sup3\" has no integer tier 1–6 (got 7), so it can never be a 助战"
+        },
+        {
+         "pack": "b",
+         "id": "foreign",
+         "code": "SUPPORT_FOREIGN_OPERATOR",
+         "reason": "\"foreign\" is not an operator this pack adds — only a pack's OWN operators may enter the 助战 pool"
+        },
+        {
+         "pack": "d",
+         "id": "sup5",
+         "code": "SUPPORT_TIER_UNKNOWN",
+         "reason": "\"sup5\" has no integer tier 1–6 (got undefined), so it can never be a 助战"
+        }
+       ]
+      }
+     },
+     {
+      "data": null,
+      "packs": [
+       {
+        "id": "b",
+        "support": [
+         "sup1",
+         "foreign"
+        ],
+        "files": {
+         "chess": {
+          "sup1": {},
+          "foreignX": {}
+         }
+        }
+       },
+       {
+        "id": "a",
+        "support": [
+         "sup2",
+         "sup3",
+         "sup4"
+        ],
+        "files": {
+         "chess": {
+          "sup2": {},
+          "sup3": {},
+          "sup4": {
+           "tier": 4
+          }
+         }
+        }
+       },
+       {
+        "id": "d",
+        "support": [
+         "sup5"
+        ],
+        "files": {
+         "chess": {
+          "sup5": "x"
+         }
+        }
+       },
+       {
+        "id": "c",
+        "support": "nope",
+        "files": {
+         "chess": {}
+        }
+       },
+       null
+      ],
+      "out": {
+       "entries": [
+        {
+         "pack": "a",
+         "id": "sup4",
+         "tier": 4
+        }
+       ],
+       "errors": [
+        {
+         "pack": "a",
+         "id": "sup2",
+         "code": "SUPPORT_TIER_UNKNOWN",
+         "reason": "\"sup2\" has no integer tier 1–6 (got undefined), so it can never be a 助战"
+        },
+        {
+         "pack": "a",
+         "id": "sup3",
+         "code": "SUPPORT_TIER_UNKNOWN",
+         "reason": "\"sup3\" has no integer tier 1–6 (got undefined), so it can never be a 助战"
+        },
+        {
+         "pack": "b",
+         "id": "sup1",
+         "code": "SUPPORT_TIER_UNKNOWN",
+         "reason": "\"sup1\" has no integer tier 1–6 (got undefined), so it can never be a 助战"
+        },
+        {
+         "pack": "b",
+         "id": "foreign",
+         "code": "SUPPORT_FOREIGN_OPERATOR",
+         "reason": "\"foreign\" is not an operator this pack adds — only a pack's OWN operators may enter the 助战 pool"
+        },
+        {
+         "pack": "d",
+         "id": "sup5",
+         "code": "SUPPORT_TIER_UNKNOWN",
+         "reason": "\"sup5\" has no integer tier 1–6 (got undefined), so it can never be a 助战"
+        }
+       ]
+      }
+     },
+     {
+      "data": {
+       "backups": {
+        "units": {
+         "op1": {
+          "name": "Op One",
+          "rarity": 6,
+          "profession": "WARRIOR",
+          "subProfessionId": "sub1",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op2": {
+          "name": "Op Two",
+          "rarity": 5,
+          "profession": "SNIPER",
+          "subProfessionId": "sub2",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op3": {
+          "name": "Op Three",
+          "rarity": 6,
+          "profession": "CASTER",
+          "subProfessionId": "sub3",
+          "forms": {
+           "0/1/1/0": {}
+          }
+         },
+         "op4": {
+          "name": "Op Four",
+          "rarity": 6,
+          "profession": "TANK",
+          "subProfessionId": "sub4",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op5": {
+          "name": "Op Five",
+          "profession": "MEDIC",
+          "subProfessionId": "sub5",
+          "forms": {
+           "0/1/1/0": {
+            "a": 1
+           },
+           "2/60/7/3": {
+            "b": 2
+           }
+          }
+         },
+         "op6": "nope"
+        },
+        "diy": {
+         "slots": {
+          "slot_a": {
+           "tier": 6,
+           "goldenId": "slot_b"
+          },
+          "slot_b": {
+           "tier": 6
+          }
+         },
+         "ownedPool": [
+          "op1"
+         ]
+        }
+       },
+       "chess": {
+        "slot_a": {
+         "status": {
+          "phase": 0,
+          "level": 1,
+          "skillLevel": 1,
+          "equipLevel": 0
+         }
+        },
+        "slot_b": {
+         "status": {
+          "phase": 2,
+          "level": 60,
+          "skillLevel": 7,
+          "equipLevel": 3
+         }
+        },
+        "sup1": {
+         "tier": 3
+        },
+        "sup2": {},
+        "sup3": {
+         "tier": 7
+        }
+       },
+       "bonds": {
+        "egirShip": {}
+       }
+      },
+      "packs": [],
+      "out": {
+       "entries": [],
+       "errors": []
+      }
+     }
+    ]
+   },
+   "outs": {
+    "operators": "[{\"data\":{\"backups\":{\"diy\":{\"ownedPool\":[\"op1\"],\"slots\":{\"slot_a\":{\"goldenId\":\"slot_b\",\"tier\":0x4018000000000000},\"slot_b\":{\"tier\":0x4018000000000000}}},\"units\":{\"op1\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op One\",\"profession\":\"WARRIOR\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub1\"},\"op2\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Two\",\"profession\":\"SNIPER\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"sub2\"},\"op3\":{\"forms\":{\"0/1/1/0\":{}},\"name\":\"Op Three\",\"profession\":\"CASTER\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub3\"},\"op4\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Four\",\"profession\":\"TANK\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub4\"},\"op5\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Five\",\"profession\":\"MEDIC\",\"subProfessionId\":\"sub5\"},\"op6\":\"nope\"}},\"bonds\":{\"egirShip\":{}},\"chess\":{\"slot_a\":{\"status\":{\"equipLevel\":0x0000000000000000,\"level\":0x3ff0000000000000,\"phase\":0x0000000000000000,\"skillLevel\":0x3ff0000000000000}},\"slot_b\":{\"status\":{\"equipLevel\":0x4008000000000000,\"level\":0x404e000000000000,\"phase\":0x4000000000000000,\"skillLevel\":0x401c000000000000}}}},\"out\":{\"entries\":[{\"id\":\"op1\",\"pack\":\"a\",\"rec\":{\"bonds\":[],\"name\":\"Op One\",\"obtainable\":true,\"powers\":[\"dup\"],\"profession\":\"WARRIOR\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub1\"}}],\"errors\":[{\"code\":\"OPERATOR_NOT_SIX\",\"file\":\"backups\",\"id\":\"op2\",\"pack\":\"a\",\"reason\":\"\\\"op2\\\" is rarity 5, not 6 — the 自选池 is the 6★ path; a 5★ or lower operator goes through the workshop chess registry instead (content.chess + kits/<chessId>.js)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"missing\",\"pack\":\"b\",\"reason\":\"\\\"missing\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"},{\"code\":\"PACK_ID_COLLISION\",\"definedBy\":\"a\",\"file\":\"backups\",\"id\":\"op1\",\"pack\":\"b\",\"reason\":\"\\\"op1\\\" is already contributed by pack \\\"a\\\" — the pack with the smaller id keeps it (DESIGN §28.3). Rename this record, or let \\\"a\\\" drop it; an \\\"overrides\\\" entry does not win against another pack\"},{\"code\":\"OPERATOR_NOT_SIX\",\"file\":\"backups\",\"id\":\"op2\",\"pack\":\"b\",\"reason\":\"\\\"op2\\\" is rarity 5, not 6 — the 自选池 is the 6★ path; a 5★ or lower operator goes through the workshop chess registry instead (content.chess + kits/<chessId>.js)\"},{\"code\":\"OPERATOR_FORM_MISSING\",\"file\":\"backups\",\"id\":\"op3\",\"pack\":\"b\",\"reason\":\"\\\"op3\\\" has no unit form for \\\"2/60/7/3\\\" — the 自选 slots' normal and elite records both need one (data/backups.json diy.slots => chess status), and a pool member without them cannot be picked: `node tools/golden.mjs` throws and the golden / ci suites go down with it. Copy the missing form(s) from the operator record you derived this one from\"},{\"code\":\"OPERATOR_BOND_UNKNOWN\",\"file\":\"backups\",\"id\":\"op4\",\"pack\":\"b\",\"reason\":\"\\\"op4\\\" declares the bond(s) \\\"nope\\\", which data/bonds.json does not have — that bond would simply never appear in a match (a mistyped id fails silently; check data/bonds.json for the exact id, e.g. \\\"egirShip\\\")\"},{\"code\":\"OPERATOR_NOT_SIX\",\"file\":\"backups\",\"id\":\"op5\",\"pack\":\"b\",\"reason\":\"\\\"op5\\\" is rarity undefined, not 6 — the 自选池 is the 6★ path; a 5★ or lower operator goes through the workshop chess registry instead (content.chess + kits/<chessId>.js)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"op6\",\"pack\":\"b\",\"reason\":\"\\\"op6\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"}]},\"packs\":[{\"id\":\"b\",\"operators\":{\"missing\":{},\"op1\":{\"bonds\":[\"egirShip\"],\"powers\":[\"p1\"]},\"op2\":{},\"op3\":{},\"op4\":{\"bonds\":[\"nope\"]},\"op5\":{},\"op6\":{}}},{\"id\":\"a\",\"operators\":{\"op1\":{\"powers\":[\"dup\"]},\"op2\":{}}},{\"id\":\"c\"},null]},{\"data\":null,\"out\":{\"entries\":[],\"errors\":[{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"op1\",\"pack\":\"a\",\"reason\":\"\\\"op1\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"op2\",\"pack\":\"a\",\"reason\":\"\\\"op2\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"missing\",\"pack\":\"b\",\"reason\":\"\\\"missing\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"op1\",\"pack\":\"b\",\"reason\":\"\\\"op1\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"op2\",\"pack\":\"b\",\"reason\":\"\\\"op2\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"op3\",\"pack\":\"b\",\"reason\":\"\\\"op3\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"op4\",\"pack\":\"b\",\"reason\":\"\\\"op4\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"op5\",\"pack\":\"b\",\"reason\":\"\\\"op5\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"},{\"code\":\"OPERATOR_NO_UNIT\",\"file\":\"backups\",\"id\":\"op6\",\"pack\":\"b\",\"reason\":\"\\\"op6\\\" has no units record in this pack — declare it in units.json (the 自选池 entry derives its name / rarity / profession from that record)\"}]},\"packs\":[{\"id\":\"b\",\"operators\":{\"missing\":{},\"op1\":{\"bonds\":[\"egirShip\"],\"powers\":[\"p1\"]},\"op2\":{},\"op3\":{},\"op4\":{\"bonds\":[\"nope\"]},\"op5\":{},\"op6\":{}}},{\"id\":\"a\",\"operators\":{\"op1\":{\"powers\":[\"dup\"]},\"op2\":{}}},{\"id\":\"c\"},null]},{\"data\":{\"backups\":{\"diy\":{\"ownedPool\":[\"op1\"],\"slots\":{\"slot_a\":{\"goldenId\":\"slot_b\",\"tier\":0x4018000000000000},\"slot_b\":{\"tier\":0x4018000000000000}}},\"units\":{\"op1\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op One\",\"profession\":\"WARRIOR\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub1\"},\"op2\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Two\",\"profession\":\"SNIPER\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"sub2\"},\"op3\":{\"forms\":{\"0/1/1/0\":{}},\"name\":\"Op Three\",\"profession\":\"CASTER\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub3\"},\"op4\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Four\",\"profession\":\"TANK\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub4\"},\"op5\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Five\",\"profession\":\"MEDIC\",\"subProfessionId\":\"sub5\"},\"op6\":\"nope\"}},\"bonds\":{\"egirShip\":{}},\"chess\":{\"slot_a\":{\"status\":{\"equipLevel\":0x0000000000000000,\"level\":0x3ff0000000000000,\"phase\":0x0000000000000000,\"skillLevel\":0x3ff0000000000000}},\"slot_b\":{\"status\":{\"equipLevel\":0x4008000000000000,\"level\":0x404e000000000000,\"phase\":0x4000000000000000,\"skillLevel\":0x401c000000000000}}}},\"out\":{\"entries\":[],\"errors\":[]},\"packs\":null}]",
+    "support": "[{\"data\":{\"backups\":{\"diy\":{\"ownedPool\":[\"op1\"],\"slots\":{\"slot_a\":{\"goldenId\":\"slot_b\",\"tier\":0x4018000000000000},\"slot_b\":{\"tier\":0x4018000000000000}}},\"units\":{\"op1\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op One\",\"profession\":\"WARRIOR\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub1\"},\"op2\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Two\",\"profession\":\"SNIPER\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"sub2\"},\"op3\":{\"forms\":{\"0/1/1/0\":{}},\"name\":\"Op Three\",\"profession\":\"CASTER\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub3\"},\"op4\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Four\",\"profession\":\"TANK\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub4\"},\"op5\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Five\",\"profession\":\"MEDIC\",\"subProfessionId\":\"sub5\"},\"op6\":\"nope\"}},\"bonds\":{\"egirShip\":{}},\"chess\":{\"slot_a\":{\"status\":{\"equipLevel\":0x0000000000000000,\"level\":0x3ff0000000000000,\"phase\":0x0000000000000000,\"skillLevel\":0x3ff0000000000000}},\"slot_b\":{\"status\":{\"equipLevel\":0x4008000000000000,\"level\":0x404e000000000000,\"phase\":0x4000000000000000,\"skillLevel\":0x401c000000000000}},\"sup1\":{\"tier\":0x4008000000000000},\"sup2\":{},\"sup3\":{\"tier\":0x401c000000000000}}},\"out\":{\"entries\":[{\"id\":\"sup4\",\"pack\":\"a\",\"tier\":0x4010000000000000},{\"id\":\"sup1\",\"pack\":\"b\",\"tier\":0x4008000000000000}],\"errors\":[{\"code\":\"SUPPORT_TIER_UNKNOWN\",\"id\":\"sup2\",\"pack\":\"a\",\"reason\":\"\\\"sup2\\\" has no integer tier 1–6 (got undefined), so it can never be a 助战\"},{\"code\":\"SUPPORT_TIER_UNKNOWN\",\"id\":\"sup3\",\"pack\":\"a\",\"reason\":\"\\\"sup3\\\" has no integer tier 1–6 (got 7), so it can never be a 助战\"},{\"code\":\"SUPPORT_FOREIGN_OPERATOR\",\"id\":\"foreign\",\"pack\":\"b\",\"reason\":\"\\\"foreign\\\" is not an operator this pack adds — only a pack's OWN operators may enter the 助战 pool\"},{\"code\":\"SUPPORT_TIER_UNKNOWN\",\"id\":\"sup5\",\"pack\":\"d\",\"reason\":\"\\\"sup5\\\" has no integer tier 1–6 (got undefined), so it can never be a 助战\"}]},\"packs\":[{\"files\":{\"chess\":{\"foreignX\":{},\"sup1\":{}}},\"id\":\"b\",\"support\":[\"sup1\",\"foreign\"]},{\"files\":{\"chess\":{\"sup2\":{},\"sup3\":{},\"sup4\":{\"tier\":0x4010000000000000}}},\"id\":\"a\",\"support\":[\"sup2\",\"sup3\",\"sup4\"]},{\"files\":{\"chess\":{\"sup5\":\"x\"}},\"id\":\"d\",\"support\":[\"sup5\"]},{\"files\":{\"chess\":{}},\"id\":\"c\",\"support\":\"nope\"},null]},{\"data\":null,\"out\":{\"entries\":[{\"id\":\"sup4\",\"pack\":\"a\",\"tier\":0x4010000000000000}],\"errors\":[{\"code\":\"SUPPORT_TIER_UNKNOWN\",\"id\":\"sup2\",\"pack\":\"a\",\"reason\":\"\\\"sup2\\\" has no integer tier 1–6 (got undefined), so it can never be a 助战\"},{\"code\":\"SUPPORT_TIER_UNKNOWN\",\"id\":\"sup3\",\"pack\":\"a\",\"reason\":\"\\\"sup3\\\" has no integer tier 1–6 (got undefined), so it can never be a 助战\"},{\"code\":\"SUPPORT_TIER_UNKNOWN\",\"id\":\"sup1\",\"pack\":\"b\",\"reason\":\"\\\"sup1\\\" has no integer tier 1–6 (got undefined), so it can never be a 助战\"},{\"code\":\"SUPPORT_FOREIGN_OPERATOR\",\"id\":\"foreign\",\"pack\":\"b\",\"reason\":\"\\\"foreign\\\" is not an operator this pack adds — only a pack's OWN operators may enter the 助战 pool\"},{\"code\":\"SUPPORT_TIER_UNKNOWN\",\"id\":\"sup5\",\"pack\":\"d\",\"reason\":\"\\\"sup5\\\" has no integer tier 1–6 (got undefined), so it can never be a 助战\"}]},\"packs\":[{\"files\":{\"chess\":{\"foreignX\":{},\"sup1\":{}}},\"id\":\"b\",\"support\":[\"sup1\",\"foreign\"]},{\"files\":{\"chess\":{\"sup2\":{},\"sup3\":{},\"sup4\":{\"tier\":0x4010000000000000}}},\"id\":\"a\",\"support\":[\"sup2\",\"sup3\",\"sup4\"]},{\"files\":{\"chess\":{\"sup5\":\"x\"}},\"id\":\"d\",\"support\":[\"sup5\"]},{\"files\":{\"chess\":{}},\"id\":\"c\",\"support\":\"nope\"},null]},{\"data\":{\"backups\":{\"diy\":{\"ownedPool\":[\"op1\"],\"slots\":{\"slot_a\":{\"goldenId\":\"slot_b\",\"tier\":0x4018000000000000},\"slot_b\":{\"tier\":0x4018000000000000}}},\"units\":{\"op1\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op One\",\"profession\":\"WARRIOR\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub1\"},\"op2\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Two\",\"profession\":\"SNIPER\",\"rarity\":0x4014000000000000,\"subProfessionId\":\"sub2\"},\"op3\":{\"forms\":{\"0/1/1/0\":{}},\"name\":\"Op Three\",\"profession\":\"CASTER\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub3\"},\"op4\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Four\",\"profession\":\"TANK\",\"rarity\":0x4018000000000000,\"subProfessionId\":\"sub4\"},\"op5\":{\"forms\":{\"0/1/1/0\":{\"a\":0x3ff0000000000000},\"2/60/7/3\":{\"b\":0x4000000000000000}},\"name\":\"Op Five\",\"profession\":\"MEDIC\",\"subProfessionId\":\"sub5\"},\"op6\":\"nope\"}},\"bonds\":{\"egirShip\":{}},\"chess\":{\"slot_a\":{\"status\":{\"equipLevel\":0x0000000000000000,\"level\":0x3ff0000000000000,\"phase\":0x0000000000000000,\"skillLevel\":0x3ff0000000000000}},\"slot_b\":{\"status\":{\"equipLevel\":0x4008000000000000,\"level\":0x404e000000000000,\"phase\":0x4000000000000000,\"skillLevel\":0x401c000000000000}},\"sup1\":{\"tier\":0x4008000000000000},\"sup2\":{},\"sup3\":{\"tier\":0x401c000000000000}}},\"out\":{\"entries\":[],\"errors\":[]},\"packs\":[]}]"
+   }
+  }
+ ]
+}

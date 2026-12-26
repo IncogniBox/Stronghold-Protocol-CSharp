@@ -1,0 +1,68 @@
+{
+ "items": [
+  {
+   "name": "acquire.again",
+   "want": "{\"boughtRound\":0x4008000000000000,\"count\":null,\"id\":\"i1_b\",\"items\":null,\"kind\":\"item\",\"meta\":{},\"ownerUid\":null,\"poolCopies\":0x0000000000000000,\"uid\":0x4018000000000000}"
+  },
+  {
+   "name": "acquire.defer",
+   "want": "{\"boughtRound\":0x4008000000000000,\"count\":null,\"deferMerge\":true,\"id\":\"i2\",\"items\":null,\"kind\":\"item\",\"meta\":{},\"ownerUid\":null,\"poolCopies\":0x0000000000000000,\"uid\":0x4020000000000000}"
+  },
+  {
+   "name": "acquire.displayed",
+   "want": "[0x401c000000000000,\"i2\"]"
+  },
+  {
+   "name": "acquire.i1",
+   "want": "{\"boughtRound\":0x4008000000000000,\"count\":null,\"id\":\"i1\",\"items\":null,\"kind\":\"item\",\"meta\":{},\"ownerUid\":null,\"poolCopies\":0x0000000000000000,\"uid\":0x4010000000000000}"
+  },
+  {
+   "name": "acquire.missing",
+   "want": "null"
+  },
+  {
+   "name": "acquire.refused",
+   "want": "null"
+  },
+  {
+   "name": "afterAuto",
+   "want": "{\"hand\":[null,null,null,null,null,null,[0x4018000000000000,\"i1_b\"],[0x4008000000000000,\"c1_b\"],[0x4000000000000000,\"c1\"],[0x3ff0000000000000,\"c1\"]],\"log\":[[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"dispatch\",\"onMerge\",\"item\",\"i1\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null]],\"merges\":0x3ff0000000000000,\"owed\":[],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "afterCheck",
+   "want": "{\"hand\":[null,null,null,[0x4028000000000000,\"i2_b\"],[0x4020000000000000,\"i2\"],[0x401c000000000000,\"i2\"],[0x4018000000000000,\"i1_b\"],[0x4008000000000000,\"c1_b\"],[0x4000000000000000,\"c1\"],[0x3ff0000000000000,\"c1\"]],\"log\":[[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"dispatch\",\"onMerge\",\"item\",\"i1\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"toast\",\"warn\",\"装备库存不足，未获得该装备\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"dispatch\",\"onMerge\",\"item\",\"i2\"]],\"merges\":0x4000000000000000,\"owed\":[[\"i2\",0x3ff0000000000000]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "afterDefer",
+   "want": "{\"hand\":[null,null,null,null,[0x4020000000000000,\"i2\"],[0x401c000000000000,\"i2\"],[0x4018000000000000,\"i1_b\"],[0x4008000000000000,\"c1_b\"],[0x4000000000000000,\"c1\"],[0x3ff0000000000000,\"c1\"]],\"log\":[[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"dispatch\",\"onMerge\",\"item\",\"i1\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"toast\",\"warn\",\"装备库存不足，未获得该装备\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null]],\"merges\":0x3ff0000000000000,\"owed\":[[\"i2\",0x3ff0000000000000]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "afterDisplayed",
+   "want": "{\"hand\":[null,null,null,null,null,[0x401c000000000000,\"i2\"],[0x4018000000000000,\"i1_b\"],[0x4008000000000000,\"c1_b\"],[0x4000000000000000,\"c1\"],[0x3ff0000000000000,\"c1\"]],\"log\":[[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"dispatch\",\"onMerge\",\"item\",\"i1\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"toast\",\"warn\",\"装备库存不足，未获得该装备\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null]],\"merges\":0x3ff0000000000000,\"owed\":[[\"i2\",0x3ff0000000000000]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "afterRefused",
+   "want": "{\"hand\":[null,null,null,null,null,null,[0x4018000000000000,\"i1_b\"],[0x4008000000000000,\"c1_b\"],[0x4000000000000000,\"c1\"],[0x3ff0000000000000,\"c1\"]],\"log\":[[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"dispatch\",\"onMerge\",\"item\",\"i1\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"item\",null],[\"toast\",\"warn\",\"装备库存不足，未获得该装备\"]],\"merges\":0x3ff0000000000000,\"owed\":[],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "checkMerges",
+   "want": "true"
+  },
+  {
+   "name": "completes",
+   "want": "[true,false]"
+  },
+  {
+   "name": "countCopies",
+   "want": "[0x0000000000000000]"
+  },
+  {
+   "name": "countCopies2",
+   "want": "[0x4000000000000000,true,false,false]"
+  },
+  {
+   "name": "mergeable",
+   "want": "[true,false,false,false,false]"
+  }
+ ]
+}

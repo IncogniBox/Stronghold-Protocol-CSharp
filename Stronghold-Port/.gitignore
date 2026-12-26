@@ -1,0 +1,53 @@
+# 原工程副本（只读参考，不入库：它是本移植的输入，不是产物）
+reference/app/
+
+# 构建产物
+bin/
+obj/
+artifacts/
+Library/
+Temp/
+Logs/
+UserSettings/
+Build/
+*.csproj.user
+
+# 服务器运行时状态（账号库 / 管理口令 …，默认 SP_STATE_DIR 就在仓库根的 state/）
+state/
+
+# 工具缓存
+node_modules/
+.parity.log
+
+# Unity 生成物（数据由 tools/sync-unity-data.mjs 同步）
+unity/Port/Assets/StreamingAssets/stronghold-data/
+# 资源树（由 tools/import-assets.ps1 从 Forge 发行包解压，约 1GB，不入库）
+unity/Port/Assets/StreamingAssets/stronghold-assets/
+unity/Port/Assets/StreamingAssets/stronghold-assets.meta
+unity/Port/Library/
+unity/Port/Temp/
+unity/Port/Logs/
+unity-batch.log
+unity-view.log
+unity-play.log
+unity-scene.log
+unity-scene-build.log
+unity-3d.log
+unity-3d-battle.log
+unity-pick.log
+unity-fx.log
+port-view.png
+port-3d.png
+port-3d-battle.png
+port-3d-devices.png
+port-3d-fallback.png
+port-fx.png
+port-prep.png
+port-theme.png
+port-terrain.png
+port-scene.png
+port-scene-battle.png
+port-officialfx*.png
+
+# Unity 为本地包生成的 .meta（GUID 无序列化引用，可随时重建）
+src/Stronghold.Sim/**/*.meta

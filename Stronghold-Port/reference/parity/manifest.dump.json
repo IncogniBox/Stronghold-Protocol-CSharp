@@ -1,0 +1,337 @@
+{
+ "checks": [
+  {
+   "name": "manifest",
+   "out": "{\"constants\":{\"assetExt\":[\".png\",\".jpg\",\".webp\",\".skel\",\".atlas\",\".mp3\",\".ogg\",\".woff2\"],\"audio\":[\".mp3\",\".ogg\"],\"classes\":{\"content\":{\"defaultScope\":[\"room\"],\"ext\":[\".json\",\".png\",\".jpg\",\".webp\",\".skel\",\".atlas\",\".mp3\",\".ogg\",\".woff2\"],\"packType\":\"data\",\"scopes\":[\"room\"],\"status\":\"supported\",\"summary\":\"data patches and new records: operators, enemies, waves, modes (P1b)\",\"unofficial\":true},\"cosmetic\":{\"bytes\":0x41c0000000000000,\"defaultScope\":[\"room\",\"personal\"],\"ext\":[\".json\",\".png\",\".jpg\",\".webp\",\".skel\",\".atlas\",\".mp3\",\".ogg\",\".woff2\"],\"packType\":\"assets\",\"scopes\":[\"room\",\"personal\"],\"status\":\"supported\",\"summary\":\"art, models and audio: the room's host switches it on for the room, a player for themself (P1a)\",\"unofficial\":true},\"lang\":{\"defaultScope\":[\"personal\"],\"ext\":[\".json\"],\"packType\":\"lang\",\"scopes\":[\"personal\"],\"status\":\"supported\",\"summary\":\"a language: UI strings and, optionally, game texts\",\"unofficial\":false},\"script\":{\"defaultScope\":[\"room\"],\"ext\":[\".json\",\".png\",\".jpg\",\".webp\",\".skel\",\".atlas\",\".mp3\",\".ogg\",\".woff2\",\".js\"],\"packType\":\"script\",\"scopes\":[\"room\"],\"status\":\"supported\",\"summary\":\"battle or match code, disabled unless the owner enables and pins it (P3a)\",\"unofficial\":true},\"trusted\":{\"defaultScope\":[\"server\"],\"ext\":[\".json\",\".png\",\".jpg\",\".webp\",\".skel\",\".atlas\",\".mp3\",\".ogg\",\".woff2\",\".js\",\".html\",\".css\"],\"packType\":\"trusted\",\"scopes\":[\"server\",\"room\"],\"status\":\"supported\",\"summary\":\"native page/server code, disabled unless the owner enables and pins it (P3a)\",\"unofficial\":true},\"ui\":{\"defaultScope\":[\"personal\"],\"ext\":[\".json\",\".html\",\".js\",\".css\",\".png\"],\"packType\":\"ui\",\"scopes\":[\"personal\"],\"status\":\"supported\",\"summary\":\"interface widgets in a sandboxed frame (P4): read-only, personal, cannot send a match intent\",\"unofficial\":true}},\"fields\":[\"$schema\",\"api\",\"app\",\"assets\",\"authors\",\"base\",\"class\",\"complete\",\"conflicts\",\"credits\",\"data\",\"description\",\"dsl\",\"enemies\",\"englishName\",\"entry\",\"fallback\",\"files\",\"homepage\",\"i18n\",\"id\",\"lang\",\"license\",\"loadAfter\",\"loadBefore\",\"machineTranslated\",\"manifest\",\"modes\",\"name\",\"notices\",\"numberUnits\",\"offers\",\"operators\",\"optional\",\"overrides\",\"permissions\",\"priority\",\"requires\",\"rules\",\"scope\",\"settings\",\"slots\",\"sourceLang\",\"stages\",\"theme\",\"version\",\"versions\"],\"image\":[\".png\",\".jpg\",\".webp\"],\"indexVersion\":0x3ff0000000000000,\"limits\":{\"deps\":0x4040000000000000,\"files\":0x40b3880000000000,\"jsonBytes\":0x4160000000000000,\"jsonDepth\":0x4050000000000000,\"noticeBody\":0x409f400000000000,\"noticeTitle\":0x4054000000000000,\"notices\":0x4034000000000000,\"number\":0x41cdcd6500000000,\"options\":0x4040000000000000,\"pluginBytes\":0x41a9000000000000,\"settings\":0x4040000000000000,\"themeVars\":0x4050000000000000},\"manifestFile\":\"plugin.json\",\"packManifest\":\"pack.json\",\"packTypes\":{\"assets\":{\"class\":\"cosmetic\",\"status\":\"planned\",\"summary\":\"art, audio and font replacements, client side\"},\"data\":{\"class\":\"content\",\"status\":\"planned\",\"summary\":\"data patches the server applies at start\"},\"lang\":{\"class\":\"lang\",\"files\":{\"data\":{\"ext\":[\".json\"]},\"ui\":{\"ext\":[\".json\"],\"required\":true}},\"live\":true,\"status\":\"supported\",\"summary\":\"a language: UI strings and, optionally, game texts\"}},\"permissions\":{\"assets.add\":[\"cosmetic\",\"content\",\"script\",\"trusted\"],\"assets.override\":[\"cosmetic\",\"content\",\"script\",\"trusted\"],\"data.add\":[\"content\",\"script\",\"trusted\"],\"data.patch\":[\"content\",\"script\",\"trusted\"],\"dsl\":[\"content\",\"script\",\"trusted\"],\"meta.code\":[\"script\",\"trusted\"],\"mode.code\":[\"script\",\"trusted\"],\"offers\":[\"content\",\"script\",\"trusted\"],\"sim.code\":[\"script\",\"trusted\"],\"theme\":[\"cosmetic\",\"trusted\"],\"trusted.page\":[\"trusted\"],\"trusted.server\":[\"trusted\"],\"ui.frame\":[\"ui\"]},\"slots\":[\"hud.right\",\"result.tab\",\"stats.tab\",\"room.panel\"],\"url\":\"/plugins/\"},\"declared\":[[],[{\"at\":\"files.ui\",\"rel\":\"ui.json\"},{\"at\":\"files.data\",\"rel\":\"data.json\"},{\"at\":\"assets\",\"rel\":\"a.png\"},{\"at\":\"data\",\"rel\":\"d.json\"},{\"at\":\"entry.client\",\"rel\":\"page/index.html\"},{\"at\":\"entry.sim\",\"rel\":\"sim.js\"}],[{\"at\":\"entry.a\",\"rel\":null}]],\"ext\":[\".json\",\".json\",\".gz\",\"\",\"\",\".json\",\".skel\",\"\",\"\"],\"files\":[{\"bytes\":0x0000000000000000,\"count\":0x0000000000000000,\"issues\":[],\"problems\":[],\"warnings\":[]},{\"bytes\":0x4024000000000000,\"count\":0x3ff0000000000000,\"issues\":[],\"problems\":[],\"warnings\":[]},{\"bytes\":0x4035000000000000,\"count\":0x3ff0000000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_NAME\",\"file\":\".lock\",\"level\":\"problem\",\"params\":{},\"text\":\".lock: not a plain file name (letters, digits, . _ - and spaces; no hidden or \\\"..\\\" part)\"}],\"problems\":[\".lock: not a plain file name (letters, digits, . _ - and spaces; no hidden or \\\"..\\\" part)\"],\"warnings\":[]},{\"bytes\":0x3ff0000000000000,\"count\":0x3ff0000000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_TYPE\",\"file\":\"a.exe\",\"level\":\"problem\",\"params\":{\"class\":\"content\",\"ext\":\".exe\"},\"text\":\"a.exe: .exe is not a file a content plugin may carry (.json .png .jpg .webp .skel .atlas .mp3 .ogg .woff2, documents)\"}],\"problems\":[\"a.exe: .exe is not a file a content plugin may carry (.json .png .jpg .webp .skel .atlas .mp3 .ogg .woff2, documents)\"],\"warnings\":[]},{\"bytes\":0x3ff0000000000000,\"count\":0x0000000000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_LINK\",\"file\":\"link\",\"level\":\"problem\",\"params\":{},\"text\":\"link: a symbolic link (a plugin's files are plain files inside its folder)\"}],\"problems\":[\"link: a symbolic link (a plugin's files are plain files inside its folder)\"],\"warnings\":[]},{\"bytes\":0x4000000000000000,\"count\":0x4000000000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_FRAME\",\"file\":\"other/x.js\",\"level\":\"problem\",\"params\":{},\"text\":\"other/x.js: a frame file outside the folder of entry.client (page/)\"}],\"problems\":[\"other/x.js: a frame file outside the folder of entry.client (page/)\"],\"warnings\":[]},{\"bytes\":0x4162000000000000,\"count\":0x3ff0000000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_SIZE\",\"file\":\"ui.json\",\"level\":\"problem\",\"params\":{},\"text\":\"ui.json: 9.0 MB, larger than the 8 MB a JSON file may be\"}],\"problems\":[\"ui.json: 9.0 MB, larger than the 8 MB a JSON file may be\"],\"warnings\":[]},{\"bytes\":0x4000000000000000,\"count\":0x4000000000000000,\"issues\":[],\"problems\":[],\"warnings\":[]},{\"bytes\":0x4024000000000000,\"count\":0x3ff0000000000000,\"issues\":[{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_FILE_MISSING\",\"file\":\"ui.json\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"files.ui\\\": ui.json is missing\"}],\"problems\":[\"\\\"files.ui\\\": ui.json is missing\"],\"warnings\":[]}],\"isPackId\":[true,true,true,false,false,true,false,false,false,false,false],\"isPackPath\":[true,true,true,false,false,false,false,false,false,true,true,false,false,false,false,false,true,false,false],\"isPluginId\":[true,false,true,true,false,false,false,true,false,false,false],\"isRange\":[true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,false,false,false,false,false],\"limitsJson\":[null,null,null,null,null,null,null,null,null,null,\"$.a: 1000000001 is beyond ±1000000000\",\"$.a: -1000000001 is beyond ±1000000000\",\"$.a: 1500000000 is beyond ±1000000000\"],\"limitsSafe\":[null,null,null,null,null,null,null,null,null,null,null,null,null],\"matches\":[true,false,true,false,true,false,true,false,true,true,true,true,true,true,false,true],\"matchesDefault\":[true,true,true,true],\"semver\":[true,true,true,true,false,false,false,false,false,true,false,false,false],\"status\":[\"loaded\",\"loaded\",\"loaded\",\"loaded\",\"loaded\",\"loaded\",\"unsupported\",\"unsupported\"]}",
+   "spec": {
+    "packIds": [
+     "a",
+     "A1",
+     "a.b_c-d",
+     "-a",
+     ".a",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "",
+     null,
+     5,
+     "中"
+    ],
+    "pluginIds": [
+     "ab",
+     "a",
+     "a-b",
+     "a--b",
+     "-a",
+     "a_b",
+     "A",
+     "11111111111111111111111111111111",
+     "111111111111111111111111111111111",
+     null,
+     5
+    ],
+    "paths": [
+     "ui.json",
+     "img/a.png",
+     "a/b/c.json",
+     "/a",
+     "a/",
+     "a//b",
+     "./a",
+     "a/../b",
+     ".hidden",
+     "a b/c d.json",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "",
+     "a\\b",
+     "a/./b",
+     "a/.b",
+     "a/b.",
+     null,
+     5
+    ],
+    "exts": [
+     "a.json",
+     "A.JSON",
+     "a.tar.gz",
+     "a.",
+     "json",
+     ".json",
+     "dir/a.skel",
+     "",
+     null
+    ],
+    "semvers": [
+     "1.2.3",
+     "0.0.0",
+     "1.2.3-dev",
+     "1.2.3+build.1",
+     "01.2.3",
+     "1.2",
+     "1.2.3-",
+     "1.2.3+",
+     "v1.2.3",
+     "1.2.3-alpha.1+b",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     null,
+     5
+    ],
+    "ranges": [
+     "",
+     "*",
+     "x",
+     ">=0.2.0",
+     ">=0.2.0 <0.3.0",
+     "0.2.x",
+     "^0.2.0",
+     "~0.2.1",
+     "0.2",
+     "0.2.0",
+     "^0.0.1",
+     "^1.2.3",
+     "~1",
+     "~1.2",
+     ">=1.0.0 <2.0.0 || >=3.0.0",
+     "||",
+     ">=x",
+     "abc",
+     ">",
+     ">= 1.2.3"
+    ],
+    "matches": [
+     [
+      ">=0.2.0",
+      "0.3.1"
+     ],
+     [
+      ">=0.2.0 <0.3.0",
+      "0.3.1"
+     ],
+     [
+      "0.2.x",
+      "0.2.9"
+     ],
+     [
+      "0.2.x",
+      "0.3.0"
+     ],
+     [
+      "^0.2.0",
+      "0.2.5"
+     ],
+     [
+      "^0.2.0",
+      "0.3.0"
+     ],
+     [
+      "~0.2.1",
+      "0.2.9"
+     ],
+     [
+      "~0.2.1",
+      "0.3.0"
+     ],
+     [
+      ">=1.0.0 <2.0.0 || >=3.0.0",
+      "3.1.0"
+     ],
+     [
+      "",
+      "0.3.1"
+     ],
+     [
+      "abc",
+      "0.3.1"
+     ],
+     [
+      ">=0.2.0",
+      "abc"
+     ],
+     [
+      "0.2.0-dev",
+      "0.2.0"
+     ],
+     [
+      "^0.0.1",
+      "0.0.2"
+     ],
+     [
+      "^0.0.1",
+      "0.1.0"
+     ],
+     [
+      "*",
+      "9.9.9"
+     ]
+    ],
+    "declared": [
+     {},
+     {
+      "files": {
+       "ui": "ui.json",
+       "data": "data.json"
+      },
+      "parts": {
+       "assets": {
+        "files": [
+         "a.png",
+         "ui.json"
+        ]
+       },
+       "data": {
+        "files": [
+         "d.json"
+        ]
+       }
+      },
+      "entry": {
+       "client": "page/index.html",
+       "sim": "sim.js"
+      }
+     },
+     {
+      "files": null,
+      "parts": {},
+      "entry": {
+       "a": null
+      }
+     }
+    ],
+    "fileManifests": [
+     {
+      "class": "content",
+      "files": {},
+      "parts": {},
+      "entry": {}
+     },
+     {
+      "class": "ui",
+      "files": {},
+      "parts": {},
+      "entry": {
+       "client": "page/index.html"
+      }
+     },
+     {
+      "class": "lang",
+      "files": {
+       "ui": "ui.json"
+      },
+      "parts": {},
+      "entry": {}
+     }
+    ],
+    "fileLists": [
+     [],
+     [
+      {
+       "rel": "a.json",
+       "bytes": 10
+      }
+     ],
+     [
+      {
+       "rel": "a.png",
+       "bytes": 10
+      },
+      {
+       "rel": "plugin.json",
+       "bytes": 5
+      },
+      {
+       "rel": "README.md",
+       "bytes": 5
+      },
+      {
+       "rel": ".lock",
+       "bytes": 1
+      }
+     ],
+     [
+      {
+       "rel": "a.exe",
+       "bytes": 1
+      }
+     ],
+     [
+      {
+       "rel": "link",
+       "bytes": 1,
+       "link": true
+      }
+     ],
+     [
+      {
+       "rel": "page/index.html",
+       "bytes": 1
+      },
+      {
+       "rel": "other/x.js",
+       "bytes": 1
+      }
+     ],
+     [
+      {
+       "rel": "ui.json",
+       "bytes": 9437184
+      }
+     ],
+     [
+      {
+       "rel": "a.json",
+       "bytes": 1
+      },
+      {
+       "rel": "a.json",
+       "bytes": 1
+      }
+     ]
+    ],
+    "jsons": [
+     null,
+     1,
+     "x",
+     true,
+     [],
+     {},
+     {
+      "a": 1,
+      "b": {
+       "c": [
+        1,
+        2
+       ]
+      }
+     },
+     [
+      1,
+      [
+       2,
+       [
+        3
+       ]
+      ]
+     ],
+     {
+      "x.y": {
+       "z": 1
+      }
+     },
+     {
+      "a": 1000000000
+     },
+     {
+      "a": 1000000001
+     },
+     {
+      "a": -1000000001
+     },
+     {
+      "a": 1500000000
+     }
+    ]
+   }
+  }
+ ]
+}

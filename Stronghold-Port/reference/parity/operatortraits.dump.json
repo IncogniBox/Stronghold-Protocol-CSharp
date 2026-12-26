@@ -1,0 +1,137 @@
+{
+ "checks": [
+  {
+   "name": "operatortraits",
+   "spec": {
+    "rawEmpty": {
+     "garrisons": {
+      "g0": {
+       "id": "g0"
+      }
+     }
+    },
+    "rawOne": {
+     "garrisons": {
+      "g0": {
+       "id": "g0"
+      },
+      "g1": {
+       "id": "g1",
+       "operatorTrait": {
+        "charId": "c1",
+        "elite": false,
+        "pluginId": "pl1",
+        "spec": {
+         "talents": [
+          {
+           "when": "always",
+           "cooldown": 0,
+           "if": {
+            "extra": 1
+           },
+           "do": [
+            {
+             "key": "self",
+             "layers": {
+              "bond": "selfActive"
+             }
+            },
+            {
+             "key": "budget",
+             "layers": {
+              "amount": 5,
+              "maxPerBattle": 7,
+              "activeOnly": true,
+              "bond": "bA"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    "rawTwo": {
+     "garrisons": {
+      "g0": {
+       "id": "g0"
+      },
+      "g1": {
+       "id": "g1",
+       "operatorTrait": {
+        "charId": "c1",
+        "elite": false,
+        "pluginId": "pl1",
+        "spec": {
+         "talents": [
+          {
+           "when": "always",
+           "cooldown": 0,
+           "if": {
+            "extra": 1
+           },
+           "do": [
+            {
+             "key": "self",
+             "layers": {
+              "bond": "selfActive"
+             }
+            },
+            {
+             "key": "budget",
+             "layers": {
+              "amount": 5,
+              "maxPerBattle": 7,
+              "activeOnly": true,
+              "bond": "bA"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       }
+      },
+      "g2": {
+       "id": "g2",
+       "operatorTrait": {
+        "charId": "c2",
+        "elite": true,
+        "pluginId": "pl2",
+        "spec": {
+         "budget": "B2",
+         "talents": [
+          {
+           "when": "elementBurst",
+           "cooldown": 2,
+           "if": {
+            "element": "fire",
+            "targetOnField": true,
+            "selfOnField": true,
+            "extra": 1
+           },
+           "do": [
+            {
+             "key": "burst",
+             "layers": {
+              "amount": 5,
+              "maxPerBattle": 3,
+              "activeOnly": false,
+              "bond": "bB"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     }
+    }
+   },
+   "out": "{\"cases\":[{\"events\":0x0000000000000000,\"kit\":{\"kit\":\"base\"},\"logLen\":0x0000000000000000,\"name\":\"empty-table\"},{\"kit\":{\"kit\":\"base\"},\"logLen\":0x0000000000000000,\"name\":\"table-then-empty\"},{\"logLen\":0x0000000000000000,\"name\":\"gate-content-mode\"},{\"logLen\":0x0000000000000000,\"name\":\"gate-kind\"},{\"flag\":true,\"logLen\":0x0000000000000000,\"name\":\"gate-mem\"},{\"eliteOnGolden\":{\"events\":0x3ff0000000000000,\"log\":0x0000000000000000},\"eliteOnPlain\":{\"events\":0x0000000000000000,\"log\":0x0000000000000000},\"hit\":{\"events\":0x0000000000000000,\"log\":0x3ff0000000000000},\"name\":\"match\",\"otherChar\":{\"events\":0x0000000000000000,\"log\":0x0000000000000000},\"plainOnGolden\":{\"events\":0x0000000000000000,\"log\":0x0000000000000000}},{\"doLen\":0x4008000000000000,\"env\":{\"bb\":{\"atk\":0x4008000000000000},\"budget\":\"BUDGET\",\"chessIsRaw\":true,\"defIsUnitDef\":true,\"pluginId\":\"pl1\",\"specWhen\":0x3ff0000000000000},\"ifExtra\":0x3ff0000000000000,\"ifKeys\":[\"extra\"],\"logLen\":0x3ff0000000000000,\"name\":\"install-shape\",\"when\":\"always\"},{\"bonds\":[\"@operatorTrait:0\",\"@operatorTrait:1\",\"@operatorTrait:2\"],\"keys\":[[\"key\",\"layers\"],[\"key\",\"layers\"],[\"key\",\"layers\"]],\"len\":0x4008000000000000,\"name\":\"lower-shape\",\"views\":[{\"amountIsGetter\":true,\"bond\":\"@operatorTrait:0\",\"hasActiveOnly\":false,\"hasMax\":false,\"keys\":[\"amount\",\"bond\"]},{\"amountIsGetter\":true,\"bond\":\"@operatorTrait:1\",\"hasActiveOnly\":false,\"hasMax\":false,\"keys\":[\"amount\",\"bond\"]},{\"amountIsGetter\":true,\"bond\":\"@operatorTrait:2\",\"hasActiveOnly\":false,\"hasMax\":false,\"keys\":[\"amount\",\"bond\"]}]},{\"back\":[0x0000000000000000],\"first\":[0x4014000000000000,0x4000000000000000,0x0000000000000000,0x0000000000000000],\"name\":\"layers-budget\",\"off\":[0x0000000000000000,0x0000000000000000]},{\"calls\":[{\"id\":\"bA\",\"n\":0x4010000000000000,\"playerId\":\"p1\",\"reason\":\"garrison\",\"source\":\"src\"},{\"id\":\"@operatorTrait:0\",\"n\":0x4014000000000000,\"playerId\":\"p1\",\"reason\":\"plugin:pl1\",\"source\":\"src\"},{\"id\":\"@operatorTrait:0\",\"n\":0x4018000000000000,\"playerId\":\"p1\",\"reason\":\"plugin:other\",\"source\":\"src\"},{\"id\":\"plain\",\"n\":0x401c000000000000,\"playerId\":\"p1\",\"reason\":\"plugin:pl1\",\"source\":\"src\"}],\"key\":\"@operatorTrait:0\",\"name\":\"route\"},{\"afterRedeploy\":0x0000000000000000,\"deadTarget\":0x0000000000000000,\"epsilon\":0x0000000000000000,\"first\":0x3ff0000000000000,\"hasEvent\":true,\"later\":0x3ff0000000000000,\"name\":\"element-burst\",\"ownerIsUnit\":true,\"redeploy\":0x3ff0000000000000,\"tooSoon\":0x0000000000000000,\"wrongEl\":0x0000000000000000}]}"
+  }
+ ]
+}

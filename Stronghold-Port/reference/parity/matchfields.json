@@ -1,0 +1,2012 @@
+{
+ "items": [
+  {
+   "name": "maxTicksPerInterval",
+   "want": "[0x4020000000000000,0x4020000000000000,0x402c000000000000,0x4020000000000000,0x4020000000000000]"
+  },
+  {
+   "name": "constants",
+   "want": "{\"GAME_SPEED\":0x4000000000000000,\"HARD_CAP_SECONDS\":0x40ace80000000000,\"INTERVAL_MS\":0x4040aaaaaaaaaaab,\"MAX_TICKS_PER_INTERVAL\":0x4020000000000000}"
+  },
+  {
+   "name": "syntheticResult",
+   "want": "[{\"errors\":0x0000000000000000,\"killed\":0x0000000000000000,\"perPlayer\":{\"p1\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]},\"p2\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"forced\",\"synthetic\":true,\"time\":0x0000000000000000,\"total\":0x0000000000000000},{\"errors\":0x0000000000000000,\"killed\":0x0000000000000000,\"perPlayer\":{\"p1\":{\"bossDamage\":0x405ee00000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"forced\",\"synthetic\":true,\"time\":0x4010000000000000,\"total\":0x0000000000000000},{\"errors\":0x0000000000000000,\"killed\":0x0000000000000000,\"perPlayer\":{},\"reason\":\"forced\",\"synthetic\":true,\"time\":0x0000000000000000,\"total\":0x0000000000000000}]"
+  },
+  {
+   "name": "bounds.0",
+   "want": "{\"bountyCoins\":0x401c000000000000,\"derived\":[],\"derivedSourceCounts\":[],\"keyCounts\":[[\"enemy_10001_trslim\",0x4008000000000000],[\"enemy_1000_gopro_2\",0x4000000000000000],[\"enemy_10018_sgrobh\",0x3ff0000000000000]],\"keySourceCounts\":[[\"enemy_10001_trslim|\",0x4008000000000000],[\"enemy_1000_gopro_2|p1\",0x4000000000000000],[\"enemy_10018_sgrobh|\",0x3ff0000000000000]],\"layerCap\":0x4052000000000000,\"maxTime\":0x40ace80000000000,\"maxTotal\":0x405f000000000000,\"players\":[{\"all\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"bonds\":[\"lateranoShip\",\"swiftShip\",\"victoriaShip\",\"yanShip\"],\"chess\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"defIds\":[\"char_605_cmedic\",\"char_613_acmedc\",\"chess_char_1_01_a\",\"enemy_9012_acloon\"],\"layerAllow\":[],\"names\":[[0x3ff0000000000000,\"隐现\"]],\"pid\":\"p1\",\"startLayers\":[[\"yanShip\",0x4014000000000000]]},{\"all\":[[0x4000000000000000,\"char_605_cmedic\"]],\"bonds\":[],\"chess\":[],\"defIds\":[\"char_605_cmedic\",\"char_613_acmedc\",\"enemy_9012_acloon\"],\"layerAllow\":[],\"names\":[[0x4000000000000000,\"预备干员-医疗\"]],\"pid\":\"p2\",\"startLayers\":[]}],\"sources\":[\"p1\"],\"spawnCount\":0x4018000000000000,\"uncountedKeys\":[\"enemy_1000_gopro_2\",\"enemy_10018_sgrobh\"]}"
+  },
+  {
+   "name": "bounds.1",
+   "want": "{\"bountyCoins\":0x0000000000000000,\"derived\":[],\"derivedSourceCounts\":[],\"keyCounts\":[[\"enemy_10001_trslim\",0x4000000000000000]],\"keySourceCounts\":[[\"enemy_10001_trslim|\",0x4000000000000000]],\"layerCap\":0x4051000000000000,\"maxTime\":0x40ace80000000000,\"maxTotal\":0x405b000000000000,\"players\":[{\"all\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"bonds\":[\"lateranoShip\",\"swiftShip\",\"victoriaShip\",\"yanShip\"],\"chess\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"defIds\":[\"char_605_cmedic\",\"char_613_acmedc\",\"chess_char_1_01_a\",\"enemy_9012_acloon\"],\"layerAllow\":[],\"names\":[[0x3ff0000000000000,\"隐现\"]],\"pid\":\"p1\",\"startLayers\":[[\"yanShip\",0x3ff0000000000000]]}],\"sources\":[],\"spawnCount\":0x4000000000000000,\"uncountedKeys\":[]}"
+  },
+  {
+   "name": "bounds.2",
+   "want": "{\"bountyCoins\":0x0000000000000000,\"derived\":[\"enemy_1161_tidmag\"],\"derivedSourceCounts\":[[\"enemy_1161_tidmag|p2\",0x4000000000000000]],\"keyCounts\":[[\"enemy_10001_trslim\",0x3ff0000000000000],[\"enemy_1162_magmot\",0x4000000000000000]],\"keySourceCounts\":[[\"enemy_10001_trslim|p1\",0x3ff0000000000000],[\"enemy_1162_magmot|p2\",0x4000000000000000]],\"layerCap\":0x4053000000000000,\"maxTime\":0x405f400000000000,\"maxTotal\":0x405c000000000000,\"players\":[{\"all\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"bonds\":[\"lateranoShip\",\"swiftShip\",\"victoriaShip\"],\"chess\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"defIds\":[\"char_605_cmedic\",\"char_613_acmedc\",\"chess_char_1_01_a\",\"enemy_9012_acloon\"],\"layerAllow\":[],\"names\":[[0x3ff0000000000000,\"隐现\"]],\"pid\":\"p1\",\"startLayers\":[]},{\"all\":[[0x3ff0000000000000,\"chess_char_1_02_a\"]],\"bonds\":[\"kjeragShip\",\"steadShip\",\"victoriaShip\"],\"chess\":[[0x3ff0000000000000,\"chess_char_1_02_a\"]],\"defIds\":[\"char_605_cmedic\",\"char_613_acmedc\",\"chess_char_1_02_a\",\"enemy_9012_acloon\"],\"layerAllow\":[],\"names\":[[0x3ff0000000000000,\"角峰\"]],\"pid\":\"p2\",\"startLayers\":[]}],\"sources\":[\"p1\",\"p2\"],\"spawnCount\":0x4008000000000000,\"uncountedKeys\":[]}"
+  },
+  {
+   "name": "bounds.3",
+   "want": "{\"bountyCoins\":0x0000000000000000,\"derived\":[],\"derivedSourceCounts\":[],\"keyCounts\":[[\"enemy_10001_trslim\",0x4000000000000000],[\"enemy_1000_gopro_2\",0x3ff0000000000000]],\"keySourceCounts\":[[\"enemy_10001_trslim|\",0x4000000000000000],[\"enemy_1000_gopro_2|\",0x3ff0000000000000]],\"layerCap\":0x405d000000000000,\"maxTime\":0x40ace80000000000,\"maxTotal\":0x405c000000000000,\"players\":[{\"all\":[[0x3ff0000000000000,\"chess_char_1_03_a\"]],\"bonds\":[\"victoriaShip\",\"yanShip\"],\"chess\":[[0x3ff0000000000000,\"chess_char_1_03_a\"]],\"defIds\":[\"char_605_cmedic\",\"char_613_acmedc\",\"chess_char_1_03_a\",\"enemy_9012_acloon\"],\"layerAllow\":[],\"names\":[[0x3ff0000000000000,\"惊蛰\"]],\"pid\":\"p1\",\"startLayers\":[]},{\"all\":[[0x3ff0000000000000,\"chess_char_1_02_a\"]],\"bonds\":[\"kjeragShip\",\"steadShip\",\"victoriaShip\"],\"chess\":[[0x3ff0000000000000,\"chess_char_1_02_a\"]],\"defIds\":[\"char_605_cmedic\",\"char_613_acmedc\",\"chess_char_1_02_a\",\"enemy_9012_acloon\"],\"layerAllow\":[],\"names\":[[0x3ff0000000000000,\"角峰\"]],\"pid\":\"p2\",\"startLayers\":[]}],\"sources\":[],\"spawnCount\":0x4008000000000000,\"uncountedKeys\":[\"enemy_10001_trslim\",\"enemy_1000_gopro_2\"]}"
+  },
+  {
+   "name": "bounds.4",
+   "want": "{\"bountyCoins\":0x0000000000000000,\"derived\":[],\"derivedSourceCounts\":[],\"keyCounts\":[],\"keySourceCounts\":[],\"layerCap\":0x404e000000000000,\"maxTime\":0x40ace80000000000,\"maxTotal\":0x4059000000000000,\"players\":[],\"sources\":[],\"spawnCount\":0x0000000000000000,\"uncountedKeys\":[]}"
+  },
+  {
+   "name": "bounds.noGd",
+   "want": "{\"bountyCoins\":0x401c000000000000,\"derived\":[],\"derivedSourceCounts\":[],\"keyCounts\":[[\"enemy_10001_trslim\",0x4008000000000000],[\"enemy_1000_gopro_2\",0x4000000000000000],[\"enemy_10018_sgrobh\",0x3ff0000000000000]],\"keySourceCounts\":[[\"enemy_10001_trslim|\",0x4008000000000000],[\"enemy_1000_gopro_2|p1\",0x4000000000000000],[\"enemy_10018_sgrobh|\",0x3ff0000000000000]],\"layerCap\":0x4052000000000000,\"maxTime\":0x40ace80000000000,\"maxTotal\":0x405f000000000000,\"players\":[{\"all\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"bonds\":null,\"chess\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"defIds\":[\"chess_char_1_01_a\"],\"layerAllow\":[],\"names\":[],\"pid\":\"p1\",\"startLayers\":[[\"yanShip\",0x4014000000000000]]},{\"all\":[[0x4000000000000000,\"char_605_cmedic\"]],\"bonds\":null,\"chess\":[],\"defIds\":[\"char_605_cmedic\"],\"layerAllow\":[],\"names\":[],\"pid\":\"p2\",\"startLayers\":[]}],\"sources\":[\"p1\"],\"spawnCount\":0x4018000000000000,\"uncountedKeys\":[\"enemy_1000_gopro_2\",\"enemy_10018_sgrobh\"]}"
+  },
+  {
+   "name": "bounds.bare",
+   "want": "{\"bountyCoins\":0x0000000000000000,\"derived\":[\"enemy_1161_tidmag\"],\"derivedSourceCounts\":[[\"enemy_1161_tidmag|p8\",0x4000000000000000]],\"keyCounts\":[[\"enemy_10001_trslim\",0x4000000000000000],[\"enemy_1162_magmot\",0x4000000000000000]],\"keySourceCounts\":[[\"enemy_10001_trslim|p9\",0x4000000000000000],[\"enemy_1162_magmot|p8\",0x4000000000000000]],\"layerCap\":0x404e000000000000,\"maxTime\":0x40ace80000000000,\"maxTotal\":0x405d000000000000,\"players\":[],\"sources\":[\"p8\",\"p9\"],\"spawnCount\":0x4010000000000000,\"uncountedKeys\":[]}"
+  },
+  {
+   "name": "uniteBillBounds",
+   "want": "[[[\"p1\",0x3ff0000000000000],[\"p2\",0x4000000000000000]],[],[[\"p1\",0x4014000000000000]]]"
+  },
+  {
+   "name": "validate.0",
+   "want": "{\"ok\":true,\"result\":{\"errors\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"perPlayer\":{\"p1\":{\"bossDamage\":0x4024000000000000,\"coins\":0x4000000000000000,\"creditedKills\":0x3ff0000000000000,\"damageDealt\":0x4059200000000000,\"deaths\":0x3ff0000000000000,\"healingDone\":0x4014000000000000,\"killed\":0x4000000000000000,\"layerGains\":{\"yanShip\":0x3ff0000000000000},\"leaked\":[{\"counted\":true,\"enemyKey\":\"enemy_10001_trslim\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p1\",\"spawned\":true,\"tag\":\"normal\"},{\"counted\":false,\"enemyKey\":\"enemy_1000_gopro_2\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p1\",\"spawned\":true,\"tag\":null}],\"perfect\":false,\"resolved\":0x4000000000000000,\"total\":0x4008000000000000,\"unitStats\":[{\"attacks\":0x4010000000000000,\"defId\":\"chess_char_1_01_a\",\"dmg\":0x4049000000000000,\"heal\":0x4000000000000000,\"kills\":0x3ff0000000000000,\"kind\":\"op\",\"name\":\"隐现\",\"taken\":0x4008000000000000,\"uid\":0x3ff0000000000000},{\"attacks\":0x0000000000000000,\"defId\":\"char_605_cmedic\",\"dmg\":0x3ff0000000000000,\"heal\":0x0000000000000000,\"kills\":0x0000000000000000,\"kind\":\"op\",\"name\":\"预备干员-医疗\",\"taken\":0x0000000000000000,\"uid\":0x4058c00000000000}],\"unitsEnd\":[{\"alive\":true,\"defId\":\"chess_char_1_01_a\",\"hpPct\":0x3fe0000000000000,\"skillActive\":true,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]},\"p2\":{\"bossDamage\":0x0000000000000000,\"coins\":0x3ff0000000000000,\"creditedKills\":0x0000000000000000,\"damageDealt\":0x3ff0000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x3ff0000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"total\":0x3ff0000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"cleared\",\"resolved\":0x4000000000000000,\"time\":0x4024000000000000,\"total\":0x4010000000000000}}"
+  },
+  {
+   "name": "validate.1",
+   "want": "{\"ok\":true,\"result\":{\"errors\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"perPlayer\":{\"p1\":{\"bossDamage\":0x4024000000000000,\"coins\":0x4000000000000000,\"creditedKills\":0x3ff0000000000000,\"damageDealt\":0x4059200000000000,\"deaths\":0x3ff0000000000000,\"healingDone\":0x4014000000000000,\"killed\":0x4000000000000000,\"layerGains\":{\"yanShip\":0x3ff0000000000000},\"leaked\":[{\"counted\":true,\"enemyKey\":\"enemy_10001_trslim\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p1\",\"spawned\":true,\"tag\":\"normal\"},{\"counted\":false,\"enemyKey\":\"enemy_1000_gopro_2\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p1\",\"spawned\":true,\"tag\":null}],\"perfect\":false,\"total\":0x4008000000000000,\"unitStats\":[{\"attacks\":0x4010000000000000,\"defId\":\"chess_char_1_01_a\",\"dmg\":0x4049000000000000,\"heal\":0x4000000000000000,\"kills\":0x3ff0000000000000,\"kind\":\"op\",\"name\":\"隐现\",\"taken\":0x4008000000000000,\"uid\":0x3ff0000000000000},{\"attacks\":0x0000000000000000,\"defId\":\"char_605_cmedic\",\"dmg\":0x3ff0000000000000,\"heal\":0x0000000000000000,\"kills\":0x0000000000000000,\"kind\":\"op\",\"name\":\"预备干员-医疗\",\"taken\":0x0000000000000000,\"uid\":0x4058c00000000000}],\"unitsEnd\":[{\"alive\":true,\"defId\":\"chess_char_1_01_a\",\"hpPct\":0x3fe0000000000000,\"skillActive\":true,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]},\"p2\":{\"bossDamage\":0x0000000000000000,\"coins\":0x3ff0000000000000,\"creditedKills\":0x0000000000000000,\"damageDealt\":0x3ff0000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x3ff0000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"total\":0x3ff0000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x4024000000000000,\"total\":0x4010000000000000}}"
+  },
+  {
+   "name": "validate.2",
+   "want": "{\"ok\":false,\"reason\":\"players\"}"
+  },
+  {
+   "name": "validate.3",
+   "want": "{\"ok\":false,\"reason\":\"counts\"}"
+  },
+  {
+   "name": "validate.4",
+   "want": "{\"ok\":false,\"reason\":\"reason\"}"
+  },
+  {
+   "name": "validate.5",
+   "want": "{\"ok\":false,\"reason\":\"time\"}"
+  },
+  {
+   "name": "validate.6",
+   "want": "{\"ok\":false,\"reason\":\"leak key\"}"
+  },
+  {
+   "name": "validate.7",
+   "want": "{\"ok\":false,\"reason\":\"leak multiset\"}"
+  },
+  {
+   "name": "validate.8",
+   "want": "{\"ok\":false,\"reason\":\"uncounted leak\"}"
+  },
+  {
+   "name": "validate.9",
+   "want": "{\"ok\":false,\"reason\":\"perfect\"}"
+  },
+  {
+   "name": "validate.10",
+   "want": "{\"ok\":false,\"reason\":\"layer bound\"}"
+  },
+  {
+   "name": "validate.11",
+   "want": "{\"ok\":false,\"reason\":\"layer bond\"}"
+  },
+  {
+   "name": "validate.12",
+   "want": "{\"ok\":false,\"reason\":\"coins\"}"
+  },
+  {
+   "name": "validate.13",
+   "want": "{\"ok\":false,\"reason\":\"unit state\"}"
+  },
+  {
+   "name": "validate.14",
+   "want": "{\"ok\":true,\"result\":{\"errors\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"perPlayer\":{\"p1\":{\"bossDamage\":0x4024000000000000,\"coins\":0x4000000000000000,\"creditedKills\":0x3ff0000000000000,\"damageDealt\":0x4059200000000000,\"deaths\":0x3ff0000000000000,\"healingDone\":0x4014000000000000,\"killed\":0x4000000000000000,\"layerGains\":{\"yanShip\":0x3ff0000000000000},\"leaked\":[{\"counted\":true,\"enemyKey\":\"enemy_10001_trslim\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p1\",\"spawned\":true,\"tag\":\"normal\"},{\"counted\":false,\"enemyKey\":\"enemy_1000_gopro_2\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p1\",\"spawned\":true,\"tag\":null}],\"perfect\":false,\"resolved\":0x4000000000000000,\"total\":0x4008000000000000,\"unitStats\":[{\"attacks\":0x4010000000000000,\"defId\":\"chess_char_1_01_a\",\"dmg\":0x4049000000000000,\"heal\":0x4000000000000000,\"kills\":0x3ff0000000000000,\"kind\":\"op\",\"name\":\"隐现\",\"taken\":0x4008000000000000,\"uid\":0x3ff0000000000000},{\"attacks\":0x0000000000000000,\"defId\":\"char_605_cmedic\",\"dmg\":0x3ff0000000000000,\"heal\":0x0000000000000000,\"kills\":0x0000000000000000,\"kind\":\"op\",\"name\":\"预备干员-医疗\",\"taken\":0x0000000000000000,\"uid\":0x4058c00000000000}],\"unitsEnd\":[{\"alive\":true,\"defId\":\"chess_char_1_01_a\",\"hpPct\":0x3fe0000000000000,\"skillActive\":true,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]},\"p2\":{\"bossDamage\":0x0000000000000000,\"coins\":0x3ff0000000000000,\"creditedKills\":0x0000000000000000,\"damageDealt\":0x3ff0000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x3ff0000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"total\":0x3ff0000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"cleared\",\"resolved\":0x4000000000000000,\"time\":0x4024000000000000,\"total\":0x4010000000000000}}"
+  },
+  {
+   "name": "validate.15",
+   "want": "{\"ok\":false,\"reason\":\"layers disabled\"}"
+  },
+  {
+   "name": "validate.16",
+   "want": "{\"ok\":true,\"result\":{\"errors\":0x0000000000000000,\"killed\":0x4000000000000000,\"perPlayer\":{\"p1\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"creditedKills\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x3ff0000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"total\":0x4000000000000000,\"unitStats\":[],\"unitsEnd\":[]},\"p2\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"creditedKills\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x3ff0000000000000,\"layerGains\":{},\"leaked\":[{\"counted\":true,\"enemyKey\":\"enemy_1161_tidmag\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p2\",\"spawned\":true,\"tag\":null}],\"perfect\":false,\"total\":0x3ff0000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x404e000000000000,\"total\":0x4008000000000000,\"unspawned\":[{\"enemyKey\":\"enemy_10001_trslim\",\"sourcePlayerId\":\"p1\",\"tag\":\"normal\",\"time\":0x4014000000000000}]}}"
+  },
+  {
+   "name": "validate.17",
+   "want": "{\"ok\":true,\"result\":{\"errors\":0x0000000000000000,\"killed\":0x4000000000000000,\"perPlayer\":{\"p1\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"creditedKills\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x3ff0000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"total\":0x4000000000000000,\"unitStats\":[],\"unitsEnd\":[]},\"p2\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"creditedKills\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x3ff0000000000000,\"layerGains\":{},\"leaked\":[{\"counted\":true,\"enemyKey\":\"enemy_1161_tidmag\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p2\",\"spawned\":true,\"tag\":null,\"uniteRuntime\":true}],\"perfect\":false,\"total\":0x3ff0000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x404e000000000000,\"total\":0x4008000000000000}}"
+  },
+  {
+   "name": "validate.18",
+   "want": "{\"ok\":false,\"reason\":\"leak source\"}"
+  },
+  {
+   "name": "validate.19",
+   "want": "{\"ok\":false,\"reason\":\"perfect\"}"
+  },
+  {
+   "name": "validate.20",
+   "want": "{\"ok\":false,\"reason\":\"shape\"}"
+  },
+  {
+   "name": "validate.noGd",
+   "want": "{\"ok\":true,\"result\":{\"errors\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"perPlayer\":{\"p1\":{\"bossDamage\":0x4024000000000000,\"coins\":0x4000000000000000,\"creditedKills\":0x3ff0000000000000,\"damageDealt\":0x4059200000000000,\"deaths\":0x3ff0000000000000,\"healingDone\":0x4014000000000000,\"killed\":0x4000000000000000,\"layerGains\":{\"yanShip\":0x3ff0000000000000},\"leaked\":[{\"counted\":true,\"enemyKey\":\"enemy_10001_trslim\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p1\",\"spawned\":true,\"tag\":\"normal\"},{\"counted\":false,\"enemyKey\":\"enemy_1000_gopro_2\",\"lpr\":0x3ff0000000000000,\"mods\":null,\"sourcePlayerId\":\"p1\",\"spawned\":true,\"tag\":null}],\"perfect\":false,\"resolved\":0x4000000000000000,\"total\":0x4008000000000000,\"unitStats\":[{\"attacks\":0x4010000000000000,\"defId\":\"chess_char_1_01_a\",\"dmg\":0x4049000000000000,\"heal\":0x4000000000000000,\"kills\":0x3ff0000000000000,\"kind\":\"op\",\"name\":\"chess_char_1_01_a\",\"taken\":0x4008000000000000,\"uid\":0x3ff0000000000000},{\"attacks\":0x0000000000000000,\"defId\":\"char_605_cmedic\",\"dmg\":0x3ff0000000000000,\"heal\":0x0000000000000000,\"kills\":0x0000000000000000,\"kind\":\"op\",\"name\":\"char_605_cmedic\",\"taken\":0x0000000000000000,\"uid\":0x4058c00000000000}],\"unitsEnd\":[{\"alive\":true,\"defId\":\"chess_char_1_01_a\",\"hpPct\":0x3fe0000000000000,\"skillActive\":true,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]},\"p2\":{\"bossDamage\":0x0000000000000000,\"coins\":0x3ff0000000000000,\"creditedKills\":0x0000000000000000,\"damageDealt\":0x3ff0000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x3ff0000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"total\":0x3ff0000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"cleared\",\"resolved\":0x4000000000000000,\"time\":0x4024000000000000,\"total\":0x4010000000000000}}"
+  },
+  {
+   "name": "validate.unspecified",
+   "want": "{\"ok\":false,\"reason\":\"coins\"}"
+  },
+  {
+   "name": "trait.allowance",
+   "want": "[[\"lateranoShip\",0x4014000000000000],[\"sargonShip\",0x7ff0000000000000],[\"swiftShip\",0x4014000000000000]]"
+  },
+  {
+   "name": "trait.requires",
+   "want": "[true,false,false]"
+  },
+  {
+   "name": "trait.bounds",
+   "want": "{\"bountyCoins\":0x401c000000000000,\"derived\":[],\"derivedSourceCounts\":[],\"keyCounts\":[[\"enemy_10001_trslim\",0x4008000000000000],[\"enemy_1000_gopro_2\",0x4000000000000000],[\"enemy_10018_sgrobh\",0x3ff0000000000000]],\"keySourceCounts\":[[\"enemy_10001_trslim|\",0x4008000000000000],[\"enemy_1000_gopro_2|p1\",0x4000000000000000],[\"enemy_10018_sgrobh|\",0x3ff0000000000000]],\"layerCap\":0x4052000000000000,\"maxTime\":0x40ace80000000000,\"maxTotal\":0x405f000000000000,\"players\":[{\"all\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"bonds\":[\"lateranoShip\",\"swiftShip\",\"victoriaShip\",\"yanShip\"],\"chess\":[[0x3ff0000000000000,\"chess_char_1_01_a\"]],\"defIds\":[\"char_605_cmedic\",\"char_613_acmedc\",\"chess_char_1_01_a\",\"enemy_9012_acloon\"],\"layerAllow\":[],\"names\":[[0x3ff0000000000000,\"隐现\"]],\"pid\":\"p1\",\"startLayers\":[[\"yanShip\",0x4014000000000000]]},{\"all\":[[0x4000000000000000,\"char_605_cmedic\"]],\"bonds\":[],\"chess\":[],\"defIds\":[\"char_605_cmedic\",\"char_613_acmedc\",\"enemy_9012_acloon\"],\"layerAllow\":[],\"names\":[[0x4000000000000000,\"预备干员-医疗\"]],\"pid\":\"p2\",\"startLayers\":[]}],\"sources\":[\"p1\"],\"spawnCount\":0x4018000000000000,\"uncountedKeys\":[\"enemy_1000_gopro_2\",\"enemy_10018_sgrobh\"]}"
+  },
+  {
+   "name": "trait.validate",
+   "want": "{\"ok\":false,\"reason\":\"trait layers require server authority\"}"
+  }
+ ],
+ "probes": {
+  "specs": [
+   {
+    "kind": "normal",
+    "modeId": "mode_multi_hard",
+    "round": 3,
+    "timeLimit": 0,
+    "spawns": [
+     {
+      "enemyKey": "enemy_10001_trslim",
+      "count": 3,
+      "mods": {
+       "hpMul": 1.2
+      },
+      "tag": "normal"
+     },
+     {
+      "enemyKey": "enemy_1000_gopro_2",
+      "count": 2,
+      "countInTotal": false,
+      "sourcePlayerId": "p1",
+      "bounty": {
+       "coins": 2
+      }
+     },
+     {
+      "enemyKey": "enemy_10018_sgrobh",
+      "count": 1,
+      "tag": "boss",
+      "mods": {
+       "bountyCoins": 3
+      }
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "units": [
+       {
+        "uid": 1,
+        "kind": "chess",
+        "chessId": "chess_char_1_01_a",
+        "items": [
+         "chess_item_1_01_e_a"
+        ]
+       }
+      ],
+      "bonds": {
+       "yanShip": {
+        "layers": 5
+       }
+      }
+     },
+     {
+      "playerId": "p2",
+      "units": [
+       {
+        "uid": 2,
+        "kind": "token",
+        "tokenId": "char_605_cmedic",
+        "ownerUid": 1
+       }
+      ],
+      "bonds": {}
+     }
+    ]
+   },
+   {
+    "kind": "normal",
+    "modeId": "mode_multi_hard",
+    "round": 2,
+    "flags": {
+     "layerGainsEnabled": false
+    },
+    "spawns": [
+     {
+      "enemyKey": "enemy_10001_trslim",
+      "count": 2
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "units": [
+       {
+        "uid": 1,
+        "kind": "chess",
+        "chessId": "chess_char_1_01_a",
+        "items": [
+         "chess_item_1_01_e_a"
+        ]
+       }
+      ],
+      "bonds": {
+       "yanShip": {
+        "layers": 1
+       }
+      }
+     }
+    ]
+   },
+   {
+    "kind": "unite",
+    "modeId": "mode_multi_hard",
+    "round": 4,
+    "timeLimit": 120,
+    "spawns": [
+     {
+      "enemyKey": "enemy_1162_magmot",
+      "count": 2,
+      "sourcePlayerId": "p2"
+     },
+     {
+      "enemyKey": "enemy_10001_trslim",
+      "count": 1,
+      "sourcePlayerId": "p1"
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "units": [
+       {
+        "uid": 1,
+        "kind": "chess",
+        "chessId": "chess_char_1_01_a",
+        "items": [
+         "chess_item_1_01_e_a"
+        ]
+       }
+      ],
+      "bonds": {}
+     },
+     {
+      "playerId": "p2",
+      "units": [
+       {
+        "uid": 1,
+        "kind": "chess",
+        "chessId": "chess_char_1_02_a",
+        "items": [
+         "chess_item_1_01_e_a"
+        ]
+       }
+      ],
+      "bonds": {}
+     }
+    ]
+   },
+   {
+    "kind": "boss",
+    "modeId": "mode_multi_hard",
+    "round": 14,
+    "spawns": [
+     {
+      "enemyKey": "enemy_10001_trslim",
+      "count": 2,
+      "tag": "boss"
+     },
+     {
+      "enemyKey": "enemy_1000_gopro_2",
+      "count": 1,
+      "tag": "part"
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "units": [
+       {
+        "uid": 1,
+        "kind": "chess",
+        "chessId": "chess_char_1_03_a",
+        "items": [
+         "chess_item_1_01_e_a"
+        ]
+       }
+      ],
+      "bonds": {}
+     },
+     {
+      "playerId": "p2",
+      "units": [
+       {
+        "uid": 1,
+        "kind": "chess",
+        "chessId": "chess_char_1_02_a",
+        "items": [
+         "chess_item_1_01_e_a"
+        ]
+       }
+      ],
+      "bonds": {}
+     }
+    ]
+   },
+   {
+    "spawns": [],
+    "players": []
+   }
+  ],
+  "cases": [
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       }
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      },
+      "p3": {
+       "killed": 0,
+       "total": 0,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 0
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 100000,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "nope",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 9999,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_nope"
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim"
+        },
+        {
+         "enemyKey": "enemy_10001_trslim"
+        },
+        {
+         "enemyKey": "enemy_10001_trslim"
+        },
+        {
+         "enemyKey": "enemy_10001_trslim"
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1000000
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "sargonShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 999,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 1.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "a": 1,
+        "b": "x",
+        "c": true,
+        "d": null,
+        "e": {}
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 2,
+       "total": 3,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": true
+        },
+        {
+         "enemyKey": "enemy_1000_gopro_2",
+         "counted": false
+        }
+       ],
+       "perfect": false,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 2,
+       "damageDealt": 100.5,
+       "bossDamage": 10,
+       "healingDone": 5,
+       "deaths": 1,
+       "unitsEnd": [
+        {
+         "uid": 1,
+         "hpPct": 0.5,
+         "sp": 10,
+         "skillActive": true,
+         "alive": true
+        }
+       ],
+       "unitStats": [
+        {
+         "uid": 1,
+         "dmg": 50,
+         "kills": 1,
+         "heal": 2,
+         "taken": 3,
+         "attacks": 4
+        },
+        {
+         "uid": 99,
+         "defId": "char_605_cmedic",
+         "dmg": 1
+        }
+       ],
+       "creditedKills": 1,
+       "marks": {
+        "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk": 1,
+        "ok": 2
+       },
+       "resolved": 2
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 1,
+       "damageDealt": 1
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 1,
+    "raw": {
+     "reason": "cleared",
+     "time": 10,
+     "perPlayer": {
+      "p1": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {
+        "yanShip": 1
+       },
+       "coins": 0
+      }
+     },
+     "resolved": 2,
+     "errors": 1
+    }
+   },
+   {
+    "spec": 2,
+    "raw": {
+     "reason": "cleared",
+     "time": 60,
+     "perPlayer": {
+      "p1": {
+       "killed": 1,
+       "total": 2,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 0
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [
+        {
+         "enemyKey": "enemy_1161_tidmag",
+         "sourcePlayerId": "p2"
+        }
+       ],
+       "perfect": false,
+       "layerGains": {},
+       "coins": 0
+      }
+     },
+     "unspawned": [
+      {
+       "enemyKey": "enemy_10001_trslim",
+       "sourcePlayerId": "p1",
+       "tag": "normal",
+       "time": 5
+      }
+     ]
+    }
+   },
+   {
+    "spec": 2,
+    "raw": {
+     "reason": "cleared",
+     "time": 60,
+     "perPlayer": {
+      "p1": {
+       "killed": 1,
+       "total": 2,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 0
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [
+        {
+         "enemyKey": "enemy_1161_tidmag",
+         "sourcePlayerId": "p2",
+         "uniteRuntime": true
+        }
+       ],
+       "perfect": false,
+       "layerGains": {},
+       "coins": 0
+      }
+     }
+    }
+   },
+   {
+    "spec": 2,
+    "raw": {
+     "reason": "cleared",
+     "time": 60,
+     "perPlayer": {
+      "p1": {
+       "killed": 1,
+       "total": 2,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "sourcePlayerId": "p2"
+        }
+       ],
+       "perfect": false,
+       "layerGains": {},
+       "coins": 0
+      },
+      "p2": {
+       "killed": 1,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 0
+      }
+     }
+    }
+   },
+   {
+    "spec": 3,
+    "raw": {
+     "reason": "timeout",
+     "time": 400,
+     "perPlayer": {
+      "p1": {
+       "killed": 0,
+       "total": 2,
+       "leaked": [
+        {
+         "enemyKey": "enemy_10001_trslim",
+         "counted": false,
+         "boss": true
+        }
+       ],
+       "perfect": false,
+       "layerGains": {},
+       "coins": 0
+      },
+      "p2": {
+       "killed": 0,
+       "total": 1,
+       "leaked": [],
+       "perfect": true,
+       "layerGains": {},
+       "coins": 0
+      }
+     }
+    }
+   },
+   {
+    "spec": 0,
+    "raw": {
+     "reason": "cleared",
+     "time": 10
+    }
+   }
+  ],
+  "speeds": [
+   1,
+   2,
+   3.5,
+   0,
+   null
+  ],
+  "traitGarrison": {
+   "garrisonId": "garrison_fx_trait",
+   "rec": {
+    "garrisonId": "garrison_fx_trait",
+    "eventType": "IN_BATTLE",
+    "effectKey": "ADD_BOND",
+    "operatorTrait": {
+     "charId": "char_498_inside",
+     "elite": false,
+     "pluginId": "fx",
+     "spec": {
+      "talents": [
+       {
+        "layers": {
+         "bond": "selfActive",
+         "maxPerBattle": 5
+        }
+       },
+       {
+        "layers": {
+         "bond": "sargonShip",
+         "amount": 2
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  "pair": {
+   "parent": "enemy_1162_magmot",
+   "child": "enemy_1161_tidmag"
+  },
+  "ids": {
+   "c1": "chess_char_1_01_a",
+   "c2": "chess_char_1_02_a",
+   "c3": "chess_char_1_03_a",
+   "bond": "yanShip",
+   "bond2": "sargonShip",
+   "item": "chess_item_1_01_e_a",
+   "token": "char_605_cmedic",
+   "enemies": [
+    "enemy_10001_trslim",
+    "enemy_1000_gopro_2",
+    "enemy_10018_sgrobh",
+    "enemy_1001_bigbo",
+    "enemy_10027_vtsk",
+    "enemy_10028_vtswd",
+    "enemy_10029_vtshld",
+    "enemy_10030_vtwand",
+    "enemy_10031_cnvsld",
+    "enemy_10034_cnvsax",
+    "enemy_10040_cnvbln",
+    "enemy_10042_prtrop",
+    "enemy_10042_prtrop_2",
+    "enemy_10043_sailor",
+    "enemy_10044_wintun",
+    "enemy_10045_parrot",
+    "enemy_10054_cjhot",
+    "enemy_1005_yokai",
+    "enemy_1005_yokai_2",
+    "enemy_1005_yokai_3",
+    "enemy_10065_ftzlc",
+    "enemy_10067_ftsjc",
+    "enemy_1006_shield",
+    "enemy_1006_shield_2",
+    "enemy_1006_shield_3",
+    "enemy_10073_mpcar",
+    "enemy_1007_slime",
+    "enemy_10081_mpplai",
+    "enemy_10083_hlbird",
+    "enemy_10084_hlegle",
+    "enemy_10085_hllevi_2",
+    "enemy_10087_hlchgr",
+    "enemy_10094_crstf",
+    "enemy_10097_crshd",
+    "enemy_10098_crhro",
+    "enemy_10099_crvln",
+    "enemy_1009_lurker",
+    "enemy_1010_demon",
+    "enemy_1010_demon_2",
+    "enemy_10112_ymgds",
+    "enemy_10116_ymgtop",
+    "enemy_10118_ymgprc",
+    "enemy_10122_uacann_2",
+    "enemy_10124_uashld_2",
+    "enemy_10127_rkmbst_2",
+    "enemy_10138_xdsnow",
+    "enemy_10141_xdpeng_2",
+    "enemy_10144_xdelk_2",
+    "enemy_10156_mncrer",
+    "enemy_10159_mntrjn",
+    "enemy_10162_mnctpt",
+    "enemy_1017_defdrn",
+    "enemy_1019_jshoot",
+    "enemy_1019_jshoot_2",
+    "enemy_1021_bslime",
+    "enemy_1023_jmage",
+    "enemy_1025_reveng",
+    "enemy_1026_aghost",
+    "enemy_1040_bombd",
+    "enemy_1041_lazerd",
+    "enemy_1041_lazerd_2",
+    "enemy_1042_frostd",
+    "enemy_1043_zomsbr",
+    "enemy_1045_hammer",
+    "enemy_1045_hammer_2",
+    "enemy_1046_agent",
+    "enemy_1050_lslime",
+    "enemy_1061_zomshd",
+    "enemy_1062_rager_2",
+    "enemy_1067_snslime",
+    "enemy_1069_icebrk_2",
+    "enemy_1071_dftman",
+    "enemy_1072_dlancer",
+    "enemy_1081_sotisd",
+    "enemy_1092_mdgint",
+    "enemy_1112_emppnt",
+    "enemy_1112_emppnt_2",
+    "enemy_1116_liprr",
+    "enemy_1116_liprr_2",
+    "enemy_1118_lidbox_2",
+    "enemy_1119_vofsd",
+    "enemy_1121_lifbos",
+    "enemy_1121_lifbos_2",
+    "enemy_1148_dssbr",
+    "enemy_1148_dssbr_2",
+    "enemy_1158_divman",
+    "enemy_1160_hvyslr",
+    "enemy_1160_hvyslr_2",
+    "enemy_1161_tidmag",
+    "enemy_1161_tidmag_2",
+    "enemy_1162_magmot",
+    "enemy_1165_duhond",
+    "enemy_1165_duhond_2",
+    "enemy_1166_dusbr",
+    "enemy_1166_dusbr_2",
+    "enemy_1168_dumage",
+    "enemy_1168_dumage_2",
+    "enemy_1169_duphlx",
+    "enemy_1169_duphlx_2",
+    "enemy_1170_dushld",
+    "enemy_1170_dushld_2",
+    "enemy_1172_dugago",
+    "enemy_1172_dugago_2",
+    "enemy_1174_duholy",
+    "enemy_1174_duholy_2",
+    "enemy_1175_dushdo_2",
+    "enemy_1183_mlasrt",
+    "enemy_1195_sfyin",
+    "enemy_1195_sfyin_2",
+    "enemy_1196_msfyin",
+    "enemy_1196_msfyin_2",
+    "enemy_1197_sfshu",
+    "enemy_1197_sfshu_2",
+    "enemy_1198_msfshu",
+    "enemy_1198_msfshu_2",
+    "enemy_1199_sfjin",
+    "enemy_1200_msfjin",
+    "enemy_1200_msfjin_2",
+    "enemy_1202_msfzhi",
+    "enemy_1202_msfzhi_2",
+    "enemy_1203_sfhu",
+    "enemy_1203_sfhu_2",
+    "enemy_1204_msfhu",
+    "enemy_1204_msfhu_2",
+    "enemy_1207_sfji",
+    "enemy_1207_sfji_2",
+    "enemy_1208_msfji",
+    "enemy_1208_msfji_2",
+    "enemy_1209_sfden",
+    "enemy_1209_sfden_2",
+    "enemy_1210_msfden",
+    "enemy_1210_msfden_2",
+    "enemy_1229_darmy",
+    "enemy_1229_darmy_2",
+    "enemy_1234_dsubrl",
+    "enemy_1234_dsubrl_2",
+    "enemy_1249_lysdb_2",
+    "enemy_1251_lysyta",
+    "enemy_1251_lysyta_2",
+    "enemy_1252_lysytb_2",
+    "enemy_1254_lypa_2",
+    "enemy_1267_nhpbr",
+    "enemy_1267_nhpbr_2",
+    "enemy_1269_nhfly",
+    "enemy_1270_nhstlk",
+    "enemy_1270_nhstlk_2",
+    "enemy_1272_nhtank",
+    "enemy_1272_nhtank_2",
+    "enemy_1273_stmgun_2",
+    "enemy_1275_dwlock_2",
+    "enemy_1283_sgkill",
+    "enemy_1283_sgkill_2",
+    "enemy_1288_duskls",
+    "enemy_1288_duskls_2",
+    "enemy_1292_duskld",
+    "enemy_1299_ymkilr",
+    "enemy_1299_ymkilr_2",
+    "enemy_1302_ymtro_2",
+    "enemy_1305_mhslim",
+    "enemy_1305_mhslim_2",
+    "enemy_1320_wdrrl_2",
+    "enemy_1321_wdarft",
+    "enemy_1325_cbgpro",
+    "enemy_1325_cbgpro_2",
+    "enemy_1328_cbjedi",
+    "enemy_1329_cbshld",
+    "enemy_1329_cbshld_2",
+    "enemy_1355_mrfly",
+    "enemy_1355_mrfly_2",
+    "enemy_1364_spnaxe_2",
+    "enemy_1367_dseed",
+    "enemy_1381_winman",
+    "enemy_1381_winman_2",
+    "enemy_1387_winshd",
+    "enemy_1389_winbab_2",
+    "enemy_1402_tgshd_2",
+    "enemy_1404_msnip",
+    "enemy_1407_hummbd",
+    "enemy_1415_mmkabi_2",
+    "enemy_1422_lrsldr",
+    "enemy_1422_lrsldr_2",
+    "enemy_1425_lrcmra",
+    "enemy_1425_lrcmra_2",
+    "enemy_1427_lrnazg",
+    "enemy_1430_lrrook",
+    "enemy_1433_dsbasi",
+    "enemy_1433_dsbasi_2",
+    "enemy_1438_dspred",
+    "enemy_1439_dslntf",
+    "enemy_1439_dslntf_2",
+    "enemy_1500_skulsr",
+    "enemy_1501_demonk",
+    "enemy_1502_crowns",
+    "enemy_1504_cqbw",
+    "enemy_1509_mousek",
+    "enemy_1511_mdrock",
+    "enemy_1512_mcmstr",
+    "enemy_1513_dekght",
+    "enemy_1513_dekght_2",
+    "enemy_1516_jakill",
+    "enemy_1517_xi",
+    "enemy_1521_dslily",
+    "enemy_1525_blkswb",
+    "enemy_1535_wlfmster",
+    "enemy_1539_reid",
+    "enemy_2001_duckmi",
+    "enemy_2001_duckmi_2",
+    "enemy_2002_bearmi",
+    "enemy_2002_bearmi_2",
+    "enemy_2003_rockman",
+    "enemy_2004_balloon",
+    "enemy_2005_axetro",
+    "enemy_2008_flking",
+    "enemy_2009_csaudc",
+    "enemy_2010_csdcr",
+    "enemy_2016_csphtm",
+    "enemy_2017_csphts",
+    "enemy_2021_syfish",
+    "enemy_2025_syufo",
+    "enemy_2034_sythef",
+    "enemy_2034_sythef_2",
+    "enemy_2048_smgrd",
+    "enemy_2050_smsha",
+    "enemy_2052_smgia",
+    "enemy_2085_skzjxd",
+    "enemy_2085_skzjxd_2",
+    "enemy_9006_actoxi",
+    "enemy_9007_acelem",
+    "enemy_9008_acbunn",
+    "enemy_9009_acfort",
+    "enemy_9010_acpupp",
+    "enemy_9011_acrefr",
+    "enemy_9012_acloon",
+    "enemy_9013_acstmk",
+    "enemy_9013_acstmk_2",
+    "enemy_9014_acstma",
+    "enemy_9015_acstmb",
+    "enemy_9016_acstmr",
+    "enemy_9017_achunt",
+    "enemy_9017_achunt_2",
+    "enemy_9018_actrpa",
+    "enemy_9019_actrpb",
+    "enemy_9020_actrpc",
+    "enemy_9021_acduml",
+    "enemy_9021_acduml_2",
+    "enemy_9022_acdumm",
+    "enemy_9023_acdums",
+    "enemy_9032_aclionk",
+    "enemy_9033_acdeer"
+   ]
+  },
+  "bareSpec": {
+   "spawns": [
+    {
+     "enemyKey": "enemy_10001_trslim",
+     "count": 2.7,
+     "sourcePlayerId": "p9"
+    },
+    {
+     "enemyKey": "enemy_1162_magmot",
+     "count": 2,
+     "sourcePlayerId": "p8"
+    }
+   ]
+  },
+  "uniteBillInputs": [
+   [
+    {
+     "enemyKey": "enemy_1162_magmot",
+     "count": 2,
+     "sourcePlayerId": "p2"
+    },
+    {
+     "enemyKey": "enemy_10001_trslim",
+     "count": 1,
+     "sourcePlayerId": "p1"
+    }
+   ],
+   [],
+   [
+    {
+     "enemyKey": "enemy_10001_trslim",
+     "count": 3,
+     "sourcePlayerId": "p1"
+    },
+    {
+     "enemyKey": "enemy_1161_tidmag",
+     "count": 2,
+     "sourcePlayerId": "p1"
+    }
+   ]
+  ],
+  "syntheticInputs": [
+   {
+    "players": [
+     "p1",
+     "p2"
+    ],
+    "bossBy": null,
+    "time": 0
+   },
+   {
+    "players": [
+     "p1"
+    ],
+    "bossBy": {
+     "p1": 123.5
+    },
+    "time": 4
+   },
+   {
+    "players": [],
+    "bossBy": null,
+    "time": 0
+   }
+  ]
+ }
+}

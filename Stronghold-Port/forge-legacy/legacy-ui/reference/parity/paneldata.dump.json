@@ -1,0 +1,114 @@
+{
+ "checks": [
+  {
+   "name": "paneldata",
+   "spec": {
+    "dataCases": [
+     {
+      "declared": [],
+      "kind": "dict",
+      "names": [
+       "chess",
+       "",
+       null,
+       5
+      ]
+     },
+     {
+      "declared": [
+       "chess"
+      ],
+      "kind": "dict",
+      "names": [
+       "chess",
+       "chess",
+       "bond"
+      ]
+     },
+     {
+      "declared": [
+       "chess"
+      ],
+      "kind": "null",
+      "names": [
+       "chess"
+      ]
+     },
+     {
+      "declared": [
+       "chess"
+      ],
+      "kind": "undef",
+      "names": [
+       "chess"
+      ]
+     },
+     {
+      "declared": [
+       "chess"
+      ],
+      "kind": "throw",
+      "names": [
+       "chess"
+      ]
+     },
+     {
+      "declared": [
+       "chess"
+      ],
+      "kind": "scalar",
+      "names": [
+       "chess"
+      ]
+     },
+     {
+      "declared": [
+       "chess",
+       "bond"
+      ],
+      "kind": "list",
+      "names": [
+       "chess",
+       "bond"
+      ]
+     },
+     {
+      "declared": [
+       "chess"
+      ],
+      "kind": "dict",
+      "names": [
+       "chess"
+      ],
+      "screen": true
+     }
+    ],
+    "readCases": [
+     "ok",
+     "absent",
+     "throw",
+     "null",
+     "scalar",
+     "array",
+     "string"
+    ],
+    "applyCases": [
+     "ok",
+     "absent",
+     "throw",
+     "false",
+     "null",
+     "scalar"
+    ],
+    "shared": {
+     "tables": {
+      "chess": {
+       "a": 1
+      }
+     }
+    }
+   },
+   "out": "{\"cloud\":{\"applies\":[{\"refused\":[{\"code\":\"FROM_APPLY\",\"detail\":\"rejected inside\"}],\"value\":{\"applied\":[\"settings\"],\"patch\":{\"settings\":{\"a\":0x3ff0000000000000}},\"reload\":true}},{\"refused\":[{\"code\":\"CLIENT_CLOUD_UNAVAILABLE\",\"detail\":\"panel \\\"p/a\\\" cloud.apply(...) — this page injected no cloud preference surface, so the write is refused by name instead of silently doing nothing\"}],\"value\":false},{\"refused\":[{\"code\":\"CLIENT_CLOUD_UNAVAILABLE\",\"detail\":\"panel \\\"p/a\\\" cloud.apply(...) — the injected cloud preference surface threw: boom (nothing was written by this cell)\"}],\"value\":false},{\"refused\":[],\"value\":false},{\"refused\":[],\"value\":null},{\"refused\":[],\"value\":0x4014000000000000}],\"reads\":[{\"refused\":[],\"value\":{\"settings\":{\"a\":0x3ff0000000000000}}},{\"refused\":[{\"code\":\"CLIENT_CLOUD_UNAVAILABLE\",\"detail\":\"panel \\\"p/a\\\" cloud.read() — this page injected no cloud preference surface, so the reading is null instead of invented (main.js passes `cloud: { read, apply }`; a Node harness or a minimal host passes nothing)\"}],\"value\":null},{\"refused\":[{\"code\":\"CLIENT_CLOUD_UNAVAILABLE\",\"detail\":\"panel \\\"p/a\\\" cloud.read() — the injected cloud preference surface threw: boom (nothing is invented here)\"}],\"value\":null},{\"refused\":[],\"value\":null},{\"refused\":[],\"value\":null},{\"refused\":[],\"value\":[0x3ff0000000000000,0x4000000000000000]},{\"refused\":[],\"value\":null}]},\"data\":[{\"refused\":[{\"code\":\"CLIENT_DATA_UNDECLARED\",\"detail\":\"panel \\\"p/a\\\" reads the data table \\\"chess\\\" without declaring it — add it to client.panels[\\\"a\\\"].data (declared: none)\"}],\"results\":[null,null,null,null],\"tables\":[]},{\"refused\":[{\"code\":\"CLIENT_DATA_UNDECLARED\",\"detail\":\"panel \\\"p/a\\\" reads the data table \\\"bond\\\" without declaring it — add it to client.panels[\\\"a\\\"].data (declared: chess)\"}],\"results\":[{\"a\":0x3ff0000000000000,\"nested\":{\"b\":[0x3ff0000000000000,0x4000000000000000]}},{\"a\":0x3ff0000000000000,\"nested\":{\"b\":[0x3ff0000000000000,0x4000000000000000]}},null],\"tables\":[\"chess\"]},{\"refused\":[],\"results\":[null],\"tables\":[\"chess\"]},{\"refused\":[],\"results\":[null],\"tables\":[\"chess\"]},{\"refused\":[],\"results\":[null],\"tables\":[\"chess\"]},{\"refused\":[],\"results\":[0x4014000000000000],\"tables\":[\"chess\"]},{\"refused\":[],\"results\":[[0x3ff0000000000000,{\"c\":0x4000000000000000}],[0x3ff0000000000000,{\"c\":0x4000000000000000}]],\"tables\":[\"chess\",\"bond\"]},{\"refused\":[],\"results\":[{\"a\":0x3ff0000000000000,\"nested\":{\"b\":[0x3ff0000000000000,0x4000000000000000]}}],\"tables\":[\"chess\"]}]}"
+  }
+ ]
+}

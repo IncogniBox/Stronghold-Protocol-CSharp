@@ -1,0 +1,1027 @@
+{
+ "checks": [
+  {
+   "name": "uiphases",
+   "out": "{\"bannerViewer\":[{\"micro\":\"ROUND 03\",\"sub\":\"观战中\",\"title\":\"第 3 回合\",\"tone\":\"mint\"},{\"micro\":\"ROUND 03\",\"sub\":\"观战中\",\"title\":\"第 3 回合\",\"tone\":\"mint\"},{\"micro\":\"JOINT DEFENSE\",\"sub\":\"联防：甲\",\"title\":\"联防阶段\",\"tone\":\"orange\"},{\"micro\":\"JOINT DEFENSE\",\"sub\":\"完美作战的博士迎战突破防线的敌人\",\"title\":\"联防阶段\",\"tone\":\"orange\"}],\"banners\":[null,null,null,null,{\"duration\":0x40a4500000000000,\"micro\":\"PROTOCOL START\",\"sub\":\"模拟即将开始\",\"title\":\"协议启动\",\"tone\":\"mint\"},{\"micro\":\"ROUND 03\",\"sub\":\"资金已到账\",\"title\":\"第 3 回合\",\"tone\":\"mint\"},null,null,null,{\"micro\":\"JOINT DEFENSE\",\"sub\":\"联防：甲、博士\",\"title\":\"联防阶段\",\"tone\":\"orange\"},null,{\"micro\":\"FINAL ASSAULT\",\"sub\":\"击败敌方领袖\",\"title\":\"最终攻势\",\"tone\":\"red\"},{\"micro\":\"HIDDEN CORE\",\"sub\":\"被源石侵蚀的假想敌\",\"title\":\"隐秘核心\",\"tone\":\"red\"},null,null,null,null],\"battleBox\":[null,null,{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"生命值减少 −3\",\"title\":\"作战结束\",\"tone\":\"red\"},{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"完美作战！\",\"title\":\"作战结束\",\"tone\":\"mint\"},{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"生命值减少 −2\",\"title\":\"作战结束\",\"tone\":\"red\"},null,{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"生命值减少 −3\",\"title\":\"作战结束\",\"tone\":\"red\"},{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"生命值减少 −5\",\"title\":\"作战结束\",\"tone\":\"red\"}],\"boss\":[false,false,false,false,false,false,false,false,false,false,false,true,true,false,false,false,false],\"bossSeconds\":[0x4062c00000000000,0x405e000000000000,null,null],\"box\":[{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"完美作战！\",\"title\":\"作战结束\",\"tone\":\"mint\"},{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"生命值减少 −2\",\"title\":\"作战结束\",\"tone\":\"red\"},{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"生命值减少 −2\",\"title\":\"作战结束\",\"tone\":\"red\"},{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"完美作战！\",\"title\":\"作战结束\",\"tone\":\"mint\"}],\"capsule\":[\"休息一下\",\"休息一下\",\"休息一下\",\"休息一下\",\"协议启动\",\"回合开始\",\"机变阶段\",\"休息一下\",\"休息一下\",\"休息一下\",\"回合结算\",\"休息一下\",\"休息一下\",\"休息一下\",\"休息一下\",\"休息一下\",\"休息一下\"],\"combat\":[false,false,false,false,false,false,false,false,true,true,false,true,true,false,false,false,false],\"countdown\":[{\"bars\":0x0000000000000000,\"frac\":0x0000000000000000,\"remain\":null,\"text\":\"--\",\"warn\":false},{\"bars\":0x0000000000000000,\"frac\":0x0000000000000000,\"remain\":null,\"text\":\"--\",\"warn\":false},{\"bars\":0x3ff0000000000000,\"frac\":0x3fb999999999999a,\"remain\":0x4008000000000000,\"text\":\"03\",\"warn\":true},{\"bars\":0x3ff0000000000000,\"frac\":0x3fc1111111111111,\"remain\":0x4010000000000000,\"text\":\"04\",\"warn\":true},{\"bars\":0x0000000000000000,\"frac\":0x0000000000000000,\"remain\":0x0000000000000000,\"text\":\"00\",\"warn\":true},{\"bars\":0x4014000000000000,\"frac\":0x3ff0000000000000,\"remain\":0x4024000000000000,\"text\":\"10\",\"warn\":true},{\"bars\":0x4008000000000000,\"frac\":0x3fe0000000000000,\"remain\":0x4000000000000000,\"text\":\"02\",\"warn\":true},{\"bars\":0x0000000000000000,\"frac\":0x0000000000000000,\"remain\":0x0000000000000000,\"text\":\"00\",\"warn\":true}],\"dead\":[[false,true],[false,true],[false,true],[false,true],[false,true],[false,true],[false,true],[false,true],[false,false],[false,false],[false,false],[false,false],[false,false],[false,true],[false,true],[false,true],[false,true]],\"draft\":[{\"done\":false,\"order\":[\"p1\",\"p2\"],\"picks\":[],\"skipsLeft\":[],\"turnPid\":null},{\"done\":false,\"order\":[\"p1\",\"p2\"],\"picks\":[],\"skipsLeft\":[],\"turnPid\":null},{\"done\":false,\"order\":[\"p2\",\"p1\"],\"picks\":[[\"p1\",\"b1\"]],\"skipsLeft\":[],\"turnPid\":\"p2\"},{\"done\":true,\"order\":[\"p1\",\"p2\"],\"picks\":[[\"p1\",\"b1\"],[\"p2\",\"b2\"]],\"skipsLeft\":[],\"turnPid\":\"p2\"},{\"done\":false,\"order\":[\"p1\",\"p2\"],\"picks\":[[\"p2\",\"b9\"]],\"skipsLeft\":[],\"turnPid\":\"p2\"},{\"done\":true,\"order\":[\"p1\",\"p2\"],\"picks\":[[\"p1\",\"b1\"],[\"p2\",\"b2\"]],\"skipsLeft\":[[\"p1\",0x3ff0000000000000],[\"p2\",0x4004000000000000]],\"turnPid\":null},{\"done\":false,\"order\":[\"p1\"],\"picks\":[],\"skipsLeft\":[[\"p1\",0x0000000000000000]],\"turnPid\":null},{\"done\":false,\"order\":[\"p1\",\"p2\"],\"picks\":[[\"p1\",\"b1\"]],\"skipsLeft\":[],\"turnPid\":\"p1\"},{\"done\":false,\"order\":[\"p1\",\"p2\"],\"picks\":[[\"p2\",\"b2\"]],\"skipsLeft\":[],\"turnPid\":null}],\"loss\":[null,null,0x4008000000000000,0x0000000000000000,0x4000000000000000,null,0x4008000000000000,0x4014000000000000],\"modes\":[\"prep\",\"briefing\",\"draft\",\"diy\",\"boot\",\"prep\",\"prep\",\"prep\",\"combat\",\"combat\",\"settle\",\"combat\",\"combat\",\"result\",\"prep\",\"loading\",\"loading\"],\"order\":[[],[],[0x4000000000000000,0x4010000000000000,0x3ff0000000000000,0x4008000000000000],[]],\"personal\":[{\"cards\":[{\"id\":\"a\",\"idx\":0x0000000000000000,\"takenBy\":null},{\"id\":\"b\",\"idx\":0x3ff0000000000000,\"takenBy\":null},{\"id\":\"c\",\"idx\":0x4000000000000000,\"takenBy\":null}],\"desc\":\"请选择一项战术特训\",\"family\":\"bounty\",\"id\":\"c1\",\"name\":\"教鞭 · 战术特训\",\"order\":[\"p1\"],\"pickOf\":[],\"pickedCount\":0x0000000000000000,\"takenBy\":[],\"turnPid\":\"p1\",\"untimed\":false},{\"cards\":[{\"id\":\"a\",\"idx\":0x0000000000000000,\"takenBy\":null},{\"id\":\"b\",\"idx\":0x3ff0000000000000,\"takenBy\":null}],\"desc\":\"请选择一项战术特训\",\"family\":\"bounty\",\"id\":\"c2\",\"name\":\"教鞭 · 战术特训\",\"order\":[\"p1\"],\"pickOf\":[],\"pickedCount\":0x0000000000000000,\"takenBy\":[],\"turnPid\":\"p1\",\"untimed\":false},{\"cards\":[],\"desc\":\"请选择一项战术特训\",\"family\":\"bounty\",\"id\":\"c3\",\"name\":\"教鞭 · 战术特训\",\"order\":[\"p1\"],\"pickOf\":[],\"pickedCount\":0x0000000000000000,\"takenBy\":[],\"turnPid\":\"p1\",\"untimed\":false},null,null,null,null,null,null,null,null,{\"cards\":[],\"desc\":\"请选择一项战术特训\",\"family\":\"bounty\",\"id\":\"c10\",\"name\":\"教鞭 · 战术特训\",\"order\":[\"p1\"],\"pickOf\":[],\"pickedCount\":0x0000000000000000,\"takenBy\":[],\"turnPid\":\"p1\",\"untimed\":false}],\"replay\":[{\"round\":0x4000000000000000,\"uids\":[0x4000000000000000,0x4010000000000000,0x3ff0000000000000,0x4008000000000000]},null,null,null,null,null],\"resultMs\":0x40a5e00000000000,\"sfx\":[null,\"battleOverReduce\",\"battleOverNormal\",\"battleOverNoReduce\",\"battleOverNormal\",\"battleOverNormal\",\"battleOverReduce\",\"battleOverNoReduce\",\"battleOverReduce\"],\"sp\":[null,{\"cards\":[],\"desc\":null,\"family\":null,\"name\":null,\"order\":[\"p1\",\"p2\"],\"pickOf\":[],\"pickedCount\":0x0000000000000000,\"takenBy\":[],\"turnPid\":null,\"untimed\":false},{\"cards\":[{\"id\":\"a\",\"idx\":0x0000000000000000,\"takenBy\":null},{\"id\":\"b\",\"idx\":0x3ff0000000000000,\"takenBy\":null}],\"desc\":null,\"family\":\"sp\",\"name\":null,\"order\":[\"p1\",\"p2\"],\"pickOf\":[],\"pickedCount\":0x0000000000000000,\"takenBy\":[],\"turnPid\":null,\"untimed\":false},{\"cards\":[{\"id\":\"a\",\"idx\":0x0000000000000000,\"takenBy\":null},{\"id\":\"b\",\"idx\":0x3ff0000000000000,\"takenBy\":\"p1\"}],\"desc\":null,\"family\":null,\"name\":null,\"order\":[\"p1\",\"p2\"],\"pickOf\":[[\"p1\",0x3ff0000000000000]],\"pickedCount\":0x3ff0000000000000,\"takenBy\":[[0x3ff0000000000000,\"p1\"]],\"turnPid\":null,\"untimed\":false},{\"cards\":[{\"id\":\"a\",\"idx\":0x0000000000000000,\"takenBy\":null},{\"id\":\"b\",\"idx\":0x3ff0000000000000,\"takenBy\":\"p2\"},{\"id\":\"c\",\"idx\":0x4000000000000000,\"takenBy\":\"p1\"}],\"desc\":null,\"family\":null,\"name\":null,\"order\":[\"p1\",\"p2\"],\"pickOf\":[[\"p1\",0x4000000000000000],[\"p2\",0x3ff0000000000000]],\"pickedCount\":0x4000000000000000,\"takenBy\":[[0x4000000000000000,\"p1\"],[0x3ff0000000000000,\"p2\"]],\"turnPid\":null,\"untimed\":false},{\"cards\":[{\"id\":\"a\",\"idx\":0x0000000000000000,\"takenBy\":\"p1\"}],\"desc\":null,\"family\":null,\"name\":null,\"order\":[\"p1\"],\"pickOf\":[[\"p1\",0x0000000000000000]],\"pickedCount\":0x3ff0000000000000,\"takenBy\":[[0x0000000000000000,\"p1\"]],\"turnPid\":\"p1\",\"untimed\":false},{\"cards\":[{\"id\":\"a\",\"idx\":0x0000000000000000,\"takenBy\":null},{\"id\":\"b\",\"idx\":0x3ff0000000000000,\"takenBy\":null}],\"desc\":null,\"family\":null,\"name\":null,\"order\":[\"p1\",\"p2\"],\"pickOf\":[],\"pickedCount\":0x0000000000000000,\"takenBy\":[],\"turnPid\":\"p2\",\"untimed\":false},{\"cards\":[{\"id\":\"x\",\"idx\":0x0000000000000000,\"takenBy\":\"p2\"}],\"desc\":\"D\",\"family\":\"f\",\"name\":\"N\",\"order\":[\"p1\",\"p2\"],\"pickOf\":[[\"p2\",0x0000000000000000]],\"pickedCount\":0x3ff0000000000000,\"takenBy\":[[0x0000000000000000,\"p2\"]],\"turnPid\":\"p2\",\"untimed\":true},{\"cards\":[{\"id\":\"a\",\"idx\":0x0000000000000000,\"takenBy\":null},{\"id\":\"b\",\"idx\":0x3ff0000000000000,\"takenBy\":\"p2\"}],\"desc\":null,\"family\":null,\"name\":null,\"order\":[\"p1\"],\"pickOf\":[[\"p2\",0x3ff0000000000000]],\"pickedCount\":0x3ff0000000000000,\"takenBy\":[[0x3ff0000000000000,\"p2\"]],\"turnPid\":null,\"untimed\":false}],\"total\":[0x4034000000000000,0x4040800000000000,0x4010000000000000,0x4046800000000000,0x4044000000000000,0x4028000000000000,0x404e000000000000,0x4056800000000000,0x4056800000000000,0x4062c00000000000,0x405e000000000000,null,null],\"uniteBox\":[{\"a\":null,\"b\":null},{\"a\":{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"\",\"title\":\"作战结束\",\"tone\":\"orange\"},\"b\":{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"\",\"title\":\"作战结束\",\"tone\":\"orange\"}},{\"a\":{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"完美作战！\",\"title\":\"作战结束\",\"tone\":\"mint\"},\"b\":null},{\"a\":{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"生命值减少 −3\",\"title\":\"作战结束\",\"tone\":\"red\"},\"b\":null},{\"a\":{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"\",\"title\":\"作战结束\",\"tone\":\"orange\"},\"b\":null},{\"a\":{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"生命值减少 −3\",\"title\":\"作战结束\",\"tone\":\"red\"},\"b\":null},{\"a\":null,\"b\":null},{\"a\":{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"生命值减少 −2\",\"title\":\"作战结束\",\"tone\":\"red\"},\"b\":null},{\"a\":null,\"b\":null},{\"a\":{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"\",\"title\":\"作战结束\",\"tone\":\"orange\"},\"b\":{\"duration\":0x40a5e00000000000,\"micro\":\"BATTLE OVER\",\"sub\":\"\",\"title\":\"作战结束\",\"tone\":\"orange\"}}]}",
+   "spec": {
+    "phases": [
+     "LOBBY",
+     "INFO_CHECK",
+     "BAND_DRAFT",
+     "CUSTOM_CHECK",
+     "BATTLE_CHECK",
+     "ROUND_START",
+     "SP_DRAFT",
+     "PREP",
+     "COMBAT",
+     "UNITE",
+     "SETTLE",
+     "FINAL_ASSAULT",
+     "HIDDEN_CORE",
+     "RESULT",
+     "NOPE",
+     null,
+     ""
+    ],
+    "pub": {
+     "round": 3,
+     "players": [
+      {
+       "playerId": "p1",
+       "seat": 0,
+       "name": "甲"
+      },
+      {
+       "playerId": "p2",
+       "seat": 1,
+       "name": ""
+      },
+      {
+       "playerId": "p3",
+       "seat": 2
+      }
+     ],
+     "unite": {
+      "helpers": [
+       "p1",
+       "p3",
+       "x"
+      ]
+     }
+    },
+    "costs": [
+     null,
+     {},
+     {
+      "leaks": 3
+     },
+     {
+      "leaks": -2
+     },
+     {
+      "leaks": 3.7,
+      "cap": 2
+     },
+     {
+      "leaks": "3"
+     },
+     {
+      "leaks": 3,
+      "cap": 0
+     },
+     {
+      "leaks": 12,
+      "cap": 5,
+      "unite": true
+     }
+    ],
+    "sfx": [
+     [
+      null,
+      null
+     ],
+     [
+      {
+       "leaks": 2
+      },
+      null
+     ],
+     [
+      {
+       "leaks": 0
+      },
+      null
+     ],
+     [
+      {
+       "leaks": 0,
+       "unite": true
+      },
+      null
+     ],
+     [
+      {
+       "leaks": 4
+      },
+      0
+     ],
+     [
+      {
+       "leaks": 4
+      },
+      "0"
+     ],
+     [
+      {
+       "leaks": 4
+      },
+      2
+     ],
+     [
+      {
+       "leaks": 0,
+       "unite": true
+      },
+      0
+     ],
+     [
+      {
+       "leaks": 4
+      },
+      null
+     ]
+    ],
+    "unites": [
+     null,
+     {
+      "through": 0
+     },
+     {
+      "through": 0,
+      "losses": {
+       "p1": 0
+      }
+     },
+     {
+      "through": 1,
+      "losses": {
+       "p1": 3
+      }
+     },
+     {
+      "through": 2,
+      "losses": {
+       "p1": 0
+      }
+     },
+     {
+      "through": 2,
+      "losses": {
+       "p1": 3,
+       "p2": 0
+      }
+     },
+     {
+      "through": -1,
+      "losses": {}
+     },
+     {
+      "through": "1",
+      "losses": {
+       "p1": 2
+      }
+     },
+     {
+      "through": 1,
+      "losses": {}
+     },
+     {
+      "through": 1,
+      "losses": "x"
+     }
+    ],
+    "boards": [
+     null,
+     [],
+     [
+      {
+       "uid": 3,
+       "kind": "token",
+       "row": 9,
+       "col": 2
+      },
+      {
+       "uid": 1,
+       "kind": "chess",
+       "row": 10,
+       "col": 3
+      },
+      {
+       "uid": 2,
+       "kind": "chess",
+       "row": 11,
+       "col": 2
+      },
+      {
+       "uid": 4,
+       "kind": "chess",
+       "row": 11,
+       "col": 2
+      },
+      {
+       "uid": 9,
+       "kind": "item",
+       "row": 9,
+       "col": 9
+      }
+     ],
+     [
+      {
+       "uid": 1.5,
+       "kind": "chess",
+       "row": 1,
+       "col": 1
+      },
+      {
+       "uid": 5,
+       "kind": "chess",
+       "row": 1
+      }
+     ]
+    ],
+    "replay": [
+     {
+      "phase": "ROUND_START",
+      "round": 2,
+      "replayed": null,
+      "ownBoard": true,
+      "board": [
+       {
+        "uid": 3,
+        "kind": "token",
+        "row": 9,
+        "col": 2
+       },
+       {
+        "uid": 1,
+        "kind": "chess",
+        "row": 10,
+        "col": 3
+       },
+       {
+        "uid": 2,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 4,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 9,
+        "kind": "item",
+        "row": 9,
+        "col": 9
+       }
+      ]
+     },
+     {
+      "phase": "ROUND_START",
+      "round": 2,
+      "replayed": 2,
+      "ownBoard": true,
+      "board": [
+       {
+        "uid": 3,
+        "kind": "token",
+        "row": 9,
+        "col": 2
+       },
+       {
+        "uid": 1,
+        "kind": "chess",
+        "row": 10,
+        "col": 3
+       },
+       {
+        "uid": 2,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 4,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 9,
+        "kind": "item",
+        "row": 9,
+        "col": 9
+       }
+      ]
+     },
+     {
+      "phase": "ROUND_START",
+      "round": 2.5,
+      "replayed": null,
+      "ownBoard": true,
+      "board": [
+       {
+        "uid": 3,
+        "kind": "token",
+        "row": 9,
+        "col": 2
+       },
+       {
+        "uid": 1,
+        "kind": "chess",
+        "row": 10,
+        "col": 3
+       },
+       {
+        "uid": 2,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 4,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 9,
+        "kind": "item",
+        "row": 9,
+        "col": 9
+       }
+      ]
+     },
+     {
+      "phase": "PREP",
+      "round": 2,
+      "replayed": null,
+      "ownBoard": true,
+      "board": [
+       {
+        "uid": 3,
+        "kind": "token",
+        "row": 9,
+        "col": 2
+       },
+       {
+        "uid": 1,
+        "kind": "chess",
+        "row": 10,
+        "col": 3
+       },
+       {
+        "uid": 2,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 4,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 9,
+        "kind": "item",
+        "row": 9,
+        "col": 9
+       }
+      ]
+     },
+     {
+      "phase": "ROUND_START",
+      "round": 2,
+      "replayed": null,
+      "ownBoard": false,
+      "board": [
+       {
+        "uid": 3,
+        "kind": "token",
+        "row": 9,
+        "col": 2
+       },
+       {
+        "uid": 1,
+        "kind": "chess",
+        "row": 10,
+        "col": 3
+       },
+       {
+        "uid": 2,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 4,
+        "kind": "chess",
+        "row": 11,
+        "col": 2
+       },
+       {
+        "uid": 9,
+        "kind": "item",
+        "row": 9,
+        "col": 9
+       }
+      ]
+     },
+     {
+      "phase": "ROUND_START",
+      "round": 2,
+      "replayed": null,
+      "ownBoard": true,
+      "board": []
+     }
+    ],
+    "counts": [
+     [
+      null,
+      1000,
+      30,
+      10
+     ],
+     [
+      0,
+      1000,
+      30,
+      10
+     ],
+     [
+      13000,
+      10000,
+      30,
+      10
+     ],
+     [
+      14000,
+      10000,
+      30,
+      10
+     ],
+     [
+      10000,
+      10000,
+      30,
+      10
+     ],
+     [
+      20000,
+      10000,
+      null,
+      10
+     ],
+     [
+      12000,
+      10000,
+      4,
+      3
+     ],
+     [
+      900,
+      1000,
+      30,
+      10
+     ]
+    ],
+    "config": {
+     "timers": {
+      "infoCheck": 20,
+      "bandTurn": 25,
+      "battleCheck": 4,
+      "spFirst": 40,
+      "spTurn": 12,
+      "enterSteps": [
+       {
+        "step": "CUSTOM_CHECK",
+        "time": 45
+       }
+      ]
+     },
+     "modes": {
+      "m1": {
+       "rounds": {
+        "1": {
+         "prepTime": 60,
+         "combatTimeLimit": 90,
+         "levelMaxPlayTime": 150
+        },
+        "2": {}
+       }
+      }
+     }
+    },
+    "pubCases": [
+     {
+      "phase": "INFO_CHECK",
+      "modeId": "m1",
+      "round": 1
+     },
+     {
+      "phase": "BAND_DRAFT",
+      "modeId": "m1",
+      "round": 1,
+      "draft": {
+       "turnSeconds": 33
+      }
+     },
+     {
+      "phase": "BATTLE_CHECK",
+      "modeId": "m1",
+      "round": 1
+     },
+     {
+      "phase": "CUSTOM_CHECK",
+      "modeId": "m1",
+      "round": 1
+     },
+     {
+      "phase": "SP_DRAFT",
+      "modeId": "m1",
+      "round": 1,
+      "sp": {
+       "family": "sp",
+       "cards": [
+        "a",
+        "b"
+       ],
+       "order": [
+        "p1",
+        "p2"
+       ],
+       "picks": {}
+      },
+      "players": [
+       {
+        "playerId": "p1"
+       }
+      ]
+     },
+     {
+      "phase": "SP_DRAFT",
+      "modeId": "m1",
+      "round": 1,
+      "sp": {
+       "cards": [
+        {
+         "id": "a"
+        },
+        {
+         "id": "b"
+        }
+       ],
+       "order": [
+        "p1",
+        "p2"
+       ],
+       "picks": {
+        "p1": 1
+       }
+      },
+      "players": [
+       {
+        "playerId": "p1"
+       }
+      ]
+     },
+     {
+      "phase": "PREP",
+      "modeId": "m1",
+      "round": 1
+     },
+     {
+      "phase": "COMBAT",
+      "modeId": "m1",
+      "round": 1
+     },
+     {
+      "phase": "UNITE",
+      "modeId": "m1",
+      "round": 1
+     },
+     {
+      "phase": "FINAL_ASSAULT",
+      "modeId": "m1",
+      "round": 1
+     },
+     {
+      "phase": "HIDDEN_CORE",
+      "modeId": "m1",
+      "round": 2
+     },
+     {
+      "phase": "UNKNOWN",
+      "modeId": "m1",
+      "round": 1
+     },
+     null
+    ],
+    "bossCases": [
+     {
+      "phase": "FINAL_ASSAULT",
+      "modeId": "m1",
+      "round": 1
+     },
+     {
+      "phase": "HIDDEN_CORE",
+      "modeId": "m1",
+      "round": 2
+     },
+     {
+      "phase": "PREP",
+      "modeId": "m1",
+      "round": 1
+     },
+     null
+    ],
+    "spCases": [
+     null,
+     {},
+     {
+      "family": "sp",
+      "cards": [
+       "a",
+       "b"
+      ],
+      "order": [
+       "p1",
+       "p2"
+      ],
+      "picks": {}
+     },
+     {
+      "cards": [
+       {
+        "id": "a"
+       },
+       {
+        "id": "b"
+       }
+      ],
+      "order": [
+       "p1",
+       "p2"
+      ],
+      "picks": {
+       "p1": 1
+      }
+     },
+     {
+      "cards": [
+       "a",
+       "b",
+       "c"
+      ],
+      "order": [
+       "p1",
+       "p2"
+      ],
+      "picks": [
+       {
+        "playerId": "p1",
+        "idx": 2
+       },
+       1
+      ]
+     },
+     {
+      "cards": [
+       "a"
+      ],
+      "order": [
+       "p1"
+      ],
+      "picks": {
+       "p1": 0
+      },
+      "taken": {
+       "0": "p1"
+      },
+      "turn": "p1"
+     },
+     {
+      "cards": [
+       "a",
+       "b"
+      ],
+      "order": [
+       "p1",
+       "p2"
+      ],
+      "picks": {
+       "p1": 9
+      },
+      "turn": 1
+     },
+     {
+      "cards": [
+       {
+        "id": "x",
+        "takenBy": "p2"
+       }
+      ],
+      "picks": {
+       "p2": 0
+      },
+      "turn": "p2",
+      "family": "f",
+      "name": "N",
+      "desc": "D",
+      "untimed": true
+     },
+     {
+      "cards": [
+       "a",
+       "b"
+      ],
+      "order": [
+       "p1"
+      ],
+      "picks": [
+       null,
+       {
+        "playerId": "p2",
+        "idx": 1
+       }
+      ],
+      "turn": 5
+     }
+    ],
+    "draftCases": [
+     null,
+     {},
+     {
+      "order": [
+       "p2",
+       "p1"
+      ],
+      "turn": 0,
+      "picks": {
+       "p1": "b1"
+      }
+     },
+     {
+      "turn": 1,
+      "picks": [
+       "b1",
+       "b2"
+      ]
+     },
+     {
+      "order": [
+       "p1",
+       "p2"
+      ],
+      "turn": "p2",
+      "picks": [
+       {
+        "playerId": "p2",
+        "bandId": "b9"
+       },
+       null
+      ]
+     },
+     {
+      "order": [
+       "p1",
+       "p2"
+      ],
+      "picks": [
+       "b1",
+       "b2"
+      ],
+      "skips": {
+       "p1": 1,
+       "p2": 2.5,
+       "p3": "x"
+      }
+     },
+     {
+      "order": [
+       "p1"
+      ],
+      "picks": [],
+      "skipsLeft": {
+       "p1": 0
+      }
+     },
+     {
+      "order": [],
+      "turn": 0,
+      "picks": {
+       "p1": "b1"
+      }
+     },
+     {
+      "order": [
+       "p1",
+       "p2"
+      ],
+      "picks": {
+       "p1": "",
+       "p2": "b2"
+      },
+      "region": "x"
+     }
+    ],
+    "personalCases": [
+     {
+      "pub": {
+       "phase": "PREP",
+       "round": 2
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1",
+       "personalChoice": {
+        "kind": "recon",
+        "round": 2,
+        "id": "c1",
+        "cards": [
+         "a",
+         "b",
+         "c"
+        ]
+       }
+      }
+     },
+     {
+      "pub": {
+       "phase": "PREP",
+       "round": 2
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1",
+       "personalChoice": {
+        "round": 2,
+        "id": "c2",
+        "cards": [
+         {
+          "id": "a"
+         },
+         {
+          "id": "b"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "pub": {
+       "phase": "PREP",
+       "round": 2
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1",
+       "alive": true,
+       "personalChoice": {
+        "kind": "recon",
+        "round": 2,
+        "id": "c3",
+        "cards": []
+       }
+      }
+     },
+     {
+      "pub": {
+       "phase": "COMBAT",
+       "round": 2
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1",
+       "personalChoice": {
+        "kind": "recon",
+        "round": 2,
+        "id": "c4",
+        "cards": [
+         "a"
+        ]
+       }
+      }
+     },
+     {
+      "pub": {
+       "phase": "PREP",
+       "round": 3
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1",
+       "personalChoice": {
+        "kind": "recon",
+        "round": 2,
+        "id": "c5",
+        "cards": [
+         "a"
+        ]
+       }
+      }
+     },
+     {
+      "pub": {
+       "phase": "PREP",
+       "round": 2
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1",
+       "personalChoice": {
+        "kind": "recon",
+        "round": "2",
+        "id": "c6",
+        "cards": [
+         "a"
+        ]
+       }
+      }
+     },
+     {
+      "pub": {
+       "phase": "PREP",
+       "round": 2
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p2",
+       "personalChoice": {
+        "kind": "recon",
+        "round": 2,
+        "id": "c7",
+        "cards": [
+         "a"
+        ]
+       }
+      }
+     },
+     {
+      "pub": {
+       "phase": "PREP",
+       "round": 2
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1",
+       "alive": false,
+       "personalChoice": {
+        "kind": "recon",
+        "round": 2,
+        "id": "c8",
+        "cards": [
+         "a"
+        ]
+       }
+      }
+     },
+     {
+      "pub": {
+       "phase": "PREP",
+       "round": 2
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1"
+      }
+     },
+     {
+      "pub": {
+       "phase": "PREP",
+       "round": 2
+      },
+      "myId": "p1",
+      "priv": null
+     },
+     {
+      "pub": null,
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1",
+       "personalChoice": {
+        "kind": "recon",
+        "round": 2,
+        "id": "c9"
+       }
+      }
+     },
+     {
+      "pub": {
+       "phase": "PREP"
+      },
+      "myId": "p1",
+      "priv": {
+       "playerId": "p1",
+       "personalChoice": {
+        "id": "c10"
+       }
+      }
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1"
+     },
+     {
+      "playerId": "p2"
+     },
+     null
+    ]
+   }
+  }
+ ]
+}

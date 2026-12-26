@@ -1,0 +1,79 @@
+{
+ "checks": [
+  {
+   "name": "lobbycodes",
+   "spec": {
+    "codes": [
+     null,
+     "",
+     "abcd",
+     "ABCD",
+     "ab-cd",
+     "a b c d",
+     "?room=xy12",
+     "https://x/?room=ab12&y=1",
+     "&room=zz99",
+     "room=12345",
+     "中文ab12",
+     1234,
+     true,
+     "ZZ-9999"
+    ],
+    "args": [
+     [
+      "ab12",
+      "zzzz"
+     ],
+     [
+      null,
+      "ab12"
+     ],
+     [
+      "12",
+      "ab12"
+     ],
+     [
+      "?room=cd34",
+      "zzzz"
+     ],
+     [
+      "",
+      "ab"
+     ],
+     [
+      5,
+      "ab12"
+     ],
+     [
+      "?room=ab",
+      "cd34"
+     ],
+     [
+      "  ",
+      "ef56"
+     ]
+    ],
+    "searches": [
+     null,
+     "",
+     "?room=ab12",
+     "?room=AB12",
+     "?room=ab",
+     "?room=abcde",
+     "?room=abcdef",
+     "?room=abcdefg",
+     "?room=%61b12",
+     "?room=ab-12",
+     "?room=ab12&x=1",
+     "room=ab12",
+     "?ROOM=ab12",
+     "?room=+ab12+",
+     "?room=",
+     "?xroom=ab12",
+     "?room=%E4%B8%ADab"
+    ]
+   },
+   "out": "{\"args\":[\"AB12\",\"AB12\",null,\"CD34\",null,\"AB12\",null,null],\"codes\":[\"\",\"\",\"ABCD\",\"ABCD\",\"ABCD\",\"ABCD\",\"XY12\",\"AB12\",\"ZZ99\",\"ROOM\",\"AB12\",\"1234\",\"TRUE\",\"ZZ99\"],\"roomCodeLen\":0x4010000000000000,\"roomParam\":[null,null,\"AB12\",\"AB12\",null,\"ABCDE\",\"ABCDEF\",null,\"AB12\",null,\"AB12\",\"AB12\",null,\"AB12\",null,null,null]}"
+  }
+ ]
+}

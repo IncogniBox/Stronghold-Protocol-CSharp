@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "name": "compute.activatedLayers",
+   "want": "0x4018000000000000"
+  },
+  {
+   "name": "compute.all",
+   "want": "{\"bBoard\":{\"active\":true,\"count\":0x4010000000000000,\"harmony\":0x3ff0000000000000,\"layers\":0x4008000000000000,\"tier\":0x4000000000000000},\"bDeck\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000,\"tier\":0x4000000000000000},\"bGoldTpl\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"bGolden\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"deputShip\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x0000000000000000,\"tier\":0x4000000000000000},\"maniShip\":{\"active\":true,\"count\":0x4000000000000000,\"harmony\":0x3ff0000000000000,\"layers\":0x4000000000000000,\"tier\":0x3ff0000000000000},\"morphBond\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"soloShip\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"traitBond\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000}}"
+  },
+  {
+   "name": "compute.thresholds",
+   "want": "[0x4000000000000000,0x4010000000000000]"
+  },
+  {
+   "name": "compute.thresholdsFallback",
+   "want": "[[0x4008000000000000],[0x4000000000000000]]"
+  },
+  {
+   "name": "compute.tier",
+   "want": "[0x0000000000000000,0x3ff0000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "gains.basic",
+   "want": "{\"bBoard\":{\"active\":true,\"count\":0x4010000000000000,\"harmony\":0x3ff0000000000000,\"layers\":0x4014000000000000,\"tier\":0x4000000000000000},\"bDeck\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x408f380000000000,\"tier\":0x4000000000000000},\"bGoldTpl\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"bGolden\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"deputShip\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x0000000000000000,\"tier\":0x4000000000000000},\"maniShip\":{\"active\":true,\"count\":0x4000000000000000,\"harmony\":0x3ff0000000000000,\"layers\":0x4000000000000000,\"tier\":0x3ff0000000000000},\"morphBond\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"soloShip\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"traitBond\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000}}"
+  },
+  {
+   "name": "gains.none",
+   "want": "true"
+  },
+  {
+   "name": "gains.same",
+   "want": "true"
+  },
+  {
+   "name": "list.basic",
+   "want": "[{\"active\":true,\"bondId\":\"bBoard\",\"count\":0x4010000000000000,\"harmony\":0x3ff0000000000000,\"layers\":0x4008000000000000,\"tier\":0x4000000000000000},{\"active\":true,\"bondId\":\"maniShip\",\"count\":0x4000000000000000,\"harmony\":0x3ff0000000000000,\"layers\":0x4000000000000000,\"tier\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"bDeck\",\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000,\"tier\":0x4000000000000000},{\"active\":true,\"bondId\":\"bGolden\",\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"bGoldTpl\",\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"deputShip\",\"count\":0x4000000000000000,\"layers\":0x0000000000000000,\"tier\":0x4000000000000000},{\"active\":true,\"bondId\":\"soloShip\",\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000}]"
+  },
+  {
+   "name": "list.full",
+   "want": "[{\"active\":true,\"bondId\":\"bBoard\",\"count\":0x4010000000000000,\"countsHand\":false,\"harmony\":0x3ff0000000000000,\"layers\":0x4008000000000000,\"thresholds\":[0x4000000000000000,0x4010000000000000],\"tier\":0x4000000000000000},{\"active\":true,\"bondId\":\"maniShip\",\"count\":0x4000000000000000,\"countsHand\":false,\"harmony\":0x3ff0000000000000,\"layers\":0x4000000000000000,\"thresholds\":[0x3ff0000000000000],\"tier\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"bDeck\",\"count\":0x4000000000000000,\"countsHand\":true,\"layers\":0x3ff0000000000000,\"thresholds\":[0x3ff0000000000000,0x4000000000000000],\"tier\":0x4000000000000000},{\"active\":true,\"bondId\":\"bGolden\",\"count\":0x3ff0000000000000,\"countsHand\":false,\"layers\":0x0000000000000000,\"thresholds\":[0x3ff0000000000000],\"tier\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"bGoldTpl\",\"count\":0x3ff0000000000000,\"countsHand\":false,\"layers\":0x0000000000000000,\"thresholds\":[0x3ff0000000000000],\"tier\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"deputShip\",\"count\":0x4000000000000000,\"countsHand\":false,\"layers\":0x0000000000000000,\"thresholds\":[0x3ff0000000000000,0x4000000000000000],\"tier\":0x4000000000000000},{\"active\":true,\"bondId\":\"soloShip\",\"count\":0x3ff0000000000000,\"countsHand\":false,\"layers\":0x0000000000000000,\"thresholds\":[0x3ff0000000000000],\"tier\":0x3ff0000000000000},{\"active\":false,\"bondId\":\"inactiveB\",\"count\":0x3ff0000000000000,\"countsHand\":false,\"layers\":0x0000000000000000,\"off\":true,\"thresholds\":[0x3ff0000000000000],\"tier\":0x0000000000000000}]"
+  },
+  {
+   "name": "list.noOff",
+   "want": "[{\"active\":true,\"bondId\":\"bBoard\",\"count\":0x4010000000000000,\"harmony\":0x3ff0000000000000,\"layers\":0x4008000000000000,\"tier\":0x4000000000000000},{\"active\":true,\"bondId\":\"maniShip\",\"count\":0x4000000000000000,\"harmony\":0x3ff0000000000000,\"layers\":0x4000000000000000,\"tier\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"bDeck\",\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000,\"tier\":0x4000000000000000},{\"active\":true,\"bondId\":\"bGolden\",\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"bGoldTpl\",\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"deputShip\",\"count\":0x4000000000000000,\"layers\":0x0000000000000000,\"tier\":0x4000000000000000},{\"active\":true,\"bondId\":\"soloShip\",\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000}]"
+  },
+  {
+   "name": "off.counts",
+   "want": "{\"inactiveB\":{\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000}}"
+  },
+  {
+   "name": "off.none",
+   "want": "null"
+  },
+  {
+   "name": "piece.extraGrants",
+   "want": "[]"
+  },
+  {
+   "name": "piece.morphOfficial",
+   "want": "[\"morphBond\"]"
+  },
+  {
+   "name": "piece.morphPlus",
+   "want": "[\"morphBond\"]"
+  },
+  {
+   "name": "piece.plain",
+   "want": "[\"bBoard\",\"bDeck\",\"soloShip\"]"
+  },
+  {
+   "name": "piece.singleCarrier",
+   "want": "[]"
+  },
+  {
+   "name": "piece.trait",
+   "want": "[\"deputShip\"]"
+  },
+  {
+   "name": "snapshot",
+   "want": "{\"bBoard\":{\"active\":true,\"count\":0x4010000000000000,\"layers\":0x4008000000000000,\"tier\":0x4000000000000000},\"bDeck\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000,\"tier\":0x4000000000000000},\"bGoldTpl\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"bGolden\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"deputShip\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x0000000000000000,\"tier\":0x4000000000000000},\"maniShip\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x4000000000000000,\"tier\":0x3ff0000000000000},\"morphBond\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"soloShip\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"traitBond\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000}}"
+  }
+ ]
+}

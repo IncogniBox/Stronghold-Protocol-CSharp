@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "name": "consts",
+   "want": "{\"cap\":0x40b0000000000000,\"methods\":[\"start\",\"handle\",\"setLoadout\",\"onDisconnect\",\"onReconnect\",\"onLeave\",\"setHost\",\"addSpectator\",\"removeSpectator\",\"requestSetupReroll\",\"cancelSetupReroll\",\"dispose\",\"externalReply\"]}"
+  },
+  {
+   "name": "testSlice",
+   "want": "[false,false,0x4000000000000000,false,true,false,true,false,0x4008000000000000,true,true,0x3ff0000000000000,true,false,false]"
+  },
+  {
+   "name": "testSlice.null",
+   "want": "[null,null]"
+  },
+  {
+   "name": "decode.plain",
+   "want": "[{\"at\":0x3ff0000000000000,\"kind\":\"init\"},{\"kind\":\"call\",\"method\":\"start\"}]"
+  },
+  {
+   "name": "decode.chunked",
+   "want": "[{\"kind\":\"init\",\"text\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"x\":0x3ff0000000000000},{\"at\":0x4014000000000000,\"kind\":\"timer\"}]"
+  },
+  {
+   "name": "decode.incomplete",
+   "want": "\"ERR:incomplete journal record\""
+  },
+  {
+   "name": "decode.outOfOrder",
+   "want": "\"ERR:out of order journal chunk\""
+  },
+  {
+   "name": "decode.badParts",
+   "want": "\"ERR:invalid journal chunk\""
+  },
+  {
+   "name": "decode.hugeParts",
+   "want": "\"ERR:invalid journal chunk\""
+  },
+  {
+   "name": "decode.longText",
+   "want": "\"ERR:invalid journal chunk\""
+  },
+  {
+   "name": "decode.pendingThenPlain",
+   "want": "\"ERR:incomplete journal record\""
+  },
+  {
+   "name": "decode.missingPart",
+   "want": "\"ERR:out of order journal chunk\""
+  }
+ ]
+}

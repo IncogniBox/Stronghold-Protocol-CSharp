@@ -1,0 +1,124 @@
+{
+  "id": "traderShip",
+  "iconFile": "traderShip.png",
+  "members": {
+    "mode": "explicit",
+    "ids": [
+      "chess_x_stardust_102texas_a",
+      "chess_x_stardust_4019ncdeer_a",
+      "chess_x_stardust_204platnm_a",
+      "chess_char_5_21_a",
+      "chess_x_stardust_1052kalts2_a"
+    ]
+  },
+  "bond": {
+    "bondId": "traderShip",
+    "name": "调度员",
+    "identifier": 31,
+    "isCore": false,
+    "bondType": "REGULAR",
+    "bondOrder": 2,
+    "powerIdList": [],
+    "iconId": "icon_traderShip",
+    "activeCount": 3,
+    "thresholds": [
+      3
+    ],
+    "maxCount": null,
+    "thresholdTemplate": "count_threshold_upward",
+    "countMode": "BOARD_AND_DECK",
+    "countsHand": false,
+    "countsGoldenOnly": false,
+    "activeType": "ALL",
+    "isActiveInDeck": false,
+    "noStack": false,
+    "weight": 10,
+    "maxInactiveBondCount": -1,
+    "layerMilestones": [],
+    "phaseType": "STACK_COUNT",
+    "phaseCounts": [
+      0,
+      100
+    ],
+    "desc": "干员的“售出时”类特质每次触发2次\n<达到100层>“售出时”类特质每次触发3次\n整备区的【调度员】干员也可用于激活盟约",
+    "descRaw": "干员的“售出时”类特质每次<@ba.vup>触发2次</>\n<达到<@autochess.dgreen>100</>层>“售出时”类特质每次<@ba.vup>触发3次</>\n<@autochess.gray>（整备区的【调度员】干员也可用于激活盟约）</>",
+    "effectId": "bondeffect_trader",
+    "effectName": "调度员",
+    "effectDesc": "干员的“售出时”类特质每次触发2次\n<达到100层>“售出时”类特质每次触发3次\n整备区的【调度员】干员也可用于激活盟约",
+    "effectDescRaw": "干员的“售出时”类特质每次<@ba.vup>触发2次</>\n<达到<@autochess.dgreen>100</>层>“售出时”类特质每次<@ba.vup>触发3次</>\n<@autochess.gray>（整备区的【调度员】干员也可用于激活盟约）</>",
+    "effectDescParams": [],
+    "bb": {
+      "repeat": 2,
+      "repeat_high": 3,
+      "high_layer": 100
+    },
+    "bbStr": {
+      "key": "stardust_bond_eff_trader"
+    },
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "bb": {
+          "repeat": 2,
+          "repeat_high": 3,
+          "high_layer": 100
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_trader"
+        }
+      }
+    ],
+    "baseParams": [],
+    "perStackParams": [],
+    "members": [],
+    "visibleMembers": [],
+    "spec": {
+      "source": "新增盟约文档 6",
+      "tiers": [
+        {
+          "need": "3 distinct",
+          "effect": "Every 售出时 trait triggers 2 times (prep part deferred)"
+        },
+        {
+          "need": "L >= 100",
+          "effect": "Triggers 3 times (prep part deferred)"
+        }
+      ]
+    }
+  },
+  "effect": {
+    "effectId": "bondeffect_trader",
+    "effectType": "BOND",
+    "name": "调度员",
+    "desc": "干员的“售出时”类特质每次触发2次\n<达到100层>“售出时”类特质每次触发3次\n整备区的【调度员】干员也可用于激活盟约",
+    "descRaw": "干员的“售出时”类特质每次<@ba.vup>触发2次</>\n<达到<@autochess.dgreen>100</>层>“售出时”类特质每次<@ba.vup>触发3次</>\n<@autochess.gray>（整备区的【调度员】干员也可用于激活盟约）</>",
+    "phaseType": "STACK_COUNT",
+    "phaseCounts": [
+      0,
+      100
+    ],
+    "counterType": "NONE",
+    "continuedRound": -1,
+    "decoIconId": null,
+    "enemyPrice": 0,
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "countType": "NONE",
+        "bb": {
+          "repeat": 2,
+          "repeat_high": 3,
+          "high_layer": 100
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_trader"
+        }
+      }
+    ],
+    "params": {
+      "repeat": 2,
+      "repeat_high": 3,
+      "high_layer": 100
+    }
+  }
+}

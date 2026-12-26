@@ -1,0 +1,3582 @@
+{
+ "checks": [
+  {
+   "name": "enemyauthoring",
+   "spec": {
+    "constants": {
+     "ENEMY_RANKS": [
+      "NORMAL",
+      "ELITE",
+      "BOSS"
+     ],
+     "ENEMY_MOTIONS": [
+      "WALK",
+      "FLY"
+     ],
+     "ENEMY_DMG_TYPES": [
+      "phys",
+      "arts",
+      "none"
+     ],
+     "ENEMY_APPLY_WAYS": [
+      "MELEE",
+      "RANGED",
+      "NONE",
+      "ALL"
+     ],
+     "ENEMY_AC_TYPES": [
+      "SPECIAL",
+      "ELEMENT",
+      "INVISIBLE",
+      "FLY",
+      "REFLECTION",
+      "DOT",
+      "TIMES"
+     ],
+     "ENEMY_IMMUNITIES": [
+      "stun",
+      "silence",
+      "sleep",
+      "frozen",
+      "levitate"
+     ],
+     "ENEMY_STAT_DEFAULTS": {
+      "maxHp": 1000,
+      "atk": 0,
+      "def": 0,
+      "res": 0,
+      "moveSpeed": 1,
+      "bat": 1,
+      "aspd": 100,
+      "rangeRadius": 0,
+      "blockCnt": 1,
+      "massLevel": 0,
+      "lpr": 1,
+      "hpRecoveryPerSec": 0,
+      "elementRes": 0,
+      "elementDmgRes": 0,
+      "hitRatePhys": 0,
+      "hitRateArts": 0,
+      "tauntLevel": 0
+     },
+     "POWER_FACTORS": {
+      "maxHp": 1,
+      "atk": 5,
+      "def": 3,
+      "res": 3
+     }
+    },
+    "attrPower": [
+     {
+      "stats": null,
+      "out": 0
+     },
+     {
+      "stats": {},
+      "out": 0
+     },
+     {
+      "stats": {
+       "maxHp": 1000,
+       "atk": 10,
+       "def": 5,
+       "res": 0
+      },
+      "out": 1065
+     },
+     {
+      "stats": {
+       "maxHp": 1000000000,
+       "atk": 999,
+       "def": 500,
+       "res": 80
+      },
+      "out": 1000006720
+     },
+     {
+      "stats": {
+       "maxHp": 0.1,
+       "atk": 0.1,
+       "def": 0.1,
+       "res": 0.1
+      },
+      "out": 1.2000000476837158
+     },
+     {
+      "stats": {
+       "maxHp": "100",
+       "atk": null,
+       "def": null,
+       "res": null
+      },
+      "out": 0
+     },
+     {
+      "stats": {
+       "maxHp": 12345.678,
+       "atk": 543.21,
+       "def": 12.34,
+       "res": 56.78
+      },
+      "out": 15269.0869140625
+     },
+     {
+      "stats": {
+       "maxHp": 1,
+       "atk": 1,
+       "def": 1,
+       "res": 1
+      },
+      "out": 12
+     },
+     {
+      "stats": {
+       "maxHp": 16777217,
+       "atk": 16777217,
+       "def": 3,
+       "res": 0
+      },
+      "out": 100663312
+     }
+    ],
+    "be": [
+     {
+      "stats": null,
+      "out": 0
+     },
+     {
+      "stats": {
+       "maxHp": 1000,
+       "atk": 10,
+       "def": 5,
+       "res": 0
+      },
+      "out": 1065
+     },
+     {
+      "stats": {
+       "maxHp": 1000,
+       "atk": 10,
+       "def": 5,
+       "res": 0
+      },
+      "f": 1,
+      "out": 1065
+     },
+     {
+      "stats": {
+       "maxHp": 1000,
+       "atk": 10,
+       "def": 5,
+       "res": 0
+      },
+      "f": 7,
+      "out": 152
+     },
+     {
+      "stats": {
+       "maxHp": 1000,
+       "atk": 10,
+       "def": 5,
+       "res": 0
+      },
+      "f": 0,
+      "out": null
+     },
+     {
+      "stats": {
+       "maxHp": 1000,
+       "atk": 10,
+       "def": 5,
+       "res": 0
+      },
+      "f": -2,
+      "out": null
+     },
+     {
+      "stats": {
+       "maxHp": 1000,
+       "atk": 10,
+       "def": 5,
+       "res": 0
+      },
+      "f": null,
+      "out": 1065
+     },
+     {
+      "stats": {
+       "maxHp": 1000,
+       "atk": 10,
+       "def": 5,
+       "res": 0
+      },
+      "f": "3",
+      "out": 1065
+     },
+     {
+      "stats": {
+       "maxHp": 1000,
+       "atk": 10,
+       "def": 5,
+       "res": 0
+      },
+      "f": null,
+      "out": 1065
+     },
+     {
+      "stats": {
+       "maxHp": 3,
+       "atk": 0,
+       "def": 0,
+       "res": 0
+      },
+      "f": 2,
+      "out": 2
+     },
+     {
+      "stats": {
+       "maxHp": 1,
+       "atk": 0,
+       "def": 0,
+       "res": 0
+      },
+      "f": 2,
+      "out": 1
+     },
+     {
+      "stats": {
+       "maxHp": 1.5,
+       "atk": 0,
+       "def": 0,
+       "res": 0
+      },
+      "f": 1,
+      "out": 2
+     },
+     {
+      "stats": {
+       "maxHp": 2.5,
+       "atk": 0,
+       "def": 0,
+       "res": 0
+      },
+      "f": 1,
+      "out": 3
+     },
+     {
+      "stats": {
+       "maxHp": -1,
+       "atk": 0,
+       "def": 0,
+       "res": 0
+      },
+      "f": 1,
+      "out": -1
+     }
+    ],
+    "keys": [
+     {
+      "v": null,
+      "out": null
+     },
+     {
+      "v": "",
+      "out": null
+     },
+     {
+      "v": "  Frost Hound ",
+      "out": {
+       "slug": "frost_hound",
+       "key": "enemy_ws_frost_hound"
+      }
+     },
+     {
+      "v": "enemy_ws_abc",
+      "out": {
+       "slug": "abc",
+       "key": "enemy_ws_abc"
+      }
+     },
+     {
+      "v": "ENEMY_WS_ABC",
+      "out": {
+       "slug": "abc",
+       "key": "enemy_ws_abc"
+      }
+     },
+     {
+      "v": "___",
+      "out": null
+     },
+     {
+      "v": "A-B.C!",
+      "out": {
+       "slug": "a_b_c",
+       "key": "enemy_ws_a_b_c"
+      }
+     },
+     {
+      "v": "123",
+      "out": {
+       "slug": "123",
+       "key": "enemy_ws_123"
+      }
+     },
+     {
+      "v": 42,
+      "out": {
+       "slug": "42",
+       "key": "enemy_ws_42"
+      }
+     },
+     {
+      "v": "enemy_ws_",
+      "out": {
+       "slug": "enemy_ws",
+       "key": "enemy_ws_enemy_ws"
+      }
+     }
+    ],
+    "overrides": [
+     {
+      "v": null,
+      "out": null
+     },
+     {
+      "v": [],
+      "out": null
+     },
+     {
+      "v": {},
+      "out": null
+     },
+     {
+      "v": {
+       "key": ""
+      },
+      "out": null
+     },
+     {
+      "v": {
+       "key": "enemy_x"
+      },
+      "out": {
+       "slug": "enemy_x",
+       "key": "enemy_x"
+      }
+     },
+     {
+      "v": {
+       "key": 5
+      },
+      "out": null
+     },
+     {
+      "v": "x",
+      "out": null
+     }
+    ],
+    "derive": [
+     {
+      "name": "min",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       }
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "MELEE",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 0,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "phys",
+         "dmgTypes": [
+          "phys"
+         ],
+         "motion": "WALK",
+         "rawRangeRadius": 0,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": 1065,
+        "beFactor": 1,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "full",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 120,
+        "rangeRadius": 2.5,
+        "blockCnt": 2,
+        "massLevel": 3,
+        "lpr": 2,
+        "hpRecoveryPerSec": 5,
+        "elementRes": 10,
+        "elementDmgRes": 20,
+        "hitRatePhys": 0.5,
+        "hitRateArts": 0.6,
+        "tauntLevel": 1,
+        "rawRangeRadius": 3
+       },
+       "rank": "ELITE",
+       "applyWay": "RANGED",
+       "motion": "FLY",
+       "dmgType": "arts",
+       "desc": "描述",
+       "abilities": [
+        "a",
+        {
+         "text": "b"
+        },
+        {
+         "text": "c",
+         "format": "SPECIAL"
+        },
+        {
+         "text": "",
+         "format": ""
+        },
+        null
+       ],
+       "talents": {
+        "bb": {
+         "x": 1
+        }
+       },
+       "skills": [
+        {
+         "prefabKey": "p",
+         "bb": {},
+         "cooldown": 5
+        }
+       ],
+       "tags": [
+        "a",
+        1,
+        "b"
+       ],
+       "immunities": {
+        "stun": true,
+        "sleep": 1
+       },
+       "otherImmunities": [
+        "a",
+        2
+       ],
+       "isFlyEnemy": true,
+       "spine": "enemy_1",
+       "modelScale": 1.5,
+       "hitArea": {
+        "w": 2,
+        "h": 1,
+        "dx": 0.5
+       },
+       "attackAnim": {
+        "clip": "atk",
+        "dur": 1,
+        "hit": 0.3
+       },
+       "beFactor": 2,
+       "notCountInTotal": true,
+       "acType": "SPECIAL",
+       "acTypes": [
+        "SPECIAL",
+        "NOPE",
+        "DOT"
+       ],
+       "sp": {
+        "type": "x",
+        "maxSp": 30,
+        "initSp": 5,
+        "increment": 1
+       },
+       "dmgTypes": [
+        "phys",
+        "arts",
+        "bad"
+       ]
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "ELITE",
+        "handbookIndex": null,
+        "desc": "描述",
+        "descRaw": "描述",
+        "applyWay": "RANGED",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 120,
+         "rangeRadius": 2.5,
+         "blockCnt": 2,
+         "massLevel": 3,
+         "lpr": 2,
+         "hpRecoveryPerSec": 5,
+         "elementRes": 10,
+         "elementDmgRes": 20,
+         "hitRatePhys": 0.5,
+         "hitRateArts": 0.6,
+         "tauntLevel": 1,
+         "dmgType": "arts",
+         "dmgTypes": [
+          "phys",
+          "arts"
+         ],
+         "motion": "FLY",
+         "rawRangeRadius": 3,
+         "immunities": {
+          "stun": true,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": [
+          "a"
+         ]
+        },
+        "abilities": [
+         {
+          "text": "a",
+          "textRaw": "a",
+          "format": "NORMAL"
+         },
+         {
+          "text": "b",
+          "textRaw": "b",
+          "format": "NORMAL"
+         },
+         {
+          "text": "c",
+          "textRaw": "c",
+          "format": "SPECIAL"
+         },
+         {
+          "text": "",
+          "textRaw": "",
+          "format": "NORMAL"
+         },
+         {
+          "text": "",
+          "textRaw": "",
+          "format": "NORMAL"
+         }
+        ],
+        "talents": {
+         "bb": {
+          "x": 1
+         },
+         "bbStr": {}
+        },
+        "skills": [
+         {
+          "prefabKey": "p",
+          "bb": {},
+          "cooldown": 5
+         }
+        ],
+        "notCountInTotal": true,
+        "tags": [
+         "a",
+         "b"
+        ],
+        "be": 533,
+        "beFactor": 2,
+        "attrPower": 1065,
+        "isFlyEnemy": true,
+        "tokenOnly": false,
+        "acTypes": [
+         "SPECIAL",
+         "DOT"
+        ],
+        "acType": "SPECIAL",
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": "enemy_1",
+        "modelScale": 1.5,
+        "attackAnim": {
+         "clip": "atk",
+         "dur": 1,
+         "hit": 0.3
+        },
+        "hitArea": {
+         "w": 2,
+         "h": 1,
+         "dx": 0.5,
+         "dy": 0
+        },
+        "sp": {
+         "type": "x",
+         "maxSp": 30,
+         "initSp": 5,
+         "increment": 1
+        }
+       },
+       "warnings": []
+      }
+     },
+     {
+      "name": "override",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       }
+      },
+      "overrideIds": {
+       "slug": "official_key",
+       "key": "official_key"
+      },
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "official_key",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "MELEE",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 0,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "phys",
+         "dmgTypes": [
+          "phys"
+         ],
+         "motion": "WALK",
+         "rawRangeRadius": 0,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": 1065,
+        "beFactor": 1,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "official_key",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "override-bad",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       }
+      },
+      "overrideIds": {
+       "slug": "only"
+      },
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "MELEE",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 0,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "phys",
+         "dmgTypes": [
+          "phys"
+         ],
+         "motion": "WALK",
+         "rawRangeRadius": 0,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": 1065,
+        "beFactor": 1,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "not-object",
+      "spec": "x",
+      "overrideIds": null,
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "",
+         "code": "NOT_AN_OBJECT",
+         "message": "spec must be a JSON object"
+        }
+       ]
+      }
+     },
+     {
+      "name": "no-id",
+      "spec": {
+       "id": "",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       }
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "id",
+         "code": "BAD_ID",
+         "message": "id must contain at least one letter or digit",
+         "hint": "e.g. \"frost_hound\""
+        }
+       ]
+      }
+     },
+     {
+      "name": "no-name",
+      "spec": {
+       "id": "frost_hound",
+       "name": "  ",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       }
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "name",
+         "code": "MISSING",
+         "message": "name is required"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-enums",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "rank": "X",
+       "applyWay": "X",
+       "motion": "X",
+       "dmgType": "X"
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "rank",
+         "code": "BAD_ENUM",
+         "message": "rank must be one of NORMAL, ELITE, BOSS"
+        },
+        {
+         "field": "applyWay",
+         "code": "BAD_ENUM",
+         "message": "applyWay must be one of MELEE, RANGED, NONE, ALL"
+        },
+        {
+         "field": "motion",
+         "code": "BAD_ENUM",
+         "message": "motion must be one of WALK, FLY"
+        },
+        {
+         "field": "dmgType",
+         "code": "BAD_ENUM",
+         "message": "dmgType must be one of phys, arts, none"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-stats",
+      "spec": {
+       "id": "x",
+       "name": "x",
+       "stats": {
+        "maxHp": 0,
+        "atk": -1,
+        "def": "y",
+        "res": null,
+        "moveSpeed": -2,
+        "bat": 0,
+        "blockCnt": -1
+       }
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "stats.maxHp",
+         "code": "BAD_NUMBER",
+         "message": "maxHp must be a positive number"
+        },
+        {
+         "field": "stats.atk",
+         "code": "BAD_NUMBER",
+         "message": "atk must be a number >= 0"
+        },
+        {
+         "field": "stats.def",
+         "code": "BAD_NUMBER",
+         "message": "def must be a number >= 0"
+        },
+        {
+         "field": "stats.res",
+         "code": "BAD_NUMBER",
+         "message": "res must be a number >= 0"
+        },
+        {
+         "field": "stats.moveSpeed",
+         "code": "BAD_NUMBER",
+         "message": "moveSpeed must be a number >= 0"
+        },
+        {
+         "field": "stats.bat",
+         "code": "BAD_NUMBER",
+         "message": "bat (attack interval, seconds) must be > 0"
+        },
+        {
+         "field": "stats.blockCnt",
+         "code": "BAD_NUMBER",
+         "message": "blockCnt must be a number >= 0"
+        }
+       ]
+      }
+     },
+     {
+      "name": "no-stats",
+      "spec": {
+       "id": "x",
+       "name": "x"
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "stats",
+         "code": "MISSING",
+         "message": "stats is required"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-hitarea",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "hitArea": {
+        "w": 0,
+        "h": 1
+       }
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "hitArea",
+         "code": "BAD_HIT_AREA",
+         "message": "hitArea needs positive w and h (tiles), and may carry dx/dy"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-arrays",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "abilities": {},
+       "skills": {}
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "abilities",
+         "code": "BAD_ABILITIES",
+         "message": "abilities must be an array of { text }"
+        },
+        {
+         "field": "skills",
+         "code": "BAD_SKILLS",
+         "message": "skills must be an array"
+        }
+       ]
+      }
+     },
+     {
+      "name": "none-dmg",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "dmgType": "none",
+       "applyWay": "RANGED"
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "RANGED",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 1.5,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "none",
+         "dmgTypes": [],
+         "motion": "WALK",
+         "rawRangeRadius": 1.5,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": 1065,
+        "beFactor": 1,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "ranged-zero",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "rangeRadius": 0
+       },
+       "applyWay": "RANGED"
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "RANGED",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 0,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "phys",
+         "dmgTypes": [
+          "phys"
+         ],
+         "motion": "WALK",
+         "rawRangeRadius": 0,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": 1065,
+        "beFactor": 1,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.",
+        "a RANGED enemy with rangeRadius 0 can never reach anything"
+       ]
+      }
+     },
+     {
+      "name": "none-apply",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "applyWay": "NONE",
+       "dmgType": "phys"
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "NONE",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 0,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "phys",
+         "dmgTypes": [
+          "phys"
+         ],
+         "motion": "WALK",
+         "rawRangeRadius": 0,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": 1065,
+        "beFactor": 1,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.",
+        "applyWay NONE but dmgType phys: the enemy cannot attack"
+       ]
+      }
+     },
+     {
+      "name": "sp-partial",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "sp": {}
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "MELEE",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 0,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "phys",
+         "dmgTypes": [
+          "phys"
+         ],
+         "motion": "WALK",
+         "rawRangeRadius": 0,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": 1065,
+        "beFactor": 1,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null,
+        "sp": {
+         "type": null,
+         "maxSp": 0,
+         "initSp": 0,
+         "increment": 0
+        }
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "befactor0",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "beFactor": 0
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "MELEE",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 0,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "phys",
+         "dmgTypes": [
+          "phys"
+         ],
+         "motion": "WALK",
+         "rawRangeRadius": 0,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": null,
+        "beFactor": 0,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "isFly-false",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "motion": "FLY",
+       "isFlyEnemy": false
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "MELEE",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 0,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "phys",
+         "dmgTypes": [
+          "phys"
+         ],
+         "motion": "FLY",
+         "rawRangeRadius": 0,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": 1065,
+        "beFactor": 1,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "dmgTypes-empty",
+      "spec": {
+       "id": "frost_hound",
+       "name": "霜牙",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "dmgTypes": []
+      },
+      "overrideIds": null,
+      "out": {
+       "ok": true,
+       "enemy": {
+        "key": "enemy_ws_frost_hound",
+        "name": "霜牙",
+        "level": 0,
+        "rank": "NORMAL",
+        "handbookIndex": null,
+        "desc": "",
+        "descRaw": "",
+        "applyWay": "MELEE",
+        "stats": {
+         "maxHp": 1000,
+         "atk": 10,
+         "def": 5,
+         "res": 0,
+         "moveSpeed": 1,
+         "bat": 1,
+         "aspd": 100,
+         "rangeRadius": 0,
+         "blockCnt": 1,
+         "massLevel": 0,
+         "lpr": 1,
+         "hpRecoveryPerSec": 0,
+         "elementRes": 0,
+         "elementDmgRes": 0,
+         "hitRatePhys": 0,
+         "hitRateArts": 0,
+         "tauntLevel": 0,
+         "dmgType": "phys",
+         "dmgTypes": [
+          "phys"
+         ],
+         "motion": "WALK",
+         "rawRangeRadius": 0,
+         "immunities": {
+          "stun": false,
+          "silence": false,
+          "sleep": false,
+          "frozen": false,
+          "levitate": false
+         },
+         "otherImmunities": []
+        },
+        "abilities": [],
+        "talents": {
+         "bb": {},
+         "bbStr": {}
+        },
+        "skills": [],
+        "notCountInTotal": false,
+        "tags": [],
+        "be": 1065,
+        "beFactor": 1,
+        "attrPower": 1065,
+        "isFlyEnemy": false,
+        "tokenOnly": false,
+        "acTypes": [],
+        "acType": null,
+        "templateSlot": null,
+        "summons": [],
+        "inactiveIn": [],
+        "seasonOverride": null,
+        "iconId": "enemy_ws_frost_hound",
+        "spine": null,
+        "modelScale": null,
+        "attackAnim": null
+       },
+       "warnings": [
+        "no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets."
+       ]
+      }
+     }
+    ],
+    "specFrom": [
+     {
+      "rec": null,
+      "out": null
+     },
+     {
+      "rec": "x",
+      "out": null
+     },
+     {
+      "rec": {},
+      "out": {
+       "id": "",
+       "name": "",
+       "rank": "NORMAL",
+       "applyWay": "MELEE",
+       "motion": "WALK",
+       "dmgType": "phys",
+       "desc": "",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+       },
+       "otherImmunities": []
+      }
+     },
+     {
+      "rec": {
+       "name": "n",
+       "rank": "ELITE",
+       "applyWay": "RANGED",
+       "desc": "d",
+       "stats": {
+        "motion": "FLY",
+        "dmgType": "arts",
+        "maxHp": 100,
+        "atk": 5,
+        "def": 1,
+        "res": 2,
+        "bat": 1,
+        "moveSpeed": 1,
+        "immunities": {
+         "stun": true
+        },
+        "otherImmunities": [
+         "a"
+        ]
+       },
+       "abilities": [
+        {
+         "text": "x",
+         "format": "SPECIAL"
+        }
+       ],
+       "talents": {
+        "bb": {
+         "a": 1
+        }
+       },
+       "skills": [
+        {
+         "k": 1
+        }
+       ],
+       "tags": [
+        "t"
+       ],
+       "spine": "s",
+       "modelScale": 2,
+       "beFactor": 3,
+       "hitArea": {
+        "w": 1,
+        "h": 1
+       },
+       "attackAnim": {
+        "clip": "c"
+       },
+       "acType": "DOT",
+       "acTypes": [
+        "DOT",
+        "X"
+       ],
+       "sp": {
+        "maxSp": 10
+       },
+       "notCountInTotal": true,
+       "isFlyEnemy": true
+      },
+      "out": {
+       "id": "",
+       "name": "n",
+       "rank": "ELITE",
+       "applyWay": "RANGED",
+       "motion": "FLY",
+       "dmgType": "arts",
+       "desc": "d",
+       "stats": {
+        "maxHp": 100,
+        "atk": 5,
+        "def": 1,
+        "res": 2,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0
+       },
+       "abilities": [
+        {
+         "text": "x",
+         "format": "SPECIAL"
+        }
+       ],
+       "talents": {
+        "bb": {
+         "a": 1
+        }
+       },
+       "skills": [
+        {
+         "k": 1
+        }
+       ],
+       "tags": [
+        "t"
+       ],
+       "immunities": {
+        "stun": true,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+       },
+       "otherImmunities": [
+        "a"
+       ],
+       "spine": "s",
+       "modelScale": 2,
+       "beFactor": 3,
+       "hitArea": {
+        "w": 1,
+        "h": 1,
+        "dx": 0,
+        "dy": 0
+       },
+       "attackAnim": {
+        "clip": "c"
+       },
+       "acType": "DOT",
+       "acTypes": [
+        "DOT"
+       ],
+       "sp": {
+        "type": null,
+        "maxSp": 10,
+        "initSp": 0,
+        "increment": 0
+       },
+       "notCountInTotal": true,
+       "isFlyEnemy": true
+      }
+     },
+     {
+      "rec": {
+       "stats": {
+        "dmgTypes": [
+         "phys",
+         "arts"
+        ],
+        "rawRangeRadius": 4
+       },
+       "dmgTypes": [
+        "arts"
+       ]
+      },
+      "out": {
+       "id": "",
+       "name": "",
+       "rank": "NORMAL",
+       "applyWay": "MELEE",
+       "motion": "WALK",
+       "dmgType": "phys",
+       "desc": "",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "rawRangeRadius": 4
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+       },
+       "otherImmunities": [],
+       "dmgTypes": [
+        "phys",
+        "arts"
+       ]
+      }
+     },
+     {
+      "rec": {
+       "stats": {
+        "dmgTypes": [
+         "none"
+        ],
+        "dmgType": "none"
+       }
+      },
+      "out": {
+       "id": "",
+       "name": "",
+       "rank": "NORMAL",
+       "applyWay": "MELEE",
+       "motion": "WALK",
+       "dmgType": "none",
+       "desc": "",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+       },
+       "otherImmunities": [],
+       "dmgTypes": [
+        "none"
+       ]
+      }
+     },
+     {
+      "rec": {
+       "stats": {
+        "dmgTypes": [
+         "none"
+        ],
+        "dmgType": "phys"
+       }
+      },
+      "out": {
+       "id": "",
+       "name": "",
+       "rank": "NORMAL",
+       "applyWay": "MELEE",
+       "motion": "WALK",
+       "dmgType": "phys",
+       "desc": "",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+       },
+       "otherImmunities": [],
+       "dmgTypes": [
+        "none"
+       ]
+      }
+     },
+     {
+      "rec": {
+       "stats": {
+        "dmgTypes": "x"
+       },
+       "motion": "FLY",
+       "dmgType": "none"
+      },
+      "out": {
+       "id": "",
+       "name": "",
+       "rank": "NORMAL",
+       "applyWay": "MELEE",
+       "motion": "FLY",
+       "dmgType": "none",
+       "desc": "",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+       },
+       "otherImmunities": []
+      }
+     }
+    ],
+    "validate": [
+     {
+      "name": "ok",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": []
+     },
+     {
+      "name": "not-object",
+      "rec": "x",
+      "opts": {},
+      "out": [
+       {
+        "field": "",
+        "code": "NOT_AN_OBJECT",
+        "message": "record must be a JSON object",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "bad-key",
+      "rec": {
+       "key": "bad key!",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "key",
+        "code": "BAD_ID",
+        "message": "\"bad key!\" is not a usable enemy key",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "key-mismatch",
+      "rec": {
+       "key": "other",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {
+       "key": "map_key"
+      },
+      "out": [
+       {
+        "field": "key",
+        "code": "ID_MISMATCH",
+        "message": "key \"other\" does not equal its map key \"map_key\"",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "official",
+      "rec": {
+       "key": "off",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {
+       "officialIds": [
+        "off"
+       ]
+      },
+      "out": [
+       {
+        "field": "key",
+        "code": "OFFICIAL_ID_COLLISION",
+        "message": "\"off\" already exists in the official data",
+        "severity": "error",
+        "hint": "replace it only on purpose: add \"enemies:off\" to the pack's overrides"
+       }
+      ]
+     },
+     {
+      "name": "official-set",
+      "rec": {
+       "key": "off",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {
+       "officialIds": [
+        "off",
+        "x"
+       ]
+      },
+      "out": [
+       {
+        "field": "key",
+        "code": "OFFICIAL_ID_COLLISION",
+        "message": "\"off\" already exists in the official data",
+        "severity": "error",
+        "hint": "replace it only on purpose: add \"enemies:off\" to the pack's overrides"
+       }
+      ]
+     },
+     {
+      "name": "no-name",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": " ",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "name",
+        "code": "MISSING",
+        "message": "name is required",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "enums",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "X",
+       "desc": "",
+       "applyWay": "X",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "rank",
+        "code": "BAD_ENUM",
+        "message": "rank must be one of NORMAL, ELITE, BOSS",
+        "severity": "error"
+       },
+       {
+        "field": "applyWay",
+        "code": "BAD_ENUM",
+        "message": "applyWay must be one of MELEE, RANGED, NONE, ALL",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "no-stats",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": null,
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "stats",
+        "code": "MISSING",
+        "message": "stats is required",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "stats-bad",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 0,
+        "atk": -1,
+        "def": "x",
+        "res": null,
+        "moveSpeed": -1,
+        "bat": 0,
+        "motion": "X",
+        "dmgType": "X"
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "stats.maxHp",
+        "code": "BAD_NUMBER",
+        "message": "maxHp must be a positive number",
+        "severity": "error"
+       },
+       {
+        "field": "stats.atk",
+        "code": "BAD_NUMBER",
+        "message": "atk must be a number >= 0",
+        "severity": "error"
+       },
+       {
+        "field": "stats.def",
+        "code": "BAD_NUMBER",
+        "message": "def must be a number >= 0",
+        "severity": "error"
+       },
+       {
+        "field": "stats.res",
+        "code": "BAD_NUMBER",
+        "message": "res must be a number >= 0",
+        "severity": "error"
+       },
+       {
+        "field": "stats.moveSpeed",
+        "code": "BAD_NUMBER",
+        "message": "moveSpeed must be a number >= 0",
+        "severity": "error"
+       },
+       {
+        "field": "stats.bat",
+        "code": "BAD_NUMBER",
+        "message": "bat must be > 0",
+        "severity": "error"
+       },
+       {
+        "field": "stats.motion",
+        "code": "BAD_ENUM",
+        "message": "motion must be one of WALK, FLY",
+        "severity": "error"
+       },
+       {
+        "field": "stats.dmgType",
+        "code": "BAD_ENUM",
+        "message": "dmgType must be one of phys, arts, none",
+        "severity": "error"
+       },
+       {
+        "field": "stats.immunities",
+        "code": "MISSING",
+        "message": "immunities must be an object of booleans",
+        "severity": "error"
+       },
+       {
+        "field": "be",
+        "code": "STALE_DERIVED",
+        "message": "be is 1065 but the stats give -5",
+        "severity": "error",
+        "hint": "re-derive it (it drives the per-faction enemy replacement count)"
+       },
+       {
+        "field": "attrPower",
+        "code": "STALE_DERIVED",
+        "message": "attrPower is 1065 but the stats give -5",
+        "severity": "error",
+        "hint": "re-derive it"
+       }
+      ]
+     },
+     {
+      "name": "stale-be",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 5,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "be",
+        "code": "STALE_DERIVED",
+        "message": "be is 5 but the stats give 1065",
+        "severity": "error",
+        "hint": "re-derive it (it drives the per-faction enemy replacement count)"
+       }
+      ]
+     },
+     {
+      "name": "missing-be",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "be",
+        "code": "MISSING_DERIVED",
+        "message": "be is missing: it is derived, not authored",
+        "severity": "error"
+       },
+       {
+        "field": "attrPower",
+        "code": "MISSING_DERIVED",
+        "message": "attrPower is missing: it is derived, not authored",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "stale-power",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "attrPower",
+        "code": "STALE_DERIVED",
+        "message": "attrPower is 1 but the stats give 1065",
+        "severity": "error",
+        "hint": "re-derive it"
+       }
+      ]
+     },
+     {
+      "name": "season",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [
+        {}
+       ],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": []
+     },
+     {
+      "name": "season-arr",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": "x",
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "attrPower",
+        "code": "STALE_DERIVED",
+        "message": "attrPower is 1 but the stats give 1065",
+        "severity": "error",
+        "hint": "re-derive it"
+       }
+      ]
+     },
+     {
+      "name": "be-null-factor",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 0,
+       "be": null,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "attrPower",
+        "code": "MISSING_DERIVED",
+        "message": "attrPower is missing: it is derived, not authored",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "token",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": true
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "tokenOnly",
+        "code": "TOKEN_ONLY",
+        "message": "tokenOnly is true: the enemy can only be spawned by a token, never by a wave",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "arrays",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": {},
+       "talents": {},
+       "skills": {},
+       "tags": {},
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "abilities",
+        "code": "BAD_ABILITIES",
+        "message": "abilities must be an array",
+        "severity": "error"
+       },
+       {
+        "field": "skills",
+        "code": "BAD_SKILLS",
+        "message": "skills must be an array",
+        "severity": "error"
+       },
+       {
+        "field": "tags",
+        "code": "BAD_TAGS",
+        "message": "tags must be an array",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "no-spine",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "spine",
+        "code": "NO_SPINE",
+        "message": "no spine: the enemy renders with the fallback model",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "fly-1",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "WALK",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": true,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "isFlyEnemy",
+        "code": "FLY_MISMATCH",
+        "message": "isFlyEnemy is true but motion is not FLY",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "fly-2",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1,
+        "aspd": 100,
+        "rangeRadius": 0,
+        "blockCnt": 1,
+        "massLevel": 0,
+        "lpr": 1,
+        "hpRecoveryPerSec": 0,
+        "elementRes": 0,
+        "elementDmgRes": 0,
+        "hitRatePhys": 0,
+        "hitRateArts": 0,
+        "tauntLevel": 0,
+        "dmgType": "phys",
+        "dmgTypes": [
+         "phys"
+        ],
+        "motion": "FLY",
+        "immunities": {
+         "stun": false
+        }
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "isFlyEnemy",
+        "code": "FLY_MISMATCH",
+        "message": "motion is FLY but isFlyEnemy is false: ground-only operators could hit it",
+        "severity": "warning"
+       }
+      ]
+     },
+     {
+      "name": "stats-flat",
+      "rec": {
+       "key": "enemy_ws_x",
+       "name": "x",
+       "level": 0,
+       "rank": "NORMAL",
+       "desc": "",
+       "applyWay": "MELEE",
+       "stats": {
+        "maxHp": 1000,
+        "atk": 10,
+        "def": 5,
+        "res": 0,
+        "moveSpeed": 1,
+        "bat": 1
+       },
+       "abilities": [],
+       "talents": {
+        "bb": {}
+       },
+       "skills": [],
+       "tags": [],
+       "beFactor": 1,
+       "be": 1065,
+       "attrPower": 1065,
+       "spine": "s",
+       "isFlyEnemy": false,
+       "seasonOverride": [],
+       "tokenOnly": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "stats.motion",
+        "code": "BAD_ENUM",
+        "message": "motion must be one of WALK, FLY",
+        "severity": "error"
+       },
+       {
+        "field": "stats.dmgType",
+        "code": "BAD_ENUM",
+        "message": "dmgType must be one of phys, arts, none",
+        "severity": "error"
+       },
+       {
+        "field": "stats.immunities",
+        "code": "MISSING",
+        "message": "immunities must be an object of booleans",
+        "severity": "error"
+       }
+      ]
+     }
+    ],
+    "errorsCases": [
+     {
+      "issues": [
+       {
+        "severity": "error"
+       },
+       {
+        "severity": "warning"
+       }
+      ],
+      "out": [
+       {
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "issues": [],
+      "out": []
+     },
+     {
+      "issues": null,
+      "out": []
+     },
+     {
+      "issues": "x",
+      "out": []
+     }
+    ],
+    "powerLines": [
+     {
+      "rec": null,
+      "out": "attrPower 0 · be 0 (beFactor 1)"
+     },
+     {
+      "rec": {
+       "attrPower": 1,
+       "be": 2,
+       "beFactor": 3,
+       "stats": {}
+      },
+      "out": "attrPower 1 · be 2 (beFactor 3)"
+     },
+     {
+      "rec": {
+       "stats": {
+        "maxHp": 100,
+        "atk": 1,
+        "def": 1,
+        "res": 1
+       },
+       "beFactor": 2
+      },
+      "out": "attrPower 111 · be 56 (beFactor 2)"
+     },
+     {
+      "rec": {
+       "stats": {
+        "maxHp": 100.5,
+        "atk": 1.25,
+        "def": 1,
+        "res": 1
+       },
+       "beFactor": 0.5
+      },
+      "out": "attrPower 112.75 · be 226 (beFactor 0.5)"
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"ENEMY_AC_TYPES\":[\"SPECIAL\",\"ELEMENT\",\"INVISIBLE\",\"FLY\",\"REFLECTION\",\"DOT\",\"TIMES\"],\"ENEMY_APPLY_WAYS\":[\"MELEE\",\"RANGED\",\"NONE\",\"ALL\"],\"ENEMY_DMG_TYPES\":[\"phys\",\"arts\",\"none\"],\"ENEMY_IMMUNITIES\":[\"stun\",\"silence\",\"sleep\",\"frozen\",\"levitate\"],\"ENEMY_MOTIONS\":[\"WALK\",\"FLY\"],\"ENEMY_RANKS\":[\"NORMAL\",\"ELITE\",\"BOSS\"],\"ENEMY_STAT_DEFAULTS\":{\"aspd\":0x4059000000000000,\"atk\":0x0000000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x0000000000000000,\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"POWER_FACTORS\":{\"atk\":0x4014000000000000,\"def\":0x4008000000000000,\"maxHp\":0x3ff0000000000000,\"res\":0x4008000000000000}}",
+    "attrPower": "[{\"out\":0x0000000000000000,\"stats\":null},{\"out\":0x0000000000000000,\"stats\":{}},{\"out\":0x4090a40000000000,\"stats\":{\"atk\":0x4024000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"res\":0x0000000000000000}},{\"out\":0x41cdcd7220000000,\"stats\":{\"atk\":0x408f380000000000,\"def\":0x407f400000000000,\"maxHp\":0x41cdcd6500000000,\"res\":0x4054000000000000}},{\"out\":0x3ff3333340000000,\"stats\":{\"atk\":0x3fb999999999999a,\"def\":0x3fb999999999999a,\"maxHp\":0x3fb999999999999a,\"res\":0x3fb999999999999a}},{\"out\":0x0000000000000000,\"stats\":{\"atk\":null,\"def\":null,\"maxHp\":\"100\",\"res\":null}},{\"out\":0x40cdd28b20000000,\"stats\":{\"atk\":0x4080f9ae147ae148,\"def\":0x4028ae147ae147ae,\"maxHp\":0x40c81cd6c8b43958,\"res\":0x404c63d70a3d70a4}},{\"out\":0x4028000000000000,\"stats\":{\"atk\":0x3ff0000000000000,\"def\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000,\"res\":0x3ff0000000000000}},{\"out\":0x4198000040000000,\"stats\":{\"atk\":0x4170000010000000,\"def\":0x4008000000000000,\"maxHp\":0x4170000010000000,\"res\":0x0000000000000000}}]",
+    "be": "[{\"f\":null,\"out\":0x0000000000000000,\"stats\":null},{\"f\":null,\"out\":0x4090a40000000000,\"stats\":{\"atk\":0x4024000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"res\":0x0000000000000000}},{\"f\":0x3ff0000000000000,\"out\":0x4090a40000000000,\"stats\":{\"atk\":0x4024000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"res\":0x0000000000000000}},{\"f\":0x401c000000000000,\"out\":0x4063000000000000,\"stats\":{\"atk\":0x4024000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"res\":0x0000000000000000}},{\"f\":0x0000000000000000,\"out\":null,\"stats\":{\"atk\":0x4024000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"res\":0x0000000000000000}},{\"f\":0xc000000000000000,\"out\":null,\"stats\":{\"atk\":0x4024000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"res\":0x0000000000000000}},{\"f\":null,\"out\":0x4090a40000000000,\"stats\":{\"atk\":0x4024000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"res\":0x0000000000000000}},{\"f\":\"3\",\"out\":0x4090a40000000000,\"stats\":{\"atk\":0x4024000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"res\":0x0000000000000000}},{\"f\":null,\"out\":0x4090a40000000000,\"stats\":{\"atk\":0x4024000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"res\":0x0000000000000000}},{\"f\":0x4000000000000000,\"out\":0x4000000000000000,\"stats\":{\"atk\":0x0000000000000000,\"def\":0x0000000000000000,\"maxHp\":0x4008000000000000,\"res\":0x0000000000000000}},{\"f\":0x4000000000000000,\"out\":0x3ff0000000000000,\"stats\":{\"atk\":0x0000000000000000,\"def\":0x0000000000000000,\"maxHp\":0x3ff0000000000000,\"res\":0x0000000000000000}},{\"f\":0x3ff0000000000000,\"out\":0x4000000000000000,\"stats\":{\"atk\":0x0000000000000000,\"def\":0x0000000000000000,\"maxHp\":0x3ff8000000000000,\"res\":0x0000000000000000}},{\"f\":0x3ff0000000000000,\"out\":0x4008000000000000,\"stats\":{\"atk\":0x0000000000000000,\"def\":0x0000000000000000,\"maxHp\":0x4004000000000000,\"res\":0x0000000000000000}},{\"f\":0x3ff0000000000000,\"out\":0xbff0000000000000,\"stats\":{\"atk\":0x0000000000000000,\"def\":0x0000000000000000,\"maxHp\":0xbff0000000000000,\"res\":0x0000000000000000}}]",
+    "keys": "[{\"out\":null,\"v\":null},{\"out\":null,\"v\":\"\"},{\"out\":{\"key\":\"enemy_ws_frost_hound\",\"slug\":\"frost_hound\"},\"v\":\"  Frost Hound \"},{\"out\":{\"key\":\"enemy_ws_abc\",\"slug\":\"abc\"},\"v\":\"enemy_ws_abc\"},{\"out\":{\"key\":\"enemy_ws_abc\",\"slug\":\"abc\"},\"v\":\"ENEMY_WS_ABC\"},{\"out\":null,\"v\":\"___\"},{\"out\":{\"key\":\"enemy_ws_a_b_c\",\"slug\":\"a_b_c\"},\"v\":\"A-B.C!\"},{\"out\":{\"key\":\"enemy_ws_123\",\"slug\":\"123\"},\"v\":\"123\"},{\"out\":{\"key\":\"enemy_ws_42\",\"slug\":\"42\"},\"v\":0x4045000000000000},{\"out\":{\"key\":\"enemy_ws_enemy_ws\",\"slug\":\"enemy_ws\"},\"v\":\"enemy_ws_\"}]",
+    "overrides": "[{\"out\":null,\"v\":null},{\"out\":null,\"v\":[]},{\"out\":null,\"v\":{}},{\"out\":null,\"v\":{\"key\":\"\"}},{\"out\":{\"key\":\"enemy_x\",\"slug\":\"enemy_x\"},\"v\":{\"key\":\"enemy_x\"}},{\"out\":null,\"v\":{\"key\":0x4014000000000000}},{\"out\":null,\"v\":\"x\"}]",
+    "derive": "[{\"name\":\"min\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"MELEE\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\"]},\"overrideIds\":null,\"spec\":{\"id\":\"frost_hound\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"full\",\"out\":{\"enemy\":{\"abilities\":[{\"format\":\"NORMAL\",\"text\":\"a\",\"textRaw\":\"a\"},{\"format\":\"NORMAL\",\"text\":\"b\",\"textRaw\":\"b\"},{\"format\":\"SPECIAL\",\"text\":\"c\",\"textRaw\":\"c\"},{\"format\":\"NORMAL\",\"text\":\"\",\"textRaw\":\"\"},{\"format\":\"NORMAL\",\"text\":\"\",\"textRaw\":\"\"}],\"acType\":\"SPECIAL\",\"acTypes\":[\"SPECIAL\",\"DOT\"],\"applyWay\":\"RANGED\",\"attackAnim\":{\"clip\":\"atk\",\"dur\":0x3ff0000000000000,\"hit\":0x3fd3333333333333},\"attrPower\":0x4090a40000000000,\"be\":0x4080a80000000000,\"beFactor\":0x4000000000000000,\"desc\":\"描述\",\"descRaw\":\"描述\",\"handbookIndex\":null,\"hitArea\":{\"dx\":0x3fe0000000000000,\"dy\":0x0000000000000000,\"h\":0x3ff0000000000000,\"w\":0x4000000000000000},\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":true,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":0x3ff8000000000000,\"name\":\"霜牙\",\"notCountInTotal\":true,\"rank\":\"ELITE\",\"seasonOverride\":null,\"skills\":[{\"bb\":{},\"cooldown\":0x4014000000000000,\"prefabKey\":\"p\"}],\"sp\":{\"increment\":0x3ff0000000000000,\"initSp\":0x4014000000000000,\"maxSp\":0x403e000000000000,\"type\":\"x\"},\"spine\":\"enemy_1\",\"stats\":{\"aspd\":0x405e000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x4000000000000000,\"def\":0x4014000000000000,\"dmgType\":\"arts\",\"dmgTypes\":[\"phys\",\"arts\"],\"elementDmgRes\":0x4034000000000000,\"elementRes\":0x4024000000000000,\"hitRateArts\":0x3fe3333333333333,\"hitRatePhys\":0x3fe0000000000000,\"hpRecoveryPerSec\":0x4014000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":true},\"lpr\":0x4000000000000000,\"massLevel\":0x4008000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"FLY\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[\"a\"],\"rangeRadius\":0x4004000000000000,\"rawRangeRadius\":0x4008000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x3ff0000000000000},\"summons\":[],\"tags\":[\"a\",\"b\"],\"talents\":{\"bb\":{\"x\":0x3ff0000000000000},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[]},\"overrideIds\":null,\"spec\":{\"abilities\":[\"a\",{\"text\":\"b\"},{\"format\":\"SPECIAL\",\"text\":\"c\"},{\"format\":\"\",\"text\":\"\"},null],\"acType\":\"SPECIAL\",\"acTypes\":[\"SPECIAL\",\"NOPE\",\"DOT\"],\"applyWay\":\"RANGED\",\"attackAnim\":{\"clip\":\"atk\",\"dur\":0x3ff0000000000000,\"hit\":0x3fd3333333333333},\"beFactor\":0x4000000000000000,\"desc\":\"描述\",\"dmgType\":\"arts\",\"dmgTypes\":[\"phys\",\"arts\",\"bad\"],\"hitArea\":{\"dx\":0x3fe0000000000000,\"h\":0x3ff0000000000000,\"w\":0x4000000000000000},\"id\":\"frost_hound\",\"immunities\":{\"sleep\":0x3ff0000000000000,\"stun\":true},\"isFlyEnemy\":true,\"modelScale\":0x3ff8000000000000,\"motion\":\"FLY\",\"name\":\"霜牙\",\"notCountInTotal\":true,\"otherImmunities\":[\"a\",0x4000000000000000],\"rank\":\"ELITE\",\"skills\":[{\"bb\":{},\"cooldown\":0x4014000000000000,\"prefabKey\":\"p\"}],\"sp\":{\"increment\":0x3ff0000000000000,\"initSp\":0x4014000000000000,\"maxSp\":0x403e000000000000,\"type\":\"x\"},\"spine\":\"enemy_1\",\"stats\":{\"aspd\":0x405e000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x4000000000000000,\"def\":0x4014000000000000,\"elementDmgRes\":0x4034000000000000,\"elementRes\":0x4024000000000000,\"hitRateArts\":0x3fe3333333333333,\"hitRatePhys\":0x3fe0000000000000,\"hpRecoveryPerSec\":0x4014000000000000,\"lpr\":0x4000000000000000,\"massLevel\":0x4008000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x4004000000000000,\"rawRangeRadius\":0x4008000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x3ff0000000000000},\"tags\":[\"a\",0x3ff0000000000000,\"b\"],\"talents\":{\"bb\":{\"x\":0x3ff0000000000000}}}},{\"name\":\"override\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"MELEE\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"official_key\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"official_key\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\"]},\"overrideIds\":{\"key\":\"official_key\",\"slug\":\"official_key\"},\"spec\":{\"id\":\"frost_hound\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"override-bad\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"MELEE\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\"]},\"overrideIds\":{\"slug\":\"only\"},\"spec\":{\"id\":\"frost_hound\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"not-object\",\"out\":{\"errors\":[{\"code\":\"NOT_AN_OBJECT\",\"field\":\"\",\"message\":\"spec must be a JSON object\"}],\"ok\":false},\"overrideIds\":null,\"spec\":\"x\"},{\"name\":\"no-id\",\"out\":{\"errors\":[{\"code\":\"BAD_ID\",\"field\":\"id\",\"hint\":\"e.g. \\\"frost_hound\\\"\",\"message\":\"id must contain at least one letter or digit\"}],\"ok\":false},\"overrideIds\":null,\"spec\":{\"id\":\"\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"no-name\",\"out\":{\"errors\":[{\"code\":\"MISSING\",\"field\":\"name\",\"message\":\"name is required\"}],\"ok\":false},\"overrideIds\":null,\"spec\":{\"id\":\"frost_hound\",\"name\":\"  \",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"bad-enums\",\"out\":{\"errors\":[{\"code\":\"BAD_ENUM\",\"field\":\"rank\",\"message\":\"rank must be one of NORMAL, ELITE, BOSS\"},{\"code\":\"BAD_ENUM\",\"field\":\"applyWay\",\"message\":\"applyWay must be one of MELEE, RANGED, NONE, ALL\"},{\"code\":\"BAD_ENUM\",\"field\":\"motion\",\"message\":\"motion must be one of WALK, FLY\"},{\"code\":\"BAD_ENUM\",\"field\":\"dmgType\",\"message\":\"dmgType must be one of phys, arts, none\"}],\"ok\":false},\"overrideIds\":null,\"spec\":{\"applyWay\":\"X\",\"dmgType\":\"X\",\"id\":\"frost_hound\",\"motion\":\"X\",\"name\":\"霜牙\",\"rank\":\"X\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"bad-stats\",\"out\":{\"errors\":[{\"code\":\"BAD_NUMBER\",\"field\":\"stats.maxHp\",\"message\":\"maxHp must be a positive number\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.atk\",\"message\":\"atk must be a number >= 0\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.def\",\"message\":\"def must be a number >= 0\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.res\",\"message\":\"res must be a number >= 0\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.moveSpeed\",\"message\":\"moveSpeed must be a number >= 0\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.bat\",\"message\":\"bat (attack interval, seconds) must be > 0\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.blockCnt\",\"message\":\"blockCnt must be a number >= 0\"}],\"ok\":false},\"overrideIds\":null,\"spec\":{\"id\":\"x\",\"name\":\"x\",\"stats\":{\"atk\":0xbff0000000000000,\"bat\":0x0000000000000000,\"blockCnt\":0xbff0000000000000,\"def\":\"y\",\"maxHp\":0x0000000000000000,\"moveSpeed\":0xc000000000000000,\"res\":null}}},{\"name\":\"no-stats\",\"out\":{\"errors\":[{\"code\":\"MISSING\",\"field\":\"stats\",\"message\":\"stats is required\"}],\"ok\":false},\"overrideIds\":null,\"spec\":{\"id\":\"x\",\"name\":\"x\"}},{\"name\":\"bad-hitarea\",\"out\":{\"errors\":[{\"code\":\"BAD_HIT_AREA\",\"field\":\"hitArea\",\"message\":\"hitArea needs positive w and h (tiles), and may carry dx/dy\"}],\"ok\":false},\"overrideIds\":null,\"spec\":{\"hitArea\":{\"h\":0x3ff0000000000000,\"w\":0x0000000000000000},\"id\":\"frost_hound\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"bad-arrays\",\"out\":{\"errors\":[{\"code\":\"BAD_ABILITIES\",\"field\":\"abilities\",\"message\":\"abilities must be an array of { text }\"},{\"code\":\"BAD_SKILLS\",\"field\":\"skills\",\"message\":\"skills must be an array\"}],\"ok\":false},\"overrideIds\":null,\"spec\":{\"abilities\":{},\"id\":\"frost_hound\",\"name\":\"霜牙\",\"skills\":{},\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"none-dmg\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"RANGED\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"none\",\"dmgTypes\":[],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x3ff8000000000000,\"rawRangeRadius\":0x3ff8000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\"]},\"overrideIds\":null,\"spec\":{\"applyWay\":\"RANGED\",\"dmgType\":\"none\",\"id\":\"frost_hound\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"ranged-zero\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"RANGED\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\",\"a RANGED enemy with rangeRadius 0 can never reach anything\"]},\"overrideIds\":null,\"spec\":{\"applyWay\":\"RANGED\",\"id\":\"frost_hound\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000}}},{\"name\":\"none-apply\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"NONE\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\",\"applyWay NONE but dmgType phys: the enemy cannot attack\"]},\"overrideIds\":null,\"spec\":{\"applyWay\":\"NONE\",\"dmgType\":\"phys\",\"id\":\"frost_hound\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"sp-partial\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"MELEE\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"sp\":{\"increment\":0x0000000000000000,\"initSp\":0x0000000000000000,\"maxSp\":0x0000000000000000,\"type\":null},\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\"]},\"overrideIds\":null,\"spec\":{\"id\":\"frost_hound\",\"name\":\"霜牙\",\"sp\":{},\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"befactor0\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"MELEE\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":null,\"beFactor\":0x0000000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\"]},\"overrideIds\":null,\"spec\":{\"beFactor\":0x0000000000000000,\"id\":\"frost_hound\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"isFly-false\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"MELEE\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"FLY\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\"]},\"overrideIds\":null,\"spec\":{\"id\":\"frost_hound\",\"isFlyEnemy\":false,\"motion\":\"FLY\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}},{\"name\":\"dmgTypes-empty\",\"out\":{\"enemy\":{\"abilities\":[],\"acType\":null,\"acTypes\":[],\"applyWay\":\"MELEE\",\"attackAnim\":null,\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"descRaw\":\"\",\"handbookIndex\":null,\"iconId\":\"enemy_ws_frost_hound\",\"inactiveIn\":[],\"isFlyEnemy\":false,\"key\":\"enemy_ws_frost_hound\",\"level\":0x0000000000000000,\"modelScale\":null,\"name\":\"霜牙\",\"notCountInTotal\":false,\"rank\":\"NORMAL\",\"seasonOverride\":null,\"skills\":[],\"spine\":null,\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[],\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"summons\":[],\"tags\":[],\"talents\":{\"bb\":{},\"bbStr\":{}},\"templateSlot\":null,\"tokenOnly\":false},\"ok\":true,\"warnings\":[\"no spine: the enemy renders with the fallback model. Reusing an existing enemy prefab id is the only way to get real art without shipping assets.\"]},\"overrideIds\":null,\"spec\":{\"dmgTypes\":[],\"id\":\"frost_hound\",\"name\":\"霜牙\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000}}}]",
+    "specFrom": "[{\"out\":null,\"rec\":null},{\"out\":null,\"rec\":\"x\"},{\"out\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"desc\":\"\",\"dmgType\":\"phys\",\"id\":\"\",\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"motion\":\"WALK\",\"name\":\"\",\"otherImmunities\":[],\"rank\":\"NORMAL\",\"skills\":[],\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x0000000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x0000000000000000,\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}}},\"rec\":{}},{\"out\":{\"abilities\":[{\"format\":\"SPECIAL\",\"text\":\"x\"}],\"acType\":\"DOT\",\"acTypes\":[\"DOT\"],\"applyWay\":\"RANGED\",\"attackAnim\":{\"clip\":\"c\"},\"beFactor\":0x4008000000000000,\"desc\":\"d\",\"dmgType\":\"arts\",\"hitArea\":{\"dx\":0x0000000000000000,\"dy\":0x0000000000000000,\"h\":0x3ff0000000000000,\"w\":0x3ff0000000000000},\"id\":\"\",\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":true},\"isFlyEnemy\":true,\"modelScale\":0x4000000000000000,\"motion\":\"FLY\",\"name\":\"n\",\"notCountInTotal\":true,\"otherImmunities\":[\"a\"],\"rank\":\"ELITE\",\"skills\":[{\"k\":0x3ff0000000000000}],\"sp\":{\"increment\":0x0000000000000000,\"initSp\":0x0000000000000000,\"maxSp\":0x4024000000000000,\"type\":null},\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4014000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x3ff0000000000000,\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x4059000000000000,\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x4000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[\"t\"],\"talents\":{\"bb\":{\"a\":0x3ff0000000000000}}},\"rec\":{\"abilities\":[{\"format\":\"SPECIAL\",\"text\":\"x\"}],\"acType\":\"DOT\",\"acTypes\":[\"DOT\",\"X\"],\"applyWay\":\"RANGED\",\"attackAnim\":{\"clip\":\"c\"},\"beFactor\":0x4008000000000000,\"desc\":\"d\",\"hitArea\":{\"h\":0x3ff0000000000000,\"w\":0x3ff0000000000000},\"isFlyEnemy\":true,\"modelScale\":0x4000000000000000,\"name\":\"n\",\"notCountInTotal\":true,\"rank\":\"ELITE\",\"skills\":[{\"k\":0x3ff0000000000000}],\"sp\":{\"maxSp\":0x4024000000000000},\"spine\":\"s\",\"stats\":{\"atk\":0x4014000000000000,\"bat\":0x3ff0000000000000,\"def\":0x3ff0000000000000,\"dmgType\":\"arts\",\"immunities\":{\"stun\":true},\"maxHp\":0x4059000000000000,\"motion\":\"FLY\",\"moveSpeed\":0x3ff0000000000000,\"otherImmunities\":[\"a\"],\"res\":0x4000000000000000},\"tags\":[\"t\"],\"talents\":{\"bb\":{\"a\":0x3ff0000000000000}}}},{\"out\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"desc\":\"\",\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\",\"arts\"],\"id\":\"\",\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"motion\":\"WALK\",\"name\":\"\",\"otherImmunities\":[],\"rank\":\"NORMAL\",\"skills\":[],\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x0000000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x0000000000000000,\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"rawRangeRadius\":0x4010000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}}},\"rec\":{\"dmgTypes\":[\"arts\"],\"stats\":{\"dmgTypes\":[\"phys\",\"arts\"],\"rawRangeRadius\":0x4010000000000000}}},{\"out\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"desc\":\"\",\"dmgType\":\"none\",\"dmgTypes\":[\"none\"],\"id\":\"\",\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"motion\":\"WALK\",\"name\":\"\",\"otherImmunities\":[],\"rank\":\"NORMAL\",\"skills\":[],\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x0000000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x0000000000000000,\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}}},\"rec\":{\"stats\":{\"dmgType\":\"none\",\"dmgTypes\":[\"none\"]}}},{\"out\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"desc\":\"\",\"dmgType\":\"phys\",\"dmgTypes\":[\"none\"],\"id\":\"\",\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"motion\":\"WALK\",\"name\":\"\",\"otherImmunities\":[],\"rank\":\"NORMAL\",\"skills\":[],\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x0000000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x0000000000000000,\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}}},\"rec\":{\"stats\":{\"dmgType\":\"phys\",\"dmgTypes\":[\"none\"]}}},{\"out\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"desc\":\"\",\"dmgType\":\"none\",\"id\":\"\",\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"motion\":\"FLY\",\"name\":\"\",\"otherImmunities\":[],\"rank\":\"NORMAL\",\"skills\":[],\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x0000000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x0000000000000000,\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}}},\"rec\":{\"dmgType\":\"none\",\"motion\":\"FLY\",\"stats\":{\"dmgTypes\":\"x\"}}}]",
+    "validate": "[{\"name\":\"ok\",\"opts\":{},\"out\":[],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"not-object\",\"opts\":{},\"out\":[{\"code\":\"NOT_AN_OBJECT\",\"field\":\"\",\"message\":\"record must be a JSON object\",\"severity\":\"error\"}],\"rec\":\"x\"},{\"name\":\"bad-key\",\"opts\":{},\"out\":[{\"code\":\"BAD_ID\",\"field\":\"key\",\"message\":\"\\\"bad key!\\\" is not a usable enemy key\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"bad key!\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"key-mismatch\",\"opts\":{\"key\":\"map_key\"},\"out\":[{\"code\":\"ID_MISMATCH\",\"field\":\"key\",\"message\":\"key \\\"other\\\" does not equal its map key \\\"map_key\\\"\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"other\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"official\",\"opts\":{\"officialIds\":[\"off\"]},\"out\":[{\"code\":\"OFFICIAL_ID_COLLISION\",\"field\":\"key\",\"hint\":\"replace it only on purpose: add \\\"enemies:off\\\" to the pack's overrides\",\"message\":\"\\\"off\\\" already exists in the official data\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"off\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"official-set\",\"opts\":{\"officialIds\":[\"off\",\"x\"]},\"out\":[{\"code\":\"OFFICIAL_ID_COLLISION\",\"field\":\"key\",\"hint\":\"replace it only on purpose: add \\\"enemies:off\\\" to the pack's overrides\",\"message\":\"\\\"off\\\" already exists in the official data\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"off\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"no-name\",\"opts\":{},\"out\":[{\"code\":\"MISSING\",\"field\":\"name\",\"message\":\"name is required\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\" \",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"enums\",\"opts\":{},\"out\":[{\"code\":\"BAD_ENUM\",\"field\":\"rank\",\"message\":\"rank must be one of NORMAL, ELITE, BOSS\",\"severity\":\"error\"},{\"code\":\"BAD_ENUM\",\"field\":\"applyWay\",\"message\":\"applyWay must be one of MELEE, RANGED, NONE, ALL\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"X\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"X\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"no-stats\",\"opts\":{},\"out\":[{\"code\":\"MISSING\",\"field\":\"stats\",\"message\":\"stats is required\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":null,\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"stats-bad\",\"opts\":{},\"out\":[{\"code\":\"BAD_NUMBER\",\"field\":\"stats.maxHp\",\"message\":\"maxHp must be a positive number\",\"severity\":\"error\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.atk\",\"message\":\"atk must be a number >= 0\",\"severity\":\"error\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.def\",\"message\":\"def must be a number >= 0\",\"severity\":\"error\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.res\",\"message\":\"res must be a number >= 0\",\"severity\":\"error\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.moveSpeed\",\"message\":\"moveSpeed must be a number >= 0\",\"severity\":\"error\"},{\"code\":\"BAD_NUMBER\",\"field\":\"stats.bat\",\"message\":\"bat must be > 0\",\"severity\":\"error\"},{\"code\":\"BAD_ENUM\",\"field\":\"stats.motion\",\"message\":\"motion must be one of WALK, FLY\",\"severity\":\"error\"},{\"code\":\"BAD_ENUM\",\"field\":\"stats.dmgType\",\"message\":\"dmgType must be one of phys, arts, none\",\"severity\":\"error\"},{\"code\":\"MISSING\",\"field\":\"stats.immunities\",\"message\":\"immunities must be an object of booleans\",\"severity\":\"error\"},{\"code\":\"STALE_DERIVED\",\"field\":\"be\",\"hint\":\"re-derive it (it drives the per-faction enemy replacement count)\",\"message\":\"be is 1065 but the stats give -5\",\"severity\":\"error\"},{\"code\":\"STALE_DERIVED\",\"field\":\"attrPower\",\"hint\":\"re-derive it\",\"message\":\"attrPower is 1065 but the stats give -5\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"atk\":0xbff0000000000000,\"bat\":0x0000000000000000,\"def\":\"x\",\"dmgType\":\"X\",\"maxHp\":0x0000000000000000,\"motion\":\"X\",\"moveSpeed\":0xbff0000000000000,\"res\":null},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"stale-be\",\"opts\":{},\"out\":[{\"code\":\"STALE_DERIVED\",\"field\":\"be\",\"hint\":\"re-derive it (it drives the per-faction enemy replacement count)\",\"message\":\"be is 5 but the stats give 1065\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4014000000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"missing-be\",\"opts\":{},\"out\":[{\"code\":\"MISSING_DERIVED\",\"field\":\"be\",\"message\":\"be is missing: it is derived, not authored\",\"severity\":\"error\"},{\"code\":\"MISSING_DERIVED\",\"field\":\"attrPower\",\"message\":\"attrPower is missing: it is derived, not authored\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"stale-power\",\"opts\":{},\"out\":[{\"code\":\"STALE_DERIVED\",\"field\":\"attrPower\",\"hint\":\"re-derive it\",\"message\":\"attrPower is 1 but the stats give 1065\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x3ff0000000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"season\",\"opts\":{},\"out\":[],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x3ff0000000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[{}],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"season-arr\",\"opts\":{},\"out\":[{\"code\":\"STALE_DERIVED\",\"field\":\"attrPower\",\"hint\":\"re-derive it\",\"message\":\"attrPower is 1 but the stats give 1065\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x3ff0000000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":\"x\",\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"be-null-factor\",\"opts\":{},\"out\":[{\"code\":\"MISSING_DERIVED\",\"field\":\"attrPower\",\"message\":\"attrPower is missing: it is derived, not authored\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"be\":null,\"beFactor\":0x0000000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"token\",\"opts\":{},\"out\":[{\"code\":\"TOKEN_ONLY\",\"field\":\"tokenOnly\",\"message\":\"tokenOnly is true: the enemy can only be spawned by a token, never by a wave\",\"severity\":\"warning\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":true}},{\"name\":\"arrays\",\"opts\":{},\"out\":[{\"code\":\"BAD_ABILITIES\",\"field\":\"abilities\",\"message\":\"abilities must be an array\",\"severity\":\"error\"},{\"code\":\"BAD_SKILLS\",\"field\":\"skills\",\"message\":\"skills must be an array\",\"severity\":\"error\"},{\"code\":\"BAD_TAGS\",\"field\":\"tags\",\"message\":\"tags must be an array\",\"severity\":\"error\"}],\"rec\":{\"abilities\":{},\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":{},\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":{},\"talents\":{},\"tokenOnly\":false}},{\"name\":\"no-spine\",\"opts\":{},\"out\":[{\"code\":\"NO_SPINE\",\"field\":\"spine\",\"message\":\"no spine: the enemy renders with the fallback model\",\"severity\":\"warning\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"fly-1\",\"opts\":{},\"out\":[{\"code\":\"FLY_MISMATCH\",\"field\":\"isFlyEnemy\",\"message\":\"isFlyEnemy is true but motion is not FLY\",\"severity\":\"warning\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":true,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"WALK\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"fly-2\",\"opts\":{},\"out\":[{\"code\":\"FLY_MISMATCH\",\"field\":\"isFlyEnemy\",\"message\":\"motion is FLY but isFlyEnemy is false: ground-only operators could hit it\",\"severity\":\"warning\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"def\":0x4014000000000000,\"dmgType\":\"phys\",\"dmgTypes\":[\"phys\"],\"elementDmgRes\":0x0000000000000000,\"elementRes\":0x0000000000000000,\"hitRateArts\":0x0000000000000000,\"hitRatePhys\":0x0000000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"immunities\":{\"stun\":false},\"lpr\":0x3ff0000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x408f400000000000,\"motion\":\"FLY\",\"moveSpeed\":0x3ff0000000000000,\"rangeRadius\":0x0000000000000000,\"res\":0x0000000000000000,\"tauntLevel\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}},{\"name\":\"stats-flat\",\"opts\":{},\"out\":[{\"code\":\"BAD_ENUM\",\"field\":\"stats.motion\",\"message\":\"motion must be one of WALK, FLY\",\"severity\":\"error\"},{\"code\":\"BAD_ENUM\",\"field\":\"stats.dmgType\",\"message\":\"dmgType must be one of phys, arts, none\",\"severity\":\"error\"},{\"code\":\"MISSING\",\"field\":\"stats.immunities\",\"message\":\"immunities must be an object of booleans\",\"severity\":\"error\"}],\"rec\":{\"abilities\":[],\"applyWay\":\"MELEE\",\"attrPower\":0x4090a40000000000,\"be\":0x4090a40000000000,\"beFactor\":0x3ff0000000000000,\"desc\":\"\",\"isFlyEnemy\":false,\"key\":\"enemy_ws_x\",\"level\":0x0000000000000000,\"name\":\"x\",\"rank\":\"NORMAL\",\"seasonOverride\":[],\"skills\":[],\"spine\":\"s\",\"stats\":{\"atk\":0x4024000000000000,\"bat\":0x3ff0000000000000,\"def\":0x4014000000000000,\"maxHp\":0x408f400000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000},\"tags\":[],\"talents\":{\"bb\":{}},\"tokenOnly\":false}}]",
+    "errorsCases": "[{\"issues\":[{\"severity\":\"error\"},{\"severity\":\"warning\"}],\"out\":[{\"severity\":\"error\"}]},{\"issues\":[],\"out\":[]},{\"issues\":null,\"out\":[]},{\"issues\":\"x\",\"out\":[]}]",
+    "powerLines": "[{\"out\":\"attrPower 0 · be 0 (beFactor 1)\",\"rec\":null},{\"out\":\"attrPower 1 · be 2 (beFactor 3)\",\"rec\":{\"attrPower\":0x3ff0000000000000,\"be\":0x4000000000000000,\"beFactor\":0x4008000000000000,\"stats\":{}}},{\"out\":\"attrPower 111 · be 56 (beFactor 2)\",\"rec\":{\"beFactor\":0x4000000000000000,\"stats\":{\"atk\":0x3ff0000000000000,\"def\":0x3ff0000000000000,\"maxHp\":0x4059000000000000,\"res\":0x3ff0000000000000}}},{\"out\":\"attrPower 112.75 · be 226 (beFactor 0.5)\",\"rec\":{\"beFactor\":0x3fe0000000000000,\"stats\":{\"atk\":0x3ff4000000000000,\"def\":0x3ff0000000000000,\"maxHp\":0x4059200000000000,\"res\":0x3ff0000000000000}}}]"
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "checks": [
+  {
+   "name": "panelproviders",
+   "spec": {
+    "cases": [
+     {
+      "export": false,
+      "current": "",
+      "threw": false,
+      "error": "",
+      "member": true,
+      "provided": {},
+      "setOk": true
+     },
+     {
+      "export": true,
+      "current": "p/b",
+      "threw": false,
+      "error": "",
+      "member": true,
+      "provided": {},
+      "setOk": true
+     },
+     {
+      "export": true,
+      "current": "",
+      "threw": true,
+      "error": "boom",
+      "member": true,
+      "provided": {},
+      "setOk": true
+     },
+     {
+      "export": true,
+      "current": "",
+      "threw": false,
+      "error": "",
+      "member": false,
+      "provided": null,
+      "setOk": true
+     },
+     {
+      "export": true,
+      "current": "",
+      "threw": false,
+      "error": "",
+      "member": false,
+      "provided": "x",
+      "setOk": true
+     },
+     {
+      "export": true,
+      "current": "",
+      "threw": false,
+      "error": "",
+      "member": false,
+      "provided": 5,
+      "setOk": true
+     },
+     {
+      "export": true,
+      "current": "",
+      "threw": false,
+      "error": "",
+      "member": false,
+      "provided": true,
+      "setOk": true
+     },
+     {
+      "export": true,
+      "current": "",
+      "threw": false,
+      "error": "",
+      "member": true,
+      "provided": {},
+      "setOk": false
+     },
+     {
+      "export": true,
+      "current": "",
+      "threw": false,
+      "error": "",
+      "member": true,
+      "provided": {},
+      "setOk": true
+     }
+    ]
+   },
+   "out": "{\"appearance\":[{\"action\":\"Skip\",\"code\":null,\"detail\":null},{\"action\":\"RefuseTaken\",\"code\":\"CLIENT_APPEARANCE_TAKEN\",\"detail\":\"panel \\\"p/a\\\" exports appearance(ctx) but \\\"p/b\\\" already provides one — at most ONE appearance provider may be active (which operator's art it answers must not depend on import order)\"},{\"action\":\"RefuseThrew\",\"code\":\"CLIENT_APPEARANCE_THREW\",\"detail\":\"panel \\\"p/a\\\" threw in appearance(ctx): boom\"},{\"action\":\"RefuseBadShape\",\"code\":\"CLIENT_APPEARANCE_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" appearance(ctx) must return { lookup(kind, charId, id) } (got null)\"},{\"action\":\"RefuseBadShape\",\"code\":\"CLIENT_APPEARANCE_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" appearance(ctx) must return { lookup(kind, charId, id) } (got string)\"},{\"action\":\"RefuseBadShape\",\"code\":\"CLIENT_APPEARANCE_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" appearance(ctx) must return { lookup(kind, charId, id) } (got number)\"},{\"action\":\"RefuseBadShape\",\"code\":\"CLIENT_APPEARANCE_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" appearance(ctx) must return { lookup(kind, charId, id) } (got boolean)\"},{\"action\":\"RefuseTaken\",\"code\":\"CLIENT_APPEARANCE_TAKEN\",\"detail\":\"panel \\\"p/a\\\" could not register its appearance provider\"},{\"action\":\"Register\",\"code\":null,\"detail\":null}],\"sources\":[{\"action\":\"Skip\",\"code\":null,\"detail\":null},{\"action\":\"RefuseTaken\",\"code\":\"CLIENT_SOURCES_TAKEN\",\"detail\":\"panel \\\"p/a\\\" exports sources(ctx) but \\\"p/b\\\" already provides one — at most ONE load-source provider may be active (which mirror speaks first must not depend on import order)\"},{\"action\":\"RefuseThrew\",\"code\":\"CLIENT_SOURCES_THREW\",\"detail\":\"panel \\\"p/a\\\" threw in sources(ctx): boom\"},{\"action\":\"RefuseBadShape\",\"code\":\"CLIENT_SOURCES_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" sources(ctx) must return { order(mirrors) } (got null) — the mirrors themselves are declared in pack.json, never here\"},{\"action\":\"RefuseBadShape\",\"code\":\"CLIENT_SOURCES_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" sources(ctx) must return { order(mirrors) } (got string) — the mirrors themselves are declared in pack.json, never here\"},{\"action\":\"RefuseBadShape\",\"code\":\"CLIENT_SOURCES_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" sources(ctx) must return { order(mirrors) } (got number) — the mirrors themselves are declared in pack.json, never here\"},{\"action\":\"RefuseBadShape\",\"code\":\"CLIENT_SOURCES_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" sources(ctx) must return { order(mirrors) } (got boolean) — the mirrors themselves are declared in pack.json, never here\"},{\"action\":\"RefuseTaken\",\"code\":\"CLIENT_SOURCES_TAKEN\",\"detail\":\"panel \\\"p/a\\\" could not register its load-source provider\"},{\"action\":\"Register\",\"code\":null,\"detail\":null}]}"
+  }
+ ]
+}

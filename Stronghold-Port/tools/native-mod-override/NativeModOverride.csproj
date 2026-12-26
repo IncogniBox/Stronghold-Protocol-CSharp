@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>NativeModOverride</AssemblyName>
+    <RootNamespace>NativeModOverride</RootNamespace>
+    <OutputPath>..\..\artifacts\native-mod-override\bin\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="OverrideMod.cs" />
+    <ProjectReference Include="..\..\src\Stronghold.Sim\Stronghold.Sim.csproj" />
+  </ItemGroup>
+</Project>

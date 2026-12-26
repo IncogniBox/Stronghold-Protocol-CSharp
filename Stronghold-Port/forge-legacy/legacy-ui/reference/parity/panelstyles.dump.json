@@ -1,0 +1,144 @@
+{
+ "checks": [
+  {
+   "name": "panelstyles",
+   "spec": {
+    "styleCases": [
+     {
+      "key": "p/a",
+      "styles": [],
+      "host": "ok",
+      "createNullAt": -1
+     },
+     {
+      "key": "p/a",
+      "styles": [
+       {
+        "url": "/w/a.css",
+        "path": "a.css"
+       }
+      ],
+      "host": "ok",
+      "createNullAt": -1
+     },
+     {
+      "key": "p/a",
+      "styles": [
+       {
+        "url": "/w/a.css",
+        "path": "a.css"
+       },
+       {
+        "url": "/w/b.css",
+        "path": "b.css"
+       }
+      ],
+      "host": "ok",
+      "createNullAt": -1
+     },
+     {
+      "key": "p/a",
+      "styles": [
+       {
+        "url": "/w/a.css",
+        "path": "a.css"
+       }
+      ],
+      "host": "null",
+      "createNullAt": -1
+     },
+     {
+      "key": "p/a",
+      "styles": [
+       {
+        "url": "/w/a.css",
+        "path": "a.css"
+       }
+      ],
+      "host": "noappend",
+      "createNullAt": -1
+     },
+     {
+      "key": "p/a",
+      "styles": [
+       {
+        "url": "/w/a.css",
+        "path": "a.css"
+       },
+       {
+        "url": "/w/b.css",
+        "path": "b.css"
+       }
+      ],
+      "host": "ok",
+      "createNullAt": 1
+     },
+     {
+      "key": "p/a",
+      "styles": [
+       {
+        "url": "/w/a.css",
+        "path": "a.css"
+       }
+      ],
+      "host": "ok",
+      "createNullAt": 0
+     }
+    ],
+    "installCases": [
+     {
+      "current": false,
+      "host": "ok",
+      "createNull": false
+     },
+     {
+      "current": false,
+      "host": "null",
+      "createNull": false
+     },
+     {
+      "current": false,
+      "host": "noappend",
+      "createNull": false
+     },
+     {
+      "current": false,
+      "host": "ok",
+      "createNull": true
+     },
+     {
+      "current": true,
+      "host": "null",
+      "createNull": false
+     }
+    ],
+    "removeCases": [
+     [
+      1,
+      [
+       0
+      ]
+     ],
+     [
+      2,
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      2,
+      [
+       1
+      ]
+     ],
+     [
+      3,
+      []
+     ]
+    ]
+   },
+   "out": "{\"install\":[{\"el\":{\"attrs\":{\"data-mod-screen-compat\":\"true\"},\"href\":null,\"rel\":null,\"removed\":false,\"tag\":\"style\",\"text\":\"html[data-mod-screen-active=\\\"true\\\"] .app-root > .screen:not(.crash) { display: none !important; }\"},\"reused\":false},{\"el\":null,\"reused\":false},{\"el\":null,\"reused\":false},{\"el\":null,\"reused\":false},{\"el\":{\"attrs\":{},\"href\":null,\"rel\":null,\"removed\":false,\"tag\":\"style\",\"text\":null},\"reused\":true}],\"once\":{\"els\":[{\"attrs\":{\"data-mod-style\":\"p/a:a.css\"},\"href\":\"/w/a.css\",\"rel\":\"stylesheet\",\"removed\":false,\"tag\":\"link\",\"text\":null},{\"attrs\":{\"data-mod-style\":\"p/b:b.css\"},\"href\":\"/w/b.css\",\"rel\":\"stylesheet\",\"removed\":false,\"tag\":\"link\",\"text\":null}],\"first\":true,\"refused\":[],\"second\":true,\"styled\":[\"p/a\",\"p/b\"],\"third\":true},\"remove\":[{\"els\":[{\"attrs\":{},\"href\":null,\"rel\":null,\"removed\":true,\"tag\":\"e0\",\"text\":null}],\"styleEls\":[]},{\"els\":[{\"attrs\":{},\"href\":null,\"rel\":null,\"removed\":true,\"tag\":\"e0\",\"text\":null},{\"attrs\":{},\"href\":null,\"rel\":null,\"removed\":true,\"tag\":\"e1\",\"text\":null}],\"styleEls\":[]},{\"els\":[{\"attrs\":{},\"href\":null,\"rel\":null,\"removed\":true,\"tag\":\"e0\",\"text\":null},{\"attrs\":{},\"href\":null,\"rel\":null,\"removed\":true,\"tag\":\"e1\",\"text\":null}],\"styleEls\":[]},{\"els\":[{\"attrs\":{},\"href\":null,\"rel\":null,\"removed\":true,\"tag\":\"e0\",\"text\":null},{\"attrs\":{},\"href\":null,\"rel\":null,\"removed\":true,\"tag\":\"e1\",\"text\":null},{\"attrs\":{},\"href\":null,\"rel\":null,\"removed\":true,\"tag\":\"e2\",\"text\":null}],\"styleEls\":[]}],\"styles\":[{\"els\":[],\"ok\":true,\"refused\":[]},{\"els\":[{\"attrs\":{\"data-mod-style\":\"p/a:a.css\"},\"href\":\"/w/a.css\",\"rel\":\"stylesheet\",\"removed\":false,\"tag\":\"link\",\"text\":null}],\"ok\":true,\"refused\":[]},{\"els\":[{\"attrs\":{\"data-mod-style\":\"p/a:a.css\"},\"href\":\"/w/a.css\",\"rel\":\"stylesheet\",\"removed\":false,\"tag\":\"link\",\"text\":null},{\"attrs\":{\"data-mod-style\":\"p/a:b.css\"},\"href\":\"/w/b.css\",\"rel\":\"stylesheet\",\"removed\":false,\"tag\":\"link\",\"text\":null}],\"ok\":true,\"refused\":[]},{\"els\":[],\"ok\":false,\"refused\":[{\"code\":\"CLIENT_PANEL_NO_STYLE_HOST\",\"detail\":\"panel \\\"p/a\\\" declares 1 stylesheet(s) but this page has no <head> to inject them into\"}]},{\"els\":[],\"ok\":false,\"refused\":[{\"code\":\"CLIENT_PANEL_NO_STYLE_HOST\",\"detail\":\"panel \\\"p/a\\\" declares 1 stylesheet(s) but this page has no <head> to inject them into\"}]},{\"els\":[{\"attrs\":{\"data-mod-style\":\"p/a:a.css\"},\"href\":\"/w/a.css\",\"rel\":\"stylesheet\",\"removed\":false,\"tag\":\"link\",\"text\":null}],\"ok\":false,\"refused\":[{\"code\":\"CLIENT_PANEL_STYLE_FAILED\",\"detail\":\"panel \\\"p/a\\\": could not create the element for stylesheet /w/b.css\"}]},{\"els\":[],\"ok\":false,\"refused\":[{\"code\":\"CLIENT_PANEL_STYLE_FAILED\",\"detail\":\"panel \\\"p/a\\\": could not create the element for stylesheet /w/a.css\"}]}]}"
+  }
+ ]
+}

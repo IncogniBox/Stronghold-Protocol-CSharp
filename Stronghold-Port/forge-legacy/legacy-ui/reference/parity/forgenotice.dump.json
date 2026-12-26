@@ -1,0 +1,579 @@
+{
+ "checks": [
+  {
+   "name": "forgenotice",
+   "spec": {
+    "constants": {
+     "FORGE_SOURCE": "Stronghold-Protocol-Forge",
+     "FORGE_META_SCHEMA": 1,
+     "FORGE_HEADER_TAG": "@forge",
+     "notice": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\nThis Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n\n禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\nNo one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n\n本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+    },
+    "meta": [
+     {
+      "name": "bare",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z"
+      },
+      "stable": {
+       "schema": 1,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "未署名 (anonymous)",
+       "pack": null,
+       "created": "2026-11-14T10:00:00.000Z",
+       "modified": "2026-11-14T10:00:00.000Z",
+       "copyright": {
+        "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+        "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+       },
+       "antiResale": {
+        "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+        "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+       },
+       "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+      }
+     },
+     {
+      "name": "named",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z",
+       "author": "  John Doe ",
+       "packId": " pack "
+      },
+      "stable": {
+       "schema": 1,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "John Doe",
+       "pack": "pack",
+       "created": "2026-11-14T10:00:00.000Z",
+       "modified": "2026-11-14T10:00:00.000Z",
+       "copyright": {
+        "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+        "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+       },
+       "antiResale": {
+        "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+        "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+       },
+       "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+      }
+     },
+     {
+      "name": "empty-strings",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z",
+       "author": "   ",
+       "packId": ""
+      },
+      "stable": {
+       "schema": 1,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "未署名 (anonymous)",
+       "pack": null,
+       "created": "2026-11-14T10:00:00.000Z",
+       "modified": "2026-11-14T10:00:00.000Z",
+       "copyright": {
+        "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+        "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+       },
+       "antiResale": {
+        "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+        "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+       },
+       "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+      }
+     },
+     {
+      "name": "previous-meta",
+      "opts": {
+       "now": "2026-11-15T11:22:33.000Z",
+       "previous": {
+        "_meta": {
+         "author": "old",
+         "pack": "p",
+         "created": "2026-01-02T03:04:05.000Z"
+        }
+       }
+      },
+      "stable": {
+       "schema": 1,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "old",
+       "pack": "p",
+       "created": "2026-01-02T03:04:05.000Z",
+       "modified": "2026-11-15T11:22:33.000Z",
+       "copyright": {
+        "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+        "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+       },
+       "antiResale": {
+        "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+        "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+       },
+       "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+      }
+     },
+     {
+      "name": "previous-flat",
+      "opts": {
+       "now": "2026-11-15T11:22:33.000Z",
+       "previous": {
+        "author": "old",
+        "pack": "p",
+        "created": "2026-01-02T03:04:05.000Z"
+       }
+      },
+      "stable": {
+       "schema": 1,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "old",
+       "pack": "p",
+       "created": "2026-01-02T03:04:05.000Z",
+       "modified": "2026-11-15T11:22:33.000Z",
+       "copyright": {
+        "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+        "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+       },
+       "antiResale": {
+        "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+        "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+       },
+       "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+      }
+     },
+     {
+      "name": "previous-bad-created",
+      "opts": {
+       "now": "2026-11-15T11:22:33.000Z",
+       "previous": {
+        "created": "not a date"
+       }
+      },
+      "stable": {
+       "schema": 1,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "未署名 (anonymous)",
+       "pack": null,
+       "created": "2026-11-15T11:22:33.000Z",
+       "modified": "2026-11-15T11:22:33.000Z",
+       "copyright": {
+        "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+        "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+       },
+       "antiResale": {
+        "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+        "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+       },
+       "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+      }
+     },
+     {
+      "name": "previous-not-object",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z",
+       "previous": "x"
+      },
+      "stable": {
+       "schema": 1,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "未署名 (anonymous)",
+       "pack": null,
+       "created": "2026-11-14T10:00:00.000Z",
+       "modified": "2026-11-14T10:00:00.000Z",
+       "copyright": {
+        "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+        "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+       },
+       "antiResale": {
+        "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+        "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+       },
+       "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+      }
+     },
+     {
+      "name": "now-invalid",
+      "opts": {
+       "now": "x",
+       "author": "a"
+      },
+      "stable": {
+       "schema": 1,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "a",
+       "pack": null,
+       "copyright": {
+        "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+        "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+       },
+       "antiResale": {
+        "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+        "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+       },
+       "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+      }
+     },
+     {
+      "name": "now-date-only",
+      "opts": {
+       "now": "2026-11-14",
+       "author": "a"
+      },
+      "stable": {
+       "schema": 1,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "a",
+       "pack": null,
+       "copyright": {
+        "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+        "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+       },
+       "antiResale": {
+        "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+        "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+       },
+       "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+      }
+     }
+    ],
+    "withMeta": [
+     {
+      "name": "plain",
+      "spec": {
+       "a": 1
+      },
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z"
+      },
+      "out": {
+       "a": 1,
+       "_meta": {
+        "schema": 1,
+        "source": "Stronghold-Protocol-Forge",
+        "author": "未署名 (anonymous)",
+        "pack": null,
+        "created": "2026-11-14T10:00:00.000Z",
+        "modified": "2026-11-14T10:00:00.000Z",
+        "copyright": {
+         "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+         "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+        },
+        "antiResale": {
+         "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+         "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+        },
+        "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+       }
+      }
+     },
+     {
+      "name": "keeps-meta",
+      "spec": {
+       "a": 1,
+       "_meta": {
+        "author": "old",
+        "created": "2026-01-02T03:04:05.000Z"
+       }
+      },
+      "opts": {
+       "now": "2026-11-15T11:22:33.000Z"
+      },
+      "out": {
+       "a": 1,
+       "_meta": {
+        "schema": 1,
+        "source": "Stronghold-Protocol-Forge",
+        "author": "old",
+        "pack": null,
+        "created": "2026-01-02T03:04:05.000Z",
+        "modified": "2026-11-15T11:22:33.000Z",
+        "copyright": {
+         "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+         "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+        },
+        "antiResale": {
+         "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+         "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+        },
+        "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+       }
+      }
+     },
+     {
+      "name": "opts-previous",
+      "spec": {
+       "a": 1
+      },
+      "opts": {
+       "now": "2026-11-15T11:22:33.000Z",
+       "previous": {
+        "author": "p",
+        "created": "2026-01-02T03:04:05.000Z"
+       }
+      },
+      "out": {
+       "a": 1,
+       "_meta": {
+        "schema": 1,
+        "source": "Stronghold-Protocol-Forge",
+        "author": "p",
+        "pack": null,
+        "created": "2026-01-02T03:04:05.000Z",
+        "modified": "2026-11-15T11:22:33.000Z",
+        "copyright": {
+         "zh": "本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。",
+         "en": "This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them."
+        },
+        "antiResale": {
+         "zh": "禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。",
+         "en": "No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information."
+        },
+        "scope": "本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。"
+       }
+      }
+     },
+     {
+      "name": "not-object",
+      "spec": "x",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z"
+      },
+      "out": "x"
+     },
+     {
+      "name": "array",
+      "spec": [
+       1
+      ],
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z"
+      },
+      "out": [
+       1
+      ]
+     }
+    ],
+    "parse": [
+     {
+      "src": "",
+      "out": null
+     },
+     {
+      "src": "// @forge created=2026-01-02T03:04:05.000Z modified=2026-01-02T03:04:05.000Z source=Stronghold-Protocol-Forge author=John Doe\nconst a = 1;\n",
+      "out": {
+       "created": "2026-01-02T03:04:05.000Z",
+       "modified": "2026-01-02T03:04:05.000Z",
+       "pack": null,
+       "source": "Stronghold-Protocol-Forge",
+       "author": "John Doe"
+      }
+     },
+     {
+      "src": "//@forge created=2026-01-02T03:04:05.000Z modified=bad pack=p source=s author=  Jane  \r\ncode",
+      "out": {
+       "created": "2026-01-02T03:04:05.000Z",
+       "modified": null,
+       "pack": "p",
+       "source": "s",
+       "author": "Jane"
+      }
+     },
+     {
+      "src": "//  @forge   created=2026-01-02T03:04:05.000Z author=a$&b extra=x\n",
+      "out": {
+       "created": "2026-01-02T03:04:05.000Z",
+       "modified": null,
+       "pack": null,
+       "source": null,
+       "author": "a$&b extra=x"
+      }
+     },
+     {
+      "src": "const a = 1;\n// @forge author=x\n",
+      "out": {
+       "created": null,
+       "modified": null,
+       "pack": null,
+       "source": null,
+       "author": "x"
+      }
+     },
+     {
+      "src": "// @forge\n",
+      "out": null
+     },
+     {
+      "src": "// @forge created=not-a-date modified=2026-13-01T00:00:00.000Z pack= author=x\n",
+      "out": {
+       "created": null,
+       "modified": null,
+       "pack": null,
+       "source": null,
+       "author": "x"
+      }
+     },
+     {
+      "src": null,
+      "out": null
+     },
+     {
+      "src": 5,
+      "out": null
+     }
+    ],
+    "header": [
+     {
+      "name": "fresh",
+      "prev": "",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z"
+      },
+      "out": "// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=未署名 (anonymous)\n//\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\n//\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n//\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n//\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\n"
+     },
+     {
+      "name": "named",
+      "prev": "",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z",
+       "author": "张三",
+       "packId": "pack_1"
+      },
+      "out": "// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z pack=pack_1 source=Stronghold-Protocol-Forge author=张三\n//\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\n//\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n//\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n//\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\n"
+     },
+     {
+      "name": "prev",
+      "prev": "// @forge created=2026-01-02T03:04:05.000Z modified=x source=s author=Old Name\ncode",
+      "opts": {
+       "now": "2026-11-15T11:22:33.000Z"
+      },
+      "out": "// @forge created=2026-01-02T03:04:05.000Z modified=2026-11-15T11:22:33.000Z source=Stronghold-Protocol-Forge author=Old Name\n//\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\n//\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n//\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n//\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\n"
+     },
+     {
+      "name": "prev-bad",
+      "prev": "// @forge created=nope author=Old\n",
+      "opts": {
+       "now": "2026-11-15T11:22:33.000Z",
+       "author": "New"
+      },
+      "out": "// @forge created=2026-11-15T11:22:33.000Z modified=2026-11-15T11:22:33.000Z source=Stronghold-Protocol-Forge author=New\n//\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\n//\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n//\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n//\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\n"
+     }
+    ],
+    "stamp": [
+     {
+      "name": "fresh",
+      "src": "export default 1;\n",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z"
+      },
+      "out": "// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=未署名 (anonymous)\n//\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\n//\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n//\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n//\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\n\nexport default 1;\n"
+     },
+     {
+      "name": "existing",
+      "src": "// @forge created=2026-01-02T03:04:05.000Z modified=x source=s author=Old Name\ncode\n",
+      "opts": {
+       "now": "2026-11-15T11:22:33.000Z",
+       "author": "New"
+      },
+      "out": "// @forge created=2026-01-02T03:04:05.000Z modified=2026-11-15T11:22:33.000Z source=Stronghold-Protocol-Forge author=New\ncode\n"
+     },
+     {
+      "name": "prepend-before-author-comment",
+      "src": "// my own comment\ncode\n",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z",
+       "author": "a"
+      },
+      "out": "// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=a\n//\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\n//\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n//\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n//\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\n\n// my own comment\ncode\n"
+     },
+     {
+      "name": "previous-on-disk",
+      "src": "code\n",
+      "opts": {
+       "now": "2026-11-15T11:22:33.000Z",
+       "previous": "// @forge created=2026-01-02T03:04:05.000Z author=Old\nx"
+      },
+      "out": "// @forge created=2026-01-02T03:04:05.000Z modified=2026-11-15T11:22:33.000Z source=Stronghold-Protocol-Forge author=Old\n//\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\n//\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n//\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n//\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\n\ncode\n"
+     },
+     {
+      "name": "empty",
+      "src": "",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z"
+      },
+      "out": "// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=未署名 (anonymous)\n//\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\n//\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n//\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n//\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\n"
+     },
+     {
+      "name": "not-string",
+      "src": 5,
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z"
+      },
+      "out": "// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=未署名 (anonymous)\n//\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\n//\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\n//\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\n//\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\n"
+     },
+     {
+      "name": "dollar-author",
+      "src": "// @forge created=2026-01-02T03:04:05.000Z author=Old\ncode",
+      "opts": {
+       "now": "2026-11-14T10:00:00.000Z",
+       "author": "$&x"
+      },
+      "out": "// @forge created=2026-01-02T03:04:05.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=$&x\ncode"
+     }
+    ],
+    "metaLine": [
+     {
+      "spec": null,
+      "out": "（这个 Option 还没有署名信息：在编辑器里保存一次即可写入）"
+     },
+     {
+      "spec": {},
+      "out": "（这个 Option 还没有署名信息：在编辑器里保存一次即可写入）"
+     },
+     {
+      "spec": {
+       "_meta": null
+      },
+      "out": "（这个 Option 还没有署名信息：在编辑器里保存一次即可写入）"
+     },
+     {
+      "spec": {
+       "_meta": {
+        "author": "a",
+        "created": "2026-01-02T03:04:05.000Z",
+        "modified": "2026-11-14T10:00:00.000Z",
+        "source": "s"
+       }
+      },
+      "out": "a · 创建 2026-01-02 · 最近修改 2026-11-14 · s"
+     },
+     {
+      "spec": {
+       "_meta": {
+        "author": "a",
+        "created": null,
+        "modified": 5,
+        "source": "s"
+       }
+      },
+      "out": "a · 创建 null · 最近修改 5 · s"
+     },
+     {
+      "spec": {
+       "_meta": "x"
+      },
+      "out": "（这个 Option 还没有署名信息：在编辑器里保存一次即可写入）"
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"FORGE_HEADER_TAG\":\"@forge\",\"FORGE_META_SCHEMA\":0x3ff0000000000000,\"FORGE_SOURCE\":\"Stronghold-Protocol-Forge\",\"notice\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\nThis Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n\\n禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\nNo one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n\\n本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\"}",
+    "meta": "[{\"name\":\"bare\",\"opts\":{\"now\":\"2026-11-14T10:00:00.000Z\"},\"stable\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"未署名 (anonymous)\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-11-14T10:00:00.000Z\",\"modified\":\"2026-11-14T10:00:00.000Z\",\"pack\":null,\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"}},{\"name\":\"named\",\"opts\":{\"author\":\"  John Doe \",\"now\":\"2026-11-14T10:00:00.000Z\",\"packId\":\" pack \"},\"stable\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"John Doe\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-11-14T10:00:00.000Z\",\"modified\":\"2026-11-14T10:00:00.000Z\",\"pack\":\"pack\",\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"}},{\"name\":\"empty-strings\",\"opts\":{\"author\":\"   \",\"now\":\"2026-11-14T10:00:00.000Z\",\"packId\":\"\"},\"stable\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"未署名 (anonymous)\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-11-14T10:00:00.000Z\",\"modified\":\"2026-11-14T10:00:00.000Z\",\"pack\":null,\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"}},{\"name\":\"previous-meta\",\"opts\":{\"now\":\"2026-11-15T11:22:33.000Z\",\"previous\":{\"_meta\":{\"author\":\"old\",\"created\":\"2026-01-02T03:04:05.000Z\",\"pack\":\"p\"}}},\"stable\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"old\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-01-02T03:04:05.000Z\",\"modified\":\"2026-11-15T11:22:33.000Z\",\"pack\":\"p\",\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"}},{\"name\":\"previous-flat\",\"opts\":{\"now\":\"2026-11-15T11:22:33.000Z\",\"previous\":{\"author\":\"old\",\"created\":\"2026-01-02T03:04:05.000Z\",\"pack\":\"p\"}},\"stable\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"old\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-01-02T03:04:05.000Z\",\"modified\":\"2026-11-15T11:22:33.000Z\",\"pack\":\"p\",\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"}},{\"name\":\"previous-bad-created\",\"opts\":{\"now\":\"2026-11-15T11:22:33.000Z\",\"previous\":{\"created\":\"not a date\"}},\"stable\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"未署名 (anonymous)\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-11-15T11:22:33.000Z\",\"modified\":\"2026-11-15T11:22:33.000Z\",\"pack\":null,\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"}},{\"name\":\"previous-not-object\",\"opts\":{\"now\":\"2026-11-14T10:00:00.000Z\",\"previous\":\"x\"},\"stable\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"未署名 (anonymous)\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-11-14T10:00:00.000Z\",\"modified\":\"2026-11-14T10:00:00.000Z\",\"pack\":null,\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"}},{\"name\":\"now-invalid\",\"opts\":{\"author\":\"a\",\"now\":\"x\"},\"stable\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"a\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"pack\":null,\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"}},{\"name\":\"now-date-only\",\"opts\":{\"author\":\"a\",\"now\":\"2026-11-14\"},\"stable\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"a\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"pack\":null,\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"}}]",
+    "withMeta": "[{\"name\":\"plain\",\"opts\":{\"now\":\"2026-11-14T10:00:00.000Z\"},\"out\":{\"_meta\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"未署名 (anonymous)\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-11-14T10:00:00.000Z\",\"modified\":\"2026-11-14T10:00:00.000Z\",\"pack\":null,\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"},\"a\":0x3ff0000000000000},\"spec\":{\"a\":0x3ff0000000000000}},{\"name\":\"keeps-meta\",\"opts\":{\"now\":\"2026-11-15T11:22:33.000Z\"},\"out\":{\"_meta\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"old\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-01-02T03:04:05.000Z\",\"modified\":\"2026-11-15T11:22:33.000Z\",\"pack\":null,\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"},\"a\":0x3ff0000000000000},\"spec\":{\"_meta\":{\"author\":\"old\",\"created\":\"2026-01-02T03:04:05.000Z\"},\"a\":0x3ff0000000000000}},{\"name\":\"opts-previous\",\"opts\":{\"now\":\"2026-11-15T11:22:33.000Z\",\"previous\":{\"author\":\"p\",\"created\":\"2026-01-02T03:04:05.000Z\"}},\"out\":{\"_meta\":{\"antiResale\":{\"en\":\"No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\",\"zh\":\"禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\"},\"author\":\"p\",\"copyright\":{\"en\":\"This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\",\"zh\":\"本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\"},\"created\":\"2026-01-02T03:04:05.000Z\",\"modified\":\"2026-11-15T11:22:33.000Z\",\"pack\":null,\"schema\":0x3ff0000000000000,\"scope\":\"本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\",\"source\":\"Stronghold-Protocol-Forge\"},\"a\":0x3ff0000000000000},\"spec\":{\"a\":0x3ff0000000000000}},{\"name\":\"not-object\",\"opts\":{\"now\":\"2026-11-14T10:00:00.000Z\"},\"out\":\"x\",\"spec\":\"x\"},{\"name\":\"array\",\"opts\":{\"now\":\"2026-11-14T10:00:00.000Z\"},\"out\":[0x3ff0000000000000],\"spec\":[0x3ff0000000000000]}]",
+    "parse": "[{\"out\":null,\"src\":\"\"},{\"out\":{\"author\":\"John Doe\",\"created\":\"2026-01-02T03:04:05.000Z\",\"modified\":\"2026-01-02T03:04:05.000Z\",\"pack\":null,\"source\":\"Stronghold-Protocol-Forge\"},\"src\":\"// @forge created=2026-01-02T03:04:05.000Z modified=2026-01-02T03:04:05.000Z source=Stronghold-Protocol-Forge author=John Doe\\nconst a = 1;\\n\"},{\"out\":{\"author\":\"Jane\",\"created\":\"2026-01-02T03:04:05.000Z\",\"modified\":null,\"pack\":\"p\",\"source\":\"s\"},\"src\":\"//@forge created=2026-01-02T03:04:05.000Z modified=bad pack=p source=s author=  Jane  \\r\\ncode\"},{\"out\":{\"author\":\"a$&b extra=x\",\"created\":\"2026-01-02T03:04:05.000Z\",\"modified\":null,\"pack\":null,\"source\":null},\"src\":\"//  @forge   created=2026-01-02T03:04:05.000Z author=a$&b extra=x\\n\"},{\"out\":{\"author\":\"x\",\"created\":null,\"modified\":null,\"pack\":null,\"source\":null},\"src\":\"const a = 1;\\n// @forge author=x\\n\"},{\"out\":null,\"src\":\"// @forge\\n\"},{\"out\":{\"author\":\"x\",\"created\":null,\"modified\":null,\"pack\":null,\"source\":null},\"src\":\"// @forge created=not-a-date modified=2026-13-01T00:00:00.000Z pack= author=x\\n\"},{\"out\":null,\"src\":null},{\"out\":null,\"src\":0x4014000000000000}]",
+    "header": "[{\"name\":\"fresh\",\"opts\":{\"now\":\"2026-11-14T10:00:00.000Z\"},\"out\":\"// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=未署名 (anonymous)\\n//\\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\\n//\\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n//\\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n//\\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\\n\",\"prev\":\"\"},{\"name\":\"named\",\"opts\":{\"author\":\"张三\",\"now\":\"2026-11-14T10:00:00.000Z\",\"packId\":\"pack_1\"},\"out\":\"// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z pack=pack_1 source=Stronghold-Protocol-Forge author=张三\\n//\\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\\n//\\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n//\\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n//\\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\\n\",\"prev\":\"\"},{\"name\":\"prev\",\"opts\":{\"now\":\"2026-11-15T11:22:33.000Z\"},\"out\":\"// @forge created=2026-01-02T03:04:05.000Z modified=2026-11-15T11:22:33.000Z source=Stronghold-Protocol-Forge author=Old Name\\n//\\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\\n//\\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n//\\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n//\\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\\n\",\"prev\":\"// @forge created=2026-01-02T03:04:05.000Z modified=x source=s author=Old Name\\ncode\"},{\"name\":\"prev-bad\",\"opts\":{\"author\":\"New\",\"now\":\"2026-11-15T11:22:33.000Z\"},\"out\":\"// @forge created=2026-11-15T11:22:33.000Z modified=2026-11-15T11:22:33.000Z source=Stronghold-Protocol-Forge author=New\\n//\\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\\n//\\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n//\\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n//\\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\\n\",\"prev\":\"// @forge created=nope author=Old\\n\"}]",
+    "stamp": "[{\"name\":\"fresh\",\"opts\":{\"now\":\"2026-11-14T10:00:00.000Z\"},\"out\":\"// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=未署名 (anonymous)\\n//\\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\\n//\\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n//\\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n//\\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\\n\\nexport default 1;\\n\",\"src\":\"export default 1;\\n\"},{\"name\":\"existing\",\"opts\":{\"author\":\"New\",\"now\":\"2026-11-15T11:22:33.000Z\"},\"out\":\"// @forge created=2026-01-02T03:04:05.000Z modified=2026-11-15T11:22:33.000Z source=Stronghold-Protocol-Forge author=New\\ncode\\n\",\"src\":\"// @forge created=2026-01-02T03:04:05.000Z modified=x source=s author=Old Name\\ncode\\n\"},{\"name\":\"prepend-before-author-comment\",\"opts\":{\"author\":\"a\",\"now\":\"2026-11-14T10:00:00.000Z\"},\"out\":\"// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=a\\n//\\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\\n//\\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n//\\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n//\\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\\n\\n// my own comment\\ncode\\n\",\"src\":\"// my own comment\\ncode\\n\"},{\"name\":\"previous-on-disk\",\"opts\":{\"now\":\"2026-11-15T11:22:33.000Z\",\"previous\":\"// @forge created=2026-01-02T03:04:05.000Z author=Old\\nx\"},\"out\":\"// @forge created=2026-01-02T03:04:05.000Z modified=2026-11-15T11:22:33.000Z source=Stronghold-Protocol-Forge author=Old\\n//\\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\\n//\\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n//\\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n//\\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\\n\\ncode\\n\",\"src\":\"code\\n\"},{\"name\":\"empty\",\"opts\":{\"now\":\"2026-11-14T10:00:00.000Z\"},\"out\":\"// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=未署名 (anonymous)\\n//\\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\\n//\\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n//\\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n//\\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\\n\",\"src\":\"\"},{\"name\":\"not-string\",\"opts\":{\"now\":\"2026-11-14T10:00:00.000Z\"},\"out\":\"// @forge created=2026-11-14T10:00:00.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=未署名 (anonymous)\\n//\\n// 本文件由 Forge 工坊编辑器保存：署名与使用声明随文件一起分发（著作权声明见 README「著作权声明」）。\\n//\\n// 本 Option 的著作权归创建它的作者本人所有。创作者可自由分享、分发自己的 Option，并可通过其获得合理回报。\\n// This Option is the property of the author who created it. Creators may freely share and distribute their own Options and may reasonably profit from them.\\n//\\n// 禁止未经授权从公开渠道收集他人 Option 并打包、转售或批量分发；转载、整合或二次分发他人 Option 必须保留原作者署名与来源信息。\\n// No one may, without authorization, collect Options created by others from public sources and package, resell, or bulk-distribute them. Any redistribution must retain the original author's attribution and source information.\\n//\\n// 本声明只针对 Option 创作内容，不改变本项目代码的 GPL-3.0-or-later 授权，也不附加任何限制。\\n\",\"src\":0x4014000000000000},{\"name\":\"dollar-author\",\"opts\":{\"author\":\"$&x\",\"now\":\"2026-11-14T10:00:00.000Z\"},\"out\":\"// @forge created=2026-01-02T03:04:05.000Z modified=2026-11-14T10:00:00.000Z source=Stronghold-Protocol-Forge author=$&x\\ncode\",\"src\":\"// @forge created=2026-01-02T03:04:05.000Z author=Old\\ncode\"}]",
+    "metaLine": "[{\"out\":\"（这个 Option 还没有署名信息：在编辑器里保存一次即可写入）\",\"spec\":null},{\"out\":\"（这个 Option 还没有署名信息：在编辑器里保存一次即可写入）\",\"spec\":{}},{\"out\":\"（这个 Option 还没有署名信息：在编辑器里保存一次即可写入）\",\"spec\":{\"_meta\":null}},{\"out\":\"a · 创建 2026-01-02 · 最近修改 2026-11-14 · s\",\"spec\":{\"_meta\":{\"author\":\"a\",\"created\":\"2026-01-02T03:04:05.000Z\",\"modified\":\"2026-11-14T10:00:00.000Z\",\"source\":\"s\"}}},{\"out\":\"a · 创建 null · 最近修改 5 · s\",\"spec\":{\"_meta\":{\"author\":\"a\",\"created\":null,\"modified\":0x4014000000000000,\"source\":\"s\"}}},{\"out\":\"（这个 Option 还没有署名信息：在编辑器里保存一次即可写入）\",\"spec\":{\"_meta\":\"x\"}}]"
+   }
+  }
+ ]
+}

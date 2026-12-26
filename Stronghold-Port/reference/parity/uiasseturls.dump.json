@@ -1,0 +1,262 @@
+{
+ "checks": [
+  {
+   "name": "asseturls",
+   "out": "{\"band\":[\"band1.png\",null,null],\"bond\":[\"bond1.png\",null,null,null,null],\"chessAvatar\":[null,null,\"a.png\",\"a2.png\",\"a.png\",\"b.png\",\"a2.png\",null,null,null,null,null,null],\"chessPortrait\":[null,null,\"a_p.png\",\"a2_p.png\",null,\"a_p.png\",\"a_p.png\",\"a2_p.png\",\"c_p.png\",null,\"d_p.png\",null,null],\"effect\":[\"band1.png\",null,\"i1.png\",\"ui/bond.png\",\"ui/g1.png\",\"ui/team.png\",\"ui/ix.png\",\"ui/team.png\",\"ui/player.png\",\"ui/player.png\",null,\"ui/b1.png\",null],\"enemy\":[\"e1.png\",null,null,\"e4.png\",\"e1.png\",null,null,null],\"faction\":[\"ui/boss.png\",null,null],\"item\":[\"i1.png\",\"t1.png\",null,\"i1.png\",\"t1.png\",\"t1.png\",\"t1.png\",null,null],\"module\":[\"m/mar-x.png\",\"m/mar-x.png\",\"m/PRI-X.png\",\"m/PRI-X.png\",\"m/isw-a.png\",null,null,null,null,\"m/mar-x.png\",null,null],\"prof\":[\"p.png\",\"p.png\",\"s.png\",null,null,null,null],\"skillIcon\":[\"ui/empty.png\",\"ui/empty.png\",\"sk1.png\",\"sk2.png\",\"sk2.png\",\"sk2.png\",\"ui/empty.png\",null],\"skillRecordIcon\":[\"ui/empty.png\",\"sk1.png\",\"sk2.png\",\"ui/empty.png\",\"sk1.png\",null,\"sk1.png\",\"sk2.png\",null,\"sk1.png\"],\"subProf\":[\"v.png\",\"v.png\",\"v.png\",null,null,null,null],\"title\":[\"ui/t1.png\",null,null],\"token\":[\"tok1.png\",\"a.png\",null,null,\"a.png\",null],\"ui\":[\"ui/empty.png\",null,null,null,null,null]}",
+   "spec": {
+    "m": {
+     "ui": {
+      "skillIcon/empty": "ui/empty.png",
+      "enemyTypeIcon/boss": "ui/boss.png",
+      "titleIcon/t1": "ui/t1.png",
+      "garrisonTypeIcon/s_icon_bond": "ui/bond.png",
+      "garrisonTypeIcon/g1": "ui/g1.png",
+      "buffIcon/icon_team_buff": "ui/team.png",
+      "buffIcon/icon_player_buff": "ui/player.png",
+      "buffIcon/b1": "ui/b1.png",
+      "buffIcon/icon_x": "ui/ix.png",
+      "blank": "",
+      "num": 5
+     },
+     "chars": {
+      "char_a": {
+       "avatar": "a.png",
+       "avatarE2": "a2.png",
+       "portrait": "a_p.png",
+       "portraitE2": "a2_p.png"
+      },
+      "char_b": {
+       "avatar": "b.png"
+      },
+      "char_c": {
+       "portrait": "c_p.png"
+      },
+      "char_d": {
+       "portrait": "d_p.png",
+       "portraitE2": ""
+      },
+      "char_e": {
+       "avatar": ""
+      }
+     },
+     "skills": {
+      "sk1": "sk1.png",
+      "sk2": "sk2.png",
+      "blank": ""
+     },
+     "skillsById": {
+      "skill_x": "sk2"
+     },
+     "prof": {
+      "icon": {
+       "pioneer": "p.png",
+       "sniper": "s.png"
+      },
+      "sub": {
+       "vanguard": "v.png",
+       "blank": ""
+      }
+     },
+     "bonds": {
+      "bond1": "bond1.png",
+      "bond2": ""
+     },
+     "bands": {
+      "band1": "band1.png"
+     },
+     "items": {
+      "item1": "i1.png",
+      "trap1": "t1.png",
+      "blank": ""
+     },
+     "enemies": {
+      "e1": {
+       "icon": "e1.png"
+      },
+      "e2": {},
+      "e3": {
+       "icon": ""
+      },
+      "e4": {
+       "icon": "e4.png"
+      }
+     },
+     "tokens": {
+      "tok1": {
+       "avatar": "tok1.png"
+      },
+      "tok2": {
+       "owner": "char_a"
+      },
+      "tok3": {},
+      "tok4": {
+       "owner": "char_zzz"
+      }
+     }
+    },
+    "local": {
+     "groups": {
+      "module": {
+       "MAR-X": {
+        "path": "m/mar-x.png"
+       },
+       "PRI-X": {
+        "path": "m/PRI-X.png"
+       },
+       "ISW-α": {
+        "path": "m/isw-a.png"
+       },
+       "bad": {},
+       "blank": {
+        "path": ""
+       }
+      }
+     }
+    },
+    "chessAvatar": [
+     null,
+     {},
+     {
+      "assets": {
+       "avatar": "char_a"
+      }
+     },
+     {
+      "assets": {
+       "avatar": "char_a"
+      },
+      "isGolden": true
+     },
+     {
+      "charId": "char_a"
+     },
+     {
+      "charId": "char_b",
+      "isGolden": true
+     },
+     {
+      "assets": {
+       "avatar": "char_a_2"
+      }
+     },
+     {
+      "charId": "char_c"
+     },
+     {
+      "assets": {
+       "avatar": "char_d"
+      }
+     },
+     {
+      "charId": "char_zzz"
+     },
+     {
+      "assets": {
+       "avatar": ""
+      },
+      "charId": ""
+     },
+     {
+      "charId": "char_e"
+     }
+    ],
+    "chessPortrait": [
+     null,
+     {},
+     {
+      "assets": {
+       "portrait": "char_a"
+      }
+     },
+     {
+      "assets": {
+       "portrait": "char_a"
+      },
+      "isGolden": true
+     },
+     {
+      "assets": {
+       "portrait": "char_b_2"
+      }
+     },
+     {
+      "assets": {
+       "portrait": "char_a_1"
+      }
+     },
+     {
+      "charId": "char_a"
+     },
+     {
+      "charId": "char_a",
+      "isGolden": true
+     },
+     {
+      "charId": "char_c"
+     },
+     {
+      "assets": {
+       "portrait": "char_zzz"
+      }
+     },
+     {
+      "charId": "char_d",
+      "isGolden": true
+     },
+     {
+      "assets": {
+       "portrait": ""
+      },
+      "charId": "char_b"
+     }
+    ],
+    "skillChess": [
+     null,
+     {},
+     {
+      "assets": {
+       "skillIcon": "sk1"
+      }
+     },
+     {
+      "skill": {
+       "iconId": "sk2"
+      }
+     },
+     {
+      "skill": {
+       "skillId": "skill_x"
+      }
+     },
+     {
+      "skill": {
+       "iconId": "zzz",
+       "skillId": "skill_x"
+      }
+     },
+     {
+      "skill": {
+       "iconId": "blank"
+      }
+     }
+    ],
+    "skillRec": [
+     null,
+     {
+      "iconId": "sk1"
+     },
+     {
+      "skillId": "skill_x"
+     },
+     {
+      "iconId": "zzz"
+     },
+     {
+      "iconId": "blank",
+      "skillId": "sk1"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "checks": [
+  {
+   "name": "workshopart",
+   "spec": {
+    "cases": [
+     {
+      "packs": [
+       {
+        "id": "b",
+        "art": {
+         "chars": {
+          "c1": {
+           "avatar": "a/av.png",
+           "portrait": "a/p #.png",
+           "spine": {
+            "front": {
+             "skel": "f.skel",
+             "atlas": "f.atlas",
+             "textures": [
+              "t1.png",
+              "t2 2.png"
+             ],
+             "anims": {
+              "idle": 1
+             },
+             "pma": true,
+             "events": [
+              "OnAttack"
+             ]
+            },
+            "back": {
+             "skel": "b.skel",
+             "atlas": "b.atlas"
+            }
+           },
+           "extra": "dropped"
+          }
+         },
+         "enemies": {
+          "e1": {
+           "icon": "i/e.png",
+           "spineAliasOf": "x",
+           "spine": {
+            "skel": "e.skel",
+            "atlas": "e.atlas"
+           },
+           "extra": "drop"
+          }
+         },
+         "tokens": {
+          "t1": {
+           "avatar": "t/a.png",
+           "portrait": "t/p.png",
+           "owner": "o",
+           "spineVariant": "v",
+           "spine": {
+            "skel": "t.skel",
+            "atlas": "t.atlas"
+           }
+          }
+         },
+         "skills": {
+          "s1": "k/s1.png",
+          "s2": ""
+         },
+         "profSub": {
+          "p1": "p/p1.png"
+         },
+         "bonds": {
+          "b1": "b/b1.png"
+         },
+         "bands": {
+          "d1": "d/d1.png"
+         },
+         "sfxUnits": {
+          "u1": {
+           "attack": "au/a.mp3",
+           "skill": "au/s.mp3",
+           "skills": {
+            "0": "au/sk0.mp3",
+            "2": "au/sk2.mp3"
+           },
+           "attacks": {
+            "1": "au/at1.mp3"
+           },
+           "mix": {
+            "p": 1
+           },
+           "attackMix": {
+            "p": 0.5,
+            "v": 2
+           },
+           "extra": "drop"
+          }
+         }
+        }
+       },
+       {
+        "id": "a",
+        "art": {
+         "chars": {
+          "c1": {
+           "avatar": "dup.png"
+          },
+          "c2": {
+           "avatar": "c2.png"
+          }
+         },
+         "enemies": {
+          "e1": {
+           "icon": "dup.png"
+          }
+         },
+         "unknown": {
+          "x": {
+           "a": "b"
+          }
+         }
+        }
+       },
+       {
+        "id": "c",
+        "art": "nope"
+       },
+       {
+        "id": "d",
+        "art": {
+         "chars": {
+          "c3": "not-an-object"
+         },
+         "skills": {
+          "s1": 5,
+          "s3": "ok.png"
+         }
+        }
+       }
+      ],
+      "opts": {},
+      "out": {
+       "chars": {
+        "c1": {
+         "avatar": "/workshop-assets/a/dup.png"
+        },
+        "c2": {
+         "avatar": "/workshop-assets/a/c2.png"
+        }
+       },
+       "enemies": {
+        "e1": {
+         "icon": "/workshop-assets/a/dup.png"
+        }
+       },
+       "tokens": {
+        "t1": {
+         "avatar": "/workshop-assets/b/t/a.png",
+         "portrait": "/workshop-assets/b/t/p.png",
+         "owner": "o",
+         "spineVariant": "v",
+         "spine": {
+          "skel": "/workshop-assets/b/t.skel",
+          "atlas": "/workshop-assets/b/t.atlas"
+         }
+        }
+       },
+       "skills": {
+        "s1": "/workshop-assets/b/k/s1.png",
+        "s3": "/workshop-assets/d/ok.png"
+       },
+       "profSub": {
+        "p1": "/workshop-assets/b/p/p1.png"
+       },
+       "bonds": {
+        "b1": "/workshop-assets/b/b/b1.png"
+       },
+       "bands": {
+        "d1": "/workshop-assets/b/d/d1.png"
+       },
+       "sfxUnits": {
+        "u1": {
+         "attack": "/workshop-assets/b/au/a.mp3",
+         "skill": "/workshop-assets/b/au/s.mp3",
+         "skills": {
+          "0": "/workshop-assets/b/au/sk0.mp3",
+          "2": "/workshop-assets/b/au/sk2.mp3"
+         },
+         "attacks": {
+          "1": "/workshop-assets/b/au/at1.mp3"
+         },
+         "mix": {
+          "p": 1
+         },
+         "attackMix": {
+          "p": 0.5,
+          "v": 2
+         }
+        }
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "b",
+        "art": {
+         "chars": {
+          "c1": {
+           "avatar": "a/av.png",
+           "portrait": "a/p #.png",
+           "spine": {
+            "front": {
+             "skel": "f.skel",
+             "atlas": "f.atlas",
+             "textures": [
+              "t1.png",
+              "t2 2.png"
+             ],
+             "anims": {
+              "idle": 1
+             },
+             "pma": true,
+             "events": [
+              "OnAttack"
+             ]
+            },
+            "back": {
+             "skel": "b.skel",
+             "atlas": "b.atlas"
+            }
+           },
+           "extra": "dropped"
+          }
+         },
+         "enemies": {
+          "e1": {
+           "icon": "i/e.png",
+           "spineAliasOf": "x",
+           "spine": {
+            "skel": "e.skel",
+            "atlas": "e.atlas"
+           },
+           "extra": "drop"
+          }
+         },
+         "tokens": {
+          "t1": {
+           "avatar": "t/a.png",
+           "portrait": "t/p.png",
+           "owner": "o",
+           "spineVariant": "v",
+           "spine": {
+            "skel": "t.skel",
+            "atlas": "t.atlas"
+           }
+          }
+         },
+         "skills": {
+          "s1": "k/s1.png",
+          "s2": ""
+         },
+         "profSub": {
+          "p1": "p/p1.png"
+         },
+         "bonds": {
+          "b1": "b/b1.png"
+         },
+         "bands": {
+          "d1": "d/d1.png"
+         },
+         "sfxUnits": {
+          "u1": {
+           "attack": "au/a.mp3",
+           "skill": "au/s.mp3",
+           "skills": {
+            "0": "au/sk0.mp3",
+            "2": "au/sk2.mp3"
+           },
+           "attacks": {
+            "1": "au/at1.mp3"
+           },
+           "mix": {
+            "p": 1
+           },
+           "attackMix": {
+            "p": 0.5,
+            "v": 2
+           },
+           "extra": "drop"
+          }
+         }
+        }
+       },
+       {
+        "id": "a",
+        "art": {
+         "chars": {
+          "c1": {
+           "avatar": "dup.png"
+          },
+          "c2": {
+           "avatar": "c2.png"
+          }
+         },
+         "enemies": {
+          "e1": {
+           "icon": "dup.png"
+          }
+         },
+         "unknown": {
+          "x": {
+           "a": "b"
+          }
+         }
+        }
+       },
+       {
+        "id": "c",
+        "art": "nope"
+       },
+       {
+        "id": "d",
+        "art": {
+         "chars": {
+          "c3": "not-an-object"
+         },
+         "skills": {
+          "s1": 5,
+          "s3": "ok.png"
+         }
+        }
+       }
+      ],
+      "opts": {
+       "prefix": "/y/"
+      },
+      "out": {
+       "chars": {
+        "c1": {
+         "avatar": "/y/a/dup.png"
+        },
+        "c2": {
+         "avatar": "/y/a/c2.png"
+        }
+       },
+       "enemies": {
+        "e1": {
+         "icon": "/y/a/dup.png"
+        }
+       },
+       "tokens": {
+        "t1": {
+         "avatar": "/y/b/t/a.png",
+         "portrait": "/y/b/t/p.png",
+         "owner": "o",
+         "spineVariant": "v",
+         "spine": {
+          "skel": "/y/b/t.skel",
+          "atlas": "/y/b/t.atlas"
+         }
+        }
+       },
+       "skills": {
+        "s1": "/y/b/k/s1.png",
+        "s3": "/y/d/ok.png"
+       },
+       "profSub": {
+        "p1": "/y/b/p/p1.png"
+       },
+       "bonds": {
+        "b1": "/y/b/b/b1.png"
+       },
+       "bands": {
+        "d1": "/y/b/d/d1.png"
+       },
+       "sfxUnits": {
+        "u1": {
+         "attack": "/y/b/au/a.mp3",
+         "skill": "/y/b/au/s.mp3",
+         "skills": {
+          "0": "/y/b/au/sk0.mp3",
+          "2": "/y/b/au/sk2.mp3"
+         },
+         "attacks": {
+          "1": "/y/b/au/at1.mp3"
+         },
+         "mix": {
+          "p": 1
+         },
+         "attackMix": {
+          "p": 0.5,
+          "v": 2
+         }
+        }
+       }
+      }
+     },
+     {
+      "packs": null,
+      "opts": {},
+      "out": {}
+     },
+     {
+      "packs": [],
+      "opts": {},
+      "out": {}
+     }
+    ]
+   },
+   "outs": {
+    "cases": "[{\"opts\":{},\"out\":{\"bands\":{\"d1\":\"/workshop-assets/b/d/d1.png\"},\"bonds\":{\"b1\":\"/workshop-assets/b/b/b1.png\"},\"chars\":{\"c1\":{\"avatar\":\"/workshop-assets/a/dup.png\"},\"c2\":{\"avatar\":\"/workshop-assets/a/c2.png\"}},\"enemies\":{\"e1\":{\"icon\":\"/workshop-assets/a/dup.png\"}},\"profSub\":{\"p1\":\"/workshop-assets/b/p/p1.png\"},\"sfxUnits\":{\"u1\":{\"attack\":\"/workshop-assets/b/au/a.mp3\",\"attackMix\":{\"p\":0x3fe0000000000000,\"v\":0x4000000000000000},\"attacks\":{\"1\":\"/workshop-assets/b/au/at1.mp3\"},\"mix\":{\"p\":0x3ff0000000000000},\"skill\":\"/workshop-assets/b/au/s.mp3\",\"skills\":{\"0\":\"/workshop-assets/b/au/sk0.mp3\",\"2\":\"/workshop-assets/b/au/sk2.mp3\"}}},\"skills\":{\"s1\":\"/workshop-assets/b/k/s1.png\",\"s3\":\"/workshop-assets/d/ok.png\"},\"tokens\":{\"t1\":{\"avatar\":\"/workshop-assets/b/t/a.png\",\"owner\":\"o\",\"portrait\":\"/workshop-assets/b/t/p.png\",\"spine\":{\"atlas\":\"/workshop-assets/b/t.atlas\",\"skel\":\"/workshop-assets/b/t.skel\"},\"spineVariant\":\"v\"}}},\"packs\":[{\"art\":{\"bands\":{\"d1\":\"d/d1.png\"},\"bonds\":{\"b1\":\"b/b1.png\"},\"chars\":{\"c1\":{\"avatar\":\"a/av.png\",\"extra\":\"dropped\",\"portrait\":\"a/p #.png\",\"spine\":{\"back\":{\"atlas\":\"b.atlas\",\"skel\":\"b.skel\"},\"front\":{\"anims\":{\"idle\":0x3ff0000000000000},\"atlas\":\"f.atlas\",\"events\":[\"OnAttack\"],\"pma\":true,\"skel\":\"f.skel\",\"textures\":[\"t1.png\",\"t2 2.png\"]}}}},\"enemies\":{\"e1\":{\"extra\":\"drop\",\"icon\":\"i/e.png\",\"spine\":{\"atlas\":\"e.atlas\",\"skel\":\"e.skel\"},\"spineAliasOf\":\"x\"}},\"profSub\":{\"p1\":\"p/p1.png\"},\"sfxUnits\":{\"u1\":{\"attack\":\"au/a.mp3\",\"attackMix\":{\"p\":0x3fe0000000000000,\"v\":0x4000000000000000},\"attacks\":{\"1\":\"au/at1.mp3\"},\"extra\":\"drop\",\"mix\":{\"p\":0x3ff0000000000000},\"skill\":\"au/s.mp3\",\"skills\":{\"0\":\"au/sk0.mp3\",\"2\":\"au/sk2.mp3\"}}},\"skills\":{\"s1\":\"k/s1.png\",\"s2\":\"\"},\"tokens\":{\"t1\":{\"avatar\":\"t/a.png\",\"owner\":\"o\",\"portrait\":\"t/p.png\",\"spine\":{\"atlas\":\"t.atlas\",\"skel\":\"t.skel\"},\"spineVariant\":\"v\"}}},\"id\":\"b\"},{\"art\":{\"chars\":{\"c1\":{\"avatar\":\"dup.png\"},\"c2\":{\"avatar\":\"c2.png\"}},\"enemies\":{\"e1\":{\"icon\":\"dup.png\"}},\"unknown\":{\"x\":{\"a\":\"b\"}}},\"id\":\"a\"},{\"art\":\"nope\",\"id\":\"c\"},{\"art\":{\"chars\":{\"c3\":\"not-an-object\"},\"skills\":{\"s1\":0x4014000000000000,\"s3\":\"ok.png\"}},\"id\":\"d\"}]},{\"opts\":{\"prefix\":\"/y/\"},\"out\":{\"bands\":{\"d1\":\"/y/b/d/d1.png\"},\"bonds\":{\"b1\":\"/y/b/b/b1.png\"},\"chars\":{\"c1\":{\"avatar\":\"/y/a/dup.png\"},\"c2\":{\"avatar\":\"/y/a/c2.png\"}},\"enemies\":{\"e1\":{\"icon\":\"/y/a/dup.png\"}},\"profSub\":{\"p1\":\"/y/b/p/p1.png\"},\"sfxUnits\":{\"u1\":{\"attack\":\"/y/b/au/a.mp3\",\"attackMix\":{\"p\":0x3fe0000000000000,\"v\":0x4000000000000000},\"attacks\":{\"1\":\"/y/b/au/at1.mp3\"},\"mix\":{\"p\":0x3ff0000000000000},\"skill\":\"/y/b/au/s.mp3\",\"skills\":{\"0\":\"/y/b/au/sk0.mp3\",\"2\":\"/y/b/au/sk2.mp3\"}}},\"skills\":{\"s1\":\"/y/b/k/s1.png\",\"s3\":\"/y/d/ok.png\"},\"tokens\":{\"t1\":{\"avatar\":\"/y/b/t/a.png\",\"owner\":\"o\",\"portrait\":\"/y/b/t/p.png\",\"spine\":{\"atlas\":\"/y/b/t.atlas\",\"skel\":\"/y/b/t.skel\"},\"spineVariant\":\"v\"}}},\"packs\":[{\"art\":{\"bands\":{\"d1\":\"d/d1.png\"},\"bonds\":{\"b1\":\"b/b1.png\"},\"chars\":{\"c1\":{\"avatar\":\"a/av.png\",\"extra\":\"dropped\",\"portrait\":\"a/p #.png\",\"spine\":{\"back\":{\"atlas\":\"b.atlas\",\"skel\":\"b.skel\"},\"front\":{\"anims\":{\"idle\":0x3ff0000000000000},\"atlas\":\"f.atlas\",\"events\":[\"OnAttack\"],\"pma\":true,\"skel\":\"f.skel\",\"textures\":[\"t1.png\",\"t2 2.png\"]}}}},\"enemies\":{\"e1\":{\"extra\":\"drop\",\"icon\":\"i/e.png\",\"spine\":{\"atlas\":\"e.atlas\",\"skel\":\"e.skel\"},\"spineAliasOf\":\"x\"}},\"profSub\":{\"p1\":\"p/p1.png\"},\"sfxUnits\":{\"u1\":{\"attack\":\"au/a.mp3\",\"attackMix\":{\"p\":0x3fe0000000000000,\"v\":0x4000000000000000},\"attacks\":{\"1\":\"au/at1.mp3\"},\"extra\":\"drop\",\"mix\":{\"p\":0x3ff0000000000000},\"skill\":\"au/s.mp3\",\"skills\":{\"0\":\"au/sk0.mp3\",\"2\":\"au/sk2.mp3\"}}},\"skills\":{\"s1\":\"k/s1.png\",\"s2\":\"\"},\"tokens\":{\"t1\":{\"avatar\":\"t/a.png\",\"owner\":\"o\",\"portrait\":\"t/p.png\",\"spine\":{\"atlas\":\"t.atlas\",\"skel\":\"t.skel\"},\"spineVariant\":\"v\"}}},\"id\":\"b\"},{\"art\":{\"chars\":{\"c1\":{\"avatar\":\"dup.png\"},\"c2\":{\"avatar\":\"c2.png\"}},\"enemies\":{\"e1\":{\"icon\":\"dup.png\"}},\"unknown\":{\"x\":{\"a\":\"b\"}}},\"id\":\"a\"},{\"art\":\"nope\",\"id\":\"c\"},{\"art\":{\"chars\":{\"c3\":\"not-an-object\"},\"skills\":{\"s1\":0x4014000000000000,\"s3\":\"ok.png\"}},\"id\":\"d\"}]},{\"opts\":{},\"out\":{},\"packs\":null},{\"opts\":{},\"out\":{},\"packs\":[]}]"
+   }
+  }
+ ]
+}

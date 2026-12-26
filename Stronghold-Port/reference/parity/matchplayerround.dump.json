@@ -1,0 +1,48 @@
+{
+ "items": [
+  {
+   "name": "battle.bench",
+   "want": "[{\"bonds\":[\"b1\"],\"chessId\":\"c1\",\"cultivate\":0x4008000000000000,\"dir\":\"LEFT\",\"idx\":0x0000000000000000,\"items\":[\"e1\"],\"kind\":\"chess\",\"moduleId\":null,\"potential\":0x4014000000000000,\"skillIndex\":0x3ff0000000000000,\"skin\":\"skinA\",\"uid\":0x4000000000000000},{\"bonds\":[\"b1\"],\"chessId\":\"c2\",\"cultivate\":0x4008000000000000,\"dir\":\"RIGHT\",\"idx\":0x3ff0000000000000,\"items\":[],\"kind\":\"chess\",\"moduleId\":null,\"potential\":0x4018000000000000,\"skillIndex\":null,\"uid\":0x4010000000000000}]"
+  },
+  {
+   "name": "battle.input",
+   "want": "{\"bandId\":null,\"bonds\":{\"b1\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000,\"tier\":0x3ff0000000000000}},\"colOffset\":0x3ff0000000000000,\"deviceOverrides\":{\"dev1\":true},\"playerEffects\":[{\"counter\":0x4000000000000000,\"data\":{\"y\":0x3ff0000000000000},\"id\":\"e1\",\"key\":\"k\",\"params\":{\"x\":0x3ff0000000000000},\"source\":\"band\"}],\"playerId\":\"p1\",\"seat\":0x0000000000000000,\"side\":\"R\",\"units\":[{\"chessId\":\"d1\",\"col\":0x401c000000000000,\"dir\":\"RIGHT\",\"diy\":{\"charId\":\"chd\",\"skillIndex\":0x4000000000000000,\"uniEquipId\":\"modd\"},\"items\":[],\"kind\":\"chess\",\"row\":0x4026000000000000,\"uid\":0x4010000000000000},{\"chessId\":\"c4\",\"col\":0x4020000000000000,\"cultivate\":0x4008000000000000,\"dir\":\"RIGHT\",\"items\":[],\"kind\":\"chess\",\"moduleId\":null,\"potential\":0x4018000000000000,\"row\":0x4026000000000000,\"skillIndex\":null,\"uid\":0x4014000000000000},{\"carryState\":{\"sp\":0x3ff0000000000000},\"col\":0x4022000000000000,\"dir\":\"RIGHT\",\"kind\":\"token\",\"ownerUid\":0x3ff0000000000000,\"row\":0x4026000000000000,\"tokenId\":\"plain\",\"uid\":0x4018000000000000},{\"carryState\":{\"sp\":0x4008000000000000},\"chessId\":\"c1\",\"col\":0x4010000000000000,\"cultivate\":0x4008000000000000,\"dir\":\"UP\",\"items\":[\"e1\"],\"kind\":\"chess\",\"moduleId\":null,\"potential\":0x4014000000000000,\"row\":0x4024000000000000,\"skillIndex\":0x3ff0000000000000,\"skin\":\"skinA\",\"uid\":0x3ff0000000000000},{\"chessId\":\"s1\",\"col\":0x4014000000000000,\"dir\":\"RIGHT\",\"items\":[],\"kind\":\"chess\",\"row\":0x4024000000000000,\"standIn\":true,\"uid\":0x4008000000000000}]}"
+  },
+  {
+   "name": "battle.reached",
+   "want": "{\"b1\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x4000000000000000,\"tier\":0x3ff0000000000000}}"
+  },
+  {
+   "name": "bonds.activated",
+   "want": "0x4000000000000000"
+  },
+  {
+   "name": "bonds.view",
+   "want": "{\"b1\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x4010000000000000,\"tier\":0x3ff0000000000000}}"
+  },
+  {
+   "name": "eliminate.state",
+   "want": "{\"board\":[],\"bonds\":{\"b1\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b2\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000}},\"due\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"release\",0x4000000000000000],[\"release\",0x4010000000000000],[\"dirty\"]],\"pending\":0x0000000000000000,\"preps\":0x4000000000000000,\"ready\":false,\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"level\":0x3ff0000000000000,\"slots\":[],\"upgradePrice\":0x4008000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "endPrep.done",
+   "want": "{\"board\":[],\"bonds\":{\"b1\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b2\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000}},\"due\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"dirty\"],[\"dirty\"],[\"dirty\"]],\"pending\":0x0000000000000000,\"preps\":0x4008000000000000,\"ready\":true,\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"level\":0x3ff0000000000000,\"slots\":[null],\"upgradePrice\":0x4008000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "endPrep.kept",
+   "want": "{\"board\":[],\"bonds\":{},\"due\":[],\"funds\":0x401c000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"dirty\"],[\"dirty\"]],\"pending\":0x0000000000000000,\"preps\":0x4008000000000000,\"ready\":true,\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"level\":0x3ff0000000000000,\"slots\":[],\"upgradePrice\":0x4008000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "recompute.stale",
+   "want": "{\"board\":[[\"11,7\",0x3ff0000000000000,\"c3\"],[\"11,8\",0x4000000000000000,\"tk\"],[\"11,9\",0x4010000000000000,\"c1\"]],\"bonds\":{\"b1\":{\"active\":false,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b2\":{\"active\":true,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000}},\"due\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x4008000000000000,\"tk\",0x3ff0000000000000]],\"log\":[[\"dirty\"],[\"dispatch\",\"onActiveBonds\",null]],\"pending\":0x0000000000000000,\"preps\":0x4000000000000000,\"ready\":false,\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"level\":0x3ff0000000000000,\"slots\":[],\"upgradePrice\":0x4008000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "recompute.state",
+   "want": "{\"board\":[[\"10,4\",0x3ff0000000000000,\"c1\"],[\"10,5\",0x4000000000000000,\"c2\"],[\"11,7\",0x4008000000000000,\"plain\"]],\"bonds\":{\"b1\":{\"active\":true,\"count\":0x4000000000000000,\"layers\":0x0000000000000000,\"tier\":0x3ff0000000000000},\"b2\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000}},\"due\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x4010000000000000,\"c4\",null]],\"log\":[[\"dirty\"],[\"dispatch\",\"onActiveBonds\",null]],\"pending\":0x0000000000000000,\"preps\":0x4000000000000000,\"ready\":false,\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"level\":0x3ff0000000000000,\"slots\":[],\"upgradePrice\":0x4008000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "start.round2",
+   "want": "{\"board\":[[\"10,4\",0x3ff0000000000000,\"c1\"]],\"bonds\":{\"b1\":{\"active\":false,\"count\":0x3ff0000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b2\":{\"active\":false,\"count\":0x0000000000000000,\"layers\":0x0000000000000000,\"tier\":0x0000000000000000}},\"due\":[],\"funds\":0x4020000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x4000000000000000,\"tk\",0x3ff0000000000000]],\"log\":[[\"dispatch\",\"onIncome\",null],[\"dirty\"],[\"dirty\"],[\"dirty\"]],\"pending\":0x0000000000000000,\"preps\":0x4000000000000000,\"ready\":false,\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x3ff0000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c2\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":false,\"id\":\"e1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4000000000000000},\"temp\":[null,null,null,null,null]}"
+  }
+ ]
+}

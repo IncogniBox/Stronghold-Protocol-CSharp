@@ -1,0 +1,218 @@
+{
+ "checks": [
+  {
+   "name": "gamescreenbits",
+   "spec": {
+    "events": [
+     [
+      "spawn",
+      1
+     ],
+     [
+      "die"
+     ],
+     [
+      "deploy"
+     ],
+     [
+      "status"
+     ],
+     [
+      "skill"
+     ],
+     [
+      "atk",
+      1
+     ],
+     [
+      "dmg",
+      2
+     ],
+     [
+      "heal"
+     ],
+     [
+      "cast"
+     ],
+     [
+      "layer"
+     ],
+     [
+      "fx",
+      1,
+      2,
+      3,
+      {
+       "id": "e1",
+       "form": "f1"
+      }
+     ],
+     [
+      "fx",
+      1,
+      2,
+      3,
+      {
+       "id": "e1"
+      }
+     ],
+     [
+      "fx",
+      1,
+      2,
+      3,
+      {
+       "form": "f"
+      }
+     ],
+     [
+      "fx",
+      1,
+      2,
+      3
+     ],
+     [
+      "fx",
+      1
+     ],
+     [],
+     "spawn",
+     null,
+     5
+    ],
+    "standIns": [
+     null,
+     {},
+     {
+      "standIns": []
+     },
+     {
+      "standIns": [
+       "chess_a"
+      ]
+     },
+     {
+      "standIns": [
+       "chess_a"
+      ],
+      "hand": [
+       {
+        "kind": "chess",
+        "uid": 1,
+        "id": "chess_a"
+       },
+       {
+        "kind": "chess",
+        "uid": 2,
+        "id": "chess_b"
+       },
+       {
+        "kind": "item",
+        "uid": 3,
+        "id": "chess_a"
+       },
+       {
+        "kind": "chess",
+        "uid": 1.5,
+        "id": "chess_a"
+       },
+       null
+      ],
+      "temp": [
+       {
+        "kind": "chess",
+        "uid": 4,
+        "id": "chess_a"
+       }
+      ],
+      "board": [
+       {
+        "kind": "chess",
+        "uid": 5,
+        "id": "nope"
+       }
+      ]
+     },
+     {
+      "standIns": [
+       "chess_b"
+      ],
+      "hand": [
+       {
+        "kind": "chess",
+        "uid": 9,
+        "id": "chess_b"
+       }
+      ]
+     }
+    ],
+    "diy": [
+     null,
+     {},
+     {
+      "diy": {}
+     },
+     {
+      "diy": {
+       "slot_1": {
+        "charId": "char_x"
+       }
+      },
+      "hand": [
+       {
+        "kind": "chess",
+        "uid": 7,
+        "id": "slot_1"
+       },
+       {
+        "kind": "chess",
+        "uid": 8,
+        "id": "chess_a"
+       }
+      ],
+      "board": [
+       {
+        "kind": "chess",
+        "uid": 9,
+        "id": "slot_1"
+       }
+      ]
+     },
+     {
+      "diy": {
+       "slot_1": {}
+      },
+      "hand": [
+       {
+        "kind": "chess",
+        "uid": 10,
+        "id": "slot_1"
+       }
+      ]
+     }
+    ],
+    "chess": {
+     "chess_a": {
+      "chessId": "chess_a",
+      "baseId": "chess_a",
+      "name": "原型",
+      "standInFor": "chess_a"
+     },
+     "chess_b": {
+      "chessId": "chess_b",
+      "baseId": "chess_b",
+      "name": "乙"
+     },
+     "slot_1": {
+      "chessId": "slot_1",
+      "baseId": "slot_1",
+      "name": "自选干员",
+      "isDiy": true,
+      "diyFor": "slot_1"
+     }
+    }
+   },
+   "out": "{\"audioEarly\":[[\"spawn\",0x3ff0000000000000]],\"diy\":[[],[],[],[{\"area\":\"hand\",\"diy\":true,\"label\":\"自选\",\"name\":\"自选干员\",\"uid\":0x401c000000000000},{\"area\":\"board\",\"diy\":true,\"label\":\"自选\",\"name\":\"自选干员\",\"uid\":0x4022000000000000}],[]],\"keepEarly\":[true,true,true,true,true,false,false,false,false,false,true,false,false,false,false,false,false,false,false],\"marks\":{\"HUD_HZ_MS\":0x4069000000000000,\"MERGE_HL\":{\"color\":0x416ffa8b40000000,\"fill\":0x3fd5c28f5c28f5c3,\"group\":\"mergeTile\",\"line\":0x3ff0000000000000},\"SEL_RANGE\":{\"color\":0x416ff38660000000,\"fill\":0x3fd3333333333333,\"group\":\"selRange\",\"line\":0x3fee666666666666}},\"standIns\":[[],[],[],[],[{\"area\":\"hand\",\"label\":\"替补\",\"name\":\"原型\",\"tip\":\"未持有原型：由替补干员 原型 上场（盟约、特质、阶级与价格不变）\",\"uid\":0x3ff0000000000000},{\"area\":\"temp\",\"label\":\"替补\",\"name\":\"原型\",\"tip\":\"未持有原型：由替补干员 原型 上场（盟约、特质、阶级与价格不变）\",\"uid\":0x4010000000000000}],[]]}"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "items": [
+  {
+   "name": "limits.budget",
+   "want": "{\"best\":{\"1\":\"10,4\"},\"cap\":0x4097700000000000,\"done\":true,\"stats\":{\"candidates\":0x4008000000000000,\"choice\":0x0000000000000000,\"completed\":0x0000000000000000,\"considered\":0x3ff0000000000000,\"stopReason\":\"budget\",\"totalTicks\":0x4059000000000000}}"
+  },
+  {
+   "name": "limits.stage",
+   "want": "{\"best\":{\"1\":\"10,4\"},\"cap\":0x4097700000000000,\"done\":true,\"stats\":{\"candidates\":0x4008000000000000,\"choice\":0x0000000000000000,\"completed\":0x3ff0000000000000,\"considered\":0x4000000000000000,\"stopReason\":\"zero\",\"totalTicks\":0x4092f00000000000}}"
+  },
+  {
+   "name": "limits.combo",
+   "want": "{\"best\":{\"1\":\"10,4\"},\"cap\":0x4097700000000000,\"done\":true,\"stats\":{\"candidates\":0x4008000000000000,\"choice\":0x0000000000000000,\"completed\":0x0000000000000000,\"considered\":0x3ff0000000000000,\"stopReason\":\"budget\",\"totalTicks\":0x404e000000000000}}"
+  },
+  {
+   "name": "limits.early",
+   "want": "{\"best\":{\"1\":\"10,4\"},\"cap\":0x4097700000000000,\"done\":true,\"stats\":{\"candidates\":0x4008000000000000,\"choice\":0x0000000000000000,\"completed\":0x0000000000000000,\"considered\":0x3ff0000000000000,\"stopReason\":\"budget\",\"totalTicks\":0x4034000000000000}}"
+  }
+ ],
+ "probes": []
+}

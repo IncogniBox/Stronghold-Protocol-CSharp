@@ -1,0 +1,83 @@
+{
+ "checks": [
+  {
+   "name": "serverdata",
+   "spec": {
+    "lookups": [
+     {
+      "name": "hit",
+      "file": "chess",
+      "id": "a"
+     },
+     {
+      "name": "missing-id",
+      "file": "chess",
+      "id": "nope"
+     },
+     {
+      "name": "missing-file",
+      "file": "waves",
+      "id": "a"
+     },
+     {
+      "name": "empty-id",
+      "file": "chess",
+      "id": ""
+     },
+     {
+      "name": "non-string-id",
+      "file": "chess",
+      "id": 5
+     },
+     {
+      "name": "value-number",
+      "file": "bonds",
+      "id": "bad"
+     },
+     {
+      "name": "value-null",
+      "file": "bonds",
+      "id": "nil"
+     },
+     {
+      "name": "value-array",
+      "file": "bonds",
+      "id": "arr"
+     },
+     {
+      "name": "inherited-id",
+      "file": "chess",
+      "id": "toString"
+     },
+     {
+      "name": "array-file",
+      "file": "chess",
+      "id": "a",
+      "dataOverride": {
+       "chess": []
+      }
+     }
+    ],
+    "modes": [
+     {
+      "name": "hit",
+      "id": "mode_multi_hard"
+     },
+     {
+      "name": "missing",
+      "id": "mode_nope"
+     },
+     {
+      "name": "recon",
+      "id": "mode_recon_abyss"
+     },
+     {
+      "name": "number",
+      "id": 5
+     }
+    ]
+   },
+   "out": "{\"lookup\":[{\"id\":\"a\"},null,null,null,null,null,null,[0x3ff0000000000000,0x4000000000000000],null,null],\"mode\":[{\"id\":\"mode_multi_hard\"},null,null,null],\"tables\":{\"config\":{\"modes\":{\"mode_multi_hard\":{\"id\":\"mode_multi_hard\"}}},\"configMissing\":null,\"dataFiles\":[\"config\",\"chess\",\"bonds\",\"garrisons\",\"items\",\"bands\",\"effects\",\"choices\",\"enemies\",\"factions\",\"waves\",\"stages\",\"bosses\",\"tokens\",\"assets\",\"backups\"],\"indexed\":{\"bands\":\"getBand\",\"bonds\":\"getBond\",\"bosses\":\"getBoss\",\"chess\":\"getChess\",\"effects\":\"getEffect\",\"enemies\":\"getEnemy\",\"garrisons\":\"getGarrison\",\"items\":\"getItem\",\"stages\":\"getStage\",\"tokens\":\"getToken\",\"waves\":\"getWave\"},\"unloaded\":[\"local-fx.json\"]}}"
+  }
+ ]
+}

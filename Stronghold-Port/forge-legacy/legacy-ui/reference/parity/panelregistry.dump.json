@@ -1,0 +1,109 @@
+{
+ "checks": [
+  {
+   "name": "panelregistry",
+   "spec": {
+    "cases": [
+     {
+      "applyList": [
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       }
+      ],
+      "mounted": [],
+      "active": false
+     },
+     {
+      "applyList": [
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       },
+       {
+        "id": "b",
+        "pack": "p",
+        "slot": "screen.game.hud",
+        "url": "/workshop-panels/p/b.js"
+       }
+      ],
+      "mounted": [
+       "p/a:ok",
+       "p/b:throw"
+      ],
+      "active": false
+     },
+     {
+      "applyList": [
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       },
+       {
+        "id": "s",
+        "pack": "p",
+        "kind": "screen",
+        "route": "room",
+        "url": "/workshop-panels/p/s.js"
+       }
+      ],
+      "mounted": [
+       "p/a:ok"
+      ],
+      "active": true
+     },
+     {
+      "applyList": [
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       }
+      ],
+      "mounted": [],
+      "active": false,
+      "twice": true
+     },
+     {
+      "applyList": [
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       }
+      ],
+      "mounted": [],
+      "active": false,
+      "disposedFirst": true
+     },
+     {
+      "applyList": [
+       -1,
+       {
+        "id": "",
+        "pack": "p"
+       },
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       }
+      ],
+      "mounted": [],
+      "active": false
+     }
+    ]
+   },
+   "out": "[{\"accepted\":0x3ff0000000000000,\"activeLeft\":null,\"afterAccepted\":null,\"called1\":0x0000000000000000,\"called2\":null,\"disposed\":true,\"log\":[],\"mountedKeys\":[],\"panelKeys\":[\"p/a\"],\"refusals\":0x0000000000000000,\"screenKeys\":[]},{\"accepted\":0x4000000000000000,\"activeLeft\":null,\"afterAccepted\":null,\"called1\":0x3ff0000000000000,\"called2\":null,\"disposed\":true,\"log\":[[\"unmount\",\"p/a\"],[\"error\",\"p/b\",\"boom\"]],\"mountedKeys\":[],\"panelKeys\":[\"p/a\",\"p/b\"],\"refusals\":0x0000000000000000,\"screenKeys\":[]},{\"accepted\":0x4000000000000000,\"activeLeft\":null,\"afterAccepted\":null,\"called1\":0x3ff0000000000000,\"called2\":null,\"disposed\":true,\"log\":[[\"unmount\",\"p/a\"]],\"mountedKeys\":[],\"panelKeys\":[\"p/a\"],\"refusals\":0x0000000000000000,\"screenKeys\":[]},{\"accepted\":0x3ff0000000000000,\"activeLeft\":null,\"afterAccepted\":null,\"called1\":0x0000000000000000,\"called2\":0x0000000000000000,\"disposed\":true,\"log\":[],\"mountedKeys\":[],\"panelKeys\":[\"p/a\"],\"refusals\":0x0000000000000000,\"screenKeys\":[]},{\"accepted\":0x0000000000000000,\"activeLeft\":null,\"afterAccepted\":0x0000000000000000,\"called1\":0x0000000000000000,\"called2\":null,\"disposed\":true,\"log\":[],\"mountedKeys\":[],\"panelKeys\":[],\"refusals\":0x0000000000000000,\"screenKeys\":[]},{\"accepted\":0x3ff0000000000000,\"activeLeft\":null,\"afterAccepted\":null,\"called1\":0x0000000000000000,\"called2\":null,\"disposed\":true,\"log\":[],\"mountedKeys\":[],\"panelKeys\":[\"p/a\"],\"refusals\":0x4000000000000000,\"screenKeys\":[]}]"
+  }
+ ]
+}

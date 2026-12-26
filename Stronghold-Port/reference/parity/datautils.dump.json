@@ -1,0 +1,645 @@
+{
+ "checks": [
+  {
+   "name": "datautils",
+   "out": "{\"collides\":[true,false,true,true,true,false,false],\"collisions\":[[{\"code\":\"PLUGIN_RECORD_ID\",\"message\":\"plugin id namespace collides with ab\",\"path\":\"ab-cd\"},{\"code\":\"PLUGIN_RECORD_ID\",\"message\":\"plugin id namespace collides with ab\",\"path\":\"ab_cd\"},{\"code\":\"PLUGIN_RECORD_ID\",\"message\":\"plugin id namespace collides with ab-cd\",\"path\":\"ab_cd\"}],[],[]],\"json\":[[],[],[],[],[],[],[],[{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".a\"}],[{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".a\"}],[{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".1.b\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".0\"}],[{\"code\":\"PLUGIN_DATA_LIMIT\",\"message\":\"JSON nesting exceeds 64\",\"path\":\".a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a\"}],[],[{\"code\":\"PLUGIN_DATA_PATH\",\"message\":\"prototype keys are forbidden\",\"path\":\".__proto__\"}],[{\"code\":\"PLUGIN_DATA_PATH\",\"message\":\"prototype keys are forbidden\",\"path\":\".constructor\"},{\"code\":\"PLUGIN_DATA_PATH\",\"message\":\"prototype keys are forbidden\",\"path\":\".nested.prototype\"}],[{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".39\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".38\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".37\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".36\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".35\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".34\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".33\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".32\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".31\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".30\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".29\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".28\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".27\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".26\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".25\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".24\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".23\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".22\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".21\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".20\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".19\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".18\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".17\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".16\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".15\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".14\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".13\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".12\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".11\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".10\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".9\"},{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\".8\"}],[],[]],\"maps\":{\"bands\":[\"band_x\",\"bandId\"],\"chess\":[\"chess_x\",\"chessId\"],\"effects\":[\"effect_x\",\"effectId\"],\"enemies\":[\"enemy_x\",\"key\"],\"garrisons\":[\"garrison_x\",\"garrisonId\"],\"items\":[\"item_x\",\"id\"],\"stages\":[\"stage_x\",\"id\"],\"tokens\":[\"token_x\",\"tokenId\"],\"waves\":[\"wave_x\",\"id\"]},\"merges\":[{\"a\":0x3ff0000000000000,\"b\":{\"x\":0x3ff0000000000000,\"y\":0x4008000000000000},\"c\":[0x3ff0000000000000]},{\"a\":{\"b\":0x3ff0000000000000}},{\"a\":0x3ff0000000000000},{\"a\":[0x4008000000000000]},{\"a\":{\"b\":{\"c\":0x3ff0000000000000,\"d\":0x4000000000000000}}},{\"a\":0x4014000000000000}],\"names\":[\"ab_cd\",\"a_b\",\"A_B\",\"__\",\"\",\"ab\",\"ab_cd\",\"abc\",\"ab_\"],\"records\":[true,false,false,false,true,true,false,true,false,true,false,true]}",
+   "spec": {
+    "names": [
+     "ab-cd",
+     "a_b",
+     "A-B",
+     "--",
+     "",
+     "ab",
+     "ab_cd",
+     "abc",
+     "ab-"
+    ],
+    "records": [
+     [
+      "chess_ab_cd",
+      "ab",
+      "chess"
+     ],
+     [
+      "chess_ab-cd",
+      "ab",
+      "chess"
+     ],
+     [
+      "chess_ab_cd",
+      "ab-cd",
+      "chess"
+     ],
+     [
+      "chess_ab_cd",
+      "abc",
+      "chess"
+     ],
+     [
+      "chess_x_1",
+      null,
+      "chess"
+     ],
+     [
+      "chess_ab_1",
+      null,
+      "chess"
+     ],
+     [
+      "chess_AB_1",
+      null,
+      "chess"
+     ],
+     [
+      "enemy_x_a",
+      null,
+      "enemy"
+     ],
+     [
+      "bad id",
+      "ab",
+      "chess"
+     ],
+     [
+      "chess_x_1",
+      "",
+      "chess"
+     ],
+     [
+      "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "ab",
+      "chess"
+     ],
+     [
+      "band_x_b1",
+      "x",
+      "band"
+     ]
+    ],
+    "collides": [
+     [
+      "ab",
+      "ab-cd"
+     ],
+     [
+      "ab",
+      "abc"
+     ],
+     [
+      "ab-cd",
+      "ab_cd"
+     ],
+     [
+      "a",
+      "a-"
+     ],
+     [
+      "ab",
+      "ab"
+     ],
+     [
+      "",
+      "x"
+     ],
+     [
+      "A-B",
+      "a_b"
+     ]
+    ],
+    "collisions": [
+     [
+      "ab",
+      "ab-cd",
+      "abc",
+      "ab_cd"
+     ],
+     [
+      "ab"
+     ],
+     []
+    ],
+    "json": [
+     [
+      null,
+      "",
+      true
+     ],
+     [
+      5,
+      "",
+      true
+     ],
+     [
+      "x",
+      "",
+      true
+     ],
+     [
+      true,
+      "",
+      true
+     ],
+     [
+      [],
+      "",
+      true
+     ],
+     [
+      {},
+      "",
+      true
+     ],
+     [
+      {
+       "a": 1000000000
+      },
+      "",
+      true
+     ],
+     [
+      {
+       "a": 1000000001
+      },
+      "",
+      true
+     ],
+     [
+      {
+       "a": -1000000001
+      },
+      "",
+      true
+     ],
+     [
+      [
+       1000000001,
+       {
+        "b": 2000000000
+       }
+      ],
+      "",
+      true
+     ],
+     [
+      {
+       "a": {
+        "a": {
+         "a": {
+          "a": {
+           "a": {
+            "a": {
+             "a": {
+              "a": {
+               "a": {
+                "a": {
+                 "a": {
+                  "a": {
+                   "a": {
+                    "a": {
+                     "a": {
+                      "a": {
+                       "a": {
+                        "a": {
+                         "a": {
+                          "a": {
+                           "a": {
+                            "a": {
+                             "a": {
+                              "a": {
+                               "a": {
+                                "a": {
+                                 "a": {
+                                  "a": {
+                                   "a": {
+                                    "a": {
+                                     "a": {
+                                      "a": {
+                                       "a": {
+                                        "a": {
+                                         "a": {
+                                          "a": {
+                                           "a": {
+                                            "a": {
+                                             "a": {
+                                              "a": {
+                                               "a": {
+                                                "a": {
+                                                 "a": {
+                                                  "a": {
+                                                   "a": {
+                                                    "a": {
+                                                     "a": {
+                                                      "a": {
+                                                       "a": {
+                                                        "a": {
+                                                         "a": {
+                                                          "a": {
+                                                           "a": {
+                                                            "a": {
+                                                             "a": {
+                                                              "a": {
+                                                               "a": {
+                                                                "a": {
+                                                                 "a": {
+                                                                  "a": {
+                                                                   "a": {
+                                                                    "a": {
+                                                                     "a": {
+                                                                      "a": {
+                                                                       "a": {
+                                                                        "leaf": 1
+                                                                       }
+                                                                      }
+                                                                     }
+                                                                    }
+                                                                   }
+                                                                  }
+                                                                 }
+                                                                }
+                                                               }
+                                                              }
+                                                             }
+                                                            }
+                                                           }
+                                                          }
+                                                         }
+                                                        }
+                                                       }
+                                                      }
+                                                     }
+                                                    }
+                                                   }
+                                                  }
+                                                 }
+                                                }
+                                               }
+                                              }
+                                             }
+                                            }
+                                           }
+                                          }
+                                         }
+                                        }
+                                       }
+                                      }
+                                     }
+                                    }
+                                   }
+                                  }
+                                 }
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "",
+      true
+     ],
+     [
+      {
+       "a": {
+        "a": {
+         "a": {
+          "a": {
+           "a": {
+            "a": {
+             "a": {
+              "a": {
+               "a": {
+                "a": {
+                 "a": {
+                  "a": {
+                   "a": {
+                    "a": {
+                     "a": {
+                      "a": {
+                       "a": {
+                        "a": {
+                         "a": {
+                          "a": {
+                           "a": {
+                            "a": {
+                             "a": {
+                              "a": {
+                               "a": {
+                                "a": {
+                                 "a": {
+                                  "a": {
+                                   "a": {
+                                    "a": {
+                                     "a": {
+                                      "a": {
+                                       "a": {
+                                        "a": {
+                                         "a": {
+                                          "a": {
+                                           "a": {
+                                            "a": {
+                                             "a": {
+                                              "a": {
+                                               "a": {
+                                                "a": {
+                                                 "a": {
+                                                  "a": {
+                                                   "a": {
+                                                    "a": {
+                                                     "a": {
+                                                      "a": {
+                                                       "a": {
+                                                        "a": {
+                                                         "a": {
+                                                          "a": {
+                                                           "a": {
+                                                            "a": {
+                                                             "a": {
+                                                              "a": {
+                                                               "a": {
+                                                                "a": {
+                                                                 "a": {
+                                                                  "a": {
+                                                                   "a": {
+                                                                    "a": {
+                                                                     "a": {
+                                                                      "leaf": 1
+                                                                     }
+                                                                    }
+                                                                   }
+                                                                  }
+                                                                 }
+                                                                }
+                                                               }
+                                                              }
+                                                             }
+                                                            }
+                                                           }
+                                                          }
+                                                         }
+                                                        }
+                                                       }
+                                                      }
+                                                     }
+                                                    }
+                                                   }
+                                                  }
+                                                 }
+                                                }
+                                               }
+                                              }
+                                             }
+                                            }
+                                           }
+                                          }
+                                         }
+                                        }
+                                       }
+                                      }
+                                     }
+                                    }
+                                   }
+                                  }
+                                 }
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "",
+      true
+     ],
+     [
+      {
+       "__proto__": 1
+      },
+      "",
+      true
+     ],
+     [
+      {
+       "constructor": 1,
+       "nested": {
+        "prototype": 2
+       }
+      },
+      "",
+      true
+     ],
+     [
+      [
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000,
+       2000000000
+      ],
+      "",
+      true
+     ],
+     [
+      {
+       "a": 1000000001
+      },
+      "",
+      false
+     ],
+     [
+      {
+       "a": 10000000000
+      },
+      "root",
+      false
+     ]
+    ],
+    "merges": [
+     [
+      {
+       "a": 1,
+       "b": {
+        "x": 1,
+        "y": 2
+       }
+      },
+      {
+       "b": {
+        "y": 3
+       },
+       "c": [
+        1
+       ]
+      }
+     ],
+     [
+      {},
+      {
+       "a": {
+        "b": 1
+       }
+      }
+     ],
+     [
+      null,
+      {
+       "a": 1
+      }
+     ],
+     [
+      {
+       "a": [
+        1,
+        2
+       ]
+      },
+      {
+       "a": [
+        3
+       ]
+      }
+     ],
+     [
+      {
+       "a": {
+        "b": {
+         "c": 1
+        }
+       }
+      },
+      {
+       "a": {
+        "b": {
+         "d": 2
+        }
+       }
+      }
+     ],
+     [
+      {
+       "a": {
+        "b": 1
+       }
+      },
+      {
+       "a": 5
+      }
+     ]
+    ],
+    "maps": {
+     "chess": [
+      "chess_x",
+      "chessId"
+     ],
+     "enemies": [
+      "enemy_x",
+      "key"
+     ],
+     "items": [
+      "item_x",
+      "id"
+     ],
+     "bands": [
+      "band_x",
+      "bandId"
+     ],
+     "garrisons": [
+      "garrison_x",
+      "garrisonId"
+     ],
+     "effects": [
+      "effect_x",
+      "effectId"
+     ],
+     "waves": [
+      "wave_x",
+      "id"
+     ],
+     "stages": [
+      "stage_x",
+      "id"
+     ],
+     "tokens": [
+      "token_x",
+      "tokenId"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "checks": [
+  {
+   "name": "panelapply",
+   "spec": {
+    "cases": [
+     {
+      "list": null,
+      "disposed": false
+     },
+     {
+      "list": [],
+      "disposed": false
+     },
+     {
+      "list": "x",
+      "disposed": false
+     },
+     {
+      "list": [
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       }
+      ],
+      "disposed": false
+     },
+     {
+      "list": [
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       },
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       }
+      ],
+      "disposed": false
+     },
+     {
+      "list": [
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       },
+       {
+        "id": "s",
+        "pack": "p",
+        "kind": "screen",
+        "route": "room",
+        "url": "/workshop-panels/p/s.js"
+       }
+      ],
+      "disposed": false
+     },
+     {
+      "list": [
+       {
+        "id": "s",
+        "pack": "p",
+        "kind": "screen",
+        "route": "room",
+        "url": "/workshop-panels/p/s.js"
+       },
+       {
+        "id": "t",
+        "pack": "a",
+        "kind": "screen",
+        "route": "room",
+        "url": "/workshop-panels/a/t.js"
+       },
+       {
+        "id": "g",
+        "pack": "p",
+        "kind": "screen",
+        "route": "game",
+        "url": "/workshop-panels/p/g.js"
+       }
+      ],
+      "disposed": false
+     },
+     {
+      "list": [
+       {
+        "id": "s",
+        "pack": "p",
+        "kind": "screen",
+        "route": "room",
+        "url": "/workshop-panels/p/s.js"
+       },
+       {
+        "id": "g",
+        "pack": "p",
+        "kind": "screen",
+        "route": "game",
+        "url": "/workshop-panels/p/g.js"
+       },
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       }
+      ],
+      "disposed": false
+     },
+     {
+      "list": [
+       -5,
+       null,
+       "x",
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       },
+       {
+        "id": "",
+        "pack": "p"
+       },
+       {
+        "id": "s",
+        "pack": "p",
+        "kind": "screen",
+        "route": "room",
+        "url": "/workshop-panels/p/s.js"
+       }
+      ],
+      "disposed": false
+     },
+     {
+      "list": [
+       {
+        "id": "a",
+        "pack": "p",
+        "slot": "root.overlays",
+        "url": "/workshop-panels/p/a.js"
+       }
+      ],
+      "disposed": true
+     }
+    ]
+   },
+   "out": "[{\"accepted\":0x0000000000000000,\"panels\":[],\"refused\":[],\"screens\":[],\"subscribe\":false},{\"accepted\":0x0000000000000000,\"panels\":[],\"refused\":[],\"screens\":[],\"subscribe\":false},{\"accepted\":0x0000000000000000,\"panels\":[],\"refused\":[],\"screens\":[],\"subscribe\":false},{\"accepted\":0x3ff0000000000000,\"panels\":[\"p/a\"],\"refused\":[],\"screens\":[],\"subscribe\":true},{\"accepted\":0x3ff0000000000000,\"panels\":[\"p/a\"],\"refused\":[],\"screens\":[],\"subscribe\":true},{\"accepted\":0x4000000000000000,\"panels\":[\"p/a\"],\"refused\":[],\"screens\":[\"p/s\"],\"subscribe\":true},{\"accepted\":0x4000000000000000,\"panels\":[],\"refused\":[{\"code\":\"CLIENT_SCREEN_ROUTE_CONFLICT\",\"detail\":\"screen route \\\"room\\\" is already owned by \\\"a/t\\\"; \\\"p/s\\\" lost the deterministic order/pack-id/id tie-break\"}],\"screens\":[\"a/t\",\"p/g\"],\"subscribe\":true},{\"accepted\":0x4008000000000000,\"panels\":[\"p/a\"],\"refused\":[],\"screens\":[\"p/g\",\"p/s\"],\"subscribe\":true},{\"accepted\":0x4000000000000000,\"panels\":[\"p/a\"],\"refused\":[{\"code\":\"CLIENT_BAD_PANEL\",\"detail\":\"panel declaration is not an object: -5\"},{\"code\":\"CLIENT_BAD_PANEL\",\"detail\":\"panel declaration is not an object: null\"},{\"code\":\"CLIENT_BAD_PANEL\",\"detail\":\"panel declaration is not an object: \\\"x\\\"\"},{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel id \\\"\\\" is not a usable id\"}],\"screens\":[\"p/s\"],\"subscribe\":true},{\"accepted\":0x0000000000000000,\"panels\":[],\"refused\":[],\"screens\":[],\"subscribe\":false}]"
+  }
+ ]
+}

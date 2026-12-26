@@ -1,0 +1,90 @@
+{
+ "items": [
+  {
+   "name": "dead.result",
+   "want": "{\"errors\":0x3ff0000000000000,\"killed\":0x0000000000000000,\"perPlayer\":{\"p0\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]},\"p1\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"timeout\",\"resolved\":0x0000000000000000,\"synthetic\":true,\"time\":0x0000000000000000,\"total\":0x0000000000000000}"
+  },
+  {
+   "name": "dead.meta",
+   "want": "[{\"dp\":0x0000000000000000,\"fieldId\":\"d1\",\"killed\":0x0000000000000000,\"resolved\":0x0000000000000000,\"t\":0x0000000000000000,\"total\":0x0000000000000000,\"units\":[]},{\"fieldId\":\"d1\",\"kind\":\"unite\",\"rect\":{\"c0\":0x4008000000000000,\"c1\":0x4010000000000000,\"r0\":0x3ff0000000000000,\"r1\":0x4000000000000000},\"stageId\":\"s1\",\"units\":[]},true,0x0000000000000000,0x0000000000000000,0x3ff0000000000000]"
+  },
+  {
+   "name": "sample.0",
+   "want": "[0x4014000000000000,0x4010000000000000,0x4024000000000000,0x4018000000000000]"
+  },
+  {
+   "name": "sample.1",
+   "want": "[0x4014000000000000,0x4010000000000000,0x4024000000000000,null]"
+  },
+  {
+   "name": "sample.2",
+   "want": "[0x4014000000000000,0x4010000000000000,0x4024000000000000,0x4024000000000000]"
+  },
+  {
+   "name": "at.0",
+   "want": "[0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4000000000000000]"
+  },
+  {
+   "name": "at.1",
+   "want": "[0x4008000000000000,0x4010000000000000,0x4014000000000000,0x4010000000000000]"
+  },
+  {
+   "name": "at.2",
+   "want": "[0x0000000000000000,0x0000000000000000,0x0000000000000000,null]"
+  },
+  {
+   "name": "at.3",
+   "want": "[0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4000000000000000]"
+  },
+  {
+   "name": "job.run",
+   "want": "{\"crashed\":false,\"done\":true,\"last\":[0x3fb999999999999a,0x4008000000000000,0x4024000000000000,0x4008000000000000],\"n\":0x4008000000000000,\"outKeys\":[\"battle\",\"crashed\",\"result\",\"timeline\"],\"result\":{\"perPlayer\":{\"p0\":{\"killed\":0x4008000000000000,\"total\":0x4024000000000000}},\"time\":0x3fb999999999999a},\"ret\":true,\"timelineLen\":0x4000000000000000}"
+  },
+  {
+   "name": "job.slice",
+   "want": "{\"crashed\":false,\"done\":false,\"first\":false,\"last\":[0x3ff0000000000000,0x4024000000000000,0x4024000000000000,0x4024000000000000],\"n\":0x4040000000000000,\"outKeys\":null,\"result\":null,\"second\":false,\"timelineLen\":0x4000000000000000}"
+  },
+  {
+   "name": "job.crash",
+   "want": "{\"crashed\":true,\"done\":true,\"errs\":[\"boom\"],\"last\":[0x3fa1111111111111,0x3ff0000000000000,0x4024000000000000,0x3ff0000000000000],\"n\":0x3ff0000000000000,\"outKeys\":[\"battle\",\"crashed\",\"result\",\"timeline\"],\"result\":{\"perPlayer\":{\"p0\":{\"killed\":0x3ff0000000000000,\"total\":0x4024000000000000}},\"time\":0x3fa1111111111111},\"timelineLen\":0x4000000000000000}"
+  },
+  {
+   "name": "job.noResult",
+   "want": "{\"crashed\":false,\"done\":true,\"last\":[0x3fb1111111111111,0x4000000000000000,0x4024000000000000,0x4000000000000000],\"n\":0x4000000000000000,\"outKeys\":[\"battle\",\"crashed\",\"result\",\"timeline\"],\"result\":{\"errors\":0x3ff0000000000000,\"killed\":0x0000000000000000,\"perPlayer\":{\"p0\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]},\"p1\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"forced\",\"synthetic\":true,\"time\":0x3fb1111111111111,\"total\":0x0000000000000000},\"timelineLen\":0x4000000000000000}"
+  },
+  {
+   "name": "job.replay",
+   "want": "{\"crashed\":false,\"done\":false,\"last\":[0x0000000000000000,0x0000000000000000,0x4024000000000000,0x0000000000000000],\"n\":0x4030000000000000,\"outKeys\":null,\"result\":null,\"ret\":false,\"timelineLen\":0x3ff0000000000000}"
+  },
+  {
+   "name": "job.headless",
+   "want": "{\"crashed\":false,\"keys\":[\"battle\",\"crashed\",\"result\",\"timeline\"],\"last\":[0x3fc5555555555555,0x4014000000000000,0x4024000000000000,0x4014000000000000],\"result\":{\"perPlayer\":{\"p0\":{\"killed\":0x4014000000000000,\"total\":0x4024000000000000}},\"time\":0x3fc5555555555555},\"timelineLen\":0x4000000000000000}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "dead"
+  },
+  {
+   "name": "timeline"
+  },
+  {
+   "name": "job.run"
+  },
+  {
+   "name": "job.slice"
+  },
+  {
+   "name": "job.crash"
+  },
+  {
+   "name": "job.noResult"
+  },
+  {
+   "name": "job.replay"
+  },
+  {
+   "name": "runHeadless"
+  }
+ ]
+}

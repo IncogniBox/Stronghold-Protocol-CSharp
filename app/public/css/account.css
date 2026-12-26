@@ -1,0 +1,93 @@
+/* 账号中心（0.4.2）：入口按钮与弹窗面板。配色沿用主题变量（theme.css）。 */
+
+.account-entry-wrap { display: inline-flex; align-items: center; }
+.account-entry__name { display: inline-flex; align-items: center; gap: .35em; max-width: 9em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-entry__avatar { width: 1.15em; height: 1.15em; border-radius: .16em; object-fit: cover; flex: none; box-shadow: 0 0 0 1px var(--mint-a35); }
+.account-entry.is-in { border-color: var(--mint-a35); }
+.title-account .btn__label { white-space: nowrap; }
+
+.account-modal .modal__body { max-height: min(76vh, 760px); overflow-y: auto; padding-right: .12em; }
+
+.account-auth { display: flex; flex-direction: column; gap: .5rem; }
+.account-note { margin: 0 0 .1rem; font-size: .86em; line-height: 1.55; color: var(--text-md); }
+.account-form { display: flex; flex-direction: column; gap: .45rem; }
+.account-error {
+  padding: .34rem .5rem; border: 1px solid rgba(231, 49, 24, .55); border-left-width: 3px;
+  background: var(--red-a20); color: var(--red-premium); font-size: .84em; line-height: 1.45; border-radius: .12em;
+}
+
+.account-center { display: flex; flex-direction: column; gap: .62rem; }
+
+.account-head {
+  display: flex; align-items: center; gap: .7rem; padding: .55rem .65rem;
+  background: linear-gradient(135deg, rgba(78, 216, 175, .09), rgba(78, 216, 175, .015) 55%, transparent);
+  border: 1px solid var(--line); border-left: 2px solid var(--mint-500); border-radius: .16em;
+}
+.account-head__info { min-width: 0; display: flex; flex-direction: column; gap: .22rem; }
+.account-head__name { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; font-size: 1.12em; font-weight: 700; color: var(--text-hi); }
+.account-head__name .micro { color: var(--text-lo); font-weight: 500; }
+.account-head__meta { display: flex; flex-wrap: wrap; gap: .15rem .75rem; font-size: .8em; color: var(--text-lo); }
+.account-head__meta b { color: var(--text-md); font-weight: 600; }
+.account-online { display: inline-flex; align-items: center; gap: .32em; color: var(--mint-400); }
+.account-online i { width: .48em; height: .48em; border-radius: 50%; background: var(--mint-400); box-shadow: 0 0 6px var(--mint-glow); }
+
+.account-sec { border: 1px solid var(--line); border-radius: .16em; padding: .5rem .6rem; background: rgba(20, 24, 22, .55); display: flex; flex-direction: column; gap: .4rem; }
+.account-sec__title { display: flex; align-items: center; gap: .45rem; font-size: .9em; font-weight: 700; color: var(--text-hi); }
+.account-sec__title .micro { color: var(--mint-500); letter-spacing: .08em; }
+.account-sec__title .account-mini { margin-left: auto; }
+
+.account-row { display: flex; align-items: flex-end; gap: .45rem; flex-wrap: wrap; }
+.account-row .field { flex: 1 1 12em; min-width: 10em; }
+.account-row--avatar { align-items: center; }
+.account-row--pw { align-items: flex-end; }
+.account-hint { font-size: .8em; color: var(--text-lo); line-height: 1.45; }
+.account-file { display: none; }
+
+.account-cloud { display: flex; align-items: center; gap: .4em; margin: 0; font-size: .84em; color: var(--text-md); }
+.account-cloud.is-synced { color: var(--mint-400); }
+.account-cloud.is-error { color: var(--red-premium); }
+
+.account-records { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .32rem; max-height: 18em; overflow-y: auto; }
+.account-record { border: 1px solid var(--line); border-left-width: 2px; border-radius: .12em; padding: .32rem .48rem; background: rgba(12, 15, 14, .55); }
+.account-record.is-win { border-left-color: var(--mint-500); }
+.account-record.is-lose { border-left-color: var(--line-3); }
+.account-record__main { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; font-size: .88em; color: var(--text-hi); }
+.account-record__tag { font-weight: 700; padding: .04em .32em; border-radius: .1em; font-size: .92em; }
+.account-record__tag.is-win { color: var(--text-on-mint); background: var(--mint-500); }
+.account-record__tag.is-lose { color: var(--text-md); background: var(--bg-3); }
+.account-record__round { color: var(--text-md); }
+.account-record__dur { margin-left: auto; color: var(--text-lo); }
+.account-record__meta { display: flex; flex-wrap: wrap; gap: .1rem .7rem; margin-top: .12rem; font-size: .76em; color: var(--text-lo); }
+
+.account-foot { display: flex; align-items: center; justify-content: space-between; gap: .5rem; flex-wrap: wrap; padding-top: .1rem; }
+
+/* 头像审核状态 / 手动裁剪 / 管理员审核区 */
+.account-avatar-status { margin: 0; font-size: .82em; line-height: 1.45; }
+.account-avatar-status.is-pending { color: var(--amber); }
+.account-avatar-status.is-approved { color: var(--mint-400); }
+.account-avatar-status.is-rejected { color: var(--red-premium); }
+
+.account-crop { display: flex; align-items: flex-start; gap: .8rem; flex-wrap: wrap; padding: .55rem .6rem; margin-top: .15rem;
+  border: 1px solid var(--line-2); border-radius: .16em; background: rgba(12, 15, 14, .6); }
+.account-crop__stage { position: relative; flex: none; width: 176px; height: 176px; overflow: hidden; background: #0c0f0e;
+  border: 1px solid var(--mint-a35); cursor: grab; touch-action: none; user-select: none; }
+.account-crop__stage:active { cursor: grabbing; }
+.account-crop__stage img { position: absolute; max-width: none; pointer-events: none; -webkit-user-drag: none; }
+.account-crop__corner { position: absolute; width: 12px; height: 12px; border: 2px solid var(--mint-400); pointer-events: none; }
+.account-crop__corner--tl { left: 0; top: 0; border-right: 0; border-bottom: 0; }
+.account-crop__corner--tr { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+.account-crop__corner--bl { left: 0; bottom: 0; border-right: 0; border-top: 0; }
+.account-crop__corner--br { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+.account-crop__side { flex: 1 1 12em; min-width: 12em; display: flex; flex-direction: column; gap: .45rem; }
+.account-crop__label { font-size: .86em; color: var(--text-md); line-height: 1.45; }
+.account-crop__zoom { display: flex; align-items: center; gap: .35rem; }
+.account-crop__zoom input[type="range"] { flex: 1; min-width: 4em; accent-color: var(--mint-500); }
+.account-crop__actions { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+
+.account-review__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .35rem; max-height: 16em; overflow-y: auto; }
+.account-review__item { display: flex; align-items: center; gap: .55rem; padding: .38rem .45rem; border: 1px solid var(--line); border-radius: .12em; background: rgba(12, 15, 14, .55); }
+.account-review__img { width: 44px; height: 44px; flex: none; object-fit: cover; border-radius: .12em; border: 1px solid var(--mint-a35); background: #0c0f0e; }
+.account-review__info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .1rem; }
+.account-review__info b { font-size: .95em; color: var(--text-hi); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-review__info span { font-size: .78em; color: var(--text-lo); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-review__actions { display: flex; align-items: center; gap: .3rem; flex: none; }

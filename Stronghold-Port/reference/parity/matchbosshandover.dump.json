@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "name": "server.run",
+   "want": "{\"f\":{\"credit\":true,\"done\":true,\"lpCum\":0x0000000000000000,\"result\":{\"perPlayer\":{\"p0\":{\"killed\":0x0000000000000000}},\"time\":0x0000000000000000},\"resultSource\":\"server\"},\"hooks\":[\"enemyLeak\",\"lpLoss\"],\"log\":[[\"fieldDone\",\"b1\"],[\"checkFinalEnd\"]],\"pacer\":[[\"add\",null]]}"
+  },
+  {
+   "name": "server.catchup",
+   "want": "{\"entries\":0x3ff0000000000000,\"pacer\":[[\"add\",null],[\"skipTo\",0x4024000000000000,0x406e000000000000]]}"
+  },
+  {
+   "name": "server.catchupVirtual",
+   "want": "{\"pacer\":[[\"add\",null],[\"skipTo\",0x4024000000000000,\"inf\"]]}"
+  },
+  {
+   "name": "server.synthetic",
+   "want": "{\"log\":[[\"fieldDone\",\"b1\"],[\"checkFinalEnd\"]],\"result\":{\"errors\":0x0000000000000000,\"killed\":0x0000000000000000,\"perPlayer\":{\"p0\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"forced\",\"synthetic\":true,\"time\":0x0000000000000000,\"total\":0x0000000000000000}}"
+  },
+  {
+   "name": "handover.partner",
+   "want": "{\"authority\":\"p1\",\"demoted\":[\"p0\"],\"lastProgressAt\":0x408f400000000000,\"log\":[[\"send\",\"p0\",\"b.end\",\"b1\",\"takeover\"],[\"start\",\"p1\",\"b1\"]]}"
+  },
+  {
+   "name": "handover.server",
+   "want": "{\"authority\":\"p0\",\"log\":[[\"runOnServer\",\"b1\",\"silent\"]]}"
+  },
+  {
+   "name": "handover.guards",
+   "want": "{\"authorities\":[\"p0\",\"p0\",\"p0\"],\"log\":[]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "server.run"
+  },
+  {
+   "name": "server.catchup"
+  },
+  {
+   "name": "server.synthetic"
+  },
+  {
+   "name": "handover.partner"
+  },
+  {
+   "name": "handover.server"
+  },
+  {
+   "name": "handover.guards"
+  }
+ ]
+}

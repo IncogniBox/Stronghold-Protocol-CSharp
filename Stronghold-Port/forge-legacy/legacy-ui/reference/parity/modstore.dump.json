@@ -1,0 +1,25 @@
+{
+ "checks": [
+  {
+   "name": "modstore",
+   "spec": {
+    "keys": [
+     "mods/a/b",
+     "",
+     "/a",
+     "a\\b",
+     "a/../b",
+     "a/./b",
+     "a//b",
+     "a/b/",
+     "..",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "ok/路径",
+     5,
+     null
+    ]
+   },
+   "out": "{\"prefix\":\"mods/\",\"safe\":[true,false,false,false,false,false,false,false,false,false,true,false,false],\"script\":[false,true,[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],[\"mods/a/b.txt\",\"mods/a/pack.json\",\"mods/b/x\"],[\"mods/a/b.txt\",\"mods/a/pack.json\"],{\"bytes\":0x4020000000000000,\"files\":0x4008000000000000},false,null,[\"mods/a/b.txt\",\"mods/b/x\"],{\"bytes\":0x4014000000000000,\"files\":0x4000000000000000},\"memory\"]}"
+  }
+ ]
+}

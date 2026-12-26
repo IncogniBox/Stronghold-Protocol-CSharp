@@ -1,0 +1,4462 @@
+{
+ "checks": [
+  {
+   "name": "offers",
+   "out": "{\"at\":[{\"offer\":null,\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x3ff0000000000000}},{\"offer\":null,\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4000000000000000}},{\"offer\":null,\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4010000000000000}},{\"offer\":null,\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4014000000000000}},{\"offer\":null,\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x3ff8000000000000}},{\"offer\":null,\"out\":\"false\",\"q\":{\"at\":\"battleCheck\",\"round\":0x4008000000000000}},{\"offer\":null,\"out\":\"false\",\"q\":{\"at\":\"other\",\"round\":0x4008000000000000}},{\"offer\":null,\"out\":\"false\",\"q\":{\"at\":\"battleCheck\",\"round\":0x0000000000000000}},{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"out\":\"true\",\"q\":{\"at\":\"prep\",\"round\":0x3ff0000000000000}},{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"out\":\"true\",\"q\":{\"at\":\"prep\",\"round\":0x4000000000000000}},{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"out\":\"true\",\"q\":{\"at\":\"prep\",\"round\":0x4010000000000000}},{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"out\":\"true\",\"q\":{\"at\":\"prep\",\"round\":0x4014000000000000}},{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x3ff8000000000000}},{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"battleCheck\",\"round\":0x4008000000000000}},{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"other\",\"round\":0x4008000000000000}},{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"battleCheck\",\"round\":0x0000000000000000}},{\"offer\":{\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x3ff0000000000000}},{\"offer\":{\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4000000000000000}},{\"offer\":{\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4010000000000000}},{\"offer\":{\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4014000000000000}},{\"offer\":{\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x3ff8000000000000}},{\"offer\":{\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"battleCheck\",\"round\":0x4008000000000000}},{\"offer\":{\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"other\",\"round\":0x4008000000000000}},{\"offer\":{\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"battleCheck\",\"round\":0x0000000000000000}},{\"offer\":{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"when\":{\"at\":[\"prep\",\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x3ff0000000000000}},{\"offer\":{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"when\":{\"at\":[\"prep\",\"battleCheck\"]}},\"out\":\"true\",\"q\":{\"at\":\"prep\",\"round\":0x4000000000000000}},{\"offer\":{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"when\":{\"at\":[\"prep\",\"battleCheck\"]}},\"out\":\"true\",\"q\":{\"at\":\"prep\",\"round\":0x4010000000000000}},{\"offer\":{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"when\":{\"at\":[\"prep\",\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4014000000000000}},{\"offer\":{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"when\":{\"at\":[\"prep\",\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x3ff8000000000000}},{\"offer\":{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"when\":{\"at\":[\"prep\",\"battleCheck\"]}},\"out\":\"true\",\"q\":{\"at\":\"battleCheck\",\"round\":0x4008000000000000}},{\"offer\":{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"when\":{\"at\":[\"prep\",\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"other\",\"round\":0x4008000000000000}},{\"offer\":{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"when\":{\"at\":[\"prep\",\"battleCheck\"]}},\"out\":\"false\",\"q\":{\"at\":\"battleCheck\",\"round\":0x0000000000000000}},{\"offer\":{\"rounds\":null,\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x3ff0000000000000}},{\"offer\":{\"rounds\":null,\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4000000000000000}},{\"offer\":{\"rounds\":null,\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4010000000000000}},{\"offer\":{\"rounds\":null,\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x4014000000000000}},{\"offer\":{\"rounds\":null,\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"prep\",\"round\":0x3ff8000000000000}},{\"offer\":{\"rounds\":null,\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"battleCheck\",\"round\":0x4008000000000000}},{\"offer\":{\"rounds\":null,\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"other\",\"round\":0x4008000000000000}},{\"offer\":{\"rounds\":null,\"when\":{\"at\":[\"prep\"]}},\"out\":\"false\",\"q\":{\"at\":\"battleCheck\",\"round\":0x0000000000000000}}],\"ats\":[{\"out\":\"[{\\\"offer\\\":{\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"]}},\\\"pluginId\\\":\\\"plug-a\\\"},{\\\"offer\\\":{\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x4000000000000000]},\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"]}},\\\"pluginId\\\":\\\"plug-b\\\"},{\\\"offer\\\":{\\\"pluginId\\\":\\\"plug-d\\\",\\\"rounds\\\":{\\\"every\\\":0x4000000000000000,\\\"kind\\\":\\\"every\\\"},\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"]}},\\\"pluginId\\\":\\\"plug-d\\\"}]\",\"plugins\":[{\"id\":\"plug-a\",\"offers\":[{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4008000000000000},\"when\":{\"at\":[\"battleCheck\"]}}]},{\"offers\":[{\"rounds\":{\"kind\":\"list\",\"rounds\":[0x4000000000000000]},\"when\":{\"at\":[\"prep\"]}}],\"pluginId\":\"plug-b\"},{\"pluginId\":\"plug-c\",\"rounds\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"when\":{\"at\":[\"prep\"]}},{\"pluginId\":\"plug-d\",\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"prep\"]}},{\"id\":\"plug-e\"},null,0x4014000000000000],\"q\":{\"at\":\"prep\",\"round\":0x4000000000000000}},{\"out\":\"[{\\\"offer\\\":{\\\"rounds\\\":{\\\"from\\\":0x4000000000000000,\\\"kind\\\":\\\"range\\\",\\\"to\\\":0x4008000000000000},\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"]}},\\\"pluginId\\\":\\\"plug-a\\\"}]\",\"plugins\":[{\"id\":\"plug-a\",\"offers\":[{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4008000000000000},\"when\":{\"at\":[\"battleCheck\"]}}]},{\"offers\":[{\"rounds\":{\"kind\":\"list\",\"rounds\":[0x4000000000000000]},\"when\":{\"at\":[\"prep\"]}}],\"pluginId\":\"plug-b\"},{\"pluginId\":\"plug-c\",\"rounds\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"when\":{\"at\":[\"prep\"]}},{\"pluginId\":\"plug-d\",\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"prep\"]}},{\"id\":\"plug-e\"},null,0x4014000000000000],\"q\":{\"at\":\"battleCheck\",\"round\":0x4000000000000000}},{\"out\":\"[{\\\"offer\\\":{\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"]}},\\\"pluginId\\\":\\\"plug-a\\\"},{\\\"offer\\\":{\\\"pluginId\\\":\\\"plug-c\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x3ff0000000000000,0x4008000000000000]},\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"]}},\\\"pluginId\\\":\\\"plug-c\\\"}]\",\"plugins\":[{\"id\":\"plug-a\",\"offers\":[{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4008000000000000},\"when\":{\"at\":[\"battleCheck\"]}}]},{\"offers\":[{\"rounds\":{\"kind\":\"list\",\"rounds\":[0x4000000000000000]},\"when\":{\"at\":[\"prep\"]}}],\"pluginId\":\"plug-b\"},{\"pluginId\":\"plug-c\",\"rounds\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"when\":{\"at\":[\"prep\"]}},{\"pluginId\":\"plug-d\",\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"prep\"]}},{\"id\":\"plug-e\"},null,0x4014000000000000],\"q\":{\"at\":\"prep\",\"round\":0x4008000000000000}},{\"out\":\"[]\",\"plugins\":null,\"q\":{\"at\":\"prep\",\"round\":0x3ff0000000000000}}],\"cards\":[{\"name\":\"readOfferCards\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"expected 1–128 cards\\\",\\\"path\\\":\\\"options.source\\\"}]}\",\"raw\":null},{\"name\":\"empty object\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"expected 1–128 cards\\\",\\\"path\\\":\\\"options.source\\\"}]}\",\"raw\":{}},{\"name\":\"empty array\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"expected 1–128 cards\\\",\\\"path\\\":\\\"options.source\\\"}]}\",\"raw\":[]},{\"name\":\"too few\",\"offer\":{\"slots\":0x4000000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"expected 2–128 cards\\\",\\\"path\\\":\\\"options.source\\\"}]}\",\"raw\":[{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"A\"}]},{\"name\":\"one valid\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[{\\\"desc\\\":\\\"d\\\",\\\"effect\\\":{\\\"funds\\\":0x4014000000000000},\\\"icon\\\":\\\"funds\\\",\\\"id\\\":\\\"a\\\",\\\"name\\\":\\\"A\\\"}],\\\"problems\\\":[]}\",\"raw\":[{\"apply\":{\"funds\":0x4014000000000000},\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"A\"}]},{\"name\":\"two valid via cards\",\"offer\":{\"apply\":{\"item\":\"x\"},\"slots\":0x4000000000000000},\"out\":\"{\\\"cards\\\":[{\\\"desc\\\":\\\"d\\\",\\\"effect\\\":{\\\"item\\\":\\\"x\\\"},\\\"icon\\\":\\\"funds\\\",\\\"id\\\":\\\"a\\\",\\\"name\\\":\\\"A\\\"},{\\\"desc\\\":\\\"d\\\",\\\"effect\\\":{\\\"item\\\":\\\"x\\\"},\\\"icon\\\":\\\"item\\\",\\\"id\\\":\\\"b\\\",\\\"name\\\":\\\"B\\\"}],\\\"problems\\\":[]}\",\"raw\":{\"cards\":[{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"item\",\"id\":\"b\",\"name\":\"B\"}]}},{\"name\":\"not object card\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"card must be an object\\\",\\\"path\\\":\\\"cards[0]\\\"}]}\",\"raw\":[0x4014000000000000]},{\"name\":\"bad id\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"unique card id required\\\",\\\"path\\\":\\\"cards[0].id\\\"}]}\",\"raw\":[{\"apply\":{\"funds\":0x3ff0000000000000},\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"Bad\",\"name\":\"A\"}]},{\"name\":\"duplicate id\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"unique card id required\\\",\\\"path\\\":\\\"cards[1].id\\\"}]}\",\"raw\":[{\"apply\":{\"funds\":0x3ff0000000000000},\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"A\"},{\"apply\":{\"funds\":0x3ff0000000000000},\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"B\"}]},{\"name\":\"name empty\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"nonempty text, at most 80 characters\\\",\\\"path\\\":\\\"cards[0].name\\\"}]}\",\"raw\":[{\"apply\":{\"funds\":0x3ff0000000000000},\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"  \"}]},{\"name\":\"name 81\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"nonempty text, at most 80 characters\\\",\\\"path\\\":\\\"cards[0].name\\\"}]}\",\"raw\":[{\"apply\":{\"funds\":0x3ff0000000000000},\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\"}]},{\"name\":\"name 80 emoji\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[{\\\"desc\\\":\\\"d\\\",\\\"effect\\\":{\\\"funds\\\":0x3ff0000000000000},\\\"icon\\\":\\\"funds\\\",\\\"id\\\":\\\"a\\\",\\\"name\\\":\\\"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀\\\"}],\\\"problems\\\":[]}\",\"raw\":[{\"apply\":{\"funds\":0x3ff0000000000000},\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀\"}]},{\"name\":\"name 82 emoji\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"nonempty text, at most 80 characters\\\",\\\"path\\\":\\\"cards[0].name\\\"}]}\",\"raw\":[{\"apply\":{\"funds\":0x3ff0000000000000},\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀\"}]},{\"name\":\"desc 241\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"nonempty text, at most 240 characters\\\",\\\"path\\\":\\\"cards[0].desc\\\"}]}\",\"raw\":[{\"apply\":{\"funds\":0x3ff0000000000000},\"desc\":\"ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"A\"}]},{\"name\":\"bad icon\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"one of funds, layers, item, chess, refresh\\\",\\\"path\\\":\\\"cards[0].icon\\\"}]}\",\"raw\":[{\"apply\":{\"funds\":0x3ff0000000000000},\"desc\":\"d\",\"icon\":\"x\",\"id\":\"a\",\"name\":\"A\"}]},{\"name\":\"bad apply\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"cards[0].apply.funds: wrong value\\\",\\\"path\\\":\\\"cards[0].apply\\\"}]}\",\"raw\":[{\"apply\":{\"funds\":0x40b3880000000000},\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"A\"}]},{\"name\":\"no apply anywhere\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"cards[0].apply: not an object\\\",\\\"path\\\":\\\"cards[0].apply\\\"}]}\",\"raw\":[{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"a\",\"name\":\"A\"}]},{\"name\":\"129 cards\",\"offer\":{\"slots\":0x3ff0000000000000},\"out\":\"{\\\"cards\\\":[],\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"expected 1–128 cards\\\",\\\"path\\\":\\\"options.source\\\"}]}\",\"raw\":[{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c0\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c1\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c2\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c3\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c4\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c5\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c6\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c7\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c8\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c9\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c10\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c11\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c12\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c13\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c14\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c15\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c16\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c17\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c18\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c19\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c20\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c21\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c22\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c23\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c24\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c25\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c26\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c27\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c28\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c29\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c30\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c31\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c32\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c33\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c34\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c35\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c36\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c37\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c38\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c39\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c40\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c41\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c42\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c43\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c44\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c45\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c46\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c47\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c48\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c49\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c50\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c51\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c52\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c53\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c54\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c55\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c56\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c57\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c58\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c59\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c60\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c61\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c62\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c63\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c64\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c65\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c66\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c67\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c68\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c69\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c70\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c71\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c72\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c73\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c74\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c75\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c76\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c77\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c78\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c79\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c80\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c81\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c82\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c83\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c84\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c85\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c86\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c87\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c88\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c89\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c90\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c91\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c92\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c93\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c94\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c95\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c96\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c97\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c98\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c99\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c100\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c101\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c102\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c103\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c104\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c105\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c106\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c107\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c108\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c109\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c110\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c111\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c112\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c113\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c114\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c115\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c116\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c117\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c118\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c119\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c120\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c121\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c122\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c123\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c124\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c125\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c126\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c127\",\"name\":\"A\"},{\"desc\":\"d\",\"icon\":\"funds\",\"id\":\"c128\",\"name\":\"A\"}]}],\"constants\":\"{\\\"OFFERS_PART\\\":\\\"offers\\\",\\\"OFFERS_PERMISSION\\\":\\\"offers\\\",\\\"OFFER_CARDS_MAX\\\":0x4060000000000000,\\\"OFFER_DEFER\\\":[\\\"prepSettle\\\"],\\\"OFFER_EFFECTS\\\":[\\\"funds\\\",\\\"pendingFunds\\\",\\\"freeRefresh\\\",\\\"layers\\\",\\\"item\\\",\\\"chess\\\"],\\\"OFFER_FILE_VERSION\\\":0x3ff0000000000000,\\\"OFFER_ICONS\\\":[\\\"funds\\\",\\\"layers\\\",\\\"item\\\",\\\"chess\\\",\\\"refresh\\\"],\\\"OFFER_NAMES\\\":[\\\"enemy\\\",\\\"player\\\"],\\\"OFFER_QUORUM\\\":[\\\"all\\\",\\\"majority\\\",\\\"none\\\"],\\\"OFFER_ROUND_MAX\\\":0x4058c00000000000,\\\"OFFER_TIMEOUT\\\":[\\\"auto\\\",\\\"bot\\\",\\\"skip\\\"],\\\"OFFER_WHEN\\\":[\\\"battleCheck\\\",\\\"prep\\\"]}\",\"effects\":[{\"at\":\"cards[0].apply\",\"effect\":null,\"out\":\"\\\"cards[0].apply: not an object\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":0x4014000000000000,\"out\":\"\\\"cards[0].apply: not an object\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":\"x\",\"out\":\"\\\"cards[0].apply: not an object\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":[],\"out\":\"\\\"cards[0].apply: not an object\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{},\"out\":\"\\\"cards[0].apply: one of funds, pendingFunds, freeRefresh, layers, item, chess\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"funds\":0x0000000000000000},\"out\":\"null\"},{\"at\":\"cards[0].apply\",\"effect\":{\"funds\":0x408f400000000000},\"out\":\"null\"},{\"at\":\"cards[0].apply\",\"effect\":{\"funds\":0x408f480000000000},\"out\":\"\\\"cards[0].apply.funds: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"funds\":0xbff0000000000000},\"out\":\"\\\"cards[0].apply.funds: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"funds\":0x3ff8000000000000},\"out\":\"\\\"cards[0].apply.funds: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"funds\":\"5\"},\"out\":\"\\\"cards[0].apply.funds: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"pendingFunds\":0x4014000000000000},\"out\":\"null\"},{\"at\":\"cards[0].apply\",\"effect\":{\"freeRefresh\":0x3ff0000000000000},\"out\":\"null\"},{\"at\":\"cards[0].apply\",\"effect\":{\"freeRefresh\":0x0000000000000000},\"out\":\"\\\"cards[0].apply.freeRefresh: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"freeRefresh\":0x4018000000000000},\"out\":\"null\"},{\"at\":\"cards[0].apply\",\"effect\":{\"freeRefresh\":0x401c000000000000},\"out\":\"\\\"cards[0].apply.freeRefresh: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"layers\":{\"bond\":\"b\",\"count\":0x3ff0000000000000}},\"out\":\"null\"},{\"at\":\"cards[0].apply\",\"effect\":{\"layers\":{\"bond\":\"b\",\"count\":0x0000000000000000}},\"out\":\"\\\"cards[0].apply.layers: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"layers\":{\"bond\":\"b\",\"count\":0x408f400000000000}},\"out\":\"\\\"cards[0].apply.layers: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"layers\":{\"bond\":0x3ff0000000000000,\"count\":0x3ff0000000000000}},\"out\":\"\\\"cards[0].apply.layers: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"layers\":{\"bond\":\"b\",\"count\":0x3ff0000000000000,\"extra\":0x3ff0000000000000}},\"out\":\"\\\"cards[0].apply.layers: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"layers\":{\"bond\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"count\":0x3ff0000000000000}},\"out\":\"\\\"cards[0].apply.layers: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"layers\":{\"bond\":\"b\"}},\"out\":\"\\\"cards[0].apply.layers: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"item\":\"\"},\"out\":\"\\\"cards[0].apply.item: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"item\":\"  \"},\"out\":\"\\\"cards[0].apply.item: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"item\":\"a\"},\"out\":\"null\"},{\"at\":\"cards[0].apply\",\"effect\":{\"item\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"},\"out\":\"\\\"cards[0].apply.item: wrong value\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"chess\":\"a\"},\"out\":\"null\"},{\"at\":\"cards[0].apply\",\"effect\":{\"funds\":0x3ff0000000000000,\"item\":\"a\"},\"out\":\"\\\"cards[0].apply: one of funds, pendingFunds, freeRefresh, layers, item, chess\\\"\"},{\"at\":\"cards[0].apply\",\"effect\":{\"extra\":0x0000000000000000,\"funds\":0x3ff0000000000000},\"out\":\"\\\"cards[0].apply: one of funds, pendingFunds, freeRefresh, layers, item, chess\\\"\"}],\"files\":[{\"name\":\"null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"offer: not a JSON object\\\",\\\"path\\\":\\\"offer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":null,\"rel\":\"\"},{\"name\":\"number\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"offer: not a JSON object\\\",\\\"path\\\":\\\"offer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":0x4014000000000000,\"rel\":\"\"},{\"name\":\"rel only\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"window-a\\\\\\\": not a JSON object\\\",\\\"path\\\":\\\"\\\\\\\"window-a\\\\\\\"\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":null,\"rel\":\"window-a\"},{\"name\":\"minimal\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"full\",\"out\":\"{\\\"offer\\\":{\\\"apply\\\":{\\\"funds\\\":0x4024000000000000},\\\"defer\\\":[\\\"prepSettle\\\"],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"skip\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"majority\\\",\\\"refresh\\\":{\\\"perSlot\\\":0x3ff0000000000000},\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x4000000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\",\\\"prep\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x403e000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"apply\":{\"funds\":0x4024000000000000},\"defer\":[\"prepSettle\"],\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"onTimeout\":\"skip\",\"options\":{\"source\":\"cards.json\"},\"quorum\":\"majority\",\"refresh\":{\"perSlot\":0x3ff0000000000000},\"slots\":0x4000000000000000,\"when\":{\"at\":[\"prep\",\"battleCheck\"],\"rounds\":\"any\"},\"windowSec\":0x403e000000000000},\"rel\":\"\"},{\"name\":\"rounds list and apply\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"pools/cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x3ff0000000000000,0x4008000000000000]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x3ff0000000000000,0x4008000000000000]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"pools/cards.json\"},\"when\":{\"at\":[\"prep\"],\"rounds\":[0x4008000000000000,0x3ff0000000000000,0x4008000000000000]}},\"rel\":\"\"},{\"name\":\"offer missing\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"offer\\\\\\\": undefined is not 1\\\",\\\"path\\\":\\\"offer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"options\":{\"source\":\"c.json\"},\"when\":{\"at\":\"prep\"}},\"rel\":\"\"},{\"name\":\"offer null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"offer\\\\\\\": null is not 1\\\",\\\"path\\\":\\\"offer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":null,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"offer string\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"offer\\\\\\\": \\\\\\\"1\\\\\\\" is not 1\\\",\\\"path\\\":\\\"offer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":\"1\",\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"offer 2\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"offer\\\\\\\": 2 is not 1\\\",\\\"path\\\":\\\"offer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x4000000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"id missing\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"id\\\\\\\" is 1–32 lower-case letters, digits and - (it names the window in messages and messages of the room)\\\",\\\"path\\\":\\\"id\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":null,\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"id upper\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"id\\\\\\\" is 1–32 lower-case letters, digits and - (it names the window in messages and messages of the room)\\\",\\\"path\\\":\\\"id\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"ABC\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"id padded\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"abc\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"  abc  \",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"id one\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"a\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"a\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"id 33\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"id\\\\\\\" is 1–32 lower-case letters, digits and - (it names the window in messages and messages of the room)\\\",\\\"path\\\":\\\"id\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"when missing\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when\\\\\\\" is { \\\\\\\"at\\\\\\\": [\\\\\\\"battleCheck\\\\\\\" | \\\\\\\"prep\\\\\\\", …], \\\\\\\"rounds\\\\\\\"?: … }\\\",\\\"path\\\":\\\"when\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":null},\"rel\":\"\"},{\"name\":\"when null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when\\\\\\\" is { \\\\\\\"at\\\\\\\": [\\\\\\\"battleCheck\\\\\\\" | \\\\\\\"prep\\\\\\\", …], \\\\\\\"rounds\\\\\\\"?: … }\\\",\\\"path\\\":\\\"when\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":null},\"rel\":\"\"},{\"name\":\"when string\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when\\\\\\\" is { \\\\\\\"at\\\\\\\": [\\\\\\\"battleCheck\\\\\\\" | \\\\\\\"prep\\\\\\\", …], \\\\\\\"rounds\\\\\\\"?: … }\\\",\\\"path\\\":\\\"when\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":\"prep\"},\"rel\":\"\"},{\"name\":\"when empty\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when.at\\\\\\\" is one or more of \\\\\\\"battleCheck\\\\\\\", \\\\\\\"prep\\\\\\\"\\\",\\\"path\\\":\\\"when.at\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{}},\"rel\":\"\"},{\"name\":\"at empty\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when.at\\\\\\\" is one or more of \\\\\\\"battleCheck\\\\\\\", \\\\\\\"prep\\\\\\\"\\\",\\\"path\\\":\\\"when.at\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":[]}},\"rel\":\"\"},{\"name\":\"at string\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"prep\"}},\"rel\":\"\"},{\"name\":\"at both\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\",\\\"prep\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":[\"prep\",\"battleCheck\"]}},\"rel\":\"\"},{\"name\":\"at dup\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when.at\\\\\\\" is one or more of \\\\\\\"battleCheck\\\\\\\", \\\\\\\"prep\\\\\\\"\\\",\\\"path\\\":\\\"when.at\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":[\"prep\",\"prep\"]}},\"rel\":\"\"},{\"name\":\"at bad\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when.at\\\\\\\" is one or more of \\\\\\\"battleCheck\\\\\\\", \\\\\\\"prep\\\\\\\"\\\",\\\"path\\\":\\\"when.at\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":[\"prep\",\"x\"]}},\"rel\":\"\"},{\"name\":\"at null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when.at\\\\\\\" is one or more of \\\\\\\"battleCheck\\\\\\\", \\\\\\\"prep\\\\\\\"\\\",\\\"path\\\":\\\"when.at\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":null}},\"rel\":\"\"},{\"name\":\"rounds any\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"prep\",\"rounds\":\"any\"}},\"rel\":\"\"},{\"name\":\"rounds null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_ROUNDS\\\",\\\"message\\\":\\\"\\\\\\\"when.rounds\\\\\\\" is a list of rounds 1–99, \\\\\\\"any\\\\\\\", { \\\\\\\"every\\\\\\\": N } or { \\\\\\\"from\\\\\\\": R, \\\\\\\"to\\\\\\\": R }\\\",\\\"path\\\":\\\"when.rounds\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"prep\",\"rounds\":null}},\"rel\":\"\"},{\"name\":\"rounds nope\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_ROUNDS\\\",\\\"message\\\":\\\"\\\\\\\"when.rounds\\\\\\\" is a list of rounds 1–99, \\\\\\\"any\\\\\\\", { \\\\\\\"every\\\\\\\": N } or { \\\\\\\"from\\\\\\\": R, \\\\\\\"to\\\\\\\": R }\\\",\\\"path\\\":\\\"when.rounds\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"prep\",\"rounds\":\"nope\"}},\"rel\":\"\"},{\"name\":\"rounds list\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x4000000000000000,0x4014000000000000]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x4000000000000000,0x4014000000000000]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"prep\",\"rounds\":[0x4014000000000000,0x4000000000000000]}},\"rel\":\"\"},{\"name\":\"rounds every\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"every\\\":0x4008000000000000,\\\"kind\\\":\\\"every\\\"},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"],\\\"rounds\\\":{\\\"every\\\":0x4008000000000000,\\\"kind\\\":\\\"every\\\"}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"prep\",\"rounds\":{\"every\":0x4008000000000000}}},\"rel\":\"\"},{\"name\":\"when extra\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when.extra\\\\\\\" is not a field of \\\\\\\"when\\\\\\\" (ignored)\\\",\\\"path\\\":\\\"when.extra\\\"}]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"prep\",\"extra\":0x3ff0000000000000}},\"rel\":\"\"},{\"name\":\"window zero\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"},\"windowSec\":0x0000000000000000},\"rel\":\"\"},{\"name\":\"window negative\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"windowSec\\\\\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\\\",\\\"path\\\":\\\"windowSec\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"},\"windowSec\":0xbff0000000000000},\"rel\":\"\"},{\"name\":\"window max\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x4072c00000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"},\"windowSec\":0x4072c00000000000},\"rel\":\"\"},{\"name\":\"window too big\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"windowSec\\\\\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\\\",\\\"path\\\":\\\"windowSec\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"},\"windowSec\":0x4072d00000000000},\"rel\":\"\"},{\"name\":\"window fraction\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"windowSec\\\\\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\\\",\\\"path\\\":\\\"windowSec\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"},\"windowSec\":0x3ff8000000000000},\"rel\":\"\"},{\"name\":\"window string\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"windowSec\\\\\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\\\",\\\"path\\\":\\\"windowSec\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"},\"windowSec\":\"5\"},\"rel\":\"\"},{\"name\":\"window null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"windowSec\\\\\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\\\",\\\"path\\\":\\\"windowSec\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"},\"windowSec\":null},\"rel\":\"\"},{\"name\":\"quorum all\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"all\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"quorum\":\"all\",\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"quorum upper\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"quorum\\\\\\\" is one of \\\\\\\"all\\\\\\\", \\\\\\\"majority\\\\\\\", \\\\\\\"none\\\\\\\"\\\",\\\"path\\\":\\\"quorum\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"quorum\":\"ALL\",\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"quorum number\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"quorum\\\\\\\" is one of \\\\\\\"all\\\\\\\", \\\\\\\"majority\\\\\\\", \\\\\\\"none\\\\\\\"\\\",\\\"path\\\":\\\"quorum\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"quorum\":0x4014000000000000,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"quorum null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"quorum\\\\\\\" is one of \\\\\\\"all\\\\\\\", \\\\\\\"majority\\\\\\\", \\\\\\\"none\\\\\\\"\\\",\\\"path\\\":\\\"quorum\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"quorum\":null,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"timeout bot\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"bot\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"onTimeout\":\"bot\",\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"timeout later\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"onTimeout\\\\\\\" is one of \\\\\\\"auto\\\\\\\", \\\\\\\"bot\\\\\\\", \\\\\\\"skip\\\\\\\"\\\",\\\"path\\\":\\\"onTimeout\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"onTimeout\":\"later\",\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"defer ok\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[\\\"prepSettle\\\"],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"defer\":[\"prepSettle\"],\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"defer empty\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"defer\":[],\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"defer dup\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"defer\\\\\\\" is a list of \\\\\\\"prepSettle\\\\\\\" (the batches the host holds back while the window is open)\\\",\\\"path\\\":\\\"defer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"defer\":[\"prepSettle\",\"prepSettle\"],\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"defer string\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"defer\\\\\\\" is a list of \\\\\\\"prepSettle\\\\\\\" (the batches the host holds back while the window is open)\\\",\\\"path\\\":\\\"defer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"defer\":\"prepSettle\",\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"defer bad\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"defer\\\\\\\" is a list of \\\\\\\"prepSettle\\\\\\\" (the batches the host holds back while the window is open)\\\",\\\"path\\\":\\\"defer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"defer\":[\"x\"],\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"defer null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"defer\\\\\\\" is a list of \\\\\\\"prepSettle\\\\\\\" (the batches the host holds back while the window is open)\\\",\\\"path\\\":\\\"defer\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"defer\":null,\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"slots one\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"slots\":0x3ff0000000000000,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"slots zero\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"slots\\\\\\\" is 1–6 (the same cap as the host's own pick-one offers)\\\",\\\"path\\\":\\\"slots\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"slots\":0x0000000000000000,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"slots max\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x4018000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"slots\":0x4018000000000000,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"slots too big\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"slots\\\\\\\" is 1–6 (the same cap as the host's own pick-one offers)\\\",\\\"path\\\":\\\"slots\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"slots\":0x401c000000000000,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"slots fraction\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"slots\\\\\\\" is 1–6 (the same cap as the host's own pick-one offers)\\\",\\\"path\\\":\\\"slots\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"slots\":0x3ff8000000000000,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"slots null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"slots\\\\\\\" is 1–6 (the same cap as the host's own pick-one offers)\\\",\\\"path\\\":\\\"slots\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"slots\":null,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"refresh zero\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":{\\\"perSlot\\\":0x0000000000000000},\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"refresh\":{\"perSlot\":0x0000000000000000},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"refresh two\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":{\\\"perSlot\\\":0x4000000000000000},\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"refresh\":{\"perSlot\":0x4000000000000000},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"refresh three\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"refresh\\\\\\\" is { \\\\\\\"perSlot\\\\\\\": 0–2 } (how many times a player may redraw one slot)\\\",\\\"path\\\":\\\"refresh\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"refresh\":{\"perSlot\":0x4008000000000000},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"refresh extra\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"refresh\\\\\\\" is { \\\\\\\"perSlot\\\\\\\": 0–2 } (how many times a player may redraw one slot)\\\",\\\"path\\\":\\\"refresh\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"refresh\":{\"extra\":0x3ff0000000000000,\"perSlot\":0x3ff0000000000000},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"refresh empty\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"refresh\\\\\\\" is { \\\\\\\"perSlot\\\\\\\": 0–2 } (how many times a player may redraw one slot)\\\",\\\"path\\\":\\\"refresh\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"refresh\":{},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"refresh number\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"refresh\\\\\\\" is { \\\\\\\"perSlot\\\\\\\": 0–2 } (how many times a player may redraw one slot)\\\",\\\"path\\\":\\\"refresh\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"refresh\":0x4014000000000000,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"refresh null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"refresh\\\\\\\" is { \\\\\\\"perSlot\\\\\\\": 0–2 } (how many times a player may redraw one slot)\\\",\\\"path\\\":\\\"refresh\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"refresh\":null,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"shared object\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"shared option pools are not supported\\\",\\\"path\\\":\\\"shared\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"shared\":{},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"shared null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"shared option pools are not supported\\\",\\\"path\\\":\\\"shared\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"shared\":null,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options\\\\\\\" is { \\\\\\\"source\\\\\\\": \\\\\\\"<file inside the plugin folder>\\\\\\\" }\\\",\\\"path\\\":\\\"options\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":null,\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options empty\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options\\\\\\\" is { \\\\\\\"source\\\\\\\": \\\\\\\"<file inside the plugin folder>\\\\\\\" }\\\",\\\"path\\\":\\\"options\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options blank\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options\\\\\\\" is { \\\\\\\"source\\\\\\\": \\\\\\\"<file inside the plugin folder>\\\\\\\" }\\\",\\\"path\\\":\\\"options\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options padded\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"a.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"  a.json  \"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options dotdot\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options.source\\\\\\\": \\\\\\\"../x.json\\\\\\\" is not a path inside the plugin folder\\\",\\\"path\\\":\\\"options.source\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"../x.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options absolute\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options.source\\\\\\\": \\\\\\\"/x.json\\\\\\\" is not a path inside the plugin folder\\\",\\\"path\\\":\\\"options.source\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"/x.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options backslash\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options.source\\\\\\\": \\\\\\\"a\\\\\\\\\\\\\\\\x.json\\\\\\\" is not a path inside the plugin folder\\\",\\\"path\\\":\\\"options.source\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"a\\\\x.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options colon\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options.source\\\\\\\": \\\\\\\"C:x.json\\\\\\\" is not a path inside the plugin folder\\\",\\\"path\\\":\\\"options.source\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"C:x.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options txt\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options.source\\\\\\\": a.txt is not a .json file\\\",\\\"path\\\":\\\"options.source\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"a.txt\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options tiers\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"a.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options.tiers\\\\\\\" is not read by this build (rounds pick the window: \\\\\\\"when.rounds\\\\\\\")\\\",\\\"path\\\":\\\"options.tiers\\\"}]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"a.json\",\"tiers\":[0x3ff0000000000000]},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options extra\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"a.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options.extra\\\\\\\" is not a field of \\\\\\\"options\\\\\\\" (ignored)\\\",\\\"path\\\":\\\"options.extra\\\"}]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"extra\":0x3ff0000000000000,\"source\":\"a.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"options string\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options\\\\\\\" is { \\\\\\\"source\\\\\\\": \\\\\\\"<file inside the plugin folder>\\\\\\\" }\\\",\\\"path\\\":\\\"options\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":\"a.json\",\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"apply null\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"apply\\\\\\\": apply: not an object (a pick applies one effect primitive, never code)\\\",\\\"path\\\":\\\"apply\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"apply\":null,\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"apply funds\",\"out\":\"{\\\"offer\\\":{\\\"apply\\\":{\\\"funds\\\":0x4014000000000000},\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"apply\":{\"funds\":0x4014000000000000},\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"apply too big\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"apply\\\\\\\": apply.funds: wrong value (a pick applies one effect primitive, never code)\\\",\\\"path\\\":\\\"apply\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"apply\":{\"funds\":0x408f480000000000},\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"apply empty\",\"out\":\"{\\\"offer\\\":null,\\\"problems\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"apply\\\\\\\": apply: one of funds, pendingFunds, freeRefresh, layers, item, chess (a pick applies one effect primitive, never code)\\\",\\\"path\\\":\\\"apply\\\"}],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"apply\":{},\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"apply layers\",\"out\":\"{\\\"offer\\\":{\\\"apply\\\":{\\\"layers\\\":{\\\"bond\\\":\\\"b\\\",\\\"count\\\":0x4000000000000000}},\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"\",\"raw\":{\"apply\":{\"layers\":{\"bond\":\"b\",\"count\":0x4000000000000000}},\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"top extra\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"extra\\\\\\\" is not a field of an offer (ignored)\\\",\\\"path\\\":\\\"extra\\\"}]}\",\"pluginId\":\"\",\"raw\":{\"extra\":true,\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"\"},{\"name\":\"warnings only\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"a.json\\\"},\\\"pluginId\\\":\\\"\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"prep\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"when.extra\\\\\\\" is not a field of \\\\\\\"when\\\\\\\" (ignored)\\\",\\\"path\\\":\\\"when.extra\\\"},{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"options.tiers\\\\\\\" is not read by this build (rounds pick the window: \\\\\\\"when.rounds\\\\\\\")\\\",\\\"path\\\":\\\"options.tiers\\\"},{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"\\\\\\\"note\\\\\\\" is not a field of an offer (ignored)\\\",\\\"path\\\":\\\"note\\\"}]}\",\"pluginId\":\"\",\"raw\":{\"id\":\"draft\",\"note\":\"x\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"a.json\",\"tiers\":[0x3ff0000000000000]},\"when\":{\"at\":\"prep\",\"extra\":0x3ff0000000000000}},\"rel\":\"\"},{\"name\":\"rel and plugin\",\"out\":\"{\\\"offer\\\":{\\\"defer\\\":[],\\\"id\\\":\\\"draft\\\",\\\"onTimeout\\\":\\\"auto\\\",\\\"options\\\":{\\\"source\\\":\\\"cards.json\\\"},\\\"pluginId\\\":\\\"demo-plugin\\\",\\\"quorum\\\":\\\"none\\\",\\\"refresh\\\":null,\\\"rel\\\":\\\"win-a\\\",\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]},\\\"shared\\\":null,\\\"slots\\\":0x3ff0000000000000,\\\"when\\\":{\\\"at\\\":[\\\"battleCheck\\\"],\\\"rounds\\\":{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}},\\\"windowSec\\\":0x0000000000000000},\\\"problems\\\":[],\\\"warnings\\\":[]}\",\"pluginId\":\"demo-plugin\",\"raw\":{\"id\":\"draft\",\"offer\":0x3ff0000000000000,\"options\":{\"source\":\"cards.json\"},\"when\":{\"at\":\"battleCheck\"}},\"rel\":\"win-a\"}],\"match\":[{\"expr\":null,\"out\":\"false\",\"round\":0x0000000000000000},{\"expr\":null,\"out\":\"false\",\"round\":0x3ff0000000000000},{\"expr\":null,\"out\":\"false\",\"round\":0x4000000000000000},{\"expr\":null,\"out\":\"false\",\"round\":0x4008000000000000},{\"expr\":null,\"out\":\"false\",\"round\":0x4010000000000000},{\"expr\":null,\"out\":\"false\",\"round\":0x4014000000000000},{\"expr\":null,\"out\":\"false\",\"round\":0x4018000000000000},{\"expr\":null,\"out\":\"false\",\"round\":0x3ff8000000000000},{\"expr\":null,\"out\":\"false\",\"round\":\"2\"},{\"expr\":null,\"out\":\"false\",\"round\":null},{\"expr\":null,\"out\":\"false\",\"round\":true},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"false\",\"round\":0x0000000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"true\",\"round\":0x3ff0000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"true\",\"round\":0x4000000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"true\",\"round\":0x4008000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"true\",\"round\":0x4010000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"true\",\"round\":0x4014000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"true\",\"round\":0x4018000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"false\",\"round\":0x3ff8000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"false\",\"round\":\"2\"},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"false\",\"round\":null},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"false\",\"round\":true},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"false\",\"round\":0x0000000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"true\",\"round\":0x3ff0000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"false\",\"round\":0x4000000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"true\",\"round\":0x4008000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"false\",\"round\":0x4010000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"false\",\"round\":0x4014000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"false\",\"round\":0x4018000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"false\",\"round\":0x3ff8000000000000},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"false\",\"round\":\"2\"},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"false\",\"round\":null},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"false\",\"round\":true},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"false\",\"round\":0x0000000000000000},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"false\",\"round\":0x3ff0000000000000},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"true\",\"round\":0x4000000000000000},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"false\",\"round\":0x4008000000000000},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"true\",\"round\":0x4010000000000000},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"false\",\"round\":0x4014000000000000},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"true\",\"round\":0x4018000000000000},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"false\",\"round\":0x3ff8000000000000},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"false\",\"round\":\"2\"},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"false\",\"round\":null},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"false\",\"round\":true},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"false\",\"round\":0x0000000000000000},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"false\",\"round\":0x3ff0000000000000},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"true\",\"round\":0x4000000000000000},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"true\",\"round\":0x4008000000000000},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"true\",\"round\":0x4010000000000000},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"false\",\"round\":0x4014000000000000},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"false\",\"round\":0x4018000000000000},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"false\",\"round\":0x3ff8000000000000},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"false\",\"round\":\"2\"},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"false\",\"round\":null},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"false\",\"round\":true}],\"problem\":[\"{\\\"code\\\":\\\"PLUGIN_OFFER_SHAPE\\\",\\\"message\\\":\\\"m\\\",\\\"path\\\":\\\"p\\\"}\"],\"rounds\":[{\"out\":\"null\",\"v\":null},{\"out\":\"{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[]}\",\"v\":\"any\"},{\"out\":\"null\",\"v\":\"ANY\"},{\"out\":\"null\",\"v\":\" any\"},{\"out\":\"null\",\"v\":\"\"},{\"out\":\"null\",\"v\":[]},{\"out\":\"{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x3ff0000000000000]}\",\"v\":[0x3ff0000000000000]},{\"out\":\"{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000]}\",\"v\":[0x4008000000000000,0x3ff0000000000000,0x4008000000000000,0x4000000000000000]},{\"out\":\"{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x3ff0000000000000,0x4058c00000000000]}\",\"v\":[0x3ff0000000000000,0x4058c00000000000]},{\"out\":\"null\",\"v\":[0x0000000000000000]},{\"out\":\"null\",\"v\":[0x4059000000000000]},{\"out\":\"null\",\"v\":[0x3ff8000000000000]},{\"out\":\"null\",\"v\":[\"1\"]},{\"out\":\"null\",\"v\":[true]},{\"out\":\"{\\\"kind\\\":\\\"list\\\",\\\"rounds\\\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4010000000000000,0x4014000000000000,0x4018000000000000,0x401c000000000000,0x4020000000000000,0x4022000000000000,0x4024000000000000,0x4026000000000000,0x4028000000000000,0x402a000000000000,0x402c000000000000,0x402e000000000000,0x4030000000000000,0x4031000000000000,0x4032000000000000,0x4033000000000000,0x4034000000000000,0x4035000000000000,0x4036000000000000,0x4037000000000000,0x4038000000000000,0x4039000000000000,0x403a000000000000,0x403b000000000000,0x403c000000000000,0x403d000000000000,0x403e000000000000,0x403f000000000000,0x4040000000000000,0x4040800000000000,0x4041000000000000,0x4041800000000000,0x4042000000000000,0x4042800000000000,0x4043000000000000,0x4043800000000000,0x4044000000000000,0x4044800000000000,0x4045000000000000,0x4045800000000000,0x4046000000000000,0x4046800000000000,0x4047000000000000,0x4047800000000000,0x4048000000000000,0x4048800000000000,0x4049000000000000,0x4049800000000000,0x404a000000000000,0x404a800000000000,0x404b000000000000,0x404b800000000000,0x404c000000000000,0x404c800000000000,0x404d000000000000,0x404d800000000000,0x404e000000000000,0x404e800000000000,0x404f000000000000,0x404f800000000000,0x4050000000000000]}\",\"v\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4010000000000000,0x4014000000000000,0x4018000000000000,0x401c000000000000,0x4020000000000000,0x4022000000000000,0x4024000000000000,0x4026000000000000,0x4028000000000000,0x402a000000000000,0x402c000000000000,0x402e000000000000,0x4030000000000000,0x4031000000000000,0x4032000000000000,0x4033000000000000,0x4034000000000000,0x4035000000000000,0x4036000000000000,0x4037000000000000,0x4038000000000000,0x4039000000000000,0x403a000000000000,0x403b000000000000,0x403c000000000000,0x403d000000000000,0x403e000000000000,0x403f000000000000,0x4040000000000000,0x4040800000000000,0x4041000000000000,0x4041800000000000,0x4042000000000000,0x4042800000000000,0x4043000000000000,0x4043800000000000,0x4044000000000000,0x4044800000000000,0x4045000000000000,0x4045800000000000,0x4046000000000000,0x4046800000000000,0x4047000000000000,0x4047800000000000,0x4048000000000000,0x4048800000000000,0x4049000000000000,0x4049800000000000,0x404a000000000000,0x404a800000000000,0x404b000000000000,0x404b800000000000,0x404c000000000000,0x404c800000000000,0x404d000000000000,0x404d800000000000,0x404e000000000000,0x404e800000000000,0x404f000000000000,0x404f800000000000,0x4050000000000000]},{\"out\":\"null\",\"v\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4010000000000000,0x4014000000000000,0x4018000000000000,0x401c000000000000,0x4020000000000000,0x4022000000000000,0x4024000000000000,0x4026000000000000,0x4028000000000000,0x402a000000000000,0x402c000000000000,0x402e000000000000,0x4030000000000000,0x4031000000000000,0x4032000000000000,0x4033000000000000,0x4034000000000000,0x4035000000000000,0x4036000000000000,0x4037000000000000,0x4038000000000000,0x4039000000000000,0x403a000000000000,0x403b000000000000,0x403c000000000000,0x403d000000000000,0x403e000000000000,0x403f000000000000,0x4040000000000000,0x4040800000000000,0x4041000000000000,0x4041800000000000,0x4042000000000000,0x4042800000000000,0x4043000000000000,0x4043800000000000,0x4044000000000000,0x4044800000000000,0x4045000000000000,0x4045800000000000,0x4046000000000000,0x4046800000000000,0x4047000000000000,0x4047800000000000,0x4048000000000000,0x4048800000000000,0x4049000000000000,0x4049800000000000,0x404a000000000000,0x404a800000000000,0x404b000000000000,0x404b800000000000,0x404c000000000000,0x404c800000000000,0x404d000000000000,0x404d800000000000,0x404e000000000000,0x404e800000000000,0x404f000000000000,0x404f800000000000,0x4050000000000000,0x4050400000000000]},{\"out\":\"{\\\"every\\\":0x3ff0000000000000,\\\"kind\\\":\\\"every\\\"}\",\"v\":{\"every\":0x3ff0000000000000}},{\"out\":\"{\\\"every\\\":0x4040000000000000,\\\"kind\\\":\\\"every\\\"}\",\"v\":{\"every\":0x4040000000000000}},{\"out\":\"null\",\"v\":{\"every\":0x4040800000000000}},{\"out\":\"null\",\"v\":{\"every\":0x0000000000000000}},{\"out\":\"null\",\"v\":{\"every\":0x4004000000000000}},{\"out\":\"null\",\"v\":{\"every\":\"2\"}},{\"out\":\"null\",\"v\":{\"every\":0x4000000000000000,\"extra\":0x3ff0000000000000}},{\"out\":\"{\\\"from\\\":0x3ff0000000000000,\\\"kind\\\":\\\"range\\\",\\\"to\\\":0x4008000000000000}\",\"v\":{\"from\":0x3ff0000000000000,\"to\":0x4008000000000000}},{\"out\":\"null\",\"v\":{\"from\":0x4008000000000000,\"to\":0x3ff0000000000000}},{\"out\":\"null\",\"v\":{\"from\":0x3ff0000000000000}},{\"out\":\"null\",\"v\":{\"to\":0x4000000000000000}},{\"out\":\"{\\\"from\\\":0x3ff0000000000000,\\\"kind\\\":\\\"range\\\",\\\"to\\\":0x4058c00000000000}\",\"v\":{\"from\":0x3ff0000000000000,\"to\":0x4058c00000000000}},{\"out\":\"null\",\"v\":{\"from\":0x0000000000000000,\"to\":0x4000000000000000}},{\"out\":\"null\",\"v\":{\"from\":0x3ff0000000000000,\"to\":0x4059000000000000}},{\"out\":\"null\",\"v\":{\"extra\":0x4008000000000000,\"from\":0x3ff0000000000000,\"to\":0x4000000000000000}},{\"out\":\"null\",\"v\":0x4045000000000000},{\"out\":\"null\",\"v\":true},{\"out\":\"null\",\"v\":\"2\"}],\"text\":[{\"expr\":null,\"out\":\"\\\"\\\"\"},{\"expr\":{\"kind\":\"list\",\"rounds\":[]},\"out\":\"\\\"any\\\"\"},{\"expr\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"out\":\"\\\"1, 3\\\"\"},{\"expr\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"out\":\"\\\"every 2\\\"\"},{\"expr\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4010000000000000},\"out\":\"\\\"2–4\\\"\"}]}",
+   "spec": {
+    "constants": "{\"OFFERS_PART\":\"offers\",\"OFFERS_PERMISSION\":\"offers\",\"OFFER_CARDS_MAX\":0x4060000000000000,\"OFFER_DEFER\":[\"prepSettle\"],\"OFFER_EFFECTS\":[\"funds\",\"pendingFunds\",\"freeRefresh\",\"layers\",\"item\",\"chess\"],\"OFFER_FILE_VERSION\":0x3ff0000000000000,\"OFFER_ICONS\":[\"funds\",\"layers\",\"item\",\"chess\",\"refresh\"],\"OFFER_NAMES\":[\"enemy\",\"player\"],\"OFFER_QUORUM\":[\"all\",\"majority\",\"none\"],\"OFFER_ROUND_MAX\":0x4058c00000000000,\"OFFER_TIMEOUT\":[\"auto\",\"bot\",\"skip\"],\"OFFER_WHEN\":[\"battleCheck\",\"prep\"]}",
+    "rounds": [
+     {
+      "v": null,
+      "out": "null"
+     },
+     {
+      "v": "any",
+      "out": "{\"kind\":\"list\",\"rounds\":[]}"
+     },
+     {
+      "v": "ANY",
+      "out": "null"
+     },
+     {
+      "v": " any",
+      "out": "null"
+     },
+     {
+      "v": "",
+      "out": "null"
+     },
+     {
+      "v": [],
+      "out": "null"
+     },
+     {
+      "v": [
+       1
+      ],
+      "out": "{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000]}"
+     },
+     {
+      "v": [
+       3,
+       1,
+       3,
+       2
+      ],
+      "out": "{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000]}"
+     },
+     {
+      "v": [
+       1,
+       99
+      ],
+      "out": "{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4058c00000000000]}"
+     },
+     {
+      "v": [
+       0
+      ],
+      "out": "null"
+     },
+     {
+      "v": [
+       100
+      ],
+      "out": "null"
+     },
+     {
+      "v": [
+       1.5
+      ],
+      "out": "null"
+     },
+     {
+      "v": [
+       "1"
+      ],
+      "out": "null"
+     },
+     {
+      "v": [
+       true
+      ],
+      "out": "null"
+     },
+     {
+      "v": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59,
+       60,
+       61,
+       62,
+       63,
+       64
+      ],
+      "out": "{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4010000000000000,0x4014000000000000,0x4018000000000000,0x401c000000000000,0x4020000000000000,0x4022000000000000,0x4024000000000000,0x4026000000000000,0x4028000000000000,0x402a000000000000,0x402c000000000000,0x402e000000000000,0x4030000000000000,0x4031000000000000,0x4032000000000000,0x4033000000000000,0x4034000000000000,0x4035000000000000,0x4036000000000000,0x4037000000000000,0x4038000000000000,0x4039000000000000,0x403a000000000000,0x403b000000000000,0x403c000000000000,0x403d000000000000,0x403e000000000000,0x403f000000000000,0x4040000000000000,0x4040800000000000,0x4041000000000000,0x4041800000000000,0x4042000000000000,0x4042800000000000,0x4043000000000000,0x4043800000000000,0x4044000000000000,0x4044800000000000,0x4045000000000000,0x4045800000000000,0x4046000000000000,0x4046800000000000,0x4047000000000000,0x4047800000000000,0x4048000000000000,0x4048800000000000,0x4049000000000000,0x4049800000000000,0x404a000000000000,0x404a800000000000,0x404b000000000000,0x404b800000000000,0x404c000000000000,0x404c800000000000,0x404d000000000000,0x404d800000000000,0x404e000000000000,0x404e800000000000,0x404f000000000000,0x404f800000000000,0x4050000000000000]}"
+     },
+     {
+      "v": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59,
+       60,
+       61,
+       62,
+       63,
+       64,
+       65
+      ],
+      "out": "null"
+     },
+     {
+      "v": {
+       "every": 1
+      },
+      "out": "{\"every\":0x3ff0000000000000,\"kind\":\"every\"}"
+     },
+     {
+      "v": {
+       "every": 32
+      },
+      "out": "{\"every\":0x4040000000000000,\"kind\":\"every\"}"
+     },
+     {
+      "v": {
+       "every": 33
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "every": 0
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "every": 2.5
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "every": "2"
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "every": 2,
+       "extra": 1
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "from": 1,
+       "to": 3
+      },
+      "out": "{\"from\":0x3ff0000000000000,\"kind\":\"range\",\"to\":0x4008000000000000}"
+     },
+     {
+      "v": {
+       "from": 3,
+       "to": 1
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "from": 1
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "to": 2
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "from": 1,
+       "to": 99
+      },
+      "out": "{\"from\":0x3ff0000000000000,\"kind\":\"range\",\"to\":0x4058c00000000000}"
+     },
+     {
+      "v": {
+       "from": 0,
+       "to": 2
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "from": 1,
+       "to": 100
+      },
+      "out": "null"
+     },
+     {
+      "v": {
+       "from": 1,
+       "to": 2,
+       "extra": 3
+      },
+      "out": "null"
+     },
+     {
+      "v": 42,
+      "out": "null"
+     },
+     {
+      "v": true,
+      "out": "null"
+     },
+     {
+      "v": "2",
+      "out": "null"
+     }
+    ],
+    "match": [
+     {
+      "expr": null,
+      "round": 0,
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": 1,
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": 2,
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": 3,
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": 4,
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": 5,
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": 6,
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": 1.5,
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": "2",
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": null,
+      "out": "false"
+     },
+     {
+      "expr": null,
+      "round": true,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": 0,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": 1,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": 2,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": 3,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": 4,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": 5,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": 6,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": 1.5,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": "2",
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": null,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "round": true,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": 0,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": 1,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": 2,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": 3,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": 4,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": 5,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": 6,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": 1.5,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": "2",
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": null,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "round": true,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": 0,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": 1,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": 2,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": 3,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": 4,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": 5,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": 6,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": 1.5,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": "2",
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": null,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "round": true,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": 0,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": 1,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": 2,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": 3,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": 4,
+      "out": "true"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": 5,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": 6,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": 1.5,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": "2",
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": null,
+      "out": "false"
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "round": true,
+      "out": "false"
+     }
+    ],
+    "text": [
+     {
+      "expr": null,
+      "out": "\"\""
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": []
+      },
+      "out": "\"any\""
+     },
+     {
+      "expr": {
+       "kind": "list",
+       "rounds": [
+        1,
+        3
+       ]
+      },
+      "out": "\"1, 3\""
+     },
+     {
+      "expr": {
+       "kind": "every",
+       "every": 2
+      },
+      "out": "\"every 2\""
+     },
+     {
+      "expr": {
+       "kind": "range",
+       "from": 2,
+       "to": 4
+      },
+      "out": "\"2–4\""
+     }
+    ],
+    "effects": [
+     {
+      "effect": null,
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply: not an object\""
+     },
+     {
+      "effect": 5,
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply: not an object\""
+     },
+     {
+      "effect": "x",
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply: not an object\""
+     },
+     {
+      "effect": [],
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply: not an object\""
+     },
+     {
+      "effect": {},
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply: one of funds, pendingFunds, freeRefresh, layers, item, chess\""
+     },
+     {
+      "effect": {
+       "funds": 0
+      },
+      "at": "cards[0].apply",
+      "out": "null"
+     },
+     {
+      "effect": {
+       "funds": 1000
+      },
+      "at": "cards[0].apply",
+      "out": "null"
+     },
+     {
+      "effect": {
+       "funds": 1001
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.funds: wrong value\""
+     },
+     {
+      "effect": {
+       "funds": -1
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.funds: wrong value\""
+     },
+     {
+      "effect": {
+       "funds": 1.5
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.funds: wrong value\""
+     },
+     {
+      "effect": {
+       "funds": "5"
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.funds: wrong value\""
+     },
+     {
+      "effect": {
+       "pendingFunds": 5
+      },
+      "at": "cards[0].apply",
+      "out": "null"
+     },
+     {
+      "effect": {
+       "freeRefresh": 1
+      },
+      "at": "cards[0].apply",
+      "out": "null"
+     },
+     {
+      "effect": {
+       "freeRefresh": 0
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.freeRefresh: wrong value\""
+     },
+     {
+      "effect": {
+       "freeRefresh": 6
+      },
+      "at": "cards[0].apply",
+      "out": "null"
+     },
+     {
+      "effect": {
+       "freeRefresh": 7
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.freeRefresh: wrong value\""
+     },
+     {
+      "effect": {
+       "layers": {
+        "bond": "b",
+        "count": 1
+       }
+      },
+      "at": "cards[0].apply",
+      "out": "null"
+     },
+     {
+      "effect": {
+       "layers": {
+        "bond": "b",
+        "count": 0
+       }
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.layers: wrong value\""
+     },
+     {
+      "effect": {
+       "layers": {
+        "bond": "b",
+        "count": 1000
+       }
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.layers: wrong value\""
+     },
+     {
+      "effect": {
+       "layers": {
+        "bond": 1,
+        "count": 1
+       }
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.layers: wrong value\""
+     },
+     {
+      "effect": {
+       "layers": {
+        "bond": "b",
+        "count": 1,
+        "extra": 1
+       }
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.layers: wrong value\""
+     },
+     {
+      "effect": {
+       "layers": {
+        "bond": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "count": 1
+       }
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.layers: wrong value\""
+     },
+     {
+      "effect": {
+       "layers": {
+        "bond": "b"
+       }
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.layers: wrong value\""
+     },
+     {
+      "effect": {
+       "item": ""
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.item: wrong value\""
+     },
+     {
+      "effect": {
+       "item": "  "
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.item: wrong value\""
+     },
+     {
+      "effect": {
+       "item": "a"
+      },
+      "at": "cards[0].apply",
+      "out": "null"
+     },
+     {
+      "effect": {
+       "item": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply.item: wrong value\""
+     },
+     {
+      "effect": {
+       "chess": "a"
+      },
+      "at": "cards[0].apply",
+      "out": "null"
+     },
+     {
+      "effect": {
+       "item": "a",
+       "funds": 1
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply: one of funds, pendingFunds, freeRefresh, layers, item, chess\""
+     },
+     {
+      "effect": {
+       "funds": 1,
+       "extra": 0
+      },
+      "at": "cards[0].apply",
+      "out": "\"cards[0].apply: one of funds, pendingFunds, freeRefresh, layers, item, chess\""
+     }
+    ],
+    "cards": [
+     {
+      "name": "readOfferCards",
+      "raw": null,
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"expected 1–128 cards\",\"path\":\"options.source\"}]}"
+     },
+     {
+      "name": "empty object",
+      "raw": {},
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"expected 1–128 cards\",\"path\":\"options.source\"}]}"
+     },
+     {
+      "name": "empty array",
+      "raw": [],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"expected 1–128 cards\",\"path\":\"options.source\"}]}"
+     },
+     {
+      "name": "too few",
+      "raw": [
+       {
+        "id": "a",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       }
+      ],
+      "offer": {
+       "slots": 2
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"expected 2–128 cards\",\"path\":\"options.source\"}]}"
+     },
+     {
+      "name": "one valid",
+      "raw": [
+       {
+        "id": "a",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds",
+        "apply": {
+         "funds": 5
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[{\"desc\":\"d\",\"effect\":{\"funds\":0x4014000000000000},\"icon\":\"funds\",\"id\":\"a\",\"name\":\"A\"}],\"problems\":[]}"
+     },
+     {
+      "name": "two valid via cards",
+      "raw": {
+       "cards": [
+        {
+         "id": "a",
+         "name": "A",
+         "desc": "d",
+         "icon": "funds"
+        },
+        {
+         "id": "b",
+         "name": "B",
+         "desc": "d",
+         "icon": "item"
+        }
+       ]
+      },
+      "offer": {
+       "slots": 2,
+       "apply": {
+        "item": "x"
+       }
+      },
+      "out": "{\"cards\":[{\"desc\":\"d\",\"effect\":{\"item\":\"x\"},\"icon\":\"funds\",\"id\":\"a\",\"name\":\"A\"},{\"desc\":\"d\",\"effect\":{\"item\":\"x\"},\"icon\":\"item\",\"id\":\"b\",\"name\":\"B\"}],\"problems\":[]}"
+     },
+     {
+      "name": "not object card",
+      "raw": [
+       5
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"card must be an object\",\"path\":\"cards[0]\"}]}"
+     },
+     {
+      "name": "bad id",
+      "raw": [
+       {
+        "id": "Bad",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds",
+        "apply": {
+         "funds": 1
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"unique card id required\",\"path\":\"cards[0].id\"}]}"
+     },
+     {
+      "name": "duplicate id",
+      "raw": [
+       {
+        "id": "a",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds",
+        "apply": {
+         "funds": 1
+        }
+       },
+       {
+        "id": "a",
+        "name": "B",
+        "desc": "d",
+        "icon": "funds",
+        "apply": {
+         "funds": 1
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"unique card id required\",\"path\":\"cards[1].id\"}]}"
+     },
+     {
+      "name": "name empty",
+      "raw": [
+       {
+        "id": "a",
+        "name": "  ",
+        "desc": "d",
+        "icon": "funds",
+        "apply": {
+         "funds": 1
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"nonempty text, at most 80 characters\",\"path\":\"cards[0].name\"}]}"
+     },
+     {
+      "name": "name 81",
+      "raw": [
+       {
+        "id": "a",
+        "name": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "desc": "d",
+        "icon": "funds",
+        "apply": {
+         "funds": 1
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"nonempty text, at most 80 characters\",\"path\":\"cards[0].name\"}]}"
+     },
+     {
+      "name": "name 80 emoji",
+      "raw": [
+       {
+        "id": "a",
+        "name": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+        "desc": "d",
+        "icon": "funds",
+        "apply": {
+         "funds": 1
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[{\"desc\":\"d\",\"effect\":{\"funds\":0x3ff0000000000000},\"icon\":\"funds\",\"id\":\"a\",\"name\":\"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀\"}],\"problems\":[]}"
+     },
+     {
+      "name": "name 82 emoji",
+      "raw": [
+       {
+        "id": "a",
+        "name": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+        "desc": "d",
+        "icon": "funds",
+        "apply": {
+         "funds": 1
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"nonempty text, at most 80 characters\",\"path\":\"cards[0].name\"}]}"
+     },
+     {
+      "name": "desc 241",
+      "raw": [
+       {
+        "id": "a",
+        "name": "A",
+        "desc": "ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "icon": "funds",
+        "apply": {
+         "funds": 1
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"nonempty text, at most 240 characters\",\"path\":\"cards[0].desc\"}]}"
+     },
+     {
+      "name": "bad icon",
+      "raw": [
+       {
+        "id": "a",
+        "name": "A",
+        "desc": "d",
+        "icon": "x",
+        "apply": {
+         "funds": 1
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"one of funds, layers, item, chess, refresh\",\"path\":\"cards[0].icon\"}]}"
+     },
+     {
+      "name": "bad apply",
+      "raw": [
+       {
+        "id": "a",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds",
+        "apply": {
+         "funds": 5000
+        }
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"cards[0].apply.funds: wrong value\",\"path\":\"cards[0].apply\"}]}"
+     },
+     {
+      "name": "no apply anywhere",
+      "raw": [
+       {
+        "id": "a",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"cards[0].apply: not an object\",\"path\":\"cards[0].apply\"}]}"
+     },
+     {
+      "name": "129 cards",
+      "raw": [
+       {
+        "id": "c0",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c1",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c2",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c3",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c4",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c5",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c6",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c7",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c8",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c9",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c10",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c11",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c12",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c13",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c14",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c15",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c16",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c17",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c18",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c19",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c20",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c21",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c22",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c23",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c24",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c25",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c26",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c27",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c28",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c29",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c30",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c31",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c32",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c33",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c34",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c35",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c36",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c37",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c38",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c39",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c40",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c41",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c42",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c43",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c44",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c45",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c46",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c47",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c48",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c49",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c50",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c51",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c52",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c53",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c54",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c55",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c56",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c57",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c58",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c59",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c60",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c61",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c62",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c63",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c64",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c65",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c66",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c67",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c68",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c69",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c70",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c71",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c72",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c73",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c74",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c75",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c76",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c77",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c78",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c79",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c80",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c81",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c82",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c83",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c84",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c85",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c86",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c87",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c88",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c89",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c90",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c91",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c92",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c93",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c94",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c95",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c96",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c97",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c98",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c99",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c100",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c101",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c102",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c103",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c104",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c105",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c106",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c107",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c108",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c109",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c110",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c111",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c112",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c113",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c114",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c115",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c116",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c117",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c118",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c119",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c120",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c121",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c122",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c123",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c124",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c125",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c126",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c127",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       },
+       {
+        "id": "c128",
+        "name": "A",
+        "desc": "d",
+        "icon": "funds"
+       }
+      ],
+      "offer": {
+       "slots": 1
+      },
+      "out": "{\"cards\":[],\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"expected 1–128 cards\",\"path\":\"options.source\"}]}"
+     }
+    ],
+    "files": [
+     {
+      "name": "null",
+      "raw": null,
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"offer: not a JSON object\",\"path\":\"offer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "number",
+      "raw": 5,
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"offer: not a JSON object\",\"path\":\"offer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "rel only",
+      "raw": null,
+      "rel": "window-a",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"window-a\\\": not a JSON object\",\"path\":\"\\\"window-a\\\"\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "minimal",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "full",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ],
+        "rounds": "any"
+       },
+       "windowSec": 30,
+       "quorum": "majority",
+       "onTimeout": "skip",
+       "defer": [
+        "prepSettle"
+       ],
+       "slots": 2,
+       "refresh": {
+        "perSlot": 1
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "apply": {
+        "funds": 10
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"apply\":{\"funds\":0x4024000000000000},\"defer\":[\"prepSettle\"],\"id\":\"draft\",\"onTimeout\":\"skip\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"majority\",\"refresh\":{\"perSlot\":0x3ff0000000000000},\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x4000000000000000,\"when\":{\"at\":[\"battleCheck\",\"prep\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x403e000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "rounds list and apply",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": [
+         "prep"
+        ],
+        "rounds": [
+         3,
+         1,
+         3
+        ]
+       },
+       "options": {
+        "source": "pools/cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"pools/cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"prep\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "offer missing",
+      "raw": {
+       "id": "draft",
+       "when": {
+        "at": "prep"
+       },
+       "options": {
+        "source": "c.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"offer\\\": undefined is not 1\",\"path\":\"offer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "offer null",
+      "raw": {
+       "offer": null,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"offer\\\": null is not 1\",\"path\":\"offer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "offer string",
+      "raw": {
+       "offer": "1",
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"offer\\\": \\\"1\\\" is not 1\",\"path\":\"offer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "offer 2",
+      "raw": {
+       "offer": 2,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"offer\\\": 2 is not 1\",\"path\":\"offer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "id missing",
+      "raw": {
+       "offer": 1,
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"id\\\" is 1–32 lower-case letters, digits and - (it names the window in messages and messages of the room)\",\"path\":\"id\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "id upper",
+      "raw": {
+       "offer": 1,
+       "id": "ABC",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"id\\\" is 1–32 lower-case letters, digits and - (it names the window in messages and messages of the room)\",\"path\":\"id\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "id padded",
+      "raw": {
+       "offer": 1,
+       "id": "  abc  ",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"abc\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "id one",
+      "raw": {
+       "offer": 1,
+       "id": "a",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"a\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "id 33",
+      "raw": {
+       "offer": 1,
+       "id": "abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"id\\\" is 1–32 lower-case letters, digits and - (it names the window in messages and messages of the room)\",\"path\":\"id\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "when missing",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when\\\" is { \\\"at\\\": [\\\"battleCheck\\\" | \\\"prep\\\", …], \\\"rounds\\\"?: … }\",\"path\":\"when\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "when null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": null,
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when\\\" is { \\\"at\\\": [\\\"battleCheck\\\" | \\\"prep\\\", …], \\\"rounds\\\"?: … }\",\"path\":\"when\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "when string",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": "prep",
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when\\\" is { \\\"at\\\": [\\\"battleCheck\\\" | \\\"prep\\\", …], \\\"rounds\\\"?: … }\",\"path\":\"when\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "when empty",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {},
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when.at\\\" is one or more of \\\"battleCheck\\\", \\\"prep\\\"\",\"path\":\"when.at\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "at empty",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": []
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when.at\\\" is one or more of \\\"battleCheck\\\", \\\"prep\\\"\",\"path\":\"when.at\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "at string",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "prep"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"prep\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "at both",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ]
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\",\"prep\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "at dup",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": [
+         "prep",
+         "prep"
+        ]
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when.at\\\" is one or more of \\\"battleCheck\\\", \\\"prep\\\"\",\"path\":\"when.at\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "at bad",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": [
+         "prep",
+         "x"
+        ]
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when.at\\\" is one or more of \\\"battleCheck\\\", \\\"prep\\\"\",\"path\":\"when.at\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "at null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": null
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when.at\\\" is one or more of \\\"battleCheck\\\", \\\"prep\\\"\",\"path\":\"when.at\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "rounds any",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "prep",
+        "rounds": "any"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"prep\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "rounds null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "prep",
+        "rounds": null
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_ROUNDS\",\"message\":\"\\\"when.rounds\\\" is a list of rounds 1–99, \\\"any\\\", { \\\"every\\\": N } or { \\\"from\\\": R, \\\"to\\\": R }\",\"path\":\"when.rounds\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "rounds nope",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "prep",
+        "rounds": "nope"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_ROUNDS\",\"message\":\"\\\"when.rounds\\\" is a list of rounds 1–99, \\\"any\\\", { \\\"every\\\": N } or { \\\"from\\\": R, \\\"to\\\": R }\",\"path\":\"when.rounds\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "rounds list",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "prep",
+        "rounds": [
+         5,
+         2
+        ]
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[0x4000000000000000,0x4014000000000000]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"prep\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[0x4000000000000000,0x4014000000000000]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "rounds every",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "prep",
+        "rounds": {
+         "every": 3
+        }
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"every\":0x4008000000000000,\"kind\":\"every\"},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"prep\"],\"rounds\":{\"every\":0x4008000000000000,\"kind\":\"every\"}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "when extra",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "prep",
+        "extra": 1
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"prep\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when.extra\\\" is not a field of \\\"when\\\" (ignored)\",\"path\":\"when.extra\"}]}"
+     },
+     {
+      "name": "window zero",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "windowSec": 0
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "window negative",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "windowSec": -1
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"windowSec\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\",\"path\":\"windowSec\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "window max",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "windowSec": 300
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x4072c00000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "window too big",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "windowSec": 301
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"windowSec\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\",\"path\":\"windowSec\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "window fraction",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "windowSec": 1.5
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"windowSec\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\",\"path\":\"windowSec\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "window string",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "windowSec": "5"
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"windowSec\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\",\"path\":\"windowSec\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "window null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "windowSec": null
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"windowSec\\\" is 0–300 whole seconds (0 opens no window and holds nothing back)\",\"path\":\"windowSec\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "quorum all",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "quorum": "all"
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"all\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "quorum upper",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "quorum": "ALL"
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"quorum\\\" is one of \\\"all\\\", \\\"majority\\\", \\\"none\\\"\",\"path\":\"quorum\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "quorum number",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "quorum": 5
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"quorum\\\" is one of \\\"all\\\", \\\"majority\\\", \\\"none\\\"\",\"path\":\"quorum\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "quorum null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "quorum": null
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"quorum\\\" is one of \\\"all\\\", \\\"majority\\\", \\\"none\\\"\",\"path\":\"quorum\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "timeout bot",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "onTimeout": "bot"
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"bot\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "timeout later",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "onTimeout": "later"
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"onTimeout\\\" is one of \\\"auto\\\", \\\"bot\\\", \\\"skip\\\"\",\"path\":\"onTimeout\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "defer ok",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "defer": [
+        "prepSettle"
+       ]
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[\"prepSettle\"],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "defer empty",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "defer": []
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "defer dup",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "defer": [
+        "prepSettle",
+        "prepSettle"
+       ]
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"defer\\\" is a list of \\\"prepSettle\\\" (the batches the host holds back while the window is open)\",\"path\":\"defer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "defer string",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "defer": "prepSettle"
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"defer\\\" is a list of \\\"prepSettle\\\" (the batches the host holds back while the window is open)\",\"path\":\"defer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "defer bad",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "defer": [
+        "x"
+       ]
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"defer\\\" is a list of \\\"prepSettle\\\" (the batches the host holds back while the window is open)\",\"path\":\"defer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "defer null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "defer": null
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"defer\\\" is a list of \\\"prepSettle\\\" (the batches the host holds back while the window is open)\",\"path\":\"defer\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "slots one",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "slots": 1
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "slots zero",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "slots": 0
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"slots\\\" is 1–6 (the same cap as the host's own pick-one offers)\",\"path\":\"slots\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "slots max",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "slots": 6
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x4018000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "slots too big",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "slots": 7
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"slots\\\" is 1–6 (the same cap as the host's own pick-one offers)\",\"path\":\"slots\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "slots fraction",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "slots": 1.5
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"slots\\\" is 1–6 (the same cap as the host's own pick-one offers)\",\"path\":\"slots\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "slots null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "slots": null
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"slots\\\" is 1–6 (the same cap as the host's own pick-one offers)\",\"path\":\"slots\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "refresh zero",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "refresh": {
+        "perSlot": 0
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":{\"perSlot\":0x0000000000000000},\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "refresh two",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "refresh": {
+        "perSlot": 2
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":{\"perSlot\":0x4000000000000000},\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "refresh three",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "refresh": {
+        "perSlot": 3
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"refresh\\\" is { \\\"perSlot\\\": 0–2 } (how many times a player may redraw one slot)\",\"path\":\"refresh\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "refresh extra",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "refresh": {
+        "perSlot": 1,
+        "extra": 1
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"refresh\\\" is { \\\"perSlot\\\": 0–2 } (how many times a player may redraw one slot)\",\"path\":\"refresh\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "refresh empty",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "refresh": {}
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"refresh\\\" is { \\\"perSlot\\\": 0–2 } (how many times a player may redraw one slot)\",\"path\":\"refresh\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "refresh number",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "refresh": 5
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"refresh\\\" is { \\\"perSlot\\\": 0–2 } (how many times a player may redraw one slot)\",\"path\":\"refresh\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "refresh null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "refresh": null
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"refresh\\\" is { \\\"perSlot\\\": 0–2 } (how many times a player may redraw one slot)\",\"path\":\"refresh\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "shared object",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "shared": {}
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"shared option pools are not supported\",\"path\":\"shared\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "shared null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "shared": null
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"shared option pools are not supported\",\"path\":\"shared\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "options null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": null
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options\\\" is { \\\"source\\\": \\\"<file inside the plugin folder>\\\" }\",\"path\":\"options\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "options empty",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {}
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options\\\" is { \\\"source\\\": \\\"<file inside the plugin folder>\\\" }\",\"path\":\"options\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "options blank",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": ""
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options\\\" is { \\\"source\\\": \\\"<file inside the plugin folder>\\\" }\",\"path\":\"options\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "options padded",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "  a.json  "
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"a.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "options dotdot",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "../x.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options.source\\\": \\\"../x.json\\\" is not a path inside the plugin folder\",\"path\":\"options.source\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "options absolute",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "/x.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options.source\\\": \\\"/x.json\\\" is not a path inside the plugin folder\",\"path\":\"options.source\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "options backslash",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "a\\x.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options.source\\\": \\\"a\\\\\\\\x.json\\\" is not a path inside the plugin folder\",\"path\":\"options.source\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "options colon",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "C:x.json"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options.source\\\": \\\"C:x.json\\\" is not a path inside the plugin folder\",\"path\":\"options.source\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "options txt",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "a.txt"
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options.source\\\": a.txt is not a .json file\",\"path\":\"options.source\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "options tiers",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "a.json",
+        "tiers": [
+         1
+        ]
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"a.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options.tiers\\\" is not read by this build (rounds pick the window: \\\"when.rounds\\\")\",\"path\":\"options.tiers\"}]}"
+     },
+     {
+      "name": "options extra",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "a.json",
+        "extra": 1
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"a.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options.extra\\\" is not a field of \\\"options\\\" (ignored)\",\"path\":\"options.extra\"}]}"
+     },
+     {
+      "name": "options string",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": "a.json"
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options\\\" is { \\\"source\\\": \\\"<file inside the plugin folder>\\\" }\",\"path\":\"options\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "apply null",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "apply": null
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"apply\\\": apply: not an object (a pick applies one effect primitive, never code)\",\"path\":\"apply\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "apply funds",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "apply": {
+        "funds": 5
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"apply\":{\"funds\":0x4014000000000000},\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "apply too big",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "apply": {
+        "funds": 1001
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"apply\\\": apply.funds: wrong value (a pick applies one effect primitive, never code)\",\"path\":\"apply\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "apply empty",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "apply": {}
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":null,\"problems\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"apply\\\": apply: one of funds, pendingFunds, freeRefresh, layers, item, chess (a pick applies one effect primitive, never code)\",\"path\":\"apply\"}],\"warnings\":[]}"
+     },
+     {
+      "name": "apply layers",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "apply": {
+        "layers": {
+         "bond": "b",
+         "count": 2
+        }
+       }
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"apply\":{\"layers\":{\"bond\":\"b\",\"count\":0x4000000000000000}},\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     },
+     {
+      "name": "top extra",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       },
+       "extra": true
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"extra\\\" is not a field of an offer (ignored)\",\"path\":\"extra\"}]}"
+     },
+     {
+      "name": "warnings only",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "prep",
+        "extra": 1
+       },
+       "options": {
+        "source": "a.json",
+        "tiers": [
+         1
+        ]
+       },
+       "note": "x"
+      },
+      "rel": "",
+      "pluginId": "",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"a.json\"},\"pluginId\":\"\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"prep\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"when.extra\\\" is not a field of \\\"when\\\" (ignored)\",\"path\":\"when.extra\"},{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"options.tiers\\\" is not read by this build (rounds pick the window: \\\"when.rounds\\\")\",\"path\":\"options.tiers\"},{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"\\\"note\\\" is not a field of an offer (ignored)\",\"path\":\"note\"}]}"
+     },
+     {
+      "name": "rel and plugin",
+      "raw": {
+       "offer": 1,
+       "id": "draft",
+       "when": {
+        "at": "battleCheck"
+       },
+       "options": {
+        "source": "cards.json"
+       }
+      },
+      "rel": "win-a",
+      "pluginId": "demo-plugin",
+      "out": "{\"offer\":{\"defer\":[],\"id\":\"draft\",\"onTimeout\":\"auto\",\"options\":{\"source\":\"cards.json\"},\"pluginId\":\"demo-plugin\",\"quorum\":\"none\",\"refresh\":null,\"rel\":\"win-a\",\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"shared\":null,\"slots\":0x3ff0000000000000,\"when\":{\"at\":[\"battleCheck\"],\"rounds\":{\"kind\":\"list\",\"rounds\":[]}},\"windowSec\":0x0000000000000000},\"problems\":[],\"warnings\":[]}"
+     }
+    ],
+    "at": [
+     {
+      "offer": null,
+      "q": {
+       "at": "prep",
+       "round": 1
+      },
+      "out": "false"
+     },
+     {
+      "offer": null,
+      "q": {
+       "at": "prep",
+       "round": 2
+      },
+      "out": "false"
+     },
+     {
+      "offer": null,
+      "q": {
+       "at": "prep",
+       "round": 4
+      },
+      "out": "false"
+     },
+     {
+      "offer": null,
+      "q": {
+       "at": "prep",
+       "round": 5
+      },
+      "out": "false"
+     },
+     {
+      "offer": null,
+      "q": {
+       "at": "prep",
+       "round": 1.5
+      },
+      "out": "false"
+     },
+     {
+      "offer": null,
+      "q": {
+       "at": "battleCheck",
+       "round": 3
+      },
+      "out": "false"
+     },
+     {
+      "offer": null,
+      "q": {
+       "at": "other",
+       "round": 3
+      },
+      "out": "false"
+     },
+     {
+      "offer": null,
+      "q": {
+       "at": "battleCheck",
+       "round": 0
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 1
+      },
+      "out": "true"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 2
+      },
+      "out": "true"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 4
+      },
+      "out": "true"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 5
+      },
+      "out": "true"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 1.5
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "q": {
+       "at": "battleCheck",
+       "round": 3
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "q": {
+       "at": "other",
+       "round": 3
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "q": {
+       "at": "battleCheck",
+       "round": 0
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "every",
+        "every": 2
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 1
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "every",
+        "every": 2
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 2
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "every",
+        "every": 2
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 4
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "every",
+        "every": 2
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 5
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "every",
+        "every": 2
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 1.5
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "every",
+        "every": 2
+       }
+      },
+      "q": {
+       "at": "battleCheck",
+       "round": 3
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "every",
+        "every": 2
+       }
+      },
+      "q": {
+       "at": "other",
+       "round": 3
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "every",
+        "every": 2
+       }
+      },
+      "q": {
+       "at": "battleCheck",
+       "round": 0
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "range",
+        "from": 2,
+        "to": 4
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 1
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "range",
+        "from": 2,
+        "to": 4
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 2
+      },
+      "out": "true"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "range",
+        "from": 2,
+        "to": 4
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 4
+      },
+      "out": "true"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "range",
+        "from": 2,
+        "to": 4
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 5
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "range",
+        "from": 2,
+        "to": 4
+       }
+      },
+      "q": {
+       "at": "prep",
+       "round": 1.5
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "range",
+        "from": 2,
+        "to": 4
+       }
+      },
+      "q": {
+       "at": "battleCheck",
+       "round": 3
+      },
+      "out": "true"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "range",
+        "from": 2,
+        "to": 4
+       }
+      },
+      "q": {
+       "at": "other",
+       "round": 3
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep",
+         "battleCheck"
+        ]
+       },
+       "rounds": {
+        "kind": "range",
+        "from": 2,
+        "to": 4
+       }
+      },
+      "q": {
+       "at": "battleCheck",
+       "round": 0
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": null
+      },
+      "q": {
+       "at": "prep",
+       "round": 1
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": null
+      },
+      "q": {
+       "at": "prep",
+       "round": 2
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": null
+      },
+      "q": {
+       "at": "prep",
+       "round": 4
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": null
+      },
+      "q": {
+       "at": "prep",
+       "round": 5
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": null
+      },
+      "q": {
+       "at": "prep",
+       "round": 1.5
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": null
+      },
+      "q": {
+       "at": "battleCheck",
+       "round": 3
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": null
+      },
+      "q": {
+       "at": "other",
+       "round": 3
+      },
+      "out": "false"
+     },
+     {
+      "offer": {
+       "when": {
+        "at": [
+         "prep"
+        ]
+       },
+       "rounds": null
+      },
+      "q": {
+       "at": "battleCheck",
+       "round": 0
+      },
+      "out": "false"
+     }
+    ],
+    "ats": [
+     {
+      "plugins": [
+       {
+        "id": "plug-a",
+        "offers": [
+         {
+          "when": {
+           "at": [
+            "prep"
+           ]
+          },
+          "rounds": {
+           "kind": "list",
+           "rounds": []
+          }
+         },
+         {
+          "when": {
+           "at": [
+            "battleCheck"
+           ]
+          },
+          "rounds": {
+           "kind": "range",
+           "from": 2,
+           "to": 3
+          }
+         }
+        ]
+       },
+       {
+        "pluginId": "plug-b",
+        "offers": [
+         {
+          "when": {
+           "at": [
+            "prep"
+           ]
+          },
+          "rounds": {
+           "kind": "list",
+           "rounds": [
+            2
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "pluginId": "plug-c",
+        "when": {
+         "at": [
+          "prep"
+         ]
+        },
+        "rounds": {
+         "kind": "list",
+         "rounds": [
+          1,
+          3
+         ]
+        }
+       },
+       {
+        "pluginId": "plug-d",
+        "when": {
+         "at": [
+          "prep"
+         ]
+        },
+        "rounds": {
+         "kind": "every",
+         "every": 2
+        }
+       },
+       {
+        "id": "plug-e"
+       },
+       null,
+       5
+      ],
+      "q": {
+       "at": "prep",
+       "round": 2
+      },
+      "out": "[{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"pluginId\":\"plug-a\"},{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[0x4000000000000000]},\"when\":{\"at\":[\"prep\"]}},\"pluginId\":\"plug-b\"},{\"offer\":{\"pluginId\":\"plug-d\",\"rounds\":{\"every\":0x4000000000000000,\"kind\":\"every\"},\"when\":{\"at\":[\"prep\"]}},\"pluginId\":\"plug-d\"}]"
+     },
+     {
+      "plugins": [
+       {
+        "id": "plug-a",
+        "offers": [
+         {
+          "when": {
+           "at": [
+            "prep"
+           ]
+          },
+          "rounds": {
+           "kind": "list",
+           "rounds": []
+          }
+         },
+         {
+          "when": {
+           "at": [
+            "battleCheck"
+           ]
+          },
+          "rounds": {
+           "kind": "range",
+           "from": 2,
+           "to": 3
+          }
+         }
+        ]
+       },
+       {
+        "pluginId": "plug-b",
+        "offers": [
+         {
+          "when": {
+           "at": [
+            "prep"
+           ]
+          },
+          "rounds": {
+           "kind": "list",
+           "rounds": [
+            2
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "pluginId": "plug-c",
+        "when": {
+         "at": [
+          "prep"
+         ]
+        },
+        "rounds": {
+         "kind": "list",
+         "rounds": [
+          1,
+          3
+         ]
+        }
+       },
+       {
+        "pluginId": "plug-d",
+        "when": {
+         "at": [
+          "prep"
+         ]
+        },
+        "rounds": {
+         "kind": "every",
+         "every": 2
+        }
+       },
+       {
+        "id": "plug-e"
+       },
+       null,
+       5
+      ],
+      "q": {
+       "at": "battleCheck",
+       "round": 2
+      },
+      "out": "[{\"offer\":{\"rounds\":{\"from\":0x4000000000000000,\"kind\":\"range\",\"to\":0x4008000000000000},\"when\":{\"at\":[\"battleCheck\"]}},\"pluginId\":\"plug-a\"}]"
+     },
+     {
+      "plugins": [
+       {
+        "id": "plug-a",
+        "offers": [
+         {
+          "when": {
+           "at": [
+            "prep"
+           ]
+          },
+          "rounds": {
+           "kind": "list",
+           "rounds": []
+          }
+         },
+         {
+          "when": {
+           "at": [
+            "battleCheck"
+           ]
+          },
+          "rounds": {
+           "kind": "range",
+           "from": 2,
+           "to": 3
+          }
+         }
+        ]
+       },
+       {
+        "pluginId": "plug-b",
+        "offers": [
+         {
+          "when": {
+           "at": [
+            "prep"
+           ]
+          },
+          "rounds": {
+           "kind": "list",
+           "rounds": [
+            2
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "pluginId": "plug-c",
+        "when": {
+         "at": [
+          "prep"
+         ]
+        },
+        "rounds": {
+         "kind": "list",
+         "rounds": [
+          1,
+          3
+         ]
+        }
+       },
+       {
+        "pluginId": "plug-d",
+        "when": {
+         "at": [
+          "prep"
+         ]
+        },
+        "rounds": {
+         "kind": "every",
+         "every": 2
+        }
+       },
+       {
+        "id": "plug-e"
+       },
+       null,
+       5
+      ],
+      "q": {
+       "at": "prep",
+       "round": 3
+      },
+      "out": "[{\"offer\":{\"rounds\":{\"kind\":\"list\",\"rounds\":[]},\"when\":{\"at\":[\"prep\"]}},\"pluginId\":\"plug-a\"},{\"offer\":{\"pluginId\":\"plug-c\",\"rounds\":{\"kind\":\"list\",\"rounds\":[0x3ff0000000000000,0x4008000000000000]},\"when\":{\"at\":[\"prep\"]}},\"pluginId\":\"plug-c\"}]"
+     },
+     {
+      "plugins": null,
+      "q": {
+       "at": "prep",
+       "round": 1
+      },
+      "out": "[]"
+     }
+    ],
+    "problem": [
+     "{\"code\":\"PLUGIN_OFFER_SHAPE\",\"message\":\"m\",\"path\":\"p\"}"
+    ]
+   }
+  }
+ ]
+}

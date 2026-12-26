@@ -1,0 +1,537 @@
+{
+ "checks": [
+  {
+   "name": "workshopsitemodules",
+   "spec": {
+    "cases": [
+     {
+      "fn": "meta",
+      "name": "no-decl",
+      "pack": {}
+     },
+     {
+      "fn": "meta",
+      "name": "no-dir",
+      "pack": {
+       "server": {
+        "meta": {
+         "module": "meta.mjs"
+        }
+       }
+      },
+      "dir": ""
+     },
+     {
+      "fn": "meta",
+      "name": "outside",
+      "pack": {
+       "server": {
+        "meta": {
+         "module": "../meta.mjs"
+        }
+       }
+      }
+     },
+     {
+      "fn": "meta",
+      "name": "missing",
+      "pack": {
+       "server": {
+        "meta": {
+         "module": "nope.mjs"
+        }
+       }
+      }
+     },
+     {
+      "fn": "meta",
+      "name": "ok",
+      "pack": {
+       "server": {
+        "meta": {
+         "module": "meta.mjs"
+        }
+       }
+      }
+     },
+     {
+      "fn": "battle",
+      "name": "outside",
+      "pack": {
+       "server": {
+        "battle": {
+         "module": "../b.mjs"
+        }
+       }
+      }
+     },
+     {
+      "fn": "battle",
+      "name": "ok",
+      "pack": {
+       "server": {
+        "battle": {
+         "module": "hook.mjs"
+        }
+       }
+      }
+     },
+     {
+      "fn": "room",
+      "name": "missing",
+      "pack": {
+       "server": {
+        "room": {
+         "module": "nope.mjs"
+        }
+       }
+      }
+     },
+     {
+      "fn": "room",
+      "name": "ok",
+      "pack": {
+       "server": {
+        "room": {
+         "module": "hook.mjs"
+        }
+       }
+      }
+     },
+     {
+      "fn": "modules",
+      "name": "empty",
+      "pack": {
+       "server": {
+        "modules": []
+       }
+      }
+     },
+     {
+      "fn": "modules",
+      "name": "outside",
+      "pack": {
+       "server": {
+        "modules": [
+         {
+          "id": "a",
+          "entry": "../a.mjs"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "fn": "modules",
+      "name": "missing",
+      "pack": {
+       "server": {
+        "modules": [
+         {
+          "id": "a",
+          "entry": "nope.mjs"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "fn": "modules",
+      "name": "ok",
+      "pack": {
+       "server": {
+        "modules": [
+         {
+          "id": "a",
+          "entry": "hook.mjs"
+         },
+         {
+          "id": "b",
+          "entry": "meta.mjs"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "fn": "modules",
+      "name": "second-bad",
+      "pack": {
+       "server": {
+        "modules": [
+         {
+          "id": "a",
+          "entry": "hook.mjs"
+         },
+         {
+          "id": "b",
+          "entry": "nope.mjs"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "dir": "/w/p",
+    "files": {
+     "/w/p/hook.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/meta.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/i18n/en.json": {
+      "isFile": true,
+      "text": "{\"hello\":\"Hello\"}"
+     },
+     "/w/p/i18n/zh.json": {
+      "isFile": true,
+      "text": "{\"hello\":\"你好\"}"
+     },
+     "/w/p/i18n/array.json": {
+      "isFile": true,
+      "text": "[]"
+     },
+     "/w/p/i18n/meta.json": {
+      "isFile": true,
+      "text": "{\"_meta\":1,\"hello\":\"x\"}"
+     },
+     "/w/p/i18n/number.json": {
+      "isFile": true,
+      "text": "{\"hello\":5}"
+     },
+     "/w/p/i18n/bad.json": {
+      "isFile": true,
+      "text": "{ nope"
+     },
+     "/w/p/assets/fx.json": {
+      "isFile": true,
+      "text": "{\"groups\":{\"a\":{}}}"
+     },
+     "/w/p/assets/nogroups.json": {
+      "isFile": true,
+      "text": "{\"groups2\":{}}"
+     },
+     "/w/p/assets/array.json": {
+      "isFile": true,
+      "text": "[]"
+     },
+     "/w/p/assets/groupsarray.json": {
+      "isFile": true,
+      "text": "{\"groups\":[]}"
+     },
+     "/w/p/assets/bad.json": {
+      "isFile": true,
+      "text": "{ nope"
+     }
+    }
+   },
+   "out": "[[],[],[{\"code\":\"META_BAD_PATH\",\"reason\":\"server.meta.module \\\"../meta.mjs\\\" must resolve inside the pack\"}],[{\"code\":\"META_BAD_MODULE\",\"reason\":\"server.meta.module \\\"nope.mjs\\\" is not a readable file inside the pack\"}],[],[{\"code\":\"BATTLE_BAD_PATH\",\"reason\":\"server.battle.module \\\"../b.mjs\\\" must resolve inside the pack\"}],[],[{\"code\":\"ROOM_BAD_MODULE\",\"reason\":\"server.room.module \\\"nope.mjs\\\" is not a readable file inside the pack\"}],[],[],[{\"code\":\"MODULES_BAD_ENTRY\",\"reason\":\"server.modules[\\\"a\\\"].entry \\\"../a.mjs\\\" must resolve inside the pack\"}],[{\"code\":\"MODULES_BAD_ENTRY\",\"reason\":\"server.modules[\\\"a\\\"].entry \\\"nope.mjs\\\" is not a readable file inside the pack\"}],[],[{\"code\":\"MODULES_BAD_ENTRY\",\"reason\":\"server.modules[\\\"b\\\"].entry \\\"nope.mjs\\\" is not a readable file inside the pack\"}]]"
+  },
+  {
+   "name": "workshopi18nissues",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-decl",
+      "pack": {}
+     },
+     {
+      "name": "no-dir",
+      "pack": {
+       "i18n": {
+        "en": "i18n/en.json"
+       }
+      },
+      "dir": ""
+     },
+     {
+      "name": "outside",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "../en.json"
+       }
+      }
+     },
+     {
+      "name": "missing",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "i18n/nope.json"
+       }
+      }
+     },
+     {
+      "name": "bad-json",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "i18n/bad.json"
+       }
+      }
+     },
+     {
+      "name": "array",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "i18n/array.json"
+       }
+      }
+     },
+     {
+      "name": "meta-key",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "i18n/meta.json"
+       }
+      }
+     },
+     {
+      "name": "number-value",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "i18n/number.json"
+       }
+      }
+     },
+     {
+      "name": "ok",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "i18n/en.json"
+       }
+      }
+     },
+     {
+      "name": "ok-two-langs",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "i18n/en.json",
+        "zh": "i18n/zh.json"
+       }
+      }
+     },
+     {
+      "name": "base-conflict",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "i18n/en.json"
+       }
+      },
+      "base": {
+       "hello": "Official"
+      }
+     },
+     {
+      "name": "second-lang-bad",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "i18n/en.json",
+        "zh": "i18n/nope.json"
+       }
+      }
+     }
+    ],
+    "dir": "/w/p",
+    "files": {
+     "/w/p/hook.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/meta.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/i18n/en.json": {
+      "isFile": true,
+      "text": "{\"hello\":\"Hello\"}"
+     },
+     "/w/p/i18n/zh.json": {
+      "isFile": true,
+      "text": "{\"hello\":\"你好\"}"
+     },
+     "/w/p/i18n/array.json": {
+      "isFile": true,
+      "text": "[]"
+     },
+     "/w/p/i18n/meta.json": {
+      "isFile": true,
+      "text": "{\"_meta\":1,\"hello\":\"x\"}"
+     },
+     "/w/p/i18n/number.json": {
+      "isFile": true,
+      "text": "{\"hello\":5}"
+     },
+     "/w/p/i18n/bad.json": {
+      "isFile": true,
+      "text": "{ nope"
+     },
+     "/w/p/assets/fx.json": {
+      "isFile": true,
+      "text": "{\"groups\":{\"a\":{}}}"
+     },
+     "/w/p/assets/nogroups.json": {
+      "isFile": true,
+      "text": "{\"groups2\":{}}"
+     },
+     "/w/p/assets/array.json": {
+      "isFile": true,
+      "text": "[]"
+     },
+     "/w/p/assets/groupsarray.json": {
+      "isFile": true,
+      "text": "{\"groups\":[]}"
+     },
+     "/w/p/assets/bad.json": {
+      "isFile": true,
+      "text": "{ nope"
+     }
+    }
+   },
+   "out": "[[],[],[{\"code\":\"I18N_BAD_FILE\",\"reason\":\"i18n[\\\"en\\\"] must resolve inside the pack (got \\\"../en.json\\\")\"}],[{\"code\":\"I18N_BAD_FILE\",\"reason\":\"i18n[\\\"en\\\"] is declared in pack.json but \\\"i18n/nope.json\\\" is missing from the pack\"}],[{\"code\":\"I18N_BAD_FILE\",\"reason\":\"i18n[\\\"en\\\"] (\\\"i18n/bad.json\\\") is not readable JSON: parse failed\"}],[{\"code\":\"I18N_BAD_FILE\",\"reason\":\"i18n[\\\"en\\\"] must be a JSON object of { \\\"<msgid>\\\": \\\"<translation>\\\" } (got an array)\"}],[{\"code\":\"I18N_BAD_KEY\",\"reason\":\"i18n[\\\"en\\\"]: \\\"_meta\\\" is not a valid msgid (a non-empty key that does not start with \\\"_\\\" — the \\\"_\\\"-prefixed keys are a language file's metadata block)\"}],[{\"code\":\"I18N_BAD_VALUE\",\"reason\":\"i18n[\\\"en\\\"]: \\\"hello\\\" must map to a string (got number) — t() would print the raw value, and the broken interface could never be traced back to this pack\"}],[],[],[],[{\"code\":\"I18N_BAD_FILE\",\"reason\":\"i18n[\\\"zh\\\"] is declared in pack.json but \\\"i18n/nope.json\\\" is missing from the pack\"}]]"
+  },
+  {
+   "name": "workshopfxmanifest",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-manifest",
+      "pack": {}
+     },
+     {
+      "name": "no-dir",
+      "pack": {
+       "fx": {
+        "manifest": "fx.json"
+       }
+      },
+      "dir": ""
+     },
+     {
+      "name": "outside",
+      "pack": {
+       "fx": {
+        "manifest": "../fx.json"
+       }
+      }
+     },
+     {
+      "name": "missing",
+      "pack": {
+       "fx": {
+        "manifest": "nope.json"
+       }
+      }
+     },
+     {
+      "name": "bad-json",
+      "pack": {
+       "fx": {
+        "manifest": "bad.json"
+       }
+      }
+     },
+     {
+      "name": "array",
+      "pack": {
+       "fx": {
+        "manifest": "array.json"
+       }
+      }
+     },
+     {
+      "name": "no-groups",
+      "pack": {
+       "fx": {
+        "manifest": "nogroups.json"
+       }
+      }
+     },
+     {
+      "name": "groups-array",
+      "pack": {
+       "fx": {
+        "manifest": "groupsarray.json"
+       }
+      }
+     },
+     {
+      "name": "ok",
+      "pack": {
+       "fx": {
+        "manifest": "fx.json"
+       }
+      }
+     }
+    ],
+    "dir": "/w/p",
+    "files": {
+     "/w/p/hook.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/meta.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/i18n/en.json": {
+      "isFile": true,
+      "text": "{\"hello\":\"Hello\"}"
+     },
+     "/w/p/i18n/zh.json": {
+      "isFile": true,
+      "text": "{\"hello\":\"你好\"}"
+     },
+     "/w/p/i18n/array.json": {
+      "isFile": true,
+      "text": "[]"
+     },
+     "/w/p/i18n/meta.json": {
+      "isFile": true,
+      "text": "{\"_meta\":1,\"hello\":\"x\"}"
+     },
+     "/w/p/i18n/number.json": {
+      "isFile": true,
+      "text": "{\"hello\":5}"
+     },
+     "/w/p/i18n/bad.json": {
+      "isFile": true,
+      "text": "{ nope"
+     },
+     "/w/p/assets/fx.json": {
+      "isFile": true,
+      "text": "{\"groups\":{\"a\":{}}}"
+     },
+     "/w/p/assets/nogroups.json": {
+      "isFile": true,
+      "text": "{\"groups2\":{}}"
+     },
+     "/w/p/assets/array.json": {
+      "isFile": true,
+      "text": "[]"
+     },
+     "/w/p/assets/groupsarray.json": {
+      "isFile": true,
+      "text": "{\"groups\":[]}"
+     },
+     "/w/p/assets/bad.json": {
+      "isFile": true,
+      "text": "{ nope"
+     }
+    }
+   },
+   "out": "[[],[],[{\"code\":\"FX_BAD_MANIFEST\",\"reason\":\"fx.manifest \\\"../fx.json\\\" must resolve inside the pack's own assets/ folder\"}],[{\"code\":\"FX_MANIFEST_BAD\",\"reason\":\"fx.manifest is declared in pack.json but \\\"assets/nope.json\\\" is missing from the pack\"}],[{\"code\":\"FX_MANIFEST_BAD\",\"reason\":\"fx.manifest (\\\"assets/bad.json\\\") is not readable JSON: parse failed\"}],[{\"code\":\"FX_MANIFEST_BAD\",\"reason\":\"fx.manifest (\\\"assets/array.json\\\") must be a JSON object with a \\\"groups\\\" table — it is the fx file list the client reads\"}],[{\"code\":\"FX_MANIFEST_BAD\",\"reason\":\"fx.manifest (\\\"assets/nogroups.json\\\") must be a JSON object with a \\\"groups\\\" table — it is the fx file list the client reads\"}],[{\"code\":\"FX_MANIFEST_BAD\",\"reason\":\"fx.manifest (\\\"assets/groupsarray.json\\\") must be a JSON object with a \\\"groups\\\" table — it is the fx file list the client reads\"}],[]]"
+  }
+ ]
+}

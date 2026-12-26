@@ -1,0 +1,558 @@
+{
+ "checks": [
+  {
+   "name": "workshopassets",
+   "spec": {
+    "assets": [
+     {
+      "name": "no-decl",
+      "pack": {},
+      "packDir": "/w/p"
+     },
+     {
+      "name": "no-dir",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": ""
+     },
+     {
+      "name": "container-missing",
+      "pack": {
+       "assets": {
+        "container": "res/nope.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "manifest-missing",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/nope.json"
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "outside",
+      "pack": {
+       "assets": {
+        "container": "../pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "sidecar-missing",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p",
+      "files": {
+       "/w/p/res/pack.zip": {
+        "isFile": true,
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+       },
+       "/w/p/res/manifest.json": {
+        "isFile": true
+       }
+      }
+     },
+     {
+      "name": "sidecar-garbled",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p",
+      "files": {
+       "/w/p/res/pack.zip": {
+        "isFile": true,
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+       },
+       "/w/p/res/pack.zip.sha256": {
+        "isFile": true,
+        "text": "not a digest"
+       },
+       "/w/p/res/manifest.json": {
+        "isFile": true
+       }
+      }
+     },
+     {
+      "name": "hash-throws",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p",
+      "files": {
+       "/w/p/res/pack.zip": {
+        "isFile": true,
+        "hashThrows": "EIO"
+       },
+       "/w/p/res/pack.zip.sha256": {
+        "isFile": true,
+        "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+       },
+       "/w/p/res/manifest.json": {
+        "isFile": true
+       }
+      }
+     },
+     {
+      "name": "mismatch",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p",
+      "files": {
+       "/w/p/res/pack.zip": {
+        "isFile": true,
+        "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+       },
+       "/w/p/res/pack.zip.sha256": {
+        "isFile": true,
+        "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+       },
+       "/w/p/res/manifest.json": {
+        "isFile": true
+       }
+      }
+     },
+     {
+      "name": "ok",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "verify-sha1",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json",
+        "verify": "sha1"
+       }
+      },
+      "packDir": "/w/p"
+     }
+    ],
+    "mirrors": [
+     {
+      "name": "no-mirrors",
+      "pack": {},
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "name": "no-digest",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      },
+      "digest": null
+     },
+     {
+      "name": "bad-digest",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      },
+      "digest": "XYZ"
+     },
+     {
+      "name": "mismatch",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+         }
+        ]
+       }
+      },
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "name": "match",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      },
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "name": "no-id",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         },
+         {
+          "id": "m2",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      },
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "name": "sha-non-string",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": 5
+         }
+        ]
+       }
+      },
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     }
+    ],
+    "dir": "/w/p",
+    "good": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "files": {
+     "/w/p/res/pack.zip": {
+      "isFile": true,
+      "text": "",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     "/w/p/res/pack.zip.sha256": {
+      "isFile": true,
+      "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  pack.zip\n"
+     },
+     "/w/p/res/pack.zip.sha1": {
+      "isFile": true,
+      "text": "  AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\tpack.zip"
+     },
+     "/w/p/res/manifest.json": {
+      "isFile": true,
+      "text": "{}"
+     }
+    }
+   },
+   "out": "[{\"containerAbs\":null,\"digest\":null,\"issues\":[],\"manifestAbs\":null},{\"containerAbs\":null,\"digest\":null,\"issues\":[],\"manifestAbs\":null},{\"containerAbs\":\"/w/p/res/nope.zip\",\"digest\":null,\"issues\":[{\"code\":\"ASSETS_BAD_CONTAINER\",\"reason\":\"assets.container \\\"res/nope.zip\\\" is declared in pack.json but is not a readable file inside the pack\"}],\"manifestAbs\":\"/w/p/res/manifest.json\"},{\"containerAbs\":\"/w/p/res/pack.zip\",\"digest\":null,\"issues\":[{\"code\":\"ASSETS_BAD_MANIFEST\",\"reason\":\"assets.manifest \\\"res/nope.json\\\" is declared in pack.json but is not a readable file inside the pack\"}],\"manifestAbs\":\"/w/p/res/nope.json\"},{\"containerAbs\":null,\"digest\":null,\"issues\":[{\"code\":\"ASSETS_BAD_CONTAINER\",\"reason\":\"assets.container \\\"../pack.zip\\\" is declared in pack.json but is not a readable file inside the pack (or it resolves outside the pack)\"}],\"manifestAbs\":\"/w/p/res/manifest.json\"},{\"containerAbs\":\"/w/p/res/pack.zip\",\"digest\":null,\"issues\":[{\"code\":\"ASSETS_VERIFY_UNAVAILABLE\",\"reason\":\"assets.verify \\\"sha256\\\" was declared but \\\"res/pack.zip.sha256\\\" is not a readable <sha256> digest next to the container\"}],\"manifestAbs\":\"/w/p/res/manifest.json\"},{\"containerAbs\":\"/w/p/res/pack.zip\",\"digest\":null,\"issues\":[{\"code\":\"ASSETS_VERIFY_UNAVAILABLE\",\"reason\":\"assets.verify \\\"sha256\\\" was declared but \\\"res/pack.zip.sha256\\\" is not a readable <sha256> digest next to the container\"}],\"manifestAbs\":\"/w/p/res/manifest.json\"},{\"containerAbs\":\"/w/p/res/pack.zip\",\"digest\":null,\"issues\":[{\"code\":\"ASSETS_VERIFY_FAILED\",\"reason\":\"assets.container \\\"res/pack.zip\\\" could not be read for sha256 verification: EIO\"}],\"manifestAbs\":\"/w/p/res/manifest.json\"},{\"containerAbs\":\"/w/p/res/pack.zip\",\"digest\":null,\"issues\":[{\"code\":\"ASSETS_VERIFY_FAILED\",\"reason\":\"assets.container \\\"res/pack.zip\\\" does not match its declared sha256: \\\"res/pack.zip.sha256\\\" says aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, the file hashes to bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"}],\"manifestAbs\":\"/w/p/res/manifest.json\"},{\"containerAbs\":\"/w/p/res/pack.zip\",\"digest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"issues\":[],\"manifestAbs\":\"/w/p/res/manifest.json\"},{\"containerAbs\":\"/w/p/res/pack.zip\",\"digest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"issues\":[],\"manifestAbs\":\"/w/p/res/manifest.json\"}]"
+  },
+  {
+   "name": "workshopmirrors",
+   "spec": {
+    "assets": [
+     {
+      "name": "no-decl",
+      "pack": {},
+      "packDir": "/w/p"
+     },
+     {
+      "name": "no-dir",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": ""
+     },
+     {
+      "name": "container-missing",
+      "pack": {
+       "assets": {
+        "container": "res/nope.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "manifest-missing",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/nope.json"
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "outside",
+      "pack": {
+       "assets": {
+        "container": "../pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "sidecar-missing",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p",
+      "files": {
+       "/w/p/res/pack.zip": {
+        "isFile": true,
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+       },
+       "/w/p/res/manifest.json": {
+        "isFile": true
+       }
+      }
+     },
+     {
+      "name": "sidecar-garbled",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p",
+      "files": {
+       "/w/p/res/pack.zip": {
+        "isFile": true,
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+       },
+       "/w/p/res/pack.zip.sha256": {
+        "isFile": true,
+        "text": "not a digest"
+       },
+       "/w/p/res/manifest.json": {
+        "isFile": true
+       }
+      }
+     },
+     {
+      "name": "hash-throws",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p",
+      "files": {
+       "/w/p/res/pack.zip": {
+        "isFile": true,
+        "hashThrows": "EIO"
+       },
+       "/w/p/res/pack.zip.sha256": {
+        "isFile": true,
+        "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+       },
+       "/w/p/res/manifest.json": {
+        "isFile": true
+       }
+      }
+     },
+     {
+      "name": "mismatch",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p",
+      "files": {
+       "/w/p/res/pack.zip": {
+        "isFile": true,
+        "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+       },
+       "/w/p/res/pack.zip.sha256": {
+        "isFile": true,
+        "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+       },
+       "/w/p/res/manifest.json": {
+        "isFile": true
+       }
+      }
+     },
+     {
+      "name": "ok",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json"
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "verify-sha1",
+      "pack": {
+       "assets": {
+        "container": "res/pack.zip",
+        "manifest": "res/manifest.json",
+        "verify": "sha1"
+       }
+      },
+      "packDir": "/w/p"
+     }
+    ],
+    "mirrors": [
+     {
+      "name": "no-mirrors",
+      "pack": {},
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "name": "no-digest",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      },
+      "digest": null
+     },
+     {
+      "name": "bad-digest",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      },
+      "digest": "XYZ"
+     },
+     {
+      "name": "mismatch",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+         }
+        ]
+       }
+      },
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "name": "match",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      },
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "name": "no-id",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         },
+         {
+          "id": "m2",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      },
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "name": "sha-non-string",
+      "pack": {
+       "assets": {
+        "mirrors": [
+         {
+          "id": "m1",
+          "sha256": 5
+         }
+        ]
+       }
+      },
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     }
+    ],
+    "dir": "/w/p",
+    "good": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "files": {
+     "/w/p/res/pack.zip": {
+      "isFile": true,
+      "text": "",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     "/w/p/res/pack.zip.sha256": {
+      "isFile": true,
+      "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  pack.zip\n"
+     },
+     "/w/p/res/pack.zip.sha1": {
+      "isFile": true,
+      "text": "  AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\tpack.zip"
+     },
+     "/w/p/res/manifest.json": {
+      "isFile": true,
+      "text": "{}"
+     }
+    }
+   },
+   "out": "[[],[{\"code\":\"ASSETS_MIRROR_NO_DIGEST\",\"id\":\"m1\",\"reason\":\"assets.mirrors[\\\"m1\\\"] cannot be used: this pack's own container digest was not established, so there is nothing to compare its declared sha256 against\"}],[{\"code\":\"ASSETS_MIRROR_NO_DIGEST\",\"id\":\"m1\",\"reason\":\"assets.mirrors[\\\"m1\\\"] cannot be used: this pack's own container digest was not established, so there is nothing to compare its declared sha256 against\"}],[{\"code\":\"ASSETS_MIRROR_DIGEST_MISMATCH\",\"id\":\"m1\",\"reason\":\"assets.mirrors[\\\"m1\\\"].sha256 is bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb, but the container inside the pack hashes to aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa — a mirror may only serve the very bytes this pack ships, so this mirror is disabled\"}],[],[],[{\"code\":\"ASSETS_MIRROR_DIGEST_MISMATCH\",\"id\":\"m1\",\"reason\":\"assets.mirrors[\\\"m1\\\"].sha256 is 5, but the container inside the pack hashes to aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa — a mirror may only serve the very bytes this pack ships, so this mirror is disabled\"}]]"
+  }
+ ]
+}

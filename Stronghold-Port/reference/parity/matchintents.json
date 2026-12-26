@@ -1,0 +1,302 @@
+{
+ "items": [
+  {
+   "name": "case.all",
+   "want": "{\"infoReady\":true,\"log\":[[\"markPublic\"],[\"maybeEndInfo\"],[\"voteSetupReroll\",\"p0\",0x4008000000000000,true],[\"pickBand\",\"p0\",\"b1\"],[\"skipBand\",\"p0\"],[\"bandFocus\",\"p0\",\"b2\"],[\"bandFocus\",\"p0\",null],[\"ps.buy\",0x0000000000000000],[\"ps.refresh\"],[\"ps.freeze\"],[\"ps.levelUp\"],[\"ps.sell\",0x4028000000000000],[\"ps.move\",0x4028000000000000,{\"col\":0x4000000000000000,\"row\":0x3ff0000000000000},null],[\"ps.move\",0x4028000000000000,0x4008000000000000,0xbff0000000000000],[\"ps.equip\",0x4014000000000000,0x4018000000000000,null],[\"ps.equip\",0x4014000000000000,0x4018000000000000,0x401c000000000000],[\"ps.useArt\",0x4014000000000000,0x3ff0000000000000,0x4000000000000000,null],[\"ps.destroy\",0x4022000000000000],[\"ps.unequip\",0x4014000000000000],[\"ps.pickReward\",0x4000000000000000],[\"pickCard\",\"p0\",0x3ff0000000000000],[\"pickPersonalChoice\",\"p0\",0x3ff0000000000000,\"c9\"],[\"requestOffer\",\"p0\",\"o1\",0x0000000000000000,{\"idx\":0x0000000000000000,\"offerId\":\"o1\",\"t\":\"g.offer\"}],[\"requestOfferRefresh\",\"p0\",\"o1\",0x3ff0000000000000,{\"idx\":0x3ff0000000000000,\"offerId\":\"o1\",\"t\":\"g.offerRefresh\"}],[\"ps.setReady\",true],[\"ps.setReady\",false],[\"emote\",\"p0\",\"hi\"],[\"watch\",\"p0\",\"f1\",null],[\"watch\",\"p0\",\"f1\",\"p2\"],[\"setAutoplay\",\"p0\",true],[\"setAutoplay\",\"p0\",false],[\"setPause\",\"p0\",false],[\"unitStats\",\"p0\",null],[\"unitStats\",\"p0\",0x401c000000000000],[\"onLeave\",\"p0\"],[\"applyTestCommand\",\"p0\",{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"}],[\"_onProgress\",\"p0\",{\"battleId\":\"x\",\"t\":\"b.progress\"}],[\"_onResult\",\"p0\",{\"battleId\":\"x\",\"t\":\"b.result\"}],[\"_onRehearsalResult\",\"p0\",{\"choice\":0x0000000000000000,\"t\":\"b.rehearsalResult\",\"taskId\":\"t1\"}]],\"results\":[{\"infoReady\":true,\"msg\":{\"setupRevision\":0x4000000000000000,\"t\":\"g.infoReady\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"agree\":true,\"t\":\"g.rerollVote\",\"voteId\":0x4008000000000000},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"bandId\":\"b1\",\"t\":\"g.band\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.bandSkip\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"bandId\":\"b2\",\"t\":\"g.bandFocus\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.bandFocus\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"major\":[\"x\"],\"t\":\"g.reconChoice\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"infoReady\":true,\"msg\":{\"t\":\"g.reconContinue\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"infoReady\":true,\"msg\":{\"kind\":\"a\",\"t\":\"g.reconTrain\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"infoReady\":true,\"msg\":{\"idx\":0x3ff0000000000000,\"t\":\"g.reconTrainCancel\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"infoReady\":true,\"msg\":{\"slot\":0x0000000000000000,\"t\":\"g.buy\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.refresh\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.freeze\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.levelUp\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.sell\",\"uid\":0x4028000000000000},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.move\",\"to\":{\"col\":0x4000000000000000,\"row\":0x3ff0000000000000},\"uid\":0x4028000000000000},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"dir\":0xbff0000000000000,\"t\":\"g.move\",\"to\":0x4008000000000000,\"uid\":0x4028000000000000},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"itemUid\":0x4014000000000000,\"t\":\"g.equip\",\"targetUid\":0x4018000000000000},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"itemUid\":0x4014000000000000,\"replaceUid\":0x401c000000000000,\"t\":\"g.equip\",\"targetUid\":0x4018000000000000},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"col\":0x4000000000000000,\"itemUid\":0x4014000000000000,\"row\":0x3ff0000000000000,\"t\":\"g.art\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.destroy\",\"uid\":0x4022000000000000},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"itemUid\":0x4014000000000000,\"t\":\"g.unequip\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"idx\":0x4000000000000000,\"t\":\"g.reward\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"idx\":0x3ff0000000000000,\"t\":\"g.choice\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"choiceId\":\"c9\",\"idx\":0x3ff0000000000000,\"t\":\"g.choice\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o1\",\"t\":\"g.offer\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"idx\":0x3ff0000000000000,\"offerId\":\"o1\",\"t\":\"g.offerRefresh\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"ready\":true,\"t\":\"g.ready\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.ready\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"id\":\"hi\",\"t\":\"g.emote\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"fieldId\":\"f1\",\"t\":\"g.watch\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"fieldId\":\"f1\",\"playerId\":\"p2\",\"t\":\"g.watch\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"on\":true,\"t\":\"g.autoplay\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.autoplay\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"on\":false,\"t\":\"g.pause\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.unitStats\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"seq\":0x401c000000000000,\"t\":\"g.unitStats\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"t\":\"g.leave\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"action\":\"funds\",\"funds\":0x4059000000000000,\"t\":\"g.dev\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"infoReady\":true,\"msg\":{\"t\":\"g.publicFull\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"infoReady\":true,\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"battleId\":\"x\",\"t\":\"b.progress\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"battleId\":\"x\",\"t\":\"b.result\"},\"res\":{\"ok\":true}},{\"infoReady\":true,\"msg\":{\"choice\":0x0000000000000000,\"t\":\"b.rehearsalResult\",\"taskId\":\"t1\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.info-ready-gates",
+   "want": "{\"infoReady\":false,\"log\":[],\"results\":[{\"infoReady\":false,\"msg\":{\"setupRevision\":0x4010000000000000,\"t\":\"g.infoReady\"},\"res\":{\"error\":\"WRONG_PHASE\"}},{\"infoReady\":false,\"msg\":{\"setupRevision\":0x4022000000000000,\"t\":\"g.infoReady\"},\"res\":{\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.info-ready-vote",
+   "want": "{\"infoReady\":false,\"log\":[],\"results\":[{\"infoReady\":false,\"msg\":{\"setupRevision\":0x4010000000000000,\"t\":\"g.infoReady\"},\"res\":{\"detail\":\"setup reroll vote in progress\",\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.unknown",
+   "want": "{\"infoReady\":false,\"log\":[],\"results\":[{\"infoReady\":false,\"msg\":{\"t\":\"g.nope\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"infoReady\":false,\"msg\":{},\"res\":{\"error\":\"BAD_MSG\"}},{\"infoReady\":false,\"msg\":{\"t\":0x401c000000000000},\"res\":{\"error\":\"BAD_MSG\"}}]}"
+  },
+  {
+   "name": "case.fail-propagation",
+   "want": "{\"infoReady\":false,\"log\":[[\"pickBand\",\"p0\",\"b1\"],[\"skipBand\",\"p0\"]],\"results\":[{\"infoReady\":false,\"msg\":{\"bandId\":\"b1\",\"t\":\"g.band\"},\"res\":{\"error\":\"WRONG_PHASE\"}},{\"infoReady\":false,\"msg\":{\"t\":\"g.bandSkip\"},\"res\":{\"ok\":true}}]}"
+  }
+ ],
+ "probes": {
+  "cases": [
+   {
+    "name": "all",
+    "phase": "INFO_CHECK",
+    "setupVote": false,
+    "setupRevision": 2,
+    "infoReady": false,
+    "alive": true,
+    "failOn": null,
+    "failCode": null,
+    "msgs": [
+     {
+      "t": "g.infoReady",
+      "setupRevision": 2
+     },
+     {
+      "t": "g.rerollVote",
+      "voteId": 3,
+      "agree": true
+     },
+     {
+      "t": "g.band",
+      "bandId": "b1"
+     },
+     {
+      "t": "g.bandSkip"
+     },
+     {
+      "t": "g.bandFocus",
+      "bandId": "b2"
+     },
+     {
+      "t": "g.bandFocus"
+     },
+     {
+      "t": "g.reconChoice",
+      "major": [
+       "x"
+      ]
+     },
+     {
+      "t": "g.reconContinue"
+     },
+     {
+      "t": "g.reconTrain",
+      "kind": "a"
+     },
+     {
+      "t": "g.reconTrainCancel",
+      "idx": 1
+     },
+     {
+      "t": "g.buy",
+      "slot": 0
+     },
+     {
+      "t": "g.refresh"
+     },
+     {
+      "t": "g.freeze"
+     },
+     {
+      "t": "g.levelUp"
+     },
+     {
+      "t": "g.sell",
+      "uid": 12
+     },
+     {
+      "t": "g.move",
+      "uid": 12,
+      "to": {
+       "row": 1,
+       "col": 2
+      }
+     },
+     {
+      "t": "g.move",
+      "uid": 12,
+      "to": 3,
+      "dir": -1
+     },
+     {
+      "t": "g.equip",
+      "itemUid": 5,
+      "targetUid": 6
+     },
+     {
+      "t": "g.equip",
+      "itemUid": 5,
+      "targetUid": 6,
+      "replaceUid": 7
+     },
+     {
+      "t": "g.art",
+      "itemUid": 5,
+      "row": 1,
+      "col": 2
+     },
+     {
+      "t": "g.destroy",
+      "uid": 9
+     },
+     {
+      "t": "g.unequip",
+      "itemUid": 5
+     },
+     {
+      "t": "g.reward",
+      "idx": 2
+     },
+     {
+      "t": "g.choice",
+      "idx": 1
+     },
+     {
+      "t": "g.choice",
+      "idx": 1,
+      "choiceId": "c9"
+     },
+     {
+      "t": "g.offer",
+      "offerId": "o1",
+      "idx": 0
+     },
+     {
+      "t": "g.offerRefresh",
+      "offerId": "o1",
+      "idx": 1
+     },
+     {
+      "t": "g.ready",
+      "ready": true
+     },
+     {
+      "t": "g.ready"
+     },
+     {
+      "t": "g.emote",
+      "id": "hi"
+     },
+     {
+      "t": "g.watch",
+      "fieldId": "f1"
+     },
+     {
+      "t": "g.watch",
+      "fieldId": "f1",
+      "playerId": "p2"
+     },
+     {
+      "t": "g.autoplay",
+      "on": true
+     },
+     {
+      "t": "g.autoplay"
+     },
+     {
+      "t": "g.pause",
+      "on": false
+     },
+     {
+      "t": "g.unitStats"
+     },
+     {
+      "t": "g.unitStats",
+      "seq": 7
+     },
+     {
+      "t": "g.leave"
+     },
+     {
+      "t": "g.dev",
+      "action": "funds",
+      "funds": 100
+     },
+     {
+      "t": "g.publicFull"
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "b.progress",
+      "battleId": "x"
+     },
+     {
+      "t": "b.result",
+      "battleId": "x"
+     },
+     {
+      "t": "b.rehearsalResult",
+      "taskId": "t1",
+      "choice": 0
+     }
+    ]
+   },
+   {
+    "name": "info-ready-gates",
+    "phase": "PREP",
+    "setupVote": false,
+    "setupRevision": 4,
+    "infoReady": false,
+    "alive": true,
+    "failOn": null,
+    "failCode": null,
+    "msgs": [
+     {
+      "t": "g.infoReady",
+      "setupRevision": 4
+     },
+     {
+      "t": "g.infoReady",
+      "setupRevision": 9
+     }
+    ]
+   },
+   {
+    "name": "info-ready-vote",
+    "phase": "INFO_CHECK",
+    "setupVote": true,
+    "setupRevision": 4,
+    "infoReady": false,
+    "alive": true,
+    "failOn": null,
+    "failCode": null,
+    "msgs": [
+     {
+      "t": "g.infoReady",
+      "setupRevision": 4
+     }
+    ]
+   },
+   {
+    "name": "unknown",
+    "phase": "PREP",
+    "setupVote": false,
+    "setupRevision": 0,
+    "infoReady": false,
+    "alive": true,
+    "failOn": null,
+    "failCode": null,
+    "msgs": [
+     {
+      "t": "g.nope"
+     },
+     {},
+     {
+      "t": 7
+     }
+    ]
+   },
+   {
+    "name": "fail-propagation",
+    "phase": "PREP",
+    "setupVote": false,
+    "setupRevision": 0,
+    "infoReady": false,
+    "alive": true,
+    "failOn": "pickBand",
+    "failCode": "WRONG_PHASE",
+    "msgs": [
+     {
+      "t": "g.band",
+      "bandId": "b1"
+     },
+     {
+      "t": "g.bandSkip"
+     }
+    ]
+   }
+  ]
+ }
+}

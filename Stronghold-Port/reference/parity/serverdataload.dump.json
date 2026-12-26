@@ -1,0 +1,51 @@
+{
+ "checks": [
+  {
+   "name": "serverdataload",
+   "spec": {
+    "cases": [
+     {
+      "name": "empty-dir",
+      "dir": "missing"
+     },
+     {
+      "name": "basic",
+      "dir": "d0"
+     },
+     {
+      "name": "bad-json",
+      "dir": "d1"
+     }
+    ],
+    "files": {
+     "/fixture/d0/config.json": "{\"ok\":true}",
+     "/fixture/d0/chess.json": "{\"a\":1}",
+     "/fixture/d0/notes.txt": "not json",
+     "/fixture/d0/local-fx.json": "{\"ignored\":true}",
+     "/fixture/d0/upper.JSON": "{\"upper\":1}",
+     "/fixture/d1/bad.json": "{ nope",
+     "/fixture/d1/config.json": "{\"ok\":true}"
+    },
+    "expected": [
+     "config",
+     "chess"
+    ],
+    "overlay": {
+     "chess": {
+      "merged": true
+     },
+     "config": {
+      "ok": true
+     },
+     "upper": {
+      "upper": 1
+     },
+     "extra": {
+      "x": 1
+     }
+    }
+   },
+   "out": "{\"cases\":[{\"data\":{},\"keys\":[],\"logs\":[\"warn:[data] cannot read /fixture/nope: ENOENT — running without game data\",\"warn:[data] missing data files: config.json, chess.json\"]},{\"data\":{\"chess\":{\"a\":0x3ff0000000000000},\"config\":{\"ok\":true},\"upper\":{\"upper\":0x3ff0000000000000}},\"keys\":[\"chess\",\"config\",\"upper\"],\"logs\":[]},{\"data\":{\"config\":{\"ok\":true}},\"keys\":[\"config\"],\"logs\":[\"error:[data] skipping bad.json: parse failed\",\"warn:[data] missing data files: chess.json\"]}],\"overlay\":[\"chess\",\"config\",\"extra\",\"upper\"]}"
+  }
+ ]
+}

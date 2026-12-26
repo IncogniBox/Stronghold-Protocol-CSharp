@@ -1,0 +1,1200 @@
+{
+ "checks": [
+  {
+   "name": "vxff.mounts",
+   "out": "{\"mounts\":[0x0000000000000000,0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4010000000000000,0x4014000000000000,0x4018000000000000,0x401c000000000000,0x4020000000000000,0x4022000000000000,0x4024000000000000,0x403d000000000000,null,null,null,null,null]}",
+   "spec": {
+    "mounts": [
+     "FOOT",
+     "HIT",
+     "MUZZLE",
+     "HEAD",
+     "UI",
+     "SPECIAL_0",
+     "SPECIAL_1",
+     "GROUND",
+     "SPECIAL_2",
+     "SPECIAL_3",
+     "SPECIAL_4",
+     "SPECIAL_23",
+     "SPECIAL_24",
+     "SPECIAL_03",
+     "special_1",
+     "",
+     null
+    ]
+   }
+  },
+  {
+   "name": "vxff.events",
+   "out": "{\"events\":[0x0000000000000000,0x4000000000000000,0x4010000000000000,0x4020000000000000,null,null,0x4000000000000000,0x401c000000000000,null]}",
+   "spec": {
+    "events": [
+     "ON_ATTACHED",
+     "ON_CAST_START",
+     "ON_SPELL_ON",
+     "ON_OVERLOAD",
+     "UNKNOWN",
+     null,
+     2,
+     7,
+     3.5
+    ]
+   }
+  },
+  {
+   "name": "vxff.phases",
+   "out": "{\"phases\":[\"start\",\"strike\",\"start\",\"start\",\"start\",\"strike\",\"start\",\"strike\"]}",
+   "spec": {
+    "phases": [
+     {
+      "startEvent": "ON_CAST_START"
+     },
+     {
+      "startEvent": "ON_SPELL_ON"
+     },
+     {
+      "startEvent": 0
+     },
+     {
+      "startEvent": "ON_ATTACHED"
+     },
+     {
+      "startEvent": null,
+      "event": "ON_ABILITY_START"
+     },
+     {
+      "event": "ON_CAST_START"
+     },
+     {},
+     {
+      "startEvent": 99
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxff.plan",
+   "out": "{\"plans\":[{\"dispersed\":{\"marks\":{\"latched\":\"latch_fx\",\"trace\":\"trace_fx\"},\"modes\":[\"S3\"],\"move\":{\"chase\":null,\"hover\":{\"r\":0x3ff8000000000000,\"v\":0x3fd999999999999a},\"offset\":0x3fe8000000000000,\"spread\":{\"acc\":0x4008000000000000,\"max\":0x4018000000000000,\"v0\":0x4000000000000000}},\"name\":\"dis\",\"node\":\"dn\",\"start\":[{\"key\":\"start_fx\",\"s\":0x4004000000000000},{\"key\":\"start2\",\"s\":0x0000000000000000}],\"units\":[{\"attach\":\"p2_attach\",\"flight\":\"p2\",\"hits\":[[\"att_hit\"]],\"i\":0x0000000000000000,\"main\":\"m2\"}]},\"general\":[{\"cast\":[{\"key\":\"cast_a\",\"loop\":false,\"phase\":\"start\"},{\"key\":\"cast_b\",\"loop\":true,\"phase\":\"start\"}],\"idle\":[],\"modes\":[\"Default\"],\"mount\":0x4018000000000000,\"name\":\"shot\",\"node\":\"g1\",\"projectileKey\":\"p2\"}],\"idleNodes\":[],\"modes\":{\"S2\":{\"body\":\"body\",\"cls\":\"MultiFunnelsNormalAttack\",\"funnels\":[{\"appear\":\"ap\",\"attach\":true,\"back\":\"idlec\",\"delay\":0x3fe0000000000000,\"disappear\":\"dis\",\"hits\":[[\"g1\",\"g2\",\"hit_a\",\"hit_b\"],[\"g3\",\"hit_a\",\"hit_b\"]],\"i\":0x0000000000000000,\"idle\":\"idlea\",\"mount\":0x4018000000000000,\"node\":\"a1\",\"overload\":\"ogidle\",\"overloadHits\":[[\"og1\"]],\"projectileKey\":\"p1\"},{\"appear\":null,\"attach\":false,\"back\":null,\"delay\":0x0000000000000000,\"disappear\":null,\"hits\":[],\"i\":0x3ff0000000000000,\"idle\":null,\"mount\":0x4020000000000000,\"node\":\"a2\",\"overload\":null,\"overloadHits\":null,\"projectileKey\":null}],\"idle\":true,\"name\":\"S2\"}},\"skills\":{\"s1\":{\"mount\":0x4020000000000000,\"projectileKey\":\"p1\"}},\"unitKey\":\"u1\"},{\"dispersed\":null,\"general\":[{\"cast\":[],\"idle\":[],\"modes\":[\"Default\"],\"mount\":null,\"name\":\"shot2\",\"node\":null,\"projectileKey\":\"body\"}],\"idleNodes\":[],\"modes\":{},\"skills\":{},\"unitKey\":\"u2\"},null,null,null,null]}",
+   "spec": {
+    "idx": {
+     "prefabs": {
+      "idleA": {
+       "follow": 1
+      },
+      "idleB": {
+       "follow": 2
+      },
+      "idleC": {},
+      "idleBad": {
+       "follow": "1"
+      }
+     },
+     "projectiles": {
+      "p1": {
+       "main": "Main_FX",
+       "onHit": [
+        "hit_a",
+        null,
+        "Hit_B"
+       ],
+       "behaviours": [
+        {
+         "class": "SequenceEffectBehaviour",
+         "fields": {
+          "_effectGroups": [
+           {
+            "effectsWhenHit": [
+             "g1",
+             "g2"
+            ]
+           },
+           {
+            "effectsWhenHit": []
+           },
+           {
+            "effectsWhenHit": [
+             "g3",
+             null
+            ]
+           }
+          ],
+          "_enableOverloadEffect": true,
+          "_overloadGroups": [
+           {
+            "effectsWhenHit": [
+             "og1"
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "class": "AttachToTarget",
+         "fields": {
+          "_delayAfterReached": true,
+          "_delayTime": 0.5
+         }
+        }
+       ],
+       "effects": [
+        "pe1"
+       ]
+      },
+      "p2": {
+       "main": "m2",
+       "movement": true,
+       "effects": [
+        "pe2"
+       ],
+       "behaviours": [
+        {
+         "class": "AdvancedMovement",
+         "fields": {
+          "_useDynamicSpeed": true,
+          "_speed": 2,
+          "_deltaSpeedPerSec": 3,
+          "_finalSpeed": 6,
+          "_awayFromSourceAsDirection": true
+         }
+        },
+        {
+         "class": "HoveringInPlaceMovement",
+         "fields": {
+          "_radius": 1.5,
+          "_speed": 0.4
+         }
+        },
+        {
+         "class": "XMovementSwitchController",
+         "fields": {
+          "_randomOffsetMax": [
+           0.75,
+           0.2
+          ],
+          "_traceTargetBuff": {
+           "overrideEffectKey": "Trace_FX"
+          }
+         }
+        }
+       ]
+      },
+      "p2_attach": {
+       "onHit": [
+        "att_hit"
+       ],
+       "behaviours": [
+        {
+         "class": "AttachToTarget",
+         "fields": {
+          "_delayAfterReached": false
+         }
+        },
+        {
+         "class": "Other",
+         "fields": {
+          "_actionController": {
+           "_extraBuffsInTheEnd": [
+            {
+             "overrideEffectKey": "Latch_FX"
+            }
+           ]
+          }
+         }
+        }
+       ],
+       "effects": [
+        "att_pe"
+       ]
+      },
+      "body": {
+       "main": "Body",
+       "effects": [
+        "body_pe"
+       ]
+      },
+      "p3_attach": {
+       "onHit": [
+        "x"
+       ]
+      }
+     },
+     "units": {
+      "u1": {
+       "modes": [
+        {
+         "name": "S2",
+         "attack": {
+          "class": "MultiFunnelsNormalAttack",
+          "projectileKey": "Body",
+          "abilities": [
+           {
+            "node": "a1",
+            "mount": "SPECIAL_1",
+            "projectileKey": "p1",
+            "emitters": [
+             {
+              "class": "FunnelEffectEmitter",
+              "idleEffect": [
+               "IdleA"
+              ],
+              "useIdleBackEffect": true,
+              "idleBackEffect": [
+               "idleC"
+              ],
+              "useOverloadEffect": true,
+              "overloadIdleEffect": [
+               "OgIdle"
+              ],
+              "appearEffect": [
+               "Ap"
+              ],
+              "disappearEffect": [
+               "Dis"
+              ]
+             }
+            ]
+           },
+           {
+            "node": "a2",
+            "mount": "SPECIAL_2",
+            "projectileKey": "nope"
+           }
+          ]
+         }
+        },
+        {
+         "name": "S3",
+         "attack": {
+          "class": "NormalAttack",
+          "abilities": []
+         }
+        }
+       ],
+       "abilities": [
+        {
+         "name": "shot",
+         "class": "MultiFunnelNormalAttack",
+         "node": "g1",
+         "modes": [],
+         "mount": "SPECIAL_0",
+         "projectileKey": "P3",
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "mount": "SPECIAL_1",
+           "projectileKey": "p2"
+          }
+         ],
+         "uses": [
+          {
+           "list": "cast",
+           "keys": [
+            "Cast_A",
+            null
+           ],
+           "startEvent": "ON_CAST_START"
+          },
+          {
+           "list": "cast",
+           "keys": [
+            "cast_b"
+           ],
+           "oneshot": false
+          },
+          {
+           "list": "other",
+           "keys": [
+            "skip"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "idle",
+         "kind": "general",
+         "when": "passive",
+         "class": "PassiveBuffAbility",
+         "node": "IdleNode",
+         "modes": [
+          "S2"
+         ],
+         "uses": [
+          {
+           "on": "owner",
+           "role": "loop",
+           "keys": [
+            "idleA",
+            "idleBad",
+            "idleA"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "dis",
+         "kind": "general",
+         "when": "passive",
+         "class": "Whitw2Skill3FunnelRangedAttack",
+         "node": "dn",
+         "modes": [
+          "S3"
+         ],
+         "projectiles": [
+          "p2",
+          "p2_attach",
+          "p3_attach",
+          "missing"
+         ],
+         "uses": [
+          {
+           "on": "owner",
+           "role": "loop",
+           "keys": [
+            "start_fx"
+           ],
+           "life": {
+            "type": "LIMITED",
+            "time": 2.5
+           }
+          },
+          {
+           "on": "owner",
+           "role": "start",
+           "keys": [
+            "start2"
+           ]
+          },
+          {
+           "on": "enemy",
+           "role": "loop",
+           "keys": [
+            "skip2"
+           ]
+          }
+         ]
+        }
+       ],
+       "skills": {
+        "s1": {
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "mount": "SPECIAL_2",
+           "projectileKey": "p1"
+          }
+         ]
+        },
+        "s2": {
+         "abilities": [
+          {
+           "class": "NormalAttack",
+           "projectileKey": "p1"
+          }
+         ]
+        },
+        "s3": {
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "mount": "HEAD",
+           "projectileKey": "missing"
+          }
+         ]
+        }
+       }
+      },
+      "u2": {
+       "modes": [],
+       "abilities": [
+        {
+         "name": "shot2",
+         "class": "MultiFunnelNormalAttack",
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "projectileKey": "body"
+          }
+         ]
+        }
+       ]
+      },
+      "u3": {
+       "abilities": [
+        {
+         "name": "dis2",
+         "class": "FunnelRangedAttack",
+         "projectiles": [
+          "q"
+         ]
+        }
+       ]
+      },
+      "u4": {
+       "modes": [
+        {
+         "name": "Default",
+         "attack": {
+          "class": "NormalAttack"
+         }
+        }
+       ],
+       "abilities": []
+      }
+     }
+    },
+    "unitKeys": [
+     "u1",
+     "u2",
+     "u3",
+     "u4",
+     "nope",
+     null
+    ]
+   }
+  },
+  {
+   "name": "vxff.hits",
+   "out": "{\"hits\":[{\"attach\":true,\"delay\":0x3fe0000000000000,\"groups\":[[\"g1\",\"g2\",\"hit_a\",\"hit_b\"],[\"g3\",\"hit_a\",\"hit_b\"]],\"main\":\"main_fx\",\"overload\":[[\"og1\"]]},{\"attach\":false,\"delay\":0x0000000000000000,\"groups\":[],\"main\":\"m2\",\"overload\":null},{\"attach\":false,\"delay\":0x0000000000000000,\"groups\":[],\"main\":\"body\",\"overload\":null},{\"attach\":false,\"delay\":0x0000000000000000,\"groups\":[],\"main\":null,\"overload\":null},{\"attach\":true,\"delay\":0x0000000000000000,\"groups\":[[\"att_hit\"]],\"main\":null,\"overload\":null},{\"attach\":false,\"delay\":0x0000000000000000,\"groups\":[[\"x\"]],\"main\":null,\"overload\":null}]}",
+   "spec": {
+    "projs": {
+     "p1": {
+      "main": "Main_FX",
+      "onHit": [
+       "hit_a",
+       null,
+       "Hit_B"
+      ],
+      "behaviours": [
+       {
+        "class": "SequenceEffectBehaviour",
+        "fields": {
+         "_effectGroups": [
+          {
+           "effectsWhenHit": [
+            "g1",
+            "g2"
+           ]
+          },
+          {
+           "effectsWhenHit": []
+          },
+          {
+           "effectsWhenHit": [
+            "g3",
+            null
+           ]
+          }
+         ],
+         "_enableOverloadEffect": true,
+         "_overloadGroups": [
+          {
+           "effectsWhenHit": [
+            "og1"
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "class": "AttachToTarget",
+        "fields": {
+         "_delayAfterReached": true,
+         "_delayTime": 0.5
+        }
+       }
+      ],
+      "effects": [
+       "pe1"
+      ]
+     },
+     "p2": {
+      "main": "m2",
+      "movement": true,
+      "effects": [
+       "pe2"
+      ],
+      "behaviours": [
+       {
+        "class": "AdvancedMovement",
+        "fields": {
+         "_useDynamicSpeed": true,
+         "_speed": 2,
+         "_deltaSpeedPerSec": 3,
+         "_finalSpeed": 6,
+         "_awayFromSourceAsDirection": true
+        }
+       },
+       {
+        "class": "HoveringInPlaceMovement",
+        "fields": {
+         "_radius": 1.5,
+         "_speed": 0.4
+        }
+       },
+       {
+        "class": "XMovementSwitchController",
+        "fields": {
+         "_randomOffsetMax": [
+          0.75,
+          0.2
+         ],
+         "_traceTargetBuff": {
+          "overrideEffectKey": "Trace_FX"
+         }
+        }
+       }
+      ]
+     },
+     "p2_attach": {
+      "onHit": [
+       "att_hit"
+      ],
+      "behaviours": [
+       {
+        "class": "AttachToTarget",
+        "fields": {
+         "_delayAfterReached": false
+        }
+       },
+       {
+        "class": "Other",
+        "fields": {
+         "_actionController": {
+          "_extraBuffsInTheEnd": [
+           {
+            "overrideEffectKey": "Latch_FX"
+           }
+          ]
+         }
+        }
+       }
+      ],
+      "effects": [
+       "att_pe"
+      ]
+     },
+     "body": {
+      "main": "Body",
+      "effects": [
+       "body_pe"
+      ]
+     },
+     "p3_attach": {
+      "onHit": [
+       "x"
+      ]
+     }
+    },
+    "keys": [
+     "p1",
+     "p2",
+     "body",
+     "missing",
+     "p2_attach",
+     "p3_attach"
+    ]
+   }
+  },
+  {
+   "name": "vxff.keys",
+   "out": "{\"keys\":[[\"idlea\",\"idlec\",\"ogidle\",\"ap\",\"dis\",\"g1\",\"g2\",\"hit_a\",\"hit_b\",\"g3\",\"og1\",\"pe1\",\"body_pe\",\"cast_a\",\"cast_b\",\"pe2\",\"m2\",\"att_hit\",\"att_pe\",\"start_fx\",\"start2\",\"trace_fx\",\"latch_fx\"],[\"body_pe\"],null,null,null,null]}",
+   "spec": {
+    "idx": {
+     "prefabs": {
+      "idleA": {
+       "follow": 1
+      },
+      "idleB": {
+       "follow": 2
+      },
+      "idleC": {},
+      "idleBad": {
+       "follow": "1"
+      }
+     },
+     "projectiles": {
+      "p1": {
+       "main": "Main_FX",
+       "onHit": [
+        "hit_a",
+        null,
+        "Hit_B"
+       ],
+       "behaviours": [
+        {
+         "class": "SequenceEffectBehaviour",
+         "fields": {
+          "_effectGroups": [
+           {
+            "effectsWhenHit": [
+             "g1",
+             "g2"
+            ]
+           },
+           {
+            "effectsWhenHit": []
+           },
+           {
+            "effectsWhenHit": [
+             "g3",
+             null
+            ]
+           }
+          ],
+          "_enableOverloadEffect": true,
+          "_overloadGroups": [
+           {
+            "effectsWhenHit": [
+             "og1"
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "class": "AttachToTarget",
+         "fields": {
+          "_delayAfterReached": true,
+          "_delayTime": 0.5
+         }
+        }
+       ],
+       "effects": [
+        "pe1"
+       ]
+      },
+      "p2": {
+       "main": "m2",
+       "movement": true,
+       "effects": [
+        "pe2"
+       ],
+       "behaviours": [
+        {
+         "class": "AdvancedMovement",
+         "fields": {
+          "_useDynamicSpeed": true,
+          "_speed": 2,
+          "_deltaSpeedPerSec": 3,
+          "_finalSpeed": 6,
+          "_awayFromSourceAsDirection": true
+         }
+        },
+        {
+         "class": "HoveringInPlaceMovement",
+         "fields": {
+          "_radius": 1.5,
+          "_speed": 0.4
+         }
+        },
+        {
+         "class": "XMovementSwitchController",
+         "fields": {
+          "_randomOffsetMax": [
+           0.75,
+           0.2
+          ],
+          "_traceTargetBuff": {
+           "overrideEffectKey": "Trace_FX"
+          }
+         }
+        }
+       ]
+      },
+      "p2_attach": {
+       "onHit": [
+        "att_hit"
+       ],
+       "behaviours": [
+        {
+         "class": "AttachToTarget",
+         "fields": {
+          "_delayAfterReached": false
+         }
+        },
+        {
+         "class": "Other",
+         "fields": {
+          "_actionController": {
+           "_extraBuffsInTheEnd": [
+            {
+             "overrideEffectKey": "Latch_FX"
+            }
+           ]
+          }
+         }
+        }
+       ],
+       "effects": [
+        "att_pe"
+       ]
+      },
+      "body": {
+       "main": "Body",
+       "effects": [
+        "body_pe"
+       ]
+      },
+      "p3_attach": {
+       "onHit": [
+        "x"
+       ]
+      }
+     },
+     "units": {
+      "u1": {
+       "modes": [
+        {
+         "name": "S2",
+         "attack": {
+          "class": "MultiFunnelsNormalAttack",
+          "projectileKey": "Body",
+          "abilities": [
+           {
+            "node": "a1",
+            "mount": "SPECIAL_1",
+            "projectileKey": "p1",
+            "emitters": [
+             {
+              "class": "FunnelEffectEmitter",
+              "idleEffect": [
+               "IdleA"
+              ],
+              "useIdleBackEffect": true,
+              "idleBackEffect": [
+               "idleC"
+              ],
+              "useOverloadEffect": true,
+              "overloadIdleEffect": [
+               "OgIdle"
+              ],
+              "appearEffect": [
+               "Ap"
+              ],
+              "disappearEffect": [
+               "Dis"
+              ]
+             }
+            ]
+           },
+           {
+            "node": "a2",
+            "mount": "SPECIAL_2",
+            "projectileKey": "nope"
+           }
+          ]
+         }
+        },
+        {
+         "name": "S3",
+         "attack": {
+          "class": "NormalAttack",
+          "abilities": []
+         }
+        }
+       ],
+       "abilities": [
+        {
+         "name": "shot",
+         "class": "MultiFunnelNormalAttack",
+         "node": "g1",
+         "modes": [],
+         "mount": "SPECIAL_0",
+         "projectileKey": "P3",
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "mount": "SPECIAL_1",
+           "projectileKey": "p2"
+          }
+         ],
+         "uses": [
+          {
+           "list": "cast",
+           "keys": [
+            "Cast_A",
+            null
+           ],
+           "startEvent": "ON_CAST_START"
+          },
+          {
+           "list": "cast",
+           "keys": [
+            "cast_b"
+           ],
+           "oneshot": false
+          },
+          {
+           "list": "other",
+           "keys": [
+            "skip"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "idle",
+         "kind": "general",
+         "when": "passive",
+         "class": "PassiveBuffAbility",
+         "node": "IdleNode",
+         "modes": [
+          "S2"
+         ],
+         "uses": [
+          {
+           "on": "owner",
+           "role": "loop",
+           "keys": [
+            "idleA",
+            "idleBad",
+            "idleA"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "dis",
+         "kind": "general",
+         "when": "passive",
+         "class": "Whitw2Skill3FunnelRangedAttack",
+         "node": "dn",
+         "modes": [
+          "S3"
+         ],
+         "projectiles": [
+          "p2",
+          "p2_attach",
+          "p3_attach",
+          "missing"
+         ],
+         "uses": [
+          {
+           "on": "owner",
+           "role": "loop",
+           "keys": [
+            "start_fx"
+           ],
+           "life": {
+            "type": "LIMITED",
+            "time": 2.5
+           }
+          },
+          {
+           "on": "owner",
+           "role": "start",
+           "keys": [
+            "start2"
+           ]
+          },
+          {
+           "on": "enemy",
+           "role": "loop",
+           "keys": [
+            "skip2"
+           ]
+          }
+         ]
+        }
+       ],
+       "skills": {
+        "s1": {
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "mount": "SPECIAL_2",
+           "projectileKey": "p1"
+          }
+         ]
+        },
+        "s2": {
+         "abilities": [
+          {
+           "class": "NormalAttack",
+           "projectileKey": "p1"
+          }
+         ]
+        },
+        "s3": {
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "mount": "HEAD",
+           "projectileKey": "missing"
+          }
+         ]
+        }
+       }
+      },
+      "u2": {
+       "modes": [],
+       "abilities": [
+        {
+         "name": "shot2",
+         "class": "MultiFunnelNormalAttack",
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "projectileKey": "body"
+          }
+         ]
+        }
+       ]
+      },
+      "u3": {
+       "abilities": [
+        {
+         "name": "dis2",
+         "class": "FunnelRangedAttack",
+         "projectiles": [
+          "q"
+         ]
+        }
+       ]
+      },
+      "u4": {
+       "modes": [
+        {
+         "name": "Default",
+         "attack": {
+          "class": "NormalAttack"
+         }
+        }
+       ],
+       "abilities": []
+      }
+     }
+    },
+    "unitKeys": [
+     "u1",
+     "u2",
+     "u3",
+     "u4",
+     "nope",
+     null
+    ]
+   }
+  },
+  {
+   "name": "vxff.count",
+   "out": "{\"counts\":[[0x3ff0000000000000,0x3ff0000000000000,0x4000000000000000,0x4000000000000000,0x4000000000000000,0x4000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4010000000000000,0x4000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000]]}",
+   "spec": {
+    "skills": [
+     {
+      "desc": "被动效果：浮游单元+1"
+     },
+     {
+      "desc": "被动效果: 浮游单元 + 3"
+     },
+     {
+      "desc": "主动效果：浮游单元+2"
+     },
+     {
+      "desc": ""
+     },
+     {
+      "desc": null
+     },
+     null
+    ],
+    "counts": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     2.9,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "vxff.emptyplan",
+   "out": "{\"plans\":[{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"sk1\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"u1\",\"unmapped\":[]},{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":null,\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":null,\"unmapped\":[]},{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"CHARGED\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"u2\",\"unmapped\":[]}]}",
+   "spec": {
+    "cases": [
+     {
+      "unitKey": "u1",
+      "skillId": "sk1"
+     },
+     {
+      "unitKey": null,
+      "skillId": null
+     },
+     {
+      "unitKey": "u2",
+      "skillId": "CHARGED"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxff.plankeys",
+   "out": "{\"keys\":[[],[\"s1\",\"s1a\",\"s1b\",\"s2\",\"l1\",null,\"l2\",\"r1\",\"r2\",\"t1\",\"tg1\",\"ac1\",\"ar1\",\"ars\",\"aa1\",\"h1\",\"h2\",\"h2s\",\"ec1\",\"eh1\",\"pu1\",\"co1\"],[],[]]}",
+   "spec": {
+    "plans": [
+     {
+      "unitKey": "u1",
+      "skillId": "sk1",
+      "mode": null,
+      "modeName": null,
+      "kind": null,
+      "rootClass": null,
+      "projectiles": [],
+      "start": [],
+      "loop": [],
+      "end": [],
+      "ready": [],
+      "range": [],
+      "attacks": [],
+      "each": {
+       "cast": [],
+       "hit": [
+        []
+       ]
+      },
+      "trigger": [],
+      "triggers": [],
+      "targets": [],
+      "pulse": [],
+      "unmapped": [],
+      "cond": []
+     },
+     {
+      "start": [
+       {
+        "key": "s1",
+        "slots": [
+         "s1a",
+         null,
+         "s1b"
+        ]
+       },
+       {
+        "key": "s2"
+       },
+       {
+        "key": "s1",
+        "slots": [
+         "s1a"
+        ]
+       }
+      ],
+      "loop": [
+       {
+        "key": "l1",
+        "slots": [
+         ""
+        ]
+       },
+       {
+        "slots": [
+         "l2"
+        ]
+       }
+      ],
+      "end": [],
+      "ready": [
+       {
+        "key": "r1"
+       }
+      ],
+      "range": [
+       {
+        "key": "r2"
+       }
+      ],
+      "trigger": [
+       {
+        "key": "t1"
+       }
+      ],
+      "targets": [
+       {
+        "key": "tg1"
+       }
+      ],
+      "attacks": [
+       {
+        "cast": [
+         {
+          "key": "ac1"
+         }
+        ],
+        "range": [
+         {
+          "key": "ar1",
+          "slots": [
+           "ars"
+          ]
+         }
+        ],
+        "aim": [
+         {
+          "key": "aa1"
+         }
+        ],
+        "hit": [
+         [
+          {
+           "key": "h1"
+          }
+         ],
+         [
+          {
+           "key": "h2",
+           "slots": [
+            "h2s"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "cast": [],
+        "range": [],
+        "aim": null,
+        "hit": []
+       }
+      ],
+      "each": {
+       "cast": [
+        {
+         "key": "ec1"
+        }
+       ],
+       "hit": [
+        [
+         {
+          "key": "eh1"
+         }
+        ],
+        []
+       ]
+      },
+      "pulse": [
+       {
+        "key": "pu1"
+       }
+      ],
+      "cond": [
+       {
+        "key": "co1"
+       },
+       {
+        "key": "s1"
+       }
+      ]
+     },
+     {
+      "start": [],
+      "each": null,
+      "attacks": null
+     },
+     null
+    ]
+   }
+  }
+ ]
+}

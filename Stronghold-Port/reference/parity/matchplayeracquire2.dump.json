@@ -1,0 +1,88 @@
+{
+ "items": [
+  {
+   "name": "acq.1",
+   "want": "{\"boughtRound\":0x4008000000000000,\"count\":null,\"id\":\"c1\",\"items\":[],\"kind\":\"chess\",\"meta\":{},\"ownerUid\":null,\"poolCopies\":0x3ff0000000000000,\"uid\":0x3ff0000000000000}"
+  },
+  {
+   "name": "acq.2",
+   "want": "{\"boughtRound\":0x4008000000000000,\"count\":null,\"id\":\"c1\",\"items\":[],\"kind\":\"chess\",\"meta\":{},\"ownerUid\":null,\"poolCopies\":0x3ff0000000000000,\"uid\":0x4000000000000000}"
+  },
+  {
+   "name": "acq.3",
+   "want": "{\"boughtRound\":0x4008000000000000,\"count\":null,\"id\":\"c1_b\",\"items\":[],\"kind\":\"chess\",\"meta\":{},\"ownerUid\":null,\"poolCopies\":0x4008000000000000,\"uid\":0x4010000000000000}"
+  },
+  {
+   "name": "acq.bad",
+   "want": "null"
+  },
+  {
+   "name": "acq.boardMerge",
+   "want": "[0x4020000000000000,\"c1_b\"]"
+  },
+  {
+   "name": "acq.diySlot",
+   "want": "null"
+  },
+  {
+   "name": "offer.item",
+   "want": "{\"due\":0x4000000000000000,\"label\":\"L\",\"slots\":[{\"id\":\"i1\",\"kind\":\"item\",\"price\":0x0000000000000000,\"sold\":false},{\"id\":\"i2\",\"kind\":\"item\",\"price\":0x0000000000000000,\"sold\":false}],\"source\":\"effect\",\"tier\":null}"
+  },
+  {
+   "name": "offer.itemEmpty",
+   "want": "null"
+  },
+  {
+   "name": "offer.reward",
+   "want": "{\"due\":0x4000000000000000,\"label\":null,\"slots\":[{\"id\":\"c2\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false},{\"id\":\"c2\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false}],\"source\":\"merge\",\"tier\":0x4000000000000000}"
+  },
+  {
+   "name": "offer.rewardIds",
+   "want": "{\"due\":0x4000000000000000,\"label\":null,\"slots\":[{\"id\":\"c1\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false}],\"source\":\"merge\",\"tier\":0x4000000000000000}"
+  },
+  {
+   "name": "promote",
+   "want": "[true,\"c1_b\",0x4008000000000000]"
+  },
+  {
+   "name": "promote.golden",
+   "want": "false"
+  },
+  {
+   "name": "promote.null",
+   "want": "false"
+  },
+  {
+   "name": "state.1",
+   "want": "{\"board\":[],\"hand\":[null,null,null,null,null,null,null,null,[0x4000000000000000,\"c1\"],[0x3ff0000000000000,\"c1\"]],\"log\":[[\"recompute\"],[\"dispatch\",\"onGain\",\"chess\",null],[\"recompute\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"chess\",null],[\"recompute\"]],\"merges\":0x0000000000000000,\"offers\":[],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "state.2",
+   "want": "{\"board\":[],\"hand\":[null,null,null,null,null,null,null,null,null,[0x4010000000000000,\"c1_b\"]],\"log\":[[\"ticker\",\"GOLDEN_CHAR\",[\"P1\",\"C1B\"]],[\"dispatch\",\"onMerge\",\"chess\",\"hand\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"chess\",null],[\"recompute\"]],\"merges\":0x3ff0000000000000,\"offers\":[{\"due\":0x4000000000000000,\"label\":null,\"slots\":[{\"id\":\"c2\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false},{\"id\":\"c2\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false}],\"source\":\"merge\",\"tier\":0x4000000000000000}],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "state.3",
+   "want": "{\"board\":[[\"10,4\",0x4020000000000000,\"c1_b\",\"UP\"]],\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"ticker\",\"GOLDEN_CHAR\",[\"P1\",\"C1B\"]],[\"dispatch\",\"onMerge\",\"chess\",\"board\"],[\"recompute\"],[\"dispatch\",\"onGain\",\"chess\",null],[\"recompute\"]],\"merges\":0x4000000000000000,\"offers\":[{\"due\":0x4000000000000000,\"label\":null,\"slots\":[{\"id\":\"c2\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false},{\"id\":\"c2\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false}],\"source\":\"merge\",\"tier\":0x4000000000000000}],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "state.4",
+   "want": "{\"board\":[],\"hand\":[null,null,null,null,null,null,null,null,null,[0x4022000000000000,\"c1_b\"]],\"log\":[[\"recompute\"]],\"merges\":0x4000000000000000,\"offers\":[],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "state.5",
+   "want": "{\"board\":[],\"hand\":[null,null,null,null,null,null,null,null,[0x4028000000000000,\"c2\"],[0x4026000000000000,\"i1\"]],\"log\":[[\"recompute\"],[\"dispatch\",\"onGain\",\"chess\",null],[\"recompute\"],[\"recompute\"]],\"merges\":0x4000000000000000,\"offers\":[],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "state.6",
+   "want": "{\"board\":[],\"hand\":[null,null,null,null,null,null,null,null,[0x4028000000000000,\"c2\"],[0x4026000000000000,\"i1\"]],\"log\":[],\"merges\":0x4000000000000000,\"offers\":[{\"due\":0x4000000000000000,\"label\":null,\"slots\":[{\"id\":\"c2\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false},{\"id\":\"c2\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false}],\"source\":\"merge\",\"tier\":0x4000000000000000},{\"due\":0x4000000000000000,\"label\":null,\"slots\":[{\"id\":\"c1\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false}],\"source\":\"merge\",\"tier\":0x4000000000000000},{\"due\":0x4000000000000000,\"label\":\"L\",\"slots\":[{\"id\":\"i1\",\"kind\":\"item\",\"price\":0x0000000000000000,\"sold\":false},{\"id\":\"i2\",\"kind\":\"item\",\"price\":0x0000000000000000,\"sold\":false}],\"source\":\"effect\",\"tier\":null}],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "transform",
+   "want": "[0x4028000000000000,\"c2\"]"
+  },
+  {
+   "name": "transform.bad",
+   "want": "null"
+  }
+ ]
+}

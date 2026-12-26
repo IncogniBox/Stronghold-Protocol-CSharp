@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "name": "bp.after",
+   "want": "{\"byPlayer\":{\"p1\":0x403e000000000000},\"hits\":[[\"p1\",0x402e000000000000],[null,0x4024000000000000],[\"p1\",0x402e000000000000]],\"hp\":0x0000000000000000,\"maxHp\":0x4059000000000000,\"pools\":{\"ama\":{\"hp\":0x0000000000000000,\"maxHp\":0x4059000000000000},\"core\":{\"hp\":0x4024000000000000,\"maxHp\":0x4024000000000000}}}"
+  },
+  {
+   "name": "bp.damage",
+   "want": "[0x402e000000000000,0x0000000000000000,0x4024000000000000,0x402e000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "bp.init",
+   "want": "{\"hp\":0x4044000000000000,\"maxHp\":0x4059000000000000}"
+  },
+  {
+   "name": "bp.missing",
+   "want": "{\"damage\":0x0000000000000000,\"hp\":0x0000000000000000,\"maxHp\":0x3ff0000000000000}"
+  },
+  {
+   "name": "ch.afterDamage",
+   "want": "{\"log\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000}],\"pools\":{\"ama\":{\"hp\":0x0000000000000000,\"maxHp\":0x4059000000000000},\"core\":{\"hp\":0x4034000000000000,\"maxHp\":0x4049000000000000},\"nan\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000},\"zero\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000}},\"queues\":{\"-2\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000}],\"0\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000}],\"1\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000}]}}"
+  },
+  {
+   "name": "ch.afterDrain",
+   "want": "{\"log\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000},{\"area\":null,\"data\":null,\"kind\":\"ping\",\"seq\":0x4008000000000000},{\"area\":0x3ff0000000000000,\"data\":{\"a\":0x3ff0000000000000},\"kind\":\"only1\",\"seq\":0x4010000000000000},{\"area\":0x4022000000000000,\"data\":null,\"kind\":\"only9\",\"seq\":0x4014000000000000}],\"pools\":{\"ama\":{\"hp\":0x4014000000000000,\"maxHp\":0x4059000000000000},\"core\":{\"hp\":0x4049000000000000,\"maxHp\":0x4049000000000000},\"nan\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000},\"zero\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000}},\"queues\":{\"-2\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000},{\"area\":null,\"data\":null,\"kind\":\"ping\",\"seq\":0x4008000000000000}],\"0\":[],\"1\":[]}}"
+  },
+  {
+   "name": "ch.afterHeal",
+   "want": "{\"log\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000}],\"pools\":{\"ama\":{\"hp\":0x4014000000000000,\"maxHp\":0x4059000000000000},\"core\":{\"hp\":0x4049000000000000,\"maxHp\":0x4049000000000000},\"nan\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000},\"zero\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000}},\"queues\":{\"-2\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000}],\"0\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000}],\"1\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000}]}}"
+  },
+  {
+   "name": "ch.afterHealOnce",
+   "want": "{\"log\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000},{\"area\":null,\"data\":null,\"kind\":\"ping\",\"seq\":0x4008000000000000},{\"area\":0x3ff0000000000000,\"data\":{\"a\":0x3ff0000000000000},\"kind\":\"only1\",\"seq\":0x4010000000000000},{\"area\":0x4022000000000000,\"data\":null,\"kind\":\"only9\",\"seq\":0x4014000000000000}],\"pools\":{\"ama\":{\"hp\":0x4014000000000000,\"maxHp\":0x4059000000000000},\"core\":{\"hp\":0x4049000000000000,\"maxHp\":0x4049000000000000},\"nan\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000},\"zero\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000}},\"queues\":{\"-2\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000},{\"area\":null,\"data\":null,\"kind\":\"ping\",\"seq\":0x4008000000000000}],\"0\":[],\"1\":[]}}"
+  },
+  {
+   "name": "ch.areas",
+   "want": "{\"nil\":0x0000000000000000,\"p1\":0x0000000000000000,\"p3\":0x3ff0000000000000,\"zz\":0x0000000000000000}"
+  },
+  {
+   "name": "ch.damage",
+   "want": "[0x403e000000000000,0x0000000000000000,0x0000000000000000,0x4051800000000000,0x0000000000000000]"
+  },
+  {
+   "name": "ch.drain0",
+   "want": "[]"
+  },
+  {
+   "name": "ch.drain1",
+   "want": "[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000},{\"area\":null,\"data\":null,\"kind\":\"ping\",\"seq\":0x4008000000000000},{\"area\":0x3ff0000000000000,\"data\":{\"a\":0x3ff0000000000000},\"kind\":\"only1\",\"seq\":0x4010000000000000}]"
+  },
+  {
+   "name": "ch.drain1b",
+   "want": "0x0000000000000000"
+  },
+  {
+   "name": "ch.drainBad",
+   "want": "0x4008000000000000"
+  },
+  {
+   "name": "ch.emit",
+   "want": "{\"log\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000},{\"area\":null,\"data\":null,\"kind\":\"ping\",\"seq\":0x4008000000000000},{\"area\":0x3ff0000000000000,\"data\":{\"a\":0x3ff0000000000000},\"kind\":\"only1\",\"seq\":0x4010000000000000},{\"area\":0x4022000000000000,\"data\":null,\"kind\":\"only9\",\"seq\":0x4014000000000000}],\"pools\":{\"ama\":{\"hp\":0x4014000000000000,\"maxHp\":0x4059000000000000},\"core\":{\"hp\":0x4049000000000000,\"maxHp\":0x4049000000000000},\"nan\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000},\"zero\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000}},\"queues\":{\"-2\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000},{\"area\":null,\"data\":null,\"kind\":\"ping\",\"seq\":0x4008000000000000}],\"0\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000},{\"area\":null,\"data\":null,\"kind\":\"ping\",\"seq\":0x4008000000000000}],\"1\":[{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x3ff0000000000000},{\"area\":null,\"data\":null,\"kind\":\"amaDown\",\"seq\":0x4000000000000000},{\"area\":null,\"data\":null,\"kind\":\"ping\",\"seq\":0x4008000000000000},{\"area\":0x3ff0000000000000,\"data\":{\"a\":0x3ff0000000000000},\"kind\":\"only1\",\"seq\":0x4010000000000000}]}}"
+  },
+  {
+   "name": "ch.heal",
+   "want": "[0x4024000000000000,0x4044000000000000,0x4014000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "ch.healOnce",
+   "want": "[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "ch.init",
+   "want": "{\"log\":[],\"pools\":{\"ama\":{\"hp\":0x4059000000000000,\"maxHp\":0x4059000000000000},\"core\":{\"hp\":0x4034000000000000,\"maxHp\":0x4049000000000000},\"nan\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000},\"zero\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000}},\"queues\":{}}"
+  },
+  {
+   "name": "ch.pool",
+   "want": "{\"ama\":{\"hp\":0x4059000000000000,\"maxHp\":0x4059000000000000},\"core\":{\"hp\":0x4034000000000000,\"maxHp\":0x4049000000000000},\"nan\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000},\"none\":null,\"zero\":{\"hp\":0x3ff0000000000000,\"maxHp\":0x3ff0000000000000}}"
+  },
+  {
+   "name": "ch.setHp",
+   "want": "[0x4049000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000]"
+  }
+ ]
+}

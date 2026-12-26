@@ -1,0 +1,570 @@
+/* Choice, replacement and deferred rewards share a gold thread and cut corners.
+   Keep the original controls, scroll containers and HUD slot measurements. */
+html[data-sp-theme="sleepless-star-window"] .app-root:has(.gm) {
+  & :is(.spov:not(.offerov),.eqr,.shopbar__reward,.rewardpill) {
+    --night-silk:radial-gradient(ellipse at 16% 0%,#40689c80,transparent 58%),linear-gradient(152deg,#172f59,#0a1835 75%);
+    --night-rim:linear-gradient(90deg,transparent,#ffe5a5 22%,#fff7dd 50%,#ffe5a5 78%,transparent);
+    --night-type:"STZhongsong","Songti SC","SimSun",serif;
+  }
+  & .spov:not(.offerov) {
+    & .spov__inner {padding:.12rem .16rem .15rem;box-sizing:border-box}
+    & .spov__head {
+      background:var(--night-rim) center bottom/100% 1px no-repeat,linear-gradient(105deg,#224576c9,transparent 85%);
+    }
+    & .spov__deco {border-color:#ebd29a91}
+    & .spov__deco::after {border-color:#ffedbd45}
+    & .spov__title:not(.is-special) {color:#fff4cf;text-shadow:0 0 .13rem #81aeff}
+    & .spov__bar {background:linear-gradient(transparent,#ffe6a5,transparent)}
+    & .spov__grid--3 {align-content:center;margin-top:0}
+    & .spov__name {font-family:var(--night-type)}
+    & .spov__turntxt.is-mine {color:#ffe7a6;text-shadow:0 0 .08rem #6795dc;animation:none}
+    & :is(.spov__collapse,.spcard__icon) {background:var(--night-silk);border-color:#a4c3ee}
+    & .spcard {
+      min-height:0;min-width:0;
+      --sp-back:inset 0 0 0 .035rem #081733,inset 0 0 0 .048rem #87ace379,0 .04rem .14rem #02091892;
+      background:var(--night-silk);border:1px solid #9bbde9;border-radius:.23rem .03rem;
+    }
+    & .spcard__glow {
+      display:block;position:absolute;pointer-events:none;inset:0;overflow:hidden;border-radius:inherit;
+      background:radial-gradient(circle at 92% 88%,transparent 0 16%,#91c8fe24 16.2%,transparent 16.7%),
+        radial-gradient(circle at 92% 88%,transparent 0 21%,#e7d99f24 21.2%,transparent 21.7%);
+      &::after {content:"✦";position:absolute;right:7%;bottom:12%;translate:50% 50%;font-size:.33rem;color:#f9edb866}
+    }
+    & .spcard__name {font-family:var(--night-type);color:#fff6de}
+    & .spcard__desc {color:#e2edff;position:relative;flex:0 1 auto;min-height:0;overflow-wrap:anywhere;display:block;overflow:auto;scrollbar-width:thin}
+    & .spcard__head {position:relative}
+    & .spcard__icon {border-radius:.15rem .02rem}
+    & .spcard.is-pickable:focus-visible {outline:2px solid #fff5c8;outline-offset:1px}
+    & .spcard.is-taken {background:#172236;border-color:#647999}
+    & .spcard.is-armed {
+      transform:none;border-color:#ffe5a1;background:radial-gradient(ellipse at top,#365f99,#102448 85%);
+      box-shadow:inset 0 0 0 2px #ffdf87,0 0 .18rem #ffd27d75;
+      & .spcard__desc {margin-bottom:.43rem}
+    }
+    & .spcard__confirm {border-radius:0 0 .21rem .02rem;background:linear-gradient(105deg,#e4b569,#fff4cb,#ffdc93);color:#142748}
+    & .spcard__confirm small {opacity:.85}
+    & .spov__confirm {--btn-bg:#ffe1a3;--btn-bg-hover:#fff1be;--btn-fg:#102446;--btn-bd:#fff4c9}
+  }
+  & .eqr.modal__box {
+    border-color:#d7ba80;border-radius:.26rem .04rem;box-shadow:0 .1rem .5rem #020920be,inset 0 0 .36rem #4276ba42;
+    & .modal__stripe {background:var(--night-rim)}
+    & .modal__head {background:var(--night-rim) bottom/100% 1px no-repeat,linear-gradient(110deg,#395c98aa,transparent 84%)}
+    & .modal__title {font-family:var(--night-type);color:#fff4d1;text-shadow:0 0 .1rem #89baff}
+    & .eqr__card {border-radius:.16rem .03rem}
+    & .eqr__card--new {background:linear-gradient(115deg,#194655,#102742);border-color:#87dddc}
+    & .eqr__opt:not(.is-sel) {background:var(--night-silk);border-color:#7394c4}
+    & .eqr__opt:not(.is-sel):hover {border-color:#fff0bb}
+    & .eqr__opt.is-sel {background:linear-gradient(155deg,#502642,#211a33);border-color:#ff9385}
+    & .eqr__flag {background:linear-gradient(95deg,#8b2339,#b73742,#8b2339);color:white}
+    & .eqr__lead .t-red {color:#ffac9c}
+    & .eqr__hint {color:#dceaff}
+    & .modal__actions {background:#091834cc}
+  }
+  & .shopbar__reward {
+    &::before {border-color:#f1d595;border-radius:.18rem .03rem;box-shadow:0 0 .16rem #85b1ff57}
+    & .rwtag {
+      color:#ffe4a3;background:var(--night-silk);border-radius:.16rem .02rem;
+      box-shadow:inset 0 0 0 1px #95b2e6;
+    }
+    & .rwtag__title {font-family:var(--night-type);color:#fff2cc;text-shadow:0 0 .08rem #6ea5ff}
+    & .rwtag__sub:not(.rwtag__more) {color:#d7e7ff}
+    & .rwtag__later {background:#08152c;border-color:#8fafd9;color:#e9f5ff}
+    & .rwtag__later:hover {border-color:#ffe09a;color:#ffe09a}
+  }
+  & .rewardpill {background:var(--night-silk);color:#ffe8ac;border:1px solid #ffe1a4;border-radius:.16rem .03rem;box-shadow:0 0 .16rem #639ffb72}
+}
+@media (prefers-reduced-motion:no-preference) {
+  html[data-sp-theme="sleepless-star-window"] .app-root:has(.gm:not([data-theme-still])) {
+    & .spov:not(.offerov) .spcard {
+      animation:spindle-settle 350ms 125ms backwards;
+      &:nth-child(3n + 2) {animation-delay:65ms}
+    }
+    & .eqr__card--new {animation:spindle-settle 300ms 100ms backwards}
+    & .eqr__opt {animation:spindle-settle 320ms 185ms backwards}
+    & .shopbar__reward {animation:spindle-open 360ms cubic-bezier(.25,.7,.32,1) backwards}
+    & .rwtag {animation:spindle-settle 300ms 120ms backwards}
+    & .rewardpill {animation:spindle-settle 290ms backwards}
+  }
+}
+html[data-sp-theme="sleepless-star-window"] .app-root:has(.gm[data-theme-still]) :is(.shopbar__reward,.rewardpill,.spcard__confirm) {animation:none}
+@media (prefers-reduced-motion:reduce) {
+  html[data-sp-theme="sleepless-star-window"] .app-root:has(.gm) :is(.shopbar__reward,.rewardpill,.spcard__confirm) {animation:none}
+}
+/* Field references share the same frame. Keep native placement and scroll regions. */
+html[data-sp-theme="sleepless-star-window"] .gm {
+  & :is(.dpanel,.edrawer,.bpop,.bstrip) {
+    --bk-c:#ffe4a1;
+    --astral-line:linear-gradient(90deg,transparent,#90b6df 15%,#ffe5a4 50%,#90b6df 85%,transparent);
+    --astral-pane:linear-gradient(110deg,#243e6eeb,#101f40f2);
+    --astral-type:"STZhongsong","Songti SC","SimSun",serif;
+  }
+  & :is(.dpanel,.edrawer,.bpop) {
+    border-color:#a7c9ef91;background-color:#091735;border-radius:.17rem .03rem;
+    box-shadow:0 .14rem .38rem #03091cc2,inset 0 0 0 1px #ffe1a363;
+  }
+  & :is(.dpanel__scroll,.edrawer__body,.bpop__body) {scrollbar-color:#a3bfdf #0f203c;scrollbar-width:thin}
+  & :is(.dhead__name,.bpop__name,.edrawer .tabs__tab) {
+    font-family:var(--astral-type);color:#fff7dc;text-shadow:0 0 .09rem #759bef;overflow-wrap:anywhere;
+  }
+  & :is(.dpanel__close,.edrawer__close,.bpop__close) {
+    background:#0c2043e8;border:1px solid #a0bee7;color:#ffe9b4;border-radius:.08rem .01rem;
+    &:hover {background:#304d7d;border-color:#ffe5a4}
+  }
+  & .dpanel {
+    & .dhead {background:var(--astral-line) bottom/100% 1px no-repeat}
+    & .dhead__art {border-radius:.14rem .025rem;background:radial-gradient(ellipse at top,#385790,#09182f)}
+    & .dhead__art:not(.is-golden) {border-color:#a2c0e8}
+    & .dhead__en {color:#bfcee7;overflow-wrap:anywhere}
+    & .dstats {background:#354e72;border-color:#6987b4}
+    & .dstat {background:linear-gradient(160deg,#172e53,#091733);padding-inline:.025rem}
+    & .dstat__k {color:#bfd7f4;text-wrap:balance}
+    & .drange {background:var(--astral-pane);border-color:#6987b4}
+    & :is(.dsec__title,.dskill__name) {color:#ffe8b6}
+    & .dsec__title {border-color:#9dbbe566}
+    & .dskill__icon {border-color:#ceac79;border-radius:.09rem .02rem}
+  }
+  & .edrawer[role="dialog"] {
+    background-size:100% 100%;
+    & .edrawer__top {background:var(--astral-line) bottom/100% 1px no-repeat,var(--astral-pane)}
+    & .tabs__tab {color:#c3d7f0;font-size:max(.17rem,12px);text-shadow:none}
+    & .tabs__tab.is-active {color:#ffebb4;text-shadow:0 0 .12rem #7499ec}
+    & .tabs__tab::after {background:var(--astral-line)}
+    & .edrawer__sum b {color:#ffe19e;font-size:max(.19rem,12px)}
+    & .elist {
+      flex:none;min-width:0;
+      grid-template-columns:repeat(auto-fit,minmax(min(100%,max(42%,164px)),1fr));
+    }
+    & .erow {
+      min-width:0;border-radius:.13rem .025rem;
+      &:not(.erow--boss) {background:var(--astral-pane)}
+      &:not(.erow--boss,.erow--bounty) {border-color:#759eca82}
+      &:is(:hover,:focus-visible) {border-color:#ffe5aa;box-shadow:inset 0 0 .18rem #86b8ff55}
+    }
+    & .erow__name {white-space:normal;overflow-wrap:anywhere;line-height:1.23}
+    & .erow__count {flex:none;color:#ffecbb;font-size:max(.24rem,13px)}
+    & .ihead {color:#ffebbd}
+  }
+  & .bstrip {
+    background:none;
+    &.bstrip--empty {
+      border-color:transparent;
+      color:#fff9ec;
+      text-shadow:0 1px 3px #061123,0 0 4px #061123;
+    }
+    &.bstrip--empty > .micro {color:inherit}
+    & .bslot {min-width:0}
+    & .bslot.is-open:not(.is-off) .bond__core {box-shadow:0 0 0 1px #ffdf96,0 0 .13rem #ffce79aa}
+    & .bslot:not(.is-off) .bond__name {color:#fff5dc}
+  }
+  & .bpop {
+    background:radial-gradient(circle at 95% 0%,transparent 0 1.05rem,#a9cbff42 1.06rem,transparent 1.08rem),
+      radial-gradient(circle at 95% 0%,transparent 0 1.34rem,#ffe9a844 1.35rem,transparent 1.37rem),
+      radial-gradient(ellipse at top right,#2a5182,transparent 57%),linear-gradient(155deg,#17294d,#08162f 80%);
+    & .bpop__head {background:var(--astral-line) bottom/100% 1px no-repeat}
+    & .bpop__disc {box-shadow:inset 0 0 0 1px #f8e3a578,0 0 .12rem #7aace968}
+    & .bpop__stage.is-active {color:#0e213e;background:linear-gradient(110deg,#f7ce81,#fff1c5)}
+    & .bpop__member {
+      min-width:0;background:#09193999;border-color:#78a0cc61;border-radius:.1rem .02rem;
+      & .square-op-thumb {max-width:100%}
+      &.is-owned {border-color:#9bc8fa}
+      &.is-on {border-color:#82efdc;background:#134550aa}
+      &:is(:hover,:focus-visible) {border-color:#ffe0a3;background:#334d77}
+    }
+    & .bpop__mname {display:block;width:100%;text-align:center}
+    & .bpop__member:not(.is-banned,.is-on,.is-owned) .bpop__mname {color:#cad9ee}
+  }
+}
+@media (prefers-reduced-motion:no-preference) {
+  html[data-sp-theme="sleepless-star-window"] .gm:not([data-theme-still]) {
+    & .bpop {animation:spindle-panel 290ms cubic-bezier(.2,.68,.3,1) backwards}
+    & .bpop__body {--page-offset:.09rem;animation:spindle-page 220ms 75ms backwards}
+    & .bpop__disc {animation:spindle-settle 360ms 80ms backwards}
+  }
+}
+html[data-sp-theme="sleepless-star-window"] .gm[data-theme-still] .bpop {animation:none}
+@media (prefers-reduced-motion:reduce) {
+  html[data-sp-theme="sleepless-star-window"] .gm .bpop {animation:none}
+}
+/* The two threads travel behind the result plate. The game owns the close time. */
+@keyframes star-unwind {
+  0% {opacity:0;scale:.16 .08;rotate:0deg}
+  27% {opacity:.9;scale:1.04 .96}
+  56% {opacity:.72;scale:1 1}
+  100% {opacity:0;scale:1.06 1.12;rotate:var(--thread-angle)}
+}
+@keyframes star-reel {
+  0% {opacity:0;scale:1.1;rotate:-18deg}
+  25% {opacity:1}
+  68% {opacity:.85;scale:.78;rotate:17deg}
+  100% {opacity:0;scale:.26;rotate:30deg}
+}
+@media (prefers-reduced-motion:no-preference) {
+  html[data-sp-theme="sleepless-star-window"][data-sp-banner~="battleEnd"] .gm:not([data-theme-still]) .rdialog[data-banner="battleEnd"] {
+    --silk:#a1dcff;
+    &[data-perfect="1"] {--silk:#ffe195}
+    &.rdialog--red {--silk:#efa99d}
+    &::before,&::after {
+      content:"";position:absolute;pointer-events:none;z-index:-1;
+      width:min(12.65rem,91vw);height:min(3.7rem,29vw);border-radius:50%;
+      --thread-angle:-9deg;
+      border:1px solid transparent;border-top-color:var(--silk);border-bottom-color:var(--silk);
+      background:radial-gradient(circle at 50% 1%,white 0 .027rem,var(--silk) .04rem,transparent .085rem),
+        radial-gradient(circle at 50% 99%,white 0 .027rem,var(--silk) .04rem,transparent .085rem);
+      filter:drop-shadow(0 0 .04rem var(--silk));
+      animation:star-unwind 1730ms cubic-bezier(.19,.55,.4,1) both;
+    }
+    &::after {
+      width:min(11.8rem,89vw);height:min(4.18rem,31vw);
+      --thread-angle:11deg;animation-delay:115ms;animation-duration:1850ms;
+    }
+    &.is-leaving::before,&.is-leaving::after {display:none}
+  }
+  html[data-sp-theme="sleepless-star-window"] .gm:not([data-theme-still]) .funds__char[data-star-return] {
+    --return-light:#aadfff;
+    &[data-star-return="mint"] {--return-light:#ffdf8d}
+    &[data-star-return="red"] {--return-light:#ffb9b0}
+    &::after {
+      content:"";position:absolute;pointer-events:none;inset:38% 4% 25%;border-radius:50%;
+      border:1px solid transparent;border-bottom-color:var(--return-light);border-right-color:var(--return-light);
+      box-shadow:0 2px 4px -2px var(--return-light);
+      background:radial-gradient(circle at 93% 73%,white 0 2%,var(--return-light) 3%,transparent 6%);
+      animation:star-reel 1090ms 60ms ease-in-out both;
+    }
+  }
+}
+@keyframes spindle-open {
+  0% { clip-path: inset(49.6% 50%); }
+  20% { clip-path: inset(44% 27%); }
+  62% { clip-path: inset(1% 2%); }
+  100% { clip-path: inset(-50% -5% -25%); }
+}
+@keyframes spindle-settle {
+  0% { transform: translateY(3%) scale(.977); }
+  64% { transform: translateY(-.8%) scale(1.005); }
+  100% { transform: none; }
+}
+@keyframes spindle-close {
+  0% { clip-path: inset(-50% -5% -25%); transform: none; }
+  24% { clip-path: inset(0); transform: scale(.996); }
+  72% { clip-path: inset(48% 13%); transform: scale(.984); }
+  100% { clip-path: inset(50%); transform: scale(.972); }
+}
+@keyframes spindle-tip {
+  0% { translate: -50% -50%; }
+  20% { translate: calc(-50% + var(--side) * 225%) -50%; }
+  62% { translate: calc(-50% + var(--side) * 454%) -50%; }
+  100% { translate: calc(-50% + var(--side) * 480%) -50%; }
+}
+@keyframes spindle-glint {
+  0% { opacity: 0; scale: .35; }
+  32% { opacity: 1; scale: 1.12; }
+  68% { opacity: .8; scale: .88; }
+  100% { opacity: 0; scale: .28; }
+}
+@keyframes spindle-title {
+  0% { opacity: 0; transform: translateY(var(--lift,42%)); }
+  26% { opacity: 1; }
+  53% { transform: translateY(calc(-.11 * var(--lift,42%))); }
+  79% { transform: translateY(calc(.027 * var(--lift,42%))); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes spindle-retract {
+  to { opacity: 0; transform: translateY(6%) scale(.97); }
+}
+@keyframes spindle-panel {
+  from {clip-path:inset(46% 48% round .12rem);scale:.978}
+  38% {clip-path:inset(18% 3% round .08rem)}
+  78% {clip-path:inset(0 round .04rem);scale:1.003}
+  to {clip-path:inset(-.6rem);scale:1}
+}
+@keyframes spindle-page {
+  from {opacity:.45;translate:var(--page-offset,0) .06rem}
+  to {opacity:1;translate:0 0}
+}
+@keyframes spindle-fold {
+  from {clip-path:inset(-.3rem)}
+  72% {clip-path:inset(46% 7%)}
+  to {clip-path:inset(50%)}
+}
+@keyframes spindle-crown {
+  0% { transform: scale(.2); opacity: 0; }
+  32% { transform: scale(1.3); opacity: 1; }
+  65% { transform: scale(.85); opacity: .85; }
+  100% { transform: scale(1); opacity: 1; }
+}
+html[data-sp-theme="sleepless-star-window"][data-sp-banner~="coop"] .mpop--phase.mpop[data-banner="coop"] .mpop__panel {
+  width: min(12.4rem,96vw);
+  justify-content: center;
+  background-size: 100% 100%;
+  & .mpop__text { flex: 0 1 auto; padding: 0; text-align: center; }
+  & .mpop__sub { max-width: min(7rem,60vw); white-space: normal; overflow-wrap: anywhere; }
+  & :is(.mpop__art,.mpop__lines,.mpop__chevs) { display: none; }
+}
+html[data-sp-theme="sleepless-star-window"][data-sp-banner~="battleEnd"] .rdialog[data-banner="battleEnd"] .rdialog__box {
+  width: min(10.8rem,92vw);
+  min-height: 2.4rem;
+  justify-content: center;
+  background-size: 100% 100%, auto, auto;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-sp-theme="sleepless-star-window"] .gm:not([data-theme-still]) {
+    & :is(.edrawer,.dpanel,.spov__inner) {
+      animation:spindle-panel 330ms cubic-bezier(.22,.61,.33,1) backwards;
+    }
+    & .dpanel {--page-offset:-.12rem;animation-duration:245ms}
+    & .dpanel--right {--page-offset:.12rem}
+    & .edrawer__body {--page-offset:.13rem}
+    & :is(.edrawer__body,.dpanel__scroll,.spov__head) {
+      animation:spindle-page 235ms 48ms cubic-bezier(.2,.7,.3,1) backwards;
+    }
+  }
+  /* The shared dialog and toast hosts are siblings of the match screen. */
+  html[data-sp-theme="sleepless-star-window"] .app-root:has(.gm:not([data-theme-still])) {
+    & .modal__box {
+      animation:spindle-panel 315ms cubic-bezier(.22,.61,.33,1) backwards;
+    }
+    & .modal__box > :is(.modal__body,.modal__actions) {
+      animation:spindle-page 220ms 42ms cubic-bezier(.2,.7,.3,1) backwards;
+    }
+    & .modal__box > .modal__actions {animation-delay:85ms}
+    & .toast {animation:spindle-panel 245ms ease-out backwards}
+    & .toast.is-leaving {animation:spindle-fold 155ms ease-in forwards}
+  }
+  /* Game banners take their exit cue from the component. The standalone demo
+     and the short effect prompt have their own fixed timelines. */
+  html[data-sp-theme="sleepless-star-window"] :is(.mpop,.rdialog) {
+    --hold-until:0ms;
+    --exit-panel:none;
+    --exit-text:none;
+    &.is-leaving {--exit-panel:spindle-close;--exit-text:spindle-retract}
+  }
+  :is(html[data-sp-theme="sleepless-star-window"][data-sp-banner~="coop"] .mpop[data-banner="coop"] .mpop__panel,
+      .star-demo[data-phase="coop"]) {
+    --open-time: 620ms;
+  }
+  :is(html[data-sp-theme="sleepless-star-window"][data-sp-banner~="battleEnd"] .rdialog[data-banner="battleEnd"] .rdialog__box,
+      .star-demo:is([data-phase="battleEnd"],[data-phase="loss"],[data-phase="perfect"])) {
+    --open-time: 580ms;
+  }
+  .star-demo[data-phase="coop"] {--hold-until:2600ms}
+  .star-demo:is([data-phase="battleEnd"],[data-phase="loss"],[data-phase="perfect"]) {--hold-until:2800ms}
+  :is(html[data-sp-theme="sleepless-star-window"][data-sp-banner~="perfect"] .rdialog[data-perfect="1"] .rdialog__sub,
+      .star-demo.is-playing[data-phase="perfect"] .star-caption) {
+    position: relative;
+    &::before, &::after {
+      content: "✦";
+      position: absolute;
+      top: 0;
+      right: 110%;
+      color: #fff0b2;
+      text-shadow: 0 0 .4em #ffc66a, 0 0 .85em #ffdc94;
+      animation: spindle-crown 600ms 560ms both;
+    }
+    &::after { right: auto; left: 110%; animation-delay: 680ms; }
+  }
+  :is(html[data-sp-theme="sleepless-star-window"][data-sp-banner~="effectChoose"] .sptp,
+      .star-demo.is-playing[data-phase="effectChoose"]) {
+    --open-time: 425ms;
+    --lift: -55%;
+    --hold-until: 995ms;
+    --close-time: 205ms;
+  }
+  :is(html[data-sp-theme="sleepless-star-window"][data-sp-banner~="rest"] .mpop--round .mpop__panel,
+      html[data-sp-theme="sleepless-star-window"][data-sp-banner~="effectChoose"] .sptp,
+      html[data-sp-theme="sleepless-star-window"][data-sp-banner~="coop"] .mpop[data-banner="coop"] .mpop__panel,
+      html[data-sp-theme="sleepless-star-window"][data-sp-banner~="battleEnd"] .rdialog[data-banner="battleEnd"] .rdialog__box,
+      .star-demo.is-playing) {
+    --spread: cubic-bezier(.34,.04,.24,1);
+    --spring: cubic-bezier(.34,0,.26,1);
+    --enter: var(--open-time,600ms);
+    animation: spindle-open var(--enter) var(--spread) both,
+      spindle-settle var(--enter) var(--spring) both,
+      var(--exit-panel,spindle-close) var(--close-time,260ms) var(--hold-until,1700ms) cubic-bezier(.36,0,.48,1) forwards;
+    &::before, &::after {
+      --side: -1;
+      content: "";
+      position: absolute;
+      inset: 50% auto auto 50%;
+      height: auto;
+      width: 9%;
+      aspect-ratio: .64;
+      pointer-events: none;
+      z-index: 2;
+      background: radial-gradient(ellipse, #fffce9 2%, #ffde81a8 10%, transparent 64%),
+        radial-gradient(ellipse 3% 50%, #fffcd9 20%, transparent 100%),
+        radial-gradient(ellipse 50% 2%, #fffcd9 15%, transparent 100%);
+      animation: spindle-tip var(--enter) var(--spread) both, spindle-glint var(--enter) ease-in-out both;
+    }
+    &::after { --side: 1; }
+    & > :is(.mpop__cell, .mpop__text, .rdialog__row, .sptp__text, .star-caption) {
+      animation: spindle-title 470ms calc(var(--enter) * .32 + var(--lag,0ms)) cubic-bezier(.21,.62,.34,1) both,
+        var(--exit-text,spindle-retract) 135ms var(--hold-until,1700ms) ease-in forwards;
+    }
+    & .mpop__cell { --lift: 24%; }
+    & .mpop__cell--gold { --lag: 67ms; }
+    & .mpop__title { animation: none; }
+    & :is(.mpop__sub,.rdialog__sub,.rdialog__micro) {
+      animation: spindle-title 430ms 325ms cubic-bezier(.21,.62,.34,1) both,
+        var(--exit-text,spindle-retract) 115ms var(--hold-until,1700ms) ease-in forwards;
+    }
+    & .rdialog__micro { --lift: -50%; animation-delay: 145ms, var(--hold-until,1700ms); }
+  }
+  .star-demo.is-playing.is-held { animation-name: spindle-open, spindle-settle !important; }
+  .star-demo.is-playing.is-held > :is(.star-caption,.mpop__cell) { animation-name: spindle-title !important; }
+  html[data-sp-theme="sleepless-star-window"][data-sp-banner~="rest"] .mpop--round .mpop__head {
+    animation: spindle-title-head 210ms 430ms ease-out both;
+  }
+  html[data-sp-theme="sleepless-star-window"][data-sp-banner~="rest"] .mpop--round.is-leaving .mpop__head {
+    animation: spindle-title-head 125ms ease-in reverse forwards;
+  }
+  html[data-sp-theme="sleepless-star-window"] [data-theme-still] :is(.mpop[data-banner="coop"] .mpop__panel, .mpop--round .mpop__panel, .sptp, .rdialog__box) {
+    &, & *, & *::after, & *::before { animation: none; }
+    &::before, &::after, & .rdialog__sub::before, & .rdialog__sub::after { content: none; }
+  }
+}
+@keyframes spindle-title-head {
+  from { clip-path: inset(0 50%); }
+  to { clip-path: inset(0); }
+}
+/* The painted back plate, portrait and front silk move independently. */
+@keyframes moon-clip {
+  from {background-position:0% 50%}
+  to {background-position:100% 50%}
+}
+@keyframes moon-rise {
+  0% {clip-path:inset(49.6% 48%);scale:.83 1}
+  24% {clip-path:inset(47% 1%);scale:.98 1}
+  62% {clip-path:inset(6% -2%);scale:1.012 1}
+  100% {clip-path:inset(-52% -7% -28%);scale:1}
+}
+@keyframes moon-guest {
+  from {translate:22% 14%;scale:.68;opacity:0}
+  33% {opacity:1}
+  72% {translate:-2% -2%;scale:1.035}
+  to {translate:0 0;scale:1;opacity:1}
+}
+@keyframes moon-silk {
+  from {translate:0 -6%;clip-path:inset(0 50%)}
+  68% {translate:0 1.4%;clip-path:inset(0)}
+  to {translate:0 0;clip-path:inset(0)}
+}
+@keyframes moon-proud {
+  from {translate:14% 10%;scale:.78;opacity:0}
+  48% {translate:0 -4%;scale:1.03;opacity:1}
+  72% {translate:0 1%;scale:.99}
+  to {translate:0 0;scale:1}
+}
+@keyframes moon-sigh {
+  from {translate:12% 0;opacity:0}
+  25% {translate:0 0;opacity:1}
+  56%,77% {translate:0 4%;rotate:-4deg}
+  to {translate:0 2%;rotate:-2deg}
+}
+@keyframes moon-return {
+  to {translate:17% 11%;scale:.64;opacity:0}
+}
+@keyframes moon-gather {
+  to {translate:0 -5%;clip-path:inset(0 50%);opacity:0}
+}
+:is(html[data-sp-theme="sleepless-star-window"][data-sp-banner~="rest"] .mpop--round .mpop__panel,
+    html[data-sp-theme="sleepless-star-window"][data-sp-banner~="coop"] .mpop[data-banner="coop"] .mpop__panel,
+    html[data-sp-theme="sleepless-star-window"][data-sp-banner~="battleEnd"] .rdialog[data-banner="battleEnd"] .rdialog__box,
+    html[data-sp-theme="sleepless-star-window"][data-sp-banner~="effectChoose"] .sptp,
+    .star-demo:is([data-phase="rest"],[data-phase="coop"],[data-phase="battleEnd"],[data-phase="loss"],[data-phase="perfect"],[data-phase="effectChoose"])) {
+  isolation:isolate;
+  background:transparent url("./star-stage.svg") center/100% 100% no-repeat !important;
+  border:0;box-shadow:none;overflow:visible;
+  filter:drop-shadow(0 .045em .13em #030919ab);
+  &::before, &::after {
+    content:"";position:absolute;display:block;pointer-events:none;
+    opacity:1;aspect-ratio:auto;translate:none;
+    inset:0; width:100%;height:100%;z-index:1;
+    background:var(--emblem,none) center var(--crest,0%)/100% 400% no-repeat,
+      url("./star-drape.svg") center/100% 100% no-repeat;
+  }
+  &::before {
+    inset:0 auto auto 8.4%;width:29%;height:98%;z-index:0;
+    background:transparent var(--guest-image,url("./star-morphs.png")) center/contain no-repeat;
+    transform-origin:50% 85%;
+  }
+  & :is(.rdialog__tick,.rdialog__chev,.mpop__brk,.mpop__x) {display:none}
+  & :is(.rdialog__row,.rdialog__sub,.rdialog__micro,.mpop__cell,.mpop__text,.sptp__text,.star-caption) {
+    z-index:2;text-shadow:0 2px 5px #0b1534;
+  }
+  & .mpop__cell {
+    background:linear-gradient(180deg,#a1ccff26,#12235344 60%,#94cbff21);
+    border:1px solid #acd9ff66;border-radius:30% 30% 12% 12% / 18% 18% 12% 12%;
+  }
+  & .mpop__cell--gold {border-color:#ffe3a57d;background:linear-gradient(#ffdf9528,#20254166,#ffdc821f)}
+  & .rdialog__row::after {display:none}
+  & .rdialog__sub {opacity:1;color:var(--result-caption,#d6dada);font-size:max(.21rem,13px)}
+  &:is(.mpop__panel,.rdialog__box) {
+    box-sizing:border-box;width:min(11.8rem,96vw);min-width:0;max-width:96vw;
+    min-height:min(3.15rem,26vw);padding:.43rem min(1.87rem,15vw) .36rem min(5rem,40vw);
+    justify-content:center;gap:.12rem;
+  }
+  &.sptp {height:calc(294 * var(--px));margin-top:calc(-147 * var(--px))}
+  & .sptp__text {left:41%;width:45%;top:calc(110 * var(--px))}
+  @media (prefers-reduced-motion:no-preference) {
+    &:is(.is-playing:not(.is-held),.gm:not([data-theme-still]) *) {
+      animation:moon-rise 470ms cubic-bezier(.24,.04,.22,1) both,
+        var(--exit-panel,spindle-close) var(--close-time,260ms) var(--hold-until,1700ms) cubic-bezier(.36,0,.48,1) forwards;
+      &::before {
+        inset:0 54.2% auto 0;margin-inline:auto;width:auto;height:98%;aspect-ratio:1;
+        background-image:var(--pose,url("./star-interact.webp"));
+        background-size:3000% 100%;
+        animation:var(--guest-motion,moon-guest) var(--guest-time,355ms) 105ms cubic-bezier(.25,.58,.3,1) both,
+          moon-clip var(--pose-time,1240ms) 165ms steps(29,end) both,
+          var(--guest-out,moon-return) 148ms var(--hold-until,1700ms) ease-in forwards;
+      }
+      &::after {
+        animation:moon-silk var(--silk-time,425ms) 145ms ease-out both,
+          var(--silk-out,moon-gather) 175ms var(--hold-until,1700ms) ease-in forwards;
+      }
+    }
+    &.star-demo.is-held {animation:none!important}
+    &.star-demo.is-held::before,&.star-demo.is-held::after {animation:none}
+  }
+}
+html[data-sp-theme="sleepless-star-window"] :is(.mpop,.rdialog):not(.is-leaving) {
+  --guest-out:none;--silk-out:none;
+}
+:is(html[data-sp-theme="sleepless-star-window"] .rdialog[data-perfect="1"],.star-demo[data-phase="perfect"]) {
+  --emblem:url("./star-emblems.svg");--crest:0%;
+  --result-caption:#fff1b7;
+  --pose:url("./star-proud.webp");--pose-time:1600ms;
+  --guest-motion:moon-proud;--guest-time:545ms;--silk-time:580ms;
+}
+:is(html[data-sp-theme="sleepless-star-window"] .rdialog--red,.star-demo[data-phase="loss"]) {
+  --emblem:url("./star-emblems.svg");--crest:33.333333%;
+  --result-caption:#ffb4ab;
+  --pose:url("./star-pout.webp");--pose-time:1720ms;
+  --guest-image:url("./star-pout.png");--guest-motion:moon-sigh;--guest-time:910ms;--silk-time:650ms;
+  & :is(.rdialog__box)::before,&.star-demo::before {clip-path:ellipse(58% 50% at 50% 36%)}
+}
+:is(html[data-sp-theme="sleepless-star-window"] .mpop[data-banner="coop"],.star-demo[data-phase="coop"]) {
+  --emblem:url("./star-emblems.svg");--crest:66.666667%;
+  --pose:url("./star-guard.webp");--pose-time:1520ms;
+}
+:is(html[data-sp-theme="sleepless-star-window"] .sptp,.star-demo[data-phase="effectChoose"]) {
+  --emblem:url("./star-emblems.svg");--crest:100%;--silk-time:310ms;
+  --pose:url("./star-weave.webp");--pose-time:780ms;
+}
+@media (max-aspect-ratio: 6/5) {
+  html[data-sp-theme="sleepless-star-window"] .gm :is(.mpop--round,.mpop[data-banner="coop"],.rdialog[data-banner="battleEnd"]) :is(.mpop__panel,.rdialog__box) {
+    padding-left:36vw;padding-right:12vw;
+    & .mpop__cell {min-width:0;padding-inline:.03rem}
+    & .rdialog__title {font-size:min(.48rem,6vw)}
+  }
+}
+/* Suppress the base client's slide-in fallback as well as the theme animation. */
+html[data-sp-theme="sleepless-star-window"] .app-root:has(.gm[data-theme-still])
+  :is(.edrawer,.dpanel,.spov__inner,.modal__box,.toast,.toast.is-leaving) {
+  animation:none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-sp-theme="sleepless-star-window"] .app-root:has(.gm)
+    :is(.edrawer,.dpanel,.spov__inner,.modal__box,.toast,.toast.is-leaving) {
+    animation:none;
+  }
+}

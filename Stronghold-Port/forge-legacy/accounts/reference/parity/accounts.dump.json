@@ -1,0 +1,192 @@
+{
+ "checks": [
+  {
+   "name": "view",
+   "out": "[null,null,{\"avatar\":null,\"card\":null,\"id\":null,\"name\":\"A\",\"tag\":null},{\"avatar\":\"a.png\",\"card\":\"nc05\",\"id\":\"id1\",\"name\":\"A\",\"tag\":0x4008000000000000},{\"avatar\":null,\"card\":\"nc1.5\",\"id\":null,\"name\":\"A\",\"tag\":0x3ff8000000000000},{\"avatar\":null,\"card\":\"nc-3\",\"id\":null,\"name\":\"A\",\"tag\":0xc008000000000000},{\"avatar\":null,\"card\":null,\"id\":null,\"name\":\"\",\"tag\":null},null,null,{\"avatar\":null,\"card\":\"nc12\",\"id\":null,\"name\":\"A\",\"tag\":0x4028000000000000},{\"avatar\":null,\"card\":\"nc03\",\"id\":null,\"name\":\"A\",\"tag\":null},{\"avatar\":null,\"card\":null,\"id\":null,\"name\":\"A\",\"tag\":null}]",
+   "spec": {
+    "cases": [
+     null,
+     {},
+     {
+      "name": "A"
+     },
+     {
+      "name": "A",
+      "accountId": "id1",
+      "tag": 3,
+      "avatar": "a.png",
+      "namecard": "nc05"
+     },
+     {
+      "name": "A",
+      "tag": 1.5
+     },
+     {
+      "name": "A",
+      "tag": -3,
+      "namecard": "bogus"
+     },
+     {
+      "name": ""
+     },
+     {
+      "name": 5
+     },
+     "x",
+     {
+      "name": "A",
+      "tag": 12
+     },
+     {
+      "name": "A",
+      "avatar": "",
+      "namecard": "nc03"
+     },
+     {
+      "name": "A",
+      "tag": "3"
+     }
+    ]
+   }
+  },
+  {
+   "name": "store",
+   "out": "[[[\"p1\"],[]],[[\"p1\",\"p2\"],[\"p2\"]],[[\"p1\"],[]],[[\"p1\"]],[[\"p1\"],[\"p1\"]],[[\"p1\"]]]",
+   "spec": {
+    "cases": [
+     {
+      "ops": [
+       {
+        "ids": [
+         "p1"
+        ],
+        "rows": [
+         {
+          "playerId": "p1",
+          "name": "A",
+          "tag": 1
+         }
+        ]
+       },
+       {
+        "ids": [
+         "p1"
+        ],
+        "rows": [
+         {
+          "playerId": "p1",
+          "name": "A",
+          "tag": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "ops": [
+       {
+        "ids": [
+         "p1",
+         "p2"
+        ],
+        "rows": [
+         {
+          "playerId": "p1",
+          "name": "A"
+         }
+        ]
+       },
+       {
+        "ids": [
+         "p1",
+         "p2"
+        ],
+        "rows": [
+         {
+          "playerId": "p1",
+          "name": "A"
+         },
+         {
+          "playerId": "p2",
+          "name": "B"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "ops": [
+       {
+        "ids": [
+         "p1"
+        ],
+        "rows": "x"
+       },
+       {
+        "ids": [
+         "p1"
+        ],
+        "rows": []
+       }
+      ]
+     },
+     {
+      "ops": [
+       {
+        "ids": [
+         "p1"
+        ],
+        "rows": [
+         {
+          "playerId": "p1",
+          "name": "A"
+         },
+         {
+          "playerId": "p1",
+          "name": "B"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "ops": [
+       {
+        "ids": [
+         "p1"
+        ],
+        "rows": [
+         {
+          "playerId": "p1",
+          "name": "A"
+         }
+        ]
+       },
+       {
+        "ids": [
+         "p1"
+        ],
+        "rows": []
+       }
+      ]
+     },
+     {
+      "ops": [
+       {
+        "ids": [
+         "p1"
+        ],
+        "rows": [
+         {
+          "playerId": 3,
+          "name": "C"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

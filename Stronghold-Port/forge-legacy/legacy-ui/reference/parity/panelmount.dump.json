@@ -1,0 +1,234 @@
+{
+ "checks": [
+  {
+   "name": "panelmount",
+   "spec": {
+    "hostCases": [
+     {
+      "slot": "root.overlays",
+      "found": [
+       {
+        "tag": "h1",
+        "key": "k1",
+        "append": true
+       },
+       {
+        "tag": "h2",
+        "key": null,
+        "append": true
+       }
+      ],
+      "created": {
+       "tag": "c1",
+       "key": null,
+       "append": true
+      }
+     },
+     {
+      "slot": "root.overlays",
+      "found": [],
+      "created": {
+       "tag": "c1",
+       "key": null,
+       "append": true
+      }
+     },
+     {
+      "slot": "root.overlays",
+      "found": [],
+      "created": {
+       "tag": "c1",
+       "key": null,
+       "append": false
+      }
+     },
+     {
+      "slot": "root.overlays",
+      "found": [],
+      "created": null
+     },
+     {
+      "slot": "screen.game.shopCard",
+      "found": [
+       {
+        "tag": "h1",
+        "key": "card_1",
+        "append": true
+       },
+       {
+        "tag": "h2",
+        "key": "card_2",
+        "append": true
+       }
+      ],
+      "created": null
+     },
+     {
+      "slot": "screen.game.shopCard",
+      "found": [
+       {
+        "tag": "h1",
+        "key": "x",
+        "append": false
+       }
+      ],
+      "created": null
+     },
+     {
+      "slot": "screen.game.hud",
+      "found": [],
+      "created": {
+       "tag": "c1",
+       "key": null,
+       "append": true
+      }
+     },
+     {
+      "slot": "screen.game.hud",
+      "found": [
+       {
+        "tag": "h1",
+        "key": "hud",
+        "append": true
+       }
+      ],
+      "created": null
+     }
+    ],
+    "mountKeyCases": [
+     [
+      "screen.game.shopCard",
+      "card_1"
+     ],
+     [
+      "screen.game.shopCard",
+      null
+     ],
+     [
+      "screen.diy.card",
+      ""
+     ],
+     [
+      "screen.game.shopCard",
+      5
+     ],
+     [
+      "screen.game.hud",
+      "card_1"
+     ],
+     [
+      "root.overlays",
+      null
+     ]
+    ],
+    "screens": [
+     {
+      "key": "p/title",
+      "screenRoute": "title",
+      "url": "/w/t.js",
+      "id": "title"
+     },
+     {
+      "key": "p/room1",
+      "screenRoute": "room",
+      "url": "/w/r1.js",
+      "id": "room1"
+     },
+     {
+      "key": "p/room2",
+      "screenRoute": "room",
+      "url": "/w/r2.js",
+      "id": "room2"
+     },
+     {
+      "key": "p/game",
+      "screenRoute": "game",
+      "url": "/w/g.js",
+      "id": "game"
+     }
+    ],
+    "screenCases": [
+     {
+      "route": "title",
+      "blocked": [],
+      "active": null
+     },
+     {
+      "route": "room",
+      "blocked": [],
+      "active": null
+     },
+     {
+      "route": "room",
+      "blocked": [
+       "p/room1"
+      ],
+      "active": null
+     },
+     {
+      "route": "room",
+      "blocked": [
+       "p/room1",
+       "p/room2"
+      ],
+      "active": null
+     },
+     {
+      "route": "stats",
+      "blocked": [],
+      "active": null
+     },
+     {
+      "route": "room",
+      "blocked": [],
+      "active": {
+       "key": "p/room1",
+       "url": "/w/r1.js",
+       "screenRoute": "room"
+      }
+     },
+     {
+      "route": "room",
+      "blocked": [],
+      "active": {
+       "key": "p/room1",
+       "url": "/w/r1-old.js",
+       "screenRoute": "room"
+      }
+     },
+     {
+      "route": "game",
+      "blocked": [],
+      "active": {
+       "key": "p/room1",
+       "url": "/w/r1.js",
+       "screenRoute": "room"
+      }
+     },
+     {
+      "route": "room",
+      "blocked": [],
+      "active": {
+       "key": "p/room2",
+       "url": "/w/r2.js",
+       "screenRoute": "room"
+      }
+     },
+     {
+      "route": "room",
+      "blocked": [
+       "p/room1",
+       "p/room2"
+      ],
+      "active": {
+       "key": "p/room1",
+       "url": "/w/r1.js",
+       "screenRoute": "room"
+      }
+     }
+    ]
+   },
+   "out": "{\"hosts\":[[{\"key\":\"k1\",\"tag\":\"h1\"},{\"key\":null,\"tag\":\"h2\"}],[{\"key\":null,\"tag\":\"c1\"}],[],[],[{\"key\":\"card_1\",\"tag\":\"h1\"},{\"key\":\"card_2\",\"tag\":\"h2\"}],[],[],[{\"key\":\"hud\",\"tag\":\"h1\"}]],\"mountKeys\":[\"p/a#card_1\",\"p/a\",\"p/a#\",\"p/a#5\",\"p/a\",\"p/a\"],\"screens\":[{\"desired\":\"title\",\"remount\":false},{\"desired\":\"room1\",\"remount\":false},{\"desired\":\"room2\",\"remount\":false},{\"desired\":null,\"remount\":false},{\"desired\":null,\"remount\":false},{\"desired\":\"room1\",\"remount\":false},{\"desired\":\"room1\",\"remount\":true},{\"desired\":\"game\",\"remount\":true},{\"desired\":\"room1\",\"remount\":true},{\"desired\":null,\"remount\":true}]}"
+  }
+ ]
+}

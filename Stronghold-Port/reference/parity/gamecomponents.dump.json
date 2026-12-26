@@ -1,0 +1,219 @@
+{
+ "checks": [
+  {
+   "name": "gamecomponents",
+   "spec": {
+    "gears": [
+     null,
+     {
+      "teeth": 5
+     },
+     {
+      "teeth": 12,
+      "rTip": 11,
+      "rRoot": 8
+     },
+     {
+      "teeth": 6,
+      "tipW": 2,
+      "rootW": 3,
+      "rHole": 2
+     }
+    ],
+    "thumbs": [
+     {
+      "kind": "chess",
+      "rec": {
+       "name": "甲",
+       "tier": 3
+      }
+     },
+     {
+      "kind": "chess",
+      "rec": {
+       "name": "",
+       "tier": 0,
+       "isGolden": true
+      }
+     },
+     {
+      "kind": "chess",
+      "rec": {
+       "name": "替",
+       "standInFor": "c1",
+       "charId": "x"
+      }
+     },
+     {
+      "kind": "chess",
+      "rec": null,
+      "tier": 7,
+      "golden": true,
+      "showTier": false
+     },
+     {
+      "kind": "item",
+      "item": {
+       "name": "装备",
+       "tier": "4",
+       "isGolden": 1
+      }
+     },
+     {
+      "kind": "item",
+      "item": null
+     },
+     {
+      "kind": "token",
+      "token": {
+       "name": "狼"
+      }
+     },
+     {
+      "kind": "enemy",
+      "enemy": {
+       "name": "敌",
+       "tier": 5
+      }
+     },
+     {
+      "kind": "chess",
+      "rec": {
+       "name": "😀x"
+      }
+     },
+     {
+      "kind": "chess",
+      "rec": {
+       "name": "x",
+       "tier": "abc"
+      }
+     },
+     {
+      "kind": "chess",
+      "rec": {
+       "name": "x"
+      },
+      "title": "T"
+     }
+    ],
+    "lps": [
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      2,
+      "5"
+     ],
+     [
+      -3,
+      2
+     ],
+     [
+      null,
+      2
+     ],
+     [
+      "5",
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      5,
+      100,
+      "联防中",
+      "tip"
+     ],
+     [
+      5,
+      null
+     ]
+    ],
+    "pieces": [
+     [
+      {
+       "golden": true
+      },
+      null
+     ],
+     [
+      {},
+      {
+       "isGolden": true
+      }
+     ],
+     [
+      {
+       "id": "c_b"
+      },
+      null
+     ],
+     [
+      {
+       "id": "c_b",
+       "kind": "item"
+      },
+      null
+     ],
+     [
+      {
+       "id": 5
+      },
+      null
+     ],
+     [
+      null,
+      null
+     ]
+    ],
+    "backups": [
+     null,
+     {},
+     {
+      "tokens": {
+       "a": {
+        "name": "A"
+       },
+       "b": {
+        "name": "B"
+       }
+      }
+     },
+     {
+      "tokens": 5
+     }
+    ],
+    "tokenIds": [
+     "a",
+     "b",
+     "c",
+     "",
+     null,
+     5
+    ],
+    "bonds": [
+     null,
+     {},
+     {
+      "name": ""
+     },
+     {
+      "name": "甲"
+     },
+     {
+      "name": "😀"
+     }
+    ]
+   },
+   "out": "{\"bondTexts\":[\"?\",\"?\",\"?\",\"甲\",\"😀\"],\"diyTokens\":[[null,null,null,null,null,null],[null,null,null,null,null,null],[{\"name\":\"A\"},{\"name\":\"B\"},null,null,null,null],[null,null,null,null,null,null]],\"gears\":[\"M9.8 4.93L10.4 2.13A10 10 0 0 1 13.6 2.13L14.2 4.93A7.4 7.4 0 0 1 15.44 5.45L17.85 3.89A10 10 0 0 1 20.11 6.15L18.55 8.56A7.4 7.4 0 0 1 19.07 9.8L21.87 10.4A10 10 0 0 1 21.87 13.6L19.07 14.2A7.4 7.4 0 0 1 18.55 15.44L20.11 17.85A10 10 0 0 1 17.85 20.11L15.44 18.55A7.4 7.4 0 0 1 14.2 19.07L13.6 21.87A10 10 0 0 1 10.4 21.87L9.8 19.07A7.4 7.4 0 0 1 8.56 18.55L6.15 20.11A10 10 0 0 1 3.89 17.85L5.45 15.44A7.4 7.4 0 0 1 4.93 14.2L2.13 13.6A10 10 0 0 1 2.13 10.4L4.93 9.8A7.4 7.4 0 0 1 5.45 8.56L3.89 6.15A10 10 0 0 1 6.15 3.89L8.56 5.45A7.4 7.4 0 0 1 9.8 4.93ZM12 8.7A3.3 3.3 0 1 0 12 15.3A3.3 3.3 0 1 0 12 8.7Z\",\"M9.8 4.93L10.4 2.13A10 10 0 0 1 13.6 2.13L14.2 4.93A7.4 7.4 0 0 1 18.04 7.72L20.89 7.43A10 10 0 0 1 21.88 10.47L19.4 11.91A7.4 7.4 0 0 1 17.93 16.42L19.1 19.05A10 10 0 0 1 16.51 20.93L14.37 19.01A7.4 7.4 0 0 1 9.63 19.01L7.49 20.93A10 10 0 0 1 4.9 19.05L6.07 16.42A7.4 7.4 0 0 1 4.6 11.91L2.12 10.47A10 10 0 0 1 3.11 7.43L5.96 7.72A7.4 7.4 0 0 1 9.8 4.93ZM12 8.7A3.3 3.3 0 1 0 12 15.3A3.3 3.3 0 1 0 12 8.7Z\",\"M9.8 4.31L10.4 1.12A11 11 0 0 1 13.6 1.12L14.2 4.31A8 8 0 0 1 13.94 4.24L16.06 1.78A11 11 0 0 1 18.83 3.38L17.75 6.44A8 8 0 0 1 17.56 6.25L20.62 5.17A11 11 0 0 1 22.22 7.94L19.76 10.06A8 8 0 0 1 19.69 9.8L22.88 10.4A11 11 0 0 1 22.88 13.6L19.69 14.2A8 8 0 0 1 19.76 13.94L22.22 16.06A11 11 0 0 1 20.62 18.83L17.56 17.75A8 8 0 0 1 17.75 17.56L18.83 20.62A11 11 0 0 1 16.06 22.22L13.94 19.76A8 8 0 0 1 14.2 19.69L13.6 22.88A11 11 0 0 1 10.4 22.88L9.8 19.69A8 8 0 0 1 10.06 19.76L7.94 22.22A11 11 0 0 1 5.17 20.62L6.25 17.56A8 8 0 0 1 6.44 17.75L3.38 18.83A11 11 0 0 1 1.78 16.06L4.24 13.94A8 8 0 0 1 4.31 14.2L1.12 13.6A11 11 0 0 1 1.12 10.4L4.31 9.8A8 8 0 0 1 4.24 10.06L1.78 7.94A11 11 0 0 1 3.38 5.17L6.44 6.25A8 8 0 0 1 6.25 6.44L5.17 3.38A11 11 0 0 1 7.94 1.78L10.06 4.24A8 8 0 0 1 9.8 4.31ZM12 8.7A3.3 3.3 0 1 0 12 15.3A3.3 3.3 0 1 0 12 8.7Z\",\"M10.5 4.75L11 2.05A10 10 0 0 1 13 2.05L13.5 4.75A7.4 7.4 0 0 1 17.53 7.08L20.12 6.16A10 10 0 0 1 21.12 7.89L19.03 9.68A7.4 7.4 0 0 1 19.03 14.32L21.12 16.11A10 10 0 0 1 20.12 17.84L17.53 16.92A7.4 7.4 0 0 1 13.5 19.25L13 21.95A10 10 0 0 1 11 21.95L10.5 19.25A7.4 7.4 0 0 1 6.47 16.92L3.88 17.84A10 10 0 0 1 2.88 16.11L4.97 14.32A7.4 7.4 0 0 1 4.97 9.68L2.88 7.89A10 10 0 0 1 3.88 6.16L6.47 7.08A7.4 7.4 0 0 1 10.5 4.75ZM12 10A2 2 0 1 0 12 14A2 2 0 1 0 12 10Z\"],\"glyphs\":{\"back\":\"M10 5 3 12l7 7 1.4-1.4L6.8 13H21v-2H6.8l4.6-4.6z\",\"bolt\":\"M13 2 4 14h7l-1 8 9-12h-7z\",\"dp\":\"M13 2 4 13.5h6.2L9 22l11-12.5h-6.4z\",\"emote\":\"M8.2 2h7.6L22 8.2v7.6L15.8 22H8.2L2 15.8V8.2zM8.5 8.5v3h2v-3zm5 0v3h2v-3zM7.8 14.2a5.5 5.5 0 0 0 8.4 0l-1.5-1.3a3.5 3.5 0 0 1-5.4 0z\",\"eye\":\"M12 5c5 0 9 4.5 10 7-1 2.5-5 7-10 7S3 14.5 2 12c1-2.5 5-7 10-7zm0 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm0 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z\",\"flag\":\"M5 2h2v20H5zm3 1h11l-2.5 4.5L19 12H8z\",\"gear\":\"M9.8 4.93L10.4 2.13A10 10 0 0 1 13.6 2.13L14.2 4.93A7.4 7.4 0 0 1 15.44 5.45L17.85 3.89A10 10 0 0 1 20.11 6.15L18.55 8.56A7.4 7.4 0 0 1 19.07 9.8L21.87 10.4A10 10 0 0 1 21.87 13.6L19.07 14.2A7.4 7.4 0 0 1 18.55 15.44L20.11 17.85A10 10 0 0 1 17.85 20.11L15.44 18.55A7.4 7.4 0 0 1 14.2 19.07L13.6 21.87A10 10 0 0 1 10.4 21.87L9.8 19.07A7.4 7.4 0 0 1 8.56 18.55L6.15 20.11A10 10 0 0 1 3.89 17.85L5.45 15.44A7.4 7.4 0 0 1 4.93 14.2L2.13 13.6A10 10 0 0 1 2.13 10.4L4.93 9.8A7.4 7.4 0 0 1 5.45 8.56L3.89 6.15A10 10 0 0 1 6.15 3.89L8.56 5.45A7.4 7.4 0 0 1 9.8 4.93ZM12 8.7A3.3 3.3 0 1 0 12 15.3A3.3 3.3 0 1 0 12 8.7Z\",\"sell\":\"M12 2 3 7v10l9 5 9-5V7zm-1 5h2v2.1c1.3.3 2.3 1.2 2.4 2.4h-2c-.1-.4-.6-.7-1.4-.7-.9 0-1.3.3-1.3.7 0 .4.3.6 1.6.9 1.9.4 3.2 1 3.2 2.6 0 1.2-1 2.1-2.5 2.4V19h-2v-1.6c-1.4-.3-2.5-1.2-2.6-2.6h2c.1.5.7.9 1.6.9 1 0 1.5-.3 1.5-.8 0-.4-.4-.6-1.8-.9-1.8-.4-3-1-3-2.5 0-1.2 1-2 2.3-2.3z\",\"skull\":\"M12 2a8.5 8.5 0 0 0-5 15.4V21h3v-2h1v2h2v-2h1v2h3v-3.6A8.5 8.5 0 0 0 12 2zM8.5 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm7 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4z\",\"target\":\"M11 2h2v3.1A7 7 0 0 1 18.9 11H22v2h-3.1A7 7 0 0 1 13 18.9V22h-2v-3.1A7 7 0 0 1 5.1 13H2v-2h3.1A7 7 0 0 1 11 5.1zm1 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4z\",\"trash\":\"M9 2h6l1 2h4v2H4V4h4zM5 7h14l-1.2 15H6.2zm4 3v9h2v-9zm4 0v9h2v-9z\"},\"lps\":[{\"isPending\":false,\"note\":null,\"ok\":true,\"pending\":0x0000000000000000,\"pendingText\":null,\"title\":\"目标生命值\",\"value\":0x4014000000000000},{\"isPending\":true,\"note\":null,\"ok\":true,\"pending\":0x4008000000000000,\"pendingText\":\"−3\",\"title\":\"目标生命值\",\"value\":0x4014000000000000},{\"isPending\":true,\"note\":null,\"ok\":true,\"pending\":0x4000000000000000,\"pendingText\":\"−2\",\"title\":\"目标生命值\",\"value\":0x4000000000000000},{\"isPending\":false,\"note\":null,\"ok\":true,\"pending\":0xc008000000000000,\"pendingText\":null,\"title\":\"目标生命值\",\"value\":0x0000000000000000},{\"isPending\":false,\"note\":null,\"ok\":false,\"pending\":0x0000000000000000,\"pendingText\":null,\"title\":\"目标生命值\",\"value\":\"--\"},{\"isPending\":false,\"note\":null,\"ok\":false,\"pending\":0x0000000000000000,\"pendingText\":null,\"title\":\"目标生命值\",\"value\":\"--\"},{\"isPending\":false,\"note\":null,\"ok\":true,\"pending\":0x0000000000000000,\"pendingText\":null,\"title\":\"目标生命值\",\"value\":0x0000000000000000},{\"isPending\":true,\"note\":\"联防中\",\"ok\":true,\"pending\":0x4014000000000000,\"pendingText\":\"−5\",\"title\":\"tip\",\"value\":0x4014000000000000},{\"isPending\":false,\"note\":null,\"ok\":true,\"pending\":0x0000000000000000,\"pendingText\":null,\"title\":\"目标生命值\",\"value\":0x4014000000000000}],\"pieces\":[true,true,true,false,false,false],\"thumbs\":[{\"glyph\":\"甲\",\"golden\":false,\"name\":\"甲\",\"showTierChip\":true,\"standInFor\":null,\"standInTag\":false,\"tier\":0x4008000000000000,\"tierClass\":\"uthumb--t3\",\"title\":\"甲\",\"tokenTag\":false},{\"glyph\":\"?\",\"golden\":true,\"name\":\"\",\"showTierChip\":false,\"standInFor\":null,\"standInTag\":false,\"tier\":0x0000000000000000,\"tierClass\":null,\"title\":\"\",\"tokenTag\":false},{\"glyph\":\"替\",\"golden\":false,\"name\":\"替\",\"showTierChip\":false,\"standInFor\":\"c1\",\"standInTag\":true,\"tier\":null,\"tierClass\":null,\"title\":\"替\",\"tokenTag\":false},{\"glyph\":\"?\",\"golden\":true,\"name\":\"\",\"showTierChip\":false,\"standInFor\":null,\"standInTag\":false,\"tier\":0x401c000000000000,\"tierClass\":\"uthumb--t6\",\"title\":\"\",\"tokenTag\":false},{\"glyph\":\"装\",\"golden\":true,\"name\":\"装备\",\"showTierChip\":true,\"standInFor\":null,\"standInTag\":false,\"tier\":\"4\",\"tierClass\":\"uthumb--t4\",\"title\":\"装备\",\"tokenTag\":false},{\"glyph\":\"?\",\"golden\":false,\"name\":\"\",\"showTierChip\":false,\"standInFor\":null,\"standInTag\":false,\"tier\":null,\"tierClass\":null,\"title\":\"\",\"tokenTag\":false},{\"glyph\":\"狼\",\"golden\":false,\"name\":\"狼\",\"showTierChip\":false,\"standInFor\":null,\"standInTag\":false,\"tier\":null,\"tierClass\":null,\"title\":\"狼\",\"tokenTag\":true},{\"glyph\":\"敌\",\"golden\":false,\"name\":\"敌\",\"showTierChip\":false,\"standInFor\":null,\"standInTag\":false,\"tier\":null,\"tierClass\":null,\"title\":\"敌\",\"tokenTag\":false},{\"glyph\":\"😀\",\"golden\":false,\"name\":\"😀x\",\"showTierChip\":false,\"standInFor\":null,\"standInTag\":false,\"tier\":null,\"tierClass\":null,\"title\":\"😀x\",\"tokenTag\":false},{\"glyph\":\"x\",\"golden\":false,\"name\":\"x\",\"showTierChip\":true,\"standInFor\":null,\"standInTag\":false,\"tier\":\"abc\",\"tierClass\":\"uthumb--t1\",\"title\":\"x\",\"tokenTag\":false},{\"glyph\":\"x\",\"golden\":false,\"name\":\"x\",\"showTierChip\":false,\"standInFor\":null,\"standInTag\":false,\"tier\":null,\"tierClass\":null,\"title\":\"T\",\"tokenTag\":false}]}"
+  }
+ ]
+}

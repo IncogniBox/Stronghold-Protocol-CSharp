@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "name": "item.grown",
+   "want": "[0x4000000000000000]"
+  },
+  {
+   "name": "item.zero",
+   "want": "[0x0000000000000000]"
+  },
+  {
+   "name": "item.plain",
+   "want": "null"
+  },
+  {
+   "name": "tag.gain",
+   "want": "{\"garrison_36_a\":[0x4010000000000000]}"
+  },
+  {
+   "name": "tag.upgrade1",
+   "want": "{\"garrison_50_a\":[0x3ff0000000000000]}"
+  },
+  {
+   "name": "tag.upgrade2",
+   "want": "{\"garrison_74_a\":[0x3ff0000000000000]}"
+  },
+  {
+   "name": "tag.refresh",
+   "want": "{\"garrison_236_a\":[0x4000000000000000],\"garrison_91_a\":[0x4000000000000000]}"
+  },
+  {
+   "name": "tag.spent",
+   "want": "{\"garrison_121_a\":[0x4022000000000000]}"
+  },
+  {
+   "name": "tag.none",
+   "want": "null"
+  }
+ ],
+ "probes": [
+  {
+   "name": "item.grown"
+  },
+  {
+   "name": "item.zero"
+  },
+  {
+   "name": "item.plain"
+  },
+  {
+   "name": "tag.gain"
+  },
+  {
+   "name": "tag.upgrade1"
+  },
+  {
+   "name": "tag.upgrade2"
+  },
+  {
+   "name": "tag.refresh"
+  },
+  {
+   "name": "tag.spent"
+  },
+  {
+   "name": "tag.none"
+  }
+ ]
+}

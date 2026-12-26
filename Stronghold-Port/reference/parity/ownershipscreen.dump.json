@@ -1,0 +1,128 @@
+{
+ "checks": [
+  {
+   "name": "ownershipscreen",
+   "spec": {
+    "notOwned": [
+     null,
+     [],
+     [
+      "c_a"
+     ],
+     [
+      "c_e",
+      "c_a",
+      "zzz"
+     ]
+    ],
+    "offs": [
+     true,
+     false
+    ],
+    "tiers": [
+     0,
+     1,
+     6,
+     7,
+     8,
+     null,
+     2.5,
+     -1
+    ],
+    "owned": [
+     true,
+     false
+    ],
+    "chess": {
+     "c_a": {
+      "chessId": "c_a",
+      "name": "甲",
+      "charId": "char_a",
+      "chessType": "NORMAL",
+      "profession": "PIONEER",
+      "backup": {
+       "charId": "bk_a",
+       "skillIndex": 0
+      },
+      "tier": 1
+     },
+     "c_b": {
+      "chessId": "c_b",
+      "name": "乙",
+      "charId": "char_b",
+      "chessType": "NORMAL",
+      "profession": "CASTER",
+      "subProfessionName": "术师",
+      "backup": {
+       "charId": "bk_b"
+      },
+      "tier": 1
+     },
+     "c_c": {
+      "chessId": "c_c",
+      "name": "",
+      "charId": "char_c",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 2
+     },
+     "c_d": {
+      "chessId": "c_d",
+      "name": "丁",
+      "charId": "char_d",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "nope"
+      },
+      "tier": 2
+     },
+     "c_e": {
+      "chessId": "c_e",
+      "name": "戊",
+      "charId": "char_e",
+      "chessType": "PRESET",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 3
+     }
+    },
+    "backups": {
+     "units": {
+      "bk_a": {
+       "name": "补位甲",
+       "appellation": "",
+       "profession": "WARRIOR",
+       "subProfessionName": "近卫",
+       "rarity": 4,
+       "forms": {
+        "0/1/1/0": {
+         "skills": [
+          {
+           "index": 0,
+           "name": "技能一"
+          }
+         ],
+         "modules": []
+        }
+       }
+      },
+      "bk_b": {
+       "name": "补位乙",
+       "rarity": 3,
+       "forms": {
+        "0/1/1/0": {
+         "skills": [],
+         "modules": []
+        }
+       }
+      }
+     }
+    }
+   },
+   "out": "{\"cards\":[[{\"hasStandIn\":true,\"label\":\"甲：持有\",\"name\":\"甲\",\"placeholder\":\"甲\",\"profText\":\"先锋\",\"skillName\":\"技能一\",\"slot\":\"S1\",\"standInCharId\":\"\",\"standInName\":\"补位甲\",\"stateText\":\"持有\",\"subPlaceholder\":\"补\",\"subText\":\"近卫 · S1 技能一\",\"tierClass\":\"own-card--t1\",\"title\":\"点击标记为未持有：由 补位甲 上场\"},{\"hasStandIn\":true,\"label\":\"甲：未持有，由 补位甲 上场\",\"name\":\"甲\",\"placeholder\":\"甲\",\"profText\":\"先锋\",\"skillName\":\"技能一\",\"slot\":\"S1\",\"standInCharId\":\"\",\"standInName\":\"补位甲\",\"stateText\":\"未持有\",\"subPlaceholder\":\"补\",\"subText\":\"近卫 · S1 技能一\",\"tierClass\":\"own-card--t1\",\"title\":\"点击恢复为持有\"}],[{\"hasStandIn\":true,\"label\":\"乙：持有\",\"name\":\"乙\",\"placeholder\":\"乙\",\"profText\":\"术师 · 术师\",\"skillName\":\"\",\"slot\":\"\",\"standInCharId\":\"\",\"standInName\":\"补位乙\",\"stateText\":\"持有\",\"subPlaceholder\":\"补\",\"subText\":\"\",\"tierClass\":\"own-card--t1\",\"title\":\"点击标记为未持有：由 补位乙 上场\"},{\"hasStandIn\":true,\"label\":\"乙：未持有，由 补位乙 上场\",\"name\":\"乙\",\"placeholder\":\"乙\",\"profText\":\"术师 · 术师\",\"skillName\":\"\",\"slot\":\"\",\"standInCharId\":\"\",\"standInName\":\"补位乙\",\"stateText\":\"未持有\",\"subPlaceholder\":\"补\",\"subText\":\"\",\"tierClass\":\"own-card--t1\",\"title\":\"点击恢复为持有\"}],[{\"hasStandIn\":true,\"label\":\"：持有\",\"name\":\"\",\"placeholder\":\"?\",\"profText\":\"\",\"skillName\":\"\",\"slot\":\"\",\"standInCharId\":\"\",\"standInName\":\"补位甲\",\"stateText\":\"持有\",\"subPlaceholder\":\"补\",\"subText\":\"近卫\",\"tierClass\":\"own-card--t2\",\"title\":\"点击标记为未持有：由 补位甲 上场\"},{\"hasStandIn\":true,\"label\":\"：未持有，由 补位甲 上场\",\"name\":\"\",\"placeholder\":\"?\",\"profText\":\"\",\"skillName\":\"\",\"slot\":\"\",\"standInCharId\":\"\",\"standInName\":\"补位甲\",\"stateText\":\"未持有\",\"subPlaceholder\":\"补\",\"subText\":\"近卫\",\"tierClass\":\"own-card--t2\",\"title\":\"点击恢复为持有\"}],[{\"hasStandIn\":false,\"label\":\"丁：持有\",\"name\":\"丁\",\"placeholder\":\"丁\",\"profText\":\"\",\"skillName\":\"\",\"slot\":\"\",\"standInCharId\":\"\",\"standInName\":\"替补干员\",\"stateText\":\"持有\",\"subPlaceholder\":null,\"subText\":\"无替补数据\",\"tierClass\":\"own-card--t2\",\"title\":\"点击标记为未持有：由 替补干员 上场\"},{\"hasStandIn\":false,\"label\":\"丁：未持有，由 替补干员 上场\",\"name\":\"丁\",\"placeholder\":\"丁\",\"profText\":\"\",\"skillName\":\"\",\"slot\":\"\",\"standInCharId\":\"\",\"standInName\":\"替补干员\",\"stateText\":\"未持有\",\"subPlaceholder\":null,\"subText\":\"无替补数据\",\"tierClass\":\"own-card--t2\",\"title\":\"点击恢复为持有\"}],[{\"hasStandIn\":false,\"label\":\"戊：持有\",\"name\":\"戊\",\"placeholder\":\"戊\",\"profText\":\"\",\"skillName\":\"\",\"slot\":\"\",\"standInCharId\":\"\",\"standInName\":\"替补干员\",\"stateText\":\"持有\",\"subPlaceholder\":null,\"subText\":\"无替补数据\",\"tierClass\":\"own-card--t3\",\"title\":\"点击标记为未持有：由 替补干员 上场\"},{\"hasStandIn\":false,\"label\":\"戊：未持有，由 替补干员 上场\",\"name\":\"戊\",\"placeholder\":\"戊\",\"profText\":\"\",\"skillName\":\"\",\"slot\":\"\",\"standInCharId\":\"\",\"standInName\":\"替补干员\",\"stateText\":\"未持有\",\"subPlaceholder\":null,\"subText\":\"无替补数据\",\"tierClass\":\"own-card--t3\",\"title\":\"点击恢复为持有\"}]],\"empties\":[\"全部持有：没有由替补干员上场的棋子\",\"没有可下掉的干员\"],\"romans\":[\"\",\"I\",\"VI\",null,null,null,null,null],\"visible\":[[[],[\"c_a\",\"c_b\",\"c_c\",\"c_d\"]],[[],[\"c_a\",\"c_b\",\"c_c\",\"c_d\"]],[[\"c_a\"],[\"c_a\",\"c_b\",\"c_c\",\"c_d\"]],[[\"c_a\"],[\"c_a\",\"c_b\",\"c_c\",\"c_d\"]]]}"
+  }
+ ]
+}

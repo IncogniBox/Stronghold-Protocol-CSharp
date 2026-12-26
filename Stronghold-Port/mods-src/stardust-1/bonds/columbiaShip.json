@@ -1,0 +1,133 @@
+{
+  "id": "columbiaShip",
+  "iconFile": "columbiaShip.png",
+  "members": {
+    "mode": "explicit",
+    "ids": [
+      "chess_x_stardust_301cutter_a",
+      "chess_x_stardust_340shwaz_a",
+      "chess_x_stardust_348ceylon_a",
+      "chess_x_stardust_4229aphris_a",
+      "chess_x_stardust_214kafka_a",
+      "chess_char_2_18_a",
+      "chess_char_2_22_a",
+      "chess_char_4_18_a",
+      "chess_char_4_14_a",
+      "chess_char_5_18_a"
+    ]
+  },
+  "bond": {
+    "bondId": "columbiaShip",
+    "name": "哥伦比亚",
+    "identifier": 28,
+    "isCore": true,
+    "bondType": "SEASON",
+    "bondOrder": 2,
+    "powerIdList": [],
+    "iconId": "icon_columbiaShip",
+    "activeCount": 3,
+    "thresholds": [
+      3,
+      6
+    ],
+    "maxCount": null,
+    "thresholdTemplate": "count_threshold_upward",
+    "countMode": "BOARD",
+    "countsHand": false,
+    "countsGoldenOnly": false,
+    "activeType": "ALL",
+    "isActiveInDeck": false,
+    "noStack": false,
+    "weight": 10,
+    "maxInactiveBondCount": -1,
+    "layerMilestones": [],
+    "phaseType": "PEOPLE_COUNT",
+    "phaseCounts": [
+      3,
+      6
+    ],
+    "desc": "携带装备的【哥伦比亚】干员伤害提升（受层数影响）\n<首次激活时>获得1件源石辅助仪\n<在场6名不同【哥伦比亚】干员>获得1件源石辅助仪（仅首次触发生效），源石辅助仪效果作用范围扩大至所有至少携带了1件装备的【哥伦比亚】干员",
+    "descRaw": "携带装备的【哥伦比亚】干员<@ba.vup>伤害提升</><@autochess.gray>（受层数影响）</>\n<首次激活时>获得<@ba.vup>1</>件<@ba.vup>源石辅助仪</>\n<在场<@autochess.dgreen>6</>名不同【哥伦比亚】干员>获得<@ba.vup>1</>件<@ba.vup>源石辅助仪</><@autochess.gray>（仅首次触发生效）</>，源石辅助仪效果作用范围扩大至所有至少携带了<@ba.vup>1</>件装备的【哥伦比亚】干员",
+    "effectId": "bondeffect_columbia",
+    "effectName": "哥伦比亚",
+    "effectDesc": "携带装备的【哥伦比亚】干员伤害提升至{0:0.0%}（受层数影响）\n首次激活时获得1件源石辅助仪；在场6名不同【哥伦比亚】干员时再获得1件（仅首次），且其效果作用于所有至少携带1件装备的【哥伦比亚】干员",
+    "effectDescRaw": "携带装备的【哥伦比亚】干员伤害提升至<@ba.vup>{0:0.0%}</><@ba.acrem>（受层数影响）</>\n首次激活时获得<@autochess.dgreen>1</>件源石辅助仪；在场<@autochess.dgreen>6</>名不同【哥伦比亚】干员时再获得<@autochess.dgreen>1</>件（仅首次），且其效果作用于所有至少携带<@autochess.dgreen>1</>件装备的【哥伦比亚】干员",
+    "effectDescParams": [
+      {
+        "index": 0,
+        "format": "0.#%",
+        "base": "dmg_base",
+        "perStack": "dmg_per_stack"
+      }
+    ],
+    "bb": {
+      "dmg_base": 1.25,
+      "dmg_per_stack": 0.008
+    },
+    "bbStr": {
+      "key": "stardust_bond_eff_columbia"
+    },
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "bb": {
+          "dmg_base": 1.25,
+          "dmg_per_stack": 0.008
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_columbia"
+        }
+      }
+    ],
+    "baseParams": [],
+    "perStackParams": [],
+    "members": [],
+    "visibleMembers": [],
+    "spec": {
+      "source": "新增盟约文档 2",
+      "tiers": [
+        {
+          "need": "3 distinct",
+          "effect": "Equipped 哥伦比亚 members deal x(1.25 + 0.008*L) damage; first activation grants 源石辅助仪 (prep part deferred)"
+        },
+        {
+          "need": "6 distinct",
+          "effect": "Grant another 源石辅助仪 once; its aura widens to every equipped 哥伦比亚 member (prep part deferred)"
+        }
+      ]
+    }
+  },
+  "effect": {
+    "effectId": "bondeffect_columbia",
+    "effectType": "BOND",
+    "name": "哥伦比亚",
+    "desc": "携带装备的【哥伦比亚】干员伤害提升（受层数影响）\n<首次激活时>获得1件源石辅助仪\n<在场6名不同【哥伦比亚】干员>获得1件源石辅助仪（仅首次触发生效），源石辅助仪效果作用范围扩大至所有至少携带了1件装备的【哥伦比亚】干员",
+    "descRaw": "携带装备的【哥伦比亚】干员<@ba.vup>伤害提升</><@autochess.gray>（受层数影响）</>\n<首次激活时>获得<@ba.vup>1</>件<@ba.vup>源石辅助仪</>\n<在场<@autochess.dgreen>6</>名不同【哥伦比亚】干员>获得<@ba.vup>1</>件<@ba.vup>源石辅助仪</><@autochess.gray>（仅首次触发生效）</>，源石辅助仪效果作用范围扩大至所有至少携带了<@ba.vup>1</>件装备的【哥伦比亚】干员",
+    "phaseType": "PEOPLE_COUNT",
+    "phaseCounts": [
+      3,
+      6
+    ],
+    "counterType": "NONE",
+    "continuedRound": -1,
+    "decoIconId": null,
+    "enemyPrice": 0,
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "countType": "NONE",
+        "bb": {
+          "dmg_base": 1.25,
+          "dmg_per_stack": 0.008
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_columbia"
+        }
+      }
+    ],
+    "params": {
+      "dmg_base": 1.25,
+      "dmg_per_stack": 0.008
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+ "checks": [
+  {
+   "name": "summary",
+   "out": "[[{\"k\":\"主盟约\",\"v\":\"炎、雨\"},{\"k\":\"副盟约\",\"v\":\"雪\"},{\"k\":\"故事集盟约\",\"v\":\"故事\"},{\"k\":\"试炼首领\",\"v\":\"碎骨·重构、enemy_ws_recon_dekght、enemy_ws_recon_dekght_2\"},{\"desc\":\"场上干员的基础攻击力、基础防御力、基础生命上限提升各+25%，法术抗性+25点。\",\"k\":\"重构协助\",\"v\":\"数据重构\"},{\"desc\":\"生效：盟约负载、数据负载\",\"k\":\"熔芯负载\",\"v\":\"排除 装备负载\"},{\"desc\":\"本局这个盟约只从你自己的卡牌池中排除，队友不受影响。\",\"k\":\"自主禁用\",\"v\":\"禁\"}],[{\"k\":\"主盟约\",\"v\":\"炎、雨\"},{\"k\":\"副盟约\",\"v\":\"雪\"},{\"k\":\"试炼首领\",\"v\":\"碎骨·重构、enemy_ws_recon_dekght、enemy_ws_recon_dekght_2\"},{\"desc\":\"场上干员的基础攻击力、基础防御力、基础生命上限提升各+25%，法术抗性+25点。\",\"k\":\"重构协助\",\"v\":\"数据重构\"},{\"desc\":\"生效：盟约负载、数据负载\",\"k\":\"熔芯负载\",\"v\":\"排除 装备负载\"},{\"desc\":\"本局这个盟约只从你自己的卡牌池中排除，队友不受影响。\",\"k\":\"自主禁用\",\"v\":\"禁\"}],[{\"k\":\"主盟约\",\"v\":\"未选择\"},{\"k\":\"副盟约\",\"v\":\"未选择\"},{\"k\":\"故事集盟约\",\"v\":\"未选择\"},{\"k\":\"试炼首领\",\"v\":\"默认随机\"},{\"desc\":null,\"k\":\"重构协助\",\"v\":\"未选择\"},{\"desc\":null,\"k\":\"熔芯负载\",\"v\":\"未选择\"},{\"desc\":null,\"k\":\"自主禁用\",\"v\":\"无\"}],[{\"k\":\"主盟约\",\"v\":\"未选择\"},{\"k\":\"副盟约\",\"v\":\"未选择\"},{\"k\":\"故事集盟约\",\"v\":\"未选择\"},{\"k\":\"试炼首领\",\"v\":\"x\"},{\"desc\":null,\"k\":\"重构协助\",\"v\":\"未选择\"},{\"desc\":\"生效：盟约负载、装备负载\",\"k\":\"熔芯负载\",\"v\":\"排除 数据负载\"},{\"desc\":null,\"k\":\"自主禁用\",\"v\":\"无\"}],[{\"k\":\"主盟约\",\"v\":\"未选择\"},{\"k\":\"副盟约\",\"v\":\"未选择\"},{\"k\":\"故事集盟约\",\"v\":\"未选择\"},{\"k\":\"试炼首领\",\"v\":\"默认随机\"},{\"desc\":null,\"k\":\"重构协助\",\"v\":\"未选择\"},{\"desc\":null,\"k\":\"熔芯负载\",\"v\":\"未选择\"},{\"desc\":null,\"k\":\"自主禁用\",\"v\":\"无\"}]]",
+   "spec": {
+    "cases": [
+     {
+      "c": {
+       "major": [
+        "b1",
+        "b2"
+       ],
+       "minor": [
+        "b3"
+       ],
+       "story": "b4",
+       "bosses": {
+        "4": "enemy_ws_recon_skulsr",
+        "8": "enemy_ws_recon_dekght_pair"
+       },
+       "assist": "recon_assist_data",
+       "load": "recon_load_equip",
+       "ban": "b5"
+      },
+      "storyVisible": true
+     },
+     {
+      "c": {
+       "major": [
+        "b1",
+        "b2"
+       ],
+       "minor": [
+        "b3"
+       ],
+       "story": "b4",
+       "bosses": {
+        "4": "enemy_ws_recon_skulsr",
+        "8": "enemy_ws_recon_dekght_pair"
+       },
+       "assist": "recon_assist_data",
+       "load": "recon_load_equip",
+       "ban": "b5"
+      },
+      "storyVisible": false
+     },
+     {
+      "c": {},
+      "storyVisible": true
+     },
+     {
+      "c": {
+       "bosses": {
+        "8": "x"
+       },
+       "assist": "nope",
+       "load": "recon_load_data"
+      },
+      "storyVisible": true
+     },
+     {
+      "c": null,
+      "storyVisible": true
+     }
+    ],
+    "bonds": {
+     "b1": "炎",
+     "b2": "雨",
+     "b3": "雪",
+     "b4": "故事",
+     "b5": "禁"
+    },
+    "enemy": {
+     "enemy_ws_recon_skulsr": {
+      "name": "碎骨·重构"
+     },
+     "enemy_ws_recon_dekght_pair": {}
+    }
+   }
+  },
+  {
+   "name": "brief",
+   "out": "[\"协助 数据重构 · 负载 排除 装备负载 · 禁用 禁\",\"协助 数据重构 · 负载 排除 装备负载 · 禁用 禁\",\"协助 不指定 · 负载 不指定\",\"协助 不指定 · 负载 排除 数据负载\",\"协助 不指定 · 负载 不指定\"]",
+   "spec": {
+    "cases": [
+     {
+      "c": {
+       "major": [
+        "b1",
+        "b2"
+       ],
+       "minor": [
+        "b3"
+       ],
+       "story": "b4",
+       "bosses": {
+        "4": "enemy_ws_recon_skulsr",
+        "8": "enemy_ws_recon_dekght_pair"
+       },
+       "assist": "recon_assist_data",
+       "load": "recon_load_equip",
+       "ban": "b5"
+      },
+      "storyVisible": true
+     },
+     {
+      "c": {
+       "major": [
+        "b1",
+        "b2"
+       ],
+       "minor": [
+        "b3"
+       ],
+       "story": "b4",
+       "bosses": {
+        "4": "enemy_ws_recon_skulsr",
+        "8": "enemy_ws_recon_dekght_pair"
+       },
+       "assist": "recon_assist_data",
+       "load": "recon_load_equip",
+       "ban": "b5"
+      },
+      "storyVisible": false
+     },
+     {
+      "c": {},
+      "storyVisible": true
+     },
+     {
+      "c": {
+       "bosses": {
+        "8": "x"
+       },
+       "assist": "nope",
+       "load": "recon_load_data"
+      },
+      "storyVisible": true
+     },
+     {
+      "c": null,
+      "storyVisible": true
+     }
+    ],
+    "bonds": {
+     "b1": "炎",
+     "b2": "雨",
+     "b3": "雪",
+     "b4": "故事",
+     "b5": "禁"
+    }
+   }
+  }
+ ]
+}

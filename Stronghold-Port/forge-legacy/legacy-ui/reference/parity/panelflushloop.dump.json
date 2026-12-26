@@ -1,0 +1,582 @@
+{
+ "checks": [
+  {
+   "name": "panelflushloop",
+   "spec": {
+    "cases": [
+     {
+      "name": "straight",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      }
+     },
+     {
+      "name": "already-blocked",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "blockedPanels": [
+       "p/a"
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      }
+     },
+     {
+      "name": "requires-unsupported",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [
+         "webCrypto",
+         "nope"
+        ],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      }
+     },
+     {
+      "name": "gate-unknown",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": "session.missing",
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      }
+     },
+     {
+      "name": "gate-false",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": "session.preloadReady",
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      }
+     },
+     {
+      "name": "gate-true",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": "me.name",
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      }
+     },
+     {
+      "name": "wrap-fail",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [
+         {
+          "component": "x",
+          "mode": "wrap"
+         }
+        ],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      },
+      "registerWrapsFail": [
+       "p/a"
+      ]
+     },
+     {
+      "name": "wrap-styles-fail",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [
+         {
+          "component": "x",
+          "mode": "wrap"
+         }
+        ],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      },
+      "stylesFail": [
+       "p/a"
+      ]
+     },
+     {
+      "name": "wrap-only",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [
+         {
+          "component": "x",
+          "mode": "wrap"
+         }
+        ],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      },
+      "wrapOnly": [
+       "p/a"
+      ]
+     },
+     {
+      "name": "wrap-proceed",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [
+         {
+          "component": "x",
+          "mode": "wrap"
+         }
+        ],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      }
+     },
+     {
+      "name": "styles-blocked",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.shopCard"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        },
+        {
+         "key": "c2",
+         "el": "e2"
+        }
+       ]
+      },
+      "stylesFail": [
+       "p/a"
+      ]
+     },
+     {
+      "name": "no-targets",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {},
+      "emptyTargets": [
+       "p/a"
+      ]
+     },
+     {
+      "name": "keep",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      },
+      "mounted": [
+       {
+        "mk": "p/a",
+        "key": "c1",
+        "host": "h1",
+        "connected": true,
+        "parent": "e1"
+       }
+      ]
+     },
+     {
+      "name": "host-detached",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      },
+      "mounted": [
+       {
+        "mk": "p/a",
+        "key": "c1",
+        "host": "h1",
+        "connected": false,
+        "parent": "e1"
+       }
+      ]
+     },
+     {
+      "name": "host-el-swapped",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1",
+         "connected": true
+        }
+       ]
+      },
+      "mounted": [
+       {
+        "mk": "p/a",
+        "key": "c1",
+        "host": "h1",
+        "connected": true,
+        "parent": "oldContainer"
+       }
+      ]
+     },
+     {
+      "name": "host-identity-changed",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c2",
+         "el": "e1"
+        }
+       ]
+      },
+      "mounted": [
+       {
+        "mk": "p/a",
+        "key": "c1",
+        "host": "h1",
+        "connected": true,
+        "parent": "e1"
+       }
+      ]
+     },
+     {
+      "name": "mount-key-blocked",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      },
+      "blocked": [
+       "p/a"
+      ]
+     },
+     {
+      "name": "ensure-host-fails",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ]
+      },
+      "ensureFail": [
+       "p/a"
+      ]
+     },
+     {
+      "name": "dispose-between-panels",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       },
+       {
+        "key": "p/b",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ],
+       "p/b": [
+        {
+         "key": "c1",
+         "el": "e3"
+        }
+       ]
+      },
+      "disposeOnMount": 1
+     },
+     {
+      "name": "dispose-between-targets",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.shopCard"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        },
+        {
+         "key": "c2",
+         "el": "e2"
+        }
+       ]
+      },
+      "disposeOnMount": 1
+     },
+     {
+      "name": "gate-skips-then-second-panel",
+      "panels": [
+       {
+        "key": "p/a",
+        "pack": "p",
+        "requires": [],
+        "gate": "session.preloadReady",
+        "wraps": [],
+        "slot": "screen.game.hud"
+       },
+       {
+        "key": "p/b",
+        "pack": "p",
+        "requires": [],
+        "gate": null,
+        "wraps": [],
+        "slot": "screen.game.hud"
+       }
+      ],
+      "targets": {
+       "p/a": [
+        {
+         "key": "c1",
+         "el": "e1"
+        }
+       ],
+       "p/b": [
+        {
+         "key": "c1",
+         "el": "e3"
+        }
+       ]
+      }
+     }
+    ],
+    "env": {
+     "serviceWorker": true,
+     "cacheStorage": true,
+     "webCrypto": false
+    },
+    "store": {
+     "session": {
+      "preloadRequired": true,
+      "preloadReady": false
+     },
+     "me": {
+      "name": "x"
+     }
+    }
+   },
+   "out": "[{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/a\"],\"notifies\":[],\"ops\":[\"mount:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[\"p/a\"],\"mounted\":[],\"notifies\":[],\"ops\":[],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[\"p/a\"],\"mounted\":[],\"notifies\":[\"p 需要浏览器支持 webCrypto, nope，当前浏览器不支持 —— 这个包的面板不会挂载\"],\"ops\":[\"precheck-blocked:p/a\"],\"refusals\":[{\"code\":\"CLIENT_REQUIRES_UNSUPPORTED\",\"detail\":\"panel \\\"p/a\\\" requires webCrypto, nope, which this browser does not provide\"}]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[\"p/a\"],\"mounted\":[],\"notifies\":[],\"ops\":[\"precheck-blocked:p/a\"],\"refusals\":[{\"code\":\"CLIENT_PANEL_GATE_UNKNOWN\",\"detail\":\"panel \\\"p/a\\\" gates on \\\"session.missing\\\", which is not a path of the client store\"}]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[],\"notifies\":[],\"ops\":[\"gate-skip:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/a\"],\"notifies\":[],\"ops\":[\"mount:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[\"p/a\"],\"mounted\":[],\"notifies\":[],\"ops\":[\"wrap-blocked:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[\"p/a\"],\"mounted\":[],\"notifies\":[],\"ops\":[\"wrap-styles-blocked:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[],\"notifies\":[],\"ops\":[\"wrap-only:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/a\"],\"notifies\":[],\"ops\":[\"mount:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[\"p/a#c1\",\"p/a#c2\"],\"blockedPanels\":[],\"mounted\":[],\"notifies\":[],\"ops\":[\"styles-blocked:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[],\"notifies\":[],\"ops\":[\"no-targets:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/a\"],\"notifies\":[],\"ops\":[\"keep:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/a\"],\"notifies\":[],\"ops\":[\"unmount:p/a\",\"mount:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/a\"],\"notifies\":[],\"ops\":[\"unmount:p/a\",\"mount:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/a\"],\"notifies\":[],\"ops\":[\"unmount:p/a\",\"mount:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[\"p/a\"],\"blockedPanels\":[],\"mounted\":[],\"notifies\":[],\"ops\":[\"blocked-key:p/a\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[],\"notifies\":[],\"ops\":[\"no-host:p/a\"],\"refusals\":[]},{\"aborted\":true,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/a\"],\"notifies\":[],\"ops\":[\"mount:p/a\",\"abort\"],\"refusals\":[]},{\"aborted\":true,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/a#c1\"],\"notifies\":[],\"ops\":[\"mount:p/a#c1\",\"abort\"],\"refusals\":[]},{\"aborted\":false,\"blocked\":[],\"blockedPanels\":[],\"mounted\":[\"p/b\"],\"notifies\":[],\"ops\":[\"gate-skip:p/a\",\"mount:p/b\"],\"refusals\":[]}]"
+  }
+ ]
+}

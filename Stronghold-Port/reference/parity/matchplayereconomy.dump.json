@@ -1,0 +1,204 @@
+{
+ "items": [
+  {
+   "name": "buy.bad",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "buy.chess",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "buy.chessState",
+   "want": "{\"board\":[],\"funds\":0x4008000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x3ff0000000000000,\"c1\",null]],\"layers\":{},\"log\":[[\"dispatch\",\"onPrice\",null],[\"dirty\"],[\"recompute\"],[\"dispatch\",\"onGain\",null],[\"recompute\"],[\"dispatch\",\"onBuy\",null],[\"dispatch\",\"onSpend\",0x4000000000000000],[\"recompute\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x3ff0000000000000,\"gainedChess\":0x3ff0000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x4000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4008000000000000,\"item\":0x0000000000000000},\"level\":0x3ff0000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":true},{\"basePrice\":0x3ff0000000000000,\"frozen\":false,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false},{\"basePrice\":0x0000000000000000,\"frozen\":false,\"id\":\"slot1\",\"kind\":\"chess\",\"sold\":false}],\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x3ff0000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x4000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "buy.diy",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "buy.handFull",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "buy.item",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "buy.itemState",
+   "want": "{\"board\":[],\"funds\":0x4000000000000000,\"hand\":[null,null,null,null,null,null,null,null,[0x4000000000000000,\"i1\",null],[0x3ff0000000000000,\"c1\",null]],\"layers\":{},\"log\":[[\"dispatch\",\"onPrice\",null],[\"dirty\"],[\"recompute\"],[\"dispatch\",\"onGain\",null],[\"dispatch\",\"onBuy\",null],[\"dispatch\",\"onSpend\",0x3ff0000000000000],[\"recompute\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x4000000000000000,\"gainedChess\":0x3ff0000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x4008000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4008000000000000,\"item\":0x0000000000000000},\"level\":0x3ff0000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":true},{\"basePrice\":0x3ff0000000000000,\"frozen\":false,\"id\":\"i1\",\"kind\":\"item\",\"sold\":true},{\"basePrice\":0x0000000000000000,\"frozen\":false,\"id\":\"slot1\",\"kind\":\"chess\",\"sold\":false}],\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x4000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x4008000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "buy.noFunds",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "buy.sold",
+   "want": "{\"error\":\"SOLD_OUT\"}"
+  },
+  {
+   "name": "freeze.off",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "freeze.offState",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x3ff0000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":false,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "freeze.on",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "freeze.onState",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x3ff0000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":true,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "layers.active",
+   "want": "0x4000000000000000"
+  },
+  {
+   "name": "layers.combat",
+   "want": "0x3ff0000000000000"
+  },
+  {
+   "name": "layers.combatState",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{\"b1\":0x4008000000000000},\"log\":[[\"recompute\"],[\"dispatch\",\"onLayers\",null]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"level\":0x3ff0000000000000,\"slots\":[],\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "layers.inactive",
+   "want": "0x0000000000000000"
+  },
+  {
+   "name": "layers.negative",
+   "want": "0x0000000000000000"
+  },
+  {
+   "name": "layers.state",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{\"b1\":0x4000000000000000},\"log\":[[\"recompute\"],[\"sendTo\",{\"add\":0x4000000000000000,\"bondId\":\"b1\",\"playerId\":null,\"t\":\"m.layer\"}],[\"dispatch\",\"onLayers\",null]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"level\":0x3ff0000000000000,\"slots\":[],\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "layers.unknown",
+   "want": "0x0000000000000000"
+  },
+  {
+   "name": "layers.zero",
+   "want": "0x0000000000000000"
+  },
+  {
+   "name": "level.max",
+   "want": "{\"error\":\"MAX_LEVEL\"}"
+  },
+  {
+   "name": "level.noFunds",
+   "want": "{\"error\":\"NO_FUNDS\"}"
+  },
+  {
+   "name": "level.state",
+   "want": "{\"board\":[],\"funds\":0x401c000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"],[\"ticker\",\"SHOP_LEVEL\",[null,\"2\"],{\"param\":\"2\",\"playerId\":null}],[\"dispatch\",\"onLevelUp\",null],[\"dispatch\",\"onSpend\",0x4008000000000000],[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x4008000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4008000000000000,\"item\":0x3ff0000000000000},\"level\":0x4000000000000000,\"refreshSeq\":0x3ff0000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},null,{\"basePrice\":0x3ff0000000000000,\"frozen\":false,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4010000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x4008000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "level.testPending",
+   "want": "{\"error\":\"WRONG_PHASE\"}"
+  },
+  {
+   "name": "level.up",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "price.log",
+   "want": "[[\"dispatch\",\"onPrice\",null],[\"dispatch\",\"onPrice\",null]]"
+  },
+  {
+   "name": "price.null",
+   "want": "0x0000000000000000"
+  },
+  {
+   "name": "price.round",
+   "want": "0x4014000000000000"
+  },
+  {
+   "name": "price.string",
+   "want": "0x401c000000000000"
+  },
+  {
+   "name": "refresh.free",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "refresh.freeState",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"],[\"dispatch\",\"onRefresh\",null],[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x3ff0000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x4000000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":false,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x3ff0000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "refresh.noFunds",
+   "want": "{\"error\":\"NO_FUNDS\"}"
+  },
+  {
+   "name": "refresh.paid",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "refresh.paidState",
+   "want": "{\"board\":[],\"funds\":0x3ff0000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"],[\"dirty\"],[\"dispatch\",\"onRefresh\",null],[\"dispatch\",\"onSpend\",0x3ff0000000000000],[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x4000000000000000,\"sells\":0x0000000000000000,\"spent\":0x3ff0000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x4008000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":false,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x3ff0000000000000,\"refreshes\":0x4000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "sell.given",
+   "want": "[[\"c1\",0x3ff0000000000000]]"
+  },
+  {
+   "name": "sell.item",
+   "want": "{\"detail\":\"items cannot be sold\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "sell.missing",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "sell.ok",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "sell.state",
+   "want": "{\"board\":[],\"funds\":0x4008000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x4000000000000000,\"i1\",null]],\"layers\":{},\"log\":[[\"dispatch\",\"onSold\",null],[\"dirty\"],[\"recompute\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x3ff0000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"level\":0x3ff0000000000000,\"slots\":[],\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x4008000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x3ff0000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "sell.token",
+   "want": "{\"detail\":\"tokens cannot be sold\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "shop.clear",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x4008000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":true,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "shop.freeze",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x3ff0000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":true,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "shop.keepFrozen",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x4000000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":true,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "shop.reroll",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":true,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x4008000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":true,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "shop.roll",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x3ff0000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":false,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "test.badKind",
+   "want": "false"
+  },
+  {
+   "name": "test.badShape",
+   "want": "false"
+  },
+  {
+   "name": "test.consume",
+   "want": "true"
+  },
+  {
+   "name": "test.state",
+   "want": "{\"board\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"layers\":{},\"log\":[[\"dirty\"]],\"round\":{\"arts\":0x0000000000000000,\"buys\":0x0000000000000000,\"gainedChess\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000,\"spent\":0x0000000000000000},\"shop\":{\"freeRefreshes\":0x0000000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4000000000000000,\"item\":0x3ff0000000000000},\"level\":0x3ff0000000000000,\"refreshSeq\":0x3ff0000000000000,\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c2\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":false,\"id\":\"i1\",\"kind\":\"item\",\"sold\":false}],\"specialRefresh\":false,\"upgradePrice\":0x4008000000000000},\"stats\":{\"buys\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"sells\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  }
+ ]
+}

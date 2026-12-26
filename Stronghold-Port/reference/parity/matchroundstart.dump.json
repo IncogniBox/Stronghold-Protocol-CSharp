@@ -1,0 +1,70 @@
+{
+ "items": [
+  {
+   "name": "plain",
+   "want": "{\"bossWaves\":[],\"devBossRound\":null,\"devRoundKind\":null,\"fields\":0x0000000000000000,\"log\":[[\"offersDispose\"],[\"openOffer\",\"battleCheck\",0x4008000000000000],[\"watchersClear\"],[\"startRound\",\"p0\",0x4008000000000000],[\"startRound\",\"p1\",0x4008000000000000],[\"dispatch\",\"p0\",\"onRoundStart\",0x4008000000000000],[\"dispatch\",\"p1\",\"onRoundStart\",0x4008000000000000],[\"recompute\",\"p0\"],[\"recompute\",\"p1\"],[\"deadline\",0x4000000000000000,false],[\"markPublic\"],[\"afterStart\"]],\"phase\":\"ROUND_START\",\"resume\":false,\"round\":0x4008000000000000,\"sp\":null,\"timers\":[[0x4000000000000000]],\"wave\":{\"id\":\"act1autochess_03\",\"spawns\":0x4000000000000000}}"
+  },
+  {
+   "name": "offersOpen",
+   "want": "{\"after\":{\"bossWaves\":[],\"devBossRound\":null,\"devRoundKind\":null,\"fields\":0x0000000000000000,\"log\":[[\"closeOffer\",\"w1\"],[\"closeOffer\",\"w2\"],[\"offersDispose\"],[\"openOffer\",\"battleCheck\",0x4010000000000000],[\"watchersClear\"],[\"startRound\",\"p0\",0x4010000000000000],[\"dispatch\",\"p0\",\"onRoundStart\",0x4010000000000000],[\"recompute\",\"p0\"],[\"deadline\",0x4000000000000000,false],[\"markPublic\"],[\"afterStart\"]],\"phase\":\"ROUND_START\",\"resume\":false,\"round\":0x4010000000000000,\"sp\":null,\"timers\":[[0x4000000000000000]],\"wave\":{\"id\":\"act1autochess_04\",\"spawns\":0x4010000000000000}},\"before\":{\"bossWaves\":[],\"devBossRound\":null,\"devRoundKind\":null,\"fields\":0x0000000000000000,\"log\":[[\"closeOffer\",\"w1\"],[\"closeOffer\",\"w2\"],[\"offersDispose\"],[\"openOffer\",\"battleCheck\",0x4010000000000000]],\"phase\":null,\"resume\":true,\"round\":0x0000000000000000,\"sp\":null,\"timers\":[],\"wave\":null}}"
+  },
+  {
+   "name": "bossRound",
+   "want": "{\"bossWaves\":[{\"players\":[\"p1\",\"p0\"],\"spawns\":0x4022000000000000,\"waveId\":\"act1autochess_h07_01\"}],\"devBossRound\":null,\"devRoundKind\":null,\"fields\":0x0000000000000000,\"log\":[[\"offersDispose\"],[\"openOffer\",\"battleCheck\",0x402c000000000000],[\"watchersClear\"],[\"startRound\",\"p0\",0x402c000000000000],[\"startRound\",\"p1\",0x402c000000000000],[\"dispatch\",\"p0\",\"onRoundStart\",0x402c000000000000],[\"dispatch\",\"p1\",\"onRoundStart\",0x402c000000000000],[\"recompute\",\"p0\"],[\"recompute\",\"p1\"],[\"deadline\",0x4000000000000000,false],[\"markPublic\"]],\"phase\":\"ROUND_START\",\"resume\":false,\"round\":0x402c000000000000,\"sp\":null,\"timers\":[[0x4000000000000000]],\"wave\":null}"
+  },
+  {
+   "name": "devForcedBoss",
+   "want": "{\"bossWaves\":[],\"devBossRound\":null,\"devRoundKind\":\"boss\",\"fields\":0x0000000000000000,\"log\":[[\"offersDispose\"],[\"openOffer\",\"battleCheck\",0x4022000000000000],[\"watchersClear\"],[\"startRound\",\"p0\",0x4022000000000000],[\"dispatch\",\"p0\",\"onRoundStart\",0x4022000000000000],[\"recompute\",\"p0\"],[\"deadline\",0x4000000000000000,false],[\"markPublic\"]],\"phase\":\"ROUND_START\",\"resume\":false,\"round\":0x4022000000000000,\"sp\":null,\"timers\":[[0x4000000000000000]],\"wave\":{\"id\":\"act1autochess_h02\",\"spawns\":0x4022000000000000}}"
+  },
+  {
+   "name": "devForcedNormal",
+   "want": "{\"bossWaves\":[{\"players\":[\"p0\"],\"spawns\":0x4014000000000000,\"waveId\":\"act1autochess_h07_01_s\"}],\"devBossRound\":null,\"devRoundKind\":\"normal\",\"fields\":0x0000000000000000,\"log\":[[\"offersDispose\"],[\"openOffer\",\"battleCheck\",0x402c000000000000],[\"watchersClear\"],[\"startRound\",\"p0\",0x402c000000000000],[\"dispatch\",\"p0\",\"onRoundStart\",0x402c000000000000],[\"recompute\",\"p0\"],[\"deadline\",0x4000000000000000,false],[\"markPublic\"]],\"phase\":\"ROUND_START\",\"resume\":false,\"round\":0x402c000000000000,\"sp\":null,\"timers\":[[0x4000000000000000]],\"wave\":null}"
+  },
+  {
+   "name": "round1",
+   "want": "{\"bossWaves\":[],\"devBossRound\":null,\"devRoundKind\":null,\"fields\":0x0000000000000000,\"log\":[[\"offersDispose\"],[\"openOffer\",\"battleCheck\",0x3ff0000000000000],[\"watchersClear\"],[\"startRound\",\"p0\",0x3ff0000000000000],[\"startRound\",\"p1\",0x3ff0000000000000],[\"dispatch\",\"p0\",\"onRoundStart\",0x3ff0000000000000],[\"dispatch\",\"p1\",\"onRoundStart\",0x3ff0000000000000],[\"dispatchEliminated\",\"p2\",\"onRoundStart\",0x3ff0000000000000],[\"recompute\",\"p0\"],[\"recompute\",\"p1\"],[\"deadline\",0x4000000000000000,false],[\"markPublic\"],[\"followScout\",\"p3\"]],\"phase\":\"ROUND_START\",\"resume\":false,\"round\":0x3ff0000000000000,\"sp\":null,\"timers\":[[0x4000000000000000]],\"wave\":{\"id\":\"act1autochess_01\",\"spawns\":0x4000000000000000}}"
+  },
+  {
+   "name": "afterSpRound",
+   "want": "{\"bossWaves\":[],\"devBossRound\":null,\"devRoundKind\":null,\"fields\":0x0000000000000000,\"log\":[[\"enterSpDraft\"]],\"phase\":null,\"resume\":false,\"round\":0x4008000000000000,\"sp\":null,\"timers\":[],\"wave\":null}"
+  },
+  {
+   "name": "prep",
+   "want": "{\"bossWaves\":[],\"devBossRound\":null,\"devRoundKind\":null,\"fields\":0x0000000000000000,\"log\":[[\"openOffer\",\"prep\",0x4000000000000000],[\"enterPrep\"]],\"phase\":null,\"resume\":false,\"round\":0x4000000000000000,\"sp\":null,\"timers\":[],\"wave\":null}"
+  },
+  {
+   "name": "prepOpen",
+   "want": "{\"after\":{\"bossWaves\":[],\"devBossRound\":null,\"devRoundKind\":null,\"fields\":0x0000000000000000,\"log\":[[\"openOffer\",\"prep\",0x4000000000000000],[\"enterPrep\"]],\"phase\":null,\"resume\":false,\"round\":0x4000000000000000,\"sp\":null,\"timers\":[],\"wave\":null},\"before\":{\"bossWaves\":[],\"devBossRound\":null,\"devRoundKind\":null,\"fields\":0x0000000000000000,\"log\":[[\"openOffer\",\"prep\",0x4000000000000000]],\"phase\":null,\"resume\":true,\"round\":0x4000000000000000,\"sp\":null,\"timers\":[],\"wave\":null}}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "plain"
+  },
+  {
+   "name": "offersOpen"
+  },
+  {
+   "name": "bossRound",
+   "r": 14
+  },
+  {
+   "name": "devForcedBoss"
+  },
+  {
+   "name": "devForcedNormal"
+  },
+  {
+   "name": "round1"
+  },
+  {
+   "name": "afterSpRound"
+  },
+  {
+   "name": "prep"
+  },
+  {
+   "name": "prepOpen"
+  }
+ ]
+}

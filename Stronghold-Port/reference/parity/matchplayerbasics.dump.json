@@ -1,0 +1,108 @@
+{
+ "items": [
+  {
+   "name": "cultivationFor",
+   "want": "{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000}"
+  },
+  {
+   "name": "cultivationStandIn",
+   "want": "null"
+  },
+  {
+   "name": "deployCap",
+   "want": "0x4020000000000000"
+  },
+  {
+   "name": "deployCap2",
+   "want": "0x4028000000000000"
+  },
+  {
+   "name": "deployMap.field",
+   "want": "[false,\"bossL\",null,true]"
+  },
+  {
+   "name": "deployMap.first",
+   "want": "[[[\"10,4\",\"melee\"],[\"9,2\",\"ranged\"]],\"normal\",null]"
+  },
+  {
+   "name": "dirty",
+   "want": "true"
+  },
+  {
+   "name": "evict.count",
+   "want": "0x3ff0000000000000"
+  },
+  {
+   "name": "evict.state",
+   "want": "{\"board\":[],\"hand\":[0x4026000000000000,0x4024000000000000,0x4022000000000000,0x4020000000000000,0x401c000000000000,0x4018000000000000,0x4014000000000000,0x4010000000000000,0x4008000000000000,0x3ff0000000000000],\"stale\":false,\"temp\":[null,null,null,0x4028000000000000,0x4000000000000000],\"toasts\":[[\"warn\",{\"msgid\":\"地形变化：{names}无法停留在原位置，已撤回整备区\",\"params\":{\"names\":[{\"dn\":\"角峰\"}]}}]]}"
+  },
+  {
+   "name": "flags.autoplay",
+   "want": "[true,true]"
+  },
+  {
+   "name": "flags.human",
+   "want": "[true,false]"
+  },
+  {
+   "name": "flags.left",
+   "want": "[false,true]"
+  },
+  {
+   "name": "loadout.bad",
+   "want": "[false]"
+  },
+  {
+   "name": "loadout.bot",
+   "want": "false"
+  },
+  {
+   "name": "loadout.empty",
+   "want": "[true,{}]"
+  },
+  {
+   "name": "loadoutFor",
+   "want": "{\"cultivate\":0x4008000000000000,\"moduleId\":null,\"potential\":0x4018000000000000,\"skillIndex\":0x3ff0000000000000}"
+  },
+  {
+   "name": "notOwned.bad",
+   "want": "[false]"
+  },
+  {
+   "name": "notOwned.set",
+   "want": "[true,[]]"
+  },
+  {
+   "name": "standIn.fieldRecord",
+   "want": "{\"appellation\":\"Insider\",\"assets\":{\"avatar\":\"char_498_inside\",\"portrait\":\"char_498_inside_1\",\"skillIcon\":\"skchr_inside_2\",\"spine\":\"char_498_inside\",\"subProfIcon\":\"sub_fastshot_icon\"},\"attackKind\":\"ranged\",\"backup\":{\"charId\":\"char_498_inside\",\"potRank\":0x0000000000000000,\"skillIndex\":0x3ff0000000000000,\"tmplId\":null,\"uniEquipId\":\"uniequip_002_inside\"},\"baseId\":\"chess_char_1_01_a\",\"bonds\":[\"lateranoShip\",\"swiftShip\"],\"canHitFly\":true,\"charId\":\"char_498_inside\",\"chessId\":\"chess_char_1_01_a\",\"chessType\":\"PRESET\",\"dmgType\":\"phys\",\"garrisonIds\":[\"garrison_16_a\"],\"goldenId\":\"chess_char_1_01_b\",\"identifier\":0x0000000000000000,\"immunities\":{\"frozen\":false,\"levitate\":false,\"silence\":false,\"sleep\":false,\"stun\":false},\"isDiy\":false,\"isGolden\":false,\"isHidden\":false,\"module\":{\"active\":false,\"id\":\"uniequip_002_inside\",\"level\":0x0000000000000000,\"name\":\"“最初的惊喜”\",\"type\":\"MAR-X\"},\"name\":\"隐现\",\"nationId\":\"laterano\",\"position\":\"RANGED\",\"potDown\":{\"0\":{\"stats.cost\":0x402e000000000000},\"1\":{\"stats.respawnTime\":0x4054000000000000},\"2\":{\"stats.cost\":0x402c000000000000},\"3\":{\"stats.atk\":0x4078f00000000000},\"4\":{\"stats.cost\":0x402a000000000000}},\"price\":0x4000000000000000,\"profession\":\"SNIPER\",\"projectile\":\"arrow\",\"rangeGrid\":[[0x3ff0000000000000,0x0000000000000000],[0x3ff0000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x4000000000000000],[0x3ff0000000000000,0x4008000000000000],[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000],[0x0000000000000000,0x4000000000000000],[0x0000000000000000,0x4008000000000000],[0xbff0000000000000,0x0000000000000000],[0xbff0000000000000,0x3ff0000000000000],[0xbff0000000000000,0x4000000000000000],[0xbff0000000000000,0x4008000000000000]],\"rangeId\":\"3-3\",\"rarity\":0x4014000000000000,\"sellPrice\":0x3ff0000000000000,\"shopSortId\":0x3ff0000000000000,\"skill\":{\"bb\":{\"atk\":0x3fe999999999999a,\"attack@trigger_time\":0x402c000000000000,\"base_attack_time\":0xbfd3333333333333},\"bbStr\":{},\"desc\":\"攻击力+80%，攻击间隔略微缩短，优先攻击使用远程武器的敌人并且不容易成为敌人的攻击目标\\n攻击装有14发弹药，打完后结束（可随时停止技能）\",\"descRaw\":\"攻击力<@ba.vup>+80%</>，攻击间隔<@ba.vup>略微缩短</>，优先攻击使用远程武器的敌人并且不容易成为敌人的攻击目标\\n<@ba.rem>攻击装有14发弹药，打完后结束（可随时停止技能）</>\",\"duration\":0x0000000000000000,\"durationType\":\"AMMO\",\"iconId\":\"skchr_inside_2\",\"increment\":0x3ff0000000000000,\"index\":0x3ff0000000000000,\"initSp\":0x4020000000000000,\"level\":0x4010000000000000,\"maxChargeTime\":0x3ff0000000000000,\"name\":\"“解决麻烦”\",\"overrideTokenKey\":null,\"prefabId\":\"skchr_inside_2\",\"rangeGrid\":null,\"rangeId\":null,\"skillId\":\"skchr_inside_2\",\"skillType\":\"MANUAL\",\"spCost\":0x4038000000000000,\"spType\":\"INCREASE_WITH_TIME\",\"trigger\":{\"customRangeGrid\":null,\"rawRule\":\"DEFAULT\",\"rule\":\"DEFAULT\"}},\"skills\":[{\"bb\":{\"attack@atk_scale\":0x3ffd99999999999a,\"attack@trigger_time\":0x4010000000000000},\"bbStr\":{},\"desc\":\"每次攻击造成相当于攻击力185%的物理伤害\\n攻击装有4发弹药，打完后结束（可随时停止技能）\",\"descRaw\":\"每次攻击造成相当于攻击力<@ba.vup>185%</>的物理伤害\\n<@ba.rem>攻击装有4发弹药，打完后结束（可随时停止技能）</>\",\"duration\":0x0000000000000000,\"durationType\":\"AMMO\",\"iconId\":\"skchr_inside_1\",\"increment\":0x3ff0000000000000,\"index\":0x0000000000000000,\"initSp\":0x0000000000000000,\"isDefault\":false,\"level\":0x4010000000000000,\"maxChargeTime\":0x3ff0000000000000,\"name\":\"“不惹麻烦”\",\"overrideTokenKey\":null,\"prefabId\":\"skchr_inside_1\",\"rangeGrid\":null,\"rangeId\":null,\"skillId\":\"skchr_inside_1\",\"skillType\":\"AUTO\",\"spCost\":0x402c000000000000,\"spType\":\"INCREASE_WHEN_ATTACK\",\"trigger\":{\"customRangeGrid\":null,\"rawRule\":\"DEFAULT\",\"rule\":\"DEFAULT\"}},{\"bb\":{\"atk\":0x3fe999999999999a,\"attack@trigger_time\":0x402c000000000000,\"base_attack_time\":0xbfd3333333333333},\"bbStr\":{},\"desc\":\"攻击力+80%，攻击间隔略微缩短，优先攻击使用远程武器的敌人并且不容易成为敌人的攻击目标\\n攻击装有14发弹药，打完后结束（可随时停止技能）\",\"descRaw\":\"攻击力<@ba.vup>+80%</>，攻击间隔<@ba.vup>略微缩短</>，优先攻击使用远程武器的敌人并且不容易成为敌人的攻击目标\\n<@ba.rem>攻击装有14发弹药，打完后结束（可随时停止技能）</>\",\"duration\":0x0000000000000000,\"durationType\":\"AMMO\",\"iconId\":\"skchr_inside_2\",\"increment\":0x3ff0000000000000,\"index\":0x3ff0000000000000,\"initSp\":0x4020000000000000,\"isDefault\":true,\"level\":0x4010000000000000,\"maxChargeTime\":0x3ff0000000000000,\"name\":\"“解决麻烦”\",\"overrideTokenKey\":null,\"prefabId\":\"skchr_inside_2\",\"rangeGrid\":null,\"rangeId\":null,\"skillId\":\"skchr_inside_2\",\"skillType\":\"MANUAL\",\"spCost\":0x4038000000000000,\"spType\":\"INCREASE_WITH_TIME\",\"trigger\":{\"customRangeGrid\":null,\"rawRule\":\"DEFAULT\",\"rule\":\"DEFAULT\"}}],\"stats\":{\"aspd\":0x4059000000000000,\"atk\":0x407a600000000000,\"bat\":0x3ff0000000000000,\"blockCnt\":0x3ff0000000000000,\"cost\":0x4028000000000000,\"deckStack\":0x0000000000000000,\"def\":0x4061800000000000,\"deployLimit\":0x3ff0000000000000,\"hpRecoveryPerSec\":0x0000000000000000,\"massLevel\":0x0000000000000000,\"maxHp\":0x40918c0000000000,\"moveSpeed\":0x3ff0000000000000,\"res\":0x0000000000000000,\"respawnTime\":0x4051800000000000,\"spRecovery\":0x3ff0000000000000,\"tauntLevel\":0x0000000000000000},\"status\":{\"equipLevel\":0x0000000000000000,\"level\":0x404b800000000000,\"phase\":0x3ff0000000000000,\"skillLevel\":0x4010000000000000},\"subProfessionId\":\"fastshot\",\"subProfessionName\":\"速射手\",\"talents\":[{\"bb\":{\"duration\":0x4034000000000000,\"self_ammo\":0x4000000000000000},\"bbStr\":{},\"desc\":\"在场停留20秒后，自身弹药类技能弹药上限+2\",\"descRaw\":\"在场停留20秒后，自身弹药类技能弹药上限+2\",\"fromModule\":false,\"hidden\":false,\"index\":0x0000000000000000,\"name\":\"火力支援\",\"rangeGrid\":null,\"tokenKey\":null}],\"targetPriority\":\"fly\",\"tier\":0x3ff0000000000000,\"tokens\":[],\"trait\":{\"bb\":{},\"bbStr\":{},\"desc\":\"优先攻击空中单位\",\"descRaw\":\"优先攻击空中单位\",\"rangeGrid\":null},\"upgradeChessId\":\"chess_char_1_01_b\",\"upgradeNum\":0x4008000000000000,\"visible\":true}"
+  },
+  {
+   "name": "standIn.fields",
+   "want": "[false,false,false]"
+  },
+  {
+   "name": "standIn.skinCharId",
+   "want": "\"char_498_inside\""
+  },
+  {
+   "name": "tempDue.combat",
+   "want": "[0x4000000000000000]"
+  },
+  {
+   "name": "tempDue.missing",
+   "want": "0x4000000000000000"
+  },
+  {
+   "name": "tempDue.now",
+   "want": "[0x4000000000000000,0x4000000000000000,0x4000000000000000]"
+  },
+  {
+   "name": "tempDue.ready",
+   "want": "[0x4008000000000000]"
+  },
+  {
+   "name": "tempEmpty",
+   "want": "[true]"
+  }
+ ]
+}

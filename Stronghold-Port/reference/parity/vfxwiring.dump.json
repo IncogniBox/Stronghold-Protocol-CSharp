@@ -1,0 +1,739 @@
+{
+ "checks": [
+  {
+   "name": "vfxwiring.consts",
+   "out": "{\"castLoop\":0x3fe3333333333333,\"chainLine\":0x3fc999999999999a,\"timerHitMax\":0x3ff8000000000000}",
+   "spec": {}
+  },
+  {
+   "name": "vfxwiring.wolf",
+   "out": "{\"wolf\":[false,true,false,true,true,false,false,false,false,true]}",
+   "spec": {
+    "cases": [
+     {
+      "v": {
+       "wolves": [
+        1,
+        1
+       ]
+      },
+      "key": "vigil_wolf_t_1_enhance[damage]"
+     },
+     {
+      "v": {
+       "wolves": [
+        2,
+        2
+       ]
+      },
+      "key": "vigil_wolf_t_1_enhance[damage]"
+     },
+     {
+      "v": {
+       "wolves": [
+        2,
+        3
+       ]
+      },
+      "key": "vigil_wolf_t_1_enhance[trigger_override]"
+     },
+     {
+      "v": {
+       "wolves": [
+        2,
+        3
+       ]
+      },
+      "key": "vigil_wolf_t_1_enhance[damage]"
+     },
+     {
+      "v": {
+       "wolves": [
+        3,
+        3
+       ]
+      },
+      "key": "vigil_wolf_t_1_enhance[trigger_override]"
+     },
+     {
+      "v": {
+       "wolves": [
+        1
+       ]
+      },
+      "key": "vigil_wolf_t_1_enhance[damage]"
+     },
+     {
+      "v": {},
+      "key": "vigil_wolf_t_1_enhance[damage]"
+     },
+     {
+      "v": {
+       "wolves": [
+        2,
+        2
+       ]
+      },
+      "key": "other"
+     },
+     {
+      "v": null,
+      "key": "vigil_wolf_t_1_enhance[damage]"
+     },
+     {
+      "v": {
+       "wolves": [
+        "2",
+        2
+       ]
+      },
+      "key": "vigil_wolf_t_1_enhance[damage]"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxwiring.seed",
+   "out": "{\"seeds\":[0x41bed5924e000000,0x41e013e6e1000000,0x41d10bf2a3000000,0x41e64fe19e600000,0x41d1abafda400000,0x41d1abafda400000,0x41d0bc94e3c00000,0x41e7a18a71800000,0x41ec34e45d000000,0x41e013e6e1000000]}",
+   "spec": {
+    "cases": [
+     {
+      "id": "char_1",
+      "n": 0
+     },
+     {
+      "id": "char_1",
+      "n": 1
+     },
+     {
+      "id": "char_1",
+      "n": 7
+     },
+     {
+      "id": "char_2",
+      "n": 3
+     },
+     {
+      "id": "",
+      "n": 0
+     },
+     {
+      "id": null,
+      "n": 0
+     },
+     {
+      "id": "char_1",
+      "n": -1
+     },
+     {
+      "id": "char_1",
+      "n": 3.9
+     },
+     {
+      "id": "干员",
+      "n": 2
+     },
+     {
+      "id": "char_1",
+      "n": 4294967297
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxwiring.pick",
+   "out": "{\"cases\":[{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"a\"],\"seed\":0x41bed5924e000000}],\"label\":\"single\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"g\",\"c\",\"b\"],\"seed\":0x41bed5924e000000}],\"label\":\"parallel-main\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"g\",\"b\",\"c\"],\"seed\":0x41bed5924e000000}],\"label\":\"parallel-class\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"g\",\"b\",\"c\"],\"seed\":0x41bed5924e000000}],\"label\":\"sequence\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"g\"],\"seed\":0x41bed5924e000000}],\"label\":\"funnel\"},{\"calls\":[{\"nth\":0x4008000000000000,\"picked\":[\"g\",\"c\"],\"seed\":0x41e7a18a71800000}],\"label\":\"loop\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"g\",\"c\"],\"seed\":0x41bed5924e000000}],\"label\":\"heal\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"g\",\"c\"],\"seed\":0x41bed5924e000000}],\"label\":\"ranged\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"g\",\"b\"],\"seed\":0x41bed5924e000000}],\"label\":\"blocked\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"g\",\"c\"],\"seed\":0x41bed5924e000000}],\"label\":\"not-blocked\"},{\"calls\":[{\"nth\":0x3ff0000000000000,\"picked\":[\"g\",\"c\"],\"seed\":0x41e013e6e1000000}],\"label\":\"burst-skip\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"g5\",\"g4\",\"g3\",\"g2\",\"g1\",\"g0\"],\"seed\":0x41bed5924e000000}],\"label\":\"nested-depth\"},{\"calls\":[{\"nth\":0x0000000000000000,\"picked\":[\"gr\",\"a3\"],\"seed\":0x41bed5924e000000},{\"nth\":0x3ff0000000000000,\"picked\":[\"gr\",\"a1\"],\"seed\":0x41e013e6e1000000},{\"nth\":0x4000000000000000,\"picked\":[\"gr\",\"a3\"],\"seed\":0x41d6d10573800000},{\"nth\":0x4008000000000000,\"picked\":[\"gr\",\"a1\"],\"seed\":0x41e7a18a71800000},{\"nth\":0x4010000000000000,\"picked\":[\"gr\",\"a3\"],\"seed\":0x41e4bed059c00000}],\"label\":\"random-diff\",\"mem\":{\"gr\":0x4000000000000000}}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "single",
+      "a": {
+       "id": "a",
+       "class": "NormalAttack"
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "a"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "parallel-main",
+      "a": {
+       "id": "g",
+       "class": "ParallelAttackGroup",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "c",
+         "class": "RangedAttack"
+        }
+       ],
+       "select": {
+        "method": "parallel",
+        "main": 1
+       }
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "g",
+         "c",
+         "b"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "parallel-class",
+      "a": {
+       "id": "g",
+       "class": "ParallelAttackGroup",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "c",
+         "class": "Heal"
+        }
+       ]
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "g",
+         "b",
+         "c"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "sequence",
+      "a": {
+       "id": "g",
+       "class": "AttackGroup",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "c",
+         "class": "NormalAttack"
+        }
+       ],
+       "select": {
+        "method": "sequence"
+       }
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "g",
+         "b",
+         "c"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "funnel",
+      "a": {
+       "id": "g",
+       "class": "MultiFunnelRemoteAttack",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack"
+        }
+       ]
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "g"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "loop",
+      "a": {
+       "id": "g",
+       "class": "RandomAttackGroup",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "c",
+         "class": "NormalAttack"
+        }
+       ],
+       "select": {
+        "method": "loop"
+       }
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 3171701644,
+        "nth": 3,
+        "picked": [
+         "g",
+         "c"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "heal",
+      "a": {
+       "id": "g",
+       "class": "RandomAttackGroup",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "c",
+         "class": "HealAttack"
+        }
+       ],
+       "select": {
+        "method": "first"
+       }
+      },
+      "kind": {
+       "heal": true
+      },
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "g",
+         "c"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "ranged",
+      "a": {
+       "id": "g",
+       "class": "RandomAttackGroup",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "c",
+         "class": "RangedAttack"
+        }
+       ],
+       "select": {
+        "method": "first"
+       }
+      },
+      "kind": {
+       "ranged": true
+      },
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "g",
+         "c"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "blocked",
+      "a": {
+       "id": "g",
+       "class": "AttackGroup",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack",
+         "node": "X/BlockedRangedAttack"
+        },
+        {
+         "id": "c",
+         "class": "NormalAttack",
+         "node": "NormalAttack"
+        }
+       ],
+       "select": {
+        "method": "first"
+       }
+      },
+      "kind": {
+       "blocked": true
+      },
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "g",
+         "b"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "not-blocked",
+      "a": {
+       "id": "g",
+       "class": "AttackGroup",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack",
+         "node": "X/BlockedRangedAttack"
+        },
+        {
+         "id": "c",
+         "class": "NormalAttack",
+         "node": "NormalAttack"
+        }
+       ],
+       "select": {
+        "method": "first"
+       }
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "g",
+         "c"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "burst-skip",
+      "a": {
+       "id": "g",
+       "class": "AttackGroup",
+       "abilities": [
+        {
+         "id": "b",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "c",
+         "class": "NormalAttack"
+        }
+       ],
+       "select": {
+        "method": "loop",
+        "burst": 0
+       }
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 2157917960,
+        "nth": 1,
+        "picked": [
+         "g",
+         "c"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "nested-depth",
+      "a": {
+       "id": "g5",
+       "class": "AttackGroup",
+       "abilities": [
+        {
+         "id": "g4",
+         "class": "AttackGroup",
+         "abilities": [
+          {
+           "id": "g3",
+           "class": "AttackGroup",
+           "abilities": [
+            {
+             "id": "g2",
+             "class": "AttackGroup",
+             "abilities": [
+              {
+               "id": "g1",
+               "class": "AttackGroup",
+               "abilities": [
+                {
+                 "id": "g0",
+                 "class": "AttackGroup",
+                 "abilities": [
+                  {
+                   "id": "leaf",
+                   "class": "NormalAttack"
+                  }
+                 ],
+                 "select": {
+                  "method": "first"
+                 }
+                }
+               ],
+               "select": {
+                "method": "first"
+               }
+              }
+             ],
+             "select": {
+              "method": "first"
+             }
+            }
+           ],
+           "select": {
+            "method": "first"
+           }
+          }
+         ],
+         "select": {
+          "method": "first"
+         }
+        }
+       ],
+       "select": {
+        "method": "first"
+       }
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "g5",
+         "g4",
+         "g3",
+         "g2",
+         "g1",
+         "g0"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "random-diff",
+      "a": {
+       "id": "gr",
+       "class": "RandomAttackGroup",
+       "abilities": [
+        {
+         "id": "a1",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "a2",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "a3",
+         "class": "NormalAttack"
+        },
+        {
+         "id": "a4",
+         "class": "NormalAttack"
+        }
+       ],
+       "select": {
+        "method": "random",
+        "diffFromLast": true
+       }
+      },
+      "kind": {},
+      "calls": [
+       {
+        "seed": 517313102,
+        "nth": 0,
+        "picked": [
+         "gr",
+         "a3"
+        ]
+       },
+       {
+        "seed": 2157917960,
+        "nth": 1,
+        "picked": [
+         "gr",
+         "a1"
+        ]
+       },
+       {
+        "seed": 1531188686,
+        "nth": 2,
+        "picked": [
+         "gr",
+         "a3"
+        ]
+       },
+       {
+        "seed": 3171701644,
+        "nth": 3,
+        "picked": [
+         "gr",
+         "a1"
+        ]
+       },
+       {
+        "seed": 2784395982,
+        "nth": 4,
+        "picked": [
+         "gr",
+         "a3"
+        ]
+       }
+      ],
+      "mem": {
+       "gr": 2
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxwiring.mode",
+   "out": "{\"modes\":[{\"facing\":\"DOWN\",\"name\":\"S2\",\"out\":\"S2[Down]\",\"variantsOnly\":false},{\"facing\":\"UP\",\"name\":\"S2\",\"out\":\"S2(U)\",\"variantsOnly\":false},{\"facing\":\"LEFT\",\"name\":\"S2\",\"out\":\"S2(LR)\",\"variantsOnly\":false},{\"facing\":\"DOWN\",\"name\":\"S2\",\"out\":\"S2[Down]\",\"variantsOnly\":true},{\"facing\":\"DOWN\",\"name\":\"S3\",\"out\":\"S3[D]\",\"variantsOnly\":false},{\"facing\":\"UP\",\"name\":\"S3\",\"out\":\"S3[UP]\",\"variantsOnly\":false},{\"facing\":\"DOWN\",\"name\":\"S2+\",\"out\":\"S2+[DOWN]\",\"variantsOnly\":false},{\"facing\":\"RIGHT\",\"name\":\"S4\",\"out\":\"S4\",\"variantsOnly\":false},{\"facing\":\"DOWN\",\"name\":\"S5\",\"out\":null,\"variantsOnly\":false},{\"facing\":\"DOWN\",\"name\":\"S9\",\"out\":null,\"variantsOnly\":false},{\"facing\":\"DOWN\",\"name\":\"Default\",\"out\":null,\"variantsOnly\":true}]}",
+   "spec": {
+    "modes": [
+     {
+      "name": "Default",
+      "attack": {}
+     },
+     {
+      "name": "S2",
+      "attack": {}
+     },
+     {
+      "name": "S2[Down]",
+      "attack": {}
+     },
+     {
+      "name": "S2(U)",
+      "attack": {}
+     },
+     {
+      "name": "S2(LR)",
+      "attack": {}
+     },
+     {
+      "name": "S3[D]",
+      "attack": {}
+     },
+     {
+      "name": "S3[UP]",
+      "combat": {}
+     },
+     {
+      "name": "S2+[DOWN]",
+      "attack": {}
+     },
+     {
+      "name": "S4",
+      "combat": {}
+     },
+     {
+      "name": "S5",
+      "attack": null
+     }
+    ],
+    "cases": [
+     {
+      "name": "S2",
+      "facing": "DOWN",
+      "variantsOnly": false
+     },
+     {
+      "name": "S2",
+      "facing": "UP",
+      "variantsOnly": false
+     },
+     {
+      "name": "S2",
+      "facing": "LEFT",
+      "variantsOnly": false
+     },
+     {
+      "name": "S2",
+      "facing": "DOWN",
+      "variantsOnly": true
+     },
+     {
+      "name": "S3",
+      "facing": "DOWN",
+      "variantsOnly": false
+     },
+     {
+      "name": "S3",
+      "facing": "UP",
+      "variantsOnly": false
+     },
+     {
+      "name": "S2+",
+      "facing": "DOWN",
+      "variantsOnly": false
+     },
+     {
+      "name": "S4",
+      "facing": "RIGHT",
+      "variantsOnly": false
+     },
+     {
+      "name": "S5",
+      "facing": "DOWN",
+      "variantsOnly": false
+     },
+     {
+      "name": "S9",
+      "facing": "DOWN",
+      "variantsOnly": false
+     },
+     {
+      "name": "Default",
+      "facing": "DOWN",
+      "variantsOnly": true
+     }
+    ]
+   }
+  }
+ ]
+}

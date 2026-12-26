@@ -1,0 +1,181 @@
+{
+ "items": [
+  {
+   "name": "valid.empty",
+   "want": "true"
+  },
+  {
+   "name": "valid.buy",
+   "want": "true"
+  },
+  {
+   "name": "valid.buyString",
+   "want": "false"
+  },
+  {
+   "name": "valid.bonds",
+   "want": "true"
+  },
+  {
+   "name": "valid.bondsZero",
+   "want": "false"
+  },
+  {
+   "name": "valid.economy",
+   "want": "true"
+  },
+  {
+   "name": "valid.economyHigh",
+   "want": "false"
+  },
+  {
+   "name": "valid.holdNoWhy",
+   "want": "false"
+  },
+  {
+   "name": "valid.equip",
+   "want": "true"
+  },
+  {
+   "name": "valid.placement",
+   "want": "true"
+  },
+  {
+   "name": "valid.placementBad",
+   "want": "false"
+  },
+  {
+   "name": "valid.choice",
+   "want": "true"
+  },
+  {
+   "name": "valid.choiceBad",
+   "want": "false"
+  },
+  {
+   "name": "note.none",
+   "want": "true"
+  },
+  {
+   "name": "note.max",
+   "want": "true"
+  },
+  {
+   "name": "note.over",
+   "want": "false"
+  },
+  {
+   "name": "usage.none",
+   "want": "true"
+  },
+  {
+   "name": "usage.ok",
+   "want": "true"
+  },
+  {
+   "name": "usage.frac",
+   "want": "false"
+  },
+  {
+   "name": "usage.extra",
+   "want": "false"
+  },
+  {
+   "name": "main.top",
+   "want": "\"kjeragShip\""
+  },
+  {
+   "name": "main.reverse",
+   "want": "\"sargonShip\""
+  },
+  {
+   "name": "main.none",
+   "want": "null"
+  },
+  {
+   "name": "main.regBlocked",
+   "want": "null"
+  },
+  {
+   "name": "main.regOpen",
+   "want": "\"sargonShip\""
+  }
+ ],
+ "probes": [
+  {
+   "name": "valid.empty"
+  },
+  {
+   "name": "valid.buy"
+  },
+  {
+   "name": "valid.buyString"
+  },
+  {
+   "name": "valid.bonds"
+  },
+  {
+   "name": "valid.bondsZero"
+  },
+  {
+   "name": "valid.economy"
+  },
+  {
+   "name": "valid.economyHigh"
+  },
+  {
+   "name": "valid.holdNoWhy"
+  },
+  {
+   "name": "valid.equip"
+  },
+  {
+   "name": "valid.placement"
+  },
+  {
+   "name": "valid.placementBad"
+  },
+  {
+   "name": "valid.choice"
+  },
+  {
+   "name": "valid.choiceBad"
+  },
+  {
+   "name": "note.none"
+  },
+  {
+   "name": "note.max"
+  },
+  {
+   "name": "note.over"
+  },
+  {
+   "name": "usage.none"
+  },
+  {
+   "name": "usage.ok"
+  },
+  {
+   "name": "usage.frac"
+  },
+  {
+   "name": "usage.extra"
+  },
+  {
+   "name": "main.top"
+  },
+  {
+   "name": "main.reverse"
+  },
+  {
+   "name": "main.none"
+  },
+  {
+   "name": "main.regBlocked"
+  },
+  {
+   "name": "main.regOpen"
+  }
+ ]
+}

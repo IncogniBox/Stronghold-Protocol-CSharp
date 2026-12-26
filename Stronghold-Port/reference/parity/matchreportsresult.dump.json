@@ -1,0 +1,668 @@
+{
+ "items": [
+  {
+   "name": "result.0",
+   "want": "{\"done\":false,\"held\":false,\"log\":[],\"poolDmg\":null,\"rejected\":0x0000000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"detail\":\"server-run combat\",\"error\":\"WRONG_PHASE\"}}"
+  },
+  {
+   "name": "result.1",
+   "want": "{\"done\":false,\"held\":false,\"log\":[],\"poolDmg\":null,\"rejected\":0x0000000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.2",
+   "want": "{\"done\":true,\"held\":false,\"log\":[],\"poolDmg\":null,\"rejected\":0x0000000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.3",
+   "want": "{\"done\":false,\"held\":true,\"log\":[],\"poolDmg\":null,\"rejected\":0x0000000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.4",
+   "want": "{\"done\":false,\"held\":false,\"log\":[],\"poolDmg\":null,\"rejected\":0x0000000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.5",
+   "want": "{\"done\":false,\"held\":false,\"log\":[],\"poolDmg\":null,\"rejected\":0x0000000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.6",
+   "want": "{\"done\":false,\"held\":false,\"log\":[[\"warn\",\"[match R1] n1: rejected client result from p0 (its content is not named is not the room's csmatch0) — server re-simulation\"],[\"runOnServer\",\"n1\",\"invalid\"]],\"poolDmg\":null,\"rejected\":0x3ff0000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.7",
+   "want": "{\"done\":false,\"held\":false,\"log\":[[\"warn\",\"[match R1] n1: rejected client result from p0 (its content othercon is not the room's csmatch0) — server re-simulation\"],[\"runOnServer\",\"n1\",\"invalid\"]],\"poolDmg\":null,\"rejected\":0x3ff0000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.8",
+   "want": "{\"done\":true,\"held\":false,\"log\":[[\"verify\",\"n1\",\"forced\"],[\"fieldDone\",\"n1\"]],\"poolDmg\":null,\"rejected\":0x0000000000000000,\"result\":{\"keys\":[\"errors\",\"killed\",\"perPlayer\",\"reason\",\"time\",\"total\"],\"perPlayer\":{\"p0\":{\"bossDamage\":0x405e000000000000,\"killed\":0x0000000000000000,\"total\":0x0000000000000000}},\"reason\":\"forced\",\"time\":0x4024000000000000},\"resultSource\":\"client\",\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.9",
+   "want": "{\"done\":false,\"held\":false,\"log\":[[\"warn\",\"[match R1] n1: rejected client result from p0 (reason) — server re-simulation\"],[\"runOnServer\",\"n1\",\"invalid\"]],\"poolDmg\":null,\"rejected\":0x3ff0000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.10",
+   "want": "{\"done\":false,\"held\":false,\"log\":[[\"warn\",\"[match R1] b1: rejected client result from p0 (reason) — server re-simulation\"],[\"bossHandover\",\"b1\",\"invalid\",true]],\"poolDmg\":null,\"rejected\":0x3ff0000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.11",
+   "want": "{\"done\":true,\"held\":false,\"log\":[[\"warn\",\"[match R1] b1: rejected client result from p0 (reason) — server re-simulation\"],[\"fieldDone\",\"b1\"],[\"checkFinalEnd\"]],\"poolDmg\":null,\"rejected\":0x3ff0000000000000,\"result\":{\"keys\":[\"errors\",\"killed\",\"perPlayer\",\"reason\",\"synthetic\",\"time\",\"total\"],\"perPlayer\":{\"p0\":{\"bossDamage\":0x0000000000000000,\"killed\":0x0000000000000000,\"total\":0x0000000000000000}},\"reason\":\"forced\",\"time\":0x4029000000000000},\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.12",
+   "want": "{\"done\":true,\"held\":false,\"log\":[[\"verify\",\"n1\",\"forced\"],[\"fieldDone\",\"n1\"]],\"poolDmg\":null,\"rejected\":0x0000000000000000,\"result\":{\"keys\":[\"errors\",\"killed\",\"perPlayer\",\"reason\",\"time\",\"total\"],\"perPlayer\":{\"p0\":{\"bossDamage\":0x405e000000000000,\"killed\":0x0000000000000000,\"total\":0x0000000000000000}},\"reason\":\"forced\",\"time\":0x4024000000000000},\"resultSource\":\"client\",\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.13",
+   "want": "{\"done\":true,\"held\":false,\"log\":[[\"creditBoss\",\"b1\",0x405e000000000000,{\"p0\":0x405e000000000000}],[\"fieldDone\",\"b1\"],[\"checkFinalEnd\"],[\"broadcastPool\",false]],\"poolDmg\":[],\"rejected\":0x0000000000000000,\"result\":{\"keys\":[\"errors\",\"killed\",\"perPlayer\",\"reason\",\"time\",\"total\"],\"perPlayer\":{\"p0\":{\"bossDamage\":0x405e000000000000,\"killed\":0x0000000000000000,\"total\":0x0000000000000000}},\"reason\":\"cleared\",\"time\":0x4024000000000000},\"resultSource\":\"client\",\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.14",
+   "want": "{\"done\":true,\"held\":false,\"log\":[[\"creditBoss\",\"b1\",0x405e000000000000,{\"p0\":0x405e000000000000}],[\"fieldDone\",\"b1\"],[\"checkFinalEnd\"],[\"broadcastPool\",false]],\"poolDmg\":[[\"p0\",0x3fe0000000000000]],\"rejected\":0x0000000000000000,\"result\":{\"keys\":[\"errors\",\"killed\",\"perPlayer\",\"reason\",\"time\",\"total\"],\"perPlayer\":{\"p0\":{\"bossDamage\":0x405e000000000000,\"killed\":0x0000000000000000,\"total\":0x0000000000000000}},\"reason\":\"cleared\",\"time\":0x4024000000000000},\"resultSource\":\"client\",\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.15",
+   "want": "{\"done\":false,\"held\":true,\"log\":[[\"creditBoss\",\"b1\",0x405e000000000000,{\"p0\":0x405e000000000000}]],\"poolDmg\":[],\"rejected\":0x0000000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.16",
+   "want": "{\"done\":false,\"held\":false,\"log\":[[\"creditBoss\",\"b1\",0x405e000000000000,{\"p0\":0x405e000000000000}],[\"warn\",\"[match R1] b1: implausible boss result from p0 (cleared while the pool holds 500) — handed over\"],[\"bossHandover\",\"b1\",\"invalid\",true]],\"poolDmg\":[],\"rejected\":0x3ff0000000000000,\"result\":null,\"resultSource\":null,\"ret\":{\"ok\":true}}"
+  },
+  {
+   "name": "result.17",
+   "want": "{\"done\":true,\"held\":false,\"log\":[[\"creditBoss\",\"b1\",0x405e000000000000,{\"p0\":0x405e000000000000}],[\"fieldDone\",\"b1\"],[\"checkFinalEnd\"],[\"broadcastPool\",false]],\"poolDmg\":[],\"rejected\":0x0000000000000000,\"result\":{\"keys\":[\"errors\",\"killed\",\"perPlayer\",\"reason\",\"time\",\"total\"],\"perPlayer\":{\"p0\":{\"bossDamage\":0x405e000000000000,\"killed\":0x0000000000000000,\"total\":0x0000000000000000}},\"reason\":\"cleared\",\"time\":0x4024000000000000},\"resultSource\":\"client\",\"ret\":{\"ok\":true}}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "serverRun",
+   "clientCombat": false,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": false,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "missing",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": null
+  },
+  {
+   "name": "done",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": true,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "held",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": false,
+    "held": true,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "serverMode",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": false,
+    "held": false,
+    "mode": "server",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "notAuthority",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": false,
+    "held": false,
+    "mode": "client",
+    "authority": "p9",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "csMissing",
+   "clientCombat": true,
+   "requireCs": true,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": false,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "csOther",
+   "clientCombat": true,
+   "requireCs": true,
+   "msgCs": "othercontent1",
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": false,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "csMatch",
+   "clientCombat": true,
+   "requireCs": true,
+   "msgCs": "csmatch000",
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": true,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "invalidNormal",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "bogus",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": false,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "invalidBoss",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "bogus",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "b1",
+    "kind": "boss",
+    "done": false,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "invalidBossFinal",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": "forced",
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "bogus",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "b1",
+    "kind": "boss",
+    "done": true,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "okNormal",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": null,
+   "result": {
+    "time": 10,
+    "reason": "forced",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "n1",
+    "kind": "normal",
+    "done": true,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "bossPoolEmpty",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": {
+    "hp": 0,
+    "dmg": []
+   },
+   "result": {
+    "time": 10,
+    "reason": "cleared",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "b1",
+    "kind": "boss",
+    "done": true,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {
+     "p0": 0
+    }
+   }
+  },
+  {
+   "name": "bossDust",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": "other",
+   "poolHp": {
+    "hp": 0.5,
+    "dmg": [
+     [
+      "p0",
+      0.5
+     ]
+    ]
+   },
+   "result": {
+    "time": 10,
+    "reason": "cleared",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "b1",
+    "kind": "boss",
+    "done": true,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "bossHeld",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": {
+    "hp": 100,
+    "dmg": []
+   },
+   "result": {
+    "time": 10,
+    "reason": "cleared",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "b1",
+    "kind": "boss",
+    "done": false,
+    "held": true,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "bossHandover",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": null,
+   "poolHp": {
+    "hp": 500,
+    "dmg": []
+   },
+   "result": {
+    "time": 10,
+    "reason": "cleared",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "b1",
+    "kind": "boss",
+    "done": false,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  },
+  {
+   "name": "bossForced",
+   "clientCombat": true,
+   "requireCs": false,
+   "msgCs": null,
+   "finalEnding": "forced",
+   "poolHp": {
+    "hp": 500,
+    "dmg": []
+   },
+   "result": {
+    "time": 10,
+    "reason": "cleared",
+    "perPlayer": {
+     "p0": {
+      "killed": 0,
+      "total": 0,
+      "leaked": [],
+      "perfect": true,
+      "layerGains": {},
+      "coins": 0,
+      "bossDamage": 120
+     }
+    }
+   },
+   "field": {
+    "fieldId": "b1",
+    "kind": "boss",
+    "done": true,
+    "held": false,
+    "mode": "client",
+    "authority": "p0",
+    "bossBy": {}
+   }
+  }
+ ]
+}

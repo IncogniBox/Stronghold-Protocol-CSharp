@@ -1,0 +1,164 @@
+{
+ "checks": [
+  {
+   "name": "sharedrecorddiff",
+   "out": "{\"diffs\":[{\"changed\":true,\"changes\":[{\"from\":null,\"path\":\"bonds\",\"to\":[]},{\"from\":\"x\",\"path\":\"bonds[0]\",\"to\":null},{\"from\":0x4024000000000000,\"path\":\"stats.atk\",\"to\":0x4028000000000000}],\"total\":0x4008000000000000,\"truncated\":false},{\"changed\":true,\"changes\":[{\"from\":null,\"path\":\"talents[1].desc\",\"to\":\"y\"}],\"total\":0x3ff0000000000000,\"truncated\":false},{\"changed\":false,\"changes\":[],\"total\":0x0000000000000000,\"truncated\":false},{\"changed\":true,\"changes\":[{\"from\":{},\"path\":\"\",\"to\":null}],\"total\":0x3ff0000000000000,\"truncated\":false}],\"flat\":[[[\"\",null]],[[\"\",0x4014000000000000]],[[\"\",\"x\"]],[[\"\",[]]],[[\"\",{}]],[[\"[0]\",0x3ff0000000000000],[\"[1][0]\",0x4000000000000000],[\"[1][1]\",0x4008000000000000]],[[\"a.b\",0x3ff0000000000000],[\"c\",[]],[\"d[0]\",{}],[\"e\",null]],[[\"z.y.x[0]\",0x0000000000000000],[\"z.y.x[1].w\",\"v\"]],[[\"[0][0]\",0x3ff0000000000000],[\"[1][0]\",0x4000000000000000],[\"[1][1]\",0x4008000000000000]]],\"limited\":[{\"changed\":true,\"changes\":[{\"from\":null,\"path\":\"bonds\",\"to\":[]},{\"from\":\"x\",\"path\":\"bonds[0]\",\"to\":null},{\"from\":0x4024000000000000,\"path\":\"stats.atk\",\"to\":0x4028000000000000}],\"total\":0x4008000000000000,\"truncated\":false},{\"changed\":true,\"changes\":[{\"from\":null,\"path\":\"bonds\",\"to\":[]}],\"total\":0x4008000000000000,\"truncated\":true},{\"changed\":true,\"changes\":[],\"total\":0x4008000000000000,\"truncated\":true},{\"changed\":true,\"changes\":[{\"from\":null,\"path\":\"bonds\",\"to\":[]},{\"from\":\"x\",\"path\":\"bonds[0]\",\"to\":null}],\"total\":0x4008000000000000,\"truncated\":true}],\"short\":[\"\\\"hello\\\"\",\"null\",null,\"{\\\"a\\\":1,\\\"b\\\":[2,3]}\",\"[1,\\\"x\\\"]\",\"12.5\",\"true\",\"\\\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa…\",\"\\\"中文\\\\\\\"引号\\\\n换行\\\"\"]}",
+   "spec": {
+    "flat": [
+     null,
+     5,
+     "x",
+     [],
+     {},
+     [
+      1,
+      [
+       2,
+       3
+      ]
+     ],
+     {
+      "a": {
+       "b": 1
+      },
+      "c": [],
+      "d": [
+       {}
+      ],
+      "e": null
+     },
+     {
+      "z": {
+       "y": {
+        "x": [
+         0,
+         {
+          "w": "v"
+         }
+        ]
+       }
+      }
+     },
+     [
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    ],
+    "shorts": [
+     {
+      "kind": "value",
+      "v": "hello"
+     },
+     {
+      "kind": "value",
+      "v": null
+     },
+     {
+      "kind": "undefined"
+     },
+     {
+      "kind": "value",
+      "v": {
+       "a": 1,
+       "b": [
+        2,
+        3
+       ]
+      }
+     },
+     {
+      "kind": "value",
+      "v": [
+       1,
+       "x"
+      ]
+     },
+     {
+      "kind": "value",
+      "v": 12.5
+     },
+     {
+      "kind": "value",
+      "v": true
+     },
+     {
+      "kind": "value",
+      "v": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "kind": "value",
+      "v": "中文\"引号\n换行"
+     }
+    ],
+    "diffs": [
+     [
+      {
+       "id": "a",
+       "stats": {
+        "atk": 10,
+        "hp": 100
+       },
+       "bonds": [
+        "x"
+       ],
+       "traits": null
+      },
+      {
+       "id": "a",
+       "stats": {
+        "atk": 12,
+        "hp": 100
+       },
+       "bonds": [],
+       "traits": null
+      }
+     ],
+     [
+      {
+       "id": "b",
+       "talents": [
+        {
+         "desc": "x"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "talents": [
+        {
+         "desc": "x"
+        },
+        {
+         "desc": "y"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "a": 1
+      },
+      {
+       "a": 1
+      }
+     ],
+     [
+      {},
+      null
+     ]
+    ],
+    "limits": [
+     200,
+     1,
+     0,
+     -1
+    ]
+   }
+  }
+ ]
+}

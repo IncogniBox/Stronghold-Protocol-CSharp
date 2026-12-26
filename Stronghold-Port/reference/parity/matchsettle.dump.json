@@ -1,0 +1,70 @@
+{
+ "items": [
+  {
+   "name": "plain",
+   "want": "{\"log\":[[\"stopClientCombat\"],[\"onBattleResult\",\"p0\",0x4000000000000000,false],[\"recompute\",\"p0\"],[\"onBattleResult\",\"p1\",0x0000000000000000,true],[\"recompute\",\"p1\"],[\"watchersClear\"],[\"markPublic\"],[\"deadline\",0x4008000000000000,false]],\"phase\":\"SETTLE\",\"ps\":[{\"bounties\":[],\"creditedKills\":0x0000000000000000,\"id\":\"p0\",\"layers\":{},\"lp\":0x4020000000000000,\"pendingFunds\":0x4008000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x405e000000000000,\"fundsGained\":0x4008000000000000,\"healing\":0x0000000000000000,\"kills\":0x4000000000000000,\"leaks\":0x4000000000000000,\"lpLost\":0x4000000000000000,\"perfectRounds\":0x0000000000000000,\"unitStats\":{}}},{\"bounties\":[],\"creditedKills\":0x0000000000000000,\"id\":\"p1\",\"layers\":{},\"lp\":0x4024000000000000,\"pendingFunds\":0x0000000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"healing\":0x0000000000000000,\"kills\":0x0000000000000000,\"leaks\":0x0000000000000000,\"lpLost\":0x0000000000000000,\"perfectRounds\":0x3ff0000000000000,\"unitStats\":{}}}],\"runner\":null,\"uniteResultView\":null}"
+  },
+  {
+   "name": "cap",
+   "want": "{\"log\":[[\"stopClientCombat\"],[\"onBattleResult\",\"p0\",0x4024000000000000,false],[\"recompute\",\"p0\"],[\"watchersClear\"],[\"markPublic\"],[\"deadline\",0x4008000000000000,false]],\"phase\":\"SETTLE\",\"ps\":[{\"bounties\":[],\"creditedKills\":0x0000000000000000,\"id\":\"p0\",\"layers\":{},\"lp\":0x4024000000000000,\"pendingFunds\":0x0000000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"healing\":0x0000000000000000,\"kills\":0x0000000000000000,\"leaks\":0x402e000000000000,\"lpLost\":0x4024000000000000,\"perfectRounds\":0x0000000000000000,\"unitStats\":{}}}],\"runner\":null,\"uniteResultView\":null}"
+  },
+  {
+   "name": "unite",
+   "want": "{\"log\":[[\"stopClientCombat\"],[\"onBattleResult\",\"p0\",0x4008000000000000,false],[\"recompute\",\"p0\"],[\"onBattleResult\",\"p1\",0x4014000000000000,false],[\"recompute\",\"p1\"],[\"watchersClear\"],[\"markPublic\"],[\"deadline\",0x4008000000000000,false]],\"phase\":\"SETTLE\",\"ps\":[{\"bounties\":[],\"creditedKills\":0x0000000000000000,\"id\":\"p0\",\"layers\":{},\"lp\":0x401c000000000000,\"pendingFunds\":0x4008000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x4044000000000000,\"fundsGained\":0x4008000000000000,\"healing\":0x0000000000000000,\"kills\":0x3ff0000000000000,\"leaks\":0x4010000000000000,\"lpLost\":0x4008000000000000,\"perfectRounds\":0x0000000000000000,\"unitStats\":{}}},{\"bounties\":[],\"creditedKills\":0x0000000000000000,\"id\":\"p1\",\"layers\":{},\"lp\":0x4014000000000000,\"pendingFunds\":0x0000000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"healing\":0x0000000000000000,\"kills\":0x0000000000000000,\"leaks\":0x4014000000000000,\"lpLost\":0x4014000000000000,\"perfectRounds\":0x0000000000000000,\"unitStats\":{}}}],\"runner\":null,\"uniteResultView\":{\"helpers\":[\"p1\"],\"leakers\":[\"p0\"],\"losses\":{\"p0\":0x4008000000000000,\"p1\":0x4014000000000000},\"through\":0x4008000000000000}}"
+  },
+  {
+   "name": "syntheticUnite",
+   "want": "{\"log\":[[\"stopClientCombat\"],[\"onBattleResult\",\"p0\",0x4010000000000000,false],[\"recompute\",\"p0\"],[\"watchersClear\"],[\"markPublic\"],[\"deadline\",0x4008000000000000,false]],\"phase\":\"SETTLE\",\"ps\":[{\"bounties\":[],\"creditedKills\":0x0000000000000000,\"id\":\"p0\",\"layers\":{},\"lp\":0x4018000000000000,\"pendingFunds\":0x0000000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"healing\":0x0000000000000000,\"kills\":0x0000000000000000,\"leaks\":0x4010000000000000,\"lpLost\":0x4010000000000000,\"perfectRounds\":0x0000000000000000,\"unitStats\":{}}}],\"runner\":null,\"uniteResultView\":null}"
+  },
+  {
+   "name": "layersBounty",
+   "want": "{\"log\":[[\"stopClientCombat\"],[\"onLayers\",\"p0\",\"yanShip\",0x408f300000000000,0x408f380000000000,\"battle\"],[\"onBattleResult\",\"p0\",0x0000000000000000,true],[\"recompute\",\"p0\"],[\"watchersClear\"],[\"markPublic\"],[\"deadline\",0x4008000000000000,false]],\"phase\":\"SETTLE\",\"ps\":[{\"bounties\":[0x3ff0000000000000],\"creditedKills\":0x0000000000000000,\"id\":\"p0\",\"layers\":{\"yanShip\":0x408f380000000000},\"lp\":0x4024000000000000,\"pendingFunds\":0x4010000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x0000000000000000,\"fundsGained\":0x4010000000000000,\"healing\":0x0000000000000000,\"kills\":0x0000000000000000,\"leaks\":0x0000000000000000,\"lpLost\":0x0000000000000000,\"perfectRounds\":0x3ff0000000000000,\"unitStats\":{}}}],\"runner\":null,\"uniteResultView\":null}"
+  },
+  {
+   "name": "eliminate",
+   "want": "{\"log\":[[\"stopClientCombat\"],[\"onBattleResult\",\"p0\",0x4000000000000000,false],[\"recompute\",\"p0\"],[\"eliminate\",\"p0\",0x4010000000000000],[\"toast\",\"p0\",\"error\",\"你的目标生命值耗尽，已被淘汰\"],[\"tickerText\",{\"msgid\":\"{name}博士的目标生命值已耗尽\",\"params\":{\"name\":\"博士p0\"}},0x4039000000000000],[\"watchersClear\"],[\"markPublic\"],[\"deadline\",0x4008000000000000,false]],\"phase\":\"SETTLE\",\"ps\":[{\"bounties\":[],\"creditedKills\":0x0000000000000000,\"id\":\"p0\",\"layers\":{},\"lp\":0x0000000000000000,\"pendingFunds\":0x0000000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"healing\":0x0000000000000000,\"kills\":0x0000000000000000,\"leaks\":0x4000000000000000,\"lpLost\":0x4000000000000000,\"perfectRounds\":0x0000000000000000,\"unitStats\":{}}}],\"runner\":null,\"uniteResultView\":null}"
+  },
+  {
+   "name": "afterSettleEnd",
+   "want": "{\"log\":[[\"finish\",false,\"eliminated\"]],\"phase\":null,\"ps\":[{\"bounties\":[],\"creditedKills\":0x0000000000000000,\"id\":\"p0\",\"layers\":{},\"lp\":0x4024000000000000,\"pendingFunds\":0x0000000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"healing\":0x0000000000000000,\"kills\":0x0000000000000000,\"leaks\":0x0000000000000000,\"lpLost\":0x0000000000000000,\"perfectRounds\":0x0000000000000000,\"unitStats\":{}}}],\"runner\":{},\"uniteResultView\":null}"
+  },
+  {
+   "name": "afterSettleNext",
+   "want": "{\"log\":[[\"startRound\",0x4014000000000000]],\"phase\":null,\"ps\":[{\"bounties\":[],\"creditedKills\":0x0000000000000000,\"id\":\"p0\",\"layers\":{},\"lp\":0x4024000000000000,\"pendingFunds\":0x0000000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"healing\":0x0000000000000000,\"kills\":0x0000000000000000,\"leaks\":0x0000000000000000,\"lpLost\":0x0000000000000000,\"perfectRounds\":0x0000000000000000,\"unitStats\":{}}}],\"runner\":{},\"uniteResultView\":null}"
+  },
+  {
+   "name": "charDamage",
+   "want": "{\"log\":[[\"stopClientCombat\"],[\"ticker\",\"CHAR_DAMAGE\",[\"博士p0\",\"甲\",\"500000\"],{\"param\":\"500000\",\"playerId\":\"p0\"}],[\"ticker\",\"CHAR_DAMAGE\",[\"博士p0\",\"乙\",\"200000\"],{\"param\":\"200000\",\"playerId\":\"p0\"}],[\"ticker\",\"CHAR_DAMAGE\",[\"博士p0\",\"tok\",\"1000000\"],{\"param\":\"1000000\",\"playerId\":\"p0\"}],[\"onBattleResult\",\"p0\",0x0000000000000000,true],[\"recompute\",\"p0\"],[\"watchersClear\"],[\"markPublic\"],[\"deadline\",0x4008000000000000,false]],\"phase\":\"SETTLE\",\"ps\":[{\"bounties\":[],\"creditedKills\":0x3ff0000000000000,\"id\":\"p0\",\"layers\":{},\"lp\":0x4024000000000000,\"pendingFunds\":0x0000000000000000,\"pendingLayerGains\":null,\"stats\":{\"dmgDealt\":0x0000000000000000,\"fundsGained\":0x0000000000000000,\"healing\":0x0000000000000000,\"kills\":0x0000000000000000,\"leaks\":0x0000000000000000,\"lpLost\":0x0000000000000000,\"perfectRounds\":0x3ff0000000000000,\"unitStats\":{}}}],\"runner\":null,\"uniteResultView\":null}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "plain"
+  },
+  {
+   "name": "cap"
+  },
+  {
+   "name": "unite"
+  },
+  {
+   "name": "syntheticUnite"
+  },
+  {
+   "name": "layersBounty",
+   "bondId": "yanShip"
+  },
+  {
+   "name": "eliminate"
+  },
+  {
+   "name": "afterSettleEnd"
+  },
+  {
+   "name": "afterSettleNext"
+  },
+  {
+   "name": "charDamage"
+  }
+ ]
+}

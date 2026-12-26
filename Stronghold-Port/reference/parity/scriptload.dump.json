@@ -1,0 +1,651 @@
+{
+ "checks": [
+  {
+   "name": "scriptload",
+   "out": "{\"browser\":[{\"name\":\"sim entry\",\"out\":\"{\\\"ok\\\":{\\\"main.js\\\":\\\"import kit from \\\\\\\"/shared/plugins/sdk.js\\\\\\\";\\\\nconst x = 1;\\\",\\\"other.js\\\":\\\"const a = 1;\\\"}}\",\"p\":{\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nconst x = 1;\",\"other.js\":\"const a = 1;\"}}},{\"name\":\"meta entry\",\"out\":\"{\\\"ok\\\":{\\\"meta.js\\\":\\\"import kit from \\\\\\\"/shared/plugins/sdk.js\\\\\\\";\\\\nconst x = 1;\\\"}}\",\"p\":{\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"meta\\\":\\\"meta.js\\\"}}\",\"sources\":{\"meta.js\":\"import kit from 'sp:sdk@1';\\nconst x = 1;\"}}},{\"name\":\"no entry\",\"out\":\"{\\\"ok\\\":{\\\"main.js\\\":\\\"import kit from 'sp:sdk@1';\\\\nconst x = 1;\\\"}}\",\"p\":{\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\"}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nconst x = 1;\"}}},{\"name\":\"shared entry\",\"out\":\"{\\\"ok\\\":{\\\"main.js\\\":\\\"import kit from \\\\\\\"/shared/plugins/sdk.js\\\\\\\";\\\\nconst x = 1;\\\"}}\",\"p\":{\"manifestSource\":\"{\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\",\\\"meta\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nconst x = 1;\"}}},{\"name\":\"multi import\",\"out\":\"{\\\"ok\\\":{\\\"main.js\\\":\\\"import a from \\\\\\\"/shared/plugins/sdk.js\\\\\\\";\\\\nimport b from \\\\\\\"/shared/plugins/sdk.js\\\\\\\";\\\"}}\",\"p\":{\"manifestSource\":\"{\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import a from 'sp:sdk@1';\\nimport b from 'sp:sdk@1';\"}}}],\"execution\":[{\"name\":\"empty\",\"out\":\"{\\\"ok\\\":null}\",\"scripts\":[]},{\"name\":\"trusted\",\"out\":\"{\\\"ok\\\":\\\"trusted\\\"}\",\"scripts\":[{\"execution\":\"trusted\"}]},{\"name\":\"default\",\"out\":\"{\\\"ok\\\":\\\"trusted\\\"}\",\"scripts\":[{}]},{\"name\":\"null execution\",\"out\":\"{\\\"ok\\\":\\\"trusted\\\"}\",\"scripts\":[{\"execution\":null}]},{\"name\":\"sandbox\",\"out\":\"{\\\"ok\\\":\\\"sandbox\\\"}\",\"scripts\":[{\"class\":\"script\",\"execution\":\"sandbox\"}]},{\"name\":\"sandbox two\",\"out\":\"{\\\"ok\\\":\\\"sandbox\\\"}\",\"scripts\":[{\"class\":\"script\",\"execution\":\"sandbox\"},{\"class\":\"script\",\"execution\":\"sandbox\"}]},{\"name\":\"sandbox wrong class\",\"out\":\"{\\\"err\\\":\\\"script execution mode mismatch\\\"}\",\"scripts\":[{\"class\":\"trusted\",\"execution\":\"sandbox\"}]},{\"name\":\"mixed\",\"out\":\"{\\\"err\\\":\\\"script execution mode mismatch\\\"}\",\"scripts\":[{\"class\":\"script\",\"execution\":\"sandbox\"},{\"execution\":\"trusted\"}]},{\"name\":\"unknown mode\",\"out\":\"{\\\"err\\\":\\\"script execution mode mismatch\\\"}\",\"scripts\":[{\"execution\":\"native\"}]},{\"name\":\"second default\",\"out\":\"{\\\"ok\\\":\\\"trusted\\\"}\",\"scripts\":[{\"execution\":\"trusted\"},{}]}],\"urls\":[{\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"id\":\"demo-plugin\",\"out\":\"\\\"/cs/aaaaaaaaaaaaaaaa/scripts/demo-plugin/main.js\\\"\",\"rel\":\"main.js\"},{\"cs\":\"abc\",\"id\":\"demo-plugin\",\"out\":\"\\\"/cs/abc/scripts/demo-plugin/a/b.js\\\"\",\"rel\":\"a/b.js\"},{\"cs\":0x4014000000000000,\"id\":\"demo-plugin\",\"out\":\"\\\"/cs/5/scripts/demo-plugin/main.js\\\"\",\"rel\":\"main.js\"},{\"cs\":null,\"id\":\"x\",\"out\":\"\\\"/cs/null/scripts/x/y.js\\\"\",\"rel\":\"y.js\"},{\"cs\":\"0123456789abcdefXYZ\",\"id\":\"x\",\"out\":\"\\\"/cs/0123456789abcdef/scripts/x/y.js\\\"\",\"rel\":\"y.js\"}],\"verify\":[{\"input\":{\"plugins\":[],\"settings\":{}},\"name\":\"empty\",\"out\":\"{\\\"ok\\\":null}\",\"scripts\":[]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"}],\"settings\":{}},\"name\":\"ok one\",\"out\":\"{\\\"ok\\\":null}\",\"scripts\":[{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"},{\"files\":{\"@script\":\"54259acd03e6436c376880331c5869271ddfc348d8fed046619523626ccfa8c7\",\"main.js\":\"91663a70b806a58b8c649efa5a0fb1c59813d156482c3b5bea891d7316634044\",\"plugin.json\":\"4049f8651522c21b00a06f3854df3fbafca77f65b9277b9e7af2f157d048cf0f\"},\"id\":\"other-plugin\"}],\"settings\":{}},\"name\":\"ok two\",\"out\":\"{\\\"ok\\\":null}\",\"scripts\":[{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}},{\"class\":\"trusted\",\"id\":\"other-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"trusted\\\",\\\"id\\\":\\\"other-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"const x = 2;\\nexport default function setup() {}\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"},{\"files\":{\"@script\":\"54259acd03e6436c376880331c5869271ddfc348d8fed046619523626ccfa8c7\",\"main.js\":\"91663a70b806a58b8c649efa5a0fb1c59813d156482c3b5bea891d7316634044\",\"plugin.json\":\"4049f8651522c21b00a06f3854df3fbafca77f65b9277b9e7af2f157d048cf0f\"},\"id\":\"other-plugin\"}],\"settings\":{}},\"name\":\"wrong order\",\"out\":\"{\\\"err\\\":\\\"script order or membership mismatch\\\"}\",\"scripts\":[{\"class\":\"trusted\",\"id\":\"other-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"trusted\\\",\\\"id\\\":\\\"other-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"const x = 2;\\nexport default function setup() {}\"}},{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"},{\"files\":{\"@script\":\"54259acd03e6436c376880331c5869271ddfc348d8fed046619523626ccfa8c7\",\"main.js\":\"91663a70b806a58b8c649efa5a0fb1c59813d156482c3b5bea891d7316634044\",\"plugin.json\":\"4049f8651522c21b00a06f3854df3fbafca77f65b9277b9e7af2f157d048cf0f\"},\"id\":\"other-plugin\"},{\"files\":{\"@script\":\"dd4568967a443c53d791a89ee0e1699c4f585b3b0c49019f735da73e1eb185a4\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"ab7ce488e4f402707ffbd09e79097057fafad3888e074b1451040ad48b3e24f3\"},\"id\":\"third-plugin\"}],\"settings\":{}},\"name\":\"extra script\",\"out\":\"{\\\"ok\\\":null}\",\"scripts\":[{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}},{\"class\":\"trusted\",\"id\":\"other-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"trusted\\\",\\\"id\\\":\\\"other-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"const x = 2;\\nexport default function setup() {}\"}},{\"class\":\"script\",\"id\":\"third-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"third-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"},{\"files\":{\"@script\":\"54259acd03e6436c376880331c5869271ddfc348d8fed046619523626ccfa8c7\",\"main.js\":\"91663a70b806a58b8c649efa5a0fb1c59813d156482c3b5bea891d7316634044\",\"plugin.json\":\"4049f8651522c21b00a06f3854df3fbafca77f65b9277b9e7af2f157d048cf0f\"},\"id\":\"other-plugin\"}],\"settings\":{}},\"name\":\"missing script\",\"out\":\"{\\\"err\\\":\\\"script order or membership mismatch\\\"}\",\"scripts\":[{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"}],\"settings\":{}},\"name\":\"descriptor hash\",\"out\":\"{\\\"err\\\":\\\"script descriptor hash mismatch\\\"}\",\"scripts\":[{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"},\"id\":\"demo-plugin\"}],\"settings\":{}},\"name\":\"manifest hash\",\"out\":\"{\\\"err\\\":\\\"plugin manifest hash mismatch\\\"}\",\"scripts\":[{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628\",\"main.js\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"}],\"settings\":{}},\"name\":\"entry hash\",\"out\":\"{\\\"err\\\":\\\"plugin entry hash mismatch: main.js\\\"}\",\"scripts\":[{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"ff1a8ba1c43299e792d4696e494b2349edc8836aff426f3da4687914fc40258c\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"b2676c3a99d867924969d731f2b7f6c3f8b2dc40918c65a126bf7f1297a9f529\"},\"id\":\"demo-plugin\"}],\"settings\":{}},\"name\":\"class mismatch\",\"out\":\"{\\\"err\\\":\\\"not a matching script manifest\\\"}\",\"scripts\":[{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"ui\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"4e16e50486be84e616da55a5fc894a07eb1fb8c501571184676b03edf235976b\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"127c8a98907c7f28608007e7251f1572cce102ee9205c235dcbfdc9f0a5edc28\"},\"id\":\"demo-plugin\"}],\"settings\":{}},\"name\":\"id mismatch\",\"out\":\"{\\\"err\\\":\\\"not a matching script manifest\\\"}\",\"scripts\":[{\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"other-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"107887b9b981c9cb7be12fec602ba5a4cdba9f899c60835a5638cc03f0d653d9\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"}],\"settings\":{}},\"name\":\"browser match\",\"out\":\"{\\\"ok\\\":null}\",\"scripts\":[{\"browserSources\":{\"main.js\":\"import kit from \\\"/shared/plugins/sdk.js\\\";\\nexport default function setup(sp) { return 1; }\"},\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"4513dfa613e33078ee40cb6a19ad6deca5cc8bcfc942c8e04782933e8320003e\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"}],\"settings\":{}},\"name\":\"browser mismatch\",\"out\":\"{\\\"err\\\":\\\"browser script snapshot mismatch\\\"}\",\"scripts\":[{\"browserSources\":{\"main.js\":\"x\"},\"class\":\"script\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]},{\"input\":{\"plugins\":[{\"files\":{\"@script\":\"9f6fa8ea0f88b850eed449051ddd6b5cfc7d0792e7de1c8e4d1c56aeb4ac1e93\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c\"},\"id\":\"demo-plugin\"},{\"files\":{\"@script\":\"cd57b140c41c959513bef6da1d9f92dba9b5fa6a220155554f1b6e16e0e1db07\",\"main.js\":\"cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032\",\"plugin.json\":\"127c8a98907c7f28608007e7251f1572cce102ee9205c235dcbfdc9f0a5edc28\"},\"id\":\"other-plugin\"}],\"settings\":{}},\"name\":\"execution mismatch\",\"out\":\"{\\\"err\\\":\\\"script execution mode mismatch\\\"}\",\"scripts\":[{\"class\":\"script\",\"execution\":\"sandbox\",\"id\":\"demo-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"demo-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}},{\"class\":\"script\",\"execution\":\"trusted\",\"id\":\"other-plugin\",\"manifestSource\":\"{\\\"class\\\":\\\"script\\\",\\\"id\\\":\\\"other-plugin\\\",\\\"entry\\\":{\\\"sim\\\":\\\"main.js\\\"}}\",\"sources\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nexport default function setup(sp) { return 1; }\"}}]}]}",
+   "spec": {
+    "execution": [
+     {
+      "name": "empty",
+      "scripts": [],
+      "out": "{\"ok\":null}"
+     },
+     {
+      "name": "trusted",
+      "scripts": [
+       {
+        "execution": "trusted"
+       }
+      ],
+      "out": "{\"ok\":\"trusted\"}"
+     },
+     {
+      "name": "default",
+      "scripts": [
+       {}
+      ],
+      "out": "{\"ok\":\"trusted\"}"
+     },
+     {
+      "name": "null execution",
+      "scripts": [
+       {
+        "execution": null
+       }
+      ],
+      "out": "{\"ok\":\"trusted\"}"
+     },
+     {
+      "name": "sandbox",
+      "scripts": [
+       {
+        "execution": "sandbox",
+        "class": "script"
+       }
+      ],
+      "out": "{\"ok\":\"sandbox\"}"
+     },
+     {
+      "name": "sandbox two",
+      "scripts": [
+       {
+        "execution": "sandbox",
+        "class": "script"
+       },
+       {
+        "execution": "sandbox",
+        "class": "script"
+       }
+      ],
+      "out": "{\"ok\":\"sandbox\"}"
+     },
+     {
+      "name": "sandbox wrong class",
+      "scripts": [
+       {
+        "execution": "sandbox",
+        "class": "trusted"
+       }
+      ],
+      "out": "{\"err\":\"script execution mode mismatch\"}"
+     },
+     {
+      "name": "mixed",
+      "scripts": [
+       {
+        "execution": "sandbox",
+        "class": "script"
+       },
+       {
+        "execution": "trusted"
+       }
+      ],
+      "out": "{\"err\":\"script execution mode mismatch\"}"
+     },
+     {
+      "name": "unknown mode",
+      "scripts": [
+       {
+        "execution": "native"
+       }
+      ],
+      "out": "{\"err\":\"script execution mode mismatch\"}"
+     },
+     {
+      "name": "second default",
+      "scripts": [
+       {
+        "execution": "trusted"
+       },
+       {}
+      ],
+      "out": "{\"ok\":\"trusted\"}"
+     }
+    ],
+    "browser": [
+     {
+      "name": "sim entry",
+      "p": {
+       "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+       "sources": {
+        "main.js": "import kit from 'sp:sdk@1';\nconst x = 1;",
+        "other.js": "const a = 1;"
+       }
+      },
+      "out": "{\"ok\":{\"main.js\":\"import kit from \\\"/shared/plugins/sdk.js\\\";\\nconst x = 1;\",\"other.js\":\"const a = 1;\"}}"
+     },
+     {
+      "name": "meta entry",
+      "p": {
+       "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"meta\":\"meta.js\"}}",
+       "sources": {
+        "meta.js": "import kit from 'sp:sdk@1';\nconst x = 1;"
+       }
+      },
+      "out": "{\"ok\":{\"meta.js\":\"import kit from \\\"/shared/plugins/sdk.js\\\";\\nconst x = 1;\"}}"
+     },
+     {
+      "name": "no entry",
+      "p": {
+       "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\"}",
+       "sources": {
+        "main.js": "import kit from 'sp:sdk@1';\nconst x = 1;"
+       }
+      },
+      "out": "{\"ok\":{\"main.js\":\"import kit from 'sp:sdk@1';\\nconst x = 1;\"}}"
+     },
+     {
+      "name": "shared entry",
+      "p": {
+       "manifestSource": "{\"entry\":{\"sim\":\"main.js\",\"meta\":\"main.js\"}}",
+       "sources": {
+        "main.js": "import kit from 'sp:sdk@1';\nconst x = 1;"
+       }
+      },
+      "out": "{\"ok\":{\"main.js\":\"import kit from \\\"/shared/plugins/sdk.js\\\";\\nconst x = 1;\"}}"
+     },
+     {
+      "name": "multi import",
+      "p": {
+       "manifestSource": "{\"entry\":{\"sim\":\"main.js\"}}",
+       "sources": {
+        "main.js": "import a from 'sp:sdk@1';\nimport b from 'sp:sdk@1';"
+       }
+      },
+      "out": "{\"ok\":{\"main.js\":\"import a from \\\"/shared/plugins/sdk.js\\\";\\nimport b from \\\"/shared/plugins/sdk.js\\\";\"}}"
+     }
+    ],
+    "urls": [
+     {
+      "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "demo-plugin",
+      "rel": "main.js",
+      "out": "\"/cs/aaaaaaaaaaaaaaaa/scripts/demo-plugin/main.js\""
+     },
+     {
+      "cs": "abc",
+      "id": "demo-plugin",
+      "rel": "a/b.js",
+      "out": "\"/cs/abc/scripts/demo-plugin/a/b.js\""
+     },
+     {
+      "cs": 5,
+      "id": "demo-plugin",
+      "rel": "main.js",
+      "out": "\"/cs/5/scripts/demo-plugin/main.js\""
+     },
+     {
+      "cs": null,
+      "id": "x",
+      "rel": "y.js",
+      "out": "\"/cs/null/scripts/x/y.js\""
+     },
+     {
+      "cs": "0123456789abcdefXYZ",
+      "id": "x",
+      "rel": "y.js",
+      "out": "\"/cs/0123456789abcdef/scripts/x/y.js\""
+     }
+    ],
+    "verify": [
+     {
+      "name": "empty",
+      "scripts": [],
+      "input": {
+       "plugins": [],
+       "settings": {}
+      },
+      "out": "{\"ok\":null}"
+     },
+     {
+      "name": "ok one",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"ok\":null}"
+     },
+     {
+      "name": "ok two",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       },
+       {
+        "id": "other-plugin",
+        "class": "trusted",
+        "manifestSource": "{\"class\":\"trusted\",\"id\":\"other-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "const x = 2;\nexport default function setup() {}"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        },
+        {
+         "id": "other-plugin",
+         "files": {
+          "@script": "54259acd03e6436c376880331c5869271ddfc348d8fed046619523626ccfa8c7",
+          "plugin.json": "4049f8651522c21b00a06f3854df3fbafca77f65b9277b9e7af2f157d048cf0f",
+          "main.js": "91663a70b806a58b8c649efa5a0fb1c59813d156482c3b5bea891d7316634044"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"ok\":null}"
+     },
+     {
+      "name": "wrong order",
+      "scripts": [
+       {
+        "id": "other-plugin",
+        "class": "trusted",
+        "manifestSource": "{\"class\":\"trusted\",\"id\":\"other-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "const x = 2;\nexport default function setup() {}"
+        }
+       },
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        },
+        {
+         "id": "other-plugin",
+         "files": {
+          "@script": "54259acd03e6436c376880331c5869271ddfc348d8fed046619523626ccfa8c7",
+          "plugin.json": "4049f8651522c21b00a06f3854df3fbafca77f65b9277b9e7af2f157d048cf0f",
+          "main.js": "91663a70b806a58b8c649efa5a0fb1c59813d156482c3b5bea891d7316634044"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"err\":\"script order or membership mismatch\"}"
+     },
+     {
+      "name": "extra script",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       },
+       {
+        "id": "other-plugin",
+        "class": "trusted",
+        "manifestSource": "{\"class\":\"trusted\",\"id\":\"other-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "const x = 2;\nexport default function setup() {}"
+        }
+       },
+       {
+        "id": "third-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"third-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        },
+        {
+         "id": "other-plugin",
+         "files": {
+          "@script": "54259acd03e6436c376880331c5869271ddfc348d8fed046619523626ccfa8c7",
+          "plugin.json": "4049f8651522c21b00a06f3854df3fbafca77f65b9277b9e7af2f157d048cf0f",
+          "main.js": "91663a70b806a58b8c649efa5a0fb1c59813d156482c3b5bea891d7316634044"
+         }
+        },
+        {
+         "id": "third-plugin",
+         "files": {
+          "@script": "dd4568967a443c53d791a89ee0e1699c4f585b3b0c49019f735da73e1eb185a4",
+          "plugin.json": "ab7ce488e4f402707ffbd09e79097057fafad3888e074b1451040ad48b3e24f3",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"ok\":null}"
+     },
+     {
+      "name": "missing script",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        },
+        {
+         "id": "other-plugin",
+         "files": {
+          "@script": "54259acd03e6436c376880331c5869271ddfc348d8fed046619523626ccfa8c7",
+          "plugin.json": "4049f8651522c21b00a06f3854df3fbafca77f65b9277b9e7af2f157d048cf0f",
+          "main.js": "91663a70b806a58b8c649efa5a0fb1c59813d156482c3b5bea891d7316634044"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"err\":\"script order or membership mismatch\"}"
+     },
+     {
+      "name": "descriptor hash",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"err\":\"script descriptor hash mismatch\"}"
+     },
+     {
+      "name": "manifest hash",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628",
+          "plugin.json": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"err\":\"plugin manifest hash mismatch\"}"
+     },
+     {
+      "name": "entry hash",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "d70370f4f86f79536828751180ced049166e7d2187be5de1a582fc973c90c628",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"err\":\"plugin entry hash mismatch: main.js\"}"
+     },
+     {
+      "name": "class mismatch",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"ui\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "ff1a8ba1c43299e792d4696e494b2349edc8836aff426f3da4687914fc40258c",
+          "plugin.json": "b2676c3a99d867924969d731f2b7f6c3f8b2dc40918c65a126bf7f1297a9f529",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"err\":\"not a matching script manifest\"}"
+     },
+     {
+      "name": "id mismatch",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"other-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "4e16e50486be84e616da55a5fc894a07eb1fb8c501571184676b03edf235976b",
+          "plugin.json": "127c8a98907c7f28608007e7251f1572cce102ee9205c235dcbfdc9f0a5edc28",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"err\":\"not a matching script manifest\"}"
+     },
+     {
+      "name": "browser match",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        },
+        "browserSources": {
+         "main.js": "import kit from \"/shared/plugins/sdk.js\";\nexport default function setup(sp) { return 1; }"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "107887b9b981c9cb7be12fec602ba5a4cdba9f899c60835a5638cc03f0d653d9",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"ok\":null}"
+     },
+     {
+      "name": "browser mismatch",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        },
+        "browserSources": {
+         "main.js": "x"
+        }
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "4513dfa613e33078ee40cb6a19ad6deca5cc8bcfc942c8e04782933e8320003e",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"err\":\"browser script snapshot mismatch\"}"
+     },
+     {
+      "name": "execution mismatch",
+      "scripts": [
+       {
+        "id": "demo-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"demo-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        },
+        "execution": "sandbox"
+       },
+       {
+        "id": "other-plugin",
+        "class": "script",
+        "manifestSource": "{\"class\":\"script\",\"id\":\"other-plugin\",\"entry\":{\"sim\":\"main.js\"}}",
+        "sources": {
+         "main.js": "import kit from 'sp:sdk@1';\nexport default function setup(sp) { return 1; }"
+        },
+        "execution": "trusted"
+       }
+      ],
+      "input": {
+       "plugins": [
+        {
+         "id": "demo-plugin",
+         "files": {
+          "@script": "9f6fa8ea0f88b850eed449051ddd6b5cfc7d0792e7de1c8e4d1c56aeb4ac1e93",
+          "plugin.json": "e9c0150310644f0248af20a617d7cf982a49d50a57c559e48bba11919db50f9c",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        },
+        {
+         "id": "other-plugin",
+         "files": {
+          "@script": "cd57b140c41c959513bef6da1d9f92dba9b5fa6a220155554f1b6e16e0e1db07",
+          "plugin.json": "127c8a98907c7f28608007e7251f1572cce102ee9205c235dcbfdc9f0a5edc28",
+          "main.js": "cc24e9587cbdf92c8a034074aac506f087c849e1a0c9df5e1ac964b0df795032"
+         }
+        }
+       ],
+       "settings": {}
+      },
+      "out": "{\"err\":\"script execution mode mismatch\"}"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "checks": [
+  {
+   "name": "panelflush",
+   "spec": {
+    "precheckCases": [
+     {
+      "requires": [],
+      "gate": null
+     },
+     {
+      "requires": [
+       "serviceWorker",
+       "webCrypto"
+      ],
+      "gate": null
+     },
+     {
+      "requires": [
+       "nope",
+       5
+      ],
+      "gate": null
+     },
+     {
+      "requires": "serviceWorker",
+      "gate": null
+     },
+     {
+      "requires": [],
+      "gate": "session.preloadRequired"
+     },
+     {
+      "requires": [],
+      "gate": "session.preloadReady"
+     },
+     {
+      "requires": [],
+      "gate": "session.missing"
+     },
+     {
+      "requires": [],
+      "gate": 5
+     },
+     {
+      "requires": [],
+      "gate": ""
+     },
+     {
+      "requires": [
+       "webCrypto"
+      ],
+      "gate": "session.missing"
+     }
+    ],
+    "mountCases": [
+     {
+      "importFailed": false,
+      "error": "",
+      "mount": true,
+      "def": false,
+      "appearance": false,
+      "sources": false
+     },
+     {
+      "importFailed": false,
+      "error": "",
+      "mount": false,
+      "def": true,
+      "appearance": false,
+      "sources": false
+     },
+     {
+      "importFailed": false,
+      "error": "",
+      "mount": false,
+      "def": false,
+      "appearance": true,
+      "sources": false
+     },
+     {
+      "importFailed": false,
+      "error": "",
+      "mount": false,
+      "def": false,
+      "appearance": false,
+      "sources": true
+     },
+     {
+      "importFailed": false,
+      "error": "",
+      "mount": false,
+      "def": false,
+      "appearance": false,
+      "sources": false
+     },
+     {
+      "importFailed": true,
+      "error": "boom",
+      "mount": true,
+      "def": false,
+      "appearance": false,
+      "sources": false
+     }
+    ],
+    "env": {
+     "serviceWorker": true,
+     "cacheStorage": true,
+     "webCrypto": false
+    },
+    "store": {
+     "session": {
+      "preloadRequired": true,
+      "preloadReady": false
+     },
+     "me": {
+      "name": "x"
+     }
+    }
+   },
+   "out": "{\"mount\":[{\"action\":\"Mount\",\"code\":null,\"detail\":null},{\"action\":\"Mount\",\"code\":null,\"detail\":null},{\"action\":\"SkipNoFactory\",\"code\":null,\"detail\":null},{\"action\":\"SkipNoFactory\",\"code\":null,\"detail\":null},{\"action\":\"RefuseNoMount\",\"code\":\"CLIENT_PANEL_NO_MOUNT\",\"detail\":\"panel \\\"p/a\\\" (/w/a.js) must export mount(ctx) (or default-export that function)\"},{\"action\":\"RefuseImport\",\"code\":\"CLIENT_PANEL_IMPORT_FAILED\",\"detail\":\"panel \\\"p/a\\\" failed to import /w/a.js: boom\"}],\"precheck\":[{\"action\":\"Proceed\",\"code\":null,\"detail\":null,\"notify\":null},{\"action\":\"Blocked\",\"code\":\"CLIENT_REQUIRES_UNSUPPORTED\",\"detail\":\"panel \\\"p/a\\\" requires webCrypto, which this browser does not provide\",\"notify\":\"p 需要浏览器支持 webCrypto，当前浏览器不支持 —— 这个包的面板不会挂载\"},{\"action\":\"Blocked\",\"code\":\"CLIENT_REQUIRES_UNSUPPORTED\",\"detail\":\"panel \\\"p/a\\\" requires nope, 5, which this browser does not provide\",\"notify\":\"p 需要浏览器支持 nope, 5，当前浏览器不支持 —— 这个包的面板不会挂载\"},{\"action\":\"Proceed\",\"code\":null,\"detail\":null,\"notify\":null},{\"action\":\"Proceed\",\"code\":null,\"detail\":null,\"notify\":null},{\"action\":\"SkipForNow\",\"code\":null,\"detail\":null,\"notify\":null},{\"action\":\"Blocked\",\"code\":\"CLIENT_PANEL_GATE_UNKNOWN\",\"detail\":\"panel \\\"p/a\\\" gates on \\\"session.missing\\\", which is not a path of the client store\",\"notify\":null},{\"action\":\"Blocked\",\"code\":\"CLIENT_PANEL_GATE_UNKNOWN\",\"detail\":\"panel \\\"p/a\\\" gates on 5, which is not a path of the client store\",\"notify\":null},{\"action\":\"Proceed\",\"code\":null,\"detail\":null,\"notify\":null},{\"action\":\"Blocked\",\"code\":\"CLIENT_REQUIRES_UNSUPPORTED\",\"detail\":\"panel \\\"p/a\\\" requires webCrypto, which this browser does not provide\",\"notify\":\"p 需要浏览器支持 webCrypto，当前浏览器不支持 —— 这个包的面板不会挂载\"}]}"
+  }
+ ]
+}

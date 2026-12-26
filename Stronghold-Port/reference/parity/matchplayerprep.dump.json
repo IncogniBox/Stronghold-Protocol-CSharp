@@ -1,0 +1,128 @@
+{
+ "items": [
+  {
+   "name": "cathy.pick",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "cathy.state",
+   "want": "{\"board\":[],\"counters\":{\"band:cathy:cellTaken\":0x3ff0000000000000},\"due\":[],\"funds\":0x4024000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x3ff0000000000000,\"chess_item_5_08_e_a\",null]],\"log\":[[\"recompute\"],[\"dispatch\",\"onGain\",null,null],[\"recompute\"]],\"offers\":[{\"label\":null,\"slots\":[{\"id\":\"i1\",\"kind\":\"item\",\"price\":0x0000000000000000,\"sold\":false}],\"source\":\"band:band_cathy\",\"tier\":0x3ff0000000000000}],\"ready\":false,\"round\":{\"spent\":0x0000000000000000},\"stats\":{\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "funds.add",
+   "want": "[0x4000000000000000,0x4000000000000000]"
+  },
+  {
+   "name": "funds.after",
+   "want": "[[\"dispatch\",\"onSpend\",0x4000000000000000,\"buy\"]]"
+  },
+  {
+   "name": "funds.bad",
+   "want": "[0x0000000000000000,0x0000000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "funds.neg",
+   "want": "[0xc000000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "funds.spend",
+   "want": "[true,0x4000000000000000,0x4008000000000000,0x4008000000000000]"
+  },
+  {
+   "name": "funds.spendBad",
+   "want": "[false,0x4000000000000000]"
+  },
+  {
+   "name": "ready.choice",
+   "want": "{\"detail\":\"请先完成教鞭选择\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "ready.dead",
+   "want": "{\"error\":\"ELIMINATED\"}"
+  },
+  {
+   "name": "ready.off",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "ready.offState",
+   "want": "{\"board\":[],\"counters\":{},\"due\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"dirty\"],[\"ready\",false]],\"offers\":[],\"ready\":false,\"round\":{\"spent\":0x0000000000000000},\"stats\":{\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "ready.on",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "ready.onState",
+   "want": "{\"board\":[],\"counters\":{},\"due\":[],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"dirty\"],[\"ready\",true]],\"offers\":[],\"ready\":true,\"round\":{\"spent\":0x0000000000000000},\"stats\":{\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "ready.phase",
+   "want": "{\"error\":\"WRONG_PHASE\"}"
+  },
+  {
+   "name": "ready.same",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "ready.temp",
+   "want": "{\"error\":\"TEMP_NOT_EMPTY\"}"
+  },
+  {
+   "name": "ready.unready",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "ready.unreadyState",
+   "want": "{\"board\":[],\"counters\":{},\"due\":[[0x3ff0000000000000,0x4000000000000000]],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"dirty\"],[\"ready\",false]],\"offers\":[],\"ready\":false,\"round\":{\"spent\":0x0000000000000000},\"stats\":{\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000},\"temp\":[[0x3ff0000000000000,\"c1\",null],null,null,null,null]}"
+  },
+  {
+   "name": "reward.afterItem",
+   "want": "{\"board\":[],\"counters\":{},\"due\":[],\"funds\":0x4010000000000000,\"hand\":[null,null,null,null,null,null,null,null,[0x4000000000000000,\"i1\",null],[0x3ff0000000000000,\"c1\",null]],\"log\":[[\"dirty\"],[\"recompute\"],[\"dispatch\",\"onGain\",null,null],[\"dispatch\",\"onSpend\",0x3ff0000000000000,\"reward\"],[\"recompute\"]],\"offers\":[],\"ready\":false,\"round\":{\"spent\":0x3ff0000000000000},\"stats\":{\"fundsGained\":0x0000000000000000,\"gold\":0x3ff0000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "reward.diyNoFor",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "reward.handFull",
+   "want": "{\"error\":\"HAND_FULL\"}"
+  },
+  {
+   "name": "reward.item",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "reward.noFunds",
+   "want": "{\"error\":\"NO_FUNDS\"}"
+  },
+  {
+   "name": "reward.noOffer",
+   "want": "{\"detail\":\"no reward\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "reward.pick",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "reward.sold",
+   "want": "{\"error\":\"SOLD_OUT\"}"
+  },
+  {
+   "name": "reward.state",
+   "want": "{\"board\":[],\"counters\":{},\"due\":[],\"funds\":0x4014000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x3ff0000000000000,\"c1\",null]],\"log\":[[\"recompute\"],[\"dispatch\",\"onGain\",null,null],[\"recompute\"],[\"recompute\"]],\"offers\":[],\"ready\":false,\"round\":{\"spent\":0x0000000000000000},\"stats\":{\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "reward.unknownKind",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "temp.given",
+   "want": "[[\"c1\",0x4000000000000000]]"
+  },
+  {
+   "name": "temp.state",
+   "want": "{\"board\":[],\"counters\":{},\"due\":[[0x4010000000000000,0x4014000000000000]],\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"release\",0x4014000000000000],[\"release\",0x4000000000000000],[\"recompute\"]],\"offers\":[],\"ready\":false,\"round\":{\"spent\":0x0000000000000000},\"stats\":{\"fundsGained\":0x0000000000000000,\"gold\":0x0000000000000000},\"temp\":[null,null,null,[0x4010000000000000,\"c3\",null],null]}"
+  }
+ ]
+}

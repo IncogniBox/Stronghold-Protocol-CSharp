@@ -1,0 +1,284 @@
+{
+ "checks": [
+  {
+   "name": "screenstatus",
+   "spec": {
+    "states": [
+     {
+      "phase": "idle",
+      "failures": []
+     },
+     {
+      "phase": "preparing",
+      "failures": []
+     },
+     {
+      "phase": "downloading",
+      "failures": []
+     },
+     {
+      "phase": "complete",
+      "cached": 5,
+      "total": 10,
+      "bytes": 1572864,
+      "done": 5,
+      "failures": []
+     },
+     {
+      "phase": "paused",
+      "cached": 0,
+      "total": 10,
+      "bytes": 0,
+      "done": 1,
+      "failures": []
+     },
+     {
+      "phase": "error",
+      "failures": []
+     },
+     {
+      "phase": "partial",
+      "failures": [
+       {
+        "url": "a",
+        "status": 404
+       },
+       {
+        "url": "b",
+        "status": 500
+       }
+      ],
+      "total": 3,
+      "cached": 1,
+      "bytes": 1048576,
+      "done": 1
+     },
+     {
+      "phase": "partial",
+      "failures": [],
+      "total": 0,
+      "cache": null,
+      "bytes": 0,
+      "done": 0
+     },
+     {
+      "phase": "downloading",
+      "total": 0,
+      "localMissing": true,
+      "failures": []
+     },
+     {
+      "phase": null,
+      "total": 5,
+      "cached": 2,
+      "done": 2,
+      "bytes": 1234567,
+      "failures": []
+     },
+     {
+      "phase": "x",
+      "total": null,
+      "cached": null,
+      "failures": []
+     },
+     {
+      "phase": "partial",
+      "total": 40,
+      "cached": 3,
+      "done": 3,
+      "bytes": 104857,
+      "failures": [
+       {
+        "url": "u0",
+        "status": 500
+       },
+       {
+        "url": "u1",
+        "status": 500
+       },
+       {
+        "url": "u2",
+        "status": 500
+       },
+       {
+        "url": "u3",
+        "status": 500
+       },
+       {
+        "url": "u4",
+        "status": 500
+       },
+       {
+        "url": "u5",
+        "status": 500
+       },
+       {
+        "url": "u6",
+        "status": 500
+       },
+       {
+        "url": "u7",
+        "status": 500
+       },
+       {
+        "url": "u8",
+        "status": 500
+       },
+       {
+        "url": "u9",
+        "status": 500
+       },
+       {
+        "url": "u10",
+        "status": 500
+       },
+       {
+        "url": "u11",
+        "status": 500
+       },
+       {
+        "url": "u12",
+        "status": 500
+       },
+       {
+        "url": "u13",
+        "status": 500
+       },
+       {
+        "url": "u14",
+        "status": 500
+       },
+       {
+        "url": "u15",
+        "status": 500
+       },
+       {
+        "url": "u16",
+        "status": 500
+       },
+       {
+        "url": "u17",
+        "status": 500
+       },
+       {
+        "url": "u18",
+        "status": 500
+       },
+       {
+        "url": "u19",
+        "status": 500
+       },
+       {
+        "url": "u20",
+        "status": 500
+       },
+       {
+        "url": "u21",
+        "status": 500
+       },
+       {
+        "url": "u22",
+        "status": 500
+       },
+       {
+        "url": "u23",
+        "status": 500
+       },
+       {
+        "url": "u24",
+        "status": 500
+       },
+       {
+        "url": "u25",
+        "status": 500
+       },
+       {
+        "url": "u26",
+        "status": 500
+       },
+       {
+        "url": "u27",
+        "status": 500
+       },
+       {
+        "url": "u28",
+        "status": 500
+       },
+       {
+        "url": "u29",
+        "status": 500
+       },
+       {
+        "url": "u30",
+        "status": 500
+       },
+       {
+        "url": "u31",
+        "status": 500
+       },
+       {
+        "url": "u32",
+        "status": 500
+       },
+       {
+        "url": "u33",
+        "status": 500
+       },
+       {
+        "url": "u34",
+        "status": 500
+       }
+      ]
+     }
+    ],
+    "items": [
+     [],
+     [
+      {}
+     ],
+     [
+      {
+       "id": "a"
+      }
+     ]
+    ],
+    "closeFlags": [
+     true,
+     false
+    ],
+    "steps": [
+     {
+      "name": "N"
+     },
+     {},
+     {
+      "name": ""
+     },
+     {
+      "name": 5
+     }
+    ],
+    "labels": [
+     {
+      "name": "N",
+      "code": "C"
+     },
+     {},
+     {
+      "name": "",
+      "code": ""
+     },
+     {
+      "name": 0,
+      "code": 0
+     },
+     {
+      "name": 5,
+      "code": 6
+     }
+    ]
+   },
+   "out": "{\"action\":[\"重试下载\",\"重试下载\",\"重试下载\",\"重新检查\",\"继续下载素材\",\"重试下载\",\"重试下载\",\"重试下载\",\"重试下载\",\"重试下载\",\"重试下载\",\"重试下载\"],\"busy\":[false,true,true,false,false,false,false,false,true,false,false,false],\"canClose\":[false,true],\"counts\":[{\"done\":null,\"failureRows\":[],\"missing\":0x0000000000000000,\"progressMax\":0x3ff0000000000000,\"ready\":0x0000000000000000,\"showFailures\":false,\"showLocalMissing\":false,\"showMissing\":false,\"sizeText\":\"NaN\"},{\"done\":null,\"failureRows\":[],\"missing\":0x0000000000000000,\"progressMax\":0x3ff0000000000000,\"ready\":0x0000000000000000,\"showFailures\":false,\"showLocalMissing\":false,\"showMissing\":false,\"sizeText\":\"NaN\"},{\"done\":null,\"failureRows\":[],\"missing\":0x0000000000000000,\"progressMax\":0x3ff0000000000000,\"ready\":0x0000000000000000,\"showFailures\":false,\"showLocalMissing\":false,\"showMissing\":false,\"sizeText\":\"NaN\"},{\"done\":0x4014000000000000,\"failureRows\":[],\"missing\":0x4014000000000000,\"progressMax\":0x4024000000000000,\"ready\":0x4014000000000000,\"showFailures\":false,\"showLocalMissing\":false,\"showMissing\":true,\"sizeText\":\"1.5\"},{\"done\":0x3ff0000000000000,\"failureRows\":[],\"missing\":0x4024000000000000,\"progressMax\":0x4024000000000000,\"ready\":0x0000000000000000,\"showFailures\":false,\"showLocalMissing\":false,\"showMissing\":true,\"sizeText\":\"0.0\"},{\"done\":null,\"failureRows\":[],\"missing\":0x0000000000000000,\"progressMax\":0x3ff0000000000000,\"ready\":0x0000000000000000,\"showFailures\":false,\"showLocalMissing\":false,\"showMissing\":false,\"sizeText\":\"NaN\"},{\"done\":0x3ff0000000000000,\"failureRows\":[{\"status\":0x4079400000000000,\"url\":\"a\"},{\"status\":0x407f400000000000,\"url\":\"b\"}],\"missing\":0x4000000000000000,\"progressMax\":0x4008000000000000,\"ready\":0x3ff0000000000000,\"showFailures\":true,\"showLocalMissing\":false,\"showMissing\":true,\"sizeText\":\"1.0\"},{\"done\":0x0000000000000000,\"failureRows\":[],\"missing\":0x0000000000000000,\"progressMax\":0x3ff0000000000000,\"ready\":0x0000000000000000,\"showFailures\":false,\"showLocalMissing\":false,\"showMissing\":false,\"sizeText\":\"0.0\"},{\"done\":null,\"failureRows\":[],\"missing\":0x0000000000000000,\"progressMax\":0x3ff0000000000000,\"ready\":0x0000000000000000,\"showFailures\":false,\"showLocalMissing\":true,\"showMissing\":false,\"sizeText\":\"NaN\"},{\"done\":0x4000000000000000,\"failureRows\":[],\"missing\":0x4008000000000000,\"progressMax\":0x4014000000000000,\"ready\":0x4000000000000000,\"showFailures\":false,\"showLocalMissing\":false,\"showMissing\":true,\"sizeText\":\"1.2\"},{\"done\":null,\"failureRows\":[],\"missing\":0x0000000000000000,\"progressMax\":0x3ff0000000000000,\"ready\":0x0000000000000000,\"showFailures\":false,\"showLocalMissing\":false,\"showMissing\":false,\"sizeText\":\"NaN\"},{\"done\":0x4008000000000000,\"failureRows\":[{\"status\":0x407f400000000000,\"url\":\"u0\"},{\"status\":0x407f400000000000,\"url\":\"u1\"},{\"status\":0x407f400000000000,\"url\":\"u2\"},{\"status\":0x407f400000000000,\"url\":\"u3\"},{\"status\":0x407f400000000000,\"url\":\"u4\"},{\"status\":0x407f400000000000,\"url\":\"u5\"},{\"status\":0x407f400000000000,\"url\":\"u6\"},{\"status\":0x407f400000000000,\"url\":\"u7\"},{\"status\":0x407f400000000000,\"url\":\"u8\"},{\"status\":0x407f400000000000,\"url\":\"u9\"},{\"status\":0x407f400000000000,\"url\":\"u10\"},{\"status\":0x407f400000000000,\"url\":\"u11\"},{\"status\":0x407f400000000000,\"url\":\"u12\"},{\"status\":0x407f400000000000,\"url\":\"u13\"},{\"status\":0x407f400000000000,\"url\":\"u14\"},{\"status\":0x407f400000000000,\"url\":\"u15\"},{\"status\":0x407f400000000000,\"url\":\"u16\"},{\"status\":0x407f400000000000,\"url\":\"u17\"},{\"status\":0x407f400000000000,\"url\":\"u18\"},{\"status\":0x407f400000000000,\"url\":\"u19\"},{\"status\":0x407f400000000000,\"url\":\"u20\"},{\"status\":0x407f400000000000,\"url\":\"u21\"},{\"status\":0x407f400000000000,\"url\":\"u22\"},{\"status\":0x407f400000000000,\"url\":\"u23\"},{\"status\":0x407f400000000000,\"url\":\"u24\"},{\"status\":0x407f400000000000,\"url\":\"u25\"},{\"status\":0x407f400000000000,\"url\":\"u26\"},{\"status\":0x407f400000000000,\"url\":\"u27\"},{\"status\":0x407f400000000000,\"url\":\"u28\"},{\"status\":0x407f400000000000,\"url\":\"u29\"}],\"missing\":0x4042800000000000,\"progressMax\":0x4044000000000000,\"ready\":0x4008000000000000,\"showFailures\":true,\"showLocalMissing\":false,\"showMissing\":true,\"sizeText\":\"0.1\"}],\"failText\":\"此对局仍在其他窗口中，或当前浏览器无法安全恢复。请关闭原窗口后重试。\",\"label\":[\"下载完整素材\",\"下载完整素材\",\"下载完整素材\",\"素材已下载\",\"继续下载素材\",\"下载完整素材\",\"下载完整素材\",\"下载完整素材\",\"下载完整素材\",\"下载完整素材\",\"下载完整素材\",\"下载完整素材\"],\"labels\":[\"N · 同盟 C\",\"博士 · 同盟 —\",\"博士 · 同盟 —\",\"博士 · 同盟 —\",\"5 · 同盟 6\"],\"status\":[\"正在下载素材…\",\"正在读取素材清单…\",\"正在下载素材…\",\"本次素材下载完成\",\"素材下载已暂停\",\"无法读取素材清单，请检查网络后重试。\",\"有 2 个素材下载失败\",\"有 0 个素材下载失败\",\"正在下载素材…\",\"正在下载素材…\",\"正在下载素材…\",\"有 35 个素材下载失败\"],\"steps\":[[[\"entered\",true],[\"patchSession\",true],[\"close\",null],[\"setName\",\"N\"],[\"connect\",null]],[[\"entered\",true],[\"patchSession\",true],[\"close\",null],[\"setName\",null],[\"connect\",null]],[[\"entered\",true],[\"patchSession\",true],[\"close\",null],[\"setName\",\"\"],[\"connect\",null]],[[\"entered\",true],[\"patchSession\",true],[\"close\",null],[\"setName\",0x4014000000000000],[\"connect\",null]]],\"visible\":[false,true,true]}"
+  }
+ ]
+}

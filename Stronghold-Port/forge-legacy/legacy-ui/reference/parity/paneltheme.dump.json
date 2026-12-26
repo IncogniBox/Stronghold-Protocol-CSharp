@@ -1,0 +1,114 @@
+{
+ "checks": [
+  {
+   "name": "paneltheme",
+   "spec": {
+    "applyCases": [
+     {
+      "disposed": false,
+      "theme": null
+     },
+     {
+      "disposed": false,
+      "theme": {}
+     },
+     {
+      "disposed": false,
+      "theme": {
+       "vars": null
+      }
+     },
+     {
+      "disposed": false,
+      "theme": {
+       "vars": []
+      }
+     },
+     {
+      "disposed": false,
+      "theme": {
+       "vars": {}
+      }
+     },
+     {
+      "disposed": true,
+      "theme": {
+       "vars": {
+        "--a": "1"
+       }
+      }
+     },
+     {
+      "disposed": false,
+      "theme": {
+       "vars": {
+        "--a": "1"
+       }
+      }
+     },
+     {
+      "disposed": false,
+      "theme": {
+       "vars": {
+        "--a": "1",
+        "bad": "2",
+        "--b": "",
+        "--c": 5
+       }
+      }
+     },
+     {
+      "disposed": false,
+      "theme": {
+       "vars": {
+        "--a": "1",
+        "--a-x": "2"
+       }
+      }
+     },
+     {
+      "disposed": true
+     }
+    ],
+    "restoreCases": [
+     {
+      "previous": [
+       [
+        "--a",
+        "1"
+       ],
+       [
+        "--b",
+        ""
+       ]
+      ]
+     },
+     {
+      "previous": [
+       [
+        "--a",
+        ""
+       ],
+       [
+        "--b",
+        ""
+       ]
+      ]
+     },
+     {
+      "previous": []
+     },
+     {
+      "previous": [
+       [
+        "--a",
+        "old"
+       ]
+      ]
+     }
+    ]
+   },
+   "out": "{\"apply\":[{\"applied\":0x0000000000000000,\"previous\":{},\"vars\":{\"--a\":\"old\",\"--keep\":\"k\"}},{\"applied\":0x0000000000000000,\"previous\":{},\"vars\":{\"--a\":\"old\",\"--keep\":\"k\"}},{\"applied\":0x0000000000000000,\"previous\":{},\"vars\":{\"--a\":\"old\",\"--keep\":\"k\"}},{\"applied\":0x0000000000000000,\"previous\":{},\"vars\":{\"--a\":\"old\",\"--keep\":\"k\"}},{\"applied\":0x0000000000000000,\"previous\":{},\"vars\":{\"--a\":\"old\",\"--keep\":\"k\"}},{\"applied\":0x0000000000000000,\"previous\":{},\"vars\":{\"--a\":\"old\",\"--keep\":\"k\"}},{\"applied\":0x3ff0000000000000,\"previous\":{\"--a\":\"old\"},\"vars\":{\"--a\":\"1\",\"--keep\":\"k\"}},{\"applied\":0x3ff0000000000000,\"previous\":{\"--a\":\"old\"},\"vars\":{\"--a\":\"1\",\"--keep\":\"k\"}},{\"applied\":0x4000000000000000,\"previous\":{\"--a\":\"old\",\"--a-x\":\"\"},\"vars\":{\"--a\":\"1\",\"--a-x\":\"2\",\"--keep\":\"k\"}},{\"applied\":0x0000000000000000,\"previous\":{},\"vars\":{\"--a\":\"old\",\"--keep\":\"k\"}}],\"restore\":[{\"log\":[],\"previous\":[],\"vars\":{\"--a\":\"1\"}},{\"log\":[],\"previous\":[],\"vars\":{}},{\"log\":[],\"previous\":[],\"vars\":{\"--a\":\"now\",\"--b\":\"now\"}},{\"log\":[],\"previous\":[],\"vars\":{\"--a\":\"old\",\"--b\":\"now\"}}],\"restoreNoHost\":{\"log\":[],\"previous\":[]}}"
+  }
+ ]
+}

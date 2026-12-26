@@ -1,0 +1,169 @@
+{
+ "checks": [
+  {
+   "name": "turnprompts",
+   "spec": {
+    "turnBannerMs": 1700,
+    "turnPopupMs": 1200,
+    "art": [
+     "effectChoose/bg_circle",
+     "effectChoose/square_1",
+     "effectChoose/square_2",
+     "effectChoose/plus",
+     "effectChoose/bottom"
+    ],
+    "cases": [
+     {
+      "name": "all",
+      "assets": {
+       "ui": {
+        "effectChoose/bg_circle": "/assets/ui/effectChoose/0.png",
+        "effectChoose/square_1": "/assets/ui/effectChoose/1.png",
+        "effectChoose/square_2": "/assets/ui/effectChoose/2.png",
+        "effectChoose/plus": "/assets/ui/effectChoose/3.png",
+        "effectChoose/bottom": "/assets/ui/effectChoose/4.png"
+       }
+      },
+      "passes": [
+       {
+        "hasImage": true,
+        "events": [
+         "load",
+         "load",
+         "load",
+         "load",
+         "load"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "partialThenNoop",
+      "assets": {
+       "ui": {
+        "effectChoose/bg_circle": "/assets/ui/effectChoose/0.png",
+        "effectChoose/square_1": "/assets/ui/effectChoose/1.png",
+        "effectChoose/square_2": "/assets/ui/effectChoose/2.png",
+        "effectChoose/plus": "/assets/ui/effectChoose/3.png",
+        "effectChoose/bottom": "/assets/ui/effectChoose/4.png"
+       }
+      },
+      "passes": [
+       {
+        "hasImage": true,
+        "events": [
+         "load",
+         "load",
+         "load",
+         "load"
+        ]
+       },
+       {
+        "hasImage": true,
+        "events": []
+       }
+      ]
+     },
+     {
+      "name": "missingOne",
+      "assets": {
+       "ui": {
+        "effectChoose/bg_circle": "/assets/ui/effectChoose/0.png",
+        "effectChoose/square_1": "/assets/ui/effectChoose/1.png",
+        "effectChoose/square_2": "/assets/ui/effectChoose/2.png",
+        "effectChoose/bottom": "/assets/ui/effectChoose/4.png"
+       }
+      },
+      "passes": [
+       {
+        "hasImage": true,
+        "events": []
+       }
+      ]
+     },
+     {
+      "name": "errorFirst",
+      "assets": {
+       "ui": {
+        "effectChoose/bg_circle": "/assets/ui/effectChoose/0.png",
+        "effectChoose/square_1": "/assets/ui/effectChoose/1.png",
+        "effectChoose/square_2": "/assets/ui/effectChoose/2.png",
+        "effectChoose/plus": "/assets/ui/effectChoose/3.png",
+        "effectChoose/bottom": "/assets/ui/effectChoose/4.png"
+       }
+      },
+      "passes": [
+       {
+        "hasImage": true,
+        "events": [
+         "error",
+         "load",
+         "load",
+         "load",
+         "load"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "noImageThenLoad",
+      "assets": {
+       "ui": {
+        "effectChoose/bg_circle": "/assets/ui/effectChoose/0.png",
+        "effectChoose/square_1": "/assets/ui/effectChoose/1.png",
+        "effectChoose/square_2": "/assets/ui/effectChoose/2.png",
+        "effectChoose/plus": "/assets/ui/effectChoose/3.png",
+        "effectChoose/bottom": "/assets/ui/effectChoose/4.png"
+       }
+      },
+      "passes": [
+       {
+        "hasImage": false,
+        "events": []
+       },
+       {
+        "hasImage": true,
+        "events": [
+         "load",
+         "load",
+         "load",
+         "load",
+         "load"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "noAssets",
+      "assets": null,
+      "passes": [
+       {
+        "hasImage": true,
+        "events": []
+       }
+      ]
+     },
+     {
+      "name": "emptyUrl",
+      "assets": {
+       "ui": {
+        "effectChoose/bg_circle": "/assets/ui/effectChoose/0.png",
+        "effectChoose/square_1": "/assets/ui/effectChoose/1.png",
+        "effectChoose/square_2": "",
+        "effectChoose/plus": "/assets/ui/effectChoose/3.png",
+        "effectChoose/bottom": "/assets/ui/effectChoose/4.png"
+       }
+      },
+      "passes": [
+       {
+        "hasImage": true,
+        "events": []
+       }
+      ]
+     }
+    ]
+   },
+   "out": "[[false,false,false,false,false,true],[false,false,false,false,false,false],[false],[false,false,false,false,false,false],[false,false,false,false,false,false,true],[false],[false]]"
+  }
+ ]
+}

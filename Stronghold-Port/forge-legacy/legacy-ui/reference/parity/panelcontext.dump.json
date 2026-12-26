@@ -1,0 +1,138 @@
+{
+ "checks": [
+  {
+   "name": "panelcontext",
+   "spec": {
+    "cases": [
+     {
+      "name": "panel",
+      "rec": {
+       "id": "p/a",
+       "pack": "p",
+       "slot": "screen.game.hud",
+       "order": 2,
+       "gate": "session.preloadReady"
+      },
+      "host": "HOST",
+      "hostKey": null,
+      "extra": null
+     },
+     {
+      "name": "panel-repeatable",
+      "rec": {
+       "id": "p/a",
+       "pack": "p",
+       "slot": "screen.game.shopCard",
+       "order": 2,
+       "gate": "session.preloadReady"
+      },
+      "host": "HOST",
+      "hostKey": "c1",
+      "extra": null
+     },
+     {
+      "name": "screen",
+      "rec": {
+       "id": "s/a",
+       "pack": "p",
+       "slot": null,
+       "order": 1,
+       "gate": null,
+       "kind": "screen"
+      },
+      "host": "HOST",
+      "hostKey": null,
+      "extra": null
+     },
+     {
+      "name": "wrap-extra",
+      "rec": {
+       "id": "p/a",
+       "pack": "p",
+       "slot": "screen.game.hud",
+       "order": 2,
+       "gate": "session.preloadReady"
+      },
+      "host": null,
+      "hostKey": null,
+      "extra": {
+       "component": "hud",
+       "props": "PROPS"
+      }
+     },
+     {
+      "name": "extra-overrides",
+      "rec": {
+       "id": "p/a",
+       "pack": "p",
+       "slot": "screen.game.hud",
+       "order": 2,
+       "gate": "session.preloadReady"
+      },
+      "host": "HOST",
+      "hostKey": null,
+      "extra": {
+       "session": "OVERRIDE",
+       "extraKey": "X"
+      }
+     },
+     {
+      "name": "screen-extra-battle",
+      "rec": {
+       "id": "s/a",
+       "pack": "p",
+       "slot": null,
+       "order": 1,
+       "gate": null,
+       "kind": "screen"
+      },
+      "host": "HOST",
+      "hostKey": null,
+      "extra": {
+       "battle": "SMUGGLED"
+      }
+     },
+     {
+      "name": "no-kind",
+      "rec": {
+       "id": "p/b",
+       "pack": "q",
+       "slot": "root.overlays",
+       "order": 0,
+       "gate": null
+      },
+      "host": null,
+      "hostKey": null,
+      "extra": null
+     },
+     {
+      "name": "null-gate",
+      "rec": {
+       "id": "p/a",
+       "pack": "p",
+       "slot": "screen.game.hud",
+       "order": 2,
+       "gate": null
+      },
+      "host": "HOST",
+      "hostKey": null,
+      "extra": {}
+     }
+    ],
+    "parts": {
+     "session": "SESSION",
+     "net": "NET",
+     "data": "DATA",
+     "log": "LOG",
+     "me": "ME",
+     "cloud": "CLOUD",
+     "battle": "BATTLE",
+     "screen": "SCREEN",
+     "actions": "ACTIONS",
+     "ui": "UI"
+    }
+   },
+   "out": "[[[\"id\",\"p/a\"],[\"pack\",\"p\"],[\"slot\",\"screen.game.hud\"],[\"order\",0x4000000000000000],[\"gate\",\"session.preloadReady\"],[\"host\",\"HOST\"],[\"hostKey\",null],[\"session\",\"SESSION\"],[\"net\",\"NET\"],[\"data\",\"DATA\"],[\"log\",\"LOG\"],[\"battle\",\"BATTLE\"],[\"me\",\"ME\"],[\"cloud\",\"CLOUD\"]],[[\"id\",\"p/a\"],[\"pack\",\"p\"],[\"slot\",\"screen.game.shopCard\"],[\"order\",0x4000000000000000],[\"gate\",\"session.preloadReady\"],[\"host\",\"HOST\"],[\"hostKey\",\"c1\"],[\"session\",\"SESSION\"],[\"net\",\"NET\"],[\"data\",\"DATA\"],[\"log\",\"LOG\"],[\"battle\",\"BATTLE\"],[\"me\",\"ME\"],[\"cloud\",\"CLOUD\"]],[[\"id\",\"s/a\"],[\"pack\",\"p\"],[\"slot\",null],[\"order\",0x3ff0000000000000],[\"gate\",null],[\"host\",\"HOST\"],[\"hostKey\",null],[\"session\",\"SESSION\"],[\"net\",\"NET\"],[\"data\",\"DATA\"],[\"log\",\"LOG\"],[\"screen\",\"SCREEN\"],[\"actions\",\"ACTIONS\"],[\"ui\",\"UI\"],[\"me\",\"ME\"],[\"cloud\",\"CLOUD\"]],[[\"id\",\"p/a\"],[\"pack\",\"p\"],[\"slot\",\"screen.game.hud\"],[\"order\",0x4000000000000000],[\"gate\",\"session.preloadReady\"],[\"host\",null],[\"hostKey\",null],[\"session\",\"SESSION\"],[\"net\",\"NET\"],[\"data\",\"DATA\"],[\"log\",\"LOG\"],[\"battle\",\"BATTLE\"],[\"me\",\"ME\"],[\"cloud\",\"CLOUD\"],[\"component\",\"hud\"],[\"props\",\"PROPS\"]],[[\"id\",\"p/a\"],[\"pack\",\"p\"],[\"slot\",\"screen.game.hud\"],[\"order\",0x4000000000000000],[\"gate\",\"session.preloadReady\"],[\"host\",\"HOST\"],[\"hostKey\",null],[\"session\",\"OVERRIDE\"],[\"net\",\"NET\"],[\"data\",\"DATA\"],[\"log\",\"LOG\"],[\"battle\",\"BATTLE\"],[\"me\",\"ME\"],[\"cloud\",\"CLOUD\"],[\"extraKey\",\"X\"]],[[\"id\",\"s/a\"],[\"pack\",\"p\"],[\"slot\",null],[\"order\",0x3ff0000000000000],[\"gate\",null],[\"host\",\"HOST\"],[\"hostKey\",null],[\"session\",\"SESSION\"],[\"net\",\"NET\"],[\"data\",\"DATA\"],[\"log\",\"LOG\"],[\"screen\",\"SCREEN\"],[\"actions\",\"ACTIONS\"],[\"ui\",\"UI\"],[\"me\",\"ME\"],[\"cloud\",\"CLOUD\"],[\"battle\",\"SMUGGLED\"]],[[\"id\",\"p/b\"],[\"pack\",\"q\"],[\"slot\",\"root.overlays\"],[\"order\",0x0000000000000000],[\"gate\",null],[\"host\",null],[\"hostKey\",null],[\"session\",\"SESSION\"],[\"net\",\"NET\"],[\"data\",\"DATA\"],[\"log\",\"LOG\"],[\"battle\",\"BATTLE\"],[\"me\",\"ME\"],[\"cloud\",\"CLOUD\"]],[[\"id\",\"p/a\"],[\"pack\",\"p\"],[\"slot\",\"screen.game.hud\"],[\"order\",0x4000000000000000],[\"gate\",null],[\"host\",\"HOST\"],[\"hostKey\",null],[\"session\",\"SESSION\"],[\"net\",\"NET\"],[\"data\",\"DATA\"],[\"log\",\"LOG\"],[\"battle\",\"BATTLE\"],[\"me\",\"ME\"],[\"cloud\",\"CLOUD\"]]]"
+  }
+ ]
+}

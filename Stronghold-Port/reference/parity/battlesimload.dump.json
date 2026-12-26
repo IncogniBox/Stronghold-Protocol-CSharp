@@ -1,0 +1,168 @@
+{
+ "checks": [
+  {
+   "name": "battlesimload",
+   "spec": {
+    "fileCases": [
+     [],
+     [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ],
+     [
+      {},
+      {},
+      null,
+      {},
+      "x",
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      5,
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    ],
+    "rawCases": [
+     {},
+     {
+      "garrisons": {}
+     },
+     {
+      "garrisons": {
+       "a": {
+        "operatorTrait": {
+         "runtime": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       }
+      }
+     },
+     {
+      "garrisons": {
+       "a": {
+        "operatorTrait": {
+         "runtime": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       },
+       "b": {
+        "operatorTrait": {
+         "runtime": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       }
+      }
+     },
+     {
+      "garrisons": {
+       "a": {
+        "operatorTrait": {
+         "runtime": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       },
+       "b": {
+        "operatorTrait": {
+         "runtime": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+       }
+      }
+     },
+     {
+      "garrisons": {
+       "a": {
+        "operatorTrait": {
+         "runtime": "xyz"
+        }
+       }
+      }
+     },
+     {
+      "garrisons": {
+       "a": {
+        "operatorTrait": {
+         "runtime": 5
+        }
+       }
+      }
+     },
+     {
+      "garrisons": {
+       "a": {
+        "operatorTrait": true
+       }
+      }
+     },
+     {
+      "garrisons": {
+       "a": {},
+       "b": {
+        "operatorTrait": {
+         "runtime": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        }
+       }
+      }
+     }
+    ],
+    "specCases": [
+     [],
+     [
+      {}
+     ],
+     [
+      {
+       "cs": ""
+      }
+     ],
+     [
+      {
+       "cs": "abc"
+      }
+     ],
+     [
+      {
+       "cs": "abc"
+      },
+      {
+       "cs": ""
+      }
+     ],
+     [
+      {
+       "cs": 5
+      }
+     ],
+     [
+      {},
+      {
+       "cs": "z"
+      }
+     ]
+    ]
+   },
+   "out": "{\"constants\":{\"MAX_PENDING_TASKS\":0x4008000000000000,\"WORKER_LOAD_TIMEOUT_MS\":0x40cd4c0000000000,\"WORKER_TIMEOUT_MS\":0x409f400000000000,\"WORKER_URL\":\"/js/battle/rehearsalWorker.js\"},\"files\":[\"chess\",\"enemies\",\"tokens\",\"stages\",\"waves\",\"bonds\",\"items\",\"garrisons\",\"bands\",\"effects\",\"backups\"],\"missing\":[[\"chess\",\"enemies\",\"tokens\",\"stages\",\"waves\",\"bonds\",\"items\",\"garrisons\",\"bands\",\"effects\",\"backups\"],[],[\"tokens\",\"waves\"],[\"enemies\"]],\"official\":[true,true,true,false,false,true,false],\"traits\":[null,null,\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"THROW\",\"THROW\",\"THROW\",\"THROW\",\"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"]}"
+  }
+ ]
+}

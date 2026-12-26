@@ -1,0 +1,929 @@
+{
+ "checks": [
+  {
+   "name": "workshoppaths",
+   "spec": {
+    "paths": {
+     "asset": [
+      {
+       "p": "a/b.png",
+       "out": true
+      },
+      {
+       "p": "",
+       "out": false
+      },
+      {
+       "p": "/a",
+       "out": false
+      },
+      {
+       "p": "a\\b",
+       "out": false
+      },
+      {
+       "p": "../x",
+       "out": false
+      },
+      {
+       "p": "./x",
+       "out": false
+      },
+      {
+       "p": "a/../b",
+       "out": false
+      },
+      {
+       "p": "a/./b",
+       "out": false
+      },
+      {
+       "p": "C:x",
+       "out": false
+      },
+      {
+       "p": "a/b.js",
+       "out": true
+      },
+      {
+       "p": ".hidden/x.js",
+       "out": true
+      },
+      {
+       "p": "a/.b.js",
+       "out": true
+      },
+      {
+       "p": "x.html",
+       "out": true
+      },
+      {
+       "p": "https://x.js",
+       "out": true
+      },
+      {
+       "p": "a/b.mjs",
+       "out": true
+      },
+      {
+       "p": "a/.b.mjs",
+       "out": true
+      },
+      {
+       "p": "a.mjs",
+       "out": true
+      },
+      {
+       "p": "a.js",
+       "out": true
+      },
+      {
+       "p": null,
+       "out": false
+      },
+      {
+       "p": 5,
+       "out": false
+      },
+      {
+       "p": "voice/char #1.mp3",
+       "out": true
+      }
+     ],
+     "relative": [
+      {
+       "p": "a/b.png",
+       "out": true
+      },
+      {
+       "p": "",
+       "out": false
+      },
+      {
+       "p": "/a",
+       "out": false
+      },
+      {
+       "p": "a\\b",
+       "out": false
+      },
+      {
+       "p": "../x",
+       "out": false
+      },
+      {
+       "p": "./x",
+       "out": false
+      },
+      {
+       "p": "a/../b",
+       "out": false
+      },
+      {
+       "p": "a/./b",
+       "out": false
+      },
+      {
+       "p": "C:x",
+       "out": false
+      },
+      {
+       "p": "a/b.js",
+       "out": true
+      },
+      {
+       "p": ".hidden/x.js",
+       "out": true
+      },
+      {
+       "p": "a/.b.js",
+       "out": true
+      },
+      {
+       "p": "x.html",
+       "out": true
+      },
+      {
+       "p": "https://x.js",
+       "out": true
+      },
+      {
+       "p": "a/b.mjs",
+       "out": true
+      },
+      {
+       "p": "a/.b.mjs",
+       "out": true
+      },
+      {
+       "p": "a.mjs",
+       "out": true
+      },
+      {
+       "p": "a.js",
+       "out": true
+      },
+      {
+       "p": null,
+       "out": false
+      },
+      {
+       "p": 5,
+       "out": false
+      },
+      {
+       "p": "voice/char #1.mp3",
+       "out": true
+      }
+     ],
+     "module": [
+      {
+       "p": "a/b.png",
+       "out": false
+      },
+      {
+       "p": "",
+       "out": false
+      },
+      {
+       "p": "/a",
+       "out": false
+      },
+      {
+       "p": "a\\b",
+       "out": false
+      },
+      {
+       "p": "../x",
+       "out": false
+      },
+      {
+       "p": "./x",
+       "out": false
+      },
+      {
+       "p": "a/../b",
+       "out": false
+      },
+      {
+       "p": "a/./b",
+       "out": false
+      },
+      {
+       "p": "C:x",
+       "out": false
+      },
+      {
+       "p": "a/b.js",
+       "out": true
+      },
+      {
+       "p": ".hidden/x.js",
+       "out": false
+      },
+      {
+       "p": "a/.b.js",
+       "out": false
+      },
+      {
+       "p": "x.html",
+       "out": false
+      },
+      {
+       "p": "https://x.js",
+       "out": false
+      },
+      {
+       "p": "a/b.mjs",
+       "out": false
+      },
+      {
+       "p": "a/.b.mjs",
+       "out": false
+      },
+      {
+       "p": "a.mjs",
+       "out": false
+      },
+      {
+       "p": "a.js",
+       "out": true
+      },
+      {
+       "p": null,
+       "out": false
+      },
+      {
+       "p": 5,
+       "out": false
+      },
+      {
+       "p": "voice/char #1.mp3",
+       "out": false
+      }
+     ],
+     "serverModule": [
+      {
+       "p": "a/b.png",
+       "out": false
+      },
+      {
+       "p": "",
+       "out": false
+      },
+      {
+       "p": "/a",
+       "out": false
+      },
+      {
+       "p": "a\\b",
+       "out": false
+      },
+      {
+       "p": "../x",
+       "out": false
+      },
+      {
+       "p": "./x",
+       "out": false
+      },
+      {
+       "p": "a/../b",
+       "out": false
+      },
+      {
+       "p": "a/./b",
+       "out": false
+      },
+      {
+       "p": "C:x",
+       "out": false
+      },
+      {
+       "p": "a/b.js",
+       "out": false
+      },
+      {
+       "p": ".hidden/x.js",
+       "out": false
+      },
+      {
+       "p": "a/.b.js",
+       "out": false
+      },
+      {
+       "p": "x.html",
+       "out": false
+      },
+      {
+       "p": "https://x.js",
+       "out": false
+      },
+      {
+       "p": "a/b.mjs",
+       "out": true
+      },
+      {
+       "p": "a/.b.mjs",
+       "out": false
+      },
+      {
+       "p": "a.mjs",
+       "out": true
+      },
+      {
+       "p": "a.js",
+       "out": false
+      },
+      {
+       "p": null,
+       "out": false
+      },
+      {
+       "p": 5,
+       "out": false
+      },
+      {
+       "p": "voice/char #1.mp3",
+       "out": false
+      }
+     ],
+     "stable": [
+      {
+       "v": [],
+       "out": []
+      },
+      {
+       "v": [
+        "b",
+        "a",
+        "b",
+        3,
+        "",
+        null,
+        "c"
+       ],
+       "out": [
+        "a",
+        "b",
+        "c"
+       ]
+      },
+      {
+       "v": "x",
+       "out": []
+      },
+      {
+       "v": null,
+       "out": []
+      },
+      {
+       "v": [
+        "a"
+       ],
+       "out": [
+        "a"
+       ]
+      }
+     ]
+    },
+    "assets": [
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json"
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "container": "packs/r.spresources",
+        "manifest": "packs/m.json",
+        "serverPolicy": "serve",
+        "verify": "sha256"
+       }
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "serverPolicy": "cache-only",
+       "verify": "sha256"
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "container": "packs/r.spresources",
+        "manifest": "packs/m.json",
+        "serverPolicy": "cache-only",
+        "verify": "sha256"
+       }
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "container": "packs/r.spresources",
+        "manifest": "packs/m.json",
+        "serverPolicy": "serve",
+        "verify": "sha256",
+        "mirrors": [
+         {
+          "id": "m1",
+          "base": "https://cdn.example.com/pack/",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": []
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_SHAPE",
+       "detail": "assets.mirrors must be a non-empty array of { id, base, sha256 } (drop the key instead of sending [])"
+      }
+     },
+     {
+      "input": null,
+      "out": {
+       "ok": false,
+       "error": "ASSETS_DECL_BAD_SHAPE",
+       "detail": "assets must be an object: { container, manifest, serverPolicy?, verify? }"
+      }
+     },
+     {
+      "input": "x",
+      "out": {
+       "ok": false,
+       "error": "ASSETS_DECL_BAD_SHAPE",
+       "detail": "assets must be an object: { container, manifest, serverPolicy?, verify? }"
+      }
+     },
+     {
+      "input": {
+       "container": "/packs/r.spresources",
+       "manifest": "packs/m.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_BAD_CONTAINER",
+       "detail": "assets.container must be a relative path inside the pack (no absolute paths, no \"..\")"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/../r.spresources",
+       "manifest": "packs/m.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_BAD_CONTAINER",
+       "detail": "assets.container must be a relative path inside the pack (no absolute paths, no \"..\")"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "extra": 1
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_UNKNOWN_FIELD",
+       "detail": "assets: \"extra\" is not a declared field (container, manifest, serverPolicy, verify, mirrors)"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.json",
+       "manifest": "packs/m.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_BAD_CONTAINER",
+       "detail": "assets.container must name a \".spresources\" file (e.g. \"packs/resources-0.1.0.spresources\")"
+      }
+     },
+     {
+      "input": {
+       "container": ".spresources",
+       "manifest": "packs/m.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_BAD_CONTAINER",
+       "detail": "assets.container must name a \".spresources\" file (e.g. \"packs/resources-0.1.0.spresources\")"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.txt"
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_BAD_MANIFEST",
+       "detail": "assets.manifest must name a .json file — it is the flat file table the client validates"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "serverPolicy": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_BAD_SERVER_POLICY",
+       "detail": "assets.serverPolicy must be one of: serve, cache-only"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "verify": "md5"
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_BAD_VERIFY",
+       "detail": "assets.verify must be one of: sha256"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_SHAPE",
+       "detail": "assets.mirrors must be a non-empty array of { id, base, sha256 } (drop the key instead of sending [])"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_DUPLICATE_ID",
+       "detail": "assets.mirrors[1].id \"m1\" is declared twice (one id, one mirror: the second one is unreachable and the ordering would be ambiguous)"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "http://x/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_BASE",
+       "detail": "assets.mirrors[0].base must be an absolute \"https://\" URL with a host, no credentials, no query and no fragment — this channel fetches from the AUTHOR's own CDN, and https is the only protocol it will speak (http: / data: / file: / protocol-relative all refuse)"
+      }
+     }
+    ],
+    "mirrors": [
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": []
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_SHAPE",
+       "detail": "assets.mirrors must be a non-empty array of { id, base, sha256 } (drop the key instead of sending [])"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "container": "packs/r.spresources",
+        "manifest": "packs/m.json",
+        "serverPolicy": "serve",
+        "verify": "sha256",
+        "mirrors": [
+         {
+          "id": "m1",
+          "base": "https://cdn.example.com/pack/",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_DUPLICATE_ID",
+       "detail": "assets.mirrors[1].id \"m1\" is declared twice (one id, one mirror: the second one is unreachable and the ordering would be ambiguous)"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+         "id": "m2",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "container": "packs/r.spresources",
+        "manifest": "packs/m.json",
+        "serverPolicy": "serve",
+        "verify": "sha256",
+        "mirrors": [
+         {
+          "id": "m1",
+          "base": "https://cdn.example.com/pack/",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         },
+         {
+          "id": "m2",
+          "base": "https://cdn.example.com/pack/",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+         "id": "m2",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+         "id": "m3",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+         "id": "m4",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+         "id": "m5",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_TOO_MANY",
+       "detail": "assets.mirrors declares 5 mirrors; at most 4 — the loader tries them in order, so a fifth one only ever costs time"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_SHAPE",
+       "detail": "assets.mirrors must be a non-empty array of { id, base, sha256 } (drop the key instead of sending [])"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        5
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_SHAPE",
+       "detail": "assets.mirrors[0] must be an object: { id, base, sha256 }"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+         "extra": 1
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_UNKNOWN_FIELD",
+       "detail": "assets.mirrors[0]: \"extra\" is not a field of a mirror entry (id, base, sha256)"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "Bad",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_ID",
+       "detail": "assets.mirrors[0].id must be a short lowercase id (a letter first, then a-z 0-9 _ -, at most 32) — it is the only name sources(ctx) is allowed to talk about"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_BASE",
+       "detail": "assets.mirrors[0].base must be a string of at most 512 characters ending in \"/\" — the container is fetched as <base><its file name inside the pack>, so a missing slash builds an address that looks right and never resolves"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "http://cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_BASE",
+       "detail": "assets.mirrors[0].base must be an absolute \"https://\" URL with a host, no credentials, no query and no fragment — this channel fetches from the AUTHOR's own CDN, and https is the only protocol it will speak (http: / data: / file: / protocol-relative all refuse)"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/?x=1",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_BASE",
+       "detail": "assets.mirrors[0].base must be a string of at most 512 characters ending in \"/\" — the container is fetched as <base><its file name inside the pack>, so a missing slash builds an address that looks right and never resolves"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://user:pw@cdn.example.com/pack/",
+         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_BASE",
+       "detail": "assets.mirrors[0].base must be an absolute \"https://\" URL with a host, no credentials, no query and no fragment — this channel fetches from the AUTHOR's own CDN, and https is the only protocol it will speak (http: / data: / file: / protocol-relative all refuse)"
+      }
+     },
+     {
+      "input": {
+       "container": "packs/r.spresources",
+       "manifest": "packs/m.json",
+       "mirrors": [
+        {
+         "id": "m1",
+         "base": "https://cdn.example.com/pack/",
+         "sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "ASSETS_MIRROR_BAD_DIGEST",
+       "detail": "assets.mirrors[0].sha256 must be a 64-character lowercase hex sha256 of the container bytes that base serves — the loader compares it with the digest it computed from the pack's own container and drops any mirror that does not match"
+      }
+     }
+    ]
+   },
+   "outs": {
+    "paths": "{\"asset\":[{\"out\":true,\"p\":\"a/b.png\"},{\"out\":false,\"p\":\"\"},{\"out\":false,\"p\":\"/a\"},{\"out\":false,\"p\":\"a\\\\b\"},{\"out\":false,\"p\":\"../x\"},{\"out\":false,\"p\":\"./x\"},{\"out\":false,\"p\":\"a/../b\"},{\"out\":false,\"p\":\"a/./b\"},{\"out\":false,\"p\":\"C:x\"},{\"out\":true,\"p\":\"a/b.js\"},{\"out\":true,\"p\":\".hidden/x.js\"},{\"out\":true,\"p\":\"a/.b.js\"},{\"out\":true,\"p\":\"x.html\"},{\"out\":true,\"p\":\"https://x.js\"},{\"out\":true,\"p\":\"a/b.mjs\"},{\"out\":true,\"p\":\"a/.b.mjs\"},{\"out\":true,\"p\":\"a.mjs\"},{\"out\":true,\"p\":\"a.js\"},{\"out\":false,\"p\":null},{\"out\":false,\"p\":0x4014000000000000},{\"out\":true,\"p\":\"voice/char #1.mp3\"}],\"module\":[{\"out\":false,\"p\":\"a/b.png\"},{\"out\":false,\"p\":\"\"},{\"out\":false,\"p\":\"/a\"},{\"out\":false,\"p\":\"a\\\\b\"},{\"out\":false,\"p\":\"../x\"},{\"out\":false,\"p\":\"./x\"},{\"out\":false,\"p\":\"a/../b\"},{\"out\":false,\"p\":\"a/./b\"},{\"out\":false,\"p\":\"C:x\"},{\"out\":true,\"p\":\"a/b.js\"},{\"out\":false,\"p\":\".hidden/x.js\"},{\"out\":false,\"p\":\"a/.b.js\"},{\"out\":false,\"p\":\"x.html\"},{\"out\":false,\"p\":\"https://x.js\"},{\"out\":false,\"p\":\"a/b.mjs\"},{\"out\":false,\"p\":\"a/.b.mjs\"},{\"out\":false,\"p\":\"a.mjs\"},{\"out\":true,\"p\":\"a.js\"},{\"out\":false,\"p\":null},{\"out\":false,\"p\":0x4014000000000000},{\"out\":false,\"p\":\"voice/char #1.mp3\"}],\"relative\":[{\"out\":true,\"p\":\"a/b.png\"},{\"out\":false,\"p\":\"\"},{\"out\":false,\"p\":\"/a\"},{\"out\":false,\"p\":\"a\\\\b\"},{\"out\":false,\"p\":\"../x\"},{\"out\":false,\"p\":\"./x\"},{\"out\":false,\"p\":\"a/../b\"},{\"out\":false,\"p\":\"a/./b\"},{\"out\":false,\"p\":\"C:x\"},{\"out\":true,\"p\":\"a/b.js\"},{\"out\":true,\"p\":\".hidden/x.js\"},{\"out\":true,\"p\":\"a/.b.js\"},{\"out\":true,\"p\":\"x.html\"},{\"out\":true,\"p\":\"https://x.js\"},{\"out\":true,\"p\":\"a/b.mjs\"},{\"out\":true,\"p\":\"a/.b.mjs\"},{\"out\":true,\"p\":\"a.mjs\"},{\"out\":true,\"p\":\"a.js\"},{\"out\":false,\"p\":null},{\"out\":false,\"p\":0x4014000000000000},{\"out\":true,\"p\":\"voice/char #1.mp3\"}],\"serverModule\":[{\"out\":false,\"p\":\"a/b.png\"},{\"out\":false,\"p\":\"\"},{\"out\":false,\"p\":\"/a\"},{\"out\":false,\"p\":\"a\\\\b\"},{\"out\":false,\"p\":\"../x\"},{\"out\":false,\"p\":\"./x\"},{\"out\":false,\"p\":\"a/../b\"},{\"out\":false,\"p\":\"a/./b\"},{\"out\":false,\"p\":\"C:x\"},{\"out\":false,\"p\":\"a/b.js\"},{\"out\":false,\"p\":\".hidden/x.js\"},{\"out\":false,\"p\":\"a/.b.js\"},{\"out\":false,\"p\":\"x.html\"},{\"out\":false,\"p\":\"https://x.js\"},{\"out\":true,\"p\":\"a/b.mjs\"},{\"out\":false,\"p\":\"a/.b.mjs\"},{\"out\":true,\"p\":\"a.mjs\"},{\"out\":false,\"p\":\"a.js\"},{\"out\":false,\"p\":null},{\"out\":false,\"p\":0x4014000000000000},{\"out\":false,\"p\":\"voice/char #1.mp3\"}],\"stable\":[{\"out\":[],\"v\":[]},{\"out\":[\"a\",\"b\",\"c\"],\"v\":[\"b\",\"a\",\"b\",0x4008000000000000,\"\",null,\"c\"]},{\"out\":[],\"v\":\"x\"},{\"out\":[],\"v\":null},{\"out\":[\"a\"],\"v\":[\"a\"]}]}",
+    "assets": "[{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\"},\"out\":{\"decl\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"serverPolicy\":\"serve\",\"verify\":\"sha256\"},\"ok\":true}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"serverPolicy\":\"cache-only\",\"verify\":\"sha256\"},\"out\":{\"decl\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"serverPolicy\":\"cache-only\",\"verify\":\"sha256\"},\"ok\":true}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"decl\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}],\"serverPolicy\":\"serve\",\"verify\":\"sha256\"},\"ok\":true}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[]},\"out\":{\"detail\":\"assets.mirrors must be a non-empty array of { id, base, sha256 } (drop the key instead of sending [])\",\"error\":\"ASSETS_MIRROR_BAD_SHAPE\",\"ok\":false}},{\"input\":null,\"out\":{\"detail\":\"assets must be an object: { container, manifest, serverPolicy?, verify? }\",\"error\":\"ASSETS_DECL_BAD_SHAPE\",\"ok\":false}},{\"input\":\"x\",\"out\":{\"detail\":\"assets must be an object: { container, manifest, serverPolicy?, verify? }\",\"error\":\"ASSETS_DECL_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"container\":\"/packs/r.spresources\",\"manifest\":\"packs/m.json\"},\"out\":{\"detail\":\"assets.container must be a relative path inside the pack (no absolute paths, no \\\"..\\\")\",\"error\":\"ASSETS_BAD_CONTAINER\",\"ok\":false}},{\"input\":{\"container\":\"packs/../r.spresources\",\"manifest\":\"packs/m.json\"},\"out\":{\"detail\":\"assets.container must be a relative path inside the pack (no absolute paths, no \\\"..\\\")\",\"error\":\"ASSETS_BAD_CONTAINER\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"extra\":0x3ff0000000000000,\"manifest\":\"packs/m.json\"},\"out\":{\"detail\":\"assets: \\\"extra\\\" is not a declared field (container, manifest, serverPolicy, verify, mirrors)\",\"error\":\"ASSETS_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.json\",\"manifest\":\"packs/m.json\"},\"out\":{\"detail\":\"assets.container must name a \\\".spresources\\\" file (e.g. \\\"packs/resources-0.1.0.spresources\\\")\",\"error\":\"ASSETS_BAD_CONTAINER\",\"ok\":false}},{\"input\":{\"container\":\".spresources\",\"manifest\":\"packs/m.json\"},\"out\":{\"detail\":\"assets.container must name a \\\".spresources\\\" file (e.g. \\\"packs/resources-0.1.0.spresources\\\")\",\"error\":\"ASSETS_BAD_CONTAINER\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.txt\"},\"out\":{\"detail\":\"assets.manifest must name a .json file — it is the flat file table the client validates\",\"error\":\"ASSETS_BAD_MANIFEST\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"serverPolicy\":\"x\"},\"out\":{\"detail\":\"assets.serverPolicy must be one of: serve, cache-only\",\"error\":\"ASSETS_BAD_SERVER_POLICY\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"verify\":\"md5\"},\"out\":{\"detail\":\"assets.verify must be one of: sha256\",\"error\":\"ASSETS_BAD_VERIFY\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":\"x\"},\"out\":{\"detail\":\"assets.mirrors must be a non-empty array of { id, base, sha256 } (drop the key instead of sending [])\",\"error\":\"ASSETS_MIRROR_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors[1].id \\\"m1\\\" is declared twice (one id, one mirror: the second one is unreachable and the ordering would be ambiguous)\",\"error\":\"ASSETS_MIRROR_DUPLICATE_ID\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"http://x/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors[0].base must be an absolute \\\"https://\\\" URL with a host, no credentials, no query and no fragment — this channel fetches from the AUTHOR's own CDN, and https is the only protocol it will speak (http: / data: / file: / protocol-relative all refuse)\",\"error\":\"ASSETS_MIRROR_BAD_BASE\",\"ok\":false}}]",
+    "mirrors": "[{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[]},\"out\":{\"detail\":\"assets.mirrors must be a non-empty array of { id, base, sha256 } (drop the key instead of sending [])\",\"error\":\"ASSETS_MIRROR_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"decl\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}],\"serverPolicy\":\"serve\",\"verify\":\"sha256\"},\"ok\":true}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors[1].id \\\"m1\\\" is declared twice (one id, one mirror: the second one is unreachable and the ordering would be ambiguous)\",\"error\":\"ASSETS_MIRROR_DUPLICATE_ID\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m2\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"decl\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m2\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}],\"serverPolicy\":\"serve\",\"verify\":\"sha256\"},\"ok\":true}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m2\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m3\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m4\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m5\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors declares 5 mirrors; at most 4 — the loader tries them in order, so a fifth one only ever costs time\",\"error\":\"ASSETS_MIRROR_TOO_MANY\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":\"x\"},\"out\":{\"detail\":\"assets.mirrors must be a non-empty array of { id, base, sha256 } (drop the key instead of sending [])\",\"error\":\"ASSETS_MIRROR_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[0x4014000000000000]},\"out\":{\"detail\":\"assets.mirrors[0] must be an object: { id, base, sha256 }\",\"error\":\"ASSETS_MIRROR_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"extra\":0x3ff0000000000000,\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors[0]: \\\"extra\\\" is not a field of a mirror entry (id, base, sha256)\",\"error\":\"ASSETS_MIRROR_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"Bad\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors[0].id must be a short lowercase id (a letter first, then a-z 0-9 _ -, at most 32) — it is the only name sources(ctx) is allowed to talk about\",\"error\":\"ASSETS_MIRROR_BAD_ID\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors[0].base must be a string of at most 512 characters ending in \\\"/\\\" — the container is fetched as <base><its file name inside the pack>, so a missing slash builds an address that looks right and never resolves\",\"error\":\"ASSETS_MIRROR_BAD_BASE\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"http://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors[0].base must be an absolute \\\"https://\\\" URL with a host, no credentials, no query and no fragment — this channel fetches from the AUTHOR's own CDN, and https is the only protocol it will speak (http: / data: / file: / protocol-relative all refuse)\",\"error\":\"ASSETS_MIRROR_BAD_BASE\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/?x=1\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors[0].base must be a string of at most 512 characters ending in \\\"/\\\" — the container is fetched as <base><its file name inside the pack>, so a missing slash builds an address that looks right and never resolves\",\"error\":\"ASSETS_MIRROR_BAD_BASE\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://user:pw@cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]},\"out\":{\"detail\":\"assets.mirrors[0].base must be an absolute \\\"https://\\\" URL with a host, no credentials, no query and no fragment — this channel fetches from the AUTHOR's own CDN, and https is the only protocol it will speak (http: / data: / file: / protocol-relative all refuse)\",\"error\":\"ASSETS_MIRROR_BAD_BASE\",\"ok\":false}},{\"input\":{\"container\":\"packs/r.spresources\",\"manifest\":\"packs/m.json\",\"mirrors\":[{\"base\":\"https://cdn.example.com/pack/\",\"id\":\"m1\",\"sha256\":\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"}]},\"out\":{\"detail\":\"assets.mirrors[0].sha256 must be a 64-character lowercase hex sha256 of the container bytes that base serves — the loader compares it with the digest it computed from the pack's own container and drops any mirror that does not match\",\"error\":\"ASSETS_MIRROR_BAD_DIGEST\",\"ok\":false}}]"
+   }
+  }
+ ]
+}

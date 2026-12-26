@@ -1,0 +1,353 @@
+{
+ "checks": [
+  {
+   "name": "modcomponents",
+   "ids": [
+    "game.bondStrip",
+    "game.hud.topBar",
+    "game.shopCard",
+    "loadout.detail",
+    "lobby.modPicker",
+    "lobby.modManager",
+    "room.modManager",
+    "briefing.bonds",
+    "briefing.banned",
+    "sweep.bonds"
+   ],
+   "modes": [
+    "wrap",
+    "replace"
+   ],
+   "spec": {
+    "cases": [
+     {
+      "name": "plain",
+      "component": "game.bondStrip",
+      "props": {
+       "a": 1
+      },
+      "sets": []
+     },
+     {
+      "name": "oneWrap",
+      "component": "game.bondStrip",
+      "props": {
+       "a": 1
+      },
+      "sets": [
+       {
+        "id": "game.bondStrip",
+        "links": [
+         {
+          "pack": "p1",
+          "panel": "n1",
+          "mode": "wrap",
+          "wrap": "tag",
+          "tag": "w1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "replace",
+      "component": "game.hud.topBar",
+      "props": {
+       "x": "y"
+      },
+      "sets": [
+       {
+        "id": "game.hud.topBar",
+        "links": [
+         {
+          "pack": "p2",
+          "panel": "n2",
+          "mode": "replace",
+          "wrap": "tag",
+          "tag": "r1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "two",
+      "component": "game.hud.topBar",
+      "props": {
+       "a": 0
+      },
+      "sets": [
+       {
+        "id": "game.hud.topBar",
+        "links": [
+         {
+          "pack": "p1",
+          "panel": "n1",
+          "mode": "wrap",
+          "wrap": "tag",
+          "tag": "w1"
+         },
+         {
+          "pack": "p2",
+          "panel": "n2",
+          "mode": "replace",
+          "wrap": "tag",
+          "tag": "r2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "wrapThrows",
+      "component": "game.shopCard",
+      "props": {},
+      "sets": [
+       {
+        "id": "game.shopCard",
+        "links": [
+         {
+          "pack": "p3",
+          "panel": "n3",
+          "mode": "wrap",
+          "wrap": "throws",
+          "tag": "t1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "nonFn",
+      "component": "game.shopCard",
+      "props": {},
+      "sets": [
+       {
+        "id": "game.shopCard",
+        "links": [
+         {
+          "pack": "p3",
+          "panel": "n3",
+          "mode": "replace",
+          "wrap": "nonfn",
+          "tag": "t2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "renderThrows",
+      "component": "loadout.detail",
+      "props": {
+       "d": 1
+      },
+      "sets": [
+       {
+        "id": "loadout.detail",
+        "links": [
+         {
+          "pack": "p4",
+          "panel": "n4",
+          "mode": "wrap",
+          "wrap": "renderThrows",
+          "tag": "t3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "rendersNull",
+      "component": "loadout.detail",
+      "props": {},
+      "sets": [
+       {
+        "id": "loadout.detail",
+        "links": [
+         {
+          "pack": "p4",
+          "panel": "n4",
+          "mode": "wrap",
+          "wrap": "rendersNull",
+          "tag": "t4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "rendersUndefined",
+      "component": "loadout.detail",
+      "props": {},
+      "sets": [
+       {
+        "id": "loadout.detail",
+        "links": [
+         {
+          "pack": "p4",
+          "panel": "n4",
+          "mode": "wrap",
+          "wrap": "rendersUndefined",
+          "tag": "t5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "innerBadOuterGood",
+      "component": "briefing.bonds",
+      "props": {
+       "m": 1
+      },
+      "sets": [
+       {
+        "id": "briefing.bonds",
+        "links": [
+         {
+          "pack": "p5",
+          "panel": "n5",
+          "mode": "wrap",
+          "wrap": "throws",
+          "tag": "bad"
+         },
+         {
+          "pack": "p6",
+          "panel": "n6",
+          "mode": "wrap",
+          "wrap": "tag",
+          "tag": "outer"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "allBad",
+      "component": "briefing.banned",
+      "props": {},
+      "sets": [
+       {
+        "id": "briefing.banned",
+        "links": [
+         {
+          "pack": "p7",
+          "panel": "n7",
+          "mode": "wrap",
+          "wrap": "nonfn",
+          "tag": "nofn"
+         },
+         {
+          "pack": "p8",
+          "panel": "n8",
+          "mode": "replace",
+          "wrap": "rendersNull",
+          "tag": "nil"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "emptyAndStringLinks",
+      "component": "sweep.bonds",
+      "props": {},
+      "sets": [
+       {
+        "id": "sweep.bonds",
+        "links": []
+       },
+       {
+        "id": "game.bondStrip",
+        "links": "x"
+       },
+       {
+        "id": "game.bondStrip",
+        "links": [
+         {
+          "pack": "p9",
+          "panel": "n9",
+          "mode": "wrap",
+          "wrap": "tag",
+          "tag": "w9"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "unknownComponentWithChain",
+      "component": "not.a.component",
+      "props": {},
+      "sets": [
+       {
+        "id": "not.a.component",
+        "links": [
+         {
+          "pack": "p10",
+          "panel": "n10",
+          "mode": "wrap",
+          "wrap": "tag",
+          "tag": "w10"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "lobbyPicker",
+      "component": "lobby.modPicker",
+      "props": {
+       "available": [
+        "a"
+       ],
+       "selected": [
+        "a"
+       ]
+      },
+      "sets": [
+       {
+        "id": "lobby.modPicker",
+        "links": [
+         {
+          "pack": "p11",
+          "panel": "n11",
+          "mode": "wrap",
+          "wrap": "tag",
+          "tag": "w11"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "bad": [
+     [
+      "nope",
+      "fn"
+     ],
+     [
+      "nope",
+      "null"
+     ],
+     [
+      "game.bondStrip",
+      "null"
+     ],
+     [
+      "game.bondStrip",
+      "number"
+     ]
+    ]
+   },
+   "out": "[{\"links\":[],\"out1\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"a\\\":0x3ff0000000000000}}\",\"out2\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"a\\\":0x3ff0000000000000}}\",\"reported\":[],\"sig\":false,\"sigAgain\":false,\"sigEmpty\":false,\"wrapped\":[],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p1\",\"panel\":\"n1\"}],\"out1\":\"{\\\"__wrap\\\":\\\"w1\\\",\\\"orig\\\":{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"a\\\":0x3ff0000000000000}},\\\"props\\\":{\\\"a\\\":0x3ff0000000000000}}\",\"out2\":\"{\\\"__wrap\\\":\\\"w1\\\",\\\"orig\\\":{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"a\\\":0x3ff0000000000000}},\\\"props\\\":{\\\"a\\\":0x3ff0000000000000}}\",\"reported\":[],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"game.bondStrip\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"replace\",\"pack\":\"p2\",\"panel\":\"n2\"}],\"out1\":\"{\\\"__wrap\\\":\\\"r1\\\",\\\"orig\\\":null,\\\"props\\\":{\\\"x\\\":\\\"y\\\"}}\",\"out2\":\"{\\\"__wrap\\\":\\\"r1\\\",\\\"orig\\\":null,\\\"props\\\":{\\\"x\\\":\\\"y\\\"}}\",\"reported\":[],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"game.hud.topBar\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p1\",\"panel\":\"n1\"},{\"mode\":\"replace\",\"pack\":\"p2\",\"panel\":\"n2\"}],\"out1\":\"{\\\"__wrap\\\":\\\"r2\\\",\\\"orig\\\":null,\\\"props\\\":{\\\"a\\\":0x0000000000000000}}\",\"out2\":\"{\\\"__wrap\\\":\\\"r2\\\",\\\"orig\\\":null,\\\"props\\\":{\\\"a\\\":0x0000000000000000}}\",\"reported\":[],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"game.hud.topBar\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p3\",\"panel\":\"n3\"}],\"out1\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"out2\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"reported\":[[\"CLIENT_WRAP_THREW\",\"panel \\\"p3/n3\\\" wraps \\\"game.shopCard\\\" and its wrap(ctx) threw: boom t1 — this render falls back to the chain below it (for the innermost link: the engine's own component)\"]],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"game.shopCard\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"replace\",\"pack\":\"p3\",\"panel\":\"n3\"}],\"out1\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"out2\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"reported\":[[\"CLIENT_WRAP_NO_RENDER\",\"panel \\\"p3/n3\\\" replaces \\\"game.shopCard\\\" and its wrap(ctx) returned number instead of a function (orig) => vnode — this render falls back to the chain below it (for the innermost link: the engine's own component)\"]],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"game.shopCard\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p4\",\"panel\":\"n4\"}],\"out1\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"d\\\":0x3ff0000000000000}}\",\"out2\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"d\\\":0x3ff0000000000000}}\",\"reported\":[[\"CLIENT_WRAP_THREW\",\"panel \\\"p4/n4\\\" wraps \\\"loadout.detail\\\" and rendering the wrapper threw: render t3 — this render falls back to the chain below it (for the innermost link: the engine's own component)\"]],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"loadout.detail\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p4\",\"panel\":\"n4\"}],\"out1\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"out2\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"reported\":[[\"CLIENT_WRAP_NO_RENDER\",\"panel \\\"p4/n4\\\" wraps \\\"loadout.detail\\\" and the wrapper rendered nothing (null / undefined) — this render falls back to the chain below it (for the innermost link: the engine's own component)\"]],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"loadout.detail\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p4\",\"panel\":\"n4\"}],\"out1\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"out2\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"reported\":[[\"CLIENT_WRAP_NO_RENDER\",\"panel \\\"p4/n4\\\" wraps \\\"loadout.detail\\\" and the wrapper rendered nothing (null / undefined) — this render falls back to the chain below it (for the innermost link: the engine's own component)\"]],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"loadout.detail\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p5\",\"panel\":\"n5\"},{\"mode\":\"wrap\",\"pack\":\"p6\",\"panel\":\"n6\"}],\"out1\":\"{\\\"__wrap\\\":\\\"outer\\\",\\\"orig\\\":{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"m\\\":0x3ff0000000000000}},\\\"props\\\":{\\\"m\\\":0x3ff0000000000000}}\",\"out2\":\"{\\\"__wrap\\\":\\\"outer\\\",\\\"orig\\\":{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"m\\\":0x3ff0000000000000}},\\\"props\\\":{\\\"m\\\":0x3ff0000000000000}}\",\"reported\":[[\"CLIENT_WRAP_THREW\",\"panel \\\"p5/n5\\\" wraps \\\"briefing.bonds\\\" and its wrap(ctx) threw: boom bad — this render falls back to the chain below it (for the innermost link: the engine's own component)\"]],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"briefing.bonds\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p7\",\"panel\":\"n7\"},{\"mode\":\"replace\",\"pack\":\"p8\",\"panel\":\"n8\"}],\"out1\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"out2\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"reported\":[[\"CLIENT_WRAP_NO_RENDER\",\"panel \\\"p7/n7\\\" wraps \\\"briefing.banned\\\" and its wrap(ctx) returned number instead of a function (orig) => vnode — this render falls back to the chain below it (for the innermost link: the engine's own component)\"],[\"CLIENT_WRAP_NO_RENDER\",\"panel \\\"p8/n8\\\" replaces \\\"briefing.banned\\\" and the wrapper rendered nothing (null / undefined) — this render falls back to the chain below it (for the innermost link: the engine's own component)\"]],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"briefing.banned\"],\"wrappedEmpty\":[]},{\"links\":[],\"out1\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"out2\":\"{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{}}\",\"reported\":[],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"game.bondStrip\"],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p10\",\"panel\":\"n10\"}],\"out1\":\"n/a\",\"out2\":\"n/a\",\"reported\":[],\"sig\":false,\"sigAgain\":false,\"sigEmpty\":false,\"wrapped\":[],\"wrappedEmpty\":[]},{\"links\":[{\"mode\":\"wrap\",\"pack\":\"p11\",\"panel\":\"n11\"}],\"out1\":\"{\\\"__wrap\\\":\\\"w11\\\",\\\"orig\\\":{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"available\\\":[\\\"a\\\"],\\\"selected\\\":[\\\"a\\\"]}},\\\"props\\\":{\\\"available\\\":[\\\"a\\\"],\\\"selected\\\":[\\\"a\\\"]}}\",\"out2\":\"{\\\"__wrap\\\":\\\"w11\\\",\\\"orig\\\":{\\\"__impl\\\":true,\\\"name\\\":\\\"impl\\\",\\\"props\\\":{\\\"available\\\":[\\\"a\\\"],\\\"selected\\\":[\\\"a\\\"]}},\\\"props\\\":{\\\"available\\\":[\\\"a\\\"],\\\"selected\\\":[\\\"a\\\"]}}\",\"reported\":[],\"sig\":true,\"sigAgain\":false,\"sigEmpty\":true,\"wrapped\":[\"lobby.modPicker\"],\"wrappedEmpty\":[]}]",
+   "bad": [
+    "[mod-components] \"nope\" is not a declared engine component (one of: game.bondStrip, game.hud.topBar, game.shopCard, loadout.detail, lobby.modPicker, lobby.modManager, room.modManager, briefing.bonds, briefing.banned, sweep.bonds)",
+    "[mod-components] \"nope\" has no implementation (modComponent(id, impl))",
+    "[mod-components] \"game.bondStrip\" has no implementation (modComponent(id, impl))",
+    "[mod-components] \"game.bondStrip\" has no implementation (modComponent(id, impl))"
+   ]
+  }
+ ]
+}

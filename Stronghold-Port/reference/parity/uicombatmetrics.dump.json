@@ -1,0 +1,55 @@
+{
+ "checks": [
+  {
+   "name": "uicombatmetrics",
+   "out": "{\"cases\":[{\"availableHeight\":0x4078800000000000,\"viewportDocked\":false,\"viewportPanelTop\":0x4018000000000000,\"viewportSpace\":0x408bc00000000000},{\"availableHeight\":0x4057000000000000,\"viewportDocked\":true,\"viewportPanelTop\":0x4018000000000000,\"viewportSpace\":0x408bc00000000000},{\"availableHeight\":0x4072400000000000,\"viewportDocked\":false,\"viewportPanelTop\":0x4018000000000000,\"viewportSpace\":0x408bc00000000000},{\"availableHeight\":0x4072400000000000,\"viewportDocked\":false,\"viewportPanelTop\":0x4018000000000000,\"viewportSpace\":0x408bc00000000000},{\"availableHeight\":0x406a800000000000,\"viewportDocked\":false,\"viewportPanelTop\":0x4055800000000000,\"viewportSpace\":0x408a300000000000},{\"availableHeight\":0x4045000000000000,\"viewportDocked\":true,\"viewportPanelTop\":0x4018000000000000,\"viewportSpace\":0x408bc00000000000},{\"availableHeight\":0x4043000000000000,\"viewportDocked\":true,\"viewportPanelTop\":0x4069c00000000000,\"viewportSpace\":0x4043000000000000}]}",
+   "spec": {
+    "cases": [
+     {
+      "cornerTop": 400,
+      "cornerBottom": 444,
+      "viewportHeight": 900
+     },
+     {
+      "cornerTop": 100,
+      "cornerBottom": 144,
+      "viewportHeight": 900
+     },
+     {
+      "cornerTop": 300,
+      "cornerBottom": 344,
+      "viewportHeight": 900,
+      "rem": 80
+     },
+     {
+      "cornerTop": 300,
+      "cornerBottom": 900,
+      "viewportHeight": 900
+     },
+     {
+      "cornerTop": 300,
+      "cornerBottom": 344,
+      "viewportHeight": 900,
+      "viewportTop": 50,
+      "safeTop": 30,
+      "safeBottom": 20
+     },
+     {
+      "cornerTop": 50,
+      "cornerBottom": 94,
+      "viewportHeight": 900,
+      "rem": 0
+     },
+     {
+      "cornerTop": 300,
+      "cornerBottom": 344,
+      "viewportHeight": 200,
+      "viewportTop": 100,
+      "safeTop": 100,
+      "safeBottom": 50
+     }
+    ]
+   }
+  }
+ ]
+}

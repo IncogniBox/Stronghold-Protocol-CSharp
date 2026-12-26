@@ -1,0 +1,515 @@
+{
+ "items": [
+  {
+   "name": "sanitize.0.owner",
+   "want": "[{\"bounty\":{\"coins\":0x400d99999999999a},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{\"bountyCoins\":0x4008000000000000,\"slot\":\"N\"},\"ownerPlayerId\":\"p1\",\"time\":0x3ff0000000000000},{\"bounty\":{\"coins\":0xc000000000000000},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{},\"ownerPlayerId\":\"p1\"},{\"bounty\":{\"coins\":0x4014000000000000},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{\"bountyId\":\"b1\"},\"ownerPlayerId\":\"p1\"},{\"bounty\":{\"coins\":0x4014000000000000},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{\"bountyCoins\":0x4000000000000000},\"ownerPlayerId\":\"p1\"},{\"bounty\":{\"coins\":\"4.9\"},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{\"bountyCoins\":0x4010000000000000},\"ownerPlayerId\":\"p9\"},{\"bounty\":{\"coins\":0x0000000000000000},\"enemyKey\":\"enemy_1005_yokai\",\"mods\":{},\"ownerPlayerId\":\"p1\"}]"
+  },
+  {
+   "name": "sanitize.0.none",
+   "want": "[{\"bounty\":{\"coins\":0x400d99999999999a},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{\"bountyCoins\":0x4008000000000000,\"slot\":\"N\"},\"time\":0x3ff0000000000000},{\"bounty\":{\"coins\":0xc000000000000000},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{}},{\"bounty\":{\"coins\":0x4014000000000000},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{\"bountyId\":\"b1\"}},{\"bounty\":{\"coins\":0x4014000000000000},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{\"bountyCoins\":0x4000000000000000}},{\"bounty\":{\"coins\":\"4.9\"},\"enemyKey\":\"enemy_1422_lrsldr\",\"mods\":{\"bountyCoins\":0x4010000000000000},\"ownerPlayerId\":\"p9\"},{\"bounty\":{\"coins\":0x0000000000000000},\"enemyKey\":\"enemy_1005_yokai\",\"mods\":{}}]"
+  },
+  {
+   "name": "sanitize.1.owner",
+   "want": "[]"
+  },
+  {
+   "name": "sanitize.1.none",
+   "want": "[]"
+  },
+  {
+   "name": "single.0",
+   "want": "{\"enemyOverrides\":{},\"fieldId\":\"n:p0\",\"flags\":{\"dpInit\":0x4024000000000000,\"dpMax\":0x4058c00000000000,\"dpPerSec\":0x3ff0000000000000,\"layerGainsEnabled\":true},\"kind\":\"normal\",\"modeId\":\"mode_multi_hard\",\"players\":[{\"colOffset\":0x0000000000000000,\"player\":\"p0\",\"side\":\"L\",\"units\":[]}],\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"round\":0x4010000000000000,\"routes\":[{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4028000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4028000000000000,0x4022000000000000],[0x4022000000000000,0x4022000000000000],[0x4022000000000000,0x401c000000000000],[0x4028000000000000,0x401c000000000000],[0x4028000000000000,0x4018000000000000],[0x4022000000000000,0x4018000000000000],[0x4022000000000000,0x4014000000000000],[0x4028000000000000,0x4014000000000000],[0x4028000000000000,0x4010000000000000],[0x4022000000000000,0x4010000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4028000000000000,0x4024000000000000]}],\"seed\":0x41ece63959600000,\"sharedBoss\":null,\"spawns\":[{\"actionIndex\":0x0000000000000000,\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1158_divman\",\"interval\":0x4005555555555555,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"N\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x0000000000000000,\"time\":0x4028000000000000},{\"actionIndex\":0x3ff0000000000000,\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1160_hvyslr\",\"interval\":0x0000000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"E\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":true,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x3ff0000000000000,\"time\":0x402a000000000000},{\"actionIndex\":0x4000000000000000,\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1161_tidmag\",\"interval\":0x0000000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"S\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x4000000000000000,\"time\":0x403d000000000000},{\"actionIndex\":0x4008000000000000,\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1158_divman\",\"interval\":0x4010000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"N\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"upper\",\"start\":[0x4028000000000000,0x4024000000000000]},\"routeIndex\":0x4008000000000000,\"time\":0x4008000000000000}],\"stageId\":\"act1autochess_m01\",\"timeLimit\":0x405b800000000000,\"waveId\":\"act1autochess_04\"}"
+  },
+  {
+   "name": "single.1",
+   "want": "{\"enemyOverrides\":{\"atkMul\":0x3fe999999999999a,\"hpMul\":0x3ff8000000000000},\"fieldId\":\"n:p0\",\"flags\":{\"dpInit\":0x4024000000000000,\"dpMax\":0x4058c00000000000,\"dpPerSec\":0x3ff0000000000000,\"layerGainsEnabled\":true},\"kind\":\"normal\",\"modeId\":\"mode_multi_hard\",\"players\":[{\"colOffset\":0x0000000000000000,\"player\":\"p0\",\"side\":\"L\",\"touched\":true,\"units\":[]}],\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"round\":0x4010000000000000,\"routes\":[{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4028000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4028000000000000,0x4022000000000000],[0x4022000000000000,0x4022000000000000],[0x4022000000000000,0x401c000000000000],[0x4028000000000000,0x401c000000000000],[0x4028000000000000,0x4018000000000000],[0x4022000000000000,0x4018000000000000],[0x4022000000000000,0x4014000000000000],[0x4028000000000000,0x4014000000000000],[0x4028000000000000,0x4010000000000000],[0x4022000000000000,0x4010000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4028000000000000,0x4024000000000000]}],\"seed\":0x41ece63959600000,\"sharedBoss\":null,\"spawns\":[{\"actionIndex\":0x0000000000000000,\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1158_divman\",\"interval\":0x4005555555555555,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"N\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x0000000000000000,\"time\":0x4028000000000000},{\"actionIndex\":0x3ff0000000000000,\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1160_hvyslr\",\"interval\":0x0000000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"E\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":true,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x3ff0000000000000,\"time\":0x402a000000000000},{\"actionIndex\":0x4000000000000000,\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1161_tidmag\",\"interval\":0x0000000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"S\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x4000000000000000,\"time\":0x403d000000000000},{\"actionIndex\":0x4008000000000000,\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1158_divman\",\"interval\":0x4010000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"N\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"upper\",\"start\":[0x4028000000000000,0x4024000000000000]},\"routeIndex\":0x4008000000000000,\"time\":0x4008000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1427_lrnazg\",\"interval\":0x0000000000000000,\"mods\":{},\"ownerPlayerId\":\"p0\",\"routeIndex\":0x0000000000000000,\"time\":0x4058c00000000000}],\"stageId\":\"act1autochess_m01\",\"timeLimit\":0x405b800000000000,\"waveId\":\"act1autochess_04\"}"
+  },
+  {
+   "name": "single.2",
+   "want": "{\"enemyOverrides\":{},\"fieldId\":\"n:p0\",\"flags\":{\"dpInit\":0x4024000000000000,\"dpMax\":0x4058c00000000000,\"dpPerSec\":0x3ff0000000000000,\"layerGainsEnabled\":true},\"kind\":\"normal\",\"modeId\":\"mode_multi_hard\",\"players\":[{\"colOffset\":0x0000000000000000,\"player\":\"p0\",\"side\":\"L\",\"units\":[]}],\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"round\":0x4010000000000000,\"routes\":[{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4028000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4020000000000000],[0x4028000000000000,0x4020000000000000],[0x4028000000000000,0x4014000000000000],[0x4022000000000000,0x4014000000000000],[0x4022000000000000,0x4010000000000000],[0x4028000000000000,0x4010000000000000],[0x4028000000000000,0x4008000000000000],[0x4022000000000000,0x4008000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4028000000000000,0x4022000000000000],[0x4022000000000000,0x4022000000000000],[0x4022000000000000,0x401c000000000000],[0x4028000000000000,0x401c000000000000],[0x4028000000000000,0x4018000000000000],[0x4022000000000000,0x4018000000000000],[0x4022000000000000,0x4014000000000000],[0x4028000000000000,0x4014000000000000],[0x4028000000000000,0x4010000000000000],[0x4022000000000000,0x4010000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4028000000000000,0x4024000000000000]}],\"seed\":0x41ece63959600000,\"sharedBoss\":null,\"spawns\":[{\"actionIndex\":0x0000000000000000,\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1158_divman\",\"interval\":0x0000000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"N\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x0000000000000000,\"time\":0x4028000000000000},{\"actionIndex\":0x0000000000000000,\"count\":0x4000000000000000,\"enemyKey\":\"enemy_1158_divman\",\"interval\":0x3ff999999999999a,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"N\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x0000000000000000,\"time\":0x4030cccccccccccd},{\"actionIndex\":0x3ff0000000000000,\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1160_hvyslr\",\"interval\":0x0000000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"E\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":true,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x3ff0000000000000,\"time\":0x402a000000000000},{\"actionIndex\":0x4000000000000000,\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1161_tidmag\",\"interval\":0x0000000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"S\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x4000000000000000,\"time\":0x403d000000000000},{\"actionIndex\":0x4008000000000000,\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1158_divman\",\"interval\":0x4010000000000000,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"N\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"upper\",\"start\":[0x4028000000000000,0x4024000000000000]},\"routeIndex\":0x4008000000000000,\"time\":0x4008000000000000},{\"actionIndex\":0x0000000000000000,\"bounty\":{\"coins\":0x4008000000000000,\"ownerPlayerId\":\"p0\"},\"count\":0x4000000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"interval\":0x3ff999999999999a,\"mods\":{\"atkMul\":0x3ff54bc6a7ef9db2,\"bountyId\":\"bounty:1\",\"hpMul\":0x3ffba5e353f7ced9,\"slot\":\"N\",\"speedMul\":0x3ff0000000000000},\"ownerPlayerId\":\"p0\",\"preview\":{\"boss\":false,\"elite\":false,\"fly\":false,\"gate\":\"lower\",\"start\":[0x4022000000000000,0x4024000000000000]},\"routeIndex\":0x0000000000000000,\"tag\":\"bounty\",\"time\":0x402b333333333333}],\"stageId\":\"act1autochess_m01\",\"timeLimit\":0x405b800000000000,\"waveId\":\"act1autochess_04\"}"
+  },
+  {
+   "name": "finish.0",
+   "want": "{\"deadline\":0x4093480000000000,\"lastResults\":[],\"log\":[],\"players\":[[\"p0\",{\"marks\":null,\"pendingLayerGains\":null}]],\"simErrorLog\":[],\"simErrors\":0x0000000000000000}"
+  },
+  {
+   "name": "finish.1",
+   "want": "{\"deadline\":0x4093480000000000,\"lastResults\":[],\"log\":[],\"players\":[[\"p0\",{\"marks\":null,\"pendingLayerGains\":null}]],\"simErrorLog\":[[\"damage|p1|boom\",{\"battles\":0x4000000000000000,\"count\":0x4000000000000000,\"label\":\"damage\",\"message\":\"boom\",\"stack\":null,\"who\":\"p1\"}],[\"skill||nope\",{\"battles\":0x4000000000000000,\"count\":0x4000000000000000,\"label\":\"skill\",\"message\":\"nope\",\"stack\":\"at x\",\"who\":\"\"}]],\"simErrors\":0x4008000000000000}"
+  },
+  {
+   "name": "finish.2",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[[\"p0\",{\"killed\":0x4008000000000000,\"layerGains\":{\"bond_a\":0x4000000000000000},\"marks\":{\"taunt\":0x3ff0000000000000},\"perfect\":false,\"total\":0x4014000000000000}]],\"log\":[[\"stopClient\"],[\"dirty\",\"p0\"],[\"dirty\",\"p0\"],[\"markPublic\"],[\"later\",0x40a1940000000000]],\"players\":[[\"p0\",{\"marks\":null,\"pendingLayerGains\":{\"bond_a\":0x4000000000000000}}]],\"simErrorLog\":[[\"damage|p0|boom\",{\"battles\":0x3ff0000000000000,\"count\":0x3ff0000000000000,\"label\":\"damage\",\"message\":\"boom\",\"stack\":null,\"who\":\"p0\"}]],\"simErrors\":0x4000000000000000}"
+  },
+  {
+   "name": "finish.3",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[[\"p0\",{\"killed\":0x3ff0000000000000,\"total\":0x3ff0000000000000}]],\"log\":[[\"stopClient\"],[\"dirty\",\"p0\"],[\"markPublic\"],[\"later\",0x4097700000000000],[\"settle\",null,null]],\"players\":[[\"p0\",{\"marks\":null,\"pendingLayerGains\":null}]],\"simErrorLog\":[],\"simErrors\":0x0000000000000000}"
+  },
+  {
+   "name": "finish.4",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[[\"p0\",{\"leaked\":[{\"enemyKey\":\"enemy_1422_lrsldr\"}],\"perfect\":false}],[\"p1\",{\"leaked\":[],\"perfect\":true}]],\"log\":[[\"stopClient\"],[\"dirty\",\"p0\"],[\"dirty\",\"p1\"],[\"markPublic\"],[\"later\",0x4097700000000000],[\"startUnite\",true]],\"players\":[[\"p0\",{\"marks\":null,\"pendingLayerGains\":null}],[\"p1\",{\"marks\":null,\"pendingLayerGains\":null}]],\"simErrorLog\":[],\"simErrors\":0x0000000000000000}"
+  },
+  {
+   "name": "finish.5",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[[\"p0\",{\"leaked\":[],\"perfect\":false}],[\"p1\",{\"leaked\":[],\"perfect\":true}]],\"log\":[[\"stopClient\"],[\"dirty\",\"p0\"],[\"dirty\",\"p1\"],[\"markPublic\"],[\"later\",0x4097700000000000],[\"settle\",null,null]],\"players\":[[\"p0\",{\"marks\":null,\"pendingLayerGains\":null}],[\"p1\",{\"marks\":null,\"pendingLayerGains\":null}]],\"simErrorLog\":[],\"simErrors\":0x0000000000000000}"
+  },
+  {
+   "name": "finish.6",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[[\"p0\",{\"killed\":0x0000000000000000,\"total\":0x0000000000000000}]],\"log\":[[\"stopClient\"],[\"dirty\",\"p0\"],[\"markPublic\"],[\"later\",0x4097700000000000]],\"players\":[[\"p0\",{\"marks\":{\"old\":0x3ff0000000000000},\"pendingLayerGains\":null}]],\"simErrorLog\":[],\"simErrors\":0x0000000000000000}"
+  },
+  {
+   "name": "finish.7",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[[\"p0\",{\"killed\":0x4000000000000000,\"total\":0x4000000000000000}],[\"p1\",{\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]}]],\"log\":[[\"stopClient\"],[\"dirty\",\"p0\"],[\"markPublic\"],[\"later\",0x4097700000000000]],\"players\":[[\"p0\",{\"marks\":null,\"pendingLayerGains\":null}]],\"simErrorLog\":[],\"simErrors\":0x0000000000000000}"
+  }
+ ],
+ "probes": {
+  "sanitize": [
+   {
+    "list": [
+     {
+      "enemyKey": "enemy_1422_lrsldr",
+      "time": 1,
+      "mods": {
+       "slot": "N"
+      },
+      "bounty": {
+       "coins": 3.7
+      }
+     },
+     {
+      "enemyKey": "nope"
+     },
+     null,
+     "str",
+     {
+      "enemyKey": "enemy_1422_lrsldr",
+      "mods": null,
+      "bounty": {
+       "coins": -2
+      }
+     },
+     {
+      "enemyKey": "enemy_1422_lrsldr",
+      "mods": {
+       "bountyId": "b1"
+      },
+      "bounty": {
+       "coins": 5
+      }
+     },
+     {
+      "enemyKey": "enemy_1422_lrsldr",
+      "mods": {
+       "bountyCoins": 2
+      },
+      "bounty": {
+       "coins": 5
+      }
+     },
+     {
+      "enemyKey": "enemy_1422_lrsldr",
+      "ownerPlayerId": "p9",
+      "bounty": {
+       "coins": "4.9"
+      }
+     },
+     {
+      "enemyKey": "enemy_1005_yokai",
+      "bounty": {
+       "coins": 0
+      }
+     }
+    ],
+    "ownerPlayerId": "p1"
+   },
+   {
+    "list": [],
+    "ownerPlayerId": "p1"
+   }
+  ],
+  "single": [
+   {
+    "case": 0,
+    "stageId": "act1autochess_m01",
+    "round": 4,
+    "seed": 12345,
+    "waveKey": "official",
+    "bounties": null,
+    "mutate": false
+   },
+   {
+    "case": 1,
+    "stageId": "act1autochess_m01",
+    "round": 4,
+    "seed": 12345,
+    "waveKey": "overrides",
+    "bounties": null,
+    "mutate": true
+   },
+   {
+    "case": 2,
+    "stageId": "act1autochess_m01",
+    "round": 4,
+    "seed": 12345,
+    "waveKey": "plain",
+    "bounties": [
+     {
+      "id": "bounty:1",
+      "roundsLeft": 1,
+      "card": {
+       "effectId": "eff_a",
+       "name": "悬赏A",
+       "desc": "描述",
+       "tier": 2,
+       "coin": 3,
+       "payout": "kill",
+       "rounds": 1,
+       "multiRound": false,
+       "enemyKey": "enemy_1422_lrsldr",
+       "count": 2
+      }
+     }
+    ],
+    "mutate": false
+   }
+  ],
+  "finish": [
+   {
+    "case": 0,
+    "method": "finish",
+    "phase": "PREP",
+    "timerScale": 1,
+    "runLater": false,
+    "isSolo": false,
+    "variant": false,
+    "deadline": null,
+    "alive": [],
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "n:p0",
+      "players": [
+       "p0"
+      ]
+     }
+    ],
+    "results": {
+     "n:p0": {
+      "errors": 1,
+      "perPlayer": {}
+     }
+    }
+   },
+   {
+    "case": 1,
+    "method": "collect",
+    "phase": "COMBAT",
+    "timerScale": 1,
+    "runLater": false,
+    "isSolo": false,
+    "variant": false,
+    "deadline": null,
+    "alive": [],
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "n:p0",
+      "players": [
+       "p0"
+      ],
+      "errors": [
+       {
+        "label": "damage",
+        "who": "p1",
+        "message": "boom"
+       },
+       {
+        "label": "damage",
+        "who": "p1",
+        "message": "boom"
+       },
+       {
+        "label": "skill",
+        "who": null,
+        "message": "nope",
+        "stack": "at x"
+       },
+       {
+        "label": "skill",
+        "who": "",
+        "message": "nope"
+       },
+       null,
+       "str"
+      ]
+     }
+    ],
+    "results": {
+     "n:p0": {
+      "errors": 3
+     }
+    }
+   },
+   {
+    "case": 2,
+    "method": "finish",
+    "phase": "COMBAT",
+    "timerScale": 1.5,
+    "runLater": false,
+    "isSolo": false,
+    "variant": false,
+    "deadline": null,
+    "alive": [],
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "n:p0",
+      "players": [
+       "p0"
+      ],
+      "errors": [
+       {
+        "label": "damage",
+        "who": "p0",
+        "message": "boom"
+       }
+      ]
+     }
+    ],
+    "results": {
+     "n:p0": {
+      "errors": 2,
+      "perPlayer": {
+       "p0": {
+        "killed": 3,
+        "total": 5,
+        "perfect": false,
+        "layerGains": {
+         "bond_a": 2
+        },
+        "marks": {
+         "taunt": 1
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "case": 3,
+    "method": "finish",
+    "phase": "COMBAT",
+    "timerScale": 1,
+    "runLater": true,
+    "isSolo": true,
+    "variant": false,
+    "deadline": null,
+    "alive": [],
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "n:p0",
+      "players": [
+       "p0"
+      ]
+     }
+    ],
+    "results": {
+     "n:p0": {
+      "perPlayer": {
+       "p0": {
+        "killed": 1,
+        "total": 1
+       }
+      }
+     }
+    }
+   },
+   {
+    "case": 4,
+    "method": "finish",
+    "phase": "COMBAT",
+    "timerScale": 1,
+    "runLater": true,
+    "isSolo": false,
+    "variant": false,
+    "deadline": null,
+    "alive": [
+     "p0",
+     "p1"
+    ],
+    "players": [
+     {
+      "id": "p0",
+      "seat": 1
+     },
+     {
+      "id": "p1",
+      "seat": 2
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "n:p0+n:p1",
+      "players": [
+       "p0",
+       "p1"
+      ]
+     }
+    ],
+    "results": {
+     "n:p0+n:p1": {
+      "perPlayer": {
+       "p0": {
+        "leaked": [
+         {
+          "enemyKey": "enemy_1422_lrsldr"
+         }
+        ],
+        "perfect": false
+       },
+       "p1": {
+        "leaked": [],
+        "perfect": true
+       }
+      }
+     }
+    }
+   },
+   {
+    "case": 5,
+    "method": "finish",
+    "phase": "COMBAT",
+    "timerScale": 1,
+    "runLater": true,
+    "isSolo": false,
+    "variant": false,
+    "deadline": null,
+    "alive": [
+     "p0",
+     "p1"
+    ],
+    "players": [
+     {
+      "id": "p0",
+      "seat": 1
+     },
+     {
+      "id": "p1",
+      "seat": 2
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "n:p0+n:p1",
+      "players": [
+       "p0",
+       "p1"
+      ]
+     }
+    ],
+    "results": {
+     "n:p0+n:p1": {
+      "perPlayer": {
+       "p0": {
+        "leaked": [],
+        "perfect": false
+       },
+       "p1": {
+        "leaked": [],
+        "perfect": true
+       }
+      }
+     }
+    }
+   },
+   {
+    "case": 6,
+    "method": "finish",
+    "phase": "COMBAT",
+    "timerScale": 1,
+    "runLater": false,
+    "isSolo": false,
+    "variant": false,
+    "deadline": null,
+    "alive": [],
+    "players": [
+     {
+      "id": "p0",
+      "marks": {
+       "old": 1
+      }
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "n:p0",
+      "players": [
+       "p0"
+      ]
+     }
+    ],
+    "results": {
+     "n:p0": {
+      "perPlayer": {
+       "p0": {
+        "killed": 0,
+        "total": 0
+       }
+      }
+     }
+    }
+   },
+   {
+    "case": 7,
+    "method": "finish",
+    "phase": "COMBAT",
+    "timerScale": 1,
+    "runLater": false,
+    "isSolo": false,
+    "variant": false,
+    "deadline": null,
+    "alive": [],
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [
+     {
+      "fieldId": "n:p0",
+      "players": [
+       "p0",
+       "p1"
+      ]
+     }
+    ],
+    "results": {
+     "n:p0": {
+      "perPlayer": {
+       "p0": {
+        "killed": 2,
+        "total": 2
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

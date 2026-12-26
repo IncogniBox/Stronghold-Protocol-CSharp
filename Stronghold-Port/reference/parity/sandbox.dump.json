@@ -1,0 +1,113 @@
+{
+ "checks": [
+  {
+   "name": "sandbox",
+   "out": "{\"constants\":\"{\\\"bytes\\\":0x4130000000000000,\\\"files\\\":0x4050000000000000}\",\"resolves\":[{\"out\":\"{\\\"ok\\\":\\\"sp:sdk@1\\\"}\",\"referrer\":\"plugins/x/main.js\",\"specifier\":\"sp:sdk@1\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: sp:sdk@2\\\"}\",\"referrer\":\"plugins/x/main.js\",\"specifier\":\"sp:sdk@2\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: pkg\\\"}\",\"referrer\":\"plugins/x/main.js\",\"specifier\":\"pkg\"},{\"out\":\"{\\\"ok\\\":\\\"a/b.js\\\"}\",\"referrer\":\"a/main.js\",\"specifier\":\"./b.js\"},{\"out\":\"{\\\"ok\\\":\\\"b.js\\\"}\",\"referrer\":\"a/main.js\",\"specifier\":\"../b.js\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: ../../b.js\\\"}\",\"referrer\":\"a/main.js\",\"specifier\":\"../../b.js\"},{\"out\":\"{\\\"ok\\\":\\\"b.js\\\"}\",\"referrer\":\"main.js\",\"specifier\":\"./b.js\"},{\"out\":\"{\\\"ok\\\":\\\"a/b.js\\\"}\",\"referrer\":\"a/main.js\",\"specifier\":\"./x/../b.js\"},{\"out\":\"{\\\"ok\\\":\\\"a/b.js\\\"}\",\"referrer\":\"main.js\",\"specifier\":\"./a/b.js\"},{\"out\":\"{\\\"ok\\\":\\\"a/a.js\\\"}\",\"referrer\":\"a/b/main.js\",\"specifier\":\"../a.js\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: .\\\"}\",\"referrer\":\"main.js\",\"specifier\":\".\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: ./\\\"}\",\"referrer\":\"main.js\",\"specifier\":\"./\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: ./b.txt\\\"}\",\"referrer\":\"main.js\",\"specifier\":\"./b.txt\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: ./.b.js\\\"}\",\"referrer\":\"main.js\",\"specifier\":\"./.b.js\"},{\"out\":\"{\\\"ok\\\":\\\"sub/c.mjs\\\"}\",\"referrer\":\"main.js\",\"specifier\":\"./sub/c.mjs\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: /\\\"}\",\"referrer\":\"main.js\",\"specifier\":\"/\"},{\"out\":\"{\\\"ok\\\":\\\"b.js\\\"}\",\"referrer\":\"a/main.js\",\"specifier\":\"./a/../../b.js\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: ./aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.js\\\"}\",\"referrer\":\"main.js\",\"specifier\":\"./aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.js\"},{\"out\":\"{\\\"ok\\\":\\\"b.js\\\"}\",\"referrer\":\"\",\"specifier\":\"./b.js\"},{\"out\":\"{\\\"code\\\":\\\"PLUGIN_SANDBOX_IMPORT\\\",\\\"err\\\":\\\"PLUGIN_SANDBOX_IMPORT: ../b.js\\\"}\",\"referrer\":\"\",\"specifier\":\"../b.js\"}]}",
+   "spec": {
+    "constants": "{\"bytes\":0x4130000000000000,\"files\":0x4050000000000000}",
+    "resolves": [
+     {
+      "specifier": "sp:sdk@1",
+      "referrer": "plugins/x/main.js",
+      "out": "{\"ok\":\"sp:sdk@1\"}"
+     },
+     {
+      "specifier": "sp:sdk@2",
+      "referrer": "plugins/x/main.js",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: sp:sdk@2\"}"
+     },
+     {
+      "specifier": "pkg",
+      "referrer": "plugins/x/main.js",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: pkg\"}"
+     },
+     {
+      "specifier": "./b.js",
+      "referrer": "a/main.js",
+      "out": "{\"ok\":\"a/b.js\"}"
+     },
+     {
+      "specifier": "../b.js",
+      "referrer": "a/main.js",
+      "out": "{\"ok\":\"b.js\"}"
+     },
+     {
+      "specifier": "../../b.js",
+      "referrer": "a/main.js",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: ../../b.js\"}"
+     },
+     {
+      "specifier": "./b.js",
+      "referrer": "main.js",
+      "out": "{\"ok\":\"b.js\"}"
+     },
+     {
+      "specifier": "./x/../b.js",
+      "referrer": "a/main.js",
+      "out": "{\"ok\":\"a/b.js\"}"
+     },
+     {
+      "specifier": "./a/b.js",
+      "referrer": "main.js",
+      "out": "{\"ok\":\"a/b.js\"}"
+     },
+     {
+      "specifier": "../a.js",
+      "referrer": "a/b/main.js",
+      "out": "{\"ok\":\"a/a.js\"}"
+     },
+     {
+      "specifier": ".",
+      "referrer": "main.js",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: .\"}"
+     },
+     {
+      "specifier": "./",
+      "referrer": "main.js",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: ./\"}"
+     },
+     {
+      "specifier": "./b.txt",
+      "referrer": "main.js",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: ./b.txt\"}"
+     },
+     {
+      "specifier": "./.b.js",
+      "referrer": "main.js",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: ./.b.js\"}"
+     },
+     {
+      "specifier": "./sub/c.mjs",
+      "referrer": "main.js",
+      "out": "{\"ok\":\"sub/c.mjs\"}"
+     },
+     {
+      "specifier": "/",
+      "referrer": "main.js",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: /\"}"
+     },
+     {
+      "specifier": "./a/../../b.js",
+      "referrer": "a/main.js",
+      "out": "{\"ok\":\"b.js\"}"
+     },
+     {
+      "specifier": "./aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.js",
+      "referrer": "main.js",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: ./aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.js\"}"
+     },
+     {
+      "specifier": "./b.js",
+      "referrer": "",
+      "out": "{\"ok\":\"b.js\"}"
+     },
+     {
+      "specifier": "../b.js",
+      "referrer": "",
+      "out": "{\"code\":\"PLUGIN_SANDBOX_IMPORT\",\"err\":\"PLUGIN_SANDBOX_IMPORT: ../b.js\"}"
+     }
+    ]
+   }
+  }
+ ]
+}

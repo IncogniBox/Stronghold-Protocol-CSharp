@@ -1,0 +1,236 @@
+{
+ "checks": [
+  {
+   "name": "fieldwatch",
+   "spec": {
+    "retries": [
+     {
+      "dead": false,
+      "retrying": false,
+      "kind": "fallback",
+      "pref": "auto",
+      "visibility": "visible",
+      "onLine": true,
+      "retries": 0
+     },
+     {
+      "dead": true,
+      "retrying": false,
+      "kind": "fallback",
+      "pref": "auto",
+      "visibility": "visible",
+      "onLine": true,
+      "retries": 0
+     },
+     {
+      "dead": false,
+      "retrying": true,
+      "kind": "fallback",
+      "pref": "auto",
+      "visibility": "visible",
+      "onLine": true,
+      "retries": 0
+     },
+     {
+      "dead": false,
+      "retrying": false,
+      "kind": "engine",
+      "pref": "auto",
+      "visibility": "visible",
+      "onLine": true,
+      "retries": 0
+     },
+     {
+      "dead": false,
+      "retrying": false,
+      "kind": "fallback",
+      "pref": "fallback",
+      "visibility": "visible",
+      "onLine": true,
+      "retries": 0
+     },
+     {
+      "dead": false,
+      "retrying": false,
+      "kind": "fallback",
+      "pref": "auto",
+      "visibility": "hidden",
+      "onLine": true,
+      "retries": 0
+     },
+     {
+      "dead": false,
+      "retrying": false,
+      "kind": "fallback",
+      "pref": "auto",
+      "visibility": "visible",
+      "onLine": false,
+      "retries": 0
+     },
+     {
+      "dead": false,
+      "retrying": false,
+      "kind": "fallback",
+      "pref": "auto",
+      "visibility": "visible",
+      "onLine": null,
+      "retries": 0
+     },
+     {
+      "dead": false,
+      "retrying": false,
+      "kind": "fallback",
+      "pref": "auto",
+      "visibility": "visible",
+      "onLine": true,
+      "retries": 1
+     },
+     {
+      "dead": false,
+      "retrying": false,
+      "kind": "fallback",
+      "pref": "auto",
+      "visibility": "visible",
+      "onLine": true,
+      "retries": 2
+     },
+     {
+      "dead": false,
+      "retrying": false,
+      "kind": "fallback",
+      "pref": "auto",
+      "visibility": "visible",
+      "onLine": true,
+      "retries": 9
+     }
+    ],
+    "skins": [
+     {
+      "prev": {
+       "playerId": "p1",
+       "players": "A"
+      },
+      "next": {
+       "playerId": "p1",
+       "players": "A"
+      }
+     },
+     {
+      "prev": {
+       "playerId": "p1",
+       "players": "A"
+      },
+      "next": {
+       "playerId": "p2",
+       "players": "A"
+      }
+     },
+     {
+      "prev": {
+       "playerId": "p1",
+       "players": "A"
+      },
+      "next": {
+       "playerId": "p1",
+       "players": "B"
+      }
+     },
+     {
+      "prev": {},
+      "next": {
+       "playerId": null
+      }
+     },
+     {
+      "prev": {
+       "playerId": "p1",
+       "players": "A"
+      },
+      "next": {}
+     },
+     {
+      "prev": {
+       "playerId": 0
+      },
+      "next": {
+       "playerId": ""
+      }
+     },
+     {
+      "prev": {
+       "playerId": "p1"
+      },
+      "next": {
+       "playerId": "p1",
+       "players": null
+      }
+     },
+     {
+      "prev": {
+       "players": "A"
+      },
+      "next": {
+       "players": "B"
+      }
+     },
+     {
+      "prev": {
+       "playerId": true
+      },
+      "next": {
+       "playerId": 1
+      }
+     },
+     {
+      "prev": {
+       "playerId": "p1",
+       "players": null
+      },
+      "next": {
+       "playerId": "p1"
+      }
+     }
+    ],
+    "identities": [
+     {
+      "hasMe": true,
+      "hasSkins": true,
+      "me": "p1",
+      "players": "A"
+     },
+     {
+      "hasMe": true,
+      "hasSkins": true,
+      "me": "",
+      "players": "A"
+     },
+     {
+      "hasMe": true,
+      "hasSkins": true,
+      "me": 0,
+      "players": "B"
+     },
+     {
+      "hasMe": true,
+      "hasSkins": false,
+      "me": null,
+      "players": null
+     },
+     {
+      "hasMe": false,
+      "hasSkins": true,
+      "me": "p1",
+      "players": "C"
+     },
+     {
+      "hasMe": false,
+      "hasSkins": false,
+      "me": "p1",
+      "players": "D"
+     }
+    ]
+   },
+   "out": "{\"identities\":[[[\"me\",\"p1\"],[\"skins\",{\"id\":\"A\"}]],[[\"me\",null],[\"skins\",{\"id\":\"A\"}]],[[\"me\",null],[\"skins\",{\"id\":\"B\"}]],[[\"me\",null]],[[\"skins\",{\"id\":\"C\"}]],[]],\"retries\":[true,false,false,false,false,false,false,true,true,false,false],\"skins\":[{\"meChanged\":false,\"meValue\":\"p1\",\"players\":{\"id\":\"A\"},\"skinsChanged\":false},{\"meChanged\":true,\"meValue\":\"p2\",\"players\":{\"id\":\"A\"},\"skinsChanged\":false},{\"meChanged\":false,\"meValue\":\"p1\",\"players\":{\"id\":\"B\"},\"skinsChanged\":true},{\"meChanged\":true,\"meValue\":null,\"players\":null,\"skinsChanged\":false},{\"meChanged\":true,\"meValue\":null,\"players\":null,\"skinsChanged\":true},{\"meChanged\":true,\"meValue\":null,\"players\":null,\"skinsChanged\":false},{\"meChanged\":false,\"meValue\":\"p1\",\"players\":null,\"skinsChanged\":false},{\"meChanged\":false,\"meValue\":null,\"players\":{\"id\":\"B\"},\"skinsChanged\":true},{\"meChanged\":true,\"meValue\":0x3ff0000000000000,\"players\":null,\"skinsChanged\":false},{\"meChanged\":false,\"meValue\":\"p1\",\"players\":null,\"skinsChanged\":false}]}"
+  }
+ ]
+}

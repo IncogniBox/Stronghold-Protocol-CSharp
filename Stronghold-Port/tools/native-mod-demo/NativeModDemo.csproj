@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>NativeModDemo</AssemblyName>
+    <RootNamespace>NativeModDemo</RootNamespace>
+    <OutputPath>..\..\artifacts\native-mod-demo\bin\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="DemoMod.cs" />
+    <ProjectReference Include="..\..\src\Stronghold.Sim\Stronghold.Sim.csproj" />
+  </ItemGroup>
+</Project>

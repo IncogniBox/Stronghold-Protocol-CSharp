@@ -1,0 +1,2000 @@
+{
+ "checks": [
+  {
+   "name": "vxpl.valid2",
+   "out": "{\"valid\":[{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null},{\"descriptor\":false,\"unit\":null}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "good",
+      "e": {
+       "owners": [
+        "my-mod"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "bad-id-e",
+      "e": {
+       "owners": [
+        "my-mod"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       },
+       "id": "bad id"
+      }
+     },
+     {
+      "label": "default-owners",
+      "e": {
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "owners-mismatch",
+      "e": {
+       "owners": [
+        "other"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "owners-invalid",
+      "e": {
+       "owners": [
+        "my-mod",
+        "Bad"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "config-field",
+      "e": {
+       "owners": [
+        "my-mod"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ],
+        "extra": 1
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "index-unit",
+      "e": {
+       "owners": [
+        "my-mod"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         },
+         "char_x_other_1": {}
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "prefab-key",
+      "e": {
+       "owners": [
+        "my-mod"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p2",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "prefab-bad",
+      "e": {
+       "owners": [
+        "my-mod"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "prefab-texture",
+      "e": {
+       "owners": [
+        "my-mod"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [
+          "nope"
+         ],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "no-prefabs",
+      "e": {
+       "owners": [
+        "my-mod"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {
+         "char_x_my_mod_1": {
+          "modes": [],
+          "abilities": [
+           {
+            "key": "p1"
+           }
+          ]
+         }
+        },
+        "skills": {
+         "sk1": {
+          "abilities": [
+           {
+            "mount": "Muzzle"
+           }
+          ]
+         }
+        },
+        "prefabs": {
+         "p_idx": {
+          "follow": 2
+         }
+        }
+       },
+       "prefabs": null,
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     },
+     {
+      "label": "index-empty",
+      "e": {
+       "owners": [
+        "my-mod"
+       ],
+       "config": {
+        "flipbooks": {
+         "run": {
+          "image": "fx/run.png"
+         }
+        },
+        "bind": {
+         "char_x_my_mod_1": {
+          "s1": {
+           "skillStart": "run"
+          }
+         }
+        },
+        "silentPhases": [
+         "attack"
+        ]
+       },
+       "index": {
+        "units": {}
+       },
+       "prefabs": {
+        "p1": {
+         "format": "fx-prefab",
+         "version": 1,
+         "key": "p1",
+         "root": 0,
+         "nodes": [
+          {
+           "id": 0,
+           "name": "root",
+           "parent": null,
+           "active": true
+          }
+         ],
+         "materials": [],
+         "textures": [],
+         "refs": [],
+         "meshes": [],
+         "clips": [],
+         "stats": {}
+        }
+       },
+       "textures": {
+        "t1": {
+         "path": "fx/run.png"
+        }
+       },
+       "images": {
+        "fx/run.png": {
+         "url": "/p/my-mod/abcdef12/fx/run.png"
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxpl.prepare",
+   "out": "{\"cases\":[{\"label\":\"ok\",\"out\":[]},{\"label\":\"checked\",\"out\":[]},{\"label\":\"no-writes\",\"out\":[]},{\"label\":\"bad-hash\",\"out\":[]},{\"label\":\"no-overlay\",\"out\":[]}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "ok",
+      "doc": {
+       "writes": [
+        {
+         "id": "fx1",
+         "ops": [
+          {
+           "effects": {
+            "owners": [
+             "my-mod"
+            ],
+            "config": {
+             "flipbooks": {
+              "run": {
+               "image": "fx/run.png"
+              }
+             },
+             "bind": {
+              "char_x_my_mod_1": {
+               "s1": {
+                "skillStart": "run"
+               }
+              }
+             },
+             "silentPhases": [
+              "attack"
+             ]
+            },
+            "index": {
+             "units": {
+              "char_x_my_mod_1": {
+               "modes": [],
+               "abilities": [
+                {
+                 "key": "p1"
+                }
+               ]
+              }
+             },
+             "skills": {
+              "sk1": {
+               "abilities": [
+                {
+                 "mount": "Muzzle"
+                }
+               ]
+              }
+             },
+             "prefabs": {
+              "p_idx": {
+               "follow": 2
+              }
+             }
+            },
+            "prefabs": {
+             "p1": {
+              "format": "fx-prefab",
+              "version": 1,
+              "key": "p1",
+              "root": 0,
+              "nodes": [
+               {
+                "id": 0,
+                "name": "root",
+                "parent": null,
+                "active": true
+               }
+              ],
+              "materials": [],
+              "textures": [],
+              "refs": [],
+              "meshes": [],
+              "clips": [],
+              "stats": {}
+             }
+            },
+            "textures": {
+             "t1": {
+              "path": "fx/run.png"
+             }
+            },
+            "images": {
+             "fx/run.png": {
+              "url": "/p/my-mod/abcdef12/fx/run.png"
+             }
+            }
+           },
+           "at": [
+            "fx",
+            "fx1"
+           ]
+          },
+          {
+           "effects": {
+            "owners": [
+             "my-mod"
+            ],
+            "config": {
+             "flipbooks": {
+              "run": {
+               "image": "fx/run.png"
+              }
+             },
+             "bind": {
+              "char_x_my_mod_1": {
+               "s1": {
+                "skillStart": "run"
+               }
+              }
+             },
+             "silentPhases": [
+              "attack"
+             ]
+            },
+            "index": {
+             "units": {
+              "char_x_my_mod_1": {
+               "modes": [],
+               "abilities": [
+                {
+                 "key": "p1"
+                }
+               ]
+              }
+             },
+             "skills": {
+              "sk1": {
+               "abilities": [
+                {
+                 "mount": "Muzzle"
+                }
+               ]
+              }
+             },
+             "prefabs": {
+              "p_idx": {
+               "follow": 2
+              }
+             }
+            },
+            "prefabs": {
+             "p1": {
+              "format": "fx-prefab",
+              "version": 1,
+              "key": "p1",
+              "root": 0,
+              "nodes": [
+               {
+                "id": 0,
+                "name": "root",
+                "parent": null,
+                "active": true
+               }
+              ],
+              "materials": [],
+              "textures": [],
+              "refs": [],
+              "meshes": [],
+              "clips": [],
+              "stats": {}
+             }
+            },
+            "textures": {
+             "t1": {
+              "path": "fx/run.png"
+             }
+            },
+            "images": {
+             "fx/run.png": {
+              "url": "/p/my-mod/abcdef12/fx/run.png"
+             }
+            }
+           },
+           "at": [
+            "fx",
+            "fx2"
+           ]
+          },
+          {
+           "other": true,
+           "at": [
+            "fx",
+            "fx1"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "fx2",
+         "ops": []
+        }
+       ],
+       "visual": {
+        "vs": 1,
+        "overlays": [
+         {
+          "id": "fx1",
+          "files": {
+           "fx/run.png": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+           "fx/bad.png": "xyz"
+          }
+         }
+        ]
+       }
+      },
+      "check": false
+     },
+     {
+      "label": "checked",
+      "doc": {
+       "writes": [
+        {
+         "id": "fx1",
+         "ops": [
+          {
+           "effects": {
+            "owners": [
+             "my-mod"
+            ],
+            "config": {
+             "flipbooks": {
+              "run": {
+               "image": "fx/run.png"
+              }
+             },
+             "bind": {
+              "char_x_my_mod_1": {
+               "s1": {
+                "skillStart": "run"
+               }
+              }
+             },
+             "silentPhases": [
+              "attack"
+             ]
+            },
+            "index": {
+             "units": {
+              "char_x_my_mod_1": {
+               "modes": [],
+               "abilities": [
+                {
+                 "key": "p1"
+                }
+               ]
+              }
+             },
+             "skills": {
+              "sk1": {
+               "abilities": [
+                {
+                 "mount": "Muzzle"
+                }
+               ]
+              }
+             },
+             "prefabs": {
+              "p_idx": {
+               "follow": 2
+              }
+             }
+            },
+            "prefabs": {
+             "p1": {
+              "format": "fx-prefab",
+              "version": 1,
+              "key": "p1",
+              "root": 0,
+              "nodes": [
+               {
+                "id": 0,
+                "name": "root",
+                "parent": null,
+                "active": true
+               }
+              ],
+              "materials": [],
+              "textures": [],
+              "refs": [],
+              "meshes": [],
+              "clips": [],
+              "stats": {}
+             }
+            },
+            "textures": {
+             "t1": {
+              "path": "fx/run.png"
+             }
+            },
+            "images": {
+             "fx/run.png": {
+              "url": "/p/my-mod/abcdef12/fx/run.png"
+             }
+            }
+           },
+           "at": [
+            "fx",
+            "fx1"
+           ]
+          },
+          {
+           "effects": {
+            "owners": [
+             "my-mod"
+            ],
+            "config": {
+             "flipbooks": {
+              "run": {
+               "image": "fx/run.png"
+              }
+             },
+             "bind": {
+              "char_x_my_mod_1": {
+               "s1": {
+                "skillStart": "run"
+               }
+              }
+             },
+             "silentPhases": [
+              "attack"
+             ]
+            },
+            "index": {
+             "units": {
+              "char_x_my_mod_1": {
+               "modes": [],
+               "abilities": [
+                {
+                 "key": "p1"
+                }
+               ]
+              }
+             },
+             "skills": {
+              "sk1": {
+               "abilities": [
+                {
+                 "mount": "Muzzle"
+                }
+               ]
+              }
+             },
+             "prefabs": {
+              "p_idx": {
+               "follow": 2
+              }
+             }
+            },
+            "prefabs": {
+             "p1": {
+              "format": "fx-prefab",
+              "version": 1,
+              "key": "p1",
+              "root": 0,
+              "nodes": [
+               {
+                "id": 0,
+                "name": "root",
+                "parent": null,
+                "active": true
+               }
+              ],
+              "materials": [],
+              "textures": [],
+              "refs": [],
+              "meshes": [],
+              "clips": [],
+              "stats": {}
+             }
+            },
+            "textures": {
+             "t1": {
+              "path": "fx/run.png"
+             }
+            },
+            "images": {
+             "fx/run.png": {
+              "url": "/p/my-mod/abcdef12/fx/run.png"
+             }
+            }
+           },
+           "at": [
+            "fx",
+            "fx2"
+           ]
+          },
+          {
+           "other": true,
+           "at": [
+            "fx",
+            "fx1"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "fx2",
+         "ops": []
+        }
+       ],
+       "visual": {
+        "vs": 1,
+        "overlays": [
+         {
+          "id": "fx1",
+          "files": {
+           "fx/run.png": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+           "fx/bad.png": "xyz"
+          }
+         }
+        ]
+       }
+      },
+      "check": true
+     },
+     {
+      "label": "no-writes",
+      "doc": {
+       "writes": [],
+       "visual": {
+        "vs": 1,
+        "overlays": []
+       }
+      },
+      "check": false
+     },
+     {
+      "label": "bad-hash",
+      "doc": {
+       "writes": [
+        {
+         "id": "fx1",
+         "ops": [
+          {
+           "effects": {
+            "owners": [
+             "my-mod"
+            ],
+            "config": {
+             "flipbooks": {
+              "run": {
+               "image": "fx/run.png"
+              }
+             },
+             "bind": {
+              "char_x_my_mod_1": {
+               "s1": {
+                "skillStart": "run"
+               }
+              }
+             },
+             "silentPhases": [
+              "attack"
+             ]
+            },
+            "index": {
+             "units": {
+              "char_x_my_mod_1": {
+               "modes": [],
+               "abilities": [
+                {
+                 "key": "p1"
+                }
+               ]
+              }
+             },
+             "skills": {
+              "sk1": {
+               "abilities": [
+                {
+                 "mount": "Muzzle"
+                }
+               ]
+              }
+             },
+             "prefabs": {
+              "p_idx": {
+               "follow": 2
+              }
+             }
+            },
+            "prefabs": {
+             "p1": {
+              "format": "fx-prefab",
+              "version": 1,
+              "key": "p1",
+              "root": 0,
+              "nodes": [
+               {
+                "id": 0,
+                "name": "root",
+                "parent": null,
+                "active": true
+               }
+              ],
+              "materials": [],
+              "textures": [],
+              "refs": [],
+              "meshes": [],
+              "clips": [],
+              "stats": {}
+             }
+            },
+            "textures": {
+             "t1": {
+              "path": "fx/run.png"
+             }
+            },
+            "images": {
+             "fx/run.png": {
+              "url": "/p/my-mod/abcdef12/fx/run.png"
+             }
+            }
+           },
+           "at": [
+            "fx",
+            "fx1"
+           ]
+          },
+          {
+           "effects": {
+            "owners": [
+             "my-mod"
+            ],
+            "config": {
+             "flipbooks": {
+              "run": {
+               "image": "fx/run.png"
+              }
+             },
+             "bind": {
+              "char_x_my_mod_1": {
+               "s1": {
+                "skillStart": "run"
+               }
+              }
+             },
+             "silentPhases": [
+              "attack"
+             ]
+            },
+            "index": {
+             "units": {
+              "char_x_my_mod_1": {
+               "modes": [],
+               "abilities": [
+                {
+                 "key": "p1"
+                }
+               ]
+              }
+             },
+             "skills": {
+              "sk1": {
+               "abilities": [
+                {
+                 "mount": "Muzzle"
+                }
+               ]
+              }
+             },
+             "prefabs": {
+              "p_idx": {
+               "follow": 2
+              }
+             }
+            },
+            "prefabs": {
+             "p1": {
+              "format": "fx-prefab",
+              "version": 1,
+              "key": "p1",
+              "root": 0,
+              "nodes": [
+               {
+                "id": 0,
+                "name": "root",
+                "parent": null,
+                "active": true
+               }
+              ],
+              "materials": [],
+              "textures": [],
+              "refs": [],
+              "meshes": [],
+              "clips": [],
+              "stats": {}
+             }
+            },
+            "textures": {
+             "t1": {
+              "path": "fx/run.png"
+             }
+            },
+            "images": {
+             "fx/run.png": {
+              "url": "/p/my-mod/abcdef12/fx/run.png"
+             }
+            }
+           },
+           "at": [
+            "fx",
+            "fx2"
+           ]
+          },
+          {
+           "other": true,
+           "at": [
+            "fx",
+            "fx1"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "fx2",
+         "ops": []
+        }
+       ],
+       "visual": {
+        "vs": 1,
+        "overlays": [
+         {
+          "id": "fx1",
+          "files": {
+           "fx/run.png": "nope",
+           "fx/bad.png": "xyz"
+          }
+         }
+        ]
+       }
+      },
+      "check": false
+     },
+     {
+      "label": "no-overlay",
+      "doc": {
+       "writes": [
+        {
+         "id": "fx1",
+         "ops": [
+          {
+           "effects": {
+            "owners": [
+             "my-mod"
+            ],
+            "config": {
+             "flipbooks": {
+              "run": {
+               "image": "fx/run.png"
+              }
+             },
+             "bind": {
+              "char_x_my_mod_1": {
+               "s1": {
+                "skillStart": "run"
+               }
+              }
+             },
+             "silentPhases": [
+              "attack"
+             ]
+            },
+            "index": {
+             "units": {
+              "char_x_my_mod_1": {
+               "modes": [],
+               "abilities": [
+                {
+                 "key": "p1"
+                }
+               ]
+              }
+             },
+             "skills": {
+              "sk1": {
+               "abilities": [
+                {
+                 "mount": "Muzzle"
+                }
+               ]
+              }
+             },
+             "prefabs": {
+              "p_idx": {
+               "follow": 2
+              }
+             }
+            },
+            "prefabs": {
+             "p1": {
+              "format": "fx-prefab",
+              "version": 1,
+              "key": "p1",
+              "root": 0,
+              "nodes": [
+               {
+                "id": 0,
+                "name": "root",
+                "parent": null,
+                "active": true
+               }
+              ],
+              "materials": [],
+              "textures": [],
+              "refs": [],
+              "meshes": [],
+              "clips": [],
+              "stats": {}
+             }
+            },
+            "textures": {
+             "t1": {
+              "path": "fx/run.png"
+             }
+            },
+            "images": {
+             "fx/run.png": {
+              "url": "/p/my-mod/abcdef12/fx/run.png"
+             }
+            }
+           },
+           "at": [
+            "fx",
+            "fx1"
+           ]
+          },
+          {
+           "effects": {
+            "owners": [
+             "my-mod"
+            ],
+            "config": {
+             "flipbooks": {
+              "run": {
+               "image": "fx/run.png"
+              }
+             },
+             "bind": {
+              "char_x_my_mod_1": {
+               "s1": {
+                "skillStart": "run"
+               }
+              }
+             },
+             "silentPhases": [
+              "attack"
+             ]
+            },
+            "index": {
+             "units": {
+              "char_x_my_mod_1": {
+               "modes": [],
+               "abilities": [
+                {
+                 "key": "p1"
+                }
+               ]
+              }
+             },
+             "skills": {
+              "sk1": {
+               "abilities": [
+                {
+                 "mount": "Muzzle"
+                }
+               ]
+              }
+             },
+             "prefabs": {
+              "p_idx": {
+               "follow": 2
+              }
+             }
+            },
+            "prefabs": {
+             "p1": {
+              "format": "fx-prefab",
+              "version": 1,
+              "key": "p1",
+              "root": 0,
+              "nodes": [
+               {
+                "id": 0,
+                "name": "root",
+                "parent": null,
+                "active": true
+               }
+              ],
+              "materials": [],
+              "textures": [],
+              "refs": [],
+              "meshes": [],
+              "clips": [],
+              "stats": {}
+             }
+            },
+            "textures": {
+             "t1": {
+              "path": "fx/run.png"
+             }
+            },
+            "images": {
+             "fx/run.png": {
+              "url": "/p/my-mod/abcdef12/fx/run.png"
+             }
+            }
+           },
+           "at": [
+            "fx",
+            "fx2"
+           ]
+          },
+          {
+           "other": true,
+           "at": [
+            "fx",
+            "fx1"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "fx2",
+         "ops": []
+        }
+       ],
+       "visual": {
+        "vs": 1,
+        "overlays": []
+       }
+      },
+      "check": false
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxpl.merge",
+   "out": "{\"out\":{\"bindings\":{},\"books\":[],\"descriptors\":[],\"index\":{\"format\":\"fx-index\",\"note\":\"keep me\",\"pluginUnits\":{},\"prefabs\":{\"p_official\":{\"follow\":0x3ff0000000000000}},\"projectiles\":{\"pr\":{}},\"skills\":{\"s_official\":{}},\"skins\":{\"k\":{}},\"units\":{\"official\":{\"modes\":[]}},\"version\":0x4008000000000000},\"silent\":[],\"textures\":{}}}",
+   "spec": {
+    "index": {
+     "format": "fx-index",
+     "version": 3,
+     "units": {
+      "official": {
+       "modes": []
+      }
+     },
+     "skills": {
+      "s_official": {}
+     },
+     "prefabs": {
+      "p_official": {
+       "follow": 1
+      }
+     },
+     "skins": {
+      "k": {}
+     },
+     "projectiles": {
+      "pr": {}
+     },
+     "note": "keep me"
+    },
+    "effects": {
+     "my-mod": {
+      "owners": [
+       "my-mod"
+      ],
+      "config": {
+       "flipbooks": {
+        "run": {
+         "image": "fx/run.png"
+        }
+       },
+       "bind": {
+        "char_x_my_mod_1": {
+         "s1": {
+          "skillStart": "run"
+         }
+        }
+       },
+       "silentPhases": [
+        "attack"
+       ]
+      },
+      "index": {
+       "units": {
+        "char_x_my_mod_1": {
+         "modes": [],
+         "abilities": [
+          {
+           "key": "p1"
+          }
+         ]
+        }
+       },
+       "skills": {
+        "sk1": {
+         "abilities": [
+          {
+           "mount": "Muzzle"
+          }
+         ]
+        }
+       },
+       "prefabs": {
+        "p_idx": {
+         "follow": 2
+        }
+       }
+      },
+      "prefabs": {
+       "p1": {
+        "format": "fx-prefab",
+        "version": 1,
+        "key": "p1",
+        "root": 0,
+        "nodes": [
+         {
+          "id": 0,
+          "name": "root",
+          "parent": null,
+          "active": true
+         }
+        ],
+        "materials": [],
+        "textures": [],
+        "refs": [],
+        "meshes": [],
+        "clips": [],
+        "stats": {}
+       }
+      },
+      "textures": {
+       "t1": {
+        "path": "fx/run.png"
+       }
+      },
+      "images": {
+       "fx/run.png": {
+        "url": "/p/my-mod/abcdef12/fx/run.png"
+       }
+      }
+     },
+     "bad": {
+      "owners": [
+       "nope"
+      ],
+      "config": {
+       "flipbooks": {
+        "run": {
+         "image": "fx/run.png"
+        }
+       },
+       "bind": {
+        "char_x_my_mod_1": {
+         "s1": {
+          "skillStart": "run"
+         }
+        }
+       },
+       "silentPhases": [
+        "attack"
+       ]
+      },
+      "index": {
+       "units": {
+        "char_x_my_mod_1": {
+         "modes": [],
+         "abilities": [
+          {
+           "key": "p1"
+          }
+         ]
+        }
+       },
+       "skills": {
+        "sk1": {
+         "abilities": [
+          {
+           "mount": "Muzzle"
+          }
+         ]
+        }
+       },
+       "prefabs": {
+        "p_idx": {
+         "follow": 2
+        }
+       }
+      },
+      "prefabs": {
+       "p1": {
+        "format": "fx-prefab",
+        "version": 1,
+        "key": "p1",
+        "root": 0,
+        "nodes": [
+         {
+          "id": 0,
+          "name": "root",
+          "parent": null,
+          "active": true
+         }
+        ],
+        "materials": [],
+        "textures": [],
+        "refs": [],
+        "meshes": [],
+        "clips": [],
+        "stats": {}
+       }
+      },
+      "textures": {
+       "t1": {
+        "path": "fx/run.png"
+       }
+      },
+      "images": {
+       "fx/run.png": {
+        "url": "/p/my-mod/abcdef12/fx/run.png"
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "vxpl.merge-empty",
+   "out": "{\"out\":{\"bindings\":{},\"books\":[],\"descriptors\":[],\"index\":{\"format\":\"fx-index\",\"pluginUnits\":{},\"prefabs\":{},\"projectiles\":{},\"skills\":{},\"skins\":{},\"units\":{},\"version\":0x4008000000000000},\"silent\":[],\"textures\":{}}}",
+   "spec": {}
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "checks": [
+  {
+   "name": "testconsole",
+   "out": "{\"num\":[0x0000000000000000,0xc008000000000000,0x4045000000000000,null,null,null,null,null,null,0x8000000000000000,0x401c000000000000,null,null,null,null,0x4415af1d78b58c40],\"owned\":[[],[\"t1\",0x401c000000000000],[\"t1\",0x401c000000000000,\"t4\"],[],[],[\"t1\",0x401c000000000000],[\"t4\"],[\"t1\",0x401c000000000000],[\"t4\",\"t1\",0x401c000000000000]],\"shop\":[null,null,null,null,null,[{\"id\":\"a\",\"kind\":\"chess\"}],[{\"id\":\"a\",\"kind\":\"chess\"},{\"id\":\"b\",\"kind\":\"item\"}],[{\"id\":\"c\",\"kind\":\"item\"}],null,null,null,[{\"id\":\"a\",\"kind\":\"chess\"},{\"id\":\"b\",\"kind\":\"item\"}],null,null,[{\"id\":\"a: b\",\"kind\":\"chess\"}],null]}",
+   "spec": {
+    "nums": [
+     "0",
+     "-3",
+     " 42 ",
+     "",
+     "1.5",
+     "x",
+     null,
+     3,
+     true,
+     "-0",
+     "007",
+     "-",
+     "  ",
+     "+5",
+     "  - 5",
+     "99999999999999999999"
+    ],
+    "shops": [
+     "",
+     " ",
+     null,
+     0,
+     false,
+     "chess:a",
+     "chess:a, item:b",
+     "item:c",
+     "token:a",
+     "chess:",
+     ":a",
+     "chess:a,,item:b",
+     "chess : a",
+     "x:y",
+     "chess:a: b",
+     "chess:A,item:B,C"
+    ],
+    "owned": [
+     [],
+     [
+      {
+       "id": "A"
+      }
+     ],
+     [
+      {
+       "id": "A"
+      },
+      {
+       "id": "B"
+      },
+      {
+       "id": "A"
+      }
+     ],
+     [
+      {
+       "id": "C"
+      }
+     ],
+     [
+      {
+       "id": "Z"
+      }
+     ],
+     [
+      null,
+      {
+       "id": "A"
+      }
+     ],
+     [
+      {},
+      {
+       "id": "B"
+      }
+     ],
+     [
+      {
+       "id": "D"
+      },
+      {
+       "id": "A"
+      }
+     ],
+     [
+      {
+       "id": "B"
+      },
+      {
+       "id": "A"
+      }
+     ]
+    ],
+    "tables": {
+     "chess": {
+      "A": {
+       "tokens": [
+        "t1",
+        "t2",
+        "t3",
+        7
+       ]
+      },
+      "B": {
+       "tokens": [
+        "t2",
+        "t4"
+       ]
+      },
+      "C": {},
+      "D": {
+       "tokens": "x"
+      }
+     },
+     "tokens": {
+      "7": {
+       "kind": "summon",
+       "placeable": true
+      },
+      "t1": {
+       "kind": "summon",
+       "placeable": true
+      },
+      "t2": {
+       "kind": "summon",
+       "placeable": "yes"
+      },
+      "t3": {
+       "kind": "trap",
+       "placeable": true
+      },
+      "t4": {
+       "kind": "summon",
+       "placeable": true
+      }
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1919 @@
+{
+ "items": [
+  {
+   "name": "BUILTIN_ITEM_BUFF_KEYS",
+   "want": "[\"equip_destory_gain_random_coin\",\"use_equip_reward_char_chess_bond_layer\",\"use_equip_reward_random_char_chess_in_shop\",\"gain_coin_when_round_start\",\"use_equip_reward_char_chess_with_same_bond\",\"use_equip_gain_coin_when_next_round_start\",\"equip_destory_deployment_cnt_change\",\"use_equip_upgrade_char\",\"equip_round_start_upgrade_char\",\"use_equip_reward_char_chess\",\"use_equip_reward_special_goods_char_chess\",\"use_equip_recruit_new_char_and_give_char_to_player_most_bond\",\"sell_char_count_gain_equip_owner_bond\",\"sell_char_count_gain_equip_owner_original\",\"use_equip_give_char_to_player_most_bond\",\"use_equip_add_goods_rule_with_refresh_shop\",\"char_chess_transformation_equip\",\"trap_copy_front_char\",\"trap_create_self_choice\",\"use_equip_reward_same_tier\",\"equip_use_deploy\",\"use_equip_spe_goods_first_bond\",\"equip_tier_recr_gift\",\"use_equip_next_gold\",\"equip_destory_first_bond_char\",\"use_equip_take_shop\",\"use_equip_bond_layer\",\"prep_end_act_bond\",\"equip_destory_gain_coin\",\"use_equip_spe_goods_equip\",\"equip_destory_skill_pool\",\"equip_use_main_bond\"]"
+  },
+  {
+   "name": "BUILTIN_EFFECT_KEYS",
+   "want": "[\"effect:builtin_round_coin\",\"effect:builtin_gift\",\"effect:builtin_next_buy_golden_item\",\"effect:builtin_next_buy_elite\"]"
+  },
+  {
+   "name": "register.keys",
+   "want": "[\"effect:builtin_gift\",\"effect:builtin_next_buy_elite\",\"effect:builtin_next_buy_golden_item\",\"effect:builtin_round_coin\",\"item:chess_item_1_03_e\",\"item:chess_item_1_04_e\",\"item:chess_item_2_02_e\",\"item:chess_item_2_05_e\",\"item:chess_item_2_06_e\",\"item:chess_item_2_07_e\",\"item:chess_item_3_12_e\",\"item:chess_item_4_01_e\",\"item:chess_item_5_04_e\",\"item:chess_item_5_05_e\",\"item:chess_item_5_06_e\",\"item:chess_item_5_07_e\",\"item:chess_item_5_08_e\",\"item:chess_item_6_01_m\",\"item:chess_item_6_02_m\",\"item:chess_item_6_03_m\",\"item:chess_item_6_08_e\"]"
+  },
+  {
+   "name": "register.hooks",
+   "want": "[[\"effect:builtin_gift\",[\"afterElimination\",\"onRoundStart\"]],[\"effect:builtin_next_buy_elite\",[\"onBuy\"]],[\"effect:builtin_next_buy_golden_item\",[\"onBuy\"]],[\"effect:builtin_round_coin\",[\"onRoundStart\"]],[\"item:chess_item_1_03_e\",[\"onEquip\"]],[\"item:chess_item_1_04_e\",[\"onEquip\"]],[\"item:chess_item_2_02_e\",[\"onEquip\"]],[\"item:chess_item_2_05_e\",[\"onEquip\"]],[\"item:chess_item_2_06_e\",[\"onEquip\"]],[\"item:chess_item_2_07_e\",[\"onEquip\"]],[\"item:chess_item_3_12_e\",[\"onEquip\"]],[\"item:chess_item_4_01_e\",[\"onEquip\"]],[\"item:chess_item_5_04_e\",[\"onEquip\"]],[\"item:chess_item_5_05_e\",[\"onEquip\"]],[\"item:chess_item_5_06_e\",[\"onEquip\",\"onRoundStart\"]],[\"item:chess_item_5_07_e\",[\"onSold\"]],[\"item:chess_item_5_08_e\",[\"onBattleResult\"]],[\"item:chess_item_6_01_m\",[\"onArt\"]],[\"item:chess_item_6_02_m\",[\"onArt\"]],[\"item:chess_item_6_03_m\",[\"onArt\"]],[\"item:chess_item_6_08_e\",[\"onEquip\"]]]"
+  },
+  {
+   "name": "register.warnings",
+   "want": "[]"
+  },
+  {
+   "name": "case.0",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_1_03_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_1_03_e\",\"log\":[[\"funds\",0x3ff0000000000000,\"item\"]]}"
+  },
+  {
+   "name": "case.1",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_1_04_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_1_04_e\",\"log\":[[\"pieceBonds\",0x3ff0000000000000],[\"layers\",\"yanShip\",0x4008000000000000,\"item\",false]]}"
+  },
+  {
+   "name": "case.2",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_2_02_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_2_02_e\",\"log\":[[\"setSlot\",0x0000000000000000,null],[\"grantChess\",\"chess_char_1_03_a\",null]]}"
+  },
+  {
+   "name": "case.3",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_2_05_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_2_05_e\",\"log\":[[\"effect\",{\"battle\":false,\"desc\":\"装备时销毁，之后每回合开始时额外获得1资金\",\"iconId\":\"trap_1113_acarm113\",\"iconKind\":\"item\",\"id\":\"doll:900\",\"key\":\"effect:builtin_round_coin\",\"name\":\"精打细算玩偶\",\"params\":{\"count\":0x3ff0000000000000}}]]}"
+  },
+  {
+   "name": "case.4",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_2_06_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_2_06_e\",\"log\":[[\"pieceBonds\",0x3ff0000000000000],[\"roll\",null,0x4008000000000000,false],[\"grantChess\",\"chess_char_1_02_a\",null]]}"
+  },
+  {
+   "name": "case.5",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_2_07_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_2_07_e\",\"log\":[[\"pending\",0x4000000000000000]]}"
+  },
+  {
+   "name": "case.6",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_6_08_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_6_08_e\",\"log\":[[\"deployCapAtLeast\",0x4022000000000000]]}"
+  },
+  {
+   "name": "case.7",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_06_e_b\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\",\"onRoundStart\"],\"key\":\"item:chess_item_5_06_e\",\"log\":[[\"promote\",0x3ff0000000000000]]}"
+  },
+  {
+   "name": "case.8",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_06_e_a\",\"uid\":0x408c200000000000},\"keep\":true,\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\",\"onRoundStart\"],\"key\":\"item:chess_item_5_06_e\",\"log\":[]}"
+  },
+  {
+   "name": "case.9",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_05_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_5_05_e\",\"log\":[[\"pieceBonds\",0x3ff0000000000000],[\"roll\",null,0x4018000000000000,true],[\"grantChess\",\"chess_char_1_02_a\",false]]}"
+  },
+  {
+   "name": "case.10",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_4_01_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_4_01_e\",\"log\":[[\"pieceBonds\",0x3ff0000000000000],[\"roll\",null,0x4008000000000000,false],[\"roll\",null,0x4008000000000000,false],[\"roll\",null,0x4008000000000000,false],[\"offer\",[\"chess_char_1_02_a\"],{\"source\":\"item\"}]]}"
+  },
+  {
+   "name": "case.11",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_04_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_5_04_e\",\"log\":[[\"pieceBonds\",0x3ff0000000000000],[\"destroy\",0x3ff0000000000000],[\"roll\",0x3ff0000000000000,null,false],[\"roll\",0x3ff0000000000000,null,false],[\"offer\",[\"chess_char_1_02_a\"],{\"source\":\"item\",\"tier\":0x3ff0000000000000}],[\"effect\",{\"battle\":false,\"hidden\":true,\"id\":\"gift:900\",\"key\":\"effect:builtin_gift\",\"params\":{\"bonds\":[\"yanShip\"],\"chessId\":\"chess_char_1_01_a\",\"toPlayerId\":\"p2\"}}]]}"
+  },
+  {
+   "name": "case.12",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_07_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onSold\"],\"key\":\"item:chess_item_5_07_e\",\"log\":[]}"
+  },
+  {
+   "name": "case.13",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_08_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onBattleResult\"],\"key\":\"item:chess_item_5_08_e\",\"log\":[]}"
+  },
+  {
+   "name": "case.14",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_6_02_m\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onArt\"],\"key\":\"item:chess_item_6_02_m\",\"log\":[]}"
+  },
+  {
+   "name": "case.15",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_6_01_m\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onArt\"],\"key\":\"item:chess_item_6_01_m\",\"log\":[]}"
+  },
+  {
+   "name": "case.16",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_2_06_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_2_06_e\",\"log\":[[\"pieceBonds\",0x3ff0000000000000],[\"roll\",null,0x4008000000000000,false],[\"grantChess\",\"chess_char_1_02_a\",null],[\"toast\",{\"msgid\":\"{who}：没有可获得的同盟约干员\",\"params\":{\"who\":{\"dn\":\"简易通讯机\"}}},\"warn\"]]}"
+  },
+  {
+   "name": "case.17",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_05_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_5_05_e\",\"log\":[[\"grantChess\",\"chess_char_1_01_a\",false]]}"
+  },
+  {
+   "name": "case.18",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_05_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_5_05_e\",\"log\":[[\"pieceBonds\",0x3ff0000000000000],[\"roll\",null,0x4018000000000000,true],[\"grantChess\",\"chess_char_1_02_a\",false],[\"toast\",{\"msgid\":\"{who}：没有可获得的同盟约干员\",\"params\":{\"who\":{\"dn\":\"拟态物质\"}}},\"warn\"]]}"
+  },
+  {
+   "name": "case.19",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_06_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onRoundStart\",\"hooks\":[\"onEquip\",\"onRoundStart\"],\"key\":\"item:chess_item_5_06_e\",\"log\":[[\"destroy\",0x401c000000000000],[\"promote\",0x4020000000000000]]}"
+  },
+  {
+   "name": "case.20",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_06_e_b\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\",\"onRoundStart\"],\"key\":\"item:chess_item_5_06_e\",\"log\":[[\"promote\",0x3ff0000000000000]]}"
+  },
+  {
+   "name": "case.21",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_08_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onBattleResult\",\"hooks\":[\"onBattleResult\"],\"key\":\"item:chess_item_5_08_e\",\"log\":[[\"roll\",0x4000000000000000,null,false],[\"transform\",0x4020000000000000,\"chess_char_1_02_a\"]]}"
+  },
+  {
+   "name": "case.22",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_6_02_m\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000},\"targets\":[{\"kind\":\"token\",\"uid\":0x4000000000000000},{\"id\":\"chess_char_1_01_a\",\"items\":[{\"id\":\"i1\"}],\"kind\":\"chess\",\"uid\":0x4008000000000000}]},\"hook\":\"onArt\",\"hooks\":[\"onArt\"],\"key\":\"item:chess_item_6_02_m\",\"log\":[[\"grantChess\",\"chess_char_1_01_a\",false],[\"grantItem\",\"i1\"],[\"equipDirect\",0x4059400000000000,0x4059000000000000]]}"
+  },
+  {
+   "name": "case.23",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_6_01_m\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onArt\",\"hooks\":[\"onArt\"],\"key\":\"item:chess_item_6_01_m\",\"log\":[[\"bounty\",\"enemyeffect_19_2\"]]}"
+  },
+  {
+   "name": "case.24",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_07_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onSold\",\"hooks\":[\"onSold\"],\"key\":\"item:chess_item_5_07_e\",\"log\":[[\"inc\",\"pack:5\",0x4059000000000000],[\"set\",\"pack:5\",0x0000000000000000],[\"pieceBonds\",0x4018000000000000],[\"roll\",null,0x4008000000000000,false],[\"grantChess\",\"chess_char_1_02_a\",null]]}"
+  },
+  {
+   "name": "case.25",
+   "want": "{\"ev\":{\"item\":{\"id\":\"chess_item_5_04_e_a\",\"uid\":0x408c200000000000},\"target\":{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"uid\":0x3ff0000000000000}},\"hook\":\"onEquip\",\"hooks\":[\"onEquip\"],\"key\":\"item:chess_item_5_04_e\",\"log\":[]}"
+  },
+  {
+   "name": "case.26",
+   "want": "{\"ev\":{},\"hook\":\"onRoundStart\",\"hooks\":[\"onRoundStart\"],\"key\":\"effect:builtin_round_coin\",\"log\":[[\"funds\",0x4010000000000000,\"doll\"]]}"
+  },
+  {
+   "name": "case.27",
+   "want": "{\"ev\":{},\"hook\":\"onRoundStart\",\"hooks\":[\"onRoundStart\"],\"key\":\"effect:builtin_round_coin\",\"log\":[]}"
+  },
+  {
+   "name": "case.28",
+   "want": "{\"ev\":{},\"hook\":\"onRoundStart\",\"hooks\":[\"afterElimination\",\"onRoundStart\"],\"key\":\"effect:builtin_gift\",\"log\":[[\"playerGrant\",\"p2\",\"chess_char_1_01_a\"],[\"removeEffect\",\"g1\"],[\"giftTicker\",\"p2\",\"测试\",\"chess_char_1_01_a\",\"p1\"]]}"
+  },
+  {
+   "name": "case.29",
+   "want": "{\"ev\":{},\"hook\":\"onRoundStart\",\"hooks\":[\"afterElimination\",\"onRoundStart\"],\"key\":\"effect:builtin_gift\",\"log\":[[\"removeEffect\",\"g1\"]]}"
+  },
+  {
+   "name": "case.30",
+   "want": "{\"ev\":{},\"hook\":\"onRoundStart\",\"hooks\":[\"afterElimination\",\"onRoundStart\"],\"key\":\"effect:builtin_gift\",\"log\":[[\"mateGrant\",\"p3\",\"chess_char_1_01_a\"],[\"removeEffect\",\"g1\"],[\"giftTicker\",\"p3\",\"测试\",\"chess_char_1_01_a\",\"p1\"]]}"
+  },
+  {
+   "name": "case.31",
+   "want": "{\"ev\":{\"kind\":\"item\",\"piece\":{\"id\":\"chess_item_1_03_e_a\",\"uid\":0x4010000000000000}},\"hook\":\"onBuy\",\"hooks\":[\"onBuy\"],\"key\":\"effect:builtin_next_buy_golden_item\",\"log\":[[\"upgradeItem\",0x4010000000000000]]}"
+  },
+  {
+   "name": "case.32",
+   "want": "{\"ev\":{\"kind\":\"item\",\"piece\":{\"id\":\"chess_item_1_03_e_a\",\"uid\":0x4010000000000000}},\"hook\":\"onBuy\",\"hooks\":[\"onBuy\"],\"key\":\"effect:builtin_next_buy_golden_item\",\"log\":[[\"upgradeItem\",0x4010000000000000],[\"removeEffect\",\"e2\"]]}"
+  },
+  {
+   "name": "case.33",
+   "want": "{\"ev\":{\"kind\":\"chess\",\"piece\":{\"id\":\"chess_char_1_01_a\",\"uid\":0x4014000000000000}},\"hook\":\"onBuy\",\"hooks\":[\"onBuy\"],\"key\":\"effect:builtin_next_buy_elite\",\"log\":[[\"promote\",0x4014000000000000],[\"removeEffect\",\"e3\"]]}"
+  },
+  {
+   "name": "case.34",
+   "want": "{\"ev\":{\"kind\":\"item\",\"piece\":{\"id\":\"chess_item_1_03_e_a\",\"uid\":0x4014000000000000}},\"hook\":\"onBuy\",\"hooks\":[\"onBuy\"],\"key\":\"effect:builtin_next_buy_elite\",\"log\":[]}"
+  }
+ ],
+ "probes": {
+  "cases": [
+   {
+    "key": "equip_destory_gain_random_coin",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_1_03_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_1_03_e_a"
+   },
+   {
+    "key": "use_equip_reward_char_chess_bond_layer",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_1_04_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_1_04_e_a"
+   },
+   {
+    "key": "use_equip_reward_random_char_chess_in_shop",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_2_02_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_2_02_e_a"
+   },
+   {
+    "key": "gain_coin_when_round_start",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_2_05_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_2_05_e_a"
+   },
+   {
+    "key": "use_equip_reward_char_chess_with_same_bond",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_2_06_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_2_06_e_a"
+   },
+   {
+    "key": "use_equip_gain_coin_when_next_round_start",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_2_07_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_2_07_e_a"
+   },
+   {
+    "key": "equip_destory_deployment_cnt_change",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_6_08_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_6_08_e_a"
+   },
+   {
+    "key": "use_equip_upgrade_char",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_06_e_b",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_06_e_b"
+   },
+   {
+    "key": "equip_round_start_upgrade_char",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_06_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_06_e_a"
+   },
+   {
+    "key": "use_equip_reward_char_chess",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_05_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_05_e_a"
+   },
+   {
+    "key": "use_equip_reward_special_goods_char_chess",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_4_01_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_4_01_e_a"
+   },
+   {
+    "key": "use_equip_recruit_new_char_and_give_char_to_player_most_bond",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_04_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_04_e_a"
+   },
+   {
+    "key": "sell_char_count_gain_equip_owner_bond",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_07_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_07_e_a"
+   },
+   {
+    "key": "char_chess_transformation_equip",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_08_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_08_e_a"
+   },
+   {
+    "key": "trap_copy_front_char",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_6_02_m",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_6_02_m"
+   },
+   {
+    "key": "trap_create_self_choice",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "1": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [
+      {
+       "kind": "chess",
+       "id": "chess_char_1_03_a"
+      },
+      null,
+      {
+       "kind": "item",
+       "id": "x"
+      }
+     ],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 2
+       }
+      }
+     ],
+     "players": [
+      "p2"
+     ],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_6_01_m",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_6_01_m"
+   },
+   {
+    "key": "use_equip_reward_char_chess_with_same_bond",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [],
+     "hand": [],
+     "temp": [],
+     "pieces": {},
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [
+      "chess_char_1_02_a"
+     ],
+     "teammates": [],
+     "players": [],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_2_06_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_2_06_e_a"
+   },
+   {
+    "key": "use_equip_reward_char_chess",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [
+      {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      },
+      {
+       "uid": 2,
+       "kind": "chess",
+       "id": "chess_char_1_01_a",
+       "golden": false
+      }
+     ],
+     "hand": [],
+     "temp": [],
+     "pieces": {},
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [],
+     "players": [],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_05_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_05_e_a"
+   },
+   {
+    "key": "use_equip_reward_char_chess",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [],
+     "hand": [],
+     "temp": [],
+     "pieces": {},
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [
+      "chess_char_1_02_a"
+     ],
+     "teammates": [],
+     "players": [],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_05_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_05_e_a"
+   },
+   {
+    "key": "equip_round_start_upgrade_char",
+    "effect": false,
+    "hook": "onRoundStart",
+    "desc": {
+     "seed": 5,
+     "source": {
+      "piece": {
+       "uid": 7,
+       "id": "it"
+      },
+      "holder": {
+       "uid": 8,
+       "id": "chess_char_1_01_a"
+      }
+     },
+     "board": [],
+     "hand": [],
+     "temp": [],
+     "pieces": {},
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [],
+     "grantFail": [],
+     "teammates": [],
+     "players": [],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_06_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_06_e_a"
+   },
+   {
+    "key": "use_equip_upgrade_char",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [],
+     "hand": [],
+     "temp": [],
+     "pieces": {},
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [],
+     "grantFail": [],
+     "teammates": [],
+     "players": [],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_06_e_b",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_06_e_b"
+   },
+   {
+    "key": "char_chess_transformation_equip",
+    "effect": false,
+    "hook": "onBattleResult",
+    "desc": {
+     "seed": 5,
+     "source": {
+      "piece": {
+       "uid": 9,
+       "id": "chess_item_5_08_e_a"
+      },
+      "holder": {
+       "uid": 8,
+       "id": "chess_char_1_01_a"
+      }
+     },
+     "board": [],
+     "hand": [],
+     "temp": [],
+     "pieces": {
+      "8": {
+       "uid": 8,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     },
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [],
+     "players": [],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_08_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_08_e_a"
+   },
+   {
+    "key": "trap_copy_front_char",
+    "effect": false,
+    "hook": "onArt",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [],
+     "hand": [],
+     "temp": [],
+     "pieces": {},
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [],
+     "grantFail": [],
+     "teammates": [],
+     "players": [],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_6_02_m",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      },
+      "targets": [
+       {
+        "kind": "token",
+        "uid": 2
+       },
+       {
+        "kind": "chess",
+        "uid": 3,
+        "id": "chess_char_1_01_a",
+        "items": [
+         {
+          "id": "i1"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "itemId": "chess_item_6_02_m"
+   },
+   {
+    "key": "trap_create_self_choice",
+    "effect": false,
+    "hook": "onArt",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [],
+     "hand": [],
+     "temp": [],
+     "pieces": {},
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [],
+     "grantFail": [],
+     "teammates": [],
+     "players": [],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_6_01_m",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_6_01_m"
+   },
+   {
+    "key": "sell_char_count_gain_equip_owner_bond",
+    "effect": false,
+    "hook": "onSold",
+    "desc": {
+     "seed": 5,
+     "source": {
+      "piece": {
+       "uid": 5,
+       "id": "chess_item_5_07_e_a"
+      },
+      "holder": {
+       "uid": 6,
+       "id": "chess_char_1_01_a"
+      }
+     },
+     "board": [],
+     "hand": [],
+     "temp": [],
+     "pieces": {},
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [
+      "chess_char_1_02_a"
+     ],
+     "grantFail": [],
+     "teammates": [],
+     "players": [],
+     "counters": {
+      "pack:5": 99
+     },
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_07_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_07_e_a"
+   },
+   {
+    "key": "use_equip_recruit_new_char_and_give_char_to_player_most_bond",
+    "effect": false,
+    "hook": "onEquip",
+    "desc": {
+     "seed": 5,
+     "source": {},
+     "board": [],
+     "hand": [],
+     "temp": [],
+     "pieces": {},
+     "pieceBonds": [
+      "yanShip"
+     ],
+     "shopSlots": [],
+     "rolls": [
+      "chess_char_1_02_a",
+      "chess_char_1_03_a",
+      "chess_char_1_04_a"
+     ],
+     "grantFail": [],
+     "teammates": [
+      {
+       "playerId": "p2",
+       "bondCounts": {
+        "yanShip": 3
+       }
+      }
+     ],
+     "players": [],
+     "counters": {},
+     "shopLevel": 3,
+     "ev": {
+      "item": {
+       "id": "chess_item_5_04_e_a",
+       "uid": 900
+      },
+      "target": {
+       "uid": 1,
+       "kind": "chess",
+       "id": "chess_char_1_01_a"
+      }
+     }
+    },
+    "itemId": "chess_item_5_04_e_a"
+   },
+   {
+    "key": "builtin_round_coin",
+    "effect": true,
+    "hook": "onRoundStart",
+    "desc": {
+     "source": {
+      "ref": {
+       "id": "e1",
+       "params": {
+        "count": 4
+       }
+      }
+     }
+    }
+   },
+   {
+    "key": "builtin_round_coin",
+    "effect": true,
+    "hook": "onRoundStart",
+    "desc": {
+     "source": {
+      "ref": {
+       "id": "e1",
+       "params": {
+        "count": 0
+       }
+      }
+     }
+    }
+   },
+   {
+    "key": "builtin_gift",
+    "effect": true,
+    "hook": "onRoundStart",
+    "desc": {
+     "source": {
+      "ref": {
+       "id": "g1",
+       "params": {
+        "toPlayerId": "p2",
+        "chessId": "chess_char_1_01_a",
+        "bonds": [
+         "yanShip"
+        ]
+       }
+      }
+     },
+     "players": [
+      "p2"
+     ]
+    }
+   },
+   {
+    "key": "builtin_gift",
+    "effect": true,
+    "hook": "onRoundStart",
+    "desc": {
+     "source": {
+      "ref": {
+       "id": "g1",
+       "params": {
+        "chessId": "chess_nope"
+       }
+      }
+     }
+    }
+   },
+   {
+    "key": "builtin_gift",
+    "effect": true,
+    "hook": "onRoundStart",
+    "desc": {
+     "source": {
+      "ref": {
+       "id": "g1",
+       "params": {
+        "chessId": "chess_char_1_01_a"
+       }
+      }
+     },
+     "teammates": [
+      {
+       "playerId": "p3",
+       "bondCounts": {
+        "yanShip": 1
+       }
+      }
+     ]
+    }
+   },
+   {
+    "key": "builtin_next_buy_golden_item",
+    "effect": true,
+    "hook": "onBuy",
+    "desc": {
+     "source": {
+      "ref": {
+       "id": "e2",
+       "counter": 2
+      }
+     },
+     "ev": {
+      "kind": "item",
+      "piece": {
+       "uid": 4,
+       "id": "chess_item_1_03_e_a"
+      }
+     }
+    }
+   },
+   {
+    "key": "builtin_next_buy_golden_item",
+    "effect": true,
+    "hook": "onBuy",
+    "desc": {
+     "source": {
+      "ref": {
+       "id": "e2",
+       "counter": 1
+      }
+     },
+     "ev": {
+      "kind": "item",
+      "piece": {
+       "uid": 4,
+       "id": "chess_item_1_03_e_a"
+      }
+     }
+    }
+   },
+   {
+    "key": "builtin_next_buy_elite",
+    "effect": true,
+    "hook": "onBuy",
+    "desc": {
+     "source": {
+      "ref": {
+       "id": "e3",
+       "counter": 1
+      }
+     },
+     "ev": {
+      "kind": "chess",
+      "piece": {
+       "uid": 5,
+       "id": "chess_char_1_01_a"
+      }
+     }
+    }
+   },
+   {
+    "key": "builtin_next_buy_elite",
+    "effect": true,
+    "hook": "onBuy",
+    "desc": {
+     "source": {
+      "ref": {
+       "id": "e3",
+       "counter": 1
+      }
+     },
+     "ev": {
+      "kind": "item",
+      "piece": {
+       "uid": 5,
+       "id": "chess_item_1_03_e_a"
+      }
+     }
+    }
+   }
+  ],
+  "itemByKey": {
+   "env_gbuff_new_with_verify": "chess_item_1_01_e_a",
+   "equip_destory_gain_random_coin": "chess_item_1_03_e_a",
+   "use_equip_reward_char_chess_bond_layer": "chess_item_1_04_e_a",
+   "use_equip_reward_random_char_chess_in_shop": "chess_item_2_02_e_a",
+   "gain_coin_when_round_start": "chess_item_2_05_e_a",
+   "use_equip_reward_char_chess_with_same_bond": "chess_item_2_06_e_a",
+   "use_equip_gain_coin_when_next_round_start": "chess_item_2_07_e_a",
+   "char_dynamic_ability_new": "chess_item_3_01_e_a",
+   "use_equip_reward_special_goods_char_chess": "chess_item_4_01_e_a",
+   "use_equip_recruit_new_char_and_give_char_to_player_most_bond": "chess_item_5_04_e_a",
+   "use_equip_reward_char_chess": "chess_item_5_05_e_a",
+   "equip_round_start_upgrade_char": "chess_item_5_06_e_a",
+   "use_equip_upgrade_char": "chess_item_5_06_e_b",
+   "sell_char_count_gain_equip_owner_bond": "chess_item_5_07_e_a",
+   "char_chess_transformation_equip": "chess_item_5_08_e_a",
+   "trap_create_self_choice": "chess_item_6_01_m",
+   "trap_disney_special": "chess_item_6_01_m",
+   "trap_copy_front_char": "chess_item_6_02_m",
+   "equip_with_another_gain_coin_when_gain_char": "chess_item_6_03_e_a",
+   "equip_destory_deployment_cnt_change": "chess_item_6_08_e_a"
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "checks": [
+  {
+   "name": "serverdatastore",
+   "spec": {
+    "fixtures": {
+     "a": {
+      "chess": {
+       "u1": {
+        "bb": [
+         {
+          "key": "atk",
+          "value": 42
+         }
+        ]
+       }
+      },
+      "config": {
+       "modes": {}
+      }
+     },
+     "b": {
+      "chess": {
+       "u2": {
+        "bb": [
+         {
+          "key": "atk",
+          "value": 7
+         }
+        ]
+       }
+      }
+     },
+     "s7": {
+      "chess": {
+       "u3": {
+        "bb": [
+         {
+          "key": "atk",
+          "value": 77
+         }
+        ]
+       }
+      }
+     }
+    },
+    "bad": [
+     [],
+     null,
+     "x",
+     7
+    ]
+   },
+   "out": "{\"cases\":[{\"atk\":0x4045000000000000,\"data\":{\"chess\":{\"u1\":{\"bb\":[{\"key\":\"atk\",\"value\":0x4045000000000000}]}},\"config\":{\"modes\":{}}},\"keys\":[\"chess\",\"config\"],\"name\":\"get-once\",\"ready\":true,\"reused\":true},{\"atk\":0x401c000000000000,\"data\":{\"chess\":{\"u2\":{\"bb\":[{\"key\":\"atk\",\"value\":0x401c000000000000}]}}},\"keys\":[\"chess\"],\"name\":\"after-reset\",\"ready\":true},{\"atk\":null,\"name\":\"reset-clears-bounds\",\"ready\":false},{\"again\":true,\"atk\":null,\"data\":{\"chess\":{\"z\":{}},\"config\":{\"modes\":{}}},\"keys\":[\"chess\",\"config\"],\"name\":\"setdata-ok\",\"ready\":false,\"sameInput\":true},{\"atk\":0x4045000000000000,\"data\":{},\"keys\":[],\"name\":\"setdata-keeps-bounds\",\"ready\":true},{\"atk\":null,\"data\":{\"chess\":{\"u3\":{\"bb\":[{\"key\":\"atk\",\"value\":0x4053400000000000}]}}},\"keys\":[\"chess\"],\"name\":\"setdata-then-get\",\"ready\":false,\"same\":true},{\"atk\":null,\"errors\":[\"setData: a data object { <file>: record map } is required\",\"setData: a data object { <file>: record map } is required\",\"setData: a data object { <file>: record map } is required\",\"setData: a data object { <file>: record map } is required\"],\"name\":\"setdata-errors\",\"ready\":false}]}"
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "checks": [
+  {
+   "name": "shopbar",
+   "out": "{\"arm\":[\"c:0:x1\",\"i:3:\",\"r:1:\",\"c:0:9\"],\"armed\":[{\"id\":\"c1\"},null,null,null,{\"id\":\"c5\"},null,{\"id\":\"r1\"},null,{\"id\":\"c1\"},null,null,null,{\"id\":\"c1\"},null,null,null,null],\"frozen\":[false,true,true,false,false],\"hint\":[null,null,null,null,null,null,null,null,null,null,\"精锐干员将进入整备区\",null,null,null,null,\"精锐干员将进入整备区\",null,null,null,null,\"精锐干员将出现在作战区原位置\",null,null,null,null,\"精锐干员将进入整备区\",null,null,null,null,null,null,\"精锐干员将进入整备区\",null,null,null,null,null,\"精锐干员将进入整备区\",null,\"精锐干员将进入整备区\",null,null,null,null,null,null,null,null,\"精锐干员将进入整备区\"]}",
+   "spec": {
+    "chess": {
+     "a": {
+      "upgradeNum": 3
+     },
+     "b": {
+      "upgradeNum": 4,
+      "baseId": "a"
+     },
+     "gold": {
+      "isGolden": true,
+      "upgradeNum": 2
+     },
+     "one": {
+      "upgradeNum": 1
+     }
+    },
+    "items": {
+     "i1": {}
+    },
+    "privs": [
+     null,
+     {},
+     {
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "a"
+       },
+       {
+        "kind": "chess",
+        "id": "a"
+       }
+      ]
+     },
+     {
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "a"
+       },
+       {
+        "kind": "chess",
+        "id": "a"
+       },
+       {
+        "kind": "chess",
+        "id": "a"
+       }
+      ]
+     },
+     {
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "a"
+       },
+       {
+        "kind": "chess",
+        "id": "a"
+       }
+      ],
+      "board": [
+       {
+        "kind": "chess",
+        "id": "a",
+        "row": 5,
+        "col": 3
+       }
+      ]
+     },
+     {
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "a"
+       },
+       {
+        "kind": "chess",
+        "id": "a"
+       },
+       {
+        "kind": "chess",
+        "id": "b"
+       }
+      ]
+     },
+     {
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "gold"
+       },
+       {
+        "kind": "chess",
+        "id": "gold"
+       }
+      ]
+     },
+     {
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "one"
+       },
+       {
+        "kind": "chess",
+        "id": "one"
+       }
+      ]
+     },
+     {
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "a"
+       },
+       {
+        "kind": "chess",
+        "id": "a"
+       }
+      ],
+      "temp": [
+       {
+        "kind": "chess",
+        "id": "a"
+       }
+      ]
+     },
+     {
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "z"
+       },
+       {
+        "kind": "chess",
+        "id": "z"
+       }
+      ]
+     }
+    ],
+    "ids": [
+     "a",
+     "b",
+     "gold",
+     "one",
+     "z"
+    ],
+    "slots": [
+     {
+      "id": "c1"
+     },
+     {
+      "id": "c2",
+      "sold": true
+     },
+     {
+      "id": 7
+     },
+     null,
+     {
+      "id": "c5"
+     }
+    ],
+    "rewards": [
+     {
+      "id": "r1"
+     },
+     {
+      "id": "r2",
+      "sold": true
+     }
+    ],
+    "keys": [
+     "c:0:c1",
+     "c:1:c2",
+     "c:2:7",
+     "c:3:",
+     "c:4:c5",
+     "c:9:c1",
+     "r:0:r1",
+     "r:1:r2",
+     "i:0:c1",
+     "x:0:c1",
+     "c:0:",
+     ":0:c1",
+     "c:00:c1",
+     "c:-1:c1",
+     "c:0:c1 ",
+     null,
+     7
+    ],
+    "frozen": [
+     [
+      null
+     ],
+     [
+      {
+       "frozen": true
+      }
+     ],
+     [
+      {
+       "frozen": false
+      },
+      true
+     ],
+     [
+      {},
+      false
+     ],
+     [
+      {
+       "frozen": 0
+      }
+     ]
+    ],
+    "arm": [
+     [
+      "c",
+      0,
+      {
+       "id": "x1"
+      }
+     ],
+     [
+      "i",
+      3,
+      null
+     ],
+     [
+      "r",
+      1,
+      {}
+     ],
+     [
+      "c",
+      0,
+      {
+       "id": 9
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

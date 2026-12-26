@@ -1,0 +1,1737 @@
+{
+ "checks": [
+  {
+   "name": "vxwr.trace",
+   "out": "[{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"ready\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"begin\",\"preloads\":[{\"half\":false,\"keys\":[\"gen_phys\",\"gen_arts\",\"gen_enemy\",\"gen_heal\",\"gen_die\",\"gen_die_e\",\"gen_birth\",\"st_status\",\"st_burn\",\"cast_start\",\"cast_strike\",\"cast_dir\",\"slot_right\",\"slot_down\",\"slot_left\",\"slot_up\",\"cast_once\",\"cast_hook\",\"hook_fx\",\"cast_face\",\"hit_a\",\"hit_b\",\"tg_a\",\"in_a\",\"in_up\",\"in_right\",\"in_down\",\"in_left\",\"combat_hit\",\"s1_cast\",\"s1_hit\",\"fly_main\",\"proj_hit\",\"proj_tt\",\"proj_tile\",\"proj_start\",\"s1u_hit\",\"s2_hit\",\"fly_rope\",\"rope_line\",\"s3_hit\",\"timer_tt\",\"timer_hit\",\"u_start\",\"u_dead\",\"e_hit\",\"e_start\",\"e_dead\",\"m_cast\",\"m_hit\",\"chain_line\",\"chain_hit\",\"m_start\"]}],\"ret\":0x404a800000000000,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[[\"gen_phys\",\"gen_arts\",\"gen_enemy\",\"gen_heal\",\"gen_die\",\"gen_die_e\",\"gen_birth\",\"st_status\",\"st_burn\",\"cast_start\",\"cast_strike\",\"cast_dir\",\"slot_right\",\"slot_down\",\"slot_left\",\"slot_up\",\"cast_once\",\"cast_hook\",\"hook_fx\",\"cast_face\",\"hit_a\",\"hit_b\",\"tg_a\",\"in_a\",\"in_up\",\"in_right\",\"in_down\",\"in_left\",\"combat_hit\",\"s1_cast\",\"s1_hit\",\"fly_main\",\"proj_hit\",\"proj_tt\",\"proj_tile\",\"proj_start\",\"s1u_hit\",\"s2_hit\",\"fly_rope\",\"rope_line\",\"s3_hit\",\"timer_tt\",\"timer_hit\",\"u_start\",\"u_dead\",\"e_hit\",\"e_start\",\"e_dead\",\"m_cast\",\"m_hit\",\"chain_line\",\"chain_hit\",\"m_start\"]]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"keysFor\",\"preloads\":[],\"ret\":[\"cast_dir\",\"cast_face\",\"cast_hook\",\"cast_once\",\"cast_start\",\"cast_strike\",\"chain_hit\",\"chain_line\",\"combat_hit\",\"e_dead\",\"e_hit\",\"e_start\",\"fly_main\",\"fly_rope\",\"gen_arts\",\"gen_birth\",\"gen_die\",\"gen_die_e\",\"gen_enemy\",\"gen_heal\",\"gen_phys\",\"hit_a\",\"hit_b\",\"hook_fx\",\"in_a\",\"in_down\",\"in_left\",\"in_right\",\"in_up\",\"m_cast\",\"m_hit\",\"m_start\",\"proj_hit\",\"proj_start\",\"proj_tile\",\"proj_tt\",\"rope_line\",\"s1_cast\",\"s1_hit\",\"s1u_hit\",\"s2_hit\",\"s3_hit\",\"slot_down\",\"slot_left\",\"slot_right\",\"slot_up\",\"st_burn\",\"st_status\",\"tg_a\",\"timer_hit\",\"timer_tt\",\"u_dead\",\"u_start\"],\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"keysFor\",\"preloads\":[],\"ret\":[\"cast_dir\",\"cast_face\",\"cast_hook\",\"cast_once\",\"cast_start\",\"cast_strike\",\"combat_hit\",\"fly_main\",\"fly_rope\",\"hit_a\",\"hit_b\",\"hook_fx\",\"in_a\",\"in_down\",\"in_left\",\"in_right\",\"in_up\",\"proj_hit\",\"proj_start\",\"proj_tile\",\"proj_tt\",\"rope_line\",\"s1_cast\",\"s1_hit\",\"s1u_hit\",\"s2_hit\",\"s3_hit\",\"slot_down\",\"slot_left\",\"slot_right\",\"slot_up\",\"tg_a\",\"timer_hit\",\"timer_tt\",\"u_dead\",\"u_start\"],\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"more\",\"preloads\":[{\"half\":false,\"keys\":[\"cast_dir\",\"slot_right\",\"slot_down\",\"slot_left\",\"slot_up\",\"cast_once\",\"cast_hook\",\"hook_fx\",\"cast_face\",\"hit_a\",\"hit_b\",\"tg_a\",\"in_a\",\"in_up\",\"in_right\",\"in_down\",\"in_left\",\"combat_hit\",\"s1_cast\",\"s1_hit\",\"fly_main\",\"proj_hit\",\"proj_tt\",\"proj_tile\",\"proj_start\",\"s1u_hit\",\"s2_hit\",\"fly_rope\",\"rope_line\",\"s3_hit\",\"timer_tt\",\"timer_hit\",\"u_start\",\"u_dead\"]}],\"ret\":null,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[[\"cast_dir\",\"slot_right\",\"slot_down\",\"slot_left\",\"slot_up\",\"cast_once\",\"cast_hook\",\"hook_fx\",\"cast_face\",\"hit_a\",\"hit_b\",\"tg_a\",\"in_a\",\"in_up\",\"in_right\",\"in_down\",\"in_left\",\"combat_hit\",\"s1_cast\",\"s1_hit\",\"fly_main\",\"proj_hit\",\"proj_tt\",\"proj_tile\",\"proj_start\",\"s1u_hit\",\"s2_hit\",\"fly_rope\",\"rope_line\",\"s3_hit\",\"timer_tt\",\"timer_hit\",\"u_start\",\"u_dead\"]]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"unitKey\",\"preloads\":[],\"ret\":\"ua\",\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"pose\",\"preloads\":[],\"ret\":{\"back\":false,\"left\":false,\"tilt\":0x403e000000000000,\"x\":0x4000000000000000,\"y\":0x4000000000000000,\"z\":0x3fe0000000000000},\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"skinFor\",\"preloads\":[],\"ret\":{\"fx\":\"game\",\"hasPoints\":true},\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"mode\",\"preloads\":[],\"ret\":\"S1(U)\",\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"mode\",\"preloads\":[],\"ret\":\"Default\",\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"dirIndex\",\"preloads\":[],\"ret\":0x3ff0000000000000,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"dirIndex\",\"preloads\":[],\"ret\":0x0000000000000000,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"dirIndex\",\"preloads\":[],\"ret\":0x0000000000000000,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"rowKeys\",\"preloads\":[],\"ret\":[\"r0\"],\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"rowKeys\",\"preloads\":[],\"ret\":[],\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"rowKeys\",\"preloads\":[],\"ret\":[\"hook_fx\"],\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"rowKeys\",\"preloads\":[],\"ret\":[\"slot_down\"],\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"rowKeys\",\"preloads\":[],\"ret\":[\"q0\"],\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"placing\",\"preloads\":[],\"ret\":{\"fmp\":{\"mount\":0x3ff0000000000000},\"follow\":{\"mount\":0x3ff0000000000000},\"keep\":false,\"loaded\":true,\"onGround\":false,\"rotFollow\":true,\"rotKind\":\"hit\",\"spawn\":0x3ff0000000000000},\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"placing\",\"preloads\":[],\"ret\":{\"fmp\":{\"mount\":0x4000000000000000},\"follow\":{\"mount\":0x4000000000000000},\"keep\":false,\"loaded\":false,\"onGround\":false,\"rotFollow\":false,\"rotKind\":null,\"spawn\":0x4000000000000000},\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"placing\",\"preloads\":[],\"ret\":{\"fmp\":null,\"follow\":null,\"keep\":false,\"loaded\":false,\"onGround\":true,\"rotFollow\":false,\"rotKind\":null,\"spawn\":0x4014000000000000},\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"variant\",\"preloads\":[],\"ret\":\"sw_back\",\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"variant\",\"preloads\":[],\"ret\":\"sw_right\",\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"paused\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"paused\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"paused\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"paused\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"statusShows\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"status\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"important\":true,\"k\":\"st_status\",\"loop\":true,\"mirror\":false,\"mountRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"owner\":\"a\",\"pos\":[0xc020000000000000,0xc01a000000000000,0xbfe0000000000000],\"rootRot\":null,\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000}],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"statusShows\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"status\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"status\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"statusShows\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"attackSet\",\"preloads\":[],\"ret\":{\"cast\":[[\"anim_cast\"]],\"castTarget\":[],\"groups\":[[[\"g0_a\"]],[[\"g1_a\"]]],\"hit\":[[\"mode_only\"],[\"plain_hit\"]],\"hitOpts\":{\"loop\":true,\"once\":false,\"random\":false},\"inputTarget\":[],\"projectileKey\":\"proj_combat\",\"shot\":null,\"shotClass\":\"RangedAttack\"},\"spawns\":[],\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"attackSet\",\"preloads\":[],\"ret\":{\"cast\":[[\"cast_start\"],[\"cast_strike\"],[\"cast_dir\"],[\"cast_once\"],[\"cast_hook\"],[\"cast_face\"]],\"castTarget\":[[\"tg_a\"]],\"groups\":null,\"hit\":[[\"hit_a\"],[\"hit_b\"]],\"hitOpts\":null,\"inputTarget\":[[\"in_a\"]],\"projectileKey\":null,\"shot\":null,\"shotClass\":null},\"spawns\":[],\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"combatKind\",\"preloads\":[],\"ret\":\"arts\",\"spawns\":[],\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"castStart\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"cast_start\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x3fb999999999999a,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"slot_down\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x3fb999999999999a,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"cast_once\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01966e978d4fdf4,0xbfd8000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x3fb999999999999a,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"cast_hook\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x3fb999999999999a,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"cast_face\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x3fb999999999999a,\"track\":false,\"yaw\":0x400921fb54442d18},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"tg_a\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"b\",\"pos\":[0xc01d99999999999a,0xc01af5f6fd21ff2e,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x3fb999999999999a,\"track\":true,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"in_down\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"b\",\"pos\":[0xc01d99999999999a,0xc01af5f6fd21ff2e,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x3fb999999999999a,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x401c000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"attack\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"cast_start\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"cast_strike\",\"loop\":false,\"mirror\":false,\"mountRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"owner\":\"a0\",\"pos\":[0xc01e666666666666,0xc01999999999999a,0x0000000000000000],\"rootRot\":null,\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"slot_down\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"cast_once\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01966e978d4fdf4,0xbfd8000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"cast_hook\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"cast_face\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a0\",\"pos\":[0xc020000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x400921fb54442d18},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"tg_a\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"b\",\"pos\":[0xc01d99999999999a,0xc01af5f6fd21ff2e,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"in_down\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"b\",\"pos\":[0xc01d99999999999a,0xc01af5f6fd21ff2e,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x402e000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"damage\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"hit_a\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"b\",\"pos\":[0xc01d99999999999a,0xc01af5f6fd21ff2e,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"hit_b\",\"loop\":false,\"mirror\":true,\"mountRot\":null,\"owner\":\"b\",\"pos\":[0xc01d99999999999a,0xc01af5f6fd21ff2e,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x402e000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"damage\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"hit_a\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"b\",\"pos\":[0xc01d99999999999a,0xc01af5f6fd21ff2e,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"hit_b\",\"loop\":false,\"mirror\":true,\"mountRot\":null,\"owner\":\"b\",\"pos\":[0xc01d99999999999a,0xc01af5f6fd21ff2e,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x402e000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"advance\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x401c000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4020000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"damage\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x401c000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4020000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"attack\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"tg_a\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"c\",\"pos\":[0xc010000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"in_down\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"c\",\"pos\":[0xc010000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x401c000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4024000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"heal\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"hit_a\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"c\",\"pos\":[0xc010000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"hit_b\",\"loop\":false,\"mirror\":true,\"mountRot\":null,\"owner\":\"c\",\"pos\":[0xc010000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x401c000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4024000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"attack\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"important\":false,\"k\":\"proj_start\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a\",\"pos\":[0xc020000000000000,0xc01a000000000000,0xbfe0000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"proj_tt\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"e\",\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"proj_tile\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":null,\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"important\":true,\"k\":\"fly_main\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc01e666666666666,0xc01999999999999a,0xbfe0000000000000],\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000}],\"stops\":0x401c000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4024000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":false,\"anchor\":[0xc020000000000000,0xc01a000000000000,0xbfe0000000000000],\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"pitch\":0x0000000000000000,\"rootRot\":null,\"time\":0x3fc999999999999a,\"yaw\":0x0000000000000000},\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"linksNow\":0x0000000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x401c000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4024000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":false,\"anchor\":[0xc020000000000000,0xc01a000000000000,0xbfe0000000000000],\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"pitch\":0x0000000000000000,\"rootRot\":null,\"time\":0x3fe3333333333333,\"yaw\":0x0000000000000000},\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"linksNow\":0x0000000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x401c000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4024000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"damage\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x401c000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4024000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"advance\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402a000000000000,\"time\":0x3ff0000000000000,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"damage\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x402a000000000000,\"time\":0x3ff0000000000000,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"attack\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x402a000000000000,\"time\":0x3ff0000000000000,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"heal\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"s1u_hit\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"c\",\"pos\":[0xc010000000000000,0xc01a000000000000,0x0000000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x402a000000000000,\"time\":0x3ff0000000000000,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"attack\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"important\":false,\"k\":\"proj_start\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a\",\"pos\":[0xc020000000000000,0xc01a000000000000,0xbfe0000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"proj_tt\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"e\",\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"proj_tile\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":null,\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"important\":true,\"k\":\"fly_main\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc01e666666666666,0xc01999999999999a,0xbfe0000000000000],\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000}],\"stops\":0x402a000000000000,\"time\":0x3ff0000000000000,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"chain\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x402a000000000000,\"time\":0x3ff0000000000000,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"advance\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402c000000000000,\"time\":0x4000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"chain\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x402c000000000000,\"time\":0x4000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x0000000000000000,\"notes\":[],\"op\":\"attack\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":true,\"k\":\"fly_rope\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc01e666666666666,0xc01999999999999a,0x0000000000000000],\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":true,\"k\":\"rope_line\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc01e666666666666,0xc01999999999999a,0x0000000000000000],\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000}],\"stops\":0x402c000000000000,\"time\":0x4000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":true,\"anchor\":[0xc01e666666666666,0xc01999999999999a,0x0000000000000000],\"flipY\":false,\"groundZ\":0x8000000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":null,\"pitch\":0x0000000000000000,\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"time\":0x3fc999999999999a,\"yaw\":0x0000000000000000},\"kills\":0x0000000000000000,\"links\":0x3ff0000000000000,\"linksNow\":0x3ff0000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402c000000000000,\"time\":0x4000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":true,\"anchor\":[0xc01e666666666666,0xc01999999999999a,0x0000000000000000],\"flipY\":false,\"groundZ\":0x8000000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":null,\"pitch\":0x0000000000000000,\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"time\":0x3fe3333333333333,\"yaw\":0x0000000000000000},\"kills\":0x0000000000000000,\"links\":0x4000000000000000,\"linksNow\":0x4000000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402c000000000000,\"time\":0x4000000000000000,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x4000000000000000,\"notes\":[],\"op\":\"advance\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402c000000000000,\"time\":0x400199999999999a,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":true,\"anchor\":[0xc01e666666666666,0xc01999999999999a,0x0000000000000000],\"flipY\":false,\"groundZ\":0x8000000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":null,\"pitch\":0x0000000000000000,\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"time\":0x3ff3333333333333,\"yaw\":0x0000000000000000},\"kills\":0x0000000000000000,\"links\":0x4008000000000000,\"linksNow\":0x4008000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402c000000000000,\"time\":0x400199999999999a,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":false,\"anchor\":[0xc01e666666666666,0xc01999999999999a,0x0000000000000000],\"flipY\":false,\"groundZ\":0x8000000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":null,\"pitch\":0x0000000000000000,\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"time\":0x4000000000000000,\"yaw\":0x0000000000000000},\"kills\":0x0000000000000000,\"links\":0x4010000000000000,\"linksNow\":0x4010000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402e000000000000,\"time\":0x400199999999999a,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":false,\"anchor\":[0xc01e666666666666,0xc01999999999999a,0x0000000000000000],\"flipY\":false,\"groundZ\":0x8000000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":null,\"pitch\":0x0000000000000000,\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"time\":0x4004cccccccccccd,\"yaw\":0x0000000000000000},\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"linksNow\":0x4014000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402e000000000000,\"time\":0x400199999999999a,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"attack\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"timer_tt\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"e\",\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000}],\"stops\":0x402e000000000000,\"time\":0x400199999999999a,\"timers\":0x3ff0000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"advance\",\"preloads\":[],\"ret\":null,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"timer_hit\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"e\",\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"s3_hit\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"e\",\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x402e000000000000,\"time\":0x400e666666666667,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"attack\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"important\":false,\"k\":\"proj_start\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a\",\"pos\":[0xc020000000000000,0xc01a000000000000,0xbfe0000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"proj_tt\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"e\",\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"proj_tile\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":null,\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"important\":true,\"k\":\"fly_main\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc01e666666666666,0xc01999999999999a,0xbfe0000000000000],\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000}],\"stops\":0x402e000000000000,\"time\":0x400e666666666667,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":true,\"anchor\":[0xc01810777ce69d56,0xc0133258c929fa16,0x3fe1815855f23adf],\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":null,\"pitch\":0xbfd1e5a75075e4c2,\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"time\":0x3fd3333333333333,\"yaw\":0x3fe94d7d0cd5532e},\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"linksNow\":0x4014000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402e000000000000,\"time\":0x400e666666666667,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":true,\"anchor\":[0xc006c93353ce166c,0xbff98f5ca12aec34,0x3fd973e3dfe438e8],\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":null,\"pitch\":0x3fd71243fbc5ccd0,\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"time\":0x3feccccccccccccd,\"yaw\":0x3fe94d7d0cd5532e},\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"linksNow\":0x4014000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402e000000000000,\"time\":0x400e666666666667,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"attack\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":true,\"k\":\"fly_chain\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc014000000000000,0xc00d3a92a3055326,0xbfc999999999999a],\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"skip\":0x0000000000000000,\"track\":true,\"yaw\":0x0000000000000000}],\"stops\":0x402e000000000000,\"time\":0x400e666666666667,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":true,\"anchor\":[0xc00ef2f3d7004e7b,0xc00470692613b3d8,0xbfc72fb87d99ae87],\"flipY\":false,\"groundZ\":0x8000000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":null,\"pitch\":0xbf887c4f2043dce1,\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"time\":0x3fc999999999999a,\"yaw\":0x3fe8aa055a00beea},\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"linksNow\":0x4014000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x402e000000000000,\"time\":0x400e666666666667,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"handle\":{\"alive\":false,\"anchor\":[0xc000000000000000,0xbfe7afb7e90ff970,0xbfc3333333333333],\"flipY\":false,\"groundZ\":0x8000000000000000,\"hidden\":false,\"mirror\":false,\"mountRot\":null,\"pitch\":0x0000000000000000,\"rootRot\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000],\"time\":0x3feccccccccccccd,\"yaw\":0x0000000000000000},\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"linksNow\":0x4014000000000000,\"notes\":[],\"op\":\"step\",\"preloads\":[],\"ret\":null,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"chain_hit\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"e\",\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000},{\"flipY\":false,\"groundZ\":0xbfc3333333333333,\"important\":false,\"k\":\"chain_reach\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":null,\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":null,\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x4030000000000000,\"time\":0x400e666666666667,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"chain\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400e666666666667,\"timers\":0x3ff0000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"advance\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x3ff0000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"chain\",\"preloads\":[],\"ret\":true,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x0000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"attackSet\",\"preloads\":[],\"ret\":{\"cast\":[[\"s1_cast\"]],\"castTarget\":[],\"groups\":null,\"hit\":[[\"s1_hit\"]],\"hitOpts\":null,\"inputTarget\":[],\"projectileKey\":\"proj_main\",\"shot\":null,\"shotClass\":\"RangedAttack\"},\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x3ff0000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"tick\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x3ff0000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"skill\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"tick\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"skill\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"enemyCast\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"sync\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"simFx\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"deploy\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0xbfe0000000000000,\"important\":false,\"k\":\"u_start\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"a\",\"pos\":[0xc020000000000000,0xc01a000000000000,0xbfe0000000000000],\"rootRot\":[0xbfc999999999999a,0x0000000000000000,0x0000000000000000,0x3fef5a7d24180d3d],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"deploy\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"death\",\"preloads\":[],\"ret\":true,\"spawns\":[{\"flipY\":false,\"groundZ\":0x8000000000000000,\"important\":false,\"k\":\"e_dead\",\"loop\":false,\"mirror\":false,\"mountRot\":null,\"owner\":\"e\",\"pos\":[0xc000000000000000,0xbfe7afb7e90ff972,0xbfc3333333333333],\"rootRot\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skip\":0x0000000000000000,\"track\":false,\"yaw\":0x0000000000000000}],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"release\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"form\",\"preloads\":[],\"ret\":false,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x4000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4000000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"clear\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]},{\"frame\":0x4008000000000000,\"kills\":0x0000000000000000,\"links\":0x4014000000000000,\"notes\":[],\"op\":\"tick\",\"preloads\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4030000000000000,\"time\":0x400ecccccccccccd,\"timers\":0x0000000000000000,\"walls\":0x0000000000000000,\"warms\":[]}]",
+   "spec": {
+    "idx": {
+     "version": 2,
+     "prefabs": {
+      "p_plain": {
+       "spawn": 2
+      },
+      "p_ground": {
+       "spawn": 5
+      },
+      "p_follow": {
+       "spawn": 2,
+       "follow": 1
+      },
+      "p_sum_follow": {
+       "follow": 2
+      },
+      "m_start": {}
+     },
+     "projectiles": {
+      "proj_main": {
+       "main": "fly_main",
+       "effects": [
+        "fly_main",
+        "proj_hit",
+        "proj_tt",
+        "proj_tile",
+        "proj_start"
+       ],
+       "onHit": [
+        "proj_hit"
+       ],
+       "onStop": [
+        "proj_stop"
+       ],
+       "onReached": [
+        "proj_reach"
+       ],
+       "onStart": [
+        "proj_start"
+       ],
+       "toTargetOnStart": [
+        "proj_tt"
+       ],
+       "toTileOnStart": [
+        "proj_tile"
+       ],
+       "movement": {
+        "class": "ParacurveMovement",
+        "raiseHeight": 1,
+        "speed": 8,
+        "inverseParacurve": 1
+       }
+      },
+      "proj_rope": {
+       "behaviours": [
+        {
+         "class": "Projectile",
+         "fields": {
+          "_mainEffect": "fly_rope"
+         }
+        },
+        {
+         "class": "HarpoonRenderer",
+         "fields": {
+          "_mainEffect": "rope_line"
+         }
+        }
+       ],
+       "effects": [
+        "fly_rope",
+        "rope_line"
+       ],
+       "onHit": [
+        "proj_hit"
+       ],
+       "movement": {
+        "class": "AdvancedMovement",
+        "speed": 10,
+        "comeBack": 1,
+        "comeBackSpeedScale": 0.5
+       }
+      },
+      "proj_chain": {
+       "main": "fly_chain",
+       "behaviours": [
+        {
+         "class": "ChainLightningEffectBehaviour",
+         "fields": {
+          "_mainEffect": "chain_line"
+         }
+        }
+       ],
+       "effects": [
+        "chain_line"
+       ],
+       "onHit": [
+        "chain_hit"
+       ],
+       "onReached": [
+        "chain_reach"
+       ],
+       "movement": {
+        "class": "SimpleProjectile"
+       }
+      },
+      "proj_timer": {
+       "effects": [
+        "timer_tt",
+        "timer_hit"
+       ],
+       "toTargetOnStart": [
+        "timer_tt"
+       ],
+       "onHit": [
+        "timer_hit"
+       ],
+       "lifeTime": 1,
+       "movement": {
+        "class": "SimpleProjectile"
+       }
+      },
+      "proj_combat": {
+       "main": "fly_combat",
+       "effects": [
+        "fly_combat"
+       ],
+       "onHit": [
+        "proj_hit"
+       ],
+       "movement": {
+        "class": "ParacurveMovement",
+        "raiseHeight": 0.5,
+        "speed": 9
+       }
+      }
+     },
+     "generic": {
+      "hit": {
+       "phys": "gen_phys",
+       "arts": "gen_arts",
+       "enemy": "gen_enemy",
+       "heal": "gen_heal"
+      },
+      "die": {
+       "char": "gen_die",
+       "enemy": "gen_die_e"
+      },
+      "birth": {
+       "char": "gen_birth"
+      },
+      "status": {
+       "stun": "st_status",
+       "burn": "st_burn"
+      }
+     },
+     "skins": {
+      "ui_a": {
+       "fx": "game",
+       "graphic": {
+        "rot": [
+         -0.2,
+         0,
+         0,
+         0.979796
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0,
+           0.5,
+           0
+          ]
+         },
+         "back": {
+          "pos": [
+           0,
+           0.5,
+           0.2
+          ]
+         },
+         "all": {
+          "pos": [
+           0,
+           0.5,
+           0.1
+          ]
+         }
+        },
+        "Muzzle": {
+         "all": {
+          "pos": [
+           0.4,
+           0.6,
+           0
+          ],
+          "bone": "Muzzle"
+         }
+        },
+        "Special2": {
+         "front": {
+          "pos": [
+           0.2,
+           0.7,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.1,
+           0.994987
+          ]
+         }
+        },
+        "Special0": {
+         "all": {
+          "pos": [
+           0.3,
+           0.2,
+           0
+          ],
+          "bone": "S0",
+          "followRot": false
+         }
+        }
+       }
+      }
+     },
+     "units": {
+      "ua": {
+       "skin": "ui_a",
+       "startEffect": "u_start",
+       "deadEffect": "u_dead",
+       "modes": [
+        {
+         "name": "Default",
+         "attack": {
+          "class": "MeleeAttack",
+          "emitters": [],
+          "cast": [
+           {
+            "effects": [
+             "cast_start"
+            ],
+            "startEvent": 2
+           },
+           {
+            "effects": [
+             "cast_strike"
+            ],
+            "startEvent": 4,
+            "oneshot": 1
+           },
+           {
+            "effects": [
+             "cast_dir"
+            ],
+            "directionType": 1,
+            "slots": [
+             "slot_right",
+             "slot_down",
+             "slot_left",
+             "slot_up"
+            ]
+           },
+           {
+            "effects": [
+             "cast_once"
+            ],
+            "onlyOnce": 1
+           },
+           {
+            "effects": [
+             "cast_hook"
+            ],
+            "hookEffectAfterFirstAttack": "hook_fx"
+           },
+           {
+            "effects": [
+             "cast_face"
+            ],
+            "useFourDirectionalFace": 1,
+            "startEvent": 2
+           }
+          ],
+          "castTarget": [
+           {
+            "effects": [
+             "tg_a"
+            ],
+            "oneshot": 1
+           }
+          ],
+          "inputTarget": [
+           {
+            "effects": [
+             "in_a"
+            ],
+            "directionType": 2,
+            "slots": [
+             "in_up",
+             "in_right",
+             "in_down",
+             "in_left"
+            ]
+           }
+          ],
+          "hit": [
+           {
+            "effects": [
+             "hit_a"
+            ]
+           },
+           {
+            "effects": [
+             "hit_b"
+            ],
+            "useOwnerToTargetDirection": 1
+           }
+          ]
+         },
+         "combat": {
+          "class": "MeleeAttack",
+          "emitters": [],
+          "hit": [
+           {
+            "effects": [
+             "combat_hit"
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "name": "S1",
+         "attack": {
+          "class": "RangedAttack",
+          "emitters": [],
+          "projectileKey": "proj_main",
+          "cast": [
+           {
+            "effects": [
+             "s1_cast"
+            ],
+            "startEvent": 2
+           }
+          ],
+          "hit": [
+           {
+            "effects": [
+             "s1_hit"
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "name": "S1(U)",
+         "attack": {
+          "class": "RangedAttack",
+          "emitters": [],
+          "projectileKey": "proj_main",
+          "hit": [
+           {
+            "effects": [
+             "s1u_hit"
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "name": "S2",
+         "attack": {
+          "class": "RangedAttack",
+          "emitters": [],
+          "projectileKey": "proj_rope",
+          "hit": [
+           {
+            "effects": [
+             "s2_hit"
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "name": "S3",
+         "attack": {
+          "class": "RangedAttack",
+          "emitters": [],
+          "projectileKey": "proj_timer",
+          "hit": [
+           {
+            "effects": [
+             "s3_hit"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "ub": {
+       "modes": [
+        {
+         "name": "Default",
+         "attack": {
+          "class": "RangedAttack",
+          "projectileKey": "proj_combat",
+          "emitters": [
+           {
+            "class": "MultiHitUberEffectEmitter",
+            "groups": {
+             "hitGroups": 2
+            },
+            "useLoopHitEffect": 1
+           },
+           {
+            "class": "UberAnimationEffectEmitter",
+            "replaceAnims": [
+             "anim0",
+             "anim1"
+            ],
+            "loopType": 0
+           },
+           {
+            "class": "UberEffectEmitterInCertainMode",
+            "activeMode": 0
+           },
+           {
+            "class": "VigilWolfEffectEmitter"
+           }
+          ],
+          "cast": [
+           {
+            "effects": [
+             "anim_cast"
+            ],
+            "emitter": 1,
+            "anim": "anim0"
+           }
+          ],
+          "hit": [
+           {
+            "effects": [
+             "g0_a"
+            ],
+            "emitter": 0,
+            "group": 0
+           },
+           {
+            "effects": [
+             "g1_a"
+            ],
+            "emitter": 0,
+            "group": 1
+           },
+           {
+            "effects": [
+             "g_base"
+            ],
+            "emitter": 0
+           },
+           {
+            "effects": [
+             "mode_only"
+            ],
+            "emitter": 2
+           },
+           {
+            "effects": [
+             "plain_hit"
+            ],
+            "emitter": 1
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "uc": {
+       "modes": [
+        {
+         "name": "S3",
+         "attack": {
+          "class": "RangedAttack",
+          "projectileKey": "proj_chain",
+          "emitters": [],
+          "cast": [
+           {
+            "effects": [
+             "m_cast"
+            ]
+           }
+          ],
+          "hit": [
+           {
+            "effects": [
+             "m_hit"
+            ]
+           }
+          ]
+         }
+        }
+       ],
+       "skills": {
+        "msk": {
+         "rootClass": "CastSkill",
+         "uses": [
+          {
+           "role": "start",
+           "keys": [
+            "m_start"
+           ],
+           "from": "_begin"
+          }
+         ],
+         "projectiles": [
+          "proj_chain"
+         ]
+        }
+       }
+      },
+      "ue": {
+       "deadEffect": "e_dead",
+       "startEffect": "e_start",
+       "modes": [
+        {
+         "name": "Default",
+         "attack": {
+          "class": "MeleeAttack",
+          "hit": [
+           {
+            "effects": [
+             "e_hit"
+            ]
+           }
+          ],
+          "emitters": []
+         }
+        }
+       ]
+      },
+      "ud": {
+       "modes": [
+        {
+         "name": "S3",
+         "attack": {
+          "class": "RangedAttack",
+          "projectileKey": "proj_chain",
+          "emitters": [],
+          "hit": [
+           {
+            "effects": [
+             "chain_hit"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    },
+    "lib": [
+     "u_start",
+     "u_dead",
+     "e_start",
+     "e_dead",
+     "cast_start",
+     "cast_strike",
+     "cast_dir",
+     "cast_once",
+     "cast_hook",
+     "cast_face",
+     "tg_a",
+     "in_a",
+     "hit_a",
+     "hit_b",
+     "combat_hit",
+     "s1_cast",
+     "s1_hit",
+     "s1u_hit",
+     "s2_hit",
+     "s3_hit",
+     "anim_cast",
+     "g0_a",
+     "g1_a",
+     "g_base",
+     "mode_only",
+     "plain_hit",
+     "e_hit",
+     "m_cast",
+     "m_hit",
+     "m_start",
+     "fly_main",
+     "fly_rope",
+     "fly_chain",
+     "fly_combat",
+     "proj_hit",
+     "proj_stop",
+     "proj_reach",
+     "proj_start",
+     "proj_tt",
+     "proj_tile",
+     "timer_tt",
+     "timer_hit",
+     "chain_line",
+     "chain_hit",
+     "chain_reach",
+     "rope_line",
+     "gen_phys",
+     "gen_arts",
+     "gen_enemy",
+     "gen_heal",
+     "gen_die",
+     "gen_die_e",
+     "gen_birth",
+     "st_status",
+     "st_burn",
+     "slot_right",
+     "slot_down",
+     "slot_left",
+     "slot_up",
+     "in_up",
+     "in_right",
+     "in_down",
+     "in_left",
+     "hook_fx",
+     "p_switch",
+     "sw_back",
+     "sw_right",
+     "sw_up",
+     "sw_down",
+     "sw_left",
+     "p_pause",
+     "p_flag",
+     "p_child",
+     "child_fx",
+     "dummy"
+    ],
+    "defs": {
+     "u_start": {
+      "spawn": 2
+     },
+     "u_dead": {
+      "spawn": 2
+     },
+     "e_start": {
+      "spawn": 2
+     },
+     "e_dead": {
+      "spawn": 2
+     },
+     "cast_start": {
+      "spawn": 2,
+      "rotateType": 1,
+      "leftIsDefault": false,
+      "rotY": 0
+     },
+     "cast_strike": {
+      "spawn": 3,
+      "rotateType": 2,
+      "useBodyRotation": 0
+     },
+     "cast_dir": {
+      "spawn": 1,
+      "direction": 1,
+      "follow": {
+       "mount": 1
+      }
+     },
+     "cast_once": {
+      "spawn": 4
+     },
+     "cast_hook": {
+      "spawn": 2
+     },
+     "cast_face": {
+      "spawn": 2,
+      "rotateType": 4
+     },
+     "tg_a": {
+      "spawn": 2,
+      "holdByOwner": 1
+     },
+     "in_a": {
+      "spawn": 2,
+      "rotateType": 2
+     },
+     "hit_a": {
+      "spawn": 2
+     },
+     "hit_b": {
+      "spawn": 2,
+      "rotateType": 1,
+      "rotY": -1,
+      "leftIsDefault": true
+     },
+     "combat_hit": {
+      "spawn": 2
+     },
+     "s1_cast": {
+      "spawn": 2
+     },
+     "s1_hit": {
+      "spawn": 2
+     },
+     "s1u_hit": {
+      "spawn": 2
+     },
+     "s2_hit": {
+      "spawn": 2
+     },
+     "s3_hit": {
+      "spawn": 2
+     },
+     "anim_cast": {
+      "spawn": 2
+     },
+     "g0_a": {
+      "spawn": 2
+     },
+     "g1_a": {
+      "spawn": 2
+     },
+     "g_base": {
+      "spawn": 2
+     },
+     "mode_only": {
+      "spawn": 2
+     },
+     "plain_hit": {
+      "spawn": 2
+     },
+     "e_hit": {
+      "spawn": 2
+     },
+     "m_cast": {
+      "spawn": 2
+     },
+     "m_hit": {
+      "spawn": 2
+     },
+     "m_start": {
+      "spawn": 2
+     },
+     "fly_main": {
+      "spawn": 2,
+      "flipIfLeft": true,
+      "delayToFinish": 0
+     },
+     "fly_rope": {
+      "spawn": 2,
+      "delayToFinish": 0.2
+     },
+     "fly_chain": {
+      "spawn": 2
+     },
+     "fly_combat": {
+      "spawn": 2,
+      "flipIfLeft": false
+     },
+     "proj_hit": {
+      "spawn": 2
+     },
+     "proj_stop": {
+      "spawn": 2
+     },
+     "proj_reach": {
+      "spawn": 2
+     },
+     "proj_start": {
+      "spawn": 2
+     },
+     "proj_tt": {
+      "spawn": 2,
+      "holdByOwner": 1
+     },
+     "proj_tile": {
+      "spawn": 2
+     },
+     "timer_tt": {
+      "spawn": 2,
+      "holdByOwner": 1
+     },
+     "timer_hit": {
+      "spawn": 2
+     },
+     "chain_line": {
+      "spawn": 2
+     },
+     "chain_hit": {
+      "spawn": 2
+     },
+     "chain_reach": {
+      "spawn": 2
+     },
+     "rope_line": {
+      "spawn": 2
+     },
+     "gen_phys": {
+      "spawn": 2
+     },
+     "gen_arts": {
+      "spawn": 2
+     },
+     "gen_enemy": {
+      "spawn": 2
+     },
+     "gen_heal": {
+      "spawn": 2
+     },
+     "gen_die": {
+      "spawn": 2
+     },
+     "gen_die_e": {
+      "spawn": 2
+     },
+     "gen_birth": {
+      "spawn": 2
+     },
+     "st_status": {
+      "spawn": 2,
+      "follow": {
+       "mount": 1
+      },
+      "isLoop": true
+     },
+     "st_burn": {
+      "spawn": 2
+     },
+     "slot_right": {
+      "spawn": 2
+     },
+     "slot_down": {
+      "spawn": 2
+     },
+     "slot_left": {
+      "spawn": 2
+     },
+     "slot_up": {
+      "spawn": 2
+     },
+     "in_up": {
+      "spawn": 2
+     },
+     "in_right": {
+      "spawn": 2
+     },
+     "in_down": {
+      "spawn": 2
+     },
+     "in_left": {
+      "spawn": 2
+     },
+     "hook_fx": {
+      "spawn": 2
+     },
+     "p_switch": {
+      "spawn": 2,
+      "switchable": {
+       "back": "sw_back",
+       "right": "sw_right",
+       "up": "sw_up",
+       "down": "sw_down",
+       "left": "sw_left",
+       "reverse": false
+      }
+     },
+     "sw_back": {
+      "spawn": 2
+     },
+     "sw_right": {
+      "spawn": 2
+     },
+     "sw_up": {
+      "spawn": 2
+     },
+     "sw_down": {
+      "spawn": 2
+     },
+     "sw_left": {
+      "spawn": 2
+     },
+     "p_pause": {
+      "spawn": 2,
+      "pause": {
+       "all": true,
+       "unknown": false,
+       "conds": [
+        {
+         "kind": "right"
+        },
+        {
+         "kind": "back"
+        }
+       ]
+      }
+     },
+     "p_flag": {
+      "spawn": 2,
+      "pause": {
+       "all": true,
+       "unknown": false,
+       "conds": [
+        {
+         "kind": "flag",
+         "flags": [
+          0
+         ]
+        }
+       ]
+      }
+     },
+     "p_child": {
+      "spawn": 2
+     }
+    },
+    "recs": {
+     "uc": {
+      "skills": [
+       {
+        "index": 2,
+        "skillId": "msk",
+        "skillType": "MANUAL",
+        "duration": 5
+       }
+      ]
+     },
+     "ue": {
+      "skills": []
+     }
+    },
+    "views": {
+     "a": {
+      "id": "a",
+      "info": {
+       "id": "a",
+       "kind": "operator",
+       "spine": "ua",
+       "skillIndex": 0
+      },
+      "x": 2,
+      "y": 2,
+      "z": 0.5,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "UP",
+      "flags": 16,
+      "alive": true,
+      "entryBack": false,
+      "wolves": [
+       2,
+       3
+      ],
+      "statuses": [
+       "stun"
+      ],
+      "officialMotes": false
+     },
+     "a0": {
+      "id": "a0",
+      "info": {
+       "id": "a0",
+       "kind": "operator",
+       "spine": "ua",
+       "skillIndex": 0
+      },
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "LEFT",
+      "flags": 0,
+      "alive": true,
+      "entryBack": false
+     },
+     "c": {
+      "id": "c",
+      "info": {
+       "id": "c",
+       "kind": "operator",
+       "spine": "ua",
+       "skillIndex": 0
+      },
+      "x": 6,
+      "y": 2,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "RIGHT",
+      "flags": 0,
+      "alive": true,
+      "entryBack": false
+     },
+     "b": {
+      "id": "b",
+      "info": {
+       "id": "b",
+       "kind": "enemy",
+       "spine": "ue",
+       "skillIndex": 0
+      },
+      "x": 2.6,
+      "y": 2,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "LEFT",
+      "flags": 1,
+      "alive": true,
+      "entryBack": false,
+      "isEnemy": true,
+      "officialMotes": false
+     },
+     "e": {
+      "id": "e",
+      "info": {
+       "id": "e",
+       "kind": "enemy",
+       "spine": "ue",
+       "skillIndex": 0
+      },
+      "x": 8,
+      "y": 8,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "RIGHT",
+      "flags": 0,
+      "alive": true,
+      "entryBack": false,
+      "isEnemy": true,
+      "officialMotes": false
+     },
+     "m": {
+      "id": "m",
+      "info": {
+       "id": "m",
+       "kind": "operator",
+       "spine": "uc",
+       "skillIndex": 2
+      },
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "RIGHT",
+      "flags": 0,
+      "alive": true,
+      "entryBack": false,
+      "officialMotes": false
+     },
+     "s": {
+      "id": "s",
+      "info": {
+       "id": "s",
+       "kind": "operator",
+       "spine": "ua",
+       "skillIndex": 0
+      },
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "RIGHT",
+      "flags": 2,
+      "alive": true,
+      "entryBack": false
+     },
+     "a2": {
+      "id": "a2",
+      "info": {
+       "id": "a2",
+       "kind": "operator",
+       "spine": "ua",
+       "skillIndex": 1
+      },
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "RIGHT",
+      "flags": 16,
+      "alive": true,
+      "entryBack": false
+     },
+     "a3": {
+      "id": "a3",
+      "info": {
+       "id": "a3",
+       "kind": "operator",
+       "spine": "ua",
+       "skillIndex": 2
+      },
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "RIGHT",
+      "flags": 16,
+      "alive": true,
+      "entryBack": false
+     },
+     "t": {
+      "id": "t",
+      "info": {
+       "id": "t",
+       "kind": "operator",
+       "spine": "ua",
+       "skillIndex": 0
+      },
+      "x": 3,
+      "y": 3,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "RIGHT",
+      "flags": 16,
+      "alive": true,
+      "entryBack": false
+     },
+     "m2": {
+      "id": "m2",
+      "info": {
+       "id": "m2",
+       "kind": "operator",
+       "spine": "ud",
+       "skillIndex": 2
+      },
+      "x": 5,
+      "y": 5,
+      "z": 0,
+      "hover": 0,
+      "visFacing": 1,
+      "dir": "RIGHT",
+      "flags": 16,
+      "alive": true,
+      "entryBack": false
+     }
+    },
+    "skinStems": {
+     "ua": "ui_a"
+    },
+    "camTilt": 30,
+    "heightAt": {
+     "2,2": 0.25
+    },
+    "lite": false,
+    "speeds": {
+     "arrow": 12,
+     "ranged": 8,
+     "melee": 10,
+     "boomerang": 6,
+     "boomerangReturn": 3.75,
+     "arts": 9,
+     "none": 10,
+     "chain": 9,
+     "phys": 11,
+     "true": 11
+    },
+    "defsLoaded": [
+     "cast_start",
+     "cast_strike"
+    ],
+    "ops": [
+     {
+      "op": "ready"
+     },
+     {
+      "op": "begin",
+      "views": [
+       "a",
+       "a0",
+       "c",
+       "b",
+       "e",
+       "m",
+       "t",
+       "a2",
+       "a3",
+       "m2"
+      ]
+     },
+     {
+      "op": "keysFor",
+      "views": [
+       "a",
+       "a0",
+       "c",
+       "b",
+       "e",
+       "m",
+       "t",
+       "a2",
+       "a3",
+       "m2"
+      ],
+      "generic": true
+     },
+     {
+      "op": "keysFor",
+      "views": [
+       "a",
+       "c"
+      ],
+      "generic": false
+     },
+     {
+      "op": "more",
+      "views": [
+       "a"
+      ]
+     },
+     {
+      "op": "unitKey",
+      "v": "a"
+     },
+     {
+      "op": "pose",
+      "v": "a"
+     },
+     {
+      "op": "skinFor",
+      "v": "a"
+     },
+     {
+      "op": "mode",
+      "v": "a"
+     },
+     {
+      "op": "mode",
+      "v": "a0"
+     },
+     {
+      "op": "dirIndex",
+      "type": 1,
+      "v": "a"
+     },
+     {
+      "op": "dirIndex",
+      "type": 2,
+      "v": "a"
+     },
+     {
+      "op": "dirIndex",
+      "type": 3,
+      "v": "a"
+     },
+     {
+      "op": "rowKeys",
+      "row": {
+       "effects": [
+        "r0",
+        "r1"
+       ]
+      },
+      "v": "a",
+      "nth": 0
+     },
+     {
+      "op": "rowKeys",
+      "row": {
+       "effects": [
+        "r0"
+       ],
+       "onlyOnce": 1
+      },
+      "v": "a",
+      "nth": 1
+     },
+     {
+      "op": "rowKeys",
+      "row": {
+       "effects": [
+        "r0"
+       ],
+       "hookEffectAfterFirstAttack": "hook_fx"
+      },
+      "v": "a",
+      "nth": 1
+     },
+     {
+      "op": "rowKeys",
+      "row": {
+       "effects": [
+        "d0"
+       ],
+       "directionType": 1,
+       "slots": [
+        "slot_right",
+        "slot_down",
+        "slot_left",
+        "slot_up"
+       ]
+      },
+      "v": "a"
+     },
+     {
+      "op": "rowKeys",
+      "row": {
+       "effects": [
+        "d0"
+       ],
+       "directionType": 3,
+       "slots": [
+        "q0",
+        "q1"
+       ]
+      },
+      "v": "a"
+     },
+     {
+      "op": "placing",
+      "defKey": "cast_dir",
+      "follow": false
+     },
+     {
+      "op": "placing",
+      "defKey": null,
+      "sumKey": "p_sum_follow",
+      "follow": true
+     },
+     {
+      "op": "placing",
+      "defKey": null,
+      "sumKey": "p_ground",
+      "follow": false
+     },
+     {
+      "op": "variant",
+      "swKey": "p_switch",
+      "v": "a"
+     },
+     {
+      "op": "variant",
+      "swKey": "p_switch",
+      "v": "a0"
+     },
+     {
+      "op": "paused",
+      "defKey": "p_pause",
+      "v": "a"
+     },
+     {
+      "op": "paused",
+      "defKey": "p_pause",
+      "v": "c"
+     },
+     {
+      "op": "paused",
+      "defKey": "p_flag",
+      "v": "s"
+     },
+     {
+      "op": "paused",
+      "defKey": "p_flag",
+      "v": "c"
+     },
+     {
+      "op": "statusShows",
+      "v": "a",
+      "key": "st_status"
+     },
+     {
+      "op": "status",
+      "v": "a",
+      "name": "stun",
+      "on": true
+     },
+     {
+      "op": "statusShows",
+      "v": "a",
+      "key": "st_status"
+     },
+     {
+      "op": "status",
+      "v": "a",
+      "name": "stun",
+      "on": true
+     },
+     {
+      "op": "status",
+      "v": "a",
+      "name": "stun",
+      "on": false
+     },
+     {
+      "op": "statusShows",
+      "v": "a",
+      "key": "st_status"
+     },
+     {
+      "op": "attackSet",
+      "u": "ub",
+      "modeIndex": 0,
+      "src": "a",
+      "tgt": "b",
+      "kind": "ranged",
+      "nth": 0
+     },
+     {
+      "op": "attackSet",
+      "u": "ua",
+      "modeIndex": 0,
+      "src": "a0",
+      "tgt": "b",
+      "kind": "arts",
+      "nth": 0
+     },
+     {
+      "op": "combatKind",
+      "src": "a0",
+      "tgt": "b",
+      "kind": "arts"
+     },
+     {
+      "op": "castStart",
+      "src": "a0",
+      "tgt": "b",
+      "kind": "none",
+      "info": {
+       "skillOn": false,
+       "skip": 0.1,
+       "left": 0.5
+      }
+     },
+     {
+      "op": "attack",
+      "src": "a0",
+      "tgt": "b",
+      "kind": "none",
+      "time": 0
+     },
+     {
+      "op": "damage",
+      "v": "b",
+      "type": "arts",
+      "src": "a0",
+      "time": 0
+     },
+     {
+      "op": "damage",
+      "v": "b",
+      "type": "arts",
+      "src": "a0",
+      "time": 0
+     },
+     {
+      "op": "advance",
+      "dt": 0.5
+     },
+     {
+      "op": "damage",
+      "v": "b",
+      "type": "arts",
+      "src": "a0",
+      "time": 0.5
+     },
+     {
+      "op": "attack",
+      "src": "a0",
+      "tgt": "c",
+      "kind": "none",
+      "time": 0.6
+     },
+     {
+      "op": "heal",
+      "v": "c",
+      "time": 0.6
+     },
+     {
+      "op": "attack",
+      "src": "a",
+      "tgt": "e",
+      "kind": "arts",
+      "time": 0.7
+     },
+     {
+      "op": "step",
+      "i": 0,
+      "time": 0.2
+     },
+     {
+      "op": "step",
+      "i": 0,
+      "time": 0.6
+     },
+     {
+      "op": "damage",
+      "v": "e",
+      "type": "arts",
+      "src": "a",
+      "time": 0.7
+     },
+     {
+      "op": "advance",
+      "dt": 0.5
+     },
+     {
+      "op": "damage",
+      "v": "e",
+      "type": "arts",
+      "src": "a",
+      "time": 1.2
+     },
+     {
+      "op": "attack",
+      "src": "a",
+      "tgt": "c",
+      "kind": "none",
+      "time": 1.3
+     },
+     {
+      "op": "heal",
+      "v": "c",
+      "time": 1.3
+     },
+     {
+      "op": "attack",
+      "src": "a",
+      "tgt": "e",
+      "kind": "ranged",
+      "time": 1.4
+     },
+     {
+      "op": "chain",
+      "prev": "e",
+      "next": "c",
+      "kind": "chain",
+      "time": 1.4
+     },
+     {
+      "op": "advance",
+      "dt": 1
+     },
+     {
+      "op": "chain",
+      "prev": "e",
+      "next": "c",
+      "kind": "chain",
+      "time": 2.4
+     },
+     {
+      "op": "attack",
+      "src": "a2",
+      "tgt": "e",
+      "kind": "boomerang",
+      "time": 2.5
+     },
+     {
+      "op": "step",
+      "i": -1,
+      "time": 0.2
+     },
+     {
+      "op": "step",
+      "i": -1,
+      "time": 0.6
+     },
+     {
+      "op": "advance",
+      "dt": 0.2
+     },
+     {
+      "op": "step",
+      "i": -1,
+      "time": 1.2
+     },
+     {
+      "op": "step",
+      "i": -1,
+      "time": 2
+     },
+     {
+      "op": "step",
+      "i": -1,
+      "time": 2.6
+     },
+     {
+      "op": "attack",
+      "src": "a3",
+      "tgt": "e",
+      "kind": "ranged",
+      "time": 3
+     },
+     {
+      "op": "advance",
+      "dt": 1.6
+     },
+     {
+      "op": "attack",
+      "src": "a",
+      "tgt": "e",
+      "kind": "none",
+      "time": 4
+     },
+     {
+      "op": "step",
+      "i": -1,
+      "time": 0.3
+     },
+     {
+      "op": "step",
+      "i": -1,
+      "time": 0.9
+     },
+     {
+      "op": "attack",
+      "src": "m2",
+      "tgt": "e",
+      "kind": "ranged",
+      "time": 5
+     },
+     {
+      "op": "step",
+      "i": -1,
+      "time": 0.2
+     },
+     {
+      "op": "step",
+      "i": -1,
+      "time": 0.9
+     },
+     {
+      "op": "chain",
+      "prev": "e",
+      "next": "c",
+      "kind": "chain",
+      "time": 5.9
+     },
+     {
+      "op": "advance",
+      "dt": 0.05
+     },
+     {
+      "op": "chain",
+      "prev": "e",
+      "next": "c",
+      "kind": "chain",
+      "time": 5.95
+     },
+     {
+      "op": "attackSet",
+      "u": "ua",
+      "modeIndex": 1,
+      "src": "a",
+      "tgt": "e",
+      "kind": "ranged",
+      "nth": 1
+     },
+     {
+      "op": "tick"
+     },
+     {
+      "op": "skill",
+      "v": "a",
+      "on": false
+     },
+     {
+      "op": "tick"
+     },
+     {
+      "op": "skill",
+      "v": "a",
+      "on": true
+     },
+     {
+      "op": "enemyCast",
+      "v": "b",
+      "slot": 0,
+      "dur": 1
+     },
+     {
+      "op": "sync",
+      "views": [
+       "a",
+       "b",
+       "e",
+       "m"
+      ]
+     },
+     {
+      "op": "simFx",
+      "kind": "blast",
+      "x": 2,
+      "y": 2,
+      "extra": {
+       "id": "a"
+      }
+     },
+     {
+      "op": "deploy",
+      "v": "a"
+     },
+     {
+      "op": "deploy",
+      "v": "b"
+     },
+     {
+      "op": "death",
+      "v": "e"
+     },
+     {
+      "op": "release",
+      "v": "a"
+     },
+     {
+      "op": "form",
+      "v": "a",
+      "form": "husk"
+     },
+     {
+      "op": "clear"
+     },
+     {
+      "op": "tick"
+     }
+    ]
+   }
+  }
+ ]
+}

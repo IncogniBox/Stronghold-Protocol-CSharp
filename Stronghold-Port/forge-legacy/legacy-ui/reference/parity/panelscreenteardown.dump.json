@@ -1,0 +1,22 @@
+{
+ "checks": [
+  {
+   "name": "panelscreenteardown",
+   "spec": {
+    "cases": [
+     "null",
+     "closed",
+     "basic",
+     "cleanupThrows",
+     "renderThrows",
+     "hiddenOwned",
+     "hiddenNotOwned",
+     "mountedOther",
+     "inactive",
+     "noStyleNoSubs"
+    ]
+   },
+   "out": "[{\"activeLeft\":\"entry\",\"attrs\":{},\"baseLeft\":true,\"baseRemoved\":false,\"cleaned\":false,\"cleanupCalled\":false,\"closed\":false,\"forgotSubs\":false,\"hostRemoved\":false,\"log\":[],\"mountedLeft\":[\"p/a\"],\"offs\":[],\"styleElsLeft\":[\"style\"],\"styleRemovedFlag\":false,\"styledLeft\":[\"p/a\"]},{\"activeLeft\":\"entry\",\"attrs\":{},\"baseLeft\":true,\"baseRemoved\":false,\"cleaned\":false,\"cleanupCalled\":false,\"closed\":true,\"forgotSubs\":false,\"hostRemoved\":false,\"log\":[],\"mountedLeft\":[\"p/a\"],\"offs\":[],\"styleElsLeft\":[\"style\"],\"styleRemovedFlag\":false,\"styledLeft\":[\"p/a\"]},{\"activeLeft\":null,\"attrs\":{},\"baseLeft\":false,\"baseRemoved\":true,\"cleaned\":true,\"cleanupCalled\":true,\"closed\":true,\"forgotSubs\":true,\"hostRemoved\":true,\"log\":[],\"mountedLeft\":[],\"offs\":[\"off1\",\"off2\"],\"styleElsLeft\":[],\"styleRemovedFlag\":true,\"styledLeft\":[]},{\"activeLeft\":null,\"attrs\":{},\"baseLeft\":false,\"baseRemoved\":true,\"cleaned\":false,\"cleanupCalled\":true,\"closed\":true,\"forgotSubs\":true,\"hostRemoved\":true,\"log\":[[\"error\",\"p/a\",\"boom\"]],\"mountedLeft\":[],\"offs\":[\"off1\",\"off2\"],\"styleElsLeft\":[],\"styleRemovedFlag\":true,\"styledLeft\":[]},{\"activeLeft\":null,\"attrs\":{},\"baseLeft\":false,\"baseRemoved\":true,\"cleaned\":false,\"cleanupCalled\":false,\"closed\":true,\"forgotSubs\":true,\"hostRemoved\":true,\"log\":[[\"warn\",\"p/a\",\"boom\"]],\"mountedLeft\":[],\"offs\":[\"off1\",\"off2\"],\"styleElsLeft\":[],\"styleRemovedFlag\":true,\"styledLeft\":[]},{\"activeLeft\":null,\"attrs\":{\"data-mod-screen-active\":\"oldA\",\"data-mod-screen-route\":\"oldR\"},\"baseLeft\":false,\"baseRemoved\":true,\"cleaned\":false,\"cleanupCalled\":false,\"closed\":true,\"forgotSubs\":true,\"hostRemoved\":true,\"log\":[],\"mountedLeft\":[],\"offs\":[\"off1\",\"off2\"],\"styleElsLeft\":[],\"styleRemovedFlag\":true,\"styledLeft\":[]},{\"activeLeft\":null,\"attrs\":{\"data-mod-screen-active\":\"true\",\"data-mod-screen-route\":\"game\"},\"baseLeft\":false,\"baseRemoved\":true,\"cleaned\":false,\"cleanupCalled\":false,\"closed\":true,\"forgotSubs\":true,\"hostRemoved\":true,\"log\":[],\"mountedLeft\":[],\"offs\":[\"off1\",\"off2\"],\"styleElsLeft\":[],\"styleRemovedFlag\":true,\"styledLeft\":[]},{\"activeLeft\":null,\"attrs\":{},\"baseLeft\":false,\"baseRemoved\":true,\"cleaned\":false,\"cleanupCalled\":false,\"closed\":true,\"forgotSubs\":true,\"hostRemoved\":true,\"log\":[],\"mountedLeft\":[\"p/a\"],\"offs\":[\"off1\",\"off2\"],\"styleElsLeft\":[],\"styleRemovedFlag\":true,\"styledLeft\":[]},{\"activeLeft\":null,\"attrs\":{},\"baseLeft\":false,\"baseRemoved\":false,\"cleaned\":false,\"cleanupCalled\":false,\"closed\":true,\"forgotSubs\":true,\"hostRemoved\":true,\"log\":[],\"mountedLeft\":[],\"offs\":[\"off1\",\"off2\"],\"styleElsLeft\":[],\"styleRemovedFlag\":true,\"styledLeft\":[]},{\"activeLeft\":null,\"attrs\":{},\"baseLeft\":false,\"baseRemoved\":true,\"cleaned\":false,\"cleanupCalled\":false,\"closed\":true,\"forgotSubs\":true,\"hostRemoved\":true,\"log\":[],\"mountedLeft\":[],\"offs\":[],\"styleElsLeft\":[],\"styleRemovedFlag\":false,\"styledLeft\":[]}]"
+  }
+ ]
+}

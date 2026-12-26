@@ -1,0 +1,1418 @@
+{
+ "checks": [
+  {
+   "name": "pluginlimits",
+   "out": "{\"compat\":[true,true,true,true,false,true,true,false,true,true,true],\"files\":[{\"bytes\":0x41b2c00000000000,\"count\":0x3ff0000000000000,\"issues\":[],\"problems\":[],\"warnings\":[]},{\"bytes\":0x41c0000000000000,\"count\":0x3ff0000000000000,\"issues\":[],\"problems\":[],\"warnings\":[]},{\"bytes\":0x41c0000000800000,\"count\":0x3ff0000000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_SIZE\",\"level\":\"problem\",\"params\":{\"where\":\"512.0 MB\"},\"text\":\"512.0 MB in all, more than 512 MB\"}],\"problems\":[\"512.0 MB in all, more than 512 MB\"],\"warnings\":[]},{\"bytes\":0x41a9000000000000,\"count\":0x3ff0000000000000,\"issues\":[],\"problems\":[],\"warnings\":[]},{\"bytes\":0x41a9000002000000,\"count\":0x3ff0000000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_SIZE\",\"level\":\"problem\",\"params\":{\"where\":\"200.0 MB\"},\"text\":\"200.0 MB in all, more than 200 MB\"}],\"problems\":[\"200.0 MB in all, more than 200 MB\"],\"warnings\":[]},{\"bytes\":0x41a9000002000000,\"count\":0x3ff0000000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_SIZE\",\"level\":\"problem\",\"params\":{\"where\":\"200.0 MB\"},\"text\":\"200.0 MB in all, more than 200 MB\"}],\"problems\":[\"200.0 MB in all, more than 200 MB\"],\"warnings\":[]},{\"bytes\":0x41b2c00000000000,\"count\":0x3ff0000000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_SIZE\",\"level\":\"problem\",\"params\":{\"where\":\"300.0 MB\"},\"text\":\"300.0 MB in all, more than 200 MB\"}],\"problems\":[\"300.0 MB in all, more than 200 MB\"],\"warnings\":[]},{\"bytes\":0x41b2c00000000000,\"count\":0x4072c00000000000,\"issues\":[{\"code\":\"PLUGIN_FILE_SIZE\",\"level\":\"problem\",\"params\":{\"where\":\"300.0 MB\"},\"text\":\"300.0 MB in all, more than 200 MB\"}],\"problems\":[\"300.0 MB in all, more than 200 MB\"],\"warnings\":[]}],\"limits\":[0x41a9000000000000,0x41c0000000000000,0x41a9000000000000,0x41a9000000000000,0x41a9000000000000,0x41a9000000000000,0x41a9000000000000,0x41a9000000000000],\"pluginMaxBytes\":0x41c0000000000000,\"supports\":[true,true,false,true,false,true,true,false],\"versions\":[true,true,false,false,false,false,false]}",
+   "spec": {
+    "classes": [
+     "lang",
+     "cosmetic",
+     "content",
+     "script",
+     "ui",
+     "trusted",
+     null,
+     "nope"
+    ],
+    "fileCases": [
+     {
+      "class": "cosmetic",
+      "files": [
+       {
+        "rel": "a.png",
+        "bytes": 314572800
+       }
+      ]
+     },
+     {
+      "class": "cosmetic",
+      "files": [
+       {
+        "rel": "a.png",
+        "bytes": 536870912
+       }
+      ]
+     },
+     {
+      "class": "cosmetic",
+      "files": [
+       {
+        "rel": "a.png",
+        "bytes": 536870913
+       }
+      ]
+     },
+     {
+      "class": "content",
+      "files": [
+       {
+        "rel": "a.png",
+        "bytes": 209715200
+       }
+      ]
+     },
+     {
+      "class": "content",
+      "files": [
+       {
+        "rel": "a.png",
+        "bytes": 209715201
+       }
+      ]
+     },
+     {
+      "class": "ui",
+      "files": [
+       {
+        "rel": "a.png",
+        "bytes": 209715201
+       }
+      ]
+     },
+     {
+      "class": "nope",
+      "files": [
+       {
+        "rel": "a.png",
+        "bytes": 314572800
+       }
+      ]
+     },
+     {
+      "class": "lang",
+      "files": [
+       {
+        "rel": "a0.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a1.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a2.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a3.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a4.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a5.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a6.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a7.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a8.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a9.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a10.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a11.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a12.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a13.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a14.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a15.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a16.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a17.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a18.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a19.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a20.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a21.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a22.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a23.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a24.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a25.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a26.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a27.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a28.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a29.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a30.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a31.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a32.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a33.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a34.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a35.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a36.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a37.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a38.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a39.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a40.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a41.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a42.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a43.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a44.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a45.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a46.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a47.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a48.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a49.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a50.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a51.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a52.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a53.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a54.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a55.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a56.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a57.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a58.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a59.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a60.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a61.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a62.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a63.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a64.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a65.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a66.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a67.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a68.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a69.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a70.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a71.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a72.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a73.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a74.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a75.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a76.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a77.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a78.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a79.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a80.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a81.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a82.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a83.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a84.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a85.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a86.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a87.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a88.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a89.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a90.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a91.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a92.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a93.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a94.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a95.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a96.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a97.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a98.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a99.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a100.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a101.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a102.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a103.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a104.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a105.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a106.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a107.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a108.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a109.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a110.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a111.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a112.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a113.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a114.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a115.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a116.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a117.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a118.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a119.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a120.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a121.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a122.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a123.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a124.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a125.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a126.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a127.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a128.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a129.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a130.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a131.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a132.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a133.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a134.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a135.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a136.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a137.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a138.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a139.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a140.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a141.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a142.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a143.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a144.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a145.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a146.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a147.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a148.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a149.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a150.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a151.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a152.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a153.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a154.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a155.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a156.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a157.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a158.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a159.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a160.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a161.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a162.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a163.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a164.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a165.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a166.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a167.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a168.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a169.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a170.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a171.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a172.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a173.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a174.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a175.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a176.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a177.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a178.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a179.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a180.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a181.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a182.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a183.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a184.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a185.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a186.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a187.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a188.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a189.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a190.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a191.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a192.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a193.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a194.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a195.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a196.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a197.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a198.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a199.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a200.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a201.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a202.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a203.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a204.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a205.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a206.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a207.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a208.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a209.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a210.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a211.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a212.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a213.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a214.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a215.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a216.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a217.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a218.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a219.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a220.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a221.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a222.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a223.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a224.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a225.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a226.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a227.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a228.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a229.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a230.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a231.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a232.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a233.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a234.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a235.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a236.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a237.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a238.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a239.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a240.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a241.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a242.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a243.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a244.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a245.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a246.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a247.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a248.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a249.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a250.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a251.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a252.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a253.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a254.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a255.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a256.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a257.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a258.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a259.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a260.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a261.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a262.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a263.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a264.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a265.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a266.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a267.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a268.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a269.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a270.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a271.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a272.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a273.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a274.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a275.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a276.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a277.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a278.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a279.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a280.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a281.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a282.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a283.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a284.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a285.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a286.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a287.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a288.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a289.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a290.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a291.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a292.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a293.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a294.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a295.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a296.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a297.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a298.json",
+        "bytes": 1048576
+       },
+       {
+        "rel": "a299.json",
+        "bytes": 1048576
+       }
+      ]
+     }
+    ],
+    "compat": [
+     [
+      ">=0.4.0 <0.5.0",
+      null
+     ],
+     [
+      ">=0.3.0 <0.4.0",
+      null
+     ],
+     [
+      "0.3.x",
+      null
+     ],
+     [
+      "^0.3.1",
+      null
+     ],
+     [
+      ">=0.5.0",
+      null
+     ],
+     [
+      "*",
+      null
+     ],
+     [
+      "0.4.x",
+      "0.4.1"
+     ],
+     [
+      ">=0.3.0 <0.4.0",
+      "0.5.0"
+     ],
+     [
+      ">=0.3.0 <0.4.0",
+      "0.3.5"
+     ],
+     [
+      "x",
+      null
+     ],
+     [
+      "",
+      null
+     ]
+    ],
+    "versions": [
+     [
+      "act2autochess"
+     ],
+     [
+      "act2autochess",
+      "act1autochess"
+     ],
+     [],
+     [
+      "act2autochess",
+      "act2autochess"
+     ],
+     [
+      "nope"
+     ],
+     "act2autochess",
+     null
+    ],
+    "supports": [
+     [
+      {
+       "class": "lang"
+      },
+      null
+     ],
+     [
+      {
+       "class": "content"
+      },
+      null
+     ],
+     [
+      {
+       "class": "content",
+       "versions": [
+        "act1autochess"
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "class": "content",
+       "versions": [
+        "act1autochess"
+       ]
+      },
+      "act1autochess"
+     ],
+     [
+      {
+       "class": "script",
+       "versions": []
+      },
+      null
+     ],
+     [
+      {
+       "class": "ui"
+      },
+      "act3autochess@V3_1"
+     ],
+     [
+      {
+       "class": "trusted",
+       "versions": [
+        "act3autochess@V3_1"
+       ]
+      },
+      "act3autochess@V3_1"
+     ],
+     [
+      {
+       "class": "trusted",
+       "versions": [
+        "act3autochess@V3_1"
+       ]
+      },
+      null
+     ]
+    ]
+   }
+  }
+ ]
+}

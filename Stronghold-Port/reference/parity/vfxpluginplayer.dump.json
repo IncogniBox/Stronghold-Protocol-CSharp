@@ -1,0 +1,285 @@
+{
+ "checks": [
+  {
+   "name": "vxpp.trace",
+   "out": "[{\"bases\":0x0000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[],\"live\":0x0000000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"refresh\",\"ret\":null,\"spawns\":[],\"time\":0x0000000000000000},{\"bases\":0x0000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[],\"live\":0x0000000000000000,\"loops\":0x0000000000000000,\"notes\":[null],\"op\":\"binding\",\"ret\":{\"attack\":\"plugin:myfx:fb_hit\",\"hit\":\"plugin:myfx:fb_hit\",\"projectile\":\"plugin:myfx:fb_hit\",\"skillEnd\":\"plugin:myfx:fb_hit\",\"skillLoop\":\"plugin:myfx:fb_loop\",\"skillStart\":\"plugin:myfx:fb_hit\"},\"spawns\":[],\"time\":0x0000000000000000},{\"bases\":0x3ff0000000000000,\"calls\":[{\"op\":\"anchor\",\"sprite\":\"spr1\",\"x\":0x3fe0000000000000,\"y\":0x3fd0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fd0000000000000],\"base\":\"base1\",\"blend\":0x4000000000000000,\"op\":\"add\",\"sprite\":\"spr1\",\"tex\":\"tex1\"}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr1\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x3ff0000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"play\",\"ret\":{\"dead\":false,\"end\":0x3fd999999999999a,\"flight\":null,\"handle\":null,\"key\":\"plugin:myfx:fb_hit\",\"loop\":false,\"owner\":null,\"sprite\":\"spr1\",\"start\":0x0000000000000000},\"spawns\":[],\"time\":0x0000000000000000},{\"bases\":0x3ff0000000000000,\"calls\":[{\"h\":0x4040000000000000,\"op\":\"frame\",\"tex\":\"tex1\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr1\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr1\",\"x\":0x4014000000000000,\"y\":0x4020000000000000},{\"height\":0x4082c00000000000,\"op\":\"size\",\"sprite\":\"spr1\",\"width\":0x4082c00000000000}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr1\",\"visible\":true,\"width\":0x4082c00000000000}],\"live\":0x3ff0000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"update\",\"ret\":null,\"spawns\":[],\"time\":0x3fa999999999999a},{\"bases\":0x3ff0000000000000,\"calls\":[{\"h\":0x4040000000000000,\"op\":\"frame\",\"tex\":\"tex1\",\"w\":0x4040000000000000,\"x\":0x4040000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr1\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr1\",\"x\":0x4014000000000000,\"y\":0x4020000000000000},{\"height\":0x4082c00000000000,\"op\":\"size\",\"sprite\":\"spr1\",\"width\":0x4082c00000000000}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x4040000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr1\",\"visible\":true,\"width\":0x4082c00000000000}],\"live\":0x3ff0000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"update\",\"ret\":null,\"spawns\":[],\"time\":0x3fd0000000000000},{\"bases\":0x3ff0000000000000,\"calls\":[{\"op\":\"destroySprite\",\"sprite\":\"spr1\"},{\"op\":\"destroyTexture\",\"tex\":\"tex1\"}],\"claims\":0x0000000000000000,\"frames\":[],\"live\":0x0000000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"update\",\"ret\":null,\"spawns\":[],\"time\":0x3ff4000000000000},{\"bases\":0x4000000000000000,\"calls\":[{\"op\":\"anchor\",\"sprite\":\"spr2\",\"x\":0x3fe0000000000000,\"y\":0x3fe0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fe0000000000000],\"base\":\"base2\",\"blend\":0x0000000000000000,\"op\":\"add\",\"sprite\":\"spr2\",\"tex\":\"tex2\"}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x3ff0000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"play\",\"ret\":{\"dead\":false,\"end\":0x4082ca0000000000,\"flight\":null,\"handle\":null,\"key\":\"plugin:myfx:fb_loop\",\"loop\":true,\"owner\":null,\"sprite\":\"spr2\",\"start\":0x3ff4000000000000},\"spawns\":[],\"time\":0x3ff4000000000000},{\"bases\":0x4000000000000000,\"calls\":[{\"h\":0x4030000000000000,\"op\":\"frame\",\"tex\":\"tex2\",\"w\":0x4040000000000000,\"x\":0x4040000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr2\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr2\",\"x\":0x4008000000000000,\"y\":0x4010000000000000},{\"height\":0x4062c00000000000,\"op\":\"size\",\"sprite\":\"spr2\",\"width\":0x4072c00000000000}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x4040000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000}],\"live\":0x3ff0000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"update\",\"ret\":null,\"spawns\":[],\"time\":0x3ff599999999999a},{\"bases\":0x4000000000000000,\"calls\":[{\"h\":0x4030000000000000,\"op\":\"frame\",\"tex\":\"tex2\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr2\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr2\",\"x\":0x4008000000000000,\"y\":0x4010000000000000},{\"height\":0x4062c00000000000,\"op\":\"size\",\"sprite\":\"spr2\",\"width\":0x4072c00000000000}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000}],\"live\":0x3ff0000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"update\",\"ret\":null,\"spawns\":[],\"time\":0x3ffa666666666667},{\"bases\":0x4000000000000000,\"calls\":[{\"op\":\"anchor\",\"sprite\":\"spr3\",\"x\":0x3fe0000000000000,\"y\":0x3fd0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fd0000000000000],\"base\":\"base1\",\"blend\":0x4000000000000000,\"op\":\"add\",\"sprite\":\"spr3\",\"tex\":\"tex3\"},{\"op\":\"anchor\",\"sprite\":\"spr4\",\"x\":0x3fe0000000000000,\"y\":0x3fe0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fe0000000000000],\"base\":\"base2\",\"blend\":0x0000000000000000,\"op\":\"add\",\"sprite\":\"spr4\",\"tex\":\"tex4\"}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr3\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4008000000000000,\"loops\":0x3ff0000000000000,\"notes\":[null,null],\"op\":\"skill\",\"ret\":true,\"spawns\":[],\"time\":0x3ffa666666666667},{\"bases\":0x4000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr3\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4008000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"sync\",\"ret\":null,\"spawns\":[],\"time\":0x3ffa666666666667},{\"bases\":0x4000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr3\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4008000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"sync\",\"ret\":null,\"spawns\":[],\"time\":0x3ffa666666666667},{\"bases\":0x4000000000000000,\"calls\":[{\"op\":\"anchor\",\"sprite\":\"spr5\",\"x\":0x3fe0000000000000,\"y\":0x3fd0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fd0000000000000],\"base\":\"base1\",\"blend\":0x4000000000000000,\"op\":\"add\",\"sprite\":\"spr5\",\"tex\":\"tex5\"},{\"op\":\"anchor\",\"sprite\":\"spr6\",\"x\":0x3fe0000000000000,\"y\":0x3fd0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fd0000000000000],\"base\":\"base1\",\"blend\":0x4000000000000000,\"op\":\"add\",\"sprite\":\"spr6\",\"tex\":\"tex6\"}],\"claims\":0x3ff0000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr3\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr5\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr6\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4014000000000000,\"loops\":0x3ff0000000000000,\"notes\":[null,null,null],\"op\":\"attack\",\"ret\":true,\"spawns\":[],\"time\":0x3ffa666666666667},{\"bases\":0x4000000000000000,\"calls\":[{\"h\":0x4030000000000000,\"op\":\"frame\",\"tex\":\"tex2\",\"w\":0x4040000000000000,\"x\":0x4040000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr2\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr2\",\"x\":0x4008000000000000,\"y\":0x4010000000000000},{\"height\":0x4062c00000000000,\"op\":\"size\",\"sprite\":\"spr2\",\"width\":0x4072c00000000000},{\"h\":0x4040000000000000,\"op\":\"frame\",\"tex\":\"tex3\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr3\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr3\",\"x\":0x4014000000000000,\"y\":0x4018000000000000},{\"height\":0x4082c00000000000,\"op\":\"size\",\"sprite\":\"spr3\",\"width\":0x4082c00000000000},{\"h\":0x4030000000000000,\"op\":\"frame\",\"tex\":\"tex4\",\"w\":0x4040000000000000,\"x\":0x4040000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr4\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr4\",\"x\":0x4014000000000000,\"y\":0x4018000000000000},{\"height\":0x4062c00000000000,\"op\":\"size\",\"sprite\":\"spr4\",\"width\":0x4072c00000000000},{\"h\":0x4040000000000000,\"op\":\"frame\",\"tex\":\"tex5\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr5\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr5\",\"x\":0x4014000000000000,\"y\":0x4018000000000000},{\"height\":0x4082c00000000000,\"op\":\"size\",\"sprite\":\"spr5\",\"width\":0x4082c00000000000},{\"h\":0x4040000000000000,\"op\":\"frame\",\"tex\":\"tex6\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr6\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr6\",\"x\":0x40188686147fd8c4,\"y\":0x401c8686147fd8c4},{\"height\":0x4082c00000000000,\"op\":\"size\",\"sprite\":\"spr6\",\"width\":0x4082c00000000000}],\"claims\":0x3ff0000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x4040000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr3\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x4040000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr5\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr6\",\"visible\":true,\"width\":0x4082c00000000000}],\"live\":0x4014000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"update\",\"ret\":null,\"spawns\":[],\"time\":0x3ffc000000000001},{\"bases\":0x4000000000000000,\"calls\":[{\"h\":0x4030000000000000,\"op\":\"frame\",\"tex\":\"tex2\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr2\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr2\",\"x\":0x4008000000000000,\"y\":0x4010000000000000},{\"height\":0x4062c00000000000,\"op\":\"size\",\"sprite\":\"spr2\",\"width\":0x4072c00000000000},{\"op\":\"destroySprite\",\"sprite\":\"spr3\"},{\"op\":\"destroyTexture\",\"tex\":\"tex3\"},{\"h\":0x4030000000000000,\"op\":\"frame\",\"tex\":\"tex4\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr4\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr4\",\"x\":0x4014000000000000,\"y\":0x4018000000000000},{\"height\":0x4062c00000000000,\"op\":\"size\",\"sprite\":\"spr4\",\"width\":0x4072c00000000000},{\"op\":\"destroySprite\",\"sprite\":\"spr5\"},{\"op\":\"destroyTexture\",\"tex\":\"tex5\"},{\"h\":0x4040000000000000,\"op\":\"frame\",\"tex\":\"tex6\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr6\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr6\",\"x\":0x40230d0c28ffb186,\"y\":0x40250d0c28ffb186},{\"height\":0x4082c00000000000,\"op\":\"size\",\"sprite\":\"spr6\",\"width\":0x4082c00000000000}],\"claims\":0x3ff0000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr6\",\"visible\":true,\"width\":0x4082c00000000000}],\"live\":0x4008000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"update\",\"ret\":null,\"spawns\":[],\"time\":0x4000666666666667},{\"bases\":0x4000000000000000,\"calls\":[{\"op\":\"anchor\",\"sprite\":\"spr7\",\"x\":0x3fe0000000000000,\"y\":0x3fd0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fd0000000000000],\"base\":\"base1\",\"blend\":0x4000000000000000,\"op\":\"add\",\"sprite\":\"spr7\",\"tex\":\"tex7\"},{\"h\":0x4030000000000000,\"op\":\"frame\",\"tex\":\"tex2\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr2\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr2\",\"x\":0x4008000000000000,\"y\":0x4010000000000000},{\"height\":0x4062c00000000000,\"op\":\"size\",\"sprite\":\"spr2\",\"width\":0x4072c00000000000},{\"h\":0x4030000000000000,\"op\":\"frame\",\"tex\":\"tex4\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr4\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr4\",\"x\":0x4014000000000000,\"y\":0x4018000000000000},{\"height\":0x4062c00000000000,\"op\":\"size\",\"sprite\":\"spr4\",\"width\":0x4072c00000000000},{\"op\":\"destroySprite\",\"sprite\":\"spr6\"},{\"op\":\"destroyTexture\",\"tex\":\"tex6\"},{\"h\":0x4040000000000000,\"op\":\"frame\",\"tex\":\"tex7\",\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},{\"op\":\"visible\",\"sprite\":\"spr7\",\"value\":true},{\"op\":\"pos\",\"sprite\":\"spr7\",\"x\":0x4031000000000000,\"y\":0x4032000000000000},{\"height\":0x4082c00000000000,\"op\":\"size\",\"sprite\":\"spr7\",\"width\":0x4082c00000000000}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr7\",\"visible\":true,\"width\":0x4082c00000000000}],\"live\":0x4008000000000000,\"loops\":0x3ff0000000000000,\"notes\":[null],\"op\":\"update\",\"ret\":null,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[{\"op\":\"anchor\",\"sprite\":\"spr8\",\"x\":0x3fe0000000000000,\"y\":0x3fd0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fd0000000000000],\"base\":\"base1\",\"blend\":0x4000000000000000,\"op\":\"add\",\"sprite\":\"spr8\",\"tex\":\"tex8\"}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr7\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr8\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4010000000000000,\"loops\":0x3ff0000000000000,\"notes\":[null],\"op\":\"hit\",\"ret\":true,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[{\"op\":\"anchor\",\"sprite\":\"spr9\",\"x\":0x3fe0000000000000,\"y\":0x3fd0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fd0000000000000],\"base\":\"base1\",\"blend\":0x4000000000000000,\"op\":\"add\",\"sprite\":\"spr9\",\"tex\":\"tex9\"}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr7\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr8\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr9\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4014000000000000,\"loops\":0x3ff0000000000000,\"notes\":[null],\"op\":\"attack\",\"ret\":true,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr7\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr8\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr9\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4014000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"simFx\",\"ret\":true,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[{\"op\":\"anchor\",\"sprite\":\"spr10\",\"x\":0x3fe0000000000000,\"y\":0x3fd0000000000000},{\"anchor\":[0x3fe0000000000000,0x3fd0000000000000],\"base\":\"base1\",\"blend\":0x4000000000000000,\"op\":\"add\",\"sprite\":\"spr10\",\"tex\":\"tex10\"}],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr7\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr8\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr9\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr10\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4018000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"simFx\",\"ret\":true,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr7\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr8\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr9\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr10\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4018000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"simFx\",\"ret\":false,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr7\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr8\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr9\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr10\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4018000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"simFx\",\"ret\":false,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr7\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr8\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr9\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr10\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4018000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"play\",\"ret\":null,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr2\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4030000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4062c00000000000,\"sprite\":\"spr4\",\"visible\":true,\"width\":0x4072c00000000000},{\"frame\":{\"h\":0x4040000000000000,\"w\":0x4040000000000000,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"height\":0x4082c00000000000,\"sprite\":\"spr7\",\"visible\":true,\"width\":0x4082c00000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr8\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr9\",\"visible\":true,\"width\":0x0000000000000000},{\"frame\":null,\"height\":0x0000000000000000,\"sprite\":\"spr10\",\"visible\":true,\"width\":0x0000000000000000}],\"live\":0x4018000000000000,\"loops\":0x3ff0000000000000,\"notes\":[],\"op\":\"setEnabled\",\"ret\":null,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[{\"op\":\"destroySprite\",\"sprite\":\"spr2\"},{\"op\":\"destroyTexture\",\"tex\":\"tex2\"},{\"op\":\"destroySprite\",\"sprite\":\"spr4\"},{\"op\":\"destroyTexture\",\"tex\":\"tex4\"},{\"op\":\"destroySprite\",\"sprite\":\"spr7\"},{\"op\":\"destroyTexture\",\"tex\":\"tex7\"},{\"op\":\"destroySprite\",\"sprite\":\"spr8\"},{\"op\":\"destroyTexture\",\"tex\":\"tex8\"},{\"op\":\"destroySprite\",\"sprite\":\"spr9\"},{\"op\":\"destroyTexture\",\"tex\":\"tex9\"},{\"op\":\"destroySprite\",\"sprite\":\"spr10\"},{\"op\":\"destroyTexture\",\"tex\":\"tex10\"}],\"claims\":0x0000000000000000,\"frames\":[],\"live\":0x0000000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"update\",\"ret\":null,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[],\"live\":0x0000000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"setEnabled\",\"ret\":null,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x4000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[],\"live\":0x0000000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"clear\",\"ret\":null,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x0000000000000000,\"calls\":[{\"base\":\"base1\",\"op\":\"destroyBase\",\"url\":\"hit-url\"},{\"base\":\"base2\",\"op\":\"destroyBase\",\"url\":\"loop-url\"}],\"claims\":0x0000000000000000,\"frames\":[],\"live\":0x0000000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"clearTextures\",\"ret\":null,\"spawns\":[],\"time\":0x4006ccccccccccce},{\"bases\":0x0000000000000000,\"calls\":[],\"claims\":0x0000000000000000,\"frames\":[],\"live\":0x0000000000000000,\"loops\":0x0000000000000000,\"notes\":[],\"op\":\"destroy\",\"ret\":null,\"spawns\":[],\"time\":0x4006ccccccccccce}]",
+   "spec": {
+    "fx": {
+     "myfx": {
+      "owners": [
+       "myfx"
+      ],
+      "config": {
+       "flipbooks": {
+        "fb_hit": {
+         "image": "fx/hit.png",
+         "frames": 2,
+         "cols": 2,
+         "fps": 5,
+         "anchor": [
+          0.5,
+          0.25
+         ],
+         "blend": "add",
+         "scale": 2
+        },
+        "fb_loop": {
+         "image": "fx/loop.png",
+         "frames": 4,
+         "cols": 2,
+         "fps": 10,
+         "loop": true
+        }
+       },
+       "bind": {
+        "char_x_myfx_u1": {
+         "sk1": {
+          "skillStart": "fb_hit",
+          "skillLoop": "fb_loop",
+          "skillEnd": "fb_hit",
+          "attack": "fb_hit",
+          "hit": "fb_hit",
+          "projectile": "fb_hit"
+         }
+        }
+       },
+       "silentPhases": [
+        "zone"
+       ]
+      },
+      "images": {
+       "fx/hit.png": {
+        "url": "hit-url",
+        "w": 64,
+        "h": 32
+       },
+       "fx/loop.png": {
+        "url": "loop-url",
+        "w": 64,
+        "h": 32
+       }
+      }
+     }
+    },
+    "recs": {
+     "r1": {
+      "charId": "char_x_myfx_u1",
+      "skills": [
+       {
+        "index": 0,
+        "skillId": "sk1",
+        "skillType": "MANUAL",
+        "duration": 5
+       }
+      ]
+     }
+    },
+    "views": {
+     "u1": {
+      "id": "u1",
+      "info": {
+       "id": "u1",
+       "kind": "operator",
+       "spine": "ua",
+       "recKey": "r1",
+       "skillIndex": 0
+      },
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "flags": 16,
+      "alive": true
+     },
+     "u1d": {
+      "id": "u1d",
+      "info": {
+       "id": "u1d",
+       "kind": "operator",
+       "spine": "ua",
+       "recKey": "r1",
+       "skillIndex": 0
+      },
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "flags": 0,
+      "alive": true
+     },
+     "e1": {
+      "id": "e1",
+      "isEnemy": true,
+      "alive": true,
+      "x": 8,
+      "y": 8,
+      "info": {
+       "id": "e1",
+       "kind": "enemy"
+      }
+     }
+    },
+    "enabled": true,
+    "speeds": {
+     "ranged": 8,
+     "melee": 10
+    },
+    "ops": [
+     {
+      "op": "refresh"
+     },
+     {
+      "op": "binding",
+      "v": "u1"
+     },
+     {
+      "op": "play",
+      "key": "plugin:myfx:fb_hit",
+      "at": {
+       "x": 2,
+       "y": 3,
+       "z": 0.5
+      }
+     },
+     {
+      "op": "update",
+      "dt": 0.05
+     },
+     {
+      "op": "update",
+      "dt": 0.2
+     },
+     {
+      "op": "update",
+      "dt": 1
+     },
+     {
+      "op": "play",
+      "key": "plugin:myfx:fb_loop",
+      "at": {
+       "x": 1,
+       "y": 1
+      },
+      "loop": true
+     },
+     {
+      "op": "update",
+      "dt": 0.1
+     },
+     {
+      "op": "update",
+      "dt": 0.3
+     },
+     {
+      "op": "skill",
+      "v": "u1",
+      "on": true
+     },
+     {
+      "op": "sync",
+      "views": [
+       "u1"
+      ]
+     },
+     {
+      "op": "sync",
+      "views": [
+       "u1d"
+      ]
+     },
+     {
+      "op": "attack",
+      "src": "u1",
+      "tgt": "e1",
+      "kind": "ranged"
+     },
+     {
+      "op": "update",
+      "dt": 0.1
+     },
+     {
+      "op": "update",
+      "dt": 0.3
+     },
+     {
+      "op": "update",
+      "dt": 0.8
+     },
+     {
+      "op": "hit",
+      "src": "u1",
+      "tgt": "e1"
+     },
+     {
+      "op": "attack",
+      "src": "u1",
+      "tgt": "e1",
+      "kind": "none"
+     },
+     {
+      "op": "simFx",
+      "kind": "phase",
+      "x": 0,
+      "y": 0,
+      "extra": {
+       "kind": "zone"
+      }
+     },
+     {
+      "op": "simFx",
+      "kind": "plugin",
+      "x": 1,
+      "y": 2,
+      "extra": {
+       "skill": "plugin:myfx:fb_hit",
+       "dur": 2
+      }
+     },
+     {
+      "op": "simFx",
+      "kind": "phase",
+      "x": 0,
+      "y": 0,
+      "extra": {
+       "kind": "other"
+      }
+     },
+     {
+      "op": "simFx",
+      "kind": "other",
+      "x": 0,
+      "y": 0,
+      "extra": {}
+     },
+     {
+      "op": "play",
+      "key": "missing",
+      "at": {
+       "x": 0,
+       "y": 0
+      }
+     },
+     {
+      "op": "setEnabled",
+      "value": false
+     },
+     {
+      "op": "update",
+      "dt": 0.1
+     },
+     {
+      "op": "setEnabled",
+      "value": true
+     },
+     {
+      "op": "clear"
+     },
+     {
+      "op": "clearTextures"
+     },
+     {
+      "op": "destroy"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "checks": [
+  {
+   "name": "ids",
+   "out": "[{\"ok\":\"legacy\"},{\"ok\":\"ioleta\"},{\"ok\":\"adaptive\"},{\"ok\":\"ioleta-adaptive\"},{\"ok\":\"external\"},{\"ok\":\"legacy\"},{\"ok\":\"legacy\"}]"
+  },
+  {
+   "name": "unknown",
+   "out": "{\"error\":\"Unknown bot strategy: nope; available: legacy, external, ioleta, adaptive, ioleta-adaptive\"}"
+  },
+  {
+   "name": "seats",
+   "out": "[{\"ok\":{\"0\":\"ioleta\",\"3\":\"adaptive\"}},{\"ok\":{\"1\":\"adaptive\"}},{\"ok\":{}},{\"ok\":{}},{\"error\":\"Bot strategy seats: seat must be 0..3, got \\\"4\\\"\"},{\"error\":\"Bot strategy seats: seat 0 needs a strategy id\"},{\"error\":\"Bot strategy seats: seat 0 is listed twice\"},{\"error\":\"Bot strategy seats: at most 4 seats\"},{\"error\":\"Bot strategy seats: seat 0: Unknown bot strategy: nope; available: legacy, external, ioleta, adaptive, ioleta-adaptive\"}]"
+  }
+ ]
+}

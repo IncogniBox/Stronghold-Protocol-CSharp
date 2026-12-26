@@ -1,0 +1,210 @@
+{
+ "checks": [
+  {
+   "name": "bandprogress",
+   "spec": {
+    "cases": [
+     {
+      "name": "noBand",
+      "band": null,
+      "counters": {},
+      "round": 7
+     },
+     {
+      "name": "bandNoBuff",
+      "band": {
+       "buffs": []
+      },
+      "counters": {},
+      "round": 7
+     },
+     {
+      "name": "basic",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": 3,
+          "max_count": 5
+         }
+        }
+       ]
+      },
+      "counters": {
+       "band:chiave:refreshes": 4,
+       "band:chiave": 2,
+       "band:chiave:r": 7
+      },
+      "round": 7
+     },
+     {
+      "name": "zeroTotal",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": 0
+         }
+        }
+       ]
+      },
+      "counters": {
+       "band:chiave:refreshes": 4
+      },
+      "round": 7
+     },
+     {
+      "name": "stringTotal",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": "3"
+         }
+        }
+       ]
+      },
+      "counters": {},
+      "round": 7
+     },
+     {
+      "name": "bbStrOverride",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": 3
+         },
+         "bbStr": {
+          "refresh_count": "5"
+         }
+        }
+       ]
+      },
+      "counters": {},
+      "round": 7
+     },
+     {
+      "name": "negativeLimit",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": 3,
+          "max_count": -2
+         }
+        }
+       ]
+      },
+      "counters": {
+       "band:chiave:refreshes": 1
+      },
+      "round": 7
+     },
+     {
+      "name": "fractional",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": 2.9,
+          "max_count": 4.6
+         }
+        }
+       ]
+      },
+      "counters": {
+       "band:chiave:refreshes": 5.7,
+       "band:chiave": 3.9,
+       "band:chiave:r": 7
+      },
+      "round": 7
+     },
+     {
+      "name": "stringCounters",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": 3,
+          "max_count": 5
+         }
+        }
+       ]
+      },
+      "counters": {
+       "band:chiave:refreshes": "5",
+       "band:chiave": "2",
+       "band:chiave:r": "7"
+      },
+      "round": 7
+     },
+     {
+      "name": "roundOther",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": 3,
+          "max_count": 5
+         }
+        }
+       ]
+      },
+      "counters": {
+       "band:chiave:refreshes": 1,
+       "band:chiave": 2,
+       "band:chiave:r": 6
+      },
+      "round": 7
+     },
+     {
+      "name": "negCounters",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": 3,
+          "max_count": 5
+         }
+        }
+       ]
+      },
+      "counters": {
+       "band:chiave:refreshes": -3,
+       "band:chiave": -2,
+       "band:chiave:r": 7
+      },
+      "round": 7
+     },
+     {
+      "name": "noCounters",
+      "band": {
+       "buffs": [
+        {
+         "key": "refresh_shop_count_gain_coin_bond_char_chess",
+         "bb": {
+          "refresh_count": 3,
+          "max_count": 5
+         }
+        }
+       ]
+      },
+      "counters": {},
+      "round": 7
+     }
+    ]
+   },
+   "out": "{\"rows\":[{\"name\":\"noBand\",\"out\":null},{\"name\":\"bandNoBuff\",\"out\":null},{\"name\":\"basic\",\"out\":{\"progress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"roundProgress\":{\"current\":0x4000000000000000,\"total\":0x4014000000000000}}},{\"name\":\"zeroTotal\",\"out\":null},{\"name\":\"stringTotal\",\"out\":null},{\"name\":\"bbStrOverride\",\"out\":null},{\"name\":\"negativeLimit\",\"out\":{\"progress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000}}},{\"name\":\"fractional\",\"out\":{\"progress\":{\"current\":0x3ff0000000000000,\"total\":0x4000000000000000},\"roundProgress\":{\"current\":0x4008000000000000,\"total\":0x4010000000000000}}},{\"name\":\"stringCounters\",\"out\":{\"progress\":{\"current\":0x0000000000000000,\"total\":0x4008000000000000},\"roundProgress\":{\"current\":0x0000000000000000,\"total\":0x4014000000000000}}},{\"name\":\"roundOther\",\"out\":{\"progress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"roundProgress\":{\"current\":0x0000000000000000,\"total\":0x4014000000000000}}},{\"name\":\"negCounters\",\"out\":{\"progress\":{\"current\":0x0000000000000000,\"total\":0x4008000000000000},\"roundProgress\":{\"current\":0x0000000000000000,\"total\":0x4014000000000000}}},{\"name\":\"noCounters\",\"out\":{\"progress\":{\"current\":0x0000000000000000,\"total\":0x4008000000000000},\"roundProgress\":{\"current\":0x0000000000000000,\"total\":0x4014000000000000}}}]}"
+  }
+ ]
+}

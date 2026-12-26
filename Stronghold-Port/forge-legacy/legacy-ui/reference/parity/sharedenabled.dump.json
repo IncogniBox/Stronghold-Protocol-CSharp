@@ -1,0 +1,62 @@
+{
+ "checks": [
+  {
+   "name": "sharedenabled",
+   "out": "{\"constants\":{\"bad\":\"ENABLED_BAD_SHAPE\",\"field\":\"enabled\",\"skip\":\"ENABLED_FALSE\"},\"decls\":[{\"declared\":false,\"ok\":true,\"value\":true},{\"declared\":true,\"ok\":true,\"value\":true},{\"declared\":true,\"ok\":true,\"value\":false},{\"detail\":\"\\\"enabled\\\" must be a boolean (true = this pack participates, false = skipped at load time) — got null. Only a real boolean is read: a truthy non-boolean would be a silent disagreement between what the author wrote and what the loader does\",\"error\":\"ENABLED_BAD_SHAPE\",\"ok\":false},{\"detail\":\"\\\"enabled\\\" must be a boolean (true = this pack participates, false = skipped at load time) — got string. Only a real boolean is read: a truthy non-boolean would be a silent disagreement between what the author wrote and what the loader does\",\"error\":\"ENABLED_BAD_SHAPE\",\"ok\":false},{\"detail\":\"\\\"enabled\\\" must be a boolean (true = this pack participates, false = skipped at load time) — got number. Only a real boolean is read: a truthy non-boolean would be a silent disagreement between what the author wrote and what the loader does\",\"error\":\"ENABLED_BAD_SHAPE\",\"ok\":false},{\"detail\":\"\\\"enabled\\\" must be a boolean (true = this pack participates, false = skipped at load time) — got an array. Only a real boolean is read: a truthy non-boolean would be a silent disagreement between what the author wrote and what the loader does\",\"error\":\"ENABLED_BAD_SHAPE\",\"ok\":false},{\"detail\":\"\\\"enabled\\\" must be a boolean (true = this pack participates, false = skipped at load time) — got object. Only a real boolean is read: a truthy non-boolean would be a silent disagreement between what the author wrote and what the loader does\",\"error\":\"ENABLED_BAD_SHAPE\",\"ok\":false}],\"packs\":[{\"enabled\":false,\"reason\":\"ENABLED_BAD_SHAPE: \\\"enabled\\\" must be a boolean (true = this pack participates, false = skipped at load time) — got null. Only a real boolean is read: a truthy non-boolean would be a silent disagreement between what the author wrote and what the loader does\"},{\"enabled\":true,\"reason\":null},{\"enabled\":true,\"reason\":null},{\"enabled\":false,\"reason\":\"ENABLED_FALSE: pack.json sets \\\"enabled\\\": false — this pack is installed but not participating (delete the directory to uninstall; set true to bring it back)\"},{\"enabled\":false,\"reason\":\"ENABLED_BAD_SHAPE: \\\"enabled\\\" must be a boolean (true = this pack participates, false = skipped at load time) — got string. Only a real boolean is read: a truthy non-boolean would be a silent disagreement between what the author wrote and what the loader does\"},{\"enabled\":false,\"reason\":\"ENABLED_BAD_SHAPE: \\\"enabled\\\" must be a boolean (true = this pack participates, false = skipped at load time) — got number. Only a real boolean is read: a truthy non-boolean would be a silent disagreement between what the author wrote and what the loader does\"},{\"enabled\":false,\"reason\":\"ENABLED_BAD_SHAPE: \\\"enabled\\\" must be a boolean (true = this pack participates, false = skipped at load time) — got null. Only a real boolean is read: a truthy non-boolean would be a silent disagreement between what the author wrote and what the loader does\"}]}",
+   "spec": {
+    "decls": [
+     {
+      "declared": false
+     },
+     {
+      "declared": true,
+      "raw": true
+     },
+     {
+      "declared": true,
+      "raw": false
+     },
+     {
+      "declared": true,
+      "raw": null
+     },
+     {
+      "declared": true,
+      "raw": "false"
+     },
+     {
+      "declared": true,
+      "raw": 0
+     },
+     {
+      "declared": true,
+      "raw": []
+     },
+     {
+      "declared": true,
+      "raw": {}
+     }
+    ],
+    "manifests": [
+     null,
+     {},
+     {
+      "enabled": true
+     },
+     {
+      "enabled": false
+     },
+     {
+      "enabled": "false"
+     },
+     {
+      "enabled": 1
+     },
+     {
+      "enabled": null
+     }
+    ]
+   }
+  }
+ ]
+}

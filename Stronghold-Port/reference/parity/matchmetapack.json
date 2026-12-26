@@ -1,0 +1,12 @@
+{
+ "items": [
+  {
+   "name": "constants",
+   "want": "{\"GARRISON_HOOK\":{\"SERVER_BATTLE_FIN\":\"onBattleResult\",\"SERVER_CHESS_SOLD\":\"onSold\",\"SERVER_GAIN\":\"onGain\",\"SERVER_PREP_FIN\":\"onPrepEnd\",\"SERVER_PREP_START\":\"onPrepStart\",\"SERVER_PRICE\":\"onPrice\",\"SERVER_REFRESH_SHOP\":\"onRefresh\"},\"HOOKS\":[\"onRoundStart\",\"onIncome\",\"onPrepStart\",\"onPrepEnd\",\"onGain\",\"onSold\",\"onRefresh\",\"onPrice\",\"onBuy\",\"onSpend\",\"onMerge\",\"onLevelUp\",\"onBattleStart\",\"onBattleResult\",\"onChoicePick\",\"onEquip\",\"onArt\",\"onDestroy\",\"onLayers\",\"onActiveBonds\"],\"MAX_DEPTH\":0x4018000000000000}"
+  },
+  {
+   "name": "registry",
+   "want": "{\"errors\":[{\"code\":null,\"message\":\"MetaRegistry.register: bad key bogus:key\",\"name\":\"TypeError\"},{\"code\":null,\"message\":\"MetaRegistry.register(bond:b4): handler must be an object or function\",\"name\":\"TypeError\"},{\"code\":null,\"message\":\"MetaRegistry.register: bad key null\",\"name\":\"TypeError\"}],\"globals\":[\"global:glob_x\"],\"has\":[true,false,null],\"keys\":[\"band:band_x\",\"bond:b1\",\"bond:b2\",\"choice:choice_x\",\"effect:eff_x\",\"garrison:SERVER_GAIN\",\"global:glob_x\",\"item:chess_item_1_03_e_a\",\"item:chess_item_2_01_e\"],\"unregister\":[true,0x4020000000000000],\"warnings\":[\"garrison:SERVER_GAIN: 'bogus' is not a hook (onRoundStart onIncome onPrepStart onPrepEnd onGain onSold onRefresh onPrice onBuy onSpend onMerge onLevelUp onBattleStart onBattleResult onChoicePick onEquip onArt onDestroy onLayers onActiveBonds)\"]}"
+  }
+ ]
+}

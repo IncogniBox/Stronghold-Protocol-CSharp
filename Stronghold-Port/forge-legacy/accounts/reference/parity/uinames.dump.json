@@ -1,0 +1,75 @@
+{
+ "checks": [
+  {
+   "name": "uinames",
+   "spec": {
+    "ids": [
+     null,
+     "",
+     "nc00",
+     "nc33",
+     "nc99",
+     5,
+     {
+      "id": "nc01"
+     }
+    ],
+    "names": [
+     null,
+     "",
+     "甲",
+     5,
+     true
+    ],
+    "decorate": [
+     [
+      null,
+      false
+     ],
+     [
+      "",
+      true
+     ],
+     [
+      "",
+      false
+     ],
+     [
+      "甲",
+      true
+     ],
+     [
+      "甲",
+      false
+     ],
+     [
+      5,
+      true
+     ],
+     [
+      true,
+      true
+     ],
+     [
+      null,
+      true
+     ]
+    ],
+    "counts": [
+     "0",
+     "3",
+     "-1",
+     "1.5",
+     "NaN",
+     "Infinity",
+     "str:3",
+     "null",
+     "safe",
+     "unsafe",
+     "-0"
+    ]
+   },
+   "out": "{\"decorate\":[\"\",\" [服主]\",\"\",\"甲 [服主]\",\"甲\",\"5 [服主]\",\"true [服主]\",\" [服主]\"],\"decorateNullElement\":null,\"isOwner\":[false,false,false,false,false],\"matchmaking\":[true,true,false,false,false,false,false,false,true,false,true],\"namecardOf\":[null,null,{\"id\":\"nc00\",\"name\":\"默认\"},{\"id\":\"nc33\",\"name\":\"祝鼓祭\"},null,null,null],\"namecardUrl\":[\"/assets/ui/namecard/null.png\",\"/assets/ui/namecard/.png\",\"/assets/ui/namecard/nc00.png\",\"/assets/ui/namecard/nc33.png\",\"/assets/ui/namecard/nc99.png\",\"/assets/ui/namecard/5.png\",\"/assets/ui/namecard/[object Object].png\"]}"
+  }
+ ]
+}

@@ -1,0 +1,853 @@
+{
+ "checks": [
+  {
+   "name": "packforms",
+   "spec": {
+    "constants": {
+     "PACK_FORMS_KEY": "modForms",
+     "FORM_TABLES": [
+      "chars",
+      "enemies",
+      "tokens"
+     ],
+     "FORM_KIND_RE": {},
+     "FORM_ROLE_KEYS": [
+      "idle",
+      "deploy",
+      "die",
+      "stun",
+      "move",
+      "attack",
+      "skill"
+     ],
+     "FORM_SPEC_KEYS": [
+      "change",
+      "end",
+      "leave",
+      "next",
+      "roles"
+     ],
+     "FORM_LOOP_KEYS": [
+      "begin",
+      "loop",
+      "end",
+      "via"
+     ]
+    },
+    "install": [
+     {
+      "name": "null",
+      "decl": null,
+      "dropped": [],
+      "installed": {}
+     },
+     {
+      "name": "empty",
+      "decl": {},
+      "dropped": [],
+      "installed": {}
+     },
+     {
+      "name": "plain",
+      "decl": {
+       "spine_a": {
+        "walk": {
+         "change": "c1",
+         "roles": {
+          "idle": "i"
+         }
+        }
+       }
+      },
+      "dropped": [],
+      "installed": {
+       "spine_a": {
+        "walk": {
+         "change": "c1",
+         "roles": {
+          "idle": "i"
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "wrapped",
+      "decl": {
+       "spine_a": {
+        "walk": {
+         "pack": "pack_b",
+         "form": {
+          "change": "x",
+          "roles": {
+           "idle": "i"
+          }
+         }
+        }
+       }
+      },
+      "dropped": [],
+      "installed": {
+       "spine_a": {
+        "walk": {
+         "change": "x",
+         "roles": {
+          "idle": "i"
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "mixed-order",
+      "decl": {
+       "spine_a": {
+        "z": {
+         "pack": "b",
+         "form": {
+          "roles": {
+           "idle": "ib"
+          }
+         }
+        },
+        "a": {
+         "pack": "a",
+         "form": {
+          "roles": {
+           "idle": "ia"
+          }
+         }
+        },
+        "m": {
+         "roles": {
+          "idle": "im"
+         }
+        }
+       }
+      },
+      "dropped": [],
+      "installed": {
+       "spine_a": {
+        "a": {
+         "roles": {
+          "idle": "ia"
+         }
+        },
+        "z": {
+         "roles": {
+          "idle": "ib"
+         }
+        },
+        "m": {
+         "roles": {
+          "idle": "im"
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "first-party-overlap",
+      "decl": {
+       "enemy_1040_bombd": {
+        "bombed": {
+         "pack": "p",
+         "form": {
+          "roles": {
+           "idle": "i"
+          }
+         }
+        },
+        "extra": {
+         "pack": "p",
+         "form": {
+          "roles": {
+           "idle": "j"
+          }
+         }
+        }
+       }
+      },
+      "dropped": [
+       {
+        "spineId": "enemy_1040_bombd",
+        "kind": "bombed",
+        "definedBy": "",
+        "reason": "first-party FORMS already has this form name on this spine id (first-party wins; declare a different form name)"
+       }
+      ],
+      "installed": {
+       "enemy_1040_bombd": {
+        "extra": {
+         "roles": {
+          "idle": "j"
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "non-object-forms",
+      "decl": {
+       "spine_a": "x",
+       "spine_b": null,
+       "spine_c": {
+        "walk": null
+       }
+      },
+      "dropped": [],
+      "installed": {
+       "spine_c": {
+        "walk": null
+       }
+      }
+     },
+     {
+      "name": "pack-empty",
+      "decl": {
+       "spine_a": {
+        "walk": {
+         "pack": "",
+         "form": {
+          "roles": {
+           "idle": "i"
+          }
+         }
+        }
+       }
+      },
+      "dropped": [],
+      "installed": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "i"
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "pack-non-string",
+      "decl": {
+       "spine_a": {
+        "walk": {
+         "pack": 5,
+         "form": {
+          "roles": {
+           "idle": "i"
+          }
+         }
+        }
+       }
+      },
+      "dropped": [],
+      "installed": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "i"
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "spec-is-form",
+      "decl": {
+       "spine_a": {
+        "walk": {
+         "form": {
+          "roles": {
+           "idle": "i"
+          }
+         }
+        }
+       }
+      },
+      "dropped": [],
+      "installed": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "i"
+         }
+        }
+       }
+      }
+     }
+    ],
+    "forms": [
+     {
+      "name": "no-decl-no-first",
+      "decl": null,
+      "first": null,
+      "spine": "spine_a",
+      "out": null,
+      "undefinedOut": true
+     },
+     {
+      "name": "decl-only",
+      "decl": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "p"
+         }
+        }
+       }
+      },
+      "first": null,
+      "spine": "spine_a",
+      "out": {
+       "walk": {
+        "roles": {
+         "idle": "p"
+        }
+       }
+      },
+      "undefinedOut": false
+     },
+     {
+      "name": "first-only",
+      "decl": null,
+      "first": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "first"
+         }
+        },
+        "run": {
+         "roles": {
+          "idle": "run"
+         }
+        }
+       }
+      },
+      "spine": "spine_a",
+      "out": {
+       "walk": {
+        "roles": {
+         "idle": "first"
+        }
+       },
+       "run": {
+        "roles": {
+         "idle": "run"
+        }
+       }
+      },
+      "undefinedOut": false
+     },
+     {
+      "name": "merge",
+      "decl": {
+       "spine_a": {
+        "jump": {
+         "roles": {
+          "idle": "p"
+         }
+        }
+       }
+      },
+      "first": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "first"
+         }
+        },
+        "run": {
+         "roles": {
+          "idle": "run"
+         }
+        }
+       }
+      },
+      "spine": "spine_a",
+      "out": {
+       "walk": {
+        "roles": {
+         "idle": "first"
+        }
+       },
+       "run": {
+        "roles": {
+         "idle": "run"
+        }
+       },
+       "jump": {
+        "roles": {
+         "idle": "p"
+        }
+       }
+      },
+      "undefinedOut": false
+     },
+     {
+      "name": "overlap-first-wins",
+      "decl": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "p"
+         }
+        }
+       }
+      },
+      "first": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "first"
+         }
+        },
+        "run": {
+         "roles": {
+          "idle": "run"
+         }
+        }
+       }
+      },
+      "spine": "spine_a",
+      "out": {
+       "walk": {
+        "roles": {
+         "idle": "first"
+        }
+       },
+       "run": {
+        "roles": {
+         "idle": "run"
+        }
+       }
+      },
+      "undefinedOut": false
+     },
+     {
+      "name": "neither",
+      "decl": {
+       "spine_b": {
+        "walk": {}
+       }
+      },
+      "first": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "first"
+         }
+        },
+        "run": {
+         "roles": {
+          "idle": "run"
+         }
+        }
+       }
+      },
+      "spine": "spine_c",
+      "out": null,
+      "undefinedOut": true
+     },
+     {
+      "name": "null-spine",
+      "decl": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "p"
+         }
+        }
+       }
+      },
+      "first": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "first"
+         }
+        },
+        "run": {
+         "roles": {
+          "idle": "run"
+         }
+        }
+       }
+      },
+      "spine": null,
+      "out": null,
+      "undefinedOut": true
+     },
+     {
+      "name": "empty-spine",
+      "decl": {
+       "": {
+        "walk": {
+         "roles": {
+          "idle": "p"
+         }
+        }
+       }
+      },
+      "first": {
+       "spine_a": {
+        "walk": {
+         "roles": {
+          "idle": "first"
+         }
+        },
+        "run": {
+         "roles": {
+          "idle": "run"
+         }
+        }
+       }
+      },
+      "spine": "",
+      "out": null,
+      "undefinedOut": true
+     },
+     {
+      "name": "numeric-spine",
+      "decl": {
+       "5": {
+        "walk": {
+         "roles": {
+          "idle": "p"
+         }
+        }
+       }
+      },
+      "first": {
+       "5": {
+        "walk": {}
+       }
+      },
+      "spine": 5,
+      "out": null,
+      "undefinedOut": true
+     }
+    ],
+    "roleCases": [
+     {
+      "roles": null,
+      "out": {
+       "ok": false,
+       "reason": "roles must be an object of role → clip (or a {begin, loop, end} object)"
+      }
+     },
+     {
+      "roles": "x",
+      "out": {
+       "ok": false,
+       "reason": "roles must be an object of role → clip (or a {begin, loop, end} object)"
+      }
+     },
+     {
+      "roles": [],
+      "out": {
+       "ok": false,
+       "reason": "roles must be an object of role → clip (or a {begin, loop, end} object)"
+      }
+     },
+     {
+      "roles": {},
+      "out": {
+       "ok": false,
+       "reason": "roles has no clip in it (an empty form is `roles: {}` — but then nothing is drawn, so declare the clips or drop the form)"
+      }
+     },
+     {
+      "roles": {
+       "idle": "i"
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "idle": "i"
+       }
+      }
+     },
+     {
+      "roles": {
+       "idle": "i",
+       "deploy": null
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "idle": "i",
+        "deploy": null
+       }
+      }
+     },
+     {
+      "roles": {
+       "idle": ""
+      },
+      "out": {
+       "ok": false,
+       "reason": "roles.idle is an empty clip name"
+      }
+     },
+     {
+      "roles": {
+       "idle": 5
+      },
+      "out": {
+       "ok": false,
+       "reason": "roles.idle must be a clip name string, null, or a { begin, loop, end } object"
+      }
+     },
+     {
+      "roles": {
+       "nope": "x"
+      },
+      "out": {
+       "ok": false,
+       "reason": "roles.nope is not a role this engine draws (one of: idle, deploy, die, stun, move, attack, skill)"
+      }
+     },
+     {
+      "roles": {
+       "idle": {
+        "begin": "b",
+        "loop": "l",
+        "end": "e"
+       }
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "idle": {
+         "begin": "b",
+         "loop": "l",
+         "end": "e"
+        }
+       }
+      }
+     },
+     {
+      "roles": {
+       "idle": {
+        "begin": "b",
+        "via": "v"
+       }
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "idle": {
+         "begin": "b",
+         "via": "v"
+        }
+       }
+      }
+     },
+     {
+      "roles": {
+       "idle": {}
+      },
+      "out": {
+       "ok": false,
+       "reason": "roles has no clip in it (an empty form is `roles: {}` — but then nothing is drawn, so declare the clips or drop the form)"
+      }
+     },
+     {
+      "roles": {
+       "idle": {
+        "begin": "",
+        "loop": "l"
+       }
+      },
+      "out": {
+       "ok": false,
+       "reason": "roles.idle.begin must be a non-empty clip name string (or null)"
+      }
+     },
+     {
+      "roles": {
+       "idle": {
+        "nope": "x"
+       }
+      },
+      "out": {
+       "ok": false,
+       "reason": "roles.idle.nope is not a field of a clip loop (one of: begin, loop, end, via)"
+      }
+     },
+     {
+      "roles": {
+       "idle": {
+        "begin": null,
+        "loop": null
+       }
+      },
+      "out": {
+       "ok": false,
+       "reason": "roles has no clip in it (an empty form is `roles: {}` — but then nothing is drawn, so declare the clips or drop the form)"
+      }
+     },
+     {
+      "roles": {
+       "idle": null,
+       "move": null
+      },
+      "out": {
+       "ok": false,
+       "reason": "roles has no clip in it (an empty form is `roles: {}` — but then nothing is drawn, so declare the clips or drop the form)"
+      }
+     },
+     {
+      "roles": {
+       "idle": {
+        "begin": "b"
+       },
+       "move": "m",
+       "die": {
+        "end": null
+       }
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "idle": {
+         "begin": "b"
+        },
+        "move": "m",
+        "die": null
+       }
+      }
+     }
+    ],
+    "loopCases": [
+     {
+      "v": null,
+      "where": "roles.idle",
+      "out": {
+       "ok": false,
+       "reason": "roles.idle must be a clip name string, null, or a { begin, loop, end } object"
+      }
+     },
+     {
+      "v": "x",
+      "where": "roles.idle",
+      "out": {
+       "ok": false,
+       "reason": "roles.idle must be a clip name string, null, or a { begin, loop, end } object"
+      }
+     },
+     {
+      "v": [],
+      "where": "roles.idle",
+      "out": {
+       "ok": false,
+       "reason": "roles.idle must be a clip name string, null, or a { begin, loop, end } object"
+      }
+     },
+     {
+      "v": {},
+      "where": "roles.idle",
+      "out": {
+       "ok": true,
+       "value": null
+      }
+     },
+     {
+      "v": {
+       "begin": "b"
+      },
+      "where": "roles.idle",
+      "out": {
+       "ok": true,
+       "value": {
+        "begin": "b"
+       }
+      }
+     },
+     {
+      "v": {
+       "begin": null
+      },
+      "where": "roles.idle",
+      "out": {
+       "ok": true,
+       "value": null
+      }
+     },
+     {
+      "v": {
+       "begin": "b",
+       "loop": "l",
+       "end": "e",
+       "via": "v"
+      },
+      "where": "roles.idle",
+      "out": {
+       "ok": true,
+       "value": {
+        "begin": "b",
+        "loop": "l",
+        "end": "e",
+        "via": "v"
+       }
+      }
+     },
+     {
+      "v": {
+       "begin": "b",
+       "nope": "x"
+      },
+      "where": "roles.idle",
+      "out": {
+       "ok": false,
+       "reason": "roles.idle.nope is not a field of a clip loop (one of: begin, loop, end, via)"
+      }
+     },
+     {
+      "v": {
+       "begin": ""
+      },
+      "where": "roles.idle",
+      "out": {
+       "ok": false,
+       "reason": "roles.idle.begin must be a non-empty clip name string (or null)"
+      }
+     },
+     {
+      "v": {
+       "begin": 5
+      },
+      "where": "roles.idle",
+      "out": {
+       "ok": false,
+       "reason": "roles.idle.begin must be a non-empty clip name string (or null)"
+      }
+     },
+     {
+      "v": {
+       "begin": null,
+       "end": "e"
+      },
+      "where": "roles.idle",
+      "out": {
+       "ok": true,
+       "value": {
+        "begin": null,
+        "end": "e"
+       }
+      }
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"FORM_KIND_RE\":{\"__re\":\"^[A-Za-z][A-Za-z0-9_]{0,31}$/\"},\"FORM_LOOP_KEYS\":[\"begin\",\"loop\",\"end\",\"via\"],\"FORM_ROLE_KEYS\":[\"idle\",\"deploy\",\"die\",\"stun\",\"move\",\"attack\",\"skill\"],\"FORM_SPEC_KEYS\":[\"change\",\"end\",\"leave\",\"next\",\"roles\"],\"FORM_TABLES\":[\"chars\",\"enemies\",\"tokens\"],\"PACK_FORMS_KEY\":\"modForms\"}",
+    "install": "[{\"decl\":null,\"dropped\":[],\"installed\":{},\"name\":\"null\"},{\"decl\":{},\"dropped\":[],\"installed\":{},\"name\":\"empty\"},{\"decl\":{\"spine_a\":{\"walk\":{\"change\":\"c1\",\"roles\":{\"idle\":\"i\"}}}},\"dropped\":[],\"installed\":{\"spine_a\":{\"walk\":{\"change\":\"c1\",\"roles\":{\"idle\":\"i\"}}}},\"name\":\"plain\"},{\"decl\":{\"spine_a\":{\"walk\":{\"form\":{\"change\":\"x\",\"roles\":{\"idle\":\"i\"}},\"pack\":\"pack_b\"}}},\"dropped\":[],\"installed\":{\"spine_a\":{\"walk\":{\"change\":\"x\",\"roles\":{\"idle\":\"i\"}}}},\"name\":\"wrapped\"},{\"decl\":{\"spine_a\":{\"a\":{\"form\":{\"roles\":{\"idle\":\"ia\"}},\"pack\":\"a\"},\"m\":{\"roles\":{\"idle\":\"im\"}},\"z\":{\"form\":{\"roles\":{\"idle\":\"ib\"}},\"pack\":\"b\"}}},\"dropped\":[],\"installed\":{\"spine_a\":{\"a\":{\"roles\":{\"idle\":\"ia\"}},\"m\":{\"roles\":{\"idle\":\"im\"}},\"z\":{\"roles\":{\"idle\":\"ib\"}}}},\"name\":\"mixed-order\"},{\"decl\":{\"enemy_1040_bombd\":{\"bombed\":{\"form\":{\"roles\":{\"idle\":\"i\"}},\"pack\":\"p\"},\"extra\":{\"form\":{\"roles\":{\"idle\":\"j\"}},\"pack\":\"p\"}}},\"dropped\":[{\"definedBy\":\"\",\"kind\":\"bombed\",\"reason\":\"first-party FORMS already has this form name on this spine id (first-party wins; declare a different form name)\",\"spineId\":\"enemy_1040_bombd\"}],\"installed\":{\"enemy_1040_bombd\":{\"extra\":{\"roles\":{\"idle\":\"j\"}}}},\"name\":\"first-party-overlap\"},{\"decl\":{\"spine_a\":\"x\",\"spine_b\":null,\"spine_c\":{\"walk\":null}},\"dropped\":[],\"installed\":{\"spine_c\":{\"walk\":null}},\"name\":\"non-object-forms\"},{\"decl\":{\"spine_a\":{\"walk\":{\"form\":{\"roles\":{\"idle\":\"i\"}},\"pack\":\"\"}}},\"dropped\":[],\"installed\":{\"spine_a\":{\"walk\":{\"roles\":{\"idle\":\"i\"}}}},\"name\":\"pack-empty\"},{\"decl\":{\"spine_a\":{\"walk\":{\"form\":{\"roles\":{\"idle\":\"i\"}},\"pack\":0x4014000000000000}}},\"dropped\":[],\"installed\":{\"spine_a\":{\"walk\":{\"roles\":{\"idle\":\"i\"}}}},\"name\":\"pack-non-string\"},{\"decl\":{\"spine_a\":{\"walk\":{\"form\":{\"roles\":{\"idle\":\"i\"}}}}},\"dropped\":[],\"installed\":{\"spine_a\":{\"walk\":{\"roles\":{\"idle\":\"i\"}}}},\"name\":\"spec-is-form\"}]",
+    "forms": "[{\"decl\":null,\"first\":null,\"name\":\"no-decl-no-first\",\"out\":null,\"spine\":\"spine_a\",\"undefinedOut\":true},{\"decl\":{\"spine_a\":{\"walk\":{\"roles\":{\"idle\":\"p\"}}}},\"first\":null,\"name\":\"decl-only\",\"out\":{\"walk\":{\"roles\":{\"idle\":\"p\"}}},\"spine\":\"spine_a\",\"undefinedOut\":false},{\"decl\":null,\"first\":{\"spine_a\":{\"run\":{\"roles\":{\"idle\":\"run\"}},\"walk\":{\"roles\":{\"idle\":\"first\"}}}},\"name\":\"first-only\",\"out\":{\"run\":{\"roles\":{\"idle\":\"run\"}},\"walk\":{\"roles\":{\"idle\":\"first\"}}},\"spine\":\"spine_a\",\"undefinedOut\":false},{\"decl\":{\"spine_a\":{\"jump\":{\"roles\":{\"idle\":\"p\"}}}},\"first\":{\"spine_a\":{\"run\":{\"roles\":{\"idle\":\"run\"}},\"walk\":{\"roles\":{\"idle\":\"first\"}}}},\"name\":\"merge\",\"out\":{\"jump\":{\"roles\":{\"idle\":\"p\"}},\"run\":{\"roles\":{\"idle\":\"run\"}},\"walk\":{\"roles\":{\"idle\":\"first\"}}},\"spine\":\"spine_a\",\"undefinedOut\":false},{\"decl\":{\"spine_a\":{\"walk\":{\"roles\":{\"idle\":\"p\"}}}},\"first\":{\"spine_a\":{\"run\":{\"roles\":{\"idle\":\"run\"}},\"walk\":{\"roles\":{\"idle\":\"first\"}}}},\"name\":\"overlap-first-wins\",\"out\":{\"run\":{\"roles\":{\"idle\":\"run\"}},\"walk\":{\"roles\":{\"idle\":\"first\"}}},\"spine\":\"spine_a\",\"undefinedOut\":false},{\"decl\":{\"spine_b\":{\"walk\":{}}},\"first\":{\"spine_a\":{\"run\":{\"roles\":{\"idle\":\"run\"}},\"walk\":{\"roles\":{\"idle\":\"first\"}}}},\"name\":\"neither\",\"out\":null,\"spine\":\"spine_c\",\"undefinedOut\":true},{\"decl\":{\"spine_a\":{\"walk\":{\"roles\":{\"idle\":\"p\"}}}},\"first\":{\"spine_a\":{\"run\":{\"roles\":{\"idle\":\"run\"}},\"walk\":{\"roles\":{\"idle\":\"first\"}}}},\"name\":\"null-spine\",\"out\":null,\"spine\":null,\"undefinedOut\":true},{\"decl\":{\"\":{\"walk\":{\"roles\":{\"idle\":\"p\"}}}},\"first\":{\"spine_a\":{\"run\":{\"roles\":{\"idle\":\"run\"}},\"walk\":{\"roles\":{\"idle\":\"first\"}}}},\"name\":\"empty-spine\",\"out\":null,\"spine\":\"\",\"undefinedOut\":true},{\"decl\":{\"5\":{\"walk\":{\"roles\":{\"idle\":\"p\"}}}},\"first\":{\"5\":{\"walk\":{}}},\"name\":\"numeric-spine\",\"out\":null,\"spine\":0x4014000000000000,\"undefinedOut\":true}]",
+    "roleCases": "[{\"out\":{\"ok\":false,\"reason\":\"roles must be an object of role → clip (or a {begin, loop, end} object)\"},\"roles\":null},{\"out\":{\"ok\":false,\"reason\":\"roles must be an object of role → clip (or a {begin, loop, end} object)\"},\"roles\":\"x\"},{\"out\":{\"ok\":false,\"reason\":\"roles must be an object of role → clip (or a {begin, loop, end} object)\"},\"roles\":[]},{\"out\":{\"ok\":false,\"reason\":\"roles has no clip in it (an empty form is `roles: {}` — but then nothing is drawn, so declare the clips or drop the form)\"},\"roles\":{}},{\"out\":{\"ok\":true,\"value\":{\"idle\":\"i\"}},\"roles\":{\"idle\":\"i\"}},{\"out\":{\"ok\":true,\"value\":{\"deploy\":null,\"idle\":\"i\"}},\"roles\":{\"deploy\":null,\"idle\":\"i\"}},{\"out\":{\"ok\":false,\"reason\":\"roles.idle is an empty clip name\"},\"roles\":{\"idle\":\"\"}},{\"out\":{\"ok\":false,\"reason\":\"roles.idle must be a clip name string, null, or a { begin, loop, end } object\"},\"roles\":{\"idle\":0x4014000000000000}},{\"out\":{\"ok\":false,\"reason\":\"roles.nope is not a role this engine draws (one of: idle, deploy, die, stun, move, attack, skill)\"},\"roles\":{\"nope\":\"x\"}},{\"out\":{\"ok\":true,\"value\":{\"idle\":{\"begin\":\"b\",\"end\":\"e\",\"loop\":\"l\"}}},\"roles\":{\"idle\":{\"begin\":\"b\",\"end\":\"e\",\"loop\":\"l\"}}},{\"out\":{\"ok\":true,\"value\":{\"idle\":{\"begin\":\"b\",\"via\":\"v\"}}},\"roles\":{\"idle\":{\"begin\":\"b\",\"via\":\"v\"}}},{\"out\":{\"ok\":false,\"reason\":\"roles has no clip in it (an empty form is `roles: {}` — but then nothing is drawn, so declare the clips or drop the form)\"},\"roles\":{\"idle\":{}}},{\"out\":{\"ok\":false,\"reason\":\"roles.idle.begin must be a non-empty clip name string (or null)\"},\"roles\":{\"idle\":{\"begin\":\"\",\"loop\":\"l\"}}},{\"out\":{\"ok\":false,\"reason\":\"roles.idle.nope is not a field of a clip loop (one of: begin, loop, end, via)\"},\"roles\":{\"idle\":{\"nope\":\"x\"}}},{\"out\":{\"ok\":false,\"reason\":\"roles has no clip in it (an empty form is `roles: {}` — but then nothing is drawn, so declare the clips or drop the form)\"},\"roles\":{\"idle\":{\"begin\":null,\"loop\":null}}},{\"out\":{\"ok\":false,\"reason\":\"roles has no clip in it (an empty form is `roles: {}` — but then nothing is drawn, so declare the clips or drop the form)\"},\"roles\":{\"idle\":null,\"move\":null}},{\"out\":{\"ok\":true,\"value\":{\"die\":null,\"idle\":{\"begin\":\"b\"},\"move\":\"m\"}},\"roles\":{\"die\":{\"end\":null},\"idle\":{\"begin\":\"b\"},\"move\":\"m\"}}]",
+    "loopCases": "[{\"out\":{\"ok\":false,\"reason\":\"roles.idle must be a clip name string, null, or a { begin, loop, end } object\"},\"v\":null,\"where\":\"roles.idle\"},{\"out\":{\"ok\":false,\"reason\":\"roles.idle must be a clip name string, null, or a { begin, loop, end } object\"},\"v\":\"x\",\"where\":\"roles.idle\"},{\"out\":{\"ok\":false,\"reason\":\"roles.idle must be a clip name string, null, or a { begin, loop, end } object\"},\"v\":[],\"where\":\"roles.idle\"},{\"out\":{\"ok\":true,\"value\":null},\"v\":{},\"where\":\"roles.idle\"},{\"out\":{\"ok\":true,\"value\":{\"begin\":\"b\"}},\"v\":{\"begin\":\"b\"},\"where\":\"roles.idle\"},{\"out\":{\"ok\":true,\"value\":null},\"v\":{\"begin\":null},\"where\":\"roles.idle\"},{\"out\":{\"ok\":true,\"value\":{\"begin\":\"b\",\"end\":\"e\",\"loop\":\"l\",\"via\":\"v\"}},\"v\":{\"begin\":\"b\",\"end\":\"e\",\"loop\":\"l\",\"via\":\"v\"},\"where\":\"roles.idle\"},{\"out\":{\"ok\":false,\"reason\":\"roles.idle.nope is not a field of a clip loop (one of: begin, loop, end, via)\"},\"v\":{\"begin\":\"b\",\"nope\":\"x\"},\"where\":\"roles.idle\"},{\"out\":{\"ok\":false,\"reason\":\"roles.idle.begin must be a non-empty clip name string (or null)\"},\"v\":{\"begin\":\"\"},\"where\":\"roles.idle\"},{\"out\":{\"ok\":false,\"reason\":\"roles.idle.begin must be a non-empty clip name string (or null)\"},\"v\":{\"begin\":0x4014000000000000},\"where\":\"roles.idle\"},{\"out\":{\"ok\":true,\"value\":{\"begin\":null,\"end\":\"e\"}},\"v\":{\"begin\":null,\"end\":\"e\"},\"where\":\"roles.idle\"}]"
+   }
+  }
+ ]
+}

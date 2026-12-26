@@ -1,0 +1,161 @@
+{
+ "items": [
+  {
+   "name": "launch.fields",
+   "want": "[{\"authority\":\"p0\",\"done\":false,\"job\":null,\"lastProgressAt\":0x408f400000000000,\"live\":true,\"mode\":\"client\",\"progressDone\":false,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":null,\"startAt\":0x408f400000000000,\"timers\":{\"deadline\":\"t1\",\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}},{\"authority\":null,\"done\":false,\"job\":null,\"lastProgressAt\":0x408f400000000000,\"live\":true,\"mode\":null,\"progressDone\":false,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":null,\"startAt\":0x408f400000000000,\"timers\":{\"deadline\":null,\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}},{\"authority\":\"p3\",\"done\":false,\"job\":null,\"lastProgressAt\":0x408f400000000000,\"live\":true,\"mode\":\"client\",\"progressDone\":false,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":null,\"startAt\":0x408f400000000000,\"timers\":{\"deadline\":null,\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}}]"
+  },
+  {
+   "name": "launch.timers",
+   "want": "[{\"delay\":0x40ed4c0000000000,\"fn\":{},\"id\":\"t1\"}]"
+  },
+  {
+   "name": "launch.log",
+   "want": "[[\"runOnServer\",\"u1\",\"no-human\"],[\"runOnServer\",\"n1\",\"timeout\"]]"
+  },
+  {
+   "name": "paused.fields",
+   "want": "[{\"authority\":\"p0\",\"done\":false,\"job\":null,\"lastProgressAt\":0x409f400000000000,\"live\":true,\"mode\":\"client\",\"progressDone\":false,\"rearmDeadline\":true,\"rearmRelease\":null,\"result\":null,\"startAt\":0x409f400000000000,\"timers\":{\"deadline\":null,\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}}]"
+  },
+  {
+   "name": "paused.timers",
+   "want": "[]"
+  },
+  {
+   "name": "paused.log",
+   "want": "[]"
+  },
+  {
+   "name": "release.timers",
+   "want": "[{\"delay\":0x409f400000000000,\"fn\":{},\"id\":\"t1\"}]"
+  },
+  {
+   "name": "release.fields",
+   "want": "[{\"authority\":null,\"done\":false,\"job\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":null,\"progressDone\":false,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":{\"keys\":[\"perPlayer\",\"time\"],\"perPlayer\":[\"p0\"],\"time\":0x4028000000000000},\"startAt\":0x408f400000000000,\"timers\":{\"deadline\":null,\"done\":\"t1\",\"slice\":null,\"verify\":null,\"wait\":null}},{\"authority\":null,\"done\":false,\"job\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":null,\"progressDone\":false,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":null,\"startAt\":0x408f400000000000,\"timers\":{\"deadline\":null,\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}},{\"authority\":null,\"done\":true,\"job\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":null,\"progressDone\":false,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":{\"keys\":[\"perPlayer\",\"time\"],\"perPlayer\":[],\"time\":0x4010000000000000},\"startAt\":0x408f400000000000,\"timers\":{\"deadline\":null,\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}}]"
+  },
+  {
+   "name": "release.after",
+   "want": "[{\"authority\":null,\"done\":true,\"job\":null,\"lastProgressAt\":0x0000000000000000,\"live\":false,\"mode\":null,\"progressDone\":true,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":{\"keys\":[\"perPlayer\",\"time\"],\"perPlayer\":[\"p0\"],\"time\":0x4028000000000000},\"startAt\":0x408f400000000000,\"timers\":{\"deadline\":null,\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}},{\"authority\":null,\"done\":false,\"job\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":null,\"progressDone\":false,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":null,\"startAt\":0x408f400000000000,\"timers\":{\"deadline\":null,\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}},{\"authority\":null,\"done\":true,\"job\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":null,\"progressDone\":false,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":{\"keys\":[\"perPlayer\",\"time\"],\"perPlayer\":[],\"time\":0x4010000000000000},\"startAt\":0x408f400000000000,\"timers\":{\"deadline\":null,\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}}]"
+  },
+  {
+   "name": "release.instant",
+   "want": "[]"
+  },
+  {
+   "name": "done.field",
+   "want": "{\"authority\":null,\"done\":true,\"job\":null,\"lastProgressAt\":0x0000000000000000,\"live\":false,\"mode\":null,\"progressDone\":true,\"rearmDeadline\":null,\"rearmRelease\":null,\"result\":{\"keys\":[\"errors\",\"killed\",\"perPlayer\",\"reason\",\"synthetic\",\"time\",\"total\"],\"perPlayer\":[\"p0\"],\"time\":0x0000000000000000},\"startAt\":0x0000000000000000,\"timers\":{\"deadline\":null,\"done\":null,\"slice\":null,\"verify\":null,\"wait\":null}}"
+  },
+  {
+   "name": "done.log",
+   "want": "[[\"markPublic\"]]"
+  },
+  {
+   "name": "maybe.0",
+   "want": "[[\"finishCombat\",[\"y\",\"y\"]]]"
+  },
+  {
+   "name": "maybe.1",
+   "want": "[[\"finishUniteClient\"]]"
+  },
+  {
+   "name": "maybe.2",
+   "want": "[[\"finishFinal\",false,[\"y\"]]]"
+  },
+  {
+   "name": "maybe.3",
+   "want": "[[\"finishFinal\",true,[\"y\"]]]"
+  },
+  {
+   "name": "maybe.4",
+   "want": "[]"
+  },
+  {
+   "name": "maybe.5",
+   "want": "[]"
+  },
+  {
+   "name": "maybe.6",
+   "want": "[]"
+  }
+ ],
+ "probes": [
+  {
+   "phase": "COMBAT",
+   "fields": [
+    {
+     "fieldId": "c1",
+     "cc": true,
+     "done": true
+    },
+    {
+     "fieldId": "c2",
+     "cc": true,
+     "done": true
+    }
+   ]
+  },
+  {
+   "phase": "UNITE",
+   "fields": [
+    {
+     "fieldId": "u1",
+     "cc": true,
+     "done": true
+    }
+   ]
+  },
+  {
+   "phase": "FINAL_ASSAULT",
+   "fields": [
+    {
+     "fieldId": "f1",
+     "cc": true,
+     "done": true
+    }
+   ]
+  },
+  {
+   "phase": "HIDDEN_CORE",
+   "fields": [
+    {
+     "fieldId": "h1",
+     "cc": true,
+     "done": true
+    }
+   ]
+  },
+  {
+   "phase": "COMBAT",
+   "fields": [
+    {
+     "fieldId": "c3",
+     "cc": true,
+     "done": true
+    },
+    {
+     "fieldId": "c4",
+     "cc": true,
+     "done": false
+    }
+   ]
+  },
+  {
+   "phase": "COMBAT",
+   "fields": [
+    {
+     "fieldId": "c5",
+     "cc": true,
+     "done": true
+    },
+    {
+     "fieldId": "x6",
+     "cc": false,
+     "done": true
+    }
+   ]
+  },
+  {
+   "phase": "COMBAT",
+   "fields": []
+  }
+ ]
+}

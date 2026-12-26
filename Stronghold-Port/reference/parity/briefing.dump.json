@@ -1,0 +1,258 @@
+{
+ "checks": [
+  {
+   "name": "briefing",
+   "spec": {
+    "cases": [
+     {
+      "pub": null,
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {},
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "ready": true
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "ready": false
+        }
+       ],
+       "modeId": "standard",
+       "stageId": "s1",
+       "bossId": "b1",
+       "lastRound": 12
+      },
+      "room": {
+       "mode": "duo"
+      },
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "ready": true
+        }
+       ],
+       "rerollVote": {
+        "id": 1
+       },
+       "modeId": "one"
+      },
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [
+        {
+         "playerId": "x",
+         "seat": 0,
+         "ready": 1
+        }
+       ],
+       "modeId": "singleX"
+      },
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [],
+       "modeId": "none",
+       "stageId": "",
+       "bossId": "b1"
+      },
+      "room": {
+       "mode": "solo"
+      },
+      "myId": null
+     },
+     {
+      "pub": {
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0
+        }
+       ],
+       "recon": {
+        "bossKey": "rb"
+       },
+       "bossId": "b1"
+      },
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0
+        }
+       ],
+       "recon": {
+        "bossKey": "missing"
+       },
+       "bossId": "b1"
+      },
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [],
+       "recon": {
+        "bossKey": "rb2"
+       }
+      },
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [],
+       "bossId": "missing"
+      },
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [],
+       "bossId": "b2"
+      },
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [],
+       "bossId": "b3",
+       "stageId": "s2",
+       "modeId": "standard",
+       "factions": [
+        "f1",
+        "f2"
+       ],
+       "setupRevision": 3
+      },
+      "room": null,
+      "myId": "p1"
+     },
+     {
+      "pub": {
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "ready": false
+        }
+       ],
+       "modeId": "standard"
+      },
+      "room": null,
+      "myId": "p1"
+     }
+    ],
+    "config": {
+     "modes": {
+      "standard": {
+       "stages": [
+        1,
+        2,
+        3
+       ],
+       "bossRound": 20
+      },
+      "one": {
+       "stages": [
+        1
+       ]
+      },
+      "none": {}
+     }
+    },
+    "enemies": {
+     "rb": {
+      "name": "RB",
+      "iconId": "rbicon",
+      "abilities": [
+       {
+        "text": "t1"
+       },
+       {
+        "text": "t2",
+        "format": "TITLE"
+       },
+       {
+        "text": "t3"
+       },
+       {
+        "text": "t4"
+       }
+      ]
+     },
+     "rb2": {
+      "name": "",
+      "iconId": "",
+      "abilities": [
+       {},
+       {
+        "text": 5
+       },
+       {
+        "text": ""
+       }
+      ]
+     },
+     "e1": {
+      "name": "E1"
+     }
+    },
+    "bosses": {
+     "b1": {
+      "name": "B1",
+      "enemyKey": "e1",
+      "abilities": [
+       "a",
+       "b",
+       "c",
+       "d"
+      ]
+     },
+     "b2": {
+      "name": "",
+      "enemyKey": "",
+      "abilities": "x"
+     },
+     "b3": {
+      "name": "B3",
+      "enemyKey": "nope"
+     }
+    },
+    "stages": {
+     "s1": {
+      "name": "S1"
+     },
+     "s2": {}
+    }
+   },
+   "out": "[null,{\"bossAbilities\":[],\"bossEnemy\":false,\"bossIconKey\":null,\"bossName\":\"未知领袖\",\"bossRound\":0x402c000000000000,\"buttonActive\":false,\"buttonDisabled\":true,\"buttonIcon\":\"eye\",\"buttonLabel\":\"观战中\",\"canReady\":false,\"factions\":[],\"me\":false,\"meReady\":false,\"players\":[],\"pool\":\"\",\"readyN\":0x0000000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":false,\"stageName\":\"—\"},{\"bossAbilities\":[\"a\",\"b\",\"c\"],\"bossEnemy\":true,\"bossIconKey\":\"e1\",\"bossName\":\"E1\",\"bossRound\":0x4034000000000000,\"buttonActive\":false,\"buttonDisabled\":false,\"buttonIcon\":\"play\",\"buttonLabel\":\"准备就绪\",\"canReady\":true,\"factions\":[],\"me\":true,\"meReady\":false,\"players\":[{\"me\":true,\"name\":null,\"playerId\":\"p1\",\"ready\":false},{\"me\":false,\"name\":null,\"playerId\":\"p2\",\"ready\":true}],\"pool\":\"战场随机（共3张）\",\"readyN\":0x3ff0000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":false,\"stageName\":\"S1\"},{\"bossAbilities\":[],\"bossEnemy\":false,\"bossIconKey\":null,\"bossName\":\"未知领袖\",\"bossRound\":0x402c000000000000,\"buttonActive\":true,\"buttonDisabled\":true,\"buttonIcon\":\"check\",\"buttonLabel\":\"已就绪\",\"canReady\":false,\"factions\":[],\"me\":true,\"meReady\":true,\"players\":[{\"me\":true,\"name\":null,\"playerId\":\"p1\",\"ready\":true}],\"pool\":\"战场固定\",\"readyN\":0x3ff0000000000000,\"reroll\":true,\"setupRevision\":0x0000000000000000,\"solo\":false,\"stageName\":\"—\"},{\"bossAbilities\":[],\"bossEnemy\":false,\"bossIconKey\":null,\"bossName\":\"未知领袖\",\"bossRound\":0x402c000000000000,\"buttonActive\":false,\"buttonDisabled\":true,\"buttonIcon\":\"eye\",\"buttonLabel\":\"观战中\",\"canReady\":false,\"factions\":[],\"me\":false,\"meReady\":false,\"players\":[{\"me\":false,\"name\":null,\"playerId\":\"x\",\"ready\":true}],\"pool\":\"\",\"readyN\":0x3ff0000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":true,\"stageName\":\"—\"},{\"bossAbilities\":[\"a\",\"b\",\"c\"],\"bossEnemy\":true,\"bossIconKey\":\"e1\",\"bossName\":\"E1\",\"bossRound\":0x402c000000000000,\"buttonActive\":false,\"buttonDisabled\":true,\"buttonIcon\":\"eye\",\"buttonLabel\":\"观战中\",\"canReady\":false,\"factions\":[],\"me\":false,\"meReady\":false,\"players\":[],\"pool\":\"\",\"readyN\":0x0000000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":true,\"stageName\":\"—\"},{\"bossAbilities\":[\"a\",\"b\",\"c\"],\"bossEnemy\":true,\"bossIconKey\":\"e1\",\"bossName\":\"E1\",\"bossRound\":0x402c000000000000,\"buttonActive\":false,\"buttonDisabled\":false,\"buttonIcon\":\"play\",\"buttonLabel\":\"准备就绪\",\"canReady\":true,\"factions\":[],\"me\":true,\"meReady\":false,\"players\":[{\"me\":true,\"name\":null,\"playerId\":\"p1\",\"ready\":false}],\"pool\":\"\",\"readyN\":0x0000000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":false,\"stageName\":\"—\"},{\"bossAbilities\":[\"a\",\"b\",\"c\"],\"bossEnemy\":true,\"bossIconKey\":\"e1\",\"bossName\":\"E1\",\"bossRound\":0x402c000000000000,\"buttonActive\":false,\"buttonDisabled\":false,\"buttonIcon\":\"play\",\"buttonLabel\":\"准备就绪\",\"canReady\":true,\"factions\":[],\"me\":true,\"meReady\":false,\"players\":[{\"me\":true,\"name\":null,\"playerId\":\"p1\",\"ready\":false}],\"pool\":\"\",\"readyN\":0x0000000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":false,\"stageName\":\"—\"},{\"bossAbilities\":[],\"bossEnemy\":false,\"bossIconKey\":null,\"bossName\":\"未知领袖\",\"bossRound\":0x402c000000000000,\"buttonActive\":false,\"buttonDisabled\":true,\"buttonIcon\":\"eye\",\"buttonLabel\":\"观战中\",\"canReady\":false,\"factions\":[],\"me\":false,\"meReady\":false,\"players\":[],\"pool\":\"\",\"readyN\":0x0000000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":false,\"stageName\":\"—\"},{\"bossAbilities\":[],\"bossEnemy\":false,\"bossIconKey\":null,\"bossName\":\"未知领袖\",\"bossRound\":0x402c000000000000,\"buttonActive\":false,\"buttonDisabled\":true,\"buttonIcon\":\"eye\",\"buttonLabel\":\"观战中\",\"canReady\":false,\"factions\":[],\"me\":false,\"meReady\":false,\"players\":[],\"pool\":\"\",\"readyN\":0x0000000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":false,\"stageName\":\"—\"},{\"bossAbilities\":[],\"bossEnemy\":false,\"bossIconKey\":\"\",\"bossName\":\"未知领袖\",\"bossRound\":0x402c000000000000,\"buttonActive\":false,\"buttonDisabled\":true,\"buttonIcon\":\"eye\",\"buttonLabel\":\"观战中\",\"canReady\":false,\"factions\":[],\"me\":false,\"meReady\":false,\"players\":[],\"pool\":\"\",\"readyN\":0x0000000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":false,\"stageName\":\"—\"},{\"bossAbilities\":[],\"bossEnemy\":false,\"bossIconKey\":\"nope\",\"bossName\":\"B3\",\"bossRound\":0x4034000000000000,\"buttonActive\":false,\"buttonDisabled\":true,\"buttonIcon\":\"eye\",\"buttonLabel\":\"观战中\",\"canReady\":false,\"factions\":[\"f1\",\"f2\"],\"me\":false,\"meReady\":false,\"players\":[],\"pool\":\"战场随机（共3张）\",\"readyN\":0x0000000000000000,\"reroll\":false,\"setupRevision\":0x4008000000000000,\"solo\":false,\"stageName\":\"s2\"},{\"bossAbilities\":[],\"bossEnemy\":false,\"bossIconKey\":null,\"bossName\":\"未知领袖\",\"bossRound\":0x4034000000000000,\"buttonActive\":false,\"buttonDisabled\":false,\"buttonIcon\":\"play\",\"buttonLabel\":\"准备就绪\",\"canReady\":true,\"factions\":[],\"me\":true,\"meReady\":false,\"players\":[{\"me\":true,\"name\":null,\"playerId\":\"p1\",\"ready\":false}],\"pool\":\"战场随机（共3张）\",\"readyN\":0x0000000000000000,\"reroll\":false,\"setupRevision\":0x0000000000000000,\"solo\":false,\"stageName\":\"—\"}]"
+  }
+ ]
+}

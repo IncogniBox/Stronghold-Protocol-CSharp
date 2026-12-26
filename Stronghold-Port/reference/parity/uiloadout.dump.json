@@ -1,0 +1,488 @@
+{
+ "checks": [
+  {
+   "name": "uiloadout",
+   "out": "{\"MODULE_NONE\":\"none\",\"loadouts\":[{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"def\":0x4049000000000000,\"maxHp\":0x408f400000000000}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"def\":0x4049000000000000,\"maxHp\":0x408f400000000000}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},{\"changed\":true,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":false,\"defaultSkill\":true,\"module\":{\"id\":\"m2\",\"name\":\"M2\",\"none\":false,\"typeName\":\"T2\"},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":true,\"id\":\"m2\",\"level\":0x0000000000000000,\"name\":\"M2\",\"type\":\"T2\"},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"typeName\":\"T1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"typeName\":\"T2\",\"uniEquipId\":\"m2\"}],\"modulesAttr\":{\"m2\":{\"atk\":0x403e000000000000}},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"stats\":{\"atk\":0x4069000000000000,\"def\":0x4054000000000000,\"maxHp\":0x409f400000000000},\"statsBase\":{\"atk\":0x4069000000000000,\"def\":0x4054000000000000,\"maxHp\":0x409f400000000000},\"talents\":[],\"trait\":null},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},{\"changed\":true,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":false,\"defaultSkill\":true,\"module\":{\"id\":\"none\",\"name\":\"未装备模组\",\"none\":true,\"typeName\":\"\"},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":false,\"id\":null,\"level\":0x0000000000000000,\"name\":null,\"type\":null},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"typeName\":\"T1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"typeName\":\"T2\",\"uniEquipId\":\"m2\"}],\"modulesAttr\":{\"m2\":{\"atk\":0x403e000000000000}},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"stats\":{\"atk\":0x4069000000000000,\"def\":0x4054000000000000,\"maxHp\":0x409f400000000000},\"statsBase\":{\"atk\":0x4069000000000000,\"def\":0x4054000000000000,\"maxHp\":0x409f400000000000},\"talents\":[],\"trait\":null},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":{\"id\":\"m1\",\"name\":\"M1\",\"none\":false,\"typeName\":\"T1\"},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":true,\"id\":\"m1\"},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"typeName\":\"T1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"typeName\":\"T2\",\"uniEquipId\":\"m2\"}],\"modulesAttr\":{\"m2\":{\"atk\":0x403e000000000000}},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"statsBase\":{\"atk\":0x4069000000000000,\"def\":0x4054000000000000,\"maxHp\":0x409f400000000000}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},{\"changed\":false,\"choices\":0x0000000000000000,\"cultivation\":null,\"defaultModule\":true,\"defaultSkill\":true,\"module\":{\"id\":\"none\",\"name\":\"未装备模组\",\"none\":true,\"typeName\":\"\"},\"record\":{\"baseId\":\"n3\",\"chessId\":\"g3\",\"isGolden\":true},\"skill\":null,\"skillIndex\":null},{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4000000000000000,\"potential\":0x4008000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"def\":0x4049000000000000,\"maxHp\":0x408f400000000000}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x3ff0000000000000,\"potential\":0x4010000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x405b800000000001,\"def\":0x404a400000000000,\"maxHp\":0x4092c00000000000}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":null,\"defaultModule\":true,\"defaultSkill\":true,\"module\":{\"id\":\"m1\",\"name\":\"M1\",\"none\":false,\"typeName\":\"T1\"},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":true,\"id\":\"m1\"},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"typeName\":\"T1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"typeName\":\"T2\",\"uniEquipId\":\"m2\"}],\"modulesAttr\":{\"m2\":{\"atk\":0x403e000000000000}},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"statsBase\":{\"atk\":0x4069000000000000,\"def\":0x4054000000000000,\"maxHp\":0x409f400000000000}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},{\"changed\":false,\"choices\":0x3ff0000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n2\",\"charId\":\"char_n2\",\"chessId\":\"n2\",\"skill\":{\"index\":0x4000000000000000,\"name\":\"S2\"}},\"skill\":{\"index\":0x4000000000000000,\"name\":\"S2\"},\"skillIndex\":0x4000000000000000},{\"changed\":false,\"choices\":0x0000000000000000,\"cultivation\":null,\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n4\",\"chessId\":\"n4\",\"skills\":[]},\"skill\":null,\"skillIndex\":null},null],\"options\":[{\"defaultModule\":\"m1\",\"defaultSkill\":0x0000000000000000,\"modules\":[\"m1\",\"m2\",\"none\"],\"skills\":[0x0000000000000000]},{\"defaultModule\":null,\"defaultSkill\":0x4000000000000000,\"modules\":[],\"skills\":[0x4000000000000000]},{\"defaultModule\":\"none\",\"defaultSkill\":0x0000000000000000,\"modules\":[\"none\"],\"skills\":[0x0000000000000000,0x3ff0000000000000]},{\"defaultModule\":null,\"defaultSkill\":null,\"modules\":[],\"skills\":[]},{\"defaultModule\":\"x1\",\"defaultSkill\":0x0000000000000000,\"modules\":[\"x1\",\"none\"],\"skills\":[0x0000000000000000,0x3ff0000000000000]},{\"defaultModule\":null,\"defaultSkill\":null,\"modules\":[],\"skills\":[]}],\"resolve\":[{\"moduleId\":null,\"skillIndex\":0x0000000000000000},{\"moduleId\":\"m2\",\"skillIndex\":0x0000000000000000},{\"moduleId\":\"m1\",\"skillIndex\":0x0000000000000000},{\"moduleId\":\"x1\",\"skillIndex\":0x4000000000000000},{\"moduleId\":\"x1\",\"skillIndex\":0x4000000000000000},{\"moduleId\":\"none\",\"skillIndex\":null},{\"moduleId\":null,\"skillIndex\":0x4000000000000000},{\"moduleId\":null,\"skillIndex\":0x0000000000000000}],\"tokens\":[\"VA\",\"VB\",\"VA\",\"VA\",null,null,null],\"unitCult\":[null,null,{\"cultivate\":null,\"potential\":0x4008000000000000},{\"cultivate\":0x4000000000000000,\"potential\":0x4018000000000000},{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},{\"cultivate\":0x4000000000000000,\"potential\":0x4008000000000000},null],\"unitLoadout\":[{\"n1\":{\"skill\":0x3ff0000000000000}},{\"n1\":{\"module\":\"m2\",\"skill\":0x3ff0000000000000}},null,null,null,{\"n4\":{\"skill\":0x0000000000000000}},null,null]}",
+   "spec": {
+    "chess": {
+     "n1": {
+      "chessId": "n1",
+      "baseId": "n1",
+      "charId": "char_n1",
+      "goldenId": "g1",
+      "skill": {
+       "index": 0,
+       "name": "S0"
+      },
+      "skills": [
+       {
+        "index": 0,
+        "name": "S0",
+        "isDefault": true
+       },
+       {
+        "index": 1,
+        "name": "S1"
+       }
+      ],
+      "stats": {
+       "atk": 100,
+       "def": 50,
+       "maxHp": 1000
+      }
+     },
+     "g1": {
+      "chessId": "g1",
+      "baseId": "n1",
+      "charId": "char_n1",
+      "isGolden": true,
+      "skills": [
+       {
+        "index": 0,
+        "name": "S0",
+        "isDefault": true
+       },
+       {
+        "index": 2,
+        "name": "S2"
+       }
+      ],
+      "modules": [
+       {
+        "uniEquipId": "m1",
+        "isDefault": true,
+        "name": "M1",
+        "typeName": "T1"
+       },
+       {
+        "uniEquipId": "m2",
+        "name": "M2",
+        "typeName": "T2"
+       }
+      ],
+      "module": {
+       "active": true,
+       "id": "m1"
+      },
+      "statsBase": {
+       "atk": 200,
+       "def": 80,
+       "maxHp": 2000
+      },
+      "modulesAttr": {
+       "m2": {
+        "atk": 30
+       }
+      }
+     },
+     "n2": {
+      "chessId": "n2",
+      "baseId": "n2",
+      "charId": "char_n2",
+      "skill": {
+       "index": 2,
+       "name": "S2"
+      }
+     },
+     "g2": {
+      "chessId": "g2",
+      "baseId": "n2",
+      "isGolden": true,
+      "module": {
+       "active": true,
+       "id": "x1",
+       "name": "X1",
+       "type": "TX"
+      }
+     },
+     "g3": {
+      "chessId": "g3",
+      "baseId": "n3",
+      "isGolden": true
+     },
+     "n4": {
+      "chessId": "n4",
+      "baseId": "n4",
+      "skills": []
+     }
+    },
+    "effects": {
+     "aceffect_char_2": {
+      "buffs": [
+       {
+        "key": "char_attribute_mul",
+        "bb": {
+         "atk": 1.1,
+         "def": 1.05,
+         "max_hp": 1.2
+        }
+       }
+      ]
+     },
+     "aceffect_char_1": {
+      "buffs": [
+       {
+        "key": "char_attribute_mul",
+        "bb": {
+         "atk": 2,
+         "def": 2,
+         "max_hp": 2
+        }
+       }
+      ]
+     }
+    },
+    "optCases": [
+     [
+      "n1",
+      "g1"
+     ],
+     [
+      "n2",
+      null
+     ],
+     [
+      "n1",
+      "g3"
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      "n1",
+      "g2"
+     ],
+     [
+      "n4",
+      null
+     ]
+    ],
+    "resCases": [
+     {
+      "lo": {
+       "n1": {
+        "skill": 1,
+        "module": "m2"
+       }
+      },
+      "id": "n1"
+     },
+     {
+      "lo": {
+       "n1": {
+        "skill": 1,
+        "module": "m2"
+       }
+      },
+      "id": "g1"
+     },
+     {
+      "lo": {
+       "n1": {
+        "skill": 9,
+        "module": "zzz"
+       }
+      },
+      "id": "g1"
+     },
+     {
+      "lo": null,
+      "id": "g2"
+     },
+     {
+      "lo": {
+       "n2": {
+        "module": "x1"
+       }
+      },
+      "id": "g2"
+     },
+     {
+      "lo": {
+       "n1": {
+        "module": "none"
+       }
+      },
+      "id": "g3"
+     },
+     {
+      "lo": {},
+      "id": "n2"
+     },
+     {
+      "lo": {
+       "n1": {
+        "skill": "1"
+       }
+      },
+      "id": "n1"
+     }
+    ],
+    "loadoutCases": [
+     {
+      "id": "n1",
+      "lo": null,
+      "opts": null
+     },
+     {
+      "id": "n1",
+      "lo": {
+       "n1": {
+        "skill": 1
+       }
+      },
+      "opts": null
+     },
+     {
+      "id": "g1",
+      "lo": {
+       "n1": {
+        "skill": 2,
+        "module": "m2"
+       }
+      },
+      "opts": null
+     },
+     {
+      "id": "g1",
+      "lo": {
+       "n1": {
+        "module": "none"
+       }
+      },
+      "opts": null
+     },
+     {
+      "id": "g1",
+      "lo": null,
+      "opts": null
+     },
+     {
+      "id": "g3",
+      "lo": null,
+      "opts": null
+     },
+     {
+      "id": "n1",
+      "lo": null,
+      "opts": {
+       "ops": {
+        "char_n1": {
+         "potential": 3,
+         "cultivate": 2
+        }
+       },
+       "effects": {
+        "aceffect_char_2": {
+         "buffs": [
+          {
+           "key": "char_attribute_mul",
+           "bb": {
+            "atk": 1.1,
+            "def": 1.05,
+            "max_hp": 1.2
+           }
+          }
+         ]
+        },
+        "aceffect_char_1": {
+         "buffs": [
+          {
+           "key": "char_attribute_mul",
+           "bb": {
+            "atk": 2,
+            "def": 2,
+            "max_hp": 2
+           }
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "id": "n1",
+      "lo": null,
+      "opts": {
+       "cultivation": {
+        "potential": 4,
+        "cultivate": 1
+       },
+       "effects": {
+        "aceffect_char_2": {
+         "buffs": [
+          {
+           "key": "char_attribute_mul",
+           "bb": {
+            "atk": 1.1,
+            "def": 1.05,
+            "max_hp": 1.2
+           }
+          }
+         ]
+        },
+        "aceffect_char_1": {
+         "buffs": [
+          {
+           "key": "char_attribute_mul",
+           "bb": {
+            "atk": 2,
+            "def": 2,
+            "max_hp": 2
+           }
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "id": "g1",
+      "lo": null,
+      "opts": {
+       "cultivation": null
+      }
+     },
+     {
+      "id": "n2",
+      "lo": null,
+      "opts": null
+     },
+     {
+      "id": "n4",
+      "lo": null,
+      "opts": null
+     },
+     {
+      "id": null,
+      "lo": null,
+      "opts": null
+     }
+    ],
+    "unitCultCases": [
+     null,
+     {},
+     {
+      "potential": 3
+     },
+     {
+      "cultivate": 2
+     },
+     {
+      "potential": 6,
+      "cultivate": 3
+     },
+     {
+      "potential": 3,
+      "cultivate": 2
+     },
+     {
+      "potential": 9,
+      "cultivate": 9
+     }
+    ],
+    "unitLoCases": [
+     {
+      "id": "n1",
+      "unit": {
+       "skillIndex": 1,
+       "moduleId": "m2"
+      }
+     },
+     {
+      "id": "g1",
+      "unit": {
+       "skillIndex": 1,
+       "moduleId": "m2"
+      }
+     },
+     {
+      "id": "n1",
+      "unit": {
+       "skillIndex": -1,
+       "moduleId": "m2"
+      }
+     },
+     {
+      "id": "n1",
+      "unit": {
+       "skillIndex": 1.5
+      }
+     },
+     {
+      "id": "n1",
+      "unit": {}
+     },
+     {
+      "id": "n4",
+      "unit": {
+       "skillIndex": 0
+      }
+     },
+     {
+      "id": null,
+      "unit": {
+       "skillIndex": 0
+      }
+     },
+     {
+      "id": "n1",
+      "unit": null
+     }
+    ],
+    "tokenCases": [
+     {
+      "token": {
+       "variants": {
+        "x_a": "VA",
+        "b": "VB"
+       }
+      },
+      "owner": "x_b"
+     },
+     {
+      "token": {
+       "variants": {
+        "x_a": "VA",
+        "b": "VB"
+       }
+      },
+      "owner": "b"
+     },
+     {
+      "token": {
+       "variants": {
+        "x_a": "VA",
+        "b": "VB"
+       }
+      },
+      "owner": "zzz"
+     },
+     {
+      "token": {
+       "variants": {
+        "x_a": "VA"
+       }
+      },
+      "owner": null
+     },
+     {
+      "token": {
+       "variants": {}
+      },
+      "owner": "a"
+     },
+     {
+      "token": null,
+      "owner": "a"
+     },
+     {
+      "token": {},
+      "owner": "a"
+     }
+    ]
+   }
+  }
+ ]
+}

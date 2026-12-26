@@ -1,0 +1,2482 @@
+{
+ "checks": [
+  {
+   "name": "workshopserver",
+   "spec": {
+    "cases": [
+     {
+      "server": {},
+      "out": {
+       "ok": false,
+       "error": "SERVER_EMPTY_MEMBER",
+       "detail": "server must declare at least one member (preDispatch, meta, modules, battle, room, transport) — an empty object says nothing and is refused rather than ignored"
+      }
+     },
+     {
+      "server": null,
+      "out": {
+       "ok": false,
+       "error": "SERVER_DECL_BAD_SHAPE",
+       "detail": "server must be an object with at least one of: preDispatch, meta, modules, battle, room, transport"
+      }
+     },
+     {
+      "server": "x",
+      "out": {
+       "ok": false,
+       "error": "SERVER_DECL_BAD_SHAPE",
+       "detail": "server must be an object with at least one of: preDispatch, meta, modules, battle, room, transport"
+      }
+     },
+     {
+      "server": {
+       "unknown": 1
+      },
+      "out": {
+       "ok": false,
+       "error": "SERVER_UNKNOWN_FIELD",
+       "detail": "server: \"unknown\" is not a declared field (preDispatch, meta, modules, battle, room, transport)"
+      }
+     },
+     {
+      "server": {
+       "battle": {
+        "module": "s/b.mjs"
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "battle": {
+         "module": "s/b.mjs"
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "battle": {
+        "module": "s/b.js"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "BATTLE_BAD_MODULE",
+       "detail": "server.battle.module must be a \".mjs\" module — it runs on both ends (the server recomputes the battle the browser simulated)"
+      }
+     },
+     {
+      "server": {
+       "battle": {
+        "module": "/b.mjs"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "BATTLE_BAD_PATH",
+       "detail": "server.battle.module must be a relative path inside the pack (no absolute paths, no \"..\")"
+      }
+     },
+     {
+      "server": {
+       "battle": {
+        "module": "b.mjs",
+        "extra": 1
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "BATTLE_UNKNOWN_FIELD",
+       "detail": "server.battle: \"extra\" is not a declared field (module)"
+      }
+     },
+     {
+      "server": {
+       "battle": {}
+      },
+      "out": {
+       "ok": false,
+       "error": "BATTLE_BAD_PATH",
+       "detail": "server.battle.module must be a relative path inside the pack (no absolute paths, no \"..\")"
+      }
+     },
+     {
+      "server": {
+       "room": {
+        "module": "s/r.mjs"
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "room": {
+         "module": "s/r.mjs"
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "room": {
+        "module": "s/r.mjs",
+        "hold": true
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "room": {
+         "module": "s/r.mjs",
+         "hold": true
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "room": {
+        "module": "s/r.mjs",
+        "hold": false
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "room": {
+         "module": "s/r.mjs",
+         "hold": false
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "room": {
+        "module": "s/r.mjs",
+        "hold": "x"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ROOM_BAD_HOLD",
+       "detail": "server.room.hold must be true or false (may this pack ask the host to keep an emptied room alive), got string"
+      }
+     },
+     {
+      "server": {
+       "room": {
+        "module": "r.json"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ROOM_BAD_MODULE",
+       "detail": "server.room.module must be a \".mjs\" module — the server loads it, the browser never does (unlike server.battle, which both ends run)"
+      }
+     },
+     {
+      "server": {
+       "room": {
+        "module": "r.mjs",
+        "extra": 1
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ROOM_UNKNOWN_FIELD",
+       "detail": "server.room: \"extra\" is not a declared field (module, hold)"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": [
+         "garrison:a",
+         "bond:b*"
+        ]
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "meta": {
+         "module": "s/m.mjs",
+         "registers": [
+          "bond:b*",
+          "garrison:a"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": []
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_BAD_REGISTERS",
+       "detail": "server.meta.registers must be a non-empty array of the registry keys this pack may register (a module allowed to register nothing is a module that does nothing)"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": [
+         "garrison:a",
+         "garrison:a"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_DUPLICATE_KEY",
+       "detail": "server.meta.registers: \"garrison:a\" is listed twice (one key, one owner)"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": [
+         "nope:a"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_BAD_KEY",
+       "detail": "server.meta.registers: \"nope:a\" names the registry class \"nope\", which is not one of garrison, band, bond, item, choice, effect, global"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": [
+         "garrison:a*b"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_BAD_KEY",
+       "detail": "server.meta.registers: \"garrison:a*b\" may carry at most ONE trailing \"*\" (a prefix match such as \"garrison:custom_*\")"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": [
+         "garrison:*"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_BAD_KEY",
+       "detail": "server.meta.registers: \"garrison:*\" must look like \"<class>:<id>\" — one of garrison, band, bond, item, choice, effect, global"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": [
+         "*"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_BAD_KEY",
+       "detail": "server.meta.registers: \"*\" is only a \"*\": name a class and a prefix"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": [
+         "garrison:bad id"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_BAD_KEY",
+       "detail": "server.meta.registers: \"garrison:bad id\" has characters the registry does not accept after the class (allowed: letters, digits, _ - . : #)"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "m.js",
+        "registers": [
+         "garrison:a"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_BAD_MODULE",
+       "detail": "server.meta.module must be a \".mjs\" module — the server loads it, the browser does not"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": "x"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_BAD_REGISTERS",
+       "detail": "server.meta.registers must be a non-empty array of the registry keys this pack may register (a module allowed to register nothing is a module that does nothing)"
+      }
+     },
+     {
+      "server": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": [
+         "garrison:a"
+        ],
+        "extra": 1
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "META_UNKNOWN_FIELD",
+       "detail": "server.meta: \"extra\" is not a declared field (module, registers)"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "modules": [
+         {
+          "id": "m1",
+          "entry": "s/m.mjs",
+          "uses": [
+           "boot"
+          ],
+          "write": false
+         }
+        ]
+       }
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "matchClass",
+          "lane",
+          "boot"
+         ],
+         "write": true,
+         "channels": [
+          "b",
+          "a"
+         ],
+         "lane": {
+          "path": "/mod-ws/p/m1",
+          "summary": "x"
+         }
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "modules": [
+         {
+          "id": "m1",
+          "entry": "s/m.mjs",
+          "uses": [
+           "boot",
+           "matchClass",
+           "lane"
+          ],
+          "write": true,
+          "channels": [
+           "a",
+           "b"
+          ],
+          "lane": {
+           "path": "/mod-ws/p/m1",
+           "summary": "x"
+          }
+         }
+        ]
+       }
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ],
+         "lane": {
+          "path": "/mod-ws/p/m1"
+         }
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_LANE_UNDECLARED",
+       "detail": "server.modules[\"m1\"].lane is declared but \"lane\" is not in this module's uses — a mount point that is not declared is never mounted"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "lane"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_LANE_NEEDS_PATH",
+       "detail": "server.modules[\"m1\"] declares the \"lane\" mount point but no lane.path — a lane without a path can never be routed to (declare { path, summary? }, or drop \"lane\" from uses)"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "lane"
+         ],
+         "lane": {
+          "path": ""
+         }
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_LANE_BAD_PATH",
+       "detail": "server.modules[\"m1\"].lane.path must be a non-empty string rooted at \"/\" (e.g. \"/mod-ws/<pack-id>/duel\") — its syntax is judged once, by server/http/wsLanes.js, at load time"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "lane"
+         ],
+         "lane": {
+          "path": "/x",
+          "summary": ""
+         }
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_LANE_BAD_SUMMARY",
+       "detail": "server.modules[\"m1\"].lane.summary must be a non-empty string (it is the boot-log line that says what runs behind this path)"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ],
+         "channels": [
+          "a"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_CHANNELS_NEED_MATCH",
+       "detail": "server.modules[\"m1\"].channels is delivered to the running match (Match.handlePackMsg, DESIGN §28.23), so this module must also declare the \"matchClass\" mount point — channels without matchClass have no receiver"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "matchClass"
+         ],
+         "channels": [
+          "Bad"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_BAD_CHANNEL",
+       "detail": "server.modules[\"m1\"].channels: \"Bad\" is not a channel name (^[a-z][a-z0-9_-]{0,63}$ — the same shape client.panels[].messages uses)"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "matchClass"
+         ],
+         "channels": [
+          "a",
+          "a"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_DUPLICATE_CHANNEL",
+       "detail": "server.modules[\"m1\"].channels lists the same channel twice"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m0",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        },
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        },
+        {
+         "id": "m2",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        },
+        {
+         "id": "m3",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        },
+        {
+         "id": "m4",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        },
+        {
+         "id": "m5",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        },
+        {
+         "id": "m6",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        },
+        {
+         "id": "m7",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        },
+        {
+         "id": "m8",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_TOO_MANY",
+       "detail": "server.modules: at most 8 modules per pack (got 9)"
+      }
+     },
+     {
+      "server": {
+       "modules": []
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_BAD_SHAPE",
+       "detail": "server.modules must declare at least one module (drop the key instead of sending [])"
+      }
+     },
+     {
+      "server": {
+       "modules": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_BAD_SHAPE",
+       "detail": "server.modules must be an array of { id, entry, uses, write? }"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.js",
+         "uses": [
+          "boot"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_BAD_ENTRY",
+       "detail": "server.modules[\"m1\"].entry must be a pack-relative \".mjs\" path (e.g. \"server/ops.mjs\") — the server loads it, the browser and the battle sim never do"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "nope"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_BAD_USES",
+       "detail": "server.modules[\"m1\"].uses: \"nope\" is not a mount point this layer knows (one of: boot, shutdown, matchClass, healthz, metrics, route, lane, tickets)"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot",
+          "boot"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_DUPLICATE_USE",
+       "detail": "server.modules[\"m1\"].uses lists the same mount point twice"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ],
+         "write": "x"
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_BAD_WRITE",
+       "detail": "server.modules[\"m1\"].write must be true or false (may this module write into its own state directory?)"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "bad id",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_BAD_ID",
+       "detail": "server.modules[0].id: \"bad id\" is not a valid module id"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        },
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_DUPLICATE_ID",
+       "detail": "server.modules: \"m1\" is declared twice (one id, one module)"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ],
+         "extra": 1
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_UNKNOWN_FIELD",
+       "detail": "server.modules[0]: \"extra\" is not a module field (id, entry, uses, write, channels, lane)"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        5
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_BAD_SHAPE",
+       "detail": "server.modules[0] must be an object: { id, entry, uses, write? }"
+      }
+     },
+     {
+      "server": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "lane"
+         ],
+         "lane": {
+          "path": "/x",
+          "extra": 1
+         }
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "MODULES_BAD_LANE",
+       "detail": "server.modules[\"m1\"].lane: \"extra\" is not a lane field (path, summary) — limits such as peer caps are the host table's business, not a declaration"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": true
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "transport": {
+         "deflate": true
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": false,
+        "threshold": 0,
+        "level": 9,
+        "memLevel": 1,
+        "concurrencyLimit": 1000,
+        "serverNoContextTakeover": true,
+        "clientNoContextTakeover": false,
+        "serverMaxWindowBits": 8,
+        "clientMaxWindowBits": 15
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "transport": {
+         "deflate": false,
+         "threshold": 0,
+         "level": 9,
+         "memLevel": 1,
+         "concurrencyLimit": 1000,
+         "serverNoContextTakeover": true,
+         "clientNoContextTakeover": false,
+         "serverMaxWindowBits": 8,
+         "clientMaxWindowBits": 15
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "transport": {}
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_DEFLATE",
+       "detail": "server.transport.deflate must be true or false — it is the switch itself, and a block without it says nothing"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": "x"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_DEFLATE",
+       "detail": "server.transport.deflate must be true or false — it is the switch itself, and a block without it says nothing"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": true,
+        "extra": 1
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_UNKNOWN_FIELD",
+       "detail": "server.transport: \"extra\" is not a declared field (deflate, threshold, level, memLevel, concurrencyLimit, serverNoContextTakeover, clientNoContextTakeover, serverMaxWindowBits, clientMaxWindowBits)"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": true,
+        "threshold": 1048577
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_VALUE",
+       "detail": "server.transport.threshold must be an integer between 0 and 1048576, got 1048577"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": true,
+        "level": -1
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_VALUE",
+       "detail": "server.transport.level must be an integer between 0 and 9, got -1"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": true,
+        "memLevel": 0
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_VALUE",
+       "detail": "server.transport.memLevel must be an integer between 1 and 9, got 0"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": true,
+        "concurrencyLimit": 1.5
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_VALUE",
+       "detail": "server.transport.concurrencyLimit must be an integer between 1 and 1000, got 1.5"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": true,
+        "serverMaxWindowBits": 16
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_VALUE",
+       "detail": "server.transport.serverMaxWindowBits must be an integer between 8 and 15, got 16"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": true,
+        "serverNoContextTakeover": "x"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_VALUE",
+       "detail": "server.transport.serverNoContextTakeover must be true or false, got \"x\""
+      }
+     },
+     {
+      "server": {
+       "transport": null
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_SHAPE",
+       "detail": "server.transport must be an object: { deflate, threshold?, level?, memLevel?, concurrencyLimit?, serverNoContextTakeover?, clientNoContextTakeover?, serverMaxWindowBits?, clientMaxWindowBits? }"
+      }
+     },
+     {
+      "server": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.json",
+        "intercepts": [
+         "hello",
+         "ping"
+        ]
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "preDispatch": {
+         "module": "s/p.mjs",
+         "policy": "p.json",
+         "intercepts": [
+          "hello",
+          "ping"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.json",
+        "intercepts": [
+         "nope"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "PREDISPATCH_UNKNOWN_TYPE",
+       "detail": "server.preDispatch.intercepts: \"nope\" is not a message type of shared/protocol.js C2S (the bus never delivers a name no client sends)"
+      }
+     },
+     {
+      "server": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.json",
+        "intercepts": []
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "PREDISPATCH_BAD_INTERCEPTS",
+       "detail": "server.preDispatch.intercepts must be a non-empty array of C2S message types (a hook that intercepts nothing gates nothing)"
+      }
+     },
+     {
+      "server": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.txt",
+        "intercepts": [
+         "ping"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "PREDISPATCH_BAD_POLICY",
+       "detail": "server.preDispatch.policy must name a .json policy file (the list of files a client must prove it holds)"
+      }
+     },
+     {
+      "server": {
+       "preDispatch": {
+        "module": "s/p.js",
+        "policy": "p.json",
+        "intercepts": [
+         "ping"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "PREDISPATCH_BAD_MODULE",
+       "detail": "server.preDispatch.module must be a \".mjs\" module — the server loads it, the browser does not"
+      }
+     },
+     {
+      "server": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.json",
+        "intercepts": [
+         "ping"
+        ],
+        "extra": 1
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "PREDISPATCH_UNKNOWN_FIELD",
+       "detail": "server.preDispatch: \"extra\" is not a declared field (module, policy, intercepts)"
+      }
+     },
+     {
+      "server": {
+       "preDispatch": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "PREDISPATCH_BAD_SHAPE",
+       "detail": "server.preDispatch must be an object: { module, policy, intercepts }"
+      }
+     },
+     {
+      "server": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "intercepts": [
+         "ping"
+        ]
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "PREDISPATCH_BAD_PATH",
+       "detail": "server.preDispatch.policy must be a relative path inside the pack (no absolute paths, no \"..\")"
+      }
+     },
+     {
+      "server": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.json",
+        "intercepts": [
+         "ping",
+         "ping"
+        ]
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "preDispatch": {
+         "module": "s/p.mjs",
+         "policy": "p.json",
+         "intercepts": [
+          "ping"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.json",
+        "intercepts": [
+         "ping"
+        ]
+       },
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ]
+        }
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "modules": [
+         {
+          "id": "m1",
+          "entry": "s/m.mjs",
+          "uses": [
+           "boot"
+          ],
+          "write": false
+         }
+        ],
+        "preDispatch": {
+         "module": "s/p.mjs",
+         "policy": "p.json",
+         "intercepts": [
+          "ping"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "server": {
+       "transport": null,
+       "battle": {
+        "module": "b.mjs"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "TRANSPORT_BAD_SHAPE",
+       "detail": "server.transport must be an object: { deflate, threshold?, level?, memLevel?, concurrencyLimit?, serverNoContextTakeover?, clientNoContextTakeover?, serverMaxWindowBits?, clientMaxWindowBits? }"
+      }
+     },
+     {
+      "server": {
+       "transport": {
+        "deflate": false
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "transport": {
+         "deflate": false
+        }
+       }
+      }
+     }
+    ]
+   },
+   "outs": {
+    "cases": "[{\"out\":{\"detail\":\"server must declare at least one member (preDispatch, meta, modules, battle, room, transport) — an empty object says nothing and is refused rather than ignored\",\"error\":\"SERVER_EMPTY_MEMBER\",\"ok\":false},\"server\":{}},{\"out\":{\"detail\":\"server must be an object with at least one of: preDispatch, meta, modules, battle, room, transport\",\"error\":\"SERVER_DECL_BAD_SHAPE\",\"ok\":false},\"server\":null},{\"out\":{\"detail\":\"server must be an object with at least one of: preDispatch, meta, modules, battle, room, transport\",\"error\":\"SERVER_DECL_BAD_SHAPE\",\"ok\":false},\"server\":\"x\"},{\"out\":{\"detail\":\"server: \\\"unknown\\\" is not a declared field (preDispatch, meta, modules, battle, room, transport)\",\"error\":\"SERVER_UNKNOWN_FIELD\",\"ok\":false},\"server\":{\"unknown\":0x3ff0000000000000}},{\"out\":{\"decl\":{\"battle\":{\"module\":\"s/b.mjs\"}},\"ok\":true},\"server\":{\"battle\":{\"module\":\"s/b.mjs\"}}},{\"out\":{\"detail\":\"server.battle.module must be a \\\".mjs\\\" module — it runs on both ends (the server recomputes the battle the browser simulated)\",\"error\":\"BATTLE_BAD_MODULE\",\"ok\":false},\"server\":{\"battle\":{\"module\":\"s/b.js\"}}},{\"out\":{\"detail\":\"server.battle.module must be a relative path inside the pack (no absolute paths, no \\\"..\\\")\",\"error\":\"BATTLE_BAD_PATH\",\"ok\":false},\"server\":{\"battle\":{\"module\":\"/b.mjs\"}}},{\"out\":{\"detail\":\"server.battle: \\\"extra\\\" is not a declared field (module)\",\"error\":\"BATTLE_UNKNOWN_FIELD\",\"ok\":false},\"server\":{\"battle\":{\"extra\":0x3ff0000000000000,\"module\":\"b.mjs\"}}},{\"out\":{\"detail\":\"server.battle.module must be a relative path inside the pack (no absolute paths, no \\\"..\\\")\",\"error\":\"BATTLE_BAD_PATH\",\"ok\":false},\"server\":{\"battle\":{}}},{\"out\":{\"decl\":{\"room\":{\"module\":\"s/r.mjs\"}},\"ok\":true},\"server\":{\"room\":{\"module\":\"s/r.mjs\"}}},{\"out\":{\"decl\":{\"room\":{\"hold\":true,\"module\":\"s/r.mjs\"}},\"ok\":true},\"server\":{\"room\":{\"hold\":true,\"module\":\"s/r.mjs\"}}},{\"out\":{\"decl\":{\"room\":{\"hold\":false,\"module\":\"s/r.mjs\"}},\"ok\":true},\"server\":{\"room\":{\"hold\":false,\"module\":\"s/r.mjs\"}}},{\"out\":{\"detail\":\"server.room.hold must be true or false (may this pack ask the host to keep an emptied room alive), got string\",\"error\":\"ROOM_BAD_HOLD\",\"ok\":false},\"server\":{\"room\":{\"hold\":\"x\",\"module\":\"s/r.mjs\"}}},{\"out\":{\"detail\":\"server.room.module must be a \\\".mjs\\\" module — the server loads it, the browser never does (unlike server.battle, which both ends run)\",\"error\":\"ROOM_BAD_MODULE\",\"ok\":false},\"server\":{\"room\":{\"module\":\"r.json\"}}},{\"out\":{\"detail\":\"server.room: \\\"extra\\\" is not a declared field (module, hold)\",\"error\":\"ROOM_UNKNOWN_FIELD\",\"ok\":false},\"server\":{\"room\":{\"extra\":0x3ff0000000000000,\"module\":\"r.mjs\"}}},{\"out\":{\"decl\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":[\"bond:b*\",\"garrison:a\"]}},\"ok\":true},\"server\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":[\"garrison:a\",\"bond:b*\"]}}},{\"out\":{\"detail\":\"server.meta.registers must be a non-empty array of the registry keys this pack may register (a module allowed to register nothing is a module that does nothing)\",\"error\":\"META_BAD_REGISTERS\",\"ok\":false},\"server\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":[]}}},{\"out\":{\"detail\":\"server.meta.registers: \\\"garrison:a\\\" is listed twice (one key, one owner)\",\"error\":\"META_DUPLICATE_KEY\",\"ok\":false},\"server\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":[\"garrison:a\",\"garrison:a\"]}}},{\"out\":{\"detail\":\"server.meta.registers: \\\"nope:a\\\" names the registry class \\\"nope\\\", which is not one of garrison, band, bond, item, choice, effect, global\",\"error\":\"META_BAD_KEY\",\"ok\":false},\"server\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":[\"nope:a\"]}}},{\"out\":{\"detail\":\"server.meta.registers: \\\"garrison:a*b\\\" may carry at most ONE trailing \\\"*\\\" (a prefix match such as \\\"garrison:custom_*\\\")\",\"error\":\"META_BAD_KEY\",\"ok\":false},\"server\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":[\"garrison:a*b\"]}}},{\"out\":{\"detail\":\"server.meta.registers: \\\"garrison:*\\\" must look like \\\"<class>:<id>\\\" — one of garrison, band, bond, item, choice, effect, global\",\"error\":\"META_BAD_KEY\",\"ok\":false},\"server\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":[\"garrison:*\"]}}},{\"out\":{\"detail\":\"server.meta.registers: \\\"*\\\" is only a \\\"*\\\": name a class and a prefix\",\"error\":\"META_BAD_KEY\",\"ok\":false},\"server\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":[\"*\"]}}},{\"out\":{\"detail\":\"server.meta.registers: \\\"garrison:bad id\\\" has characters the registry does not accept after the class (allowed: letters, digits, _ - . : #)\",\"error\":\"META_BAD_KEY\",\"ok\":false},\"server\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":[\"garrison:bad id\"]}}},{\"out\":{\"detail\":\"server.meta.module must be a \\\".mjs\\\" module — the server loads it, the browser does not\",\"error\":\"META_BAD_MODULE\",\"ok\":false},\"server\":{\"meta\":{\"module\":\"m.js\",\"registers\":[\"garrison:a\"]}}},{\"out\":{\"detail\":\"server.meta.registers must be a non-empty array of the registry keys this pack may register (a module allowed to register nothing is a module that does nothing)\",\"error\":\"META_BAD_REGISTERS\",\"ok\":false},\"server\":{\"meta\":{\"module\":\"s/m.mjs\",\"registers\":\"x\"}}},{\"out\":{\"detail\":\"server.meta: \\\"extra\\\" is not a declared field (module, registers)\",\"error\":\"META_UNKNOWN_FIELD\",\"ok\":false},\"server\":{\"meta\":{\"extra\":0x3ff0000000000000,\"module\":\"s/m.mjs\",\"registers\":[\"garrison:a\"]}}},{\"out\":{\"decl\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\"],\"write\":false}]},\"ok\":true},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\"]}]}},{\"out\":{\"decl\":{\"modules\":[{\"channels\":[\"a\",\"b\"],\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"lane\":{\"path\":\"/mod-ws/p/m1\",\"summary\":\"x\"},\"uses\":[\"boot\",\"matchClass\",\"lane\"],\"write\":true}]},\"ok\":true},\"server\":{\"modules\":[{\"channels\":[\"b\",\"a\"],\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"lane\":{\"path\":\"/mod-ws/p/m1\",\"summary\":\"x\"},\"uses\":[\"matchClass\",\"lane\",\"boot\"],\"write\":true}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].lane is declared but \\\"lane\\\" is not in this module's uses — a mount point that is not declared is never mounted\",\"error\":\"MODULES_LANE_UNDECLARED\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"lane\":{\"path\":\"/mod-ws/p/m1\"},\"uses\":[\"boot\"]}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"] declares the \\\"lane\\\" mount point but no lane.path — a lane without a path can never be routed to (declare { path, summary? }, or drop \\\"lane\\\" from uses)\",\"error\":\"MODULES_LANE_NEEDS_PATH\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"lane\"]}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].lane.path must be a non-empty string rooted at \\\"/\\\" (e.g. \\\"/mod-ws/<pack-id>/duel\\\") — its syntax is judged once, by server/http/wsLanes.js, at load time\",\"error\":\"MODULES_LANE_BAD_PATH\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"lane\":{\"path\":\"\"},\"uses\":[\"lane\"]}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].lane.summary must be a non-empty string (it is the boot-log line that says what runs behind this path)\",\"error\":\"MODULES_LANE_BAD_SUMMARY\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"lane\":{\"path\":\"/x\",\"summary\":\"\"},\"uses\":[\"lane\"]}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].channels is delivered to the running match (Match.handlePackMsg, DESIGN §28.23), so this module must also declare the \\\"matchClass\\\" mount point — channels without matchClass have no receiver\",\"error\":\"MODULES_CHANNELS_NEED_MATCH\",\"ok\":false},\"server\":{\"modules\":[{\"channels\":[\"a\"],\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\"]}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].channels: \\\"Bad\\\" is not a channel name (^[a-z][a-z0-9_-]{0,63}$ — the same shape client.panels[].messages uses)\",\"error\":\"MODULES_BAD_CHANNEL\",\"ok\":false},\"server\":{\"modules\":[{\"channels\":[\"Bad\"],\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"matchClass\"]}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].channels lists the same channel twice\",\"error\":\"MODULES_DUPLICATE_CHANNEL\",\"ok\":false},\"server\":{\"modules\":[{\"channels\":[\"a\",\"a\"],\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"matchClass\"]}]}},{\"out\":{\"detail\":\"server.modules: at most 8 modules per pack (got 9)\",\"error\":\"MODULES_TOO_MANY\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m0\",\"uses\":[\"boot\"]},{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\"]},{\"entry\":\"s/m.mjs\",\"id\":\"m2\",\"uses\":[\"boot\"]},{\"entry\":\"s/m.mjs\",\"id\":\"m3\",\"uses\":[\"boot\"]},{\"entry\":\"s/m.mjs\",\"id\":\"m4\",\"uses\":[\"boot\"]},{\"entry\":\"s/m.mjs\",\"id\":\"m5\",\"uses\":[\"boot\"]},{\"entry\":\"s/m.mjs\",\"id\":\"m6\",\"uses\":[\"boot\"]},{\"entry\":\"s/m.mjs\",\"id\":\"m7\",\"uses\":[\"boot\"]},{\"entry\":\"s/m.mjs\",\"id\":\"m8\",\"uses\":[\"boot\"]}]}},{\"out\":{\"detail\":\"server.modules must declare at least one module (drop the key instead of sending [])\",\"error\":\"MODULES_BAD_SHAPE\",\"ok\":false},\"server\":{\"modules\":[]}},{\"out\":{\"detail\":\"server.modules must be an array of { id, entry, uses, write? }\",\"error\":\"MODULES_BAD_SHAPE\",\"ok\":false},\"server\":{\"modules\":\"x\"}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].entry must be a pack-relative \\\".mjs\\\" path (e.g. \\\"server/ops.mjs\\\") — the server loads it, the browser and the battle sim never do\",\"error\":\"MODULES_BAD_ENTRY\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.js\",\"id\":\"m1\",\"uses\":[\"boot\"]}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].uses: \\\"nope\\\" is not a mount point this layer knows (one of: boot, shutdown, matchClass, healthz, metrics, route, lane, tickets)\",\"error\":\"MODULES_BAD_USES\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"nope\"]}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].uses lists the same mount point twice\",\"error\":\"MODULES_DUPLICATE_USE\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\",\"boot\"]}]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].write must be true or false (may this module write into its own state directory?)\",\"error\":\"MODULES_BAD_WRITE\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\"],\"write\":\"x\"}]}},{\"out\":{\"detail\":\"server.modules[0].id: \\\"bad id\\\" is not a valid module id\",\"error\":\"MODULES_BAD_ID\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"bad id\",\"uses\":[\"boot\"]}]}},{\"out\":{\"detail\":\"server.modules: \\\"m1\\\" is declared twice (one id, one module)\",\"error\":\"MODULES_DUPLICATE_ID\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\"]},{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\"]}]}},{\"out\":{\"detail\":\"server.modules[0]: \\\"extra\\\" is not a module field (id, entry, uses, write, channels, lane)\",\"error\":\"MODULES_UNKNOWN_FIELD\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"extra\":0x3ff0000000000000,\"id\":\"m1\",\"uses\":[\"boot\"]}]}},{\"out\":{\"detail\":\"server.modules[0] must be an object: { id, entry, uses, write? }\",\"error\":\"MODULES_BAD_SHAPE\",\"ok\":false},\"server\":{\"modules\":[0x4014000000000000]}},{\"out\":{\"detail\":\"server.modules[\\\"m1\\\"].lane: \\\"extra\\\" is not a lane field (path, summary) — limits such as peer caps are the host table's business, not a declaration\",\"error\":\"MODULES_BAD_LANE\",\"ok\":false},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"lane\":{\"extra\":0x3ff0000000000000,\"path\":\"/x\"},\"uses\":[\"lane\"]}]}},{\"out\":{\"decl\":{\"transport\":{\"deflate\":true}},\"ok\":true},\"server\":{\"transport\":{\"deflate\":true}}},{\"out\":{\"decl\":{\"transport\":{\"clientMaxWindowBits\":0x402e000000000000,\"clientNoContextTakeover\":false,\"concurrencyLimit\":0x408f400000000000,\"deflate\":false,\"level\":0x4022000000000000,\"memLevel\":0x3ff0000000000000,\"serverMaxWindowBits\":0x4020000000000000,\"serverNoContextTakeover\":true,\"threshold\":0x0000000000000000}},\"ok\":true},\"server\":{\"transport\":{\"clientMaxWindowBits\":0x402e000000000000,\"clientNoContextTakeover\":false,\"concurrencyLimit\":0x408f400000000000,\"deflate\":false,\"level\":0x4022000000000000,\"memLevel\":0x3ff0000000000000,\"serverMaxWindowBits\":0x4020000000000000,\"serverNoContextTakeover\":true,\"threshold\":0x0000000000000000}}},{\"out\":{\"detail\":\"server.transport.deflate must be true or false — it is the switch itself, and a block without it says nothing\",\"error\":\"TRANSPORT_BAD_DEFLATE\",\"ok\":false},\"server\":{\"transport\":{}}},{\"out\":{\"detail\":\"server.transport.deflate must be true or false — it is the switch itself, and a block without it says nothing\",\"error\":\"TRANSPORT_BAD_DEFLATE\",\"ok\":false},\"server\":{\"transport\":{\"deflate\":\"x\"}}},{\"out\":{\"detail\":\"server.transport: \\\"extra\\\" is not a declared field (deflate, threshold, level, memLevel, concurrencyLimit, serverNoContextTakeover, clientNoContextTakeover, serverMaxWindowBits, clientMaxWindowBits)\",\"error\":\"TRANSPORT_UNKNOWN_FIELD\",\"ok\":false},\"server\":{\"transport\":{\"deflate\":true,\"extra\":0x3ff0000000000000}}},{\"out\":{\"detail\":\"server.transport.threshold must be an integer between 0 and 1048576, got 1048577\",\"error\":\"TRANSPORT_BAD_VALUE\",\"ok\":false},\"server\":{\"transport\":{\"deflate\":true,\"threshold\":0x4130000100000000}}},{\"out\":{\"detail\":\"server.transport.level must be an integer between 0 and 9, got -1\",\"error\":\"TRANSPORT_BAD_VALUE\",\"ok\":false},\"server\":{\"transport\":{\"deflate\":true,\"level\":0xbff0000000000000}}},{\"out\":{\"detail\":\"server.transport.memLevel must be an integer between 1 and 9, got 0\",\"error\":\"TRANSPORT_BAD_VALUE\",\"ok\":false},\"server\":{\"transport\":{\"deflate\":true,\"memLevel\":0x0000000000000000}}},{\"out\":{\"detail\":\"server.transport.concurrencyLimit must be an integer between 1 and 1000, got 1.5\",\"error\":\"TRANSPORT_BAD_VALUE\",\"ok\":false},\"server\":{\"transport\":{\"concurrencyLimit\":0x3ff8000000000000,\"deflate\":true}}},{\"out\":{\"detail\":\"server.transport.serverMaxWindowBits must be an integer between 8 and 15, got 16\",\"error\":\"TRANSPORT_BAD_VALUE\",\"ok\":false},\"server\":{\"transport\":{\"deflate\":true,\"serverMaxWindowBits\":0x4030000000000000}}},{\"out\":{\"detail\":\"server.transport.serverNoContextTakeover must be true or false, got \\\"x\\\"\",\"error\":\"TRANSPORT_BAD_VALUE\",\"ok\":false},\"server\":{\"transport\":{\"deflate\":true,\"serverNoContextTakeover\":\"x\"}}},{\"out\":{\"detail\":\"server.transport must be an object: { deflate, threshold?, level?, memLevel?, concurrencyLimit?, serverNoContextTakeover?, clientNoContextTakeover?, serverMaxWindowBits?, clientMaxWindowBits? }\",\"error\":\"TRANSPORT_BAD_SHAPE\",\"ok\":false},\"server\":{\"transport\":null}},{\"out\":{\"decl\":{\"preDispatch\":{\"intercepts\":[\"hello\",\"ping\"],\"module\":\"s/p.mjs\",\"policy\":\"p.json\"}},\"ok\":true},\"server\":{\"preDispatch\":{\"intercepts\":[\"hello\",\"ping\"],\"module\":\"s/p.mjs\",\"policy\":\"p.json\"}}},{\"out\":{\"detail\":\"server.preDispatch.intercepts: \\\"nope\\\" is not a message type of shared/protocol.js C2S (the bus never delivers a name no client sends)\",\"error\":\"PREDISPATCH_UNKNOWN_TYPE\",\"ok\":false},\"server\":{\"preDispatch\":{\"intercepts\":[\"nope\"],\"module\":\"s/p.mjs\",\"policy\":\"p.json\"}}},{\"out\":{\"detail\":\"server.preDispatch.intercepts must be a non-empty array of C2S message types (a hook that intercepts nothing gates nothing)\",\"error\":\"PREDISPATCH_BAD_INTERCEPTS\",\"ok\":false},\"server\":{\"preDispatch\":{\"intercepts\":[],\"module\":\"s/p.mjs\",\"policy\":\"p.json\"}}},{\"out\":{\"detail\":\"server.preDispatch.policy must name a .json policy file (the list of files a client must prove it holds)\",\"error\":\"PREDISPATCH_BAD_POLICY\",\"ok\":false},\"server\":{\"preDispatch\":{\"intercepts\":[\"ping\"],\"module\":\"s/p.mjs\",\"policy\":\"p.txt\"}}},{\"out\":{\"detail\":\"server.preDispatch.module must be a \\\".mjs\\\" module — the server loads it, the browser does not\",\"error\":\"PREDISPATCH_BAD_MODULE\",\"ok\":false},\"server\":{\"preDispatch\":{\"intercepts\":[\"ping\"],\"module\":\"s/p.js\",\"policy\":\"p.json\"}}},{\"out\":{\"detail\":\"server.preDispatch: \\\"extra\\\" is not a declared field (module, policy, intercepts)\",\"error\":\"PREDISPATCH_UNKNOWN_FIELD\",\"ok\":false},\"server\":{\"preDispatch\":{\"extra\":0x3ff0000000000000,\"intercepts\":[\"ping\"],\"module\":\"s/p.mjs\",\"policy\":\"p.json\"}}},{\"out\":{\"detail\":\"server.preDispatch must be an object: { module, policy, intercepts }\",\"error\":\"PREDISPATCH_BAD_SHAPE\",\"ok\":false},\"server\":{\"preDispatch\":\"x\"}},{\"out\":{\"detail\":\"server.preDispatch.policy must be a relative path inside the pack (no absolute paths, no \\\"..\\\")\",\"error\":\"PREDISPATCH_BAD_PATH\",\"ok\":false},\"server\":{\"preDispatch\":{\"intercepts\":[\"ping\"],\"module\":\"s/p.mjs\"}}},{\"out\":{\"decl\":{\"preDispatch\":{\"intercepts\":[\"ping\"],\"module\":\"s/p.mjs\",\"policy\":\"p.json\"}},\"ok\":true},\"server\":{\"preDispatch\":{\"intercepts\":[\"ping\",\"ping\"],\"module\":\"s/p.mjs\",\"policy\":\"p.json\"}}},{\"out\":{\"decl\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\"],\"write\":false}],\"preDispatch\":{\"intercepts\":[\"ping\"],\"module\":\"s/p.mjs\",\"policy\":\"p.json\"}},\"ok\":true},\"server\":{\"modules\":[{\"entry\":\"s/m.mjs\",\"id\":\"m1\",\"uses\":[\"boot\"]}],\"preDispatch\":{\"intercepts\":[\"ping\"],\"module\":\"s/p.mjs\",\"policy\":\"p.json\"}}},{\"out\":{\"detail\":\"server.transport must be an object: { deflate, threshold?, level?, memLevel?, concurrencyLimit?, serverNoContextTakeover?, clientNoContextTakeover?, serverMaxWindowBits?, clientMaxWindowBits? }\",\"error\":\"TRANSPORT_BAD_SHAPE\",\"ok\":false},\"server\":{\"battle\":{\"module\":\"b.mjs\"},\"transport\":null}},{\"out\":{\"decl\":{\"transport\":{\"deflate\":false}},\"ok\":true},\"server\":{\"transport\":{\"deflate\":false}}}]"
+   },
+   "expected": [
+    {
+     "server": {},
+     "out": {
+      "ok": false,
+      "error": "SERVER_EMPTY_MEMBER",
+      "detail": "server must declare at least one member (preDispatch, meta, modules, battle, room, transport) — an empty object says nothing and is refused rather than ignored"
+     }
+    },
+    {
+     "server": null,
+     "out": {
+      "ok": false,
+      "error": "SERVER_DECL_BAD_SHAPE",
+      "detail": "server must be an object with at least one of: preDispatch, meta, modules, battle, room, transport"
+     }
+    },
+    {
+     "server": "x",
+     "out": {
+      "ok": false,
+      "error": "SERVER_DECL_BAD_SHAPE",
+      "detail": "server must be an object with at least one of: preDispatch, meta, modules, battle, room, transport"
+     }
+    },
+    {
+     "server": {
+      "unknown": 1
+     },
+     "out": {
+      "ok": false,
+      "error": "SERVER_UNKNOWN_FIELD",
+      "detail": "server: \"unknown\" is not a declared field (preDispatch, meta, modules, battle, room, transport)"
+     }
+    },
+    {
+     "server": {
+      "battle": {
+       "module": "s/b.mjs"
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "battle": {
+        "module": "s/b.mjs"
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "battle": {
+       "module": "s/b.js"
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "BATTLE_BAD_MODULE",
+      "detail": "server.battle.module must be a \".mjs\" module — it runs on both ends (the server recomputes the battle the browser simulated)"
+     }
+    },
+    {
+     "server": {
+      "battle": {
+       "module": "/b.mjs"
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "BATTLE_BAD_PATH",
+      "detail": "server.battle.module must be a relative path inside the pack (no absolute paths, no \"..\")"
+     }
+    },
+    {
+     "server": {
+      "battle": {
+       "module": "b.mjs",
+       "extra": 1
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "BATTLE_UNKNOWN_FIELD",
+      "detail": "server.battle: \"extra\" is not a declared field (module)"
+     }
+    },
+    {
+     "server": {
+      "battle": {}
+     },
+     "out": {
+      "ok": false,
+      "error": "BATTLE_BAD_PATH",
+      "detail": "server.battle.module must be a relative path inside the pack (no absolute paths, no \"..\")"
+     }
+    },
+    {
+     "server": {
+      "room": {
+       "module": "s/r.mjs"
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "room": {
+        "module": "s/r.mjs"
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "room": {
+       "module": "s/r.mjs",
+       "hold": true
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "room": {
+        "module": "s/r.mjs",
+        "hold": true
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "room": {
+       "module": "s/r.mjs",
+       "hold": false
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "room": {
+        "module": "s/r.mjs",
+        "hold": false
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "room": {
+       "module": "s/r.mjs",
+       "hold": "x"
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "ROOM_BAD_HOLD",
+      "detail": "server.room.hold must be true or false (may this pack ask the host to keep an emptied room alive), got string"
+     }
+    },
+    {
+     "server": {
+      "room": {
+       "module": "r.json"
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "ROOM_BAD_MODULE",
+      "detail": "server.room.module must be a \".mjs\" module — the server loads it, the browser never does (unlike server.battle, which both ends run)"
+     }
+    },
+    {
+     "server": {
+      "room": {
+       "module": "r.mjs",
+       "extra": 1
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "ROOM_UNKNOWN_FIELD",
+      "detail": "server.room: \"extra\" is not a declared field (module, hold)"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": [
+        "garrison:a",
+        "bond:b*"
+       ]
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "meta": {
+        "module": "s/m.mjs",
+        "registers": [
+         "bond:b*",
+         "garrison:a"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": []
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_BAD_REGISTERS",
+      "detail": "server.meta.registers must be a non-empty array of the registry keys this pack may register (a module allowed to register nothing is a module that does nothing)"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": [
+        "garrison:a",
+        "garrison:a"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_DUPLICATE_KEY",
+      "detail": "server.meta.registers: \"garrison:a\" is listed twice (one key, one owner)"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": [
+        "nope:a"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_BAD_KEY",
+      "detail": "server.meta.registers: \"nope:a\" names the registry class \"nope\", which is not one of garrison, band, bond, item, choice, effect, global"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": [
+        "garrison:a*b"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_BAD_KEY",
+      "detail": "server.meta.registers: \"garrison:a*b\" may carry at most ONE trailing \"*\" (a prefix match such as \"garrison:custom_*\")"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": [
+        "garrison:*"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_BAD_KEY",
+      "detail": "server.meta.registers: \"garrison:*\" must look like \"<class>:<id>\" — one of garrison, band, bond, item, choice, effect, global"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": [
+        "*"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_BAD_KEY",
+      "detail": "server.meta.registers: \"*\" is only a \"*\": name a class and a prefix"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": [
+        "garrison:bad id"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_BAD_KEY",
+      "detail": "server.meta.registers: \"garrison:bad id\" has characters the registry does not accept after the class (allowed: letters, digits, _ - . : #)"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "m.js",
+       "registers": [
+        "garrison:a"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_BAD_MODULE",
+      "detail": "server.meta.module must be a \".mjs\" module — the server loads it, the browser does not"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": "x"
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_BAD_REGISTERS",
+      "detail": "server.meta.registers must be a non-empty array of the registry keys this pack may register (a module allowed to register nothing is a module that does nothing)"
+     }
+    },
+    {
+     "server": {
+      "meta": {
+       "module": "s/m.mjs",
+       "registers": [
+        "garrison:a"
+       ],
+       "extra": 1
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "META_UNKNOWN_FIELD",
+      "detail": "server.meta: \"extra\" is not a declared field (module, registers)"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ],
+         "write": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "matchClass",
+         "lane",
+         "boot"
+        ],
+        "write": true,
+        "channels": [
+         "b",
+         "a"
+        ],
+        "lane": {
+         "path": "/mod-ws/p/m1",
+         "summary": "x"
+        }
+       }
+      ]
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot",
+          "matchClass",
+          "lane"
+         ],
+         "write": true,
+         "channels": [
+          "a",
+          "b"
+         ],
+         "lane": {
+          "path": "/mod-ws/p/m1",
+          "summary": "x"
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ],
+        "lane": {
+         "path": "/mod-ws/p/m1"
+        }
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_LANE_UNDECLARED",
+      "detail": "server.modules[\"m1\"].lane is declared but \"lane\" is not in this module's uses — a mount point that is not declared is never mounted"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "lane"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_LANE_NEEDS_PATH",
+      "detail": "server.modules[\"m1\"] declares the \"lane\" mount point but no lane.path — a lane without a path can never be routed to (declare { path, summary? }, or drop \"lane\" from uses)"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "lane"
+        ],
+        "lane": {
+         "path": ""
+        }
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_LANE_BAD_PATH",
+      "detail": "server.modules[\"m1\"].lane.path must be a non-empty string rooted at \"/\" (e.g. \"/mod-ws/<pack-id>/duel\") — its syntax is judged once, by server/http/wsLanes.js, at load time"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "lane"
+        ],
+        "lane": {
+         "path": "/x",
+         "summary": ""
+        }
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_LANE_BAD_SUMMARY",
+      "detail": "server.modules[\"m1\"].lane.summary must be a non-empty string (it is the boot-log line that says what runs behind this path)"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ],
+        "channels": [
+         "a"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_CHANNELS_NEED_MATCH",
+      "detail": "server.modules[\"m1\"].channels is delivered to the running match (Match.handlePackMsg, DESIGN §28.23), so this module must also declare the \"matchClass\" mount point — channels without matchClass have no receiver"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "matchClass"
+        ],
+        "channels": [
+         "Bad"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_BAD_CHANNEL",
+      "detail": "server.modules[\"m1\"].channels: \"Bad\" is not a channel name (^[a-z][a-z0-9_-]{0,63}$ — the same shape client.panels[].messages uses)"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "matchClass"
+        ],
+        "channels": [
+         "a",
+         "a"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_DUPLICATE_CHANNEL",
+      "detail": "server.modules[\"m1\"].channels lists the same channel twice"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m0",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       },
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       },
+       {
+        "id": "m2",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       },
+       {
+        "id": "m3",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       },
+       {
+        "id": "m4",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       },
+       {
+        "id": "m5",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       },
+       {
+        "id": "m6",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       },
+       {
+        "id": "m7",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       },
+       {
+        "id": "m8",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_TOO_MANY",
+      "detail": "server.modules: at most 8 modules per pack (got 9)"
+     }
+    },
+    {
+     "server": {
+      "modules": []
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_BAD_SHAPE",
+      "detail": "server.modules must declare at least one module (drop the key instead of sending [])"
+     }
+    },
+    {
+     "server": {
+      "modules": "x"
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_BAD_SHAPE",
+      "detail": "server.modules must be an array of { id, entry, uses, write? }"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.js",
+        "uses": [
+         "boot"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_BAD_ENTRY",
+      "detail": "server.modules[\"m1\"].entry must be a pack-relative \".mjs\" path (e.g. \"server/ops.mjs\") — the server loads it, the browser and the battle sim never do"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "nope"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_BAD_USES",
+      "detail": "server.modules[\"m1\"].uses: \"nope\" is not a mount point this layer knows (one of: boot, shutdown, matchClass, healthz, metrics, route, lane, tickets)"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot",
+         "boot"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_DUPLICATE_USE",
+      "detail": "server.modules[\"m1\"].uses lists the same mount point twice"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ],
+        "write": "x"
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_BAD_WRITE",
+      "detail": "server.modules[\"m1\"].write must be true or false (may this module write into its own state directory?)"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "bad id",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_BAD_ID",
+      "detail": "server.modules[0].id: \"bad id\" is not a valid module id"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       },
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_DUPLICATE_ID",
+      "detail": "server.modules: \"m1\" is declared twice (one id, one module)"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ],
+        "extra": 1
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_UNKNOWN_FIELD",
+      "detail": "server.modules[0]: \"extra\" is not a module field (id, entry, uses, write, channels, lane)"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       5
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_BAD_SHAPE",
+      "detail": "server.modules[0] must be an object: { id, entry, uses, write? }"
+     }
+    },
+    {
+     "server": {
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "lane"
+        ],
+        "lane": {
+         "path": "/x",
+         "extra": 1
+        }
+       }
+      ]
+     },
+     "out": {
+      "ok": false,
+      "error": "MODULES_BAD_LANE",
+      "detail": "server.modules[\"m1\"].lane: \"extra\" is not a lane field (path, summary) — limits such as peer caps are the host table's business, not a declaration"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": true
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "transport": {
+        "deflate": true
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": false,
+       "threshold": 0,
+       "level": 9,
+       "memLevel": 1,
+       "concurrencyLimit": 1000,
+       "serverNoContextTakeover": true,
+       "clientNoContextTakeover": false,
+       "serverMaxWindowBits": 8,
+       "clientMaxWindowBits": 15
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "transport": {
+        "deflate": false,
+        "threshold": 0,
+        "level": 9,
+        "memLevel": 1,
+        "concurrencyLimit": 1000,
+        "serverNoContextTakeover": true,
+        "clientNoContextTakeover": false,
+        "serverMaxWindowBits": 8,
+        "clientMaxWindowBits": 15
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "transport": {}
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_DEFLATE",
+      "detail": "server.transport.deflate must be true or false — it is the switch itself, and a block without it says nothing"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": "x"
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_DEFLATE",
+      "detail": "server.transport.deflate must be true or false — it is the switch itself, and a block without it says nothing"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": true,
+       "extra": 1
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_UNKNOWN_FIELD",
+      "detail": "server.transport: \"extra\" is not a declared field (deflate, threshold, level, memLevel, concurrencyLimit, serverNoContextTakeover, clientNoContextTakeover, serverMaxWindowBits, clientMaxWindowBits)"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": true,
+       "threshold": 1048577
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_VALUE",
+      "detail": "server.transport.threshold must be an integer between 0 and 1048576, got 1048577"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": true,
+       "level": -1
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_VALUE",
+      "detail": "server.transport.level must be an integer between 0 and 9, got -1"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": true,
+       "memLevel": 0
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_VALUE",
+      "detail": "server.transport.memLevel must be an integer between 1 and 9, got 0"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": true,
+       "concurrencyLimit": 1.5
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_VALUE",
+      "detail": "server.transport.concurrencyLimit must be an integer between 1 and 1000, got 1.5"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": true,
+       "serverMaxWindowBits": 16
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_VALUE",
+      "detail": "server.transport.serverMaxWindowBits must be an integer between 8 and 15, got 16"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": true,
+       "serverNoContextTakeover": "x"
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_VALUE",
+      "detail": "server.transport.serverNoContextTakeover must be true or false, got \"x\""
+     }
+    },
+    {
+     "server": {
+      "transport": null
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_SHAPE",
+      "detail": "server.transport must be an object: { deflate, threshold?, level?, memLevel?, concurrencyLimit?, serverNoContextTakeover?, clientNoContextTakeover?, serverMaxWindowBits?, clientMaxWindowBits? }"
+     }
+    },
+    {
+     "server": {
+      "preDispatch": {
+       "module": "s/p.mjs",
+       "policy": "p.json",
+       "intercepts": [
+        "hello",
+        "ping"
+       ]
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.json",
+        "intercepts": [
+         "hello",
+         "ping"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "preDispatch": {
+       "module": "s/p.mjs",
+       "policy": "p.json",
+       "intercepts": [
+        "nope"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "PREDISPATCH_UNKNOWN_TYPE",
+      "detail": "server.preDispatch.intercepts: \"nope\" is not a message type of shared/protocol.js C2S (the bus never delivers a name no client sends)"
+     }
+    },
+    {
+     "server": {
+      "preDispatch": {
+       "module": "s/p.mjs",
+       "policy": "p.json",
+       "intercepts": []
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "PREDISPATCH_BAD_INTERCEPTS",
+      "detail": "server.preDispatch.intercepts must be a non-empty array of C2S message types (a hook that intercepts nothing gates nothing)"
+     }
+    },
+    {
+     "server": {
+      "preDispatch": {
+       "module": "s/p.mjs",
+       "policy": "p.txt",
+       "intercepts": [
+        "ping"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "PREDISPATCH_BAD_POLICY",
+      "detail": "server.preDispatch.policy must name a .json policy file (the list of files a client must prove it holds)"
+     }
+    },
+    {
+     "server": {
+      "preDispatch": {
+       "module": "s/p.js",
+       "policy": "p.json",
+       "intercepts": [
+        "ping"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "PREDISPATCH_BAD_MODULE",
+      "detail": "server.preDispatch.module must be a \".mjs\" module — the server loads it, the browser does not"
+     }
+    },
+    {
+     "server": {
+      "preDispatch": {
+       "module": "s/p.mjs",
+       "policy": "p.json",
+       "intercepts": [
+        "ping"
+       ],
+       "extra": 1
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "PREDISPATCH_UNKNOWN_FIELD",
+      "detail": "server.preDispatch: \"extra\" is not a declared field (module, policy, intercepts)"
+     }
+    },
+    {
+     "server": {
+      "preDispatch": "x"
+     },
+     "out": {
+      "ok": false,
+      "error": "PREDISPATCH_BAD_SHAPE",
+      "detail": "server.preDispatch must be an object: { module, policy, intercepts }"
+     }
+    },
+    {
+     "server": {
+      "preDispatch": {
+       "module": "s/p.mjs",
+       "intercepts": [
+        "ping"
+       ]
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "PREDISPATCH_BAD_PATH",
+      "detail": "server.preDispatch.policy must be a relative path inside the pack (no absolute paths, no \"..\")"
+     }
+    },
+    {
+     "server": {
+      "preDispatch": {
+       "module": "s/p.mjs",
+       "policy": "p.json",
+       "intercepts": [
+        "ping",
+        "ping"
+       ]
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.json",
+        "intercepts": [
+         "ping"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "preDispatch": {
+       "module": "s/p.mjs",
+       "policy": "p.json",
+       "intercepts": [
+        "ping"
+       ]
+      },
+      "modules": [
+       {
+        "id": "m1",
+        "entry": "s/m.mjs",
+        "uses": [
+         "boot"
+        ]
+       }
+      ]
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "modules": [
+        {
+         "id": "m1",
+         "entry": "s/m.mjs",
+         "uses": [
+          "boot"
+         ],
+         "write": false
+        }
+       ],
+       "preDispatch": {
+        "module": "s/p.mjs",
+        "policy": "p.json",
+        "intercepts": [
+         "ping"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "server": {
+      "transport": null,
+      "battle": {
+       "module": "b.mjs"
+      }
+     },
+     "out": {
+      "ok": false,
+      "error": "TRANSPORT_BAD_SHAPE",
+      "detail": "server.transport must be an object: { deflate, threshold?, level?, memLevel?, concurrencyLimit?, serverNoContextTakeover?, clientNoContextTakeover?, serverMaxWindowBits?, clientMaxWindowBits? }"
+     }
+    },
+    {
+     "server": {
+      "transport": {
+       "deflate": false
+      }
+     },
+     "out": {
+      "ok": true,
+      "decl": {
+       "transport": {
+        "deflate": false
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

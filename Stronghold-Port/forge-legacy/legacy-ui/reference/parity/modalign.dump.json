@@ -1,0 +1,196 @@
+{
+ "checks": [
+  {
+   "name": "modalign",
+   "spec": {
+    "catalog": {
+     "packs": [
+      {
+       "id": "aaa",
+       "files": [
+        {
+         "path": "pack.json",
+         "bytes": 12,
+         "sha256": "3787ff79cacf864c9a64931a884887dd8ccdf95c2581e97f4a08b3ea7b053630",
+         "canonical": "ff8538afd969cf4b57dc9a3a47b89c593ec83d1dfcc8549a75201973e62b1320"
+        },
+        {
+         "path": "kits/x.js",
+         "bytes": 16,
+         "sha256": "f2ed650f15f224fa0836d26fabb81f0e219e1e3515d41640040073b222ffcbfd",
+         "canonical": "d06b9a1305007fd43918d0e45ff4965782bf971fbd24e15538235ac974fdd3f2"
+        },
+        {
+         "path": "assets/a b.bin",
+         "bytes": 4,
+         "sha256": "3d1f57c984978ef98a18378c8166c1cb8ede02c03eeb6aee7e2f121dfeee3e56",
+         "canonical": "340ea75579aab61cdd8a59a325c5a0ed6283129c4d939bfc4996455176c3b381"
+        }
+       ],
+       "hash": "eae1d531e04b9265fff21bb39623643771a64c86f87bc8fbf1ac0df495768b11"
+      },
+      {
+       "id": "bbb",
+       "files": [
+        {
+         "path": "pack.json",
+         "bytes": 12,
+         "sha256": "5c9f0960bafc81abf7f0d30bbcdc70a858fc5fb5ad730f5e110e812f8da5c435",
+         "canonical": "6a0c52d30b037332b3e7c887e40b12f8c8bfcab67388fe69e1af6a454d7c699c"
+        }
+       ],
+       "hash": "e630f0e64d57ac97fa713e72f2b730140b28ee6a61c0c54f8d3fb408f5b8fecf"
+      }
+     ]
+    },
+    "files": {
+     "mods/aaa/pack.json": "7b226964223a22616161227d",
+     "mods/aaa/kits/x.js": "6578706f72742064656661756c742031",
+     "mods/aaa/assets/a b.bin": "000102ff",
+     "mods/bbb/pack.json": "7b226964223a22626262227d"
+    },
+    "storeCases": [
+     {
+      "name": "all",
+      "present": [
+       "mods/aaa/pack.json",
+       "mods/aaa/kits/x.js",
+       "mods/aaa/assets/a b.bin",
+       "mods/bbb/pack.json"
+      ],
+      "corrupt": []
+     },
+     {
+      "name": "partial",
+      "present": [
+       "mods/aaa/pack.json",
+       "mods/aaa/kits/x.js"
+      ],
+      "corrupt": []
+     },
+     {
+      "name": "empty",
+      "present": [],
+      "corrupt": []
+     },
+     {
+      "name": "corrupt",
+      "present": [
+       "mods/aaa/pack.json",
+       "mods/aaa/kits/x.js",
+       "mods/aaa/assets/a b.bin",
+       "mods/bbb/pack.json"
+      ],
+      "corrupt": [
+       "mods/bbb/pack.json"
+      ]
+     }
+    ],
+    "modsCases": [
+     null,
+     {
+      "packs": []
+     },
+     {
+      "digest": "3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184",
+      "packs": [
+       {
+        "id": "aaa",
+        "hash": "eae1d531e04b9265fff21bb39623643771a64c86f87bc8fbf1ac0df495768b11"
+       },
+       {
+        "id": "bbb",
+        "hash": "e630f0e64d57ac97fa713e72f2b730140b28ee6a61c0c54f8d3fb408f5b8fecf"
+       }
+      ]
+     },
+     {
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "packs": [
+       {
+        "id": "aaa",
+        "hash": "eae1d531e04b9265fff21bb39623643771a64c86f87bc8fbf1ac0df495768b11"
+       },
+       {
+        "id": "bbb",
+        "hash": "e630f0e64d57ac97fa713e72f2b730140b28ee6a61c0c54f8d3fb408f5b8fecf"
+       }
+      ]
+     },
+     {
+      "digest": "3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184",
+      "packs": [
+       {
+        "id": "ccc",
+        "hash": "h"
+       }
+      ]
+     },
+     {
+      "digest": "7b51124a91ace162f02ef918ccd9513b3edaf469c0e3f67904570fd30a38fa18",
+      "packs": [
+       {
+        "id": "aaa",
+        "hash": "eae1d531e04b9265fff21bb39623643771a64c86f87bc8fbf1ac0df495768b11"
+       }
+      ]
+     },
+     {
+      "digest": "3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184",
+      "packs": [
+       {
+        "id": "bbb",
+        "hash": "eae1d531e04b9265fff21bb39623643771a64c86f87bc8fbf1ac0df495768b11"
+       }
+      ]
+     }
+    ],
+    "roomData": [
+     [
+      null,
+      null
+     ],
+     [
+      {
+       "digest": "3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184"
+      },
+      null
+     ],
+     [
+      {
+       "digest": "3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184"
+      },
+      {
+       "digest": "3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184"
+      }
+     ],
+     [
+      {
+       "digest": "x"
+      },
+      null
+     ],
+     [
+      {
+       "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      null
+     ],
+     [
+      null,
+      {
+       "digest": "3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184"
+      }
+     ],
+     [
+      {
+       "digest": "3EFD7EADC306E5961E4F972F6435CE7D4D3ED554CCA3DC80089548AE4D172184"
+      },
+      null
+     ]
+    ]
+   },
+   "out": "{\"plans\":[[{\"missing\":[],\"plan\":{\"digest\":null,\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":false,\"ok\":true,\"packs\":[],\"unknown\":[]}},{\"missing\":[],\"plan\":{\"digest\":null,\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":false,\"ok\":true,\"packs\":[],\"unknown\":[]}},{\"missing\":[],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":true,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":true},{\"id\":\"bbb\",\"known\":true,\"ok\":true}],\"unknown\":[]}},{\"missing\":[],\"plan\":{\"digest\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"held\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":true},{\"id\":\"bbb\",\"known\":true,\"ok\":true}],\"unknown\":[]}},{\"missing\":[\"ccc\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"ccc\",\"known\":false,\"ok\":false}],\"unknown\":[\"ccc\"]}},{\"missing\":[],\"plan\":{\"digest\":\"7b51124a91ace162f02ef918ccd9513b3edaf469c0e3f67904570fd30a38fa18\",\"held\":\"7b51124a91ace162f02ef918ccd9513b3edaf469c0e3f67904570fd30a38fa18\",\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":true,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":true}],\"unknown\":[]}},{\"missing\":[\"bbb\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}}],[{\"missing\":[],\"plan\":{\"digest\":null,\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":false,\"ok\":true,\"packs\":[],\"unknown\":[]}},{\"missing\":[],\"plan\":{\"digest\":null,\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":false,\"ok\":true,\"packs\":[],\"unknown\":[]}},{\"missing\":[\"aaa\",\"bbb\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x4000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":false},{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}},{\"missing\":[\"aaa\",\"bbb\"],\"plan\":{\"digest\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"held\":null,\"missingFiles\":0x4000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":false},{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}},{\"missing\":[\"ccc\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"ccc\",\"known\":false,\"ok\":false}],\"unknown\":[\"ccc\"]}},{\"missing\":[\"aaa\"],\"plan\":{\"digest\":\"7b51124a91ace162f02ef918ccd9513b3edaf469c0e3f67904570fd30a38fa18\",\"held\":null,\"missingFiles\":0x3ff0000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":false}],\"unknown\":[]}},{\"missing\":[\"bbb\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x3ff0000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}}],[{\"missing\":[],\"plan\":{\"digest\":null,\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":false,\"ok\":true,\"packs\":[],\"unknown\":[]}},{\"missing\":[],\"plan\":{\"digest\":null,\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":false,\"ok\":true,\"packs\":[],\"unknown\":[]}},{\"missing\":[\"aaa\",\"bbb\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x4010000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":false},{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}},{\"missing\":[\"aaa\",\"bbb\"],\"plan\":{\"digest\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"held\":null,\"missingFiles\":0x4010000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":false},{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}},{\"missing\":[\"ccc\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"ccc\",\"known\":false,\"ok\":false}],\"unknown\":[\"ccc\"]}},{\"missing\":[\"aaa\"],\"plan\":{\"digest\":\"7b51124a91ace162f02ef918ccd9513b3edaf469c0e3f67904570fd30a38fa18\",\"held\":null,\"missingFiles\":0x4008000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":false}],\"unknown\":[]}},{\"missing\":[\"bbb\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x3ff0000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}}],[{\"missing\":[],\"plan\":{\"digest\":null,\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":false,\"ok\":true,\"packs\":[],\"unknown\":[]}},{\"missing\":[],\"plan\":{\"digest\":null,\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":false,\"ok\":true,\"packs\":[],\"unknown\":[]}},{\"missing\":[\"bbb\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":true},{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}},{\"missing\":[\"bbb\"],\"plan\":{\"digest\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":true},{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}},{\"missing\":[\"ccc\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"ccc\",\"known\":false,\"ok\":false}],\"unknown\":[\"ccc\"]}},{\"missing\":[],\"plan\":{\"digest\":\"7b51124a91ace162f02ef918ccd9513b3edaf469c0e3f67904570fd30a38fa18\",\"held\":\"7b51124a91ace162f02ef918ccd9513b3edaf469c0e3f67904570fd30a38fa18\",\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":true,\"packs\":[{\"id\":\"aaa\",\"known\":true,\"ok\":true}],\"unknown\":[]}},{\"missing\":[\"bbb\"],\"plan\":{\"digest\":\"3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184\",\"held\":null,\"missingFiles\":0x0000000000000000,\"needed\":true,\"ok\":false,\"packs\":[{\"id\":\"bbb\",\"known\":true,\"ok\":false}],\"unknown\":[]}}]],\"prefixes\":{\"DATA_PREFIX\":\"/data/\",\"ROOM_DATA_PREFIX\":\"/room-data/\"},\"roomData\":[\"/data/\",\"/room-data/3efd7eadc306e5961e4f972f6435ce7d4d3ed554cca3dc80089548ae4d172184/\",\"/data/\",\"/data/\",\"/room-data/0000000000000000000000000000000000000000000000000000000000000000/\",\"/data/\",\"/data/\"]}"
+  }
+ ]
+}

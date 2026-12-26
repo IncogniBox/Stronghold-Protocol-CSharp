@@ -1,0 +1,444 @@
+{
+ "checks": [
+  {
+   "name": "vfxplugin.consts",
+   "out": "{\"limits\":{\"bytes\":0x4180000000000000,\"effects\":0x4060000000000000,\"emitters\":0x4040000000000000,\"files\":0x4070000000000000,\"frames\":0x4070000000000000,\"jsonBytes\":0x4130000000000000,\"nodes\":0x4050000000000000,\"particles\":0x4090000000000000,\"systems\":0x4030000000000000,\"textureSize\":0x40a0000000000000,\"units\":0x4050000000000000},\"phases\":[\"skillStart\",\"skillLoop\",\"skillEnd\",\"attack\",\"hit\",\"projectile\"]}",
+   "spec": {
+    "limits": {
+     "files": 256,
+     "bytes": 33554432,
+     "jsonBytes": 1048576,
+     "units": 64,
+     "effects": 128,
+     "nodes": 64,
+     "systems": 16,
+     "particles": 1024,
+     "emitters": 32,
+     "textureSize": 2048,
+     "frames": 256
+    },
+    "phases": [
+     "skillStart",
+     "skillLoop",
+     "skillEnd",
+     "attack",
+     "hit",
+     "projectile"
+    ]
+   }
+  },
+  {
+   "name": "vfxplugin.ids",
+   "out": "{\"ids\":[true,true,true,true,false,false,false,true,false,false,false,false,true,true,false,false]}",
+   "spec": {
+    "ids": [
+     "a",
+     "a-b",
+     "a_b",
+     "a1",
+     "A",
+     "",
+     "-a",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "constructor",
+     "prototype",
+     "__proto__",
+     "fx_knight",
+     "char_x_foo_1",
+     "a b",
+     "a/b"
+    ]
+   }
+  },
+  {
+   "name": "vfxplugin.paths",
+   "out": "{\"paths\":[true,true,true,false,false,true,false,false,false,false,false]}",
+   "spec": {
+    "paths": [
+     "fx/a.json",
+     "fx/a.png",
+     "fx/a/b_c-d.png",
+     "/fx/a.json",
+     "fx/a.txt",
+     "fx/a-b/c.png",
+     "fx/a/b/c.jpeg",
+     "fx//a.png",
+     "fx/a b.png",
+     "fx/a.PNG",
+     "fx/a"
+    ]
+   }
+  },
+  {
+   "name": "vfxplugin.owns",
+   "out": "{\"owns\":[true,false,false,false,true,false,false]}",
+   "spec": {
+    "cases": [
+     {
+      "id": "char_x_my_mod_1",
+      "owners": [
+       "my-mod"
+      ]
+     },
+     {
+      "id": "char_x_my_mod_1",
+      "owners": [
+       "other"
+      ]
+     },
+     {
+      "id": "char_x_my_mod_1",
+      "owners": []
+     },
+     {
+      "id": "char_x_my-mod_1",
+      "owners": [
+       "my-mod"
+      ]
+     },
+     {
+      "id": "char_x_my_mod_1",
+      "owners": [
+       "my-mod",
+       "my_mod"
+      ]
+     },
+     {
+      "id": "char_x_My_mod_1",
+      "owners": [
+       "my-mod"
+      ]
+     },
+     {
+      "id": "char_x_my_mod_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owners": [
+       "my-mod"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxplugin.operator",
+   "out": "{\"problems\":[[],[],[\"fx needs a unit key and optional skills map\"],[\"fx needs a unit key and optional skills map\"],[\"fx needs a unit key and optional skills map\"],[\"fx needs a unit key and optional skills map\"],[\"fx.skills must map at most 10 skill indices/ids to effect skill ids\"],[\"fx.skills must map at most 10 skill indices/ids to effect skill ids\"],[\"fx.skills must map at most 10 skill indices/ids to effect skill ids\"]]}",
+   "spec": {
+    "cases": [
+     {
+      "unit": "knight"
+     },
+     {
+      "unit": "knight",
+      "skills": {
+       "0": "skill_a",
+       "s2": "skill-b"
+      }
+     },
+     {
+      "unit": "Knight"
+     },
+     {
+      "unit": 5
+     },
+     {
+      "skills": {}
+     },
+     {
+      "unit": "knight",
+      "extra": 1
+     },
+     {
+      "unit": "knight",
+      "skills": {
+       "0": "A"
+      }
+     },
+     {
+      "unit": "knight",
+      "skills": {
+       "0": "a",
+       "1": "b",
+       "2": "c",
+       "3": "d",
+       "4": "e",
+       "5": "f",
+       "6": "g",
+       "7": "h",
+       "8": "i",
+       "9": "j",
+       "10": "k"
+      }
+     },
+     {
+      "unit": "knight",
+      "skills": []
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxplugin.flipbook",
+   "out": "{\"problems\":[[],[],[\"flipbook needs a PNG under fx/; unknown fields are refused\"],[\"frames 1–256, cols 1–frames and fps 0.1–60 required\"],[\"frames 1–256, cols 1–frames and fps 0.1–60 required\"],[\"frames 1–256, cols 1–frames and fps 0.1–60 required\"],[\"anchor must be [x,y] in 0–1\"],[\"anchor must be [x,y] in 0–1\"],[\"invalid scale, blend or loop\"],[\"invalid scale, blend or loop\"],[\"invalid scale, blend or loop\"],[\"flipbook needs a PNG under fx/; unknown fields are refused\"],[\"frames 1–256, cols 1–frames and fps 0.1–60 required\"]]}",
+   "spec": {
+    "cases": [
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 4,
+      "fps": 12
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 4,
+      "fps": 12,
+      "anchor": [
+       0.5,
+       0.5
+      ],
+      "scale": 1.5,
+      "blend": "add",
+      "loop": true
+     },
+     {
+      "image": "fx/a.jpg",
+      "frames": 8,
+      "cols": 4,
+      "fps": 12
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 0,
+      "cols": 4,
+      "fps": 12
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 9,
+      "fps": 12
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 4,
+      "fps": 0
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 4,
+      "fps": 12,
+      "anchor": [
+       0.5
+      ]
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 4,
+      "fps": 12,
+      "anchor": [
+       0.5,
+       1.5
+      ]
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 4,
+      "fps": 12,
+      "scale": 9
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 4,
+      "fps": 12,
+      "blend": "mul"
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 4,
+      "fps": 12,
+      "loop": 1
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8,
+      "cols": 4,
+      "fps": 12,
+      "extra": true
+     },
+     {
+      "image": "fx/a.png",
+      "frames": 8.5,
+      "cols": 4,
+      "fps": 12
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxplugin.plugin",
+   "out": "{\"problems\":[[],[],[\"compiled index must be fx/index.json\"],[],[\"invalid flipbook id\"],[],[],[\"invalid skill binding char_x_my_mod_1.s1\"],[\"invalid skill binding char_x_my_mod_1.s1\"],[],[\"silentPhases needs at most 128 phase names\"],[\"silentPhases needs at most 128 phase names\"],[\"unknown fx field\"]]}",
+   "spec": {
+    "cases": [
+     {},
+     {
+      "index": "fx/index.json"
+     },
+     {
+      "index": "fx/other.json"
+     },
+     {
+      "flipbooks": {
+       "run": {
+        "image": "fx/run.png",
+        "frames": 4,
+        "cols": 2,
+        "fps": 10
+       }
+      }
+     },
+     {
+      "flipbooks": {
+       "Run": {
+        "image": "fx/run.png",
+        "frames": 4,
+        "cols": 2,
+        "fps": 10
+       }
+      }
+     },
+     {
+      "bind": {
+       "char_x_my_mod_1": {
+        "s1": {
+         "skillStart": "run",
+         "hit": "hit"
+        }
+       }
+      }
+     },
+     {
+      "bind": {
+       "char_x_other_mod_1": {
+        "s1": {
+         "skillStart": "run"
+        }
+       }
+      }
+     },
+     {
+      "bind": {
+       "char_x_my_mod_1": {
+        "s1": {
+         "skillStart": "Run"
+        }
+       }
+      }
+     },
+     {
+      "bind": {
+       "char_x_my_mod_1": {
+        "s1": {
+         "unknown": "run"
+        }
+       }
+      }
+     },
+     {
+      "silentPhases": [
+       "attack",
+       "skillEnd"
+      ]
+     },
+     {
+      "silentPhases": [
+       "1bad"
+      ]
+     },
+     {
+      "silentPhases": "attack"
+     },
+     {
+      "unknown": 1
+     }
+    ],
+    "owners": [
+     "my-mod",
+     "other-mod"
+    ]
+   }
+  },
+  {
+   "name": "vfxplugin.frame",
+   "out": "{\"frames\":[{\"b\":{\"cols\":0x4008000000000000,\"fps\":0x4028000000000000,\"frames\":0x4020000000000000,\"image\":\"fx/run.png\"},\"out\":[{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x0000000000000000,\"frame\":0x4018000000000000,\"row\":0x4000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x3fe5555555555555},{\"col\":0x3ff0000000000000,\"frame\":0x401c000000000000,\"row\":0x4000000000000000,\"rows\":0x4008000000000000,\"u\":0x3fd5555555555555,\"v\":0x3fe5555555555555},null,null,null]},{\"b\":{\"cols\":0x4008000000000000,\"fps\":0x4028000000000000,\"frames\":0x4020000000000000,\"image\":\"fx/run.png\",\"loop\":true},\"out\":[{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x0000000000000000,\"frame\":0x4018000000000000,\"row\":0x4000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x3fe5555555555555},{\"col\":0x3ff0000000000000,\"frame\":0x401c000000000000,\"row\":0x4000000000000000,\"rows\":0x4008000000000000,\"u\":0x3fd5555555555555,\"v\":0x3fe5555555555555},{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x3ff0000000000000,\"frame\":0x4010000000000000,\"row\":0x3ff0000000000000,\"rows\":0x4008000000000000,\"u\":0x3fd5555555555555,\"v\":0x3fd5555555555555},{\"col\":0x0000000000000000,\"frame\":0x4018000000000000,\"row\":0x4000000000000000,\"rows\":0x4008000000000000,\"u\":0x0000000000000000,\"v\":0x3fe5555555555555}]},{\"b\":{\"cols\":0x4000000000000000,\"fps\":0x403e000000000000,\"frames\":0x401c000000000000,\"image\":\"fx/run.png\"},\"out\":[{\"col\":0x0000000000000000,\"frame\":0x0000000000000000,\"row\":0x0000000000000000,\"rows\":0x4010000000000000,\"u\":0x0000000000000000,\"v\":0x0000000000000000},{\"col\":0x0000000000000000,\"frame\":0x4018000000000000,\"row\":0x4008000000000000,\"rows\":0x4010000000000000,\"u\":0x0000000000000000,\"v\":0x3fe8000000000000},{\"col\":0x0000000000000000,\"frame\":0x4018000000000000,\"row\":0x4008000000000000,\"rows\":0x4010000000000000,\"u\":0x0000000000000000,\"v\":0x3fe8000000000000},null,null]}]}",
+   "spec": {
+    "cases": [
+     {
+      "b": {
+       "image": "fx/run.png",
+       "frames": 8,
+       "cols": 3,
+       "fps": 12
+      },
+      "times": [
+       -0.1,
+       0,
+       0.04,
+       0.0417,
+       0.5,
+       0.666,
+       0.667,
+       1,
+       2.5
+      ]
+     },
+     {
+      "b": {
+       "image": "fx/run.png",
+       "frames": 8,
+       "cols": 3,
+       "fps": 12,
+       "loop": true
+      },
+      "times": [
+       -0.1,
+       0,
+       0.04,
+       0.0417,
+       0.5,
+       0.666,
+       0.667,
+       1,
+       2.5
+      ]
+     },
+     {
+      "b": {
+       "image": "fx/run.png",
+       "frames": 7,
+       "cols": 2,
+       "fps": 30
+      },
+      "times": [
+       0,
+       0.2,
+       0.21,
+       0.99,
+       3
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxplugin.surface",
+   "out": "{\"surface\":[{\"anchor\":\"public/js/render/vfx/pluginFormat.js#pluginFxProblems\",\"group\":\"effects\",\"name\":\"record.operator.fx\",\"since\":\"0.3.1\",\"stability\":\"stable\"},{\"anchor\":\"public/js/render/vfx/pluginFormat.js#pluginFxProblems\",\"group\":\"effects\",\"name\":\"overlay.fx.index\",\"since\":\"0.3.1\",\"stability\":\"stable\"},{\"anchor\":\"public/js/render/vfx/pluginFormat.js#pluginFxProblems\",\"group\":\"effects\",\"name\":\"overlay.fx.flipbooks\",\"since\":\"0.3.1\",\"stability\":\"stable\"},{\"anchor\":\"public/js/render/vfx/pluginFormat.js#pluginFxProblems\",\"group\":\"effects\",\"name\":\"overlay.fx.bind\",\"since\":\"0.3.1\",\"stability\":\"stable\"},{\"anchor\":\"public/js/render/vfx/pluginFormat.js#pluginFxProblems\",\"group\":\"effects\",\"name\":\"overlay.fx.silentPhases\",\"since\":\"0.3.1\",\"stability\":\"stable\"},{\"anchor\":\"public/js/render/vfx/pluginFormat.js#pluginFxProblems\",\"group\":\"effects\",\"name\":\"dsl.fx.plugin\",\"since\":\"0.3.1\",\"stability\":\"stable\"}]}",
+   "spec": {}
+  }
+ ]
+}

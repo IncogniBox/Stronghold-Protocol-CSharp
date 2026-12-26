@@ -1,0 +1,158 @@
+{
+ "checks": [
+  {
+   "name": "loads",
+   "out": "[[\"recon_load_equip\",\"recon_load_data\"],[\"recon_load_bond\",\"recon_load_equip\"],[],[],[]]",
+   "spec": {
+    "cases": [
+     "recon_load_bond",
+     "recon_load_data",
+     "x",
+     null,
+     5
+    ]
+   }
+  },
+  {
+   "name": "rows",
+   "out": "[[{\"desc\":\"场上干员的基础攻击力、基础防御力、基础生命上限提升各+25%，法术抗性+25点。\",\"id\":\"recon_assist_data\",\"key\":\"assist\",\"kind\":\"重构协助\",\"name\":\"数据重构\"},{\"desc\":\"已激活层数最高的核心盟约、附加盟约、故事集盟约每层使敌人的生命上限提高0.1%。\",\"id\":\"recon_load_bond\",\"key\":\"load\",\"kind\":\"熔芯负载\",\"name\":\"盟约负载\"},{\"desc\":\"敌人的基础攻击力、基础防御力、基础生命上限各+25%，法术抗性+25点。\",\"id\":\"recon_load_data\",\"key\":\"load\",\"kind\":\"熔芯负载\",\"name\":\"数据负载\"}],[],[],[],[]]",
+   "spec": {
+    "cases": [
+     {
+      "choices": {
+       "p1": {
+        "assist": "recon_assist_data",
+        "load": "recon_load_equip"
+       }
+      },
+      "selfId": "p1"
+     },
+     {
+      "choices": {
+       "p1": {
+        "assist": "recon_assist_data",
+        "load": "recon_load_equip"
+       }
+      },
+      "selfId": null
+     },
+     {
+      "choices": null,
+      "selfId": "p1"
+     },
+     {
+      "choices": {
+       "p1": null
+      },
+      "selfId": "p1"
+     },
+     {
+      "choices": {
+       "p1": {
+        "assist": "nope",
+        "load": "nope"
+       }
+      },
+      "selfId": "p1"
+     }
+    ]
+   }
+  },
+  {
+   "name": "norm",
+   "out": "[{\"assist\":null,\"ban\":null,\"bosses\":{},\"load\":null,\"major\":[],\"minor\":[],\"story\":null},{\"assist\":null,\"ban\":null,\"bosses\":{},\"load\":null,\"major\":[],\"minor\":[],\"story\":null},{\"assist\":null,\"ban\":\"\",\"bosses\":{\"4\":\"k\",\"5\":\"z\"},\"load\":\"l\",\"major\":[\"a\",\"b\"],\"minor\":[],\"story\":null},{\"assist\":null,\"ban\":null,\"bosses\":{},\"load\":null,\"major\":[],\"minor\":[],\"story\":null},{\"assist\":null,\"ban\":null,\"bosses\":{},\"load\":null,\"major\":[],\"minor\":[],\"story\":null}]",
+   "spec": {
+    "cases": [
+     null,
+     {},
+     {
+      "major": [
+       "a",
+       1,
+       "b"
+      ],
+      "minor": "x",
+      "story": 5,
+      "bosses": {
+       "4": "k",
+       "5": "z",
+       "x": "y"
+      },
+      "assist": 1,
+      "load": "l",
+      "ban": ""
+     },
+     {
+      "bosses": []
+     },
+     {
+      "major": "a",
+      "bosses": {
+       "0": 7
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "names",
+   "out": "[\"A、k2\",\"A、k3\",\"zzz\",\"c1\"]",
+   "spec": {
+    "cases": [
+     {
+      "choices": [
+       {
+        "id": "c1",
+        "keys": [
+         "k1",
+         "k2"
+        ]
+       },
+       {
+        "id": "c2",
+        "keys": []
+       }
+      ],
+      "id": "c1"
+     },
+     {
+      "choices": [
+       {
+        "id": "c1",
+        "keys": [
+         "k1",
+         "k3"
+        ]
+       }
+      ],
+      "id": "c1"
+     },
+     {
+      "choices": [
+       {
+        "id": "c1",
+        "keys": [
+         "k1"
+        ]
+       }
+      ],
+      "id": "zzz"
+     },
+     {
+      "choices": null,
+      "id": "c1"
+     }
+    ],
+    "enemy": {
+     "k1": {
+      "name": "A"
+     },
+     "k2": {
+      "name": ""
+     },
+     "k3": {}
+    }
+   }
+  }
+ ]
+}

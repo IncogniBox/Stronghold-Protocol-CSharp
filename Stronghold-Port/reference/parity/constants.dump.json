@@ -1,0 +1,197 @@
+{
+  "ALLY_COLLIDER_RADIUS": 0.25,
+  "ASPD_MAX": 600,
+  "ASPD_MIN": 20,
+  "ATTACK_ANIM_TIME": 0.35,
+  "ATTACK_PAUSE": 0.35,
+  "AUTO_OP_COOLDOWN": 3,
+  "BLOCK_RADIUS": {
+    "ground": 0.70709997,
+    "fly": 0.8944,
+    "device": 0.4472
+  },
+  "BLOCK_RADIUS_SQ": {
+    "ground": 0.49999037,
+    "fly": 0.79995137,
+    "device": 0.19998784
+  },
+  "BOOMERANG_RETURN_SPEED": 3.75,
+  "BOSS_POOL_MIN_HP": 1,
+  "BOSS_ROW_OFFSET": -7,
+  "CHAIN_RADIUS": 1.7,
+  "COLD_ASPD": -30,
+  "COLD_FREEZE_DURATION": 3,
+  "COLS": 21,
+  "DEPLOY_ANIM_TIME": 0.5,
+  "DIE_ANIM_TIME": 0.8,
+  "DIRECT_BONUS_STACKING": "add",
+  "DOWN_STATE": {
+    "COUNTING": 0,
+    "WAIT_DP": 1,
+    "WAIT_TILE": 2
+  },
+  "DP_DEFAULTS": {
+    "dpInit": 10,
+    "dpPerSec": 1,
+    "dpMax": 99
+  },
+  "ELEMENT": {
+    "burn": {
+      "burstDamage": 1200,
+      "burstType": "arts",
+      "resDown": 20,
+      "duration": 10,
+      "ally": {
+        "damage": 1200,
+        "type": "arts",
+        "resDown": 20,
+        "duration": 10
+      },
+      "enemy": {
+        "elemDamage": 7000,
+        "resDown": 20,
+        "duration": 10
+      }
+    },
+    "neural": {
+      "burstDamage": 1000,
+      "burstType": "true",
+      "stun": 10,
+      "duration": 10,
+      "ally": {
+        "damage": 1000,
+        "type": "true",
+        "stun": 10,
+        "duration": 10
+      },
+      "enemy": {
+        "elemDamage": 6000,
+        "palsy": 3,
+        "duration": 10
+      }
+    },
+    "apoptosis": {
+      "dps": 100,
+      "duration": 15,
+      "ally": {
+        "dps": 100,
+        "dpsType": "arts",
+        "spLossPerSec": 1,
+        "duration": 15
+      },
+      "enemy": {
+        "elemDps": 800,
+        "weaken": 0.5,
+        "duration": 15
+      }
+    },
+    "erosion": {
+      "ally": {
+        "damage": 800,
+        "type": "phys",
+        "defDown": 100,
+        "duration": 10
+      },
+      "enemy": {
+        "elemDamage": 5000,
+        "defDown": 120,
+        "duration": 8
+      }
+    },
+    "necrosis": {
+      "dps": 100,
+      "duration": 12,
+      "atkDownPct": 0.2
+    }
+  },
+  "ELEMENTS": [
+    "burn",
+    "neural",
+    "necrosis",
+    "apoptosis",
+    "erosion"
+  ],
+  "ELEMENT_GAUGE_MAX": 1000,
+  "ELEMENT_GAUGE_MAX_LEADER": 2000,
+  "ELEMENT_ORDER": [
+    "neural",
+    "erosion",
+    "burn",
+    "apoptosis",
+    "necrosis"
+  ],
+  "ENEMY_COLLIDER_RADIUS": 0.1,
+  "EVENT_BUFFER_CAP": 50000,
+  "FIELD_EDGE_INSET": 9.5367431640625e-7,
+  "FORCED_EXIT": "forcedExit",
+  "FREEZE_RES_DOWN": 15,
+  "LEVITATE_HALF_WEIGHT": 3,
+  "MAX_ALIVE_ENEMIES": 600,
+  "MAX_BATTLE_TIME": 3600,
+  "MAX_HOOK_DEPTH": 32,
+  "MAX_INTERNAL_ERRORS": 200,
+  "MIN_DAMAGE_RATIO": 0.05,
+  "MOVE_SCALE": 0.5,
+  "OBSTACLE_DEVICES": {
+    "trap_1105_accrate": {
+      "hp": 100,
+      "name": "阻隔工事"
+    }
+  },
+  "PALSY_MAX": 3,
+  "PROJECTILE_SPEED": 12,
+  "PROJECTILE_SPEEDS": {
+    "arrow": 14,
+    "bolt": 11,
+    "bomb": 8,
+    "lob": 8,
+    "orb": 10,
+    "drone": 16,
+    "enemy": 10,
+    "boomerang": 15,
+    "droneBomb": 5
+  },
+  "PULL_CRAWL": 0.03,
+  "PULL_ORIGIN": 0.5,
+  "PULL_STOP_RADIUS": 0.6708,
+  "PULL_UNBALANCE": 1,
+  "PULL_UNBALANCE_WEAK": 0.5,
+  "PULL_WEAK_SHARE": 0.35,
+  "PUSH_DIRECTIONAL_MIN_DIST": 0.25,
+  "PUSH_EFFECT_SKILLS": [
+    "skchr_forcer_1",
+    "skchr_forcer_2"
+  ],
+  "PUSH_TILES": {
+    "0": 1.7,
+    "1": 2.14,
+    "2": 2.96,
+    "3": 3.53,
+    "-2": 0.12,
+    "-1": 0.44
+  },
+  "PUSH_TILES_EFFECT": {
+    "0": 1.562,
+    "1": 1.987,
+    "2": 2.773,
+    "3": 3.331,
+    "-2": 0.085,
+    "-1": 0.374
+  },
+  "PUSH_UNBALANCE": {
+    "0": 0.8,
+    "1": 0.9,
+    "2": 1.0666666666666667,
+    "3": 1.1666666666666667,
+    "-2": 0.2,
+    "-1": 0.4
+  },
+  "REGEN_EVENT_MIN": 1,
+  "RESIST_DEFAULT": 0.5,
+  "RESIST_PALSY_DECAY": 5,
+  "ROWS": 19,
+  "SNAPSHOT_EVERY": 3,
+  "STEALTH_RESTORE": 3,
+  "TICK": 0.03333333333333333,
+  "UNBALANCE_MIN": 0.1
+}

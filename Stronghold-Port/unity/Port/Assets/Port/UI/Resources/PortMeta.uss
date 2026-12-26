@@ -1,0 +1,411 @@
+/* 元界面（P1）：标题 → 大厅 → 房间。深色底 + 青蓝描边，对齐 Web 端 screens 的视觉语言。 */
+
+.meta-root {
+  flex-grow: 1;
+  background-color: rgb(5, 7, 12);
+  color: rgb(201, 220, 242);
+  font-size: 14px;
+}
+
+/* ---------- 顶栏 ---------- */
+.meta-top {
+  height: 58px;
+  flex-direction: row;
+  align-items: center;
+  padding-left: 26px;
+  padding-right: 26px;
+  border-bottom-width: 1px;
+  border-bottom-color: rgba(94, 148, 210, 0.28);
+  background-color: rgb(8, 11, 18);
+}
+
+.meta-brand {
+  font-size: 17px;
+  -unity-font-style: bold;
+  color: rgb(127, 227, 255);
+  margin-right: 18px;
+}
+
+.meta-crumb {
+  font-size: 13px;
+  color: rgb(111, 139, 171);
+  flex-grow: 1;
+}
+
+.meta-hint {
+  font-size: 12px;
+  color: rgb(88, 112, 140);
+}
+
+/* ---------- 通用 ---------- */
+.meta-body {
+  flex-grow: 1;
+  flex-direction: row;
+}
+
+.row {
+  flex-direction: row;
+  align-items: center;
+}
+
+.col {
+  flex-direction: column;
+}
+
+.spacer {
+  flex-grow: 1;
+}
+
+.wrap {
+  white-space: normal;
+}
+
+.muted {
+  color: rgb(111, 139, 171);
+}
+
+.tiny {
+  font-size: 11px;
+  color: rgb(88, 112, 140);
+}
+
+.accent {
+  color: rgb(127, 227, 255);
+}
+
+.danger {
+  color: rgb(255, 90, 158);
+}
+
+.btn {
+  height: 36px;
+  min-width: 108px;
+  margin: 0;
+  padding-left: 18px;
+  padding-right: 18px;
+  border-width: 1px;
+  border-color: rgba(94, 148, 210, 0.45);
+  background-color: rgb(14, 21, 32);
+  color: rgb(201, 220, 242);
+  font-size: 14px;
+  -unity-text-align: middle-center;
+}
+
+.btn:hover {
+  border-color: rgb(127, 227, 255);
+  color: rgb(255, 255, 255);
+  background-color: rgb(19, 30, 45);
+}
+
+.btn-primary {
+  border-color: rgb(127, 227, 255);
+  background-color: rgb(18, 46, 62);
+  color: rgb(224, 252, 255);
+}
+
+.btn-primary:hover {
+  background-color: rgb(26, 68, 92);
+}
+
+.btn-warm {
+  border-color: rgba(255, 90, 158, 0.65);
+  background-color: rgb(40, 14, 26);
+  color: rgb(255, 200, 220);
+}
+
+.btn-warm:hover {
+  background-color: rgb(62, 20, 38);
+}
+
+.btn-ghost {
+  border-width: 0;
+  background-color: rgba(0, 0, 0, 0);
+  color: rgb(111, 139, 171);
+}
+
+.btn-ghost:hover {
+  color: rgb(201, 220, 242);
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* ---------- 标题屏 ---------- */
+.title-wrap {
+  flex-grow: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.title-kicker {
+  font-size: 12px;
+  color: rgb(111, 139, 171);
+  margin-bottom: 16px;
+}
+
+.title-main {
+  font-size: 62px;
+  -unity-font-style: bold;
+  color: rgb(236, 248, 255);
+  margin-bottom: 8px;
+}
+
+.title-sub {
+  font-size: 16px;
+  color: rgb(127, 227, 255);
+  margin-bottom: 6px;
+}
+
+.title-desc {
+  font-size: 13px;
+  color: rgb(111, 139, 171);
+  margin-bottom: 40px;
+}
+
+.title-btns {
+  flex-direction: row;
+  align-items: center;
+}
+
+.title-btns .btn {
+  margin-left: 10px;
+  margin-right: 10px;
+  height: 42px;
+  min-width: 148px;
+}
+
+.title-foot {
+  font-size: 11px;
+  color: rgb(74, 96, 122);
+  margin-top: 46px;
+}
+
+.title-rule {
+  width: 420px;
+  height: 1px;
+  background-color: rgba(94, 148, 210, 0.25);
+  margin-top: 26px;
+  margin-bottom: 18px;
+}
+
+/* ---------- 大厅 ---------- */
+.side {
+  width: 286px;
+  padding: 22px;
+  border-right-width: 1px;
+  border-right-color: rgba(94, 148, 210, 0.22);
+  background-color: rgb(7, 10, 16);
+}
+
+.card {
+  padding: 16px;
+  border-width: 1px;
+  border-color: rgba(94, 148, 210, 0.28);
+  background-color: rgb(11, 16, 25);
+  margin-bottom: 14px;
+}
+
+.avatar {
+  width: 46px;
+  height: 46px;
+  margin-right: 12px;
+  border-width: 1px;
+  border-color: rgb(127, 227, 255);
+  background-color: rgb(18, 46, 62);
+  color: rgb(224, 252, 255);
+  font-size: 20px;
+  -unity-text-align: middle-center;
+}
+
+.name {
+  font-size: 16px;
+  -unity-font-style: bold;
+  color: rgb(236, 248, 255);
+}
+
+.meta-main {
+  flex-grow: 1;
+  padding: 22px 26px;
+}
+
+.section-title {
+  font-size: 18px;
+  -unity-font-style: bold;
+  color: rgb(236, 248, 255);
+}
+
+.section-head {
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.room {
+  height: 74px;
+  margin-bottom: 10px;
+  padding-left: 18px;
+  padding-right: 14px;
+  border-width: 1px;
+  border-color: rgba(94, 148, 210, 0.28);
+  background-color: rgb(11, 16, 25);
+  flex-direction: row;
+  align-items: center;
+}
+
+.room:hover {
+  border-color: rgb(127, 227, 255);
+  background-color: rgb(15, 24, 37);
+}
+
+.room-name {
+  font-size: 15px;
+  -unity-font-style: bold;
+  color: rgb(224, 238, 255);
+}
+
+.room-host {
+  font-size: 12px;
+  color: rgb(111, 139, 171);
+  margin-top: 4px;
+}
+
+.chip {
+  padding-left: 10px;
+  padding-right: 10px;
+  height: 22px;
+  margin-right: 12px;
+  border-width: 1px;
+  border-color: rgba(127, 227, 255, 0.4);
+  background-color: rgba(18, 46, 62, 0.6);
+  color: rgb(160, 229, 255);
+  font-size: 11px;
+  -unity-text-align: middle-center;
+}
+
+.chip-warm {
+  border-color: rgba(255, 90, 158, 0.5);
+  background-color: rgba(40, 14, 26, 0.7);
+  color: rgb(255, 183, 212);
+}
+
+.chip-full {
+  border-color: rgba(255, 212, 121, 0.45);
+  background-color: rgba(46, 36, 12, 0.7);
+  color: rgb(255, 212, 121);
+}
+
+.ping {
+  width: 64px;
+  font-size: 12px;
+  color: rgb(111, 139, 171);
+  -unity-text-align: middle-center;
+}
+
+.players {
+  width: 64px;
+  font-size: 13px;
+  color: rgb(201, 220, 242);
+  -unity-text-align: middle-center;
+}
+
+/* ---------- 房间 ---------- */
+.room-side {
+  width: 380px;
+  padding: 22px;
+  border-right-width: 1px;
+  border-right-color: rgba(94, 148, 210, 0.22);
+  background-color: rgb(7, 10, 16);
+}
+
+.seats {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.seat {
+  width: 158px;
+  height: 84px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-width: 1px;
+  border-color: rgba(94, 148, 210, 0.28);
+  background-color: rgb(11, 16, 25);
+}
+
+.seat-mine {
+  border-color: rgb(127, 227, 255);
+  background-color: rgb(15, 26, 40);
+}
+
+.seat-empty {
+  border-color: rgba(94, 148, 210, 0.16);
+  background-color: rgb(8, 12, 19);
+  justify-content: center;
+  align-items: center;
+}
+
+.seat-name {
+  font-size: 14px;
+  -unity-font-style: bold;
+  color: rgb(224, 238, 255);
+}
+
+.seat-tag {
+  font-size: 11px;
+  color: rgb(111, 139, 171);
+  margin-top: 4px;
+}
+
+.ready-on {
+  color: rgb(127, 227, 255);
+}
+
+.ready-off {
+  color: rgb(255, 150, 190);
+}
+
+.info-row {
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.info-k {
+  width: 86px;
+  font-size: 12px;
+  color: rgb(111, 139, 171);
+}
+
+.info-v {
+  font-size: 13px;
+  color: rgb(224, 238, 255);
+}
+
+.room-actions {
+  flex-direction: row;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.room-actions .btn {
+  margin-right: 10px;
+}
+
+/* ---------- 浮动提示 ---------- */
+.toast-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 46px;
+  align-items: center;
+}
+
+.toast {
+  min-width: 260px;
+  padding: 10px 20px;
+  border-width: 1px;
+  border-color: rgb(127, 227, 255);
+  background-color: rgb(10, 24, 34);
+  color: rgb(224, 252, 255);
+  font-size: 13px;
+  -unity-text-align: middle-center;
+}

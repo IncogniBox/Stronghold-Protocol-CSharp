@@ -1,0 +1,2397 @@
+{
+ "checks": [
+  {
+   "name": "itemauthoring",
+   "spec": {
+    "constants": {
+     "ITEM_TYPES": [
+      "EQUIP",
+      "MAGIC"
+     ],
+     "ITEM_CATEGORIES": [
+      "STAT",
+      "ON_HIT",
+      "RECRUIT",
+      "SURVIVAL",
+      "BOND_SIGNATURE",
+      "ECONOMY",
+      "SET",
+      "MAGIC",
+      "BOND",
+      "SP",
+      "BOND_GRANT"
+     ],
+     "COUNT_TYPES": [
+      "NONE",
+      "COUNTING"
+     ],
+     "ITEM_DURATIONS": [
+      -1,
+      0
+     ],
+     "UPGRADE_NUMS": [
+      0,
+      2,
+      100
+     ]
+    },
+    "ids": [
+     {
+      "v": null,
+      "out": null
+     },
+     {
+      "v": "",
+      "out": null
+     },
+     {
+      "v": "  Frost Charm ",
+      "out": {
+       "slug": "frost_charm",
+       "base": "chess_item_ws_frost_charm_a",
+       "golden": "chess_item_ws_frost_charm_b"
+      }
+     },
+     {
+      "v": "chess_item_ws_abc_a",
+      "out": {
+       "slug": "abc",
+       "base": "chess_item_ws_abc_a",
+       "golden": "chess_item_ws_abc_b"
+      }
+     },
+     {
+      "v": "chess_item_ws_abc_b",
+      "out": {
+       "slug": "abc",
+       "base": "chess_item_ws_abc_a",
+       "golden": "chess_item_ws_abc_b"
+      }
+     },
+     {
+      "v": "chess_item_abc_a",
+      "out": {
+       "slug": "abc",
+       "base": "chess_item_ws_abc_a",
+       "golden": "chess_item_ws_abc_b"
+      }
+     },
+     {
+      "v": "CHESS_ITEM_ABC_B",
+      "out": {
+       "slug": "abc",
+       "base": "chess_item_ws_abc_a",
+       "golden": "chess_item_ws_abc_b"
+      }
+     },
+     {
+      "v": "___",
+      "out": null
+     },
+     {
+      "v": "a-b.c!",
+      "out": {
+       "slug": "a_b_c",
+       "base": "chess_item_ws_a_b_c_a",
+       "golden": "chess_item_ws_a_b_c_b"
+      }
+     },
+     {
+      "v": "123",
+      "out": {
+       "slug": "123",
+       "base": "chess_item_ws_123_a",
+       "golden": "chess_item_ws_123_b"
+      }
+     },
+     {
+      "v": 42,
+      "out": {
+       "slug": "42",
+       "base": "chess_item_ws_42_a",
+       "golden": "chess_item_ws_42_b"
+      }
+     },
+     {
+      "v": "x_a_b",
+      "out": {
+       "slug": "x_a",
+       "base": "chess_item_ws_x_a_a",
+       "golden": "chess_item_ws_x_a_b"
+      }
+     }
+    ],
+    "params": [
+     {
+      "buffs": null,
+      "out": {}
+     },
+     {
+      "buffs": [],
+      "out": {}
+     },
+     {
+      "buffs": "x",
+      "out": {}
+     },
+     {
+      "buffs": [
+       {
+        "bb": {
+         "a": 1,
+         "b": 2
+        }
+       }
+      ],
+      "out": {
+       "a": 1,
+       "b": 2
+      }
+     },
+     {
+      "buffs": [
+       {
+        "bb": {
+         "a": 1
+        },
+        "bbStr": {
+         "a": "x",
+         "c": 3
+        }
+       }
+      ],
+      "out": {
+       "a": "x",
+       "c": 3
+      }
+     },
+     {
+      "buffs": [
+       {
+        "bb": {
+         "a": 1
+        }
+       },
+       {
+        "bb": {
+         "a": 2,
+         "d": 4
+        }
+       }
+      ],
+      "out": {
+       "a": 1,
+       "d": 4
+      }
+     },
+     {
+      "buffs": [
+       null,
+       "x",
+       {
+        "bb": null
+       },
+       {
+        "bbStr": {
+         "e": 5
+        }
+       }
+      ],
+      "out": {
+       "e": 5
+      }
+     },
+     {
+      "buffs": [
+       {
+        "bb": {
+         "z": 1
+        },
+        "bbStr": {
+         "y": 2
+        }
+       }
+      ],
+      "out": {
+       "z": 1,
+       "y": 2
+      }
+     }
+    ],
+    "merge": [
+     {
+      "g": false,
+      "n": 2,
+      "id": "g",
+      "out": true
+     },
+     {
+      "g": true,
+      "n": 2,
+      "id": "g",
+      "out": false
+     },
+     {
+      "g": false,
+      "n": 0,
+      "id": "g",
+      "out": false
+     },
+     {
+      "g": false,
+      "n": 2,
+      "id": "",
+      "out": false
+     },
+     {
+      "g": false,
+      "n": 2,
+      "id": null,
+      "out": false
+     },
+     {
+      "g": false,
+      "n": 100,
+      "id": "g",
+      "out": false
+     },
+     {
+      "g": false,
+      "n": 1,
+      "id": "g",
+      "out": true
+     },
+     {
+      "g": "x",
+      "n": 2,
+      "id": "g",
+      "out": false
+     },
+     {
+      "g": false,
+      "n": "2",
+      "id": "g",
+      "out": true
+     }
+    ],
+    "derive": [
+     {
+      "name": "min",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100
+      },
+      "out": {
+       "ok": true,
+       "base": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_a",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": false,
+        "upgradeNum": 2,
+        "mergeable": true,
+        "upgradeChessId": "chess_item_ws_frost_charm_b"
+       },
+       "golden": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_b",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": true,
+        "upgradeNum": 2,
+        "mergeable": false,
+        "upgradeChessId": null
+       },
+       "warnings": [
+        "no buffs: the item has no mechanical effect, only its card text.",
+        "no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "full",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "itemType": "MAGIC",
+       "category": "STAT",
+       "kind": "k",
+       "family": "f",
+       "upgradeNum": 0,
+       "golden": false,
+       "trapId": "trap_1",
+       "identifier": 7,
+       "duration": 0,
+       "giveBondId": "b",
+       "givePowerId": "p",
+       "canGiveBond": true,
+       "requiresBondId": "r",
+       "shopExcludedBy": "x",
+       "hideInShop": true,
+       "effectId": "e",
+       "effectName": "en",
+       "descRaw": "raw",
+       "buffs": [
+        {
+         "key": "b1",
+         "countType": "COUNTING",
+         "bb": {
+          "atk": 0.1
+         },
+         "bbStr": {
+          "atk": "10%"
+         }
+        },
+        {
+         "key": "b2",
+         "bb": {
+          "def": 2
+         }
+        }
+       ],
+       "rangeGrid": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "note": "n",
+       "implFormula": "i",
+       "flavor": "fl",
+       "shopSortId": 5
+      },
+      "out": {
+       "ok": true,
+       "base": {
+        "name": "霜符",
+        "itemType": "MAGIC",
+        "tier": 3,
+        "shopSortId": 5,
+        "price": 100,
+        "hideInShop": true,
+        "shopExcludedBy": "x",
+        "shopExcluded": true,
+        "duration": 0,
+        "giveBondId": "b",
+        "givePowerId": "p",
+        "canGiveBond": true,
+        "requiresBondId": "r",
+        "effectId": "e",
+        "effectName": "en",
+        "desc": "d",
+        "descRaw": "raw",
+        "buffs": [
+         {
+          "key": "b1",
+          "countType": "COUNTING",
+          "bb": {
+           "atk": 0.1
+          },
+          "bbStr": {
+           "atk": "10%"
+          }
+         },
+         {
+          "key": "b2",
+          "countType": "NONE",
+          "bb": {
+           "def": 2
+          },
+          "bbStr": {}
+         }
+        ],
+        "params": {
+         "atk": "10%",
+         "def": 2
+        },
+        "category": "STAT",
+        "kind": "k",
+        "family": "f",
+        "implFormula": "i",
+        "note": "n",
+        "rangeGrid": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          2
+         ]
+        ],
+        "flavor": "fl",
+        "trapId": "trap_1",
+        "iconId": "trap_1",
+        "identifier": 7,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_a",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": null,
+        "isGolden": false,
+        "upgradeNum": 0,
+        "mergeable": false,
+        "upgradeChessId": null
+       },
+       "golden": null,
+       "warnings": []
+      }
+     },
+     {
+      "name": "golden-default",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "upgradeNum": 2
+      },
+      "out": {
+       "ok": true,
+       "base": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_a",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": false,
+        "upgradeNum": 2,
+        "mergeable": true,
+        "upgradeChessId": "chess_item_ws_frost_charm_b"
+       },
+       "golden": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_b",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": true,
+        "upgradeNum": 2,
+        "mergeable": false,
+        "upgradeChessId": null
+       },
+       "warnings": [
+        "no buffs: the item has no mechanical effect, only its card text.",
+        "no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "golden-100",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "upgradeNum": 100
+      },
+      "out": {
+       "ok": true,
+       "base": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_a",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": null,
+        "isGolden": false,
+        "upgradeNum": 100,
+        "mergeable": false,
+        "upgradeChessId": null
+       },
+       "golden": null,
+       "warnings": [
+        "upgradeNum 100 means the item is not mergeable, so no golden twin is emitted (set golden: false to silence this).",
+        "no buffs: the item has no mechanical effect, only its card text.",
+        "no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "golden-false",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "upgradeNum": 0
+      },
+      "out": {
+       "ok": true,
+       "base": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_a",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": null,
+        "isGolden": false,
+        "upgradeNum": 0,
+        "mergeable": false,
+        "upgradeChessId": null
+       },
+       "golden": null,
+       "warnings": [
+        "upgradeNum 0 means the item is not mergeable, so no golden twin is emitted (set golden: false to silence this).",
+        "no buffs: the item has no mechanical effect, only its card text.",
+        "no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "not-object",
+      "spec": "x",
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "",
+         "code": "NOT_AN_OBJECT",
+         "message": "spec must be a JSON object"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-id",
+      "spec": {
+       "id": "",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100
+      },
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "id",
+         "code": "BAD_ID",
+         "message": "id must contain at least one letter or digit",
+         "hint": "e.g. \"frost_charm\""
+        }
+       ]
+      }
+     },
+     {
+      "name": "no-name",
+      "spec": {
+       "id": "frost_charm",
+       "name": " ",
+       "desc": "d",
+       "tier": 3,
+       "price": 100
+      },
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "name",
+         "code": "MISSING",
+         "message": "name is required"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-enums",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "itemType": "X",
+       "category": "X",
+       "duration": 5,
+       "upgradeNum": -1
+      },
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "itemType",
+         "code": "BAD_ENUM",
+         "message": "itemType must be one of EQUIP, MAGIC"
+        },
+        {
+         "field": "category",
+         "code": "BAD_ENUM",
+         "message": "category must be one of STAT, ON_HIT, RECRUIT, SURVIVAL, BOND_SIGNATURE, ECONOMY, SET, MAGIC, BOND, SP, BOND_GRANT or null"
+        },
+        {
+         "field": "duration",
+         "code": "BAD_ENUM",
+         "message": "duration must be one of -1, 0"
+        },
+        {
+         "field": "upgradeNum",
+         "code": "BAD_NUMBER",
+         "message": "upgradeNum must be an integer >= 0"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-tier-price",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 0,
+       "price": -1
+      },
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "tier",
+         "code": "BAD_TIER",
+         "message": "tier must be an integer 1..6"
+        },
+        {
+         "field": "price",
+         "code": "BAD_NUMBER",
+         "message": "price must be an integer >= 0"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-range",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "rangeGrid": [
+        [
+         0
+        ]
+       ]
+      },
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "rangeGrid",
+         "code": "BAD_RANGE",
+         "message": "rangeGrid must be a non-empty array of [row, col] integer pairs"
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-buffs",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "buffs": "x"
+      },
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "buffs",
+         "code": "BAD_BUFFS",
+         "message": "buffs must be an array of { key, bb, countType? }"
+        }
+       ]
+      }
+     },
+     {
+      "name": "buff-errors",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "buffs": [
+        null,
+        {},
+        {
+         "key": "k",
+         "countType": "X",
+         "bb": 5
+        }
+       ]
+      },
+      "out": {
+       "ok": false,
+       "errors": [
+        {
+         "field": "buffs[0]",
+         "code": "BAD_BUFF",
+         "message": "a buff must be an object"
+        },
+        {
+         "field": "buffs[1].key",
+         "code": "MISSING",
+         "message": "a buff key is required"
+        },
+        {
+         "field": "buffs[2].countType",
+         "code": "BAD_ENUM",
+         "message": "countType must be one of NONE, COUNTING"
+        },
+        {
+         "field": "buffs[2].bb",
+         "code": "BAD_BB",
+         "message": "bb must be an object of numbers"
+        }
+       ]
+      }
+     },
+     {
+      "name": "empty-buffs",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "buffs": []
+      },
+      "out": {
+       "ok": true,
+       "base": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_a",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": false,
+        "upgradeNum": 2,
+        "mergeable": true,
+        "upgradeChessId": "chess_item_ws_frost_charm_b"
+       },
+       "golden": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_b",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": true,
+        "upgradeNum": 2,
+        "mergeable": false,
+        "upgradeChessId": null
+       },
+       "warnings": [
+        "no buffs: the item has no mechanical effect, only its card text.",
+        "no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "no-trap",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100
+      },
+      "out": {
+       "ok": true,
+       "base": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_a",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": false,
+        "upgradeNum": 2,
+        "mergeable": true,
+        "upgradeChessId": "chess_item_ws_frost_charm_b"
+       },
+       "golden": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_b",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": true,
+        "upgradeNum": 2,
+        "mergeable": false,
+        "upgradeChessId": null
+       },
+       "warnings": [
+        "no buffs: the item has no mechanical effect, only its card text.",
+        "no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets."
+       ]
+      }
+     },
+     {
+      "name": "null-category",
+      "spec": {
+       "id": "frost_charm",
+       "name": "霜符",
+       "desc": "d",
+       "tier": 3,
+       "price": 100,
+       "category": null
+      },
+      "out": {
+       "ok": true,
+       "base": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_a",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": false,
+        "upgradeNum": 2,
+        "mergeable": true,
+        "upgradeChessId": "chess_item_ws_frost_charm_b"
+       },
+       "golden": {
+        "name": "霜符",
+        "itemType": "EQUIP",
+        "tier": 3,
+        "shopSortId": 0,
+        "price": 100,
+        "hideInShop": false,
+        "shopExcludedBy": null,
+        "shopExcluded": false,
+        "duration": -1,
+        "giveBondId": null,
+        "givePowerId": null,
+        "canGiveBond": false,
+        "requiresBondId": null,
+        "effectId": "eff_ws_frost_charm",
+        "effectName": "霜符",
+        "desc": "d",
+        "descRaw": "d",
+        "buffs": [],
+        "params": {},
+        "category": null,
+        "kind": null,
+        "family": null,
+        "implFormula": null,
+        "note": null,
+        "rangeGrid": [
+         [
+          0,
+          0
+         ]
+        ],
+        "flavor": null,
+        "trapId": null,
+        "iconId": null,
+        "identifier": null,
+        "workshop": {
+         "schema": 1,
+         "id": "frost_charm"
+        },
+        "id": "chess_item_ws_frost_charm_b",
+        "baseId": "chess_item_ws_frost_charm_a",
+        "goldenId": "chess_item_ws_frost_charm_b",
+        "isGolden": true,
+        "upgradeNum": 2,
+        "mergeable": false,
+        "upgradeChessId": null
+       },
+       "warnings": [
+        "no buffs: the item has no mechanical effect, only its card text.",
+        "no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets."
+       ]
+      }
+     }
+    ],
+    "validate": [
+     {
+      "name": "ok",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": []
+     },
+     {
+      "name": "not-object",
+      "rec": "x",
+      "opts": {},
+      "out": [
+       {
+        "field": "",
+        "code": "NOT_AN_OBJECT",
+        "message": "record must be a JSON object",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "bad-id",
+      "rec": {
+       "id": "bad id!",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "id",
+        "code": "BAD_ID",
+        "message": "\"bad id!\" is not a usable item id",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "id-mismatch",
+      "rec": {
+       "id": "other",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {
+       "id": "key"
+      },
+      "out": [
+       {
+        "field": "id",
+        "code": "ID_MISMATCH",
+        "message": "id \"other\" does not equal its map key \"key\"",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "official",
+      "rec": {
+       "id": "off",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {
+       "officialIds": [
+        "off"
+       ]
+      },
+      "out": [
+       {
+        "field": "id",
+        "code": "OFFICIAL_ID_COLLISION",
+        "message": "\"off\" already exists in the official data",
+        "severity": "error",
+        "hint": "replace it only on purpose: add \"items:off\" to the pack's overrides"
+       }
+      ]
+     },
+     {
+      "name": "no-name",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": " ",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "name",
+        "code": "MISSING",
+        "message": "name is required",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "enums",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "X",
+       "tier": 3,
+       "price": 10,
+       "duration": 5,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t",
+       "category": "X"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "itemType",
+        "code": "BAD_ENUM",
+        "message": "itemType must be one of EQUIP, MAGIC",
+        "severity": "error"
+       },
+       {
+        "field": "category",
+        "code": "BAD_ENUM",
+        "message": "category must be one of STAT, ON_HIT, RECRUIT, SURVIVAL, BOND_SIGNATURE, ECONOMY, SET, MAGIC, BOND, SP, BOND_GRANT or null",
+        "severity": "error"
+       },
+       {
+        "field": "duration",
+        "code": "BAD_ENUM",
+        "message": "duration must be one of -1, 0",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "tier-price",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 7,
+       "price": -1,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "tier",
+        "code": "BAD_TIER",
+        "message": "tier must be an integer 1..6",
+        "severity": "error"
+       },
+       {
+        "field": "price",
+        "code": "BAD_NUMBER",
+        "message": "price must be an integer >= 0",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "range",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "rangeGrid",
+        "code": "BAD_RANGE",
+        "message": "rangeGrid must be a non-empty array of [row, col] integer pairs",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "buffs",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": "x",
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "buffs",
+        "code": "BAD_BUFFS",
+        "message": "buffs must be an array",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "params-missing",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "params",
+        "code": "MISSING_DERIVED",
+        "message": "params is missing: it is derived from the buffs, not authored",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "params-stale",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 2
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "params",
+        "code": "STALE_DERIVED",
+        "message": "params is {\"a\":2} but the buffs give {\"a\":1}",
+        "severity": "error",
+        "hint": "re-derive it (the engine reads params, not the buffs)"
+       }
+      ]
+     },
+     {
+      "name": "params-order",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "bb": {
+          "a": 1,
+          "b": 2
+         }
+        }
+       ],
+       "params": {
+        "b": 2,
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "params",
+        "code": "STALE_DERIVED",
+        "message": "params is {\"b\":2,\"a\":1} but the buffs give {\"a\":1,\"b\":2}",
+        "severity": "error",
+        "hint": "re-derive it (the engine reads params, not the buffs)"
+       }
+      ]
+     },
+     {
+      "name": "merge-stale",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": false,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "mergeable",
+        "code": "STALE_DERIVED",
+        "message": "mergeable is false but isGolden=false, goldenId=\"chess_item_ws_x_b\" and upgradeNum=2 give true",
+        "severity": "error",
+        "hint": "re-derive it"
+       }
+      ]
+     },
+     {
+      "name": "merge-bad",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": null,
+       "isGolden": true,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "mergeable",
+        "code": "STALE_DERIVED",
+        "message": "mergeable is true but isGolden=true, goldenId=null and upgradeNum=2 give false",
+        "severity": "error",
+        "hint": "re-derive it"
+       },
+       {
+        "field": "goldenId",
+        "code": "PAIR_MISMATCH",
+        "message": "a golden record's goldenId must be its own id (chess_item_ws_x_a), got null",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "shop-stale",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": "x",
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "shopExcluded",
+        "code": "STALE_DERIVED",
+        "message": "shopExcluded is false but shopExcludedBy is \"x\"",
+        "severity": "error",
+        "hint": "shopExcluded is exactly \"shopExcludedBy is set\""
+       }
+      ]
+     },
+     {
+      "name": "shop-ok",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": "x",
+       "shopExcluded": true,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": []
+     },
+     {
+      "name": "golden-self",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "other",
+       "isGolden": true,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": false,
+       "upgradeNum": 2,
+       "upgradeChessId": null,
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "goldenId",
+        "code": "PAIR_MISMATCH",
+        "message": "a golden record's goldenId must be its own id (chess_item_ws_x_a), got \"other\"",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "upgrade-mismatch",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "other",
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "upgradeChessId",
+        "code": "PAIR_MISMATCH",
+        "message": "upgradeChessId \"other\" must equal goldenId chess_item_ws_x_b",
+        "severity": "error",
+        "hint": "the merge target is the golden twin"
+       }
+      ]
+     },
+     {
+      "name": "pair-missing",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": null,
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": null,
+       "shopExcludedBy": null,
+       "shopExcluded": false,
+       "trapId": "t"
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "mergeable",
+        "code": "STALE_DERIVED",
+        "message": "mergeable is true but isGolden=false, goldenId=null and upgradeNum=2 give false",
+        "severity": "error",
+        "hint": "re-derive it"
+       },
+       {
+        "field": "goldenId",
+        "code": "PAIR_MISSING",
+        "message": "a mergeable item must name its golden twin",
+        "severity": "error",
+        "hint": "set upgradeNum 0 (or golden false) for a standalone item"
+       }
+      ]
+     },
+     {
+      "name": "no-trap",
+      "rec": {
+       "id": "chess_item_ws_x_a",
+       "baseId": "chess_item_ws_x_a",
+       "goldenId": "chess_item_ws_x_b",
+       "isGolden": false,
+       "name": "x",
+       "itemType": "EQUIP",
+       "tier": 3,
+       "price": 10,
+       "duration": -1,
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "buffs": [
+        {
+         "key": "b",
+         "countType": "NONE",
+         "bb": {
+          "a": 1
+         },
+         "bbStr": {}
+        }
+       ],
+       "params": {
+        "a": 1
+       },
+       "mergeable": true,
+       "upgradeNum": 2,
+       "upgradeChessId": "chess_item_ws_x_b",
+       "shopExcludedBy": null,
+       "shopExcluded": false
+      },
+      "opts": {},
+      "out": [
+       {
+        "field": "trapId",
+        "code": "NO_ICON",
+        "message": "no trapId: the item renders with the fallback icon",
+        "severity": "warning"
+       }
+      ]
+     }
+    ],
+    "errorsCases": [
+     {
+      "issues": [
+       {
+        "severity": "error"
+       },
+       {
+        "severity": "warning"
+       }
+      ],
+      "out": [
+       {
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "issues": [],
+      "out": []
+     },
+     {
+      "issues": null,
+      "out": []
+     },
+     {
+      "issues": "x",
+      "out": []
+     }
+    ],
+    "summary": [
+     {
+      "rec": null,
+      "out": "? · ? 阶 · ? 金 · 独立"
+     },
+     {
+      "rec": {},
+      "out": "? · ? 阶 · ? 金 · 独立"
+     },
+     {
+      "rec": {
+       "name": "n",
+       "tier": 1,
+       "price": 2,
+       "mergeable": true,
+       "params": {}
+      },
+      "out": "n · 1 阶 · 2 金 · 可合成"
+     },
+     {
+      "rec": {
+       "name": "n",
+       "tier": 2,
+       "price": 3,
+       "mergeable": false,
+       "params": {
+        "a": 1,
+        "b": "x",
+        "c": null,
+        "d": true,
+        "e": 5
+       }
+      },
+      "out": "n · 2 阶 · 3 金 · 独立 · a=1 b=x c=null d=true"
+     },
+     {
+      "rec": {
+       "params": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 4,
+        "e": 5
+       }
+      },
+      "out": "? · ? 阶 · ? 金 · 独立 · a=1 b=2 c=3 d=4"
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"COUNT_TYPES\":[\"NONE\",\"COUNTING\"],\"ITEM_CATEGORIES\":[\"STAT\",\"ON_HIT\",\"RECRUIT\",\"SURVIVAL\",\"BOND_SIGNATURE\",\"ECONOMY\",\"SET\",\"MAGIC\",\"BOND\",\"SP\",\"BOND_GRANT\"],\"ITEM_DURATIONS\":[0xbff0000000000000,0x0000000000000000],\"ITEM_TYPES\":[\"EQUIP\",\"MAGIC\"],\"UPGRADE_NUMS\":[0x0000000000000000,0x4000000000000000,0x4059000000000000]}",
+    "ids": "[{\"out\":null,\"v\":null},{\"out\":null,\"v\":\"\"},{\"out\":{\"base\":\"chess_item_ws_frost_charm_a\",\"golden\":\"chess_item_ws_frost_charm_b\",\"slug\":\"frost_charm\"},\"v\":\"  Frost Charm \"},{\"out\":{\"base\":\"chess_item_ws_abc_a\",\"golden\":\"chess_item_ws_abc_b\",\"slug\":\"abc\"},\"v\":\"chess_item_ws_abc_a\"},{\"out\":{\"base\":\"chess_item_ws_abc_a\",\"golden\":\"chess_item_ws_abc_b\",\"slug\":\"abc\"},\"v\":\"chess_item_ws_abc_b\"},{\"out\":{\"base\":\"chess_item_ws_abc_a\",\"golden\":\"chess_item_ws_abc_b\",\"slug\":\"abc\"},\"v\":\"chess_item_abc_a\"},{\"out\":{\"base\":\"chess_item_ws_abc_a\",\"golden\":\"chess_item_ws_abc_b\",\"slug\":\"abc\"},\"v\":\"CHESS_ITEM_ABC_B\"},{\"out\":null,\"v\":\"___\"},{\"out\":{\"base\":\"chess_item_ws_a_b_c_a\",\"golden\":\"chess_item_ws_a_b_c_b\",\"slug\":\"a_b_c\"},\"v\":\"a-b.c!\"},{\"out\":{\"base\":\"chess_item_ws_123_a\",\"golden\":\"chess_item_ws_123_b\",\"slug\":\"123\"},\"v\":\"123\"},{\"out\":{\"base\":\"chess_item_ws_42_a\",\"golden\":\"chess_item_ws_42_b\",\"slug\":\"42\"},\"v\":0x4045000000000000},{\"out\":{\"base\":\"chess_item_ws_x_a_a\",\"golden\":\"chess_item_ws_x_a_b\",\"slug\":\"x_a\"},\"v\":\"x_a_b\"}]",
+    "params": "[{\"buffs\":null,\"out\":{}},{\"buffs\":[],\"out\":{}},{\"buffs\":\"x\",\"out\":{}},{\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000}}],\"out\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000}},{\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{\"a\":\"x\",\"c\":0x4008000000000000}}],\"out\":{\"a\":\"x\",\"c\":0x4008000000000000}},{\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000}},{\"bb\":{\"a\":0x4000000000000000,\"d\":0x4010000000000000}}],\"out\":{\"a\":0x3ff0000000000000,\"d\":0x4010000000000000}},{\"buffs\":[null,\"x\",{\"bb\":null},{\"bbStr\":{\"e\":0x4014000000000000}}],\"out\":{\"e\":0x4014000000000000}},{\"buffs\":[{\"bb\":{\"z\":0x3ff0000000000000},\"bbStr\":{\"y\":0x4000000000000000}}],\"out\":{\"y\":0x4000000000000000,\"z\":0x3ff0000000000000}}]",
+    "merge": "[{\"g\":false,\"id\":\"g\",\"n\":0x4000000000000000,\"out\":true},{\"g\":true,\"id\":\"g\",\"n\":0x4000000000000000,\"out\":false},{\"g\":false,\"id\":\"g\",\"n\":0x0000000000000000,\"out\":false},{\"g\":false,\"id\":\"\",\"n\":0x4000000000000000,\"out\":false},{\"g\":false,\"id\":null,\"n\":0x4000000000000000,\"out\":false},{\"g\":false,\"id\":\"g\",\"n\":0x4059000000000000,\"out\":false},{\"g\":false,\"id\":\"g\",\"n\":0x3ff0000000000000,\"out\":true},{\"g\":\"x\",\"id\":\"g\",\"n\":0x4000000000000000,\"out\":false},{\"g\":false,\"id\":\"g\",\"n\":\"2\",\"out\":true}]",
+    "derive": "[{\"name\":\"min\",\"out\":{\"base\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_a\",\"identifier\":null,\"implFormula\":null,\"isGolden\":false,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":true,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":\"chess_item_ws_frost_charm_b\",\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"golden\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_b\",\"identifier\":null,\"implFormula\":null,\"isGolden\":true,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":false,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":null,\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"ok\":true,\"warnings\":[\"no buffs: the item has no mechanical effect, only its card text.\",\"no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets.\"]},\"spec\":{\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000}},{\"name\":\"full\",\"out\":{\"base\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[{\"bb\":{\"atk\":0x3fb999999999999a},\"bbStr\":{\"atk\":\"10%\"},\"countType\":\"COUNTING\",\"key\":\"b1\"},{\"bb\":{\"def\":0x4000000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b2\"}],\"canGiveBond\":true,\"category\":\"STAT\",\"desc\":\"d\",\"descRaw\":\"raw\",\"duration\":0x0000000000000000,\"effectId\":\"e\",\"effectName\":\"en\",\"family\":\"f\",\"flavor\":\"fl\",\"giveBondId\":\"b\",\"givePowerId\":\"p\",\"goldenId\":null,\"hideInShop\":true,\"iconId\":\"trap_1\",\"id\":\"chess_item_ws_frost_charm_a\",\"identifier\":0x401c000000000000,\"implFormula\":\"i\",\"isGolden\":false,\"itemType\":\"MAGIC\",\"kind\":\"k\",\"mergeable\":false,\"name\":\"霜符\",\"note\":\"n\",\"params\":{\"atk\":\"10%\",\"def\":0x4000000000000000},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x4000000000000000]],\"requiresBondId\":\"r\",\"shopExcluded\":true,\"shopExcludedBy\":\"x\",\"shopSortId\":0x4014000000000000,\"tier\":0x4008000000000000,\"trapId\":\"trap_1\",\"upgradeChessId\":null,\"upgradeNum\":0x0000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"golden\":null,\"ok\":true,\"warnings\":[]},\"spec\":{\"buffs\":[{\"bb\":{\"atk\":0x3fb999999999999a},\"bbStr\":{\"atk\":\"10%\"},\"countType\":\"COUNTING\",\"key\":\"b1\"},{\"bb\":{\"def\":0x4000000000000000},\"key\":\"b2\"}],\"canGiveBond\":true,\"category\":\"STAT\",\"desc\":\"d\",\"descRaw\":\"raw\",\"duration\":0x0000000000000000,\"effectId\":\"e\",\"effectName\":\"en\",\"family\":\"f\",\"flavor\":\"fl\",\"giveBondId\":\"b\",\"givePowerId\":\"p\",\"golden\":false,\"hideInShop\":true,\"id\":\"frost_charm\",\"identifier\":0x401c000000000000,\"implFormula\":\"i\",\"itemType\":\"MAGIC\",\"kind\":\"k\",\"name\":\"霜符\",\"note\":\"n\",\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x4000000000000000]],\"requiresBondId\":\"r\",\"shopExcludedBy\":\"x\",\"shopSortId\":0x4014000000000000,\"tier\":0x4008000000000000,\"trapId\":\"trap_1\",\"upgradeNum\":0x0000000000000000}},{\"name\":\"golden-default\",\"out\":{\"base\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_a\",\"identifier\":null,\"implFormula\":null,\"isGolden\":false,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":true,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":\"chess_item_ws_frost_charm_b\",\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"golden\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_b\",\"identifier\":null,\"implFormula\":null,\"isGolden\":true,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":false,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":null,\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"ok\":true,\"warnings\":[\"no buffs: the item has no mechanical effect, only its card text.\",\"no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets.\"]},\"spec\":{\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000,\"upgradeNum\":0x4000000000000000}},{\"name\":\"golden-100\",\"out\":{\"base\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":null,\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_a\",\"identifier\":null,\"implFormula\":null,\"isGolden\":false,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":false,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":null,\"upgradeNum\":0x4059000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"golden\":null,\"ok\":true,\"warnings\":[\"upgradeNum 100 means the item is not mergeable, so no golden twin is emitted (set golden: false to silence this).\",\"no buffs: the item has no mechanical effect, only its card text.\",\"no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets.\"]},\"spec\":{\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000,\"upgradeNum\":0x4059000000000000}},{\"name\":\"golden-false\",\"out\":{\"base\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":null,\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_a\",\"identifier\":null,\"implFormula\":null,\"isGolden\":false,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":false,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":null,\"upgradeNum\":0x0000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"golden\":null,\"ok\":true,\"warnings\":[\"upgradeNum 0 means the item is not mergeable, so no golden twin is emitted (set golden: false to silence this).\",\"no buffs: the item has no mechanical effect, only its card text.\",\"no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets.\"]},\"spec\":{\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000,\"upgradeNum\":0x0000000000000000}},{\"name\":\"not-object\",\"out\":{\"errors\":[{\"code\":\"NOT_AN_OBJECT\",\"field\":\"\",\"message\":\"spec must be a JSON object\"}],\"ok\":false},\"spec\":\"x\"},{\"name\":\"bad-id\",\"out\":{\"errors\":[{\"code\":\"BAD_ID\",\"field\":\"id\",\"hint\":\"e.g. \\\"frost_charm\\\"\",\"message\":\"id must contain at least one letter or digit\"}],\"ok\":false},\"spec\":{\"desc\":\"d\",\"id\":\"\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000}},{\"name\":\"no-name\",\"out\":{\"errors\":[{\"code\":\"MISSING\",\"field\":\"name\",\"message\":\"name is required\"}],\"ok\":false},\"spec\":{\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\" \",\"price\":0x4059000000000000,\"tier\":0x4008000000000000}},{\"name\":\"bad-enums\",\"out\":{\"errors\":[{\"code\":\"BAD_ENUM\",\"field\":\"itemType\",\"message\":\"itemType must be one of EQUIP, MAGIC\"},{\"code\":\"BAD_ENUM\",\"field\":\"category\",\"message\":\"category must be one of STAT, ON_HIT, RECRUIT, SURVIVAL, BOND_SIGNATURE, ECONOMY, SET, MAGIC, BOND, SP, BOND_GRANT or null\"},{\"code\":\"BAD_ENUM\",\"field\":\"duration\",\"message\":\"duration must be one of -1, 0\"},{\"code\":\"BAD_NUMBER\",\"field\":\"upgradeNum\",\"message\":\"upgradeNum must be an integer >= 0\"}],\"ok\":false},\"spec\":{\"category\":\"X\",\"desc\":\"d\",\"duration\":0x4014000000000000,\"id\":\"frost_charm\",\"itemType\":\"X\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000,\"upgradeNum\":0xbff0000000000000}},{\"name\":\"bad-tier-price\",\"out\":{\"errors\":[{\"code\":\"BAD_TIER\",\"field\":\"tier\",\"message\":\"tier must be an integer 1..6\"},{\"code\":\"BAD_NUMBER\",\"field\":\"price\",\"message\":\"price must be an integer >= 0\"}],\"ok\":false},\"spec\":{\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0xbff0000000000000,\"tier\":0x0000000000000000}},{\"name\":\"bad-range\",\"out\":{\"errors\":[{\"code\":\"BAD_RANGE\",\"field\":\"rangeGrid\",\"message\":\"rangeGrid must be a non-empty array of [row, col] integer pairs\"}],\"ok\":false},\"spec\":{\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000]],\"tier\":0x4008000000000000}},{\"name\":\"bad-buffs\",\"out\":{\"errors\":[{\"code\":\"BAD_BUFFS\",\"field\":\"buffs\",\"message\":\"buffs must be an array of { key, bb, countType? }\"}],\"ok\":false},\"spec\":{\"buffs\":\"x\",\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000}},{\"name\":\"buff-errors\",\"out\":{\"errors\":[{\"code\":\"BAD_BUFF\",\"field\":\"buffs[0]\",\"message\":\"a buff must be an object\"},{\"code\":\"MISSING\",\"field\":\"buffs[1].key\",\"message\":\"a buff key is required\"},{\"code\":\"BAD_ENUM\",\"field\":\"buffs[2].countType\",\"message\":\"countType must be one of NONE, COUNTING\"},{\"code\":\"BAD_BB\",\"field\":\"buffs[2].bb\",\"message\":\"bb must be an object of numbers\"}],\"ok\":false},\"spec\":{\"buffs\":[null,{},{\"bb\":0x4014000000000000,\"countType\":\"X\",\"key\":\"k\"}],\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000}},{\"name\":\"empty-buffs\",\"out\":{\"base\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_a\",\"identifier\":null,\"implFormula\":null,\"isGolden\":false,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":true,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":\"chess_item_ws_frost_charm_b\",\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"golden\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_b\",\"identifier\":null,\"implFormula\":null,\"isGolden\":true,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":false,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":null,\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"ok\":true,\"warnings\":[\"no buffs: the item has no mechanical effect, only its card text.\",\"no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets.\"]},\"spec\":{\"buffs\":[],\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000}},{\"name\":\"no-trap\",\"out\":{\"base\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_a\",\"identifier\":null,\"implFormula\":null,\"isGolden\":false,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":true,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":\"chess_item_ws_frost_charm_b\",\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"golden\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_b\",\"identifier\":null,\"implFormula\":null,\"isGolden\":true,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":false,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":null,\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"ok\":true,\"warnings\":[\"no buffs: the item has no mechanical effect, only its card text.\",\"no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets.\"]},\"spec\":{\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000}},{\"name\":\"null-category\",\"out\":{\"base\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_a\",\"identifier\":null,\"implFormula\":null,\"isGolden\":false,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":true,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":\"chess_item_ws_frost_charm_b\",\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"golden\":{\"baseId\":\"chess_item_ws_frost_charm_a\",\"buffs\":[],\"canGiveBond\":false,\"category\":null,\"desc\":\"d\",\"descRaw\":\"d\",\"duration\":0xbff0000000000000,\"effectId\":\"eff_ws_frost_charm\",\"effectName\":\"霜符\",\"family\":null,\"flavor\":null,\"giveBondId\":null,\"givePowerId\":null,\"goldenId\":\"chess_item_ws_frost_charm_b\",\"hideInShop\":false,\"iconId\":null,\"id\":\"chess_item_ws_frost_charm_b\",\"identifier\":null,\"implFormula\":null,\"isGolden\":true,\"itemType\":\"EQUIP\",\"kind\":null,\"mergeable\":false,\"name\":\"霜符\",\"note\":null,\"params\":{},\"price\":0x4059000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"requiresBondId\":null,\"shopExcluded\":false,\"shopExcludedBy\":null,\"shopSortId\":0x0000000000000000,\"tier\":0x4008000000000000,\"trapId\":null,\"upgradeChessId\":null,\"upgradeNum\":0x4000000000000000,\"workshop\":{\"id\":\"frost_charm\",\"schema\":0x3ff0000000000000}},\"ok\":true,\"warnings\":[\"no buffs: the item has no mechanical effect, only its card text.\",\"no trapId: the item renders with the fallback icon. Reusing an existing trap/equip id is the only way to get real art without shipping assets.\"]},\"spec\":{\"category\":null,\"desc\":\"d\",\"id\":\"frost_charm\",\"name\":\"霜符\",\"price\":0x4059000000000000,\"tier\":0x4008000000000000}}]",
+    "validate": "[{\"name\":\"ok\",\"opts\":{},\"out\":[],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"not-object\",\"opts\":{},\"out\":[{\"code\":\"NOT_AN_OBJECT\",\"field\":\"\",\"message\":\"record must be a JSON object\",\"severity\":\"error\"}],\"rec\":\"x\"},{\"name\":\"bad-id\",\"opts\":{},\"out\":[{\"code\":\"BAD_ID\",\"field\":\"id\",\"message\":\"\\\"bad id!\\\" is not a usable item id\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"bad id!\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"id-mismatch\",\"opts\":{\"id\":\"key\"},\"out\":[{\"code\":\"ID_MISMATCH\",\"field\":\"id\",\"message\":\"id \\\"other\\\" does not equal its map key \\\"key\\\"\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"other\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"official\",\"opts\":{\"officialIds\":[\"off\"]},\"out\":[{\"code\":\"OFFICIAL_ID_COLLISION\",\"field\":\"id\",\"hint\":\"replace it only on purpose: add \\\"items:off\\\" to the pack's overrides\",\"message\":\"\\\"off\\\" already exists in the official data\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"off\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"no-name\",\"opts\":{},\"out\":[{\"code\":\"MISSING\",\"field\":\"name\",\"message\":\"name is required\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\" \",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"enums\",\"opts\":{},\"out\":[{\"code\":\"BAD_ENUM\",\"field\":\"itemType\",\"message\":\"itemType must be one of EQUIP, MAGIC\",\"severity\":\"error\"},{\"code\":\"BAD_ENUM\",\"field\":\"category\",\"message\":\"category must be one of STAT, ON_HIT, RECRUIT, SURVIVAL, BOND_SIGNATURE, ECONOMY, SET, MAGIC, BOND, SP, BOND_GRANT or null\",\"severity\":\"error\"},{\"code\":\"BAD_ENUM\",\"field\":\"duration\",\"message\":\"duration must be one of -1, 0\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"category\":\"X\",\"duration\":0x4014000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"X\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"tier-price\",\"opts\":{},\"out\":[{\"code\":\"BAD_TIER\",\"field\":\"tier\",\"message\":\"tier must be an integer 1..6\",\"severity\":\"error\"},{\"code\":\"BAD_NUMBER\",\"field\":\"price\",\"message\":\"price must be an integer >= 0\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0xbff0000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x401c000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"range\",\"opts\":{},\"out\":[{\"code\":\"BAD_RANGE\",\"field\":\"rangeGrid\",\"message\":\"rangeGrid must be a non-empty array of [row, col] integer pairs\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"buffs\",\"opts\":{},\"out\":[{\"code\":\"BAD_BUFFS\",\"field\":\"buffs\",\"message\":\"buffs must be an array\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":\"x\",\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"params-missing\",\"opts\":{},\"out\":[{\"code\":\"MISSING_DERIVED\",\"field\":\"params\",\"message\":\"params is missing: it is derived from the buffs, not authored\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"params-stale\",\"opts\":{},\"out\":[{\"code\":\"STALE_DERIVED\",\"field\":\"params\",\"hint\":\"re-derive it (the engine reads params, not the buffs)\",\"message\":\"params is {\\\"a\\\":2} but the buffs give {\\\"a\\\":1}\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x4000000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"params-order\",\"opts\":{},\"out\":[{\"code\":\"STALE_DERIVED\",\"field\":\"params\",\"hint\":\"re-derive it (the engine reads params, not the buffs)\",\"message\":\"params is {\\\"b\\\":2,\\\"a\\\":1} but the buffs give {\\\"a\\\":1,\\\"b\\\":2}\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000},\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"merge-stale\",\"opts\":{},\"out\":[{\"code\":\"STALE_DERIVED\",\"field\":\"mergeable\",\"hint\":\"re-derive it\",\"message\":\"mergeable is false but isGolden=false, goldenId=\\\"chess_item_ws_x_b\\\" and upgradeNum=2 give true\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":false,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"merge-bad\",\"opts\":{},\"out\":[{\"code\":\"STALE_DERIVED\",\"field\":\"mergeable\",\"hint\":\"re-derive it\",\"message\":\"mergeable is true but isGolden=true, goldenId=null and upgradeNum=2 give false\",\"severity\":\"error\"},{\"code\":\"PAIR_MISMATCH\",\"field\":\"goldenId\",\"message\":\"a golden record's goldenId must be its own id (chess_item_ws_x_a), got null\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":null,\"id\":\"chess_item_ws_x_a\",\"isGolden\":true,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"shop-stale\",\"opts\":{},\"out\":[{\"code\":\"STALE_DERIVED\",\"field\":\"shopExcluded\",\"hint\":\"shopExcluded is exactly \\\"shopExcludedBy is set\\\"\",\"message\":\"shopExcluded is false but shopExcludedBy is \\\"x\\\"\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":\"x\",\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"shop-ok\",\"opts\":{},\"out\":[],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":true,\"shopExcludedBy\":\"x\",\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"golden-self\",\"opts\":{},\"out\":[{\"code\":\"PAIR_MISMATCH\",\"field\":\"goldenId\",\"message\":\"a golden record's goldenId must be its own id (chess_item_ws_x_a), got \\\"other\\\"\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"other\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":true,\"itemType\":\"EQUIP\",\"mergeable\":false,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":null,\"upgradeNum\":0x4000000000000000}},{\"name\":\"upgrade-mismatch\",\"opts\":{},\"out\":[{\"code\":\"PAIR_MISMATCH\",\"field\":\"upgradeChessId\",\"hint\":\"the merge target is the golden twin\",\"message\":\"upgradeChessId \\\"other\\\" must equal goldenId chess_item_ws_x_b\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":\"other\",\"upgradeNum\":0x4000000000000000}},{\"name\":\"pair-missing\",\"opts\":{},\"out\":[{\"code\":\"STALE_DERIVED\",\"field\":\"mergeable\",\"hint\":\"re-derive it\",\"message\":\"mergeable is true but isGolden=false, goldenId=null and upgradeNum=2 give false\",\"severity\":\"error\"},{\"code\":\"PAIR_MISSING\",\"field\":\"goldenId\",\"hint\":\"set upgradeNum 0 (or golden false) for a standalone item\",\"message\":\"a mergeable item must name its golden twin\",\"severity\":\"error\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":null,\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"trapId\":\"t\",\"upgradeChessId\":null,\"upgradeNum\":0x4000000000000000}},{\"name\":\"no-trap\",\"opts\":{},\"out\":[{\"code\":\"NO_ICON\",\"field\":\"trapId\",\"message\":\"no trapId: the item renders with the fallback icon\",\"severity\":\"warning\"}],\"rec\":{\"baseId\":\"chess_item_ws_x_a\",\"buffs\":[{\"bb\":{\"a\":0x3ff0000000000000},\"bbStr\":{},\"countType\":\"NONE\",\"key\":\"b\"}],\"duration\":0xbff0000000000000,\"goldenId\":\"chess_item_ws_x_b\",\"id\":\"chess_item_ws_x_a\",\"isGolden\":false,\"itemType\":\"EQUIP\",\"mergeable\":true,\"name\":\"x\",\"params\":{\"a\":0x3ff0000000000000},\"price\":0x4024000000000000,\"rangeGrid\":[[0x0000000000000000,0x0000000000000000]],\"shopExcluded\":false,\"shopExcludedBy\":null,\"tier\":0x4008000000000000,\"upgradeChessId\":\"chess_item_ws_x_b\",\"upgradeNum\":0x4000000000000000}}]",
+    "errorsCases": "[{\"issues\":[{\"severity\":\"error\"},{\"severity\":\"warning\"}],\"out\":[{\"severity\":\"error\"}]},{\"issues\":[],\"out\":[]},{\"issues\":null,\"out\":[]},{\"issues\":\"x\",\"out\":[]}]",
+    "summary": "[{\"out\":\"? · ? 阶 · ? 金 · 独立\",\"rec\":null},{\"out\":\"? · ? 阶 · ? 金 · 独立\",\"rec\":{}},{\"out\":\"n · 1 阶 · 2 金 · 可合成\",\"rec\":{\"mergeable\":true,\"name\":\"n\",\"params\":{},\"price\":0x4000000000000000,\"tier\":0x3ff0000000000000}},{\"out\":\"n · 2 阶 · 3 金 · 独立 · a=1 b=x c=null d=true\",\"rec\":{\"mergeable\":false,\"name\":\"n\",\"params\":{\"a\":0x3ff0000000000000,\"b\":\"x\",\"c\":null,\"d\":true,\"e\":0x4014000000000000},\"price\":0x4008000000000000,\"tier\":0x4000000000000000}},{\"out\":\"? · ? 阶 · ? 金 · 独立 · a=1 b=2 c=3 d=4\",\"rec\":{\"params\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000,\"c\":0x4008000000000000,\"d\":0x4010000000000000,\"e\":0x4014000000000000}}}]"
+   }
+  }
+ ]
+}

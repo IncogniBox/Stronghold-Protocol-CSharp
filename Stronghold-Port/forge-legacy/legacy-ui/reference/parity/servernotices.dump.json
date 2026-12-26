@@ -1,0 +1,283 @@
+{
+ "checks": [
+  {
+   "name": "servernoticesengine",
+   "spec": {
+    "cases": [
+     {
+      "name": "empty",
+      "text": ""
+     },
+     {
+      "name": "simple",
+      "text": "## 0.16.0 — 2026-10-12\n这一版是摘要。\n### 新东西\n- 第一条\n- 第二条\n## 0.15.0 — 2026-10-01\n上一版的摘要。"
+     },
+     {
+      "name": "suffix",
+      "text": "# 标题\n\n## 0.16.0-0.2.4 — 2026-10-12\n摘要一行。\n"
+     },
+     {
+      "name": "no-sections",
+      "text": "## 0.15.3 — 2026-09-30\n摘要。\n* 条目一\n* 条目二\n"
+     },
+     {
+      "name": "body-under-section",
+      "text": "## 0.16.1 — 2026-10-13\n### 小节\n这一段是小节下的正文。\n- 条目\n"
+     },
+     {
+      "name": "continuation",
+      "text": "## 0.16.2 — 2026-10-14\n摘要。\n### 小节\n- 第一半\n  第二半继续\n- 另一条\n"
+     },
+     {
+      "name": "top-title-ends",
+      "text": "## 0.16.3 — 2026-10-15\n摘要。\n# 附录\n- 不该是条目\n"
+     },
+     {
+      "name": "no-summary",
+      "text": "## 0.16.4 — 2026-10-16\n### 只有小节\n- 条目\n"
+     },
+     {
+      "name": "long-summary",
+      "text": "## 0.16.5 — 2026-10-17\n字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字\n"
+     },
+     {
+      "name": "overflow-limit",
+      "text": "## 0.10.0 — 2026-01-01\na\n## 0.9.0 — 2026-01-01\nb\n## 0.8.0 — 2026-01-01\nc"
+     }
+    ]
+   },
+   "out": "[[],[{\"date\":\"2026-10-12\",\"sections\":[{\"items\":[\"第一条\",\"第二条\"],\"name\":\"新东西\"}],\"summary\":\"这一版是摘要。\",\"version\":\"0.16.0\"},{\"date\":\"2026-10-01\",\"sections\":[],\"summary\":\"上一版的摘要。\",\"version\":\"0.15.0\"}],[{\"date\":\"2026-10-12\",\"sections\":[],\"summary\":\"摘要一行。\",\"version\":\"0.16.0\"}],[{\"date\":\"2026-09-30\",\"sections\":[],\"summary\":\"摘要。\",\"version\":\"0.15.3\"}],[{\"date\":\"2026-10-13\",\"sections\":[{\"items\":[\"条目\"],\"name\":\"小节\"}],\"summary\":\"这一段是小节下的正文。\",\"version\":\"0.16.1\"}],[{\"date\":\"2026-10-14\",\"sections\":[{\"items\":[\"第一半 第二半继续\",\"另一条\"],\"name\":\"小节\"}],\"summary\":\"摘要。\",\"version\":\"0.16.2\"}],[{\"date\":\"2026-10-15\",\"sections\":[],\"summary\":\"摘要。\",\"version\":\"0.16.3\"}],[],[],[{\"date\":\"2026-01-01\",\"sections\":[],\"summary\":\"a\",\"version\":\"0.10.0\"},{\"date\":\"2026-01-01\",\"sections\":[],\"summary\":\"b\",\"version\":\"0.9.0\"}]]"
+  },
+  {
+   "name": "servernoticesissues",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-decl",
+      "pack": {},
+      "dir": "/fixture/pack-ok"
+     },
+     {
+      "name": "no-dir",
+      "pack": {
+       "notices": {
+        "announcement": "ann.json"
+       }
+      },
+      "dir": ""
+     },
+     {
+      "name": "outside",
+      "pack": {
+       "notices": {
+        "announcement": "../x.json"
+       }
+      },
+      "dir": "/fixture/pack-ok"
+     },
+     {
+      "name": "missing",
+      "pack": {
+       "notices": {
+        "announcement": "nope.json"
+       }
+      },
+      "dir": "/fixture/pack-ok"
+     },
+     {
+      "name": "ok-both",
+      "pack": {
+       "notices": {
+        "announcement": "ann.json",
+        "credits": "cred.json"
+       }
+      },
+      "dir": "/fixture/pack-ok"
+     },
+     {
+      "name": "non-string",
+      "pack": {
+       "notices": {
+        "announcement": 5
+       }
+      },
+      "dir": "/fixture/pack-ok"
+     }
+    ],
+    "files": {
+     "/fixture/changelog-empty.md": "",
+     "/fixture/changelog-simple.md": "## 0.16.0 — 2026-10-12\n这一版是摘要。\n### 新东西\n- 第一条\n- 第二条\n## 0.15.0 — 2026-10-01\n上一版的摘要。",
+     "/fixture/changelog-suffix.md": "# 标题\n\n## 0.16.0-0.2.4 — 2026-10-12\n摘要一行。\n",
+     "/fixture/changelog-no-sections.md": "## 0.15.3 — 2026-09-30\n摘要。\n* 条目一\n* 条目二\n",
+     "/fixture/changelog-body-under-section.md": "## 0.16.1 — 2026-10-13\n### 小节\n这一段是小节下的正文。\n- 条目\n",
+     "/fixture/changelog-continuation.md": "## 0.16.2 — 2026-10-14\n摘要。\n### 小节\n- 第一半\n  第二半继续\n- 另一条\n",
+     "/fixture/changelog-top-title-ends.md": "## 0.16.3 — 2026-10-15\n摘要。\n# 附录\n- 不该是条目\n",
+     "/fixture/changelog-no-summary.md": "## 0.16.4 — 2026-10-16\n### 只有小节\n- 条目\n",
+     "/fixture/changelog-long-summary.md": "## 0.16.5 — 2026-10-17\n字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字\n",
+     "/fixture/changelog-overflow-limit.md": "## 0.10.0 — 2026-01-01\na\n## 0.9.0 — 2026-01-01\nb\n## 0.8.0 — 2026-01-01\nc",
+     "/fixture/pack-ok/ann.json": "{\"version\":\"1.0.0\"}",
+     "/fixture/pack-ok/cred.json": "[]",
+     "/fixture/pack-bad/broken.json": "{ nope",
+     "/fixture/w0/a/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"摘要\",\"sections\":[]}",
+     "/fixture/w0/a/cred.json": "[{\"name\":\"作者\",\"note\":\"画图\",\"url\":\"https://example.com/a\"}]",
+     "/fixture/w1/a/ann.json": "[]",
+     "/fixture/w2/a/ann.json": "{\"version\":\"\",\"date\":\"2026-01-01\",\"summary\":\"摘要\",\"sections\":[]}",
+     "/fixture/w3/a/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"摘要\",\"sections\":[{\"name\":\"小节\",\"items\":[\"一\",\"\",5]}]}",
+     "/fixture/w3/a/cred.json": "[{\"name\":\"\"},{\"name\":\"ok\"},{\"name\":\"http\",\"url\":\"http://x\"}]",
+     "/fixture/w4/a/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"包公告\",\"sections\":[]}",
+     "/fixture/w4/a/cred.json": "[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"dup\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"}]",
+     "/fixture/w5/a/cred.json": "{}",
+     "/fixture/w6/a/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"摘要\",\"sections\":[]}",
+     "/fixture/w6/b/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"第二个包\",\"sections\":[]}",
+     "/fixture/changelog-eight.md": "## 0.20.0 — 2026-01-01\n摘要 0\n\n## 0.19.0 — 2026-01-02\n摘要 1\n\n## 0.18.0 — 2026-01-03\n摘要 2\n\n## 0.17.0 — 2026-01-04\n摘要 3\n\n## 0.16.0 — 2026-01-05\n摘要 4\n\n## 0.15.0 — 2026-01-06\n摘要 5\n\n## 0.14.0 — 2026-01-07\n摘要 6\n\n## 0.13.0 — 2026-01-08\n摘要 7\n"
+    }
+   },
+   "out": "[[],[],[{\"code\":\"NOTICES_BAD_PATH\",\"reason\":\"notices.announcement \\\"../x.json\\\" must resolve inside the pack\"}],[{\"code\":\"NOTICES_BAD_FILE\",\"reason\":\"notices.announcement \\\"nope.json\\\" is declared in pack.json but is not a readable file inside the pack\"}],[],[]]"
+  },
+  {
+   "name": "servernoticesworkshop",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-packs",
+      "packs": []
+     },
+     {
+      "name": "one-ok",
+      "packs": [
+       {
+        "id": "a",
+        "dir": "/fixture/w0/a",
+        "notices": {
+         "announcement": "ann.json",
+         "credits": "cred.json"
+        }
+       }
+      ]
+     },
+     {
+      "name": "ann-array",
+      "packs": [
+       {
+        "id": "a",
+        "dir": "/fixture/w1/a",
+        "notices": {
+         "announcement": "ann.json"
+        }
+       }
+      ]
+     },
+     {
+      "name": "ann-missing-version",
+      "packs": [
+       {
+        "id": "a",
+        "dir": "/fixture/w2/a",
+        "notices": {
+         "announcement": "ann.json"
+        }
+       }
+      ]
+     },
+     {
+      "name": "sections-and-credits",
+      "packs": [
+       {
+        "id": "a",
+        "dir": "/fixture/w3/a",
+        "notices": {
+         "announcement": "ann.json",
+         "credits": "cred.json"
+        }
+       }
+      ]
+     },
+     {
+      "name": "credits-dedupe",
+      "packs": [
+       {
+        "id": "a",
+        "dir": "/fixture/w4/a",
+        "notices": {
+         "credits": "cred.json"
+        }
+       }
+      ]
+     },
+     {
+      "name": "credits-not-array",
+      "packs": [
+       {
+        "id": "a",
+        "dir": "/fixture/w5/a",
+        "notices": {
+         "credits": "cred.json"
+        }
+       }
+      ]
+     },
+     {
+      "name": "two-packs",
+      "packs": [
+       {
+        "id": "b",
+        "dir": "/fixture/w6/b",
+        "notices": {
+         "announcement": "ann.json"
+        }
+       },
+       {
+        "id": "a",
+        "dir": "/fixture/w6/a",
+        "notices": {
+         "announcement": "ann.json"
+        }
+       }
+      ]
+     },
+     {
+      "name": "overflow",
+      "packs": [
+       {
+        "id": "a",
+        "dir": "/fixture/w4/a",
+        "notices": {
+         "announcement": "ann.json"
+        }
+       }
+      ],
+      "changelog": "changelog-eight.md"
+     }
+    ],
+    "files": {
+     "/fixture/changelog-empty.md": "",
+     "/fixture/changelog-simple.md": "## 0.16.0 — 2026-10-12\n这一版是摘要。\n### 新东西\n- 第一条\n- 第二条\n## 0.15.0 — 2026-10-01\n上一版的摘要。",
+     "/fixture/changelog-suffix.md": "# 标题\n\n## 0.16.0-0.2.4 — 2026-10-12\n摘要一行。\n",
+     "/fixture/changelog-no-sections.md": "## 0.15.3 — 2026-09-30\n摘要。\n* 条目一\n* 条目二\n",
+     "/fixture/changelog-body-under-section.md": "## 0.16.1 — 2026-10-13\n### 小节\n这一段是小节下的正文。\n- 条目\n",
+     "/fixture/changelog-continuation.md": "## 0.16.2 — 2026-10-14\n摘要。\n### 小节\n- 第一半\n  第二半继续\n- 另一条\n",
+     "/fixture/changelog-top-title-ends.md": "## 0.16.3 — 2026-10-15\n摘要。\n# 附录\n- 不该是条目\n",
+     "/fixture/changelog-no-summary.md": "## 0.16.4 — 2026-10-16\n### 只有小节\n- 条目\n",
+     "/fixture/changelog-long-summary.md": "## 0.16.5 — 2026-10-17\n字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字\n",
+     "/fixture/changelog-overflow-limit.md": "## 0.10.0 — 2026-01-01\na\n## 0.9.0 — 2026-01-01\nb\n## 0.8.0 — 2026-01-01\nc",
+     "/fixture/pack-ok/ann.json": "{\"version\":\"1.0.0\"}",
+     "/fixture/pack-ok/cred.json": "[]",
+     "/fixture/pack-bad/broken.json": "{ nope",
+     "/fixture/w0/a/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"摘要\",\"sections\":[]}",
+     "/fixture/w0/a/cred.json": "[{\"name\":\"作者\",\"note\":\"画图\",\"url\":\"https://example.com/a\"}]",
+     "/fixture/w1/a/ann.json": "[]",
+     "/fixture/w2/a/ann.json": "{\"version\":\"\",\"date\":\"2026-01-01\",\"summary\":\"摘要\",\"sections\":[]}",
+     "/fixture/w3/a/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"摘要\",\"sections\":[{\"name\":\"小节\",\"items\":[\"一\",\"\",5]}]}",
+     "/fixture/w3/a/cred.json": "[{\"name\":\"\"},{\"name\":\"ok\"},{\"name\":\"http\",\"url\":\"http://x\"}]",
+     "/fixture/w4/a/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"包公告\",\"sections\":[]}",
+     "/fixture/w4/a/cred.json": "[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"dup\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"}]",
+     "/fixture/w5/a/cred.json": "{}",
+     "/fixture/w6/a/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"摘要\",\"sections\":[]}",
+     "/fixture/w6/b/ann.json": "{\"version\":\"1.0.0\",\"date\":\"2026-01-01\",\"summary\":\"第二个包\",\"sections\":[]}",
+     "/fixture/changelog-eight.md": "## 0.20.0 — 2026-01-01\n摘要 0\n\n## 0.19.0 — 2026-01-02\n摘要 1\n\n## 0.18.0 — 2026-01-03\n摘要 2\n\n## 0.17.0 — 2026-01-04\n摘要 3\n\n## 0.16.0 — 2026-01-05\n摘要 4\n\n## 0.15.0 — 2026-01-06\n摘要 5\n\n## 0.14.0 — 2026-01-07\n摘要 6\n\n## 0.13.0 — 2026-01-08\n摘要 7\n"
+    }
+   },
+   "out": "[{\"body\":{\"announcements\":[{\"date\":\"2026-10-12\",\"pack\":null,\"sections\":[{\"items\":[\"第一条\",\"第二条\"],\"name\":\"新东西\"}],\"summary\":\"这一版是摘要。\",\"version\":\"0.16.0\"},{\"date\":\"2026-10-01\",\"pack\":null,\"sections\":[],\"summary\":\"上一版的摘要。\",\"version\":\"0.15.0\"}],\"credits\":[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"本仓库（工坊编辑器 + 引擎侧改动）\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"},{\"name\":\"sganggs/Stronghold-Protocol\",\"note\":\"上游同人游戏本体\",\"url\":\"https://github.com/sganggs/Stronghold-Protocol\"},{\"name\":\"上海鹰角网络 / Yostar\",\"note\":\"《明日方舟》及「卫戍协议」相关素材的版权方 —— 本项目与其无任何关系，素材仅限非商业使用\"}]},\"errors\":[]},{\"body\":{\"announcements\":[{\"date\":\"2026-10-12\",\"pack\":null,\"sections\":[{\"items\":[\"第一条\",\"第二条\"],\"name\":\"新东西\"}],\"summary\":\"这一版是摘要。\",\"version\":\"0.16.0\"},{\"date\":\"2026-10-01\",\"pack\":null,\"sections\":[],\"summary\":\"上一版的摘要。\",\"version\":\"0.15.0\"},{\"date\":\"2026-01-01\",\"pack\":\"a\",\"sections\":[],\"summary\":\"摘要\",\"version\":\"1.0.0\"}],\"credits\":[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"本仓库（工坊编辑器 + 引擎侧改动）\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"},{\"name\":\"sganggs/Stronghold-Protocol\",\"note\":\"上游同人游戏本体\",\"url\":\"https://github.com/sganggs/Stronghold-Protocol\"},{\"name\":\"上海鹰角网络 / Yostar\",\"note\":\"《明日方舟》及「卫戍协议」相关素材的版权方 —— 本项目与其无任何关系，素材仅限非商业使用\"},{\"name\":\"作者\",\"note\":\"画图\",\"pack\":\"a\",\"url\":\"https://example.com/a\"}]},\"errors\":[]},{\"body\":{\"announcements\":[{\"date\":\"2026-10-12\",\"pack\":null,\"sections\":[{\"items\":[\"第一条\",\"第二条\"],\"name\":\"新东西\"}],\"summary\":\"这一版是摘要。\",\"version\":\"0.16.0\"},{\"date\":\"2026-10-01\",\"pack\":null,\"sections\":[],\"summary\":\"上一版的摘要。\",\"version\":\"0.15.0\"}],\"credits\":[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"本仓库（工坊编辑器 + 引擎侧改动）\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"},{\"name\":\"sganggs/Stronghold-Protocol\",\"note\":\"上游同人游戏本体\",\"url\":\"https://github.com/sganggs/Stronghold-Protocol\"},{\"name\":\"上海鹰角网络 / Yostar\",\"note\":\"《明日方舟》及「卫戍协议」相关素材的版权方 —— 本项目与其无任何关系，素材仅限非商业使用\"}]},\"errors\":[{\"code\":\"NOTICES_BAD_VALUE\",\"field\":\"announcement\",\"pack\":\"a\",\"reason\":\"notices.announcement \\\"ann.json\\\" must be a JSON object { version, date, summary, sections }\"}]},{\"body\":{\"announcements\":[{\"date\":\"2026-10-12\",\"pack\":null,\"sections\":[{\"items\":[\"第一条\",\"第二条\"],\"name\":\"新东西\"}],\"summary\":\"这一版是摘要。\",\"version\":\"0.16.0\"},{\"date\":\"2026-10-01\",\"pack\":null,\"sections\":[],\"summary\":\"上一版的摘要。\",\"version\":\"0.15.0\"}],\"credits\":[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"本仓库（工坊编辑器 + 引擎侧改动）\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"},{\"name\":\"sganggs/Stronghold-Protocol\",\"note\":\"上游同人游戏本体\",\"url\":\"https://github.com/sganggs/Stronghold-Protocol\"},{\"name\":\"上海鹰角网络 / Yostar\",\"note\":\"《明日方舟》及「卫戍协议」相关素材的版权方 —— 本项目与其无任何关系，素材仅限非商业使用\"}]},\"errors\":[{\"code\":\"NOTICES_BAD_VALUE\",\"field\":\"announcement\",\"pack\":\"a\",\"reason\":\"notices.announcement needs a non-empty version, date and summary (a release note without them is not something the panel can show)\"}]},{\"body\":{\"announcements\":[{\"date\":\"2026-10-12\",\"pack\":null,\"sections\":[{\"items\":[\"第一条\",\"第二条\"],\"name\":\"新东西\"}],\"summary\":\"这一版是摘要。\",\"version\":\"0.16.0\"},{\"date\":\"2026-10-01\",\"pack\":null,\"sections\":[],\"summary\":\"上一版的摘要。\",\"version\":\"0.15.0\"},{\"date\":\"2026-01-01\",\"pack\":\"a\",\"sections\":[{\"items\":[\"一\"],\"name\":\"小节\"}],\"summary\":\"摘要\",\"version\":\"1.0.0\"}],\"credits\":[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"本仓库（工坊编辑器 + 引擎侧改动）\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"},{\"name\":\"sganggs/Stronghold-Protocol\",\"note\":\"上游同人游戏本体\",\"url\":\"https://github.com/sganggs/Stronghold-Protocol\"},{\"name\":\"上海鹰角网络 / Yostar\",\"note\":\"《明日方舟》及「卫戍协议」相关素材的版权方 —— 本项目与其无任何关系，素材仅限非商业使用\"},{\"name\":\"ok\",\"pack\":\"a\"}]},\"errors\":[{\"code\":\"NOTICES_BAD_VALUE\",\"field\":\"credits\",\"pack\":\"a\",\"reason\":\"every credits entry needs a non-empty name\"},{\"code\":\"NOTICES_BAD_URL\",\"field\":\"credits\",\"pack\":\"a\",\"reason\":\"credits entry \\\"http\\\": url \\\"http://x\\\" must start with https:// (a page that links out must not be able to reach a local scheme)\"}]},{\"body\":{\"announcements\":[{\"date\":\"2026-10-12\",\"pack\":null,\"sections\":[{\"items\":[\"第一条\",\"第二条\"],\"name\":\"新东西\"}],\"summary\":\"这一版是摘要。\",\"version\":\"0.16.0\"},{\"date\":\"2026-10-01\",\"pack\":null,\"sections\":[],\"summary\":\"上一版的摘要。\",\"version\":\"0.15.0\"}],\"credits\":[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"本仓库（工坊编辑器 + 引擎侧改动）\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"},{\"name\":\"sganggs/Stronghold-Protocol\",\"note\":\"上游同人游戏本体\",\"url\":\"https://github.com/sganggs/Stronghold-Protocol\"},{\"name\":\"上海鹰角网络 / Yostar\",\"note\":\"《明日方舟》及「卫戍协议」相关素材的版权方 —— 本项目与其无任何关系，素材仅限非商业使用\"}]},\"errors\":[]},{\"body\":{\"announcements\":[{\"date\":\"2026-10-12\",\"pack\":null,\"sections\":[{\"items\":[\"第一条\",\"第二条\"],\"name\":\"新东西\"}],\"summary\":\"这一版是摘要。\",\"version\":\"0.16.0\"},{\"date\":\"2026-10-01\",\"pack\":null,\"sections\":[],\"summary\":\"上一版的摘要。\",\"version\":\"0.15.0\"}],\"credits\":[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"本仓库（工坊编辑器 + 引擎侧改动）\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"},{\"name\":\"sganggs/Stronghold-Protocol\",\"note\":\"上游同人游戏本体\",\"url\":\"https://github.com/sganggs/Stronghold-Protocol\"},{\"name\":\"上海鹰角网络 / Yostar\",\"note\":\"《明日方舟》及「卫戍协议」相关素材的版权方 —— 本项目与其无任何关系，素材仅限非商业使用\"}]},\"errors\":[{\"code\":\"NOTICES_BAD_VALUE\",\"field\":\"credits\",\"pack\":\"a\",\"reason\":\"notices.credits \\\"cred.json\\\" must be a JSON array of { name, note?, url? }\"}]},{\"body\":{\"announcements\":[{\"date\":\"2026-10-12\",\"pack\":null,\"sections\":[{\"items\":[\"第一条\",\"第二条\"],\"name\":\"新东西\"}],\"summary\":\"这一版是摘要。\",\"version\":\"0.16.0\"},{\"date\":\"2026-10-01\",\"pack\":null,\"sections\":[],\"summary\":\"上一版的摘要。\",\"version\":\"0.15.0\"},{\"date\":\"2026-01-01\",\"pack\":\"a\",\"sections\":[],\"summary\":\"摘要\",\"version\":\"1.0.0\"},{\"date\":\"2026-01-01\",\"pack\":\"b\",\"sections\":[],\"summary\":\"第二个包\",\"version\":\"1.0.0\"}],\"credits\":[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"本仓库（工坊编辑器 + 引擎侧改动）\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"},{\"name\":\"sganggs/Stronghold-Protocol\",\"note\":\"上游同人游戏本体\",\"url\":\"https://github.com/sganggs/Stronghold-Protocol\"},{\"name\":\"上海鹰角网络 / Yostar\",\"note\":\"《明日方舟》及「卫戍协议」相关素材的版权方 —— 本项目与其无任何关系，素材仅限非商业使用\"}]},\"errors\":[]},{\"body\":{\"announcements\":[{\"date\":\"2026-01-01\",\"pack\":null,\"sections\":[],\"summary\":\"摘要 0\",\"version\":\"0.20.0\"},{\"date\":\"2026-01-02\",\"pack\":null,\"sections\":[],\"summary\":\"摘要 1\",\"version\":\"0.19.0\"},{\"date\":\"2026-01-03\",\"pack\":null,\"sections\":[],\"summary\":\"摘要 2\",\"version\":\"0.18.0\"},{\"date\":\"2026-01-04\",\"pack\":null,\"sections\":[],\"summary\":\"摘要 3\",\"version\":\"0.17.0\"},{\"date\":\"2026-01-05\",\"pack\":null,\"sections\":[],\"summary\":\"摘要 4\",\"version\":\"0.16.0\"},{\"date\":\"2026-01-06\",\"pack\":null,\"sections\":[],\"summary\":\"摘要 5\",\"version\":\"0.15.0\"},{\"date\":\"2026-01-07\",\"pack\":null,\"sections\":[],\"summary\":\"摘要 6\",\"version\":\"0.14.0\"},{\"date\":\"2026-01-01\",\"pack\":\"a\",\"sections\":[],\"summary\":\"包公告\",\"version\":\"1.0.0\"}],\"credits\":[{\"name\":\"Stronghold-Protocol-Forge\",\"note\":\"本仓库（工坊编辑器 + 引擎侧改动）\",\"url\":\"https://github.com/XiaMo233M/Stronghold-Protocol-Forge\"},{\"name\":\"sganggs/Stronghold-Protocol\",\"note\":\"上游同人游戏本体\",\"url\":\"https://github.com/sganggs/Stronghold-Protocol\"},{\"name\":\"上海鹰角网络 / Yostar\",\"note\":\"《明日方舟》及「卫戍协议」相关素材的版权方 —— 本项目与其无任何关系，素材仅限非商业使用\"}]},\"errors\":[]}]"
+  }
+ ]
+}

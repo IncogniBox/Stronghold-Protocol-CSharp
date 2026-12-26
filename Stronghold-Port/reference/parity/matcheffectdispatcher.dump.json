@@ -1,0 +1,153 @@
+{
+ "items": [
+  {
+   "name": "order",
+   "want": "{\"calls\":[[\"global1\",\"onRoundStart\",\"p0\",\"global\",\"global:g1\",null,null,null,\"t1\",\"live\",\"live\"],[\"global2\",\"onRoundStart\",\"p0\",\"global\",\"global:g2\",null,null,null,\"t1\",\"live\",\"live\"],[\"band\",\"onRoundStart\",\"p0\",\"band\",\"band:band_bldsk\",null,null,null,\"t1\",\"live\",\"live\"],[\"bondL\",\"onRoundStart\",\"p0\",\"bond\",\"bond:lateranoShip\",\"lateranoShip\",null,null,\"t1\",\"live\",\"live\"],[\"bondS\",\"onRoundStart\",\"p0\",\"bond\",\"bond:swiftShip\",\"swiftShip\",null,null,\"t1\",\"live\",\"live\"],[\"item\",\"onRoundStart\",\"p0\",\"item\",\"item:chess_item_1_01_e\",null,null,0x4010000000000000,\"t1\",\"live\",\"live\"],[\"e1\",\"onRoundStart\",\"p0\",\"effect\",\"effect:e1\",null,null,null,\"t1\",\"live\",\"live\"],[\"e2\",\"onRoundStart\",\"p0\",\"effect\",\"effect:e2\",null,null,null,\"t1\",\"live\",\"live\"],[\"e9\",\"onRoundStart\",\"p0\",\"effect\",\"effect:e9\",null,null,null,\"t1\",\"live\",\"live\"]],\"depth\":0x0000000000000000,\"errors\":0x0000000000000000,\"tag\":\"t1\",\"warnings\":[]}"
+  },
+  {
+   "name": "price",
+   "want": "{\"calls\":[[\"garrisonP\",\"onPrice\",\"p0\",\"garrison\",\"garrison:SERVER_CHESS_PRICE\",null,\"shop\",0x0000000000000000,\"t2\",\"live\",\"live\"],[\"global1\",\"onPrice\",\"p0\",\"global\",\"global:g1\",null,null,null,\"t2\",\"live\",\"live\"],[\"global2\",\"onPrice\",\"p0\",\"global\",\"global:g2\",null,null,null,\"t2\",\"live\",\"live\"],[\"band\",\"onPrice\",\"p0\",\"band\",\"band:band_bldsk\",null,null,null,\"t2\",\"live\",\"live\"],[\"bondL\",\"onPrice\",\"p0\",\"bond\",\"bond:lateranoShip\",\"lateranoShip\",null,null,\"t2\",\"live\",\"live\"],[\"bondS\",\"onPrice\",\"p0\",\"bond\",\"bond:swiftShip\",\"swiftShip\",null,null,\"t2\",\"live\",\"live\"],[\"item\",\"onPrice\",\"p0\",\"item\",\"item:chess_item_1_01_e\",null,null,0x4010000000000000,\"t2\",\"live\",\"live\"],[\"e1\",\"onPrice\",\"p0\",\"effect\",\"effect:e1\",null,null,null,\"t2\",\"live\",\"live\"],[\"e2\",\"onPrice\",\"p0\",\"effect\",\"effect:e2\",null,null,null,\"t2\",\"live\",\"live\"],[\"e9\",\"onPrice\",\"p0\",\"effect\",\"effect:e9\",null,null,null,\"t2\",\"live\",\"live\"]],\"first\":[\"garrisonP\",\"onPrice\",\"p0\",\"garrison\",\"garrison:SERVER_CHESS_PRICE\",null,\"shop\",0x0000000000000000,\"t2\",\"live\",\"live\"]}"
+  },
+  {
+   "name": "gain",
+   "want": "{\"calls\":[[\"garrisonA\",\"onGain\",\"p0\",\"garrison\",\"garrison:SERVER_ADD_BOND_CHESS_ALL\",null,\"gained\",0x4000000000000000,\"t3\",\"live\",\"live\"],[\"garrisonA\",\"onGain\",\"p0\",\"garrison\",\"garrison:SERVER_ADD_BOND_CHESS_ALL\",null,\"gained\",0x4000000000000000,\"t3\",\"live\",\"live\"],[\"garrisonA\",\"onGain\",\"p0\",\"garrison\",\"garrison:SERVER_ADD_BOND_CHESS_ALL\",null,\"gained\",0x4000000000000000,\"t3\",\"live\",\"live\"]],\"garrisonCalls\":0x4008000000000000}"
+  },
+  {
+   "name": "refresh",
+   "want": "{\"garrison\":[[\"hand\",0x4008000000000000]]}"
+  },
+  {
+   "name": "itemHooks",
+   "want": "{\"dispatch\":[\"global1\",\"global2\",\"band\",\"bondL\",\"bondS\",\"e1\",\"e2\",\"e9\"],\"item\":[\"item\"]}"
+  },
+  {
+   "name": "eliminated",
+   "want": "{\"alive\":[],\"dead\":[\"e9\"]}"
+  },
+  {
+   "name": "trigger",
+   "want": "{\"calls\":[[\"garrisonA\",\"onGain\",\"p0\",\"garrison\",\"garrison:SERVER_ADD_BOND_CHESS_ALL\",null,\"hand\",0x4000000000000000,null,\"live\",\"live\"]],\"n\":0x3ff0000000000000,\"price\":0x0000000000000000}"
+  },
+  {
+   "name": "runKey",
+   "want": "{\"calls\":[[\"choice\",\"onChoicePick\",\"p0\",\"choice\",\"choice:c1\",null,null,null,\"t9\",\"live\",\"live\"],[\"e1\",\"onChoicePick\",\"p0\",\"effect\",\"effect:e1\",null,null,null,null,\"live\",\"live\"]],\"hit\":true,\"miss\":false,\"noHook\":true}"
+  },
+  {
+   "name": "depth",
+   "want": "{\"calls\":[],\"depthAfter\":0x4018000000000000}"
+  },
+  {
+   "name": "errors",
+   "want": "{\"first\":{\"errors\":0x3ff0000000000000,\"keys\":[\"global:boom.onRoundStart: boom\"],\"reports\":0x3ff0000000000000},\"second\":{\"count\":0x4000000000000000,\"errors\":0x4000000000000000,\"reports\":0x3ff0000000000000}}"
+  },
+  {
+   "name": "preview",
+   "want": "{\"calls\":[[\"global1\",\"onRoundStart\",\"p0\",\"global\",\"global:g1\",null,null,null,\"t13\",\"view\",\"other\"],[\"global2\",\"onRoundStart\",\"p0\",\"global\",\"global:g2\",null,null,null,\"t13\",\"view\",\"other\"],[\"band\",\"onRoundStart\",\"p0\",\"band\",\"band:band_bldsk\",null,null,null,\"t13\",\"view\",\"other\"],[\"bondL\",\"onRoundStart\",\"p0\",\"bond\",\"bond:lateranoShip\",\"lateranoShip\",null,null,\"t13\",\"view\",\"other\"],[\"bondS\",\"onRoundStart\",\"p0\",\"bond\",\"bond:swiftShip\",\"swiftShip\",null,null,\"t13\",\"view\",\"other\"],[\"item\",\"onRoundStart\",\"p0\",\"item\",\"item:chess_item_1_01_e\",null,null,0x4010000000000000,\"t13\",\"view\",\"other\"],[\"e1\",\"onRoundStart\",\"p0\",\"effect\",\"effect:e1\",null,null,null,\"t13\",\"view\",\"other\"],[\"e2\",\"onRoundStart\",\"p0\",\"effect\",\"effect:e2\",null,null,null,\"t13\",\"view\",\"other\"],[\"e9\",\"onRoundStart\",\"p0\",\"effect\",\"effect:e9\",null,null,null,\"t13\",\"view\",\"other\"]],\"depth\":0x0000000000000000,\"errors\":0x0000000000000000,\"injected\":0x3ff0000000000000}"
+  },
+  {
+   "name": "builtinAdapter",
+   "want": "{\"deployCap\":0x4022000000000000,\"effects\":[\"e1\",\"e2\",\"e9\",\"builtin\"],\"funds\":0x4008000000000000,\"hand\":[[\"chess\",\"chess_char_1_02_a\"],[\"chess\",\"chess_char_1_03_a\"],[\"chess\",\"chess_char_2_16_a\"],[\"item\",\"chess_item_1_01_e_b\"],[\"item\",\"chess_item_1_02_e_a\"]],\"layers\":0x3ff0000000000000,\"log\":[[\"chess\",\"chess_char_1_03_a\"],[\"item\",\"chess_item_1_02_e_a\"],[\"roll\",\"chess_char_1_14_a\"],[\"counts\",0x3ff0000000000000,0x4024000000000000,0x4014000000000000],[\"piece\",\"chess_char_2_02_a\"],[\"record\",\"隐现\"],[\"level\",0x3ff0000000000000],[\"counter\",0x3ff0000000000000,0x4014000000000000],[\"mates\",0x3ff0000000000000,\"p1\",0x0000000000000000],[\"pl\",\"p1\",true],[\"upgrade\",true]],\"offers\":0x3ff0000000000000,\"pending\":0x4000000000000000,\"slot0\":null,\"toasts\":[[\"p0\",\"warn\",\"T\"],[\"p0\",\"info\",{\"msgid\":\"获得{name}\",\"params\":{\"name\":{\"dn\":\"惊蛰\"}}}],[\"p1\",\"info\",{\"msgid\":\"获得{name}\",\"params\":{\"name\":{\"dn\":\"角峰\"}}}]]}"
+  },
+  {
+   "name": "traits",
+   "want": "{\"afterGain\":0x3ff0000000000000,\"afterRound\":0x3ff0000000000000}"
+  },
+  {
+   "name": "owner",
+   "want": "{\"copy\":true,\"hasHook\":\"function\",\"owner\":\"fx\"}"
+  },
+  {
+   "name": "bandCtx",
+   "want": "{\"counter\":0x401c000000000000,\"funds\":0x4024000000000000,\"hand\":[[\"chess\",\"chess_char_1_02_a\"],[\"chess\",\"chess_char_2_16_a\"],[\"item\",\"chess_item_1_01_e_a\"],[\"chess\",\"chess_char_1_03_a\"],[\"item\",\"chess_item_1_02_e_a\"]],\"layers\":0x4000000000000000,\"log\":[[\"gd\",true,0x3ff0000000000000,\"band_bldsk\"],[\"id\",\"band_bldsk\",0x3ff0000000000000,0x4024000000000000],[\"cnt\",0x0000000000000000,0x4000000000000000,0x4000000000000000],[\"cnt2\",0x401c000000000000],[\"slots\",0x4000000000000000,\"chess_char_1_05_a\"],[\"slot0\",\"item\",\"chess_item_1_02_e_a\",0x4010000000000000],[\"board\",0x3ff0000000000000,\"chess_char_2_02_a\"],[\"piece\",\"chess_char_2_16_a\"],[\"rec\",\"隐现\",[\"siracusaShip\"]],[\"bond\",false,0x0000000000000000,0x0000000000000000],[\"layers2\",0x4000000000000000],[\"item\",\"chess_item_1_02_e_a\"],[\"chess\",\"chess_char_1_03_a\"],[\"mates\",0x3ff0000000000000,null],[\"garrisons\",0x3ff0000000000000],[\"stats\",0x4018000000000000]],\"offers\":0x3ff0000000000000,\"pending\":0x4008000000000000,\"priceLog\":0x4008000000000000,\"slot0\":[\"item\",\"chess_item_1_02_e_a\",0x4010000000000000],\"toasts\":0x3ff0000000000000}"
+  },
+  {
+   "name": "itemCtx",
+   "want": "{\"counter\":0x3ff0000000000000,\"funds\":0x401c000000000000,\"hand\":[[\"chess\",\"chess_char_1_02_a\"],[\"chess\",\"chess_char_2_16_a\"],[\"item\",\"chess_item_1_01_e_a\"],[\"item\",\"chess_item_1_02_e_a\"],[\"chess\",\"chess_char_1_03_a\"]],\"log\":[[\"gd\",true,true,true,true,false],[\"key\",\"chess_item_1_01_e\",\"chess_item_1_01_e\"],[\"bond\",true,true,false],[\"lvl\",0x3ff0000000000000,0x0000000000000000],[\"slots\",0x4000000000000000],[\"slot1\",\"chess_item_1_02_e_a\"],[\"chess\",\"chess_char_1_03_a\"],[\"item\",\"chess_item_1_02_e_a\"],[\"bonds\",[\"siracusaShip\"]],[\"piece\",\"chess_char_2_16_a\"],[\"rec\",\"隐现\"],[\"roll\",\"chess_char_1_17_a\"],[\"mates\",0x3ff0000000000000,0x3ff0000000000000],[\"cnt\",0x0000000000000000,0x3ff0000000000000,0x3ff0000000000000]],\"mateHand\":[[\"item\",\"chess_item_1_02_e_a\"],[\"chess\",\"chess_char_1_02_a\"]],\"offers\":0x3ff0000000000000,\"slot1\":[\"item\",\"chess_item_1_02_e_a\"],\"srcLog\":[\"chess_char_2_02_a\",\"chess_char_2_02_a\"],\"toasts\":0x4000000000000000}"
+  },
+  {
+   "name": "garrisonCtx",
+   "want": "{\"free\":0x4000000000000000,\"hand\":[[\"chess\",\"chess_char_1_02_a\"],[\"chess\",\"chess_char_2_16_a\"],[\"item\",\"chess_item_1_01_e_a\"],[\"chess\",\"chess_char_1_03_b\"],[\"item\",\"chess_item_1_02_e_a\"]],\"layers\":0x4000000000000000,\"log\":[[\"src\",\"g_probe\",\"board\",0x4000000000000000,\"pool_equip_normal\",null],[\"gd\",true,true,true,0x4037000000000000,0x4008000000000000],[\"read\",0x3ff0000000000000,0x4024000000000000,0x3ff0000000000000,\"chess_char_2_16_a\"],[\"rec\",\"隐现\",[\"siracusaShip\"],false,0x0000000000000000,0x0000000000000000],[\"add\",0x4000000000000000,0x4000000000000000],[\"stats\",0x4018000000000000],[\"refresh\",0x4000000000000000],[\"golden\",\"chess_char_1_03_b\"],[\"pc\",0x3ff0000000000000,0x4000000000000000],[\"roll\",\"chess_char_3_03_a\"]],\"offers\":0x3ff0000000000000,\"pending\":0x4008000000000000,\"toasts\":0x3ff0000000000000}"
+  },
+  {
+   "name": "choiceCtx",
+   "want": "{\"device\":0x3ff0000000000000,\"effects\":[\"probeChoice\",\"ce1\"],\"free\":0x3ff0000000000000,\"funds\":0x4000000000000000,\"hand\":[[\"chess\",\"chess_char_1_02_a\"],[\"chess\",\"chess_char_2_16_a\"],[\"item\",\"chess_item_1_01_e_a\"],[\"item\",\"chess_item_1_02_e_a\"],[\"chess\",\"chess_char_1_03_a\"]],\"layers\":0x3ff0000000000000,\"log\":[[\"base\",true,null,\"effect\",0x401c000000000000],[\"gd\",true,true],[\"bench\",0x4024000000000000,0x4014000000000000],[\"chess\",\"chess_char_1_03_a\"],[\"roll\",\"chess_char_2_04_a\"],[\"cnt\",0x4008000000000000],[\"lvl\",0x3ff0000000000000]],\"offers\":0x0000000000000000,\"toasts\":0x3ff0000000000000}"
+  },
+  {
+   "name": "supportCtx",
+   "want": "{\"funds\":0x4018000000000000,\"log\":[[\"base\",0x401c000000000000,\"band_bldsk\",0x3ff0000000000000,0x4018000000000000,true],[\"lists\",0x4024000000000000,0x3ff0000000000000,0x4018000000000000],[\"mates\",0x3ff0000000000000,\"p1\",null],[\"piece\",\"chess_char_2_16_a\",\"隐现\",[\"siracusaShip\"]],[\"gd\",true,true,0x3ff0000000000000]],\"toasts\":0x0000000000000000}"
+  },
+  {
+   "name": "victoriaCtx",
+   "want": "{\"counter\":0x4010000000000000,\"hand\":[[\"chess\",\"chess_char_1_02_a\"],[\"chess\",\"chess_char_2_16_a\"],[\"item\",\"chess_item_1_01_e_a\"],[\"item\",\"chess_item_1_02_e_a\"]],\"log\":[[\"base\",0x401c000000000000,true,0x0000000000000000],[\"cnt\",0x0000000000000000,0x0000000000000000],[\"c2\",0x4010000000000000],[\"rec\",\"维多利亚\"],[\"item\",\"chess_item_1_02_e_a\"]],\"toasts\":0x3ff0000000000000}"
+  },
+  {
+   "name": "bondAddonCtx",
+   "want": "{\"counter\":0x4000000000000000,\"free\":0x3ff0000000000000,\"funds\":0x4008000000000000,\"layers\":0x3ff0000000000000,\"log\":[[\"base\",\"PREP\",0x401c000000000000,false,0x0000000000000000],[\"bonds\",0x4037000000000000,false],[\"cnt\",0x0000000000000000],[\"c2\",0x4000000000000000],[\"layers2\",0x3ff0000000000000],[\"rec\",\"隐现\"],[\"price\",0x4008000000000000],[\"rng\",0x3fb5cb8d37000000],[\"free\",0x3ff0000000000000]],\"pending\":0x4000000000000000,\"price\":0x4008000000000000,\"toasts\":0x3ff0000000000000}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "order"
+  },
+  {
+   "name": "price"
+  },
+  {
+   "name": "gain"
+  },
+  {
+   "name": "refresh"
+  },
+  {
+   "name": "itemHooks"
+  },
+  {
+   "name": "eliminated"
+  },
+  {
+   "name": "trigger"
+  },
+  {
+   "name": "runKey"
+  },
+  {
+   "name": "depth"
+  },
+  {
+   "name": "errors"
+  },
+  {
+   "name": "preview"
+  },
+  {
+   "name": "builtinAdapter"
+  },
+  {
+   "name": "traits"
+  },
+  {
+   "name": "owner"
+  },
+  {
+   "name": "bandCtx"
+  },
+  {
+   "name": "itemCtx"
+  },
+  {
+   "name": "garrisonCtx"
+  },
+  {
+   "name": "choiceCtx"
+  },
+  {
+   "name": "supportCtx"
+  },
+  {
+   "name": "victoriaCtx"
+  },
+  {
+   "name": "bondAddonCtx"
+  }
+ ]
+}

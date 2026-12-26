@@ -1,0 +1,2119 @@
+{
+ "items": [
+  {
+   "name": "case.start",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"LOBBY\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"enterInfoCheck\"]],\"results\":[[\"start\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"LOBBY\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.start-empty",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":{\"reason\":\"error\",\"victory\":false},\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"errorLog\",\"[match R1] game data unusable (no chess pool) — ending the match\"],[\"markPublic\"],[\"flush\",true],[\"finish\"]],\"results\":[[\"start\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":{\"reason\":\"error\",\"victory\":false},\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.start-dev",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"LOBBY\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"enterInfoCheck\"]],\"results\":[[\"start\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"LOBBY\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.start-wrong-phase",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[],\"results\":[[\"start\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.handle-gates",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p2\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":true,\"lp\":0x4024000000000000,\"playerId\":\"p3\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"_handle\",\"s1\",\"g.watch\"],[\"flush\",false],[\"_handle\",\"p0\",\"g.buy\"],[\"flush\",false]],\"results\":[[\"handle\",\"nope\",{\"error\":\"NOT_IN_ROOM\"}],[\"handle\",\"p2\",{\"error\":\"NOT_IN_ROOM\"}],[\"handle\",\"p3\",{\"error\":\"NOT_IN_ROOM\"}],[\"handle\",\"s1\",{\"ok\":true}],[\"handle\",\"s1\",{\"error\":\"SPECTATOR\"}],[\"handle\",\"p0\",{\"error\":\"BAD_MSG\"}],[\"handle\",\"p0\",{\"error\":\"BAD_MSG\"}],[\"handle\",\"p0\",{\"ok\":true}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p2\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":true,\"lp\":0x4024000000000000,\"playerId\":\"p3\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.handle-test-spectator",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"applyTestCommand\",\"s1\",\"g.test\"],[\"flush\",false]],\"results\":[[\"handle\",\"s1\",{\"ok\":true}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.handle-ended",
+   "want": "{\"final\":{\"disposed\":true,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[],\"results\":[[\"handle\",\"p0\",{\"ok\":true}],[\"handle\",\"p0\",{\"ok\":true}],[\"handle\",\"p0\",{\"error\":\"WRONG_PHASE\"}],[\"state\",{\"disposed\":true,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.handle-fail-throw",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"_handle\",\"p0\",\"g.sell\"],[\"flush\",false],[\"_handle\",\"p0\",\"g.buy\"],[\"reportError\",\"handle g.buy\",\"boom g.buy\"],[\"flush\",false]],\"results\":[[\"handle\",\"p0\",{\"error\":\"BAD_TARGET\"}],[\"handle\",\"p0\",{\"error\":\"INTERNAL\"}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.loadout-info",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"ps.setLoadout\",\"p0\",{\"op1\":{\"skill\":0x3ff0000000000000}},\"undef\",false],[\"markPrivate\",\"p0\"],[\"guard\"],[\"ps.setLoadout\",\"p1\",{},{\"op1\":{\"potential\":0x4000000000000000}},false],[\"markPrivate\",\"p1\"]],\"results\":[[\"setLoadout\",\"p0\",{\"ok\":true}],[\"setLoadout\",\"nope\",{\"error\":\"NOT_IN_ROOM\"}],[\"setLoadout\",\"p1\",{\"ok\":true}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.loadout-locked",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[],\"results\":[[\"setLoadout\",\"p0\",{\"detail\":\"loadout locked for this match\",\"error\":\"WRONG_PHASE\"}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.loadout-prep-rule",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"ps.setLoadout\",\"p0\",{\"op1\":{\"skill\":0x4000000000000000}},\"undef\",true],[\"reconcile\",\"p0\",\"op1\"],[\"recompute\",\"p0\"]],\"results\":[[\"setLoadout\",\"p0\",{\"ok\":true}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.loadout-prep-behaviour",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[],\"results\":[[\"setLoadout\",\"p0\",{\"detail\":\"loadout locked for this match\",\"error\":\"WRONG_PHASE\"}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.loadout-prep-ready",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":true},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[],\"results\":[[\"setLoadout\",\"p0\",{\"detail\":\"loadout locked for this match\",\"error\":\"WRONG_PHASE\"}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":true},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.loadout-fail",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"ps.setLoadout\",\"p0\",{},\"undef\",false]],\"results\":[[\"setLoadout\",\"p0\",{\"detail\":\"loadout does not match the game data\",\"error\":\"BAD_TARGET\"}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.skins",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"ps.setSkins\",\"p0\",{\"a\":\"b\"}],[\"markPrivate\",\"p0\"],[\"markPublic\"],[\"guard\"],[\"ps.setSkins\",\"p1\",null],[\"markPrivate\",\"p1\"],[\"markPublic\"]],\"results\":[[\"setSkins\",\"p0\",{\"ok\":true}],[\"setSkins\",\"p1\",{\"ok\":true}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.skins-fail",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"ps.setSkins\",\"p0\",{\"a\":\"b\"}]],\"results\":[[\"setSkins\",\"p0\",{\"detail\":\"bad skin selection\",\"error\":\"BAD_MSG\"}],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.disconnect",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":false,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"cancelSetupVote\"],[\"resume\"],[\"rehearsalHostChanged\"],[\"markPublic\"]],\"results\":[[\"disconnect\",\"p0\"],[\"disconnect\",\"nope\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":false,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.disconnect-bot",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[],\"results\":[[\"disconnect\",\"p1\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.reconnect",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":null,\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"publicView\"],[\"send\",\"p0\",{\"rid\":0x3ff0000000000000}],[\"sendPrivate\",\"p0\",true],[\"follows\",\"p0\"],[\"markPublic\"],[\"guard\"],[\"publicView\"],[\"send\",\"p0\",{\"rid\":0x3ff0000000000000}],[\"sendPrivate\",\"p0\",true],[\"follows\",\"p0\"]],\"results\":[[\"reconnect\",\"p0\"],[\"reconnect\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":null,\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.resync",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":null,\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"publicView\"],[\"send\",\"p0\",{\"rid\":0x3ff0000000000000}],[\"sendPrivate\",\"p0\",true],[\"follows\",\"p0\"],[\"followScout\",\"p0\",true]],\"results\":[[\"resync\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":null,\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.resync-fields",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[{\"cc\":false,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"result\":null}],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":null,\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[[\"p0\",\"f1\"]]},\"log\":[[\"publicView\"],[\"send\",\"p0\",{\"rid\":0x3ff0000000000000}],[\"sendPrivate\",\"p0\",true],[\"sendField\",\"p0\",\"f1\"]],\"results\":[[\"resync\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[{\"cc\":false,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"result\":null}],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":null,\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[[\"p0\",\"f1\"]]}]]}"
+  },
+  {
+   "name": "case.resync-spectator",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[{\"cc\":false,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"result\":null}],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[[\"s1\",\"f1\"]]},\"log\":[[\"publicView\"],[\"send\",\"s1\",{\"rid\":0x3ff0000000000000}],[\"watchTargetField\",\"s1\"],[\"sendField\",\"s1\",\"f1\"]],\"results\":[[\"resync\",\"s1\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[{\"cc\":false,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":false,\"result\":null}],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[[\"s1\",\"f1\"]]}]]}"
+  },
+  {
+   "name": "case.resync-ended",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":true,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"publicView\"],[\"send\",\"p0\",{\"rid\":0x3ff0000000000000}],[\"send\",\"p0\",{\"playerId\":\"p0\",\"t\":\"m.result\",\"victory\":true}]],\"results\":[[\"resync\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":true,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.leave",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":false,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":true,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"cancelSetupVote\"],[\"resume\"],[\"rehearsalHostChanged\"],[\"markPublic\"],[\"maybeEndInfo\"],[\"ps.eliminate\",\"p0\",0x4014000000000000],[\"offersChanged\"],[\"ticker\",{\"msgid\":\"{name}博士中途退出了模拟\",\"params\":{\"name\":\"p0\"}},0x4039000000000000],[\"markPublic\"],[\"maybeEndPrep\"]],\"results\":[[\"leave\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":false,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":true,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.leave-abandoned",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":{\"reason\":\"abandoned\",\"victory\":false},\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":false,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":true,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"cancelSetupVote\"],[\"resume\"],[\"rehearsalHostChanged\"],[\"markPublic\"],[\"finish\"]],\"results\":[[\"leave\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":{\"reason\":\"abandoned\",\"victory\":false},\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":false,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":true,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.leave-ended",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":true,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":false,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":true,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"guard\"],[\"cancelSetupVote\"]],\"results\":[[\"leave\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":true,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":false,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":true,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.leave-bot",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[],\"results\":[[\"leave\",\"p1\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.quit-draft",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"BAND_DRAFT\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"maybeEndInfo\"],[\"ps.eliminate\",\"p0\",0x4014000000000000],[\"offersChanged\"],[\"ticker\",{\"msgid\":\"{name}博士中途退出了模拟\",\"params\":{\"name\":\"p0\"}},0x4039000000000000],[\"markPublic\"],[\"startDraftTurn\"]],\"results\":[[\"quit\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"BAND_DRAFT\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.quit-fields",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[{\"cc\":false,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"result\":null},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"result\":{\"errors\":0x0000000000000000,\"killed\":0x0000000000000000,\"perPlayer\":{\"p0\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"forced\",\"synthetic\":true,\"time\":0x0000000000000000,\"total\":0x0000000000000000}}],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"maybeEndInfo\"],[\"forceEnd\",\"f1\",\"left\"],[\"fieldDone\",\"f2\"],[\"ps.eliminate\",\"p0\",0x4014000000000000],[\"offersChanged\"],[\"ticker\",{\"msgid\":\"{name}博士中途退出了模拟\",\"params\":{\"name\":\"p0\"}},0x4039000000000000],[\"markPublic\"],[\"maybeEndPrep\"]],\"results\":[[\"quit\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[{\"cc\":false,\"fieldId\":\"f1\",\"kind\":\"normal\",\"live\":true,\"result\":null},{\"cc\":true,\"fieldId\":\"f2\",\"kind\":\"normal\",\"live\":true,\"result\":{\"errors\":0x0000000000000000,\"killed\":0x0000000000000000,\"perPlayer\":{\"p0\":{\"bossDamage\":0x0000000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"forced\",\"synthetic\":true,\"time\":0x0000000000000000,\"total\":0x0000000000000000}}],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.quit-last",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":{\"reason\":\"eliminated\",\"victory\":false},\"phase\":\"PREP\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"maybeEndInfo\"],[\"ps.eliminate\",\"p0\",0x4014000000000000],[\"offersChanged\"],[\"ticker\",{\"msgid\":\"{name}博士中途退出了模拟\",\"params\":{\"name\":\"p0\"}},0x4039000000000000],[\"markPublic\"],[\"finish\"]],\"results\":[[\"quit\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":{\"reason\":\"eliminated\",\"victory\":false},\"phase\":\"PREP\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  },
+  {
+   "name": "case.quit-scout",
+   "want": "{\"final\":{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[[\"p1\",\"n:p0\"]]},\"log\":[[\"maybeEndInfo\"],[\"ps.eliminate\",\"p0\",0x4014000000000000],[\"offersChanged\"],[\"ticker\",{\"msgid\":\"{name}博士中途退出了模拟\",\"params\":{\"name\":\"p0\"}},0x4039000000000000],[\"followScout\",\"p1\",false],[\"markPublic\"],[\"maybeEndPrep\"]],\"results\":[[\"quit\",\"p0\"],[\"state\",{\"disposed\":false,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":false,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":0x4014000000000000,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x0000000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[[\"p1\",\"n:p0\"]]}]]}"
+  },
+  {
+   "name": "case.dispose",
+   "want": "{\"final\":{\"disposed\":true,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]},\"log\":[[\"stopClientCombat\"],[\"cancelRehearsal\"],[\"offersDispose\"],[\"clearTimeout\",0x3ff0000000000000],[\"clearTimeout\",0x4000000000000000],[\"clearTimeout\",0x4008000000000000],[\"schedDispose\"]],\"results\":[[\"dispose\"],[\"dispose\"],[\"state\",{\"disposed\":true,\"ended\":false,\"fields\":[],\"finished\":null,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p0\",\"ready\":false},{\"alive\":true,\"autoplay\":false,\"bandId\":null,\"connected\":true,\"eliminated\":false,\"lastPriv\":\"undef\",\"left\":false,\"lp\":0x4024000000000000,\"playerId\":\"p1\",\"ready\":false}],\"pubTimer\":null,\"timers\":[],\"watchers\":[]}]]}"
+  }
+ ],
+ "probes": {
+  "cases": [
+   {
+    "name": "start",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "LOBBY",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "start"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "start-empty",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "LOBBY",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 0,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "start"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "start-dev",
+    "disposed": false,
+    "ended": false,
+    "dev": true,
+    "clientCombat": false,
+    "test": false,
+    "phase": "LOBBY",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "start"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "start-wrong-phase",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "start"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "handle-gates",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "INFO_CHECK",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     },
+     {
+      "playerId": "p2",
+      "isBot": true
+     },
+     {
+      "playerId": "p3",
+      "left": true
+     }
+    ],
+    "spectators": [
+     {
+      "playerId": "s1"
+     }
+    ],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "handle",
+      "pid": "nope",
+      "msg": {
+       "t": "g.buy"
+      }
+     },
+     {
+      "op": "handle",
+      "pid": "p2",
+      "msg": {
+       "t": "g.buy"
+      }
+     },
+     {
+      "op": "handle",
+      "pid": "p3",
+      "msg": {
+       "t": "g.buy"
+      }
+     },
+     {
+      "op": "handle",
+      "pid": "s1",
+      "msg": {
+       "t": "g.watch"
+      }
+     },
+     {
+      "op": "handle",
+      "pid": "s1",
+      "msg": {
+       "t": "g.buy"
+      }
+     },
+     {
+      "op": "handle",
+      "pid": "p0",
+      "msg": {
+       "t": "g.unknown"
+      }
+     },
+     {
+      "op": "handle",
+      "pid": "p0",
+      "msg": {}
+     },
+     {
+      "op": "handle",
+      "pid": "p0",
+      "msg": {
+       "t": "g.buy"
+      }
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "handle-test-spectator",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": true,
+    "phase": "INFO_CHECK",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [
+     {
+      "playerId": "s1"
+     }
+    ],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "handle",
+      "pid": "s1",
+      "msg": {
+       "t": "g.test"
+      }
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "handle-ended",
+    "disposed": true,
+    "ended": false,
+    "dev": false,
+    "clientCombat": true,
+    "test": false,
+    "phase": "INFO_CHECK",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "handle",
+      "pid": "p0",
+      "msg": {
+       "t": "b.rehearsalResult"
+      }
+     },
+     {
+      "op": "handle",
+      "pid": "p0",
+      "msg": {
+       "t": "b.progress"
+      }
+     },
+     {
+      "op": "handle",
+      "pid": "p0",
+      "msg": {
+       "t": "g.buy"
+      }
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "handle-fail-throw",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "INFO_CHECK",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [
+     "g.sell"
+    ],
+    "throwOn": [
+     "g.buy"
+    ],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "handle",
+      "pid": "p0",
+      "msg": {
+       "t": "g.sell"
+      }
+     },
+     {
+      "op": "handle",
+      "pid": "p0",
+      "msg": {
+       "t": "g.buy"
+      }
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "loadout-info",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "INFO_CHECK",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "setLoadout",
+      "pid": "p0",
+      "loadout": {
+       "op1": {
+        "skill": 1
+       }
+      }
+     },
+     {
+      "op": "setLoadout",
+      "pid": "nope",
+      "loadout": {}
+     },
+     {
+      "op": "setLoadout",
+      "pid": "p1",
+      "loadout": {},
+      "ops": {
+       "op1": {
+        "potential": 2
+       }
+      }
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "loadout-locked",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "setLoadout",
+      "pid": "p0",
+      "loadout": {}
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "loadout-prep-rule",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": {
+     "prepLoadout": "prep"
+    },
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [
+     "op1",
+     "op2"
+    ],
+    "loadouts": {
+     "op1": {
+      "skillIndex": 1
+     },
+     "op2": {
+      "skillIndex": 2
+     }
+    },
+    "loadoutAfter": {
+     "op1": {
+      "skillIndex": 3
+     }
+    },
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "setLoadout",
+      "pid": "p0",
+      "loadout": {
+       "op1": {
+        "skill": 2
+       }
+      }
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "loadout-prep-behaviour",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": [
+     {
+      "switch": "prepLoadout",
+      "option": "prep"
+     }
+    ],
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "setLoadout",
+      "pid": "p0",
+      "loadout": {}
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "loadout-prep-ready",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": {
+     "prepLoadout": "prep"
+    },
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "ready": true
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "setLoadout",
+      "pid": "p0",
+      "loadout": {}
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "loadout-fail",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "INFO_CHECK",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": true,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "setLoadout",
+      "pid": "p0",
+      "loadout": {}
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "skins",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "setSkins",
+      "pid": "p0",
+      "skins": {
+       "a": "b"
+      }
+     },
+     {
+      "op": "setSkins",
+      "pid": "p1",
+      "skins": null
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "skins-fail",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": true,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "setSkins",
+      "pid": "p0",
+      "skins": {
+       "a": "b"
+      }
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "disconnect",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "disconnect",
+      "pid": "p0"
+     },
+     {
+      "op": "disconnect",
+      "pid": "nope"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "disconnect-bot",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "INFO_CHECK",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1",
+      "isBot": true
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "disconnect",
+      "pid": "p1"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "reconnect",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0",
+      "connected": false
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "reconnect",
+      "pid": "p0"
+     },
+     {
+      "op": "reconnect",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "resync",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": true,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "resync",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "resync-fields",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [
+     [
+      "p0",
+      "f1"
+     ]
+    ],
+    "fields": [
+     {
+      "fieldId": "f1",
+      "players": [
+       "p0"
+      ]
+     }
+    ],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "resync",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "resync-spectator",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [
+     {
+      "playerId": "s1"
+     }
+    ],
+    "watchers": [],
+    "fields": [
+     {
+      "fieldId": "f1",
+      "players": [
+       "p0"
+      ]
+     }
+    ],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "resync",
+      "pid": "s1"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "resync-ended",
+    "disposed": false,
+    "ended": true,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "INFO_CHECK",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": {
+     "t": "m.result",
+     "victory": true
+    },
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "resync",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "leave",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "leave",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "leave-abandoned",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "leave",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "leave-ended",
+    "disposed": false,
+    "ended": true,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "leave",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "leave-bot",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "INFO_CHECK",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1",
+      "isBot": true
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "leave",
+      "pid": "p1"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "quit-draft",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "BAND_DRAFT",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": {
+     "picks": {},
+     "turn": "p0"
+    },
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "quit",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "quit-fields",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": true,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [
+     {
+      "fieldId": "f1",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "live": true,
+      "cc": false
+     },
+     {
+      "fieldId": "f2",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "live": true,
+      "cc": true
+     }
+    ],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "quit",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "quit-last",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "quit",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "quit-scout",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [
+     [
+      "p1",
+      "n:p0"
+     ]
+    ],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [],
+    "pubTimer": null,
+    "ownsScheduler": false,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "quit",
+      "pid": "p0"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "dispose",
+    "disposed": false,
+    "ended": false,
+    "dev": false,
+    "clientCombat": false,
+    "test": false,
+    "phase": "PREP",
+    "behaviour": null,
+    "rules": null,
+    "poolSize": 3,
+    "visibleChess": [
+     "c0"
+    ],
+    "players": [
+     {
+      "playerId": "p0"
+     },
+     {
+      "playerId": "p1"
+     }
+    ],
+    "spectators": [],
+    "watchers": [],
+    "fields": [],
+    "lastResultMsg": null,
+    "follows": false,
+    "failLoadout": false,
+    "failSupport": false,
+    "failSkins": false,
+    "owners": [],
+    "loadouts": {},
+    "loadoutAfter": null,
+    "intentFails": [],
+    "throwOn": [],
+    "testFail": false,
+    "round": 5,
+    "draft": null,
+    "sp": null,
+    "bossWaves": null,
+    "runner": null,
+    "timers": [
+     1,
+     2
+    ],
+    "pubTimer": 3,
+    "ownsScheduler": true,
+    "defaultBand": "band_default",
+    "ops": [
+     {
+      "op": "dispose"
+     },
+     {
+      "op": "dispose"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   }
+  ]
+ }
+}

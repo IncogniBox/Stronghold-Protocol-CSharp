@@ -1,0 +1,141 @@
+{
+ "checks": [
+  {
+   "name": "choice",
+   "out": "[[\"a\",\"b\"],[\"a\",\"auto\",\"b\"],[\"b\"],[\"x\"],[\"a\",\"c\"],[\"a\",0x4000000000000000]]",
+   "spec": {
+    "cases": [
+     {
+      "chosen": [
+       "a",
+       "b",
+       "auto"
+      ],
+      "id": "b",
+      "on": true,
+      "offered": [
+       "a",
+       "b"
+      ]
+     },
+     {
+      "chosen": [
+       "a",
+       "b",
+       "auto"
+      ],
+      "id": "b",
+      "on": true,
+      "offered": null
+     },
+     {
+      "chosen": [
+       "a",
+       "b"
+      ],
+      "id": "a",
+      "on": false,
+      "offered": [
+       "a",
+       "b"
+      ]
+     },
+     {
+      "chosen": [],
+      "id": "x",
+      "on": true,
+      "offered": []
+     },
+     {
+      "chosen": [
+       "a",
+       "b"
+      ],
+      "id": "c",
+      "on": true,
+      "offered": [
+       "a"
+      ]
+     },
+     {
+      "chosen": [
+       1,
+       "a",
+       2
+      ],
+      "id": 2,
+      "on": true,
+      "offered": [
+       "a",
+       2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "warn",
+   "out": "[\"「N:p1」和「N:p2」都改了 a/b.png（后者生效）\",\"「N:p1」和「N:undefined」都改了 （后者生效）\",\"「N:x」适配 >=0.3 <0.4，本服务器是 0.4.0（外观插件，仍可使用）\",\"「N:c1」适配 >=0.3，本服务器是 0.4.0（服主允许使用）\",\"other\",null,\"override\",\"「N:undefined」适配 ，本服务器是 0.4.0（外观插件，仍可使用）\"]",
+   "spec": {
+    "cases": [
+     {
+      "code": "override",
+      "params": {
+       "plugins": [
+        "p1",
+        "p2"
+       ],
+       "path": "a/b.png"
+      }
+     },
+     {
+      "code": "override",
+      "params": {
+       "plugins": [
+        "p1"
+       ]
+      }
+     },
+     {
+      "code": "app",
+      "params": {
+       "id": "x",
+       "app": ">=0.3 <0.4"
+      }
+     },
+     {
+      "code": "app",
+      "params": {
+       "id": "c1",
+       "app": ">=0.3"
+      }
+     },
+     {
+      "code": "other",
+      "params": {}
+     },
+     {},
+     {
+      "code": "override",
+      "params": {
+       "plugins": "x"
+      }
+     },
+     {
+      "code": "app"
+     }
+    ],
+    "names": {
+     "p1": "N:p1",
+     "p2": "N:p2",
+     "c1": "N:c1",
+     "x": "N:x"
+    },
+    "classes": {
+     "c1": "content",
+     "x": "cosmetic"
+    }
+   }
+  }
+ ]
+}

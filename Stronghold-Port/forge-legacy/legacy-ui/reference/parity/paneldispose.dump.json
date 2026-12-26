@@ -1,0 +1,132 @@
+{
+ "checks": [
+  {
+   "name": "paneldispose",
+   "spec": {
+    "cases": [
+     {
+      "name": "full",
+      "mounted": [
+       {
+        "key": "k1",
+        "kind": "ok"
+       },
+       {
+        "key": "k2",
+        "kind": "ok"
+       }
+      ],
+      "screens": [
+       "s/a",
+       "s/b"
+      ],
+      "hosts": [
+       "h1",
+       "h2"
+      ],
+      "theme": [
+       [
+        "--accent",
+        "#fff"
+       ]
+      ],
+      "channels": [
+       "ok",
+       "throw",
+       "junk"
+      ],
+      "styles": [
+       "s1"
+      ]
+     },
+     {
+      "name": "already-disposed",
+      "disposed": true,
+      "mounted": [
+       {
+        "key": "k1",
+        "kind": "ok"
+       }
+      ],
+      "screens": [
+       "s/a"
+      ]
+     },
+     {
+      "name": "no-unmount",
+      "mounted": [
+       {
+        "key": "k1",
+        "kind": "none"
+       }
+      ]
+     },
+     {
+      "name": "unmount-throws",
+      "mounted": [
+       {
+        "key": "k1",
+        "kind": "throw"
+       },
+       {
+        "key": "k2",
+        "kind": "ok"
+       }
+      ]
+     },
+     {
+      "name": "unmount-deletes-later",
+      "mounted": [
+       {
+        "key": "k1",
+        "kind": "delete",
+        "target": "k2"
+       },
+       {
+        "key": "k2",
+        "kind": "ok"
+       },
+       {
+        "key": "k3",
+        "kind": "ok"
+       }
+      ]
+     },
+     {
+      "name": "theme-no-host",
+      "theme": [
+       [
+        "--accent",
+        "#fff"
+       ]
+      ],
+      "themeRoot": false
+     },
+     {
+      "name": "theme-remove",
+      "theme": [
+       [
+        "--accent",
+        ""
+       ]
+      ]
+     },
+     {
+      "name": "empty"
+     },
+     {
+      "name": "no-tail",
+      "mounted": [
+       {
+        "key": "k1",
+        "kind": "ok"
+       }
+      ],
+      "tail": false
+     }
+    ]
+   },
+   "out": "[{\"called\":0x4000000000000000,\"channels\":0x0000000000000000,\"disposed\":true,\"errors\":[],\"mounted\":[],\"ops\":[\"unmount:k1\",\"unmount:k2\",\"subs\",\"appearance\",\"sources\",\"remove:h1\",\"remove:h2\",\"theme:--accent=#fff\",\"channel\",\"channel\",\"log:channel\",\"welcome\",\"remove:s1\",\"wraps\",\"store\",\"dom\"],\"screens\":[],\"styles\":[],\"theme\":[]},{\"called\":0x0000000000000000,\"channels\":0x0000000000000000,\"disposed\":true,\"errors\":[],\"mounted\":[\"k1\"],\"ops\":[],\"screens\":[\"s/a\"],\"styles\":[],\"theme\":[]},{\"called\":0x0000000000000000,\"channels\":0x0000000000000000,\"disposed\":true,\"errors\":[],\"mounted\":[],\"ops\":[\"subs\",\"appearance\",\"sources\",\"welcome\",\"wraps\",\"store\",\"dom\"],\"screens\":[],\"styles\":[],\"theme\":[]},{\"called\":0x3ff0000000000000,\"channels\":0x0000000000000000,\"disposed\":true,\"errors\":[\"k1\"],\"mounted\":[],\"ops\":[\"unmount:k1\",\"log:k1\",\"unmount:k2\",\"subs\",\"appearance\",\"sources\",\"welcome\",\"wraps\",\"store\",\"dom\"],\"screens\":[],\"styles\":[],\"theme\":[]},{\"called\":0x4000000000000000,\"channels\":0x0000000000000000,\"disposed\":true,\"errors\":[],\"mounted\":[],\"ops\":[\"unmount:k1\",\"unmount:k3\",\"subs\",\"appearance\",\"sources\",\"welcome\",\"wraps\",\"store\",\"dom\"],\"screens\":[],\"styles\":[],\"theme\":[]},{\"called\":0x0000000000000000,\"channels\":0x0000000000000000,\"disposed\":true,\"errors\":[],\"mounted\":[],\"ops\":[\"subs\",\"appearance\",\"sources\",\"welcome\",\"wraps\",\"store\",\"dom\"],\"screens\":[],\"styles\":[],\"theme\":[]},{\"called\":0x0000000000000000,\"channels\":0x0000000000000000,\"disposed\":true,\"errors\":[],\"mounted\":[],\"ops\":[\"subs\",\"appearance\",\"sources\",\"theme:--accent=\",\"welcome\",\"wraps\",\"store\",\"dom\"],\"screens\":[],\"styles\":[],\"theme\":[]},{\"called\":0x0000000000000000,\"channels\":0x0000000000000000,\"disposed\":true,\"errors\":[],\"mounted\":[],\"ops\":[\"subs\",\"appearance\",\"sources\",\"welcome\",\"wraps\",\"store\",\"dom\"],\"screens\":[],\"styles\":[],\"theme\":[]},{\"called\":0x3ff0000000000000,\"channels\":0x0000000000000000,\"disposed\":true,\"errors\":[],\"mounted\":[],\"ops\":[\"unmount:k1\"],\"screens\":[],\"styles\":[],\"theme\":[]}]"
+  }
+ ]
+}

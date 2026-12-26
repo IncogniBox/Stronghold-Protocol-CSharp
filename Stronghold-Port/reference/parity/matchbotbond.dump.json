@@ -1,0 +1,27 @@
+{
+ "items": [
+  {
+   "name": "plan",
+   "want": "{\"focus\":\"sargonShip\",\"focusId\":\"sargonShip\",\"key\":\"5|4|yanShip3,skillfulShip1,visiShip1,sargonShip2,victoriaShip1,deputShip1,preciShip1|yanShip|null\",\"second\":\"yanShip\"}"
+  },
+  {
+   "name": "cached",
+   "want": "{\"focus\":\"sargonShip\",\"key\":\"5|4|yanShip3,skillfulShip1,visiShip1,sargonShip2,victoriaShip1,deputShip1,preciShip1|yanShip|null\",\"same\":true,\"second\":\"yanShip\"}"
+  },
+  {
+   "name": "none",
+   "want": "{\"focus\":null,\"focusId\":null,\"key\":\"1|4|steadShip1||null\",\"second\":\"steadShip\"}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "plan"
+  },
+  {
+   "name": "cached"
+  },
+  {
+   "name": "none"
+  }
+ ]
+}

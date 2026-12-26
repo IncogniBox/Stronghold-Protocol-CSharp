@@ -1,0 +1,2206 @@
+{
+ "checks": [
+  {
+   "name": "skillspec",
+   "out": "{\"cases\":[true,true,false,false,false,false,false,false,false,false,false,true,true,true,false,false,true,false,true,true,false,false,true,true,false,false,false,true,true,false,true,true,false,false,false,false,false,false,true,true,false,true,false,true,false,true,true,false,true,false,true,true,false,true,false,true,false,true,false,true,false,false,true,true,false,true,false,false,true,false,true,false,true,false,true,false,true,true,true,true,true,false],\"flagKeys\":[\"stun\",\"freeze\",\"sleep\",\"silence\",\"disarm\",\"stealth\",\"invulnerable\",\"unblockable\",\"levitate\",\"fear\",\"cold\",\"reveal\",\"bind\",\"noHeal\",\"untargetable\",\"blockFly\",\"noMove\",\"noSp\",\"burstLock\",\"hidden\",\"noBlock\",\"tremble\",\"hitCount\",\"hitCountArts\",\"attract\",\"float\",\"noDisplace\",\"isolated\",\"camou\",\"liftoff\",\"selfBound\",\"healFree\",\"stealthOff\",\"exile\",\"groundbind\"],\"gridSchema\":{\"items\":{\"items\":{\"maximum\":0x4050000000000000,\"minimum\":0xc050000000000000,\"type\":\"integer\"},\"maxItems\":0x4000000000000000,\"minItems\":0x4000000000000000,\"type\":\"array\"},\"maxItems\":0x4090000000000000,\"type\":\"array\"},\"modKeys\":[\"atkFlat\",\"atkPct\",\"atkFinal\",\"defFlat\",\"defPct\",\"hpFlat\",\"hpPct\",\"resFlat\",\"aspd\",\"batPct\",\"blockCnt\",\"rangeExtend\",\"defIgnoreFlat\",\"defIgnorePct\",\"resIgnoreFlat\",\"resIgnorePct\",\"dodgePhys\",\"dodgeArts\",\"spRecoveryFlat\",\"maxTargets\",\"taunt\",\"hpRegen\",\"hpRegenRatio\",\"spCostFlat\",\"moveFlat\",\"massFlat\",\"blockRadiusScale\",\"atkMul\",\"defMul\",\"hpMul\",\"resMul\",\"moveMul\",\"dmgDealtMul\",\"dmgTakenMul\",\"physTakenMul\",\"artsTakenMul\",\"trueTakenMul\",\"elemTakenMul\",\"elementalTakenMul\",\"healingDealtMul\",\"healingTakenMul\",\"spRecoveryMul\",\"costMul\",\"redeployMul\",\"atkScaleMul\",\"physDealtMul\",\"artsDealtMul\"],\"modsSchema\":{\"additionalProperties\":false,\"properties\":{\"artsDealtMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"artsTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"aspd\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkFinal\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkPct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkScaleMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"batPct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"blockCnt\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"blockRadiusScale\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"costMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defIgnoreFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defIgnorePct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defPct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"dmgDealtMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"dmgTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"dodgeArts\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"dodgePhys\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"elemTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"elementalTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"healingDealtMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"healingTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpPct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpRegen\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpRegenRatio\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"massFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"maxTargets\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"moveFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"moveMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"physDealtMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"physTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"rangeExtend\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"redeployMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"resFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"resIgnoreFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"resIgnorePct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"resMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"spCostFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"spRecoveryFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"spRecoveryMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"taunt\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"trueTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"}},\"required\":[],\"type\":\"object\"},\"skillSpecSchema\":{\"additionalProperties\":false,\"properties\":{\"activateOnDeploy\":{\"type\":\"boolean\"},\"ammo\":{\"maximum\":0x4059000000000000,\"minimum\":0x3ff0000000000000,\"type\":\"integer\"},\"attack\":{\"additionalProperties\":false,\"properties\":{\"atkScale\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"chain\":{\"additionalProperties\":false,\"properties\":{\"count\":{\"maximum\":0x4059000000000000,\"minimum\":0x3ff0000000000000,\"type\":\"integer\"},\"falloff\":{\"maximum\":0x3ff0000000000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"radius\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"sluggish\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"}},\"required\":[],\"type\":\"object\"},\"dmgMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"dmgType\":{\"enum\":[\"phys\",\"arts\",\"true\",\"heal\",\"elemental\"]},\"funnelBodyHits\":{\"maximum\":0x4059000000000000,\"minimum\":0x3ff0000000000000,\"type\":\"integer\"},\"funnelMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"heal\":{\"additionalProperties\":false,\"properties\":{\"count\":{\"maximum\":0x4059000000000000,\"minimum\":0x3ff0000000000000,\"type\":\"integer\"},\"falloff\":{\"maximum\":0x3ff0000000000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"hpAtMost\":{\"maximum\":0x3ff0000000000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"mode\":{\"enum\":[\"single\",\"multi\",\"chain\",\"all\"]}},\"required\":[],\"type\":\"object\"},\"healScale\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"hits\":{\"maximum\":0x4059000000000000,\"minimum\":0x3ff0000000000000,\"type\":\"integer\"},\"maxTargets\":{\"maximum\":0x4059000000000000,\"minimum\":0x3ff0000000000000,\"type\":\"integer\"},\"onHitStatus\":{\"additionalProperties\":false,\"properties\":{\"duration\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"key\":{\"enum\":[\"stun\",\"freeze\",\"cold\",\"sleep\",\"slow\",\"sluggish\",\"bind\",\"fragile\",\"artsFragile\",\"physFragile\",\"elemFragile\",\"silence\",\"fear\",\"tremble\",\"disarm\",\"stealth\",\"camou\",\"reveal\",\"invulnerable\",\"levitate\",\"groundbind\",\"palsy\",\"taunt\",\"weaken\",\"resist\"]},\"value\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"}},\"required\":[\"key\",\"duration\"],\"type\":\"object\"},\"projectile\":{\"enum\":[\"none\",\"beam\",\"arrow\",\"bolt\",\"bomb\",\"lob\",\"orb\",\"drone\",\"boomerang\"]},\"splashRadius\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"splashScale\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"}},\"required\":[],\"type\":\"object\"},\"charges\":{\"maximum\":0x4059000000000000,\"minimum\":0x3ff0000000000000,\"type\":\"integer\"},\"duration\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"flags\":{\"additionalProperties\":false,\"properties\":{\"attract\":{\"type\":\"boolean\"},\"bind\":{\"type\":\"boolean\"},\"blockFly\":{\"type\":\"boolean\"},\"burstLock\":{\"type\":\"boolean\"},\"camou\":{\"type\":\"boolean\"},\"cold\":{\"type\":\"boolean\"},\"disarm\":{\"type\":\"boolean\"},\"exile\":{\"type\":\"boolean\"},\"fear\":{\"type\":\"boolean\"},\"float\":{\"type\":\"boolean\"},\"freeze\":{\"type\":\"boolean\"},\"groundbind\":{\"type\":\"boolean\"},\"healFree\":{\"type\":\"boolean\"},\"hidden\":{\"type\":\"boolean\"},\"hitCount\":{\"type\":\"boolean\"},\"hitCountArts\":{\"type\":\"boolean\"},\"invulnerable\":{\"type\":\"boolean\"},\"isolated\":{\"type\":\"boolean\"},\"levitate\":{\"type\":\"boolean\"},\"liftoff\":{\"type\":\"boolean\"},\"noBlock\":{\"type\":\"boolean\"},\"noDisplace\":{\"type\":\"boolean\"},\"noHeal\":{\"type\":\"boolean\"},\"noMove\":{\"type\":\"boolean\"},\"noSp\":{\"type\":\"boolean\"},\"reveal\":{\"type\":\"boolean\"},\"selfBound\":{\"type\":\"boolean\"},\"silence\":{\"type\":\"boolean\"},\"sleep\":{\"type\":\"boolean\"},\"stealth\":{\"type\":\"boolean\"},\"stealthOff\":{\"type\":\"boolean\"},\"stun\":{\"type\":\"boolean\"},\"tremble\":{\"type\":\"boolean\"},\"unblockable\":{\"type\":\"boolean\"},\"untargetable\":{\"type\":\"boolean\"}},\"required\":[],\"type\":\"object\"},\"heal\":{\"type\":\"boolean\"},\"initSp\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"kind\":{\"enum\":[\"duration\",\"ammo\",\"instant\",\"charges\",\"passive\",\"toggle\"]},\"mods\":{\"additionalProperties\":false,\"properties\":{\"artsDealtMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"artsTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"aspd\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkFinal\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkPct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"atkScaleMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"batPct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"blockCnt\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"blockRadiusScale\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"costMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defIgnoreFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defIgnorePct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"defPct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"dmgDealtMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"dmgTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"dodgeArts\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"dodgePhys\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"elemTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"elementalTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"healingDealtMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"healingTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpPct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpRegen\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"hpRegenRatio\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"massFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"maxTargets\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"moveFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"moveMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"physDealtMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"physTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"rangeExtend\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"redeployMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"resFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"resIgnoreFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"resIgnorePct\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"resMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"spCostFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"spRecoveryFlat\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"spRecoveryMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"taunt\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"},\"trueTakenMul\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0xc1cdcd6500000000,\"type\":\"number\"}},\"required\":[],\"type\":\"object\"},\"spCost\":{\"maximum\":0x41cdcd6500000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"spType\":{\"enum\":[\"time\",\"attack\",\"hurt\",\"none\"]},\"targeting\":{\"additionalProperties\":false,\"properties\":{\"allInRange\":{\"type\":\"boolean\"},\"canHitFly\":{\"type\":\"boolean\"},\"maxTargets\":{\"maximum\":0x4059000000000000,\"minimum\":0x3ff0000000000000,\"type\":\"integer\"},\"noRangeExtend\":{\"type\":\"boolean\"},\"priority\":{\"enum\":[\"default\",\"fly\",\"ranged\",\"lowDef\",\"highDef\",\"lowestHp\",\"highestHp\",\"lowestHpRatio\",\"highestAtk\",\"boss\",\"elite\",\"notBurst\",\"ground\",\"heaviest\",\"nearest\",\"farthest\"]},\"rangeExtend\":{\"maximum\":0x4050000000000000,\"minimum\":0x0000000000000000,\"type\":\"integer\"},\"rangeGrid\":{\"items\":{\"items\":{\"maximum\":0x4050000000000000,\"minimum\":0xc050000000000000,\"type\":\"integer\"},\"maxItems\":0x4000000000000000,\"minItems\":0x4000000000000000,\"type\":\"array\"},\"maxItems\":0x4090000000000000,\"type\":\"array\"},\"showOwnRange\":{\"type\":\"boolean\"}},\"required\":[],\"type\":\"object\"},\"trigger\":{\"anyOf\":[{\"enum\":[\"DEFAULT\",\"SKILL_RANGE\",\"ACTIVE_RANGE\",\"TAKE_DAMAGE\",\"SP_FULL\",\"ALWAYS\",\"CUSTOM_RANGE\",\"SEARCH\",\"MLYSS_WTRMAN\",\"GDGLOW_SKILL_2\",\"AUTO_STOP\",\"NEVER\",\"MANUAL\"]},{\"additionalProperties\":false,\"properties\":{\"allies\":{\"type\":\"boolean\"},\"enemies\":{\"type\":\"boolean\"},\"grid\":{\"items\":{\"items\":{\"maximum\":0x4050000000000000,\"minimum\":0xc050000000000000,\"type\":\"integer\"},\"maxItems\":0x4000000000000000,\"minItems\":0x4000000000000000,\"type\":\"array\"},\"maxItems\":0x4090000000000000,\"type\":\"array\"},\"hpAtMost\":{\"maximum\":0x3ff0000000000000,\"minimum\":0x0000000000000000,\"type\":\"number\"},\"rule\":{\"enum\":[\"DEFAULT\",\"SKILL_RANGE\",\"ACTIVE_RANGE\",\"TAKE_DAMAGE\",\"SP_FULL\",\"ALWAYS\",\"CUSTOM_RANGE\",\"SEARCH\",\"MLYSS_WTRMAN\",\"GDGLOW_SKILL_2\",\"AUTO_STOP\",\"NEVER\",\"MANUAL\"]}},\"required\":[\"rule\"],\"type\":\"object\"}]}},\"required\":[\"kind\"],\"type\":\"object\"},\"synthetic\":[true,false,false,true,false,false,true,false,true,false,true,false,true,false,false,true,true,false,true,false,true,false,true,true,false,true,true,false,false],\"triggerRules\":[\"DEFAULT\",\"SKILL_RANGE\",\"ACTIVE_RANGE\",\"TAKE_DAMAGE\",\"SP_FULL\",\"ALWAYS\",\"CUSTOM_RANGE\",\"SEARCH\",\"MLYSS_WTRMAN\",\"GDGLOW_SKILL_2\",\"AUTO_STOP\",\"NEVER\",\"MANUAL\"],\"validates\":[[{\"code\":\"PLUGIN_SKILL_SPEC\",\"message\":\"unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)\",\"path\":\"skillSpec\"}],[{\"code\":\"PLUGIN_SKILL_SPEC\",\"message\":\"unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)\",\"path\":\"skillSpec\"}],[{\"code\":\"PLUGIN_SKILL_SPEC\",\"message\":\"unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)\",\"path\":\"skillSpec\"}],[],[],[{\"code\":\"PLUGIN_SKILL_SPEC\",\"message\":\"unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)\",\"path\":\"skillSpec\"}],[{\"code\":\"PLUGIN_DATA_NUMBER\",\"message\":\"number must be finite and within ±1e9\",\"path\":\"skillSpec.mods.atkFlat\"},{\"code\":\"PLUGIN_SKILL_SPEC\",\"message\":\"unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)\",\"path\":\"skillSpec\"}],[{\"code\":\"PLUGIN_SKILL_SPEC\",\"message\":\"unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)\",\"path\":\"skillSpec\"}],[{\"code\":\"PLUGIN_SKILL_SPEC\",\"message\":\"unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)\",\"path\":\"skillSpec\"}],[{\"code\":\"PLUGIN_DATA_PATH\",\"message\":\"prototype keys are forbidden\",\"path\":\"skillSpec.__proto__\"}],[{\"code\":\"PLUGIN_DATA_PATH\",\"message\":\"prototype keys are forbidden\",\"path\":\"skillSpec.constructor\"}],[{\"code\":\"PLUGIN_DATA_PATH\",\"message\":\"prototype keys are forbidden\",\"path\":\"skillSpec.attack.nested.__proto__\"},{\"code\":\"PLUGIN_SKILL_SPEC\",\"message\":\"unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)\",\"path\":\"skillSpec\"}]]}",
+   "spec": {
+    "consts": {
+     "modKeys": [
+      "atkFlat",
+      "atkPct",
+      "atkFinal",
+      "defFlat",
+      "defPct",
+      "hpFlat",
+      "hpPct",
+      "resFlat",
+      "aspd",
+      "batPct",
+      "blockCnt",
+      "rangeExtend",
+      "defIgnoreFlat",
+      "defIgnorePct",
+      "resIgnoreFlat",
+      "resIgnorePct",
+      "dodgePhys",
+      "dodgeArts",
+      "spRecoveryFlat",
+      "maxTargets",
+      "taunt",
+      "hpRegen",
+      "hpRegenRatio",
+      "spCostFlat",
+      "moveFlat",
+      "massFlat",
+      "blockRadiusScale",
+      "atkMul",
+      "defMul",
+      "hpMul",
+      "resMul",
+      "moveMul",
+      "dmgDealtMul",
+      "dmgTakenMul",
+      "physTakenMul",
+      "artsTakenMul",
+      "trueTakenMul",
+      "elemTakenMul",
+      "elementalTakenMul",
+      "healingDealtMul",
+      "healingTakenMul",
+      "spRecoveryMul",
+      "costMul",
+      "redeployMul",
+      "atkScaleMul",
+      "physDealtMul",
+      "artsDealtMul"
+     ],
+     "flagKeys": [
+      "stun",
+      "freeze",
+      "sleep",
+      "silence",
+      "disarm",
+      "stealth",
+      "invulnerable",
+      "unblockable",
+      "levitate",
+      "fear",
+      "cold",
+      "reveal",
+      "bind",
+      "noHeal",
+      "untargetable",
+      "blockFly",
+      "noMove",
+      "noSp",
+      "burstLock",
+      "hidden",
+      "noBlock",
+      "tremble",
+      "hitCount",
+      "hitCountArts",
+      "attract",
+      "float",
+      "noDisplace",
+      "isolated",
+      "camou",
+      "liftoff",
+      "selfBound",
+      "healFree",
+      "stealthOff",
+      "exile",
+      "groundbind"
+     ],
+     "triggerRules": [
+      "DEFAULT",
+      "SKILL_RANGE",
+      "ACTIVE_RANGE",
+      "TAKE_DAMAGE",
+      "SP_FULL",
+      "ALWAYS",
+      "CUSTOM_RANGE",
+      "SEARCH",
+      "MLYSS_WTRMAN",
+      "GDGLOW_SKILL_2",
+      "AUTO_STOP",
+      "NEVER",
+      "MANUAL"
+     ],
+     "gridSchema": {
+      "type": "array",
+      "maxItems": 1024,
+      "items": {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": {
+        "type": "integer",
+        "minimum": -64,
+        "maximum": 64
+       }
+      }
+     },
+     "modsSchema": {
+      "type": "object",
+      "properties": {
+       "atkFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "atkPct": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "atkFinal": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "defFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "defPct": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "hpFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "hpPct": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "resFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "aspd": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "batPct": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "blockCnt": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "rangeExtend": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "defIgnoreFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "defIgnorePct": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "resIgnoreFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "resIgnorePct": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "dodgePhys": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "dodgeArts": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "spRecoveryFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "maxTargets": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "taunt": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "hpRegen": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "hpRegenRatio": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "spCostFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "moveFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "massFlat": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "blockRadiusScale": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "atkMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "defMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "hpMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "resMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "moveMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "dmgDealtMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "dmgTakenMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "physTakenMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "artsTakenMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "trueTakenMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "elemTakenMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "elementalTakenMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "healingDealtMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "healingTakenMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "spRecoveryMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "costMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "redeployMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "atkScaleMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "physDealtMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       },
+       "artsDealtMul": {
+        "type": "number",
+        "minimum": -1000000000,
+        "maximum": 1000000000
+       }
+      },
+      "required": [],
+      "additionalProperties": false
+     },
+     "skillSpecSchema": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "enum": [
+         "duration",
+         "ammo",
+         "instant",
+         "charges",
+         "passive",
+         "toggle"
+        ]
+       },
+       "activateOnDeploy": {
+        "type": "boolean"
+       },
+       "duration": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1000000000
+       },
+       "ammo": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100
+       },
+       "spCost": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1000000000
+       },
+       "initSp": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1000000000
+       },
+       "charges": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100
+       },
+       "spType": {
+        "enum": [
+         "time",
+         "attack",
+         "hurt",
+         "none"
+        ]
+       },
+       "trigger": {
+        "anyOf": [
+         {
+          "enum": [
+           "DEFAULT",
+           "SKILL_RANGE",
+           "ACTIVE_RANGE",
+           "TAKE_DAMAGE",
+           "SP_FULL",
+           "ALWAYS",
+           "CUSTOM_RANGE",
+           "SEARCH",
+           "MLYSS_WTRMAN",
+           "GDGLOW_SKILL_2",
+           "AUTO_STOP",
+           "NEVER",
+           "MANUAL"
+          ]
+         },
+         {
+          "type": "object",
+          "properties": {
+           "rule": {
+            "enum": [
+             "DEFAULT",
+             "SKILL_RANGE",
+             "ACTIVE_RANGE",
+             "TAKE_DAMAGE",
+             "SP_FULL",
+             "ALWAYS",
+             "CUSTOM_RANGE",
+             "SEARCH",
+             "MLYSS_WTRMAN",
+             "GDGLOW_SKILL_2",
+             "AUTO_STOP",
+             "NEVER",
+             "MANUAL"
+            ]
+           },
+           "grid": {
+            "type": "array",
+            "maxItems": 1024,
+            "items": {
+             "type": "array",
+             "minItems": 2,
+             "maxItems": 2,
+             "items": {
+              "type": "integer",
+              "minimum": -64,
+              "maximum": 64
+             }
+            }
+           },
+           "allies": {
+            "type": "boolean"
+           },
+           "hpAtMost": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+           },
+           "enemies": {
+            "type": "boolean"
+           }
+          },
+          "required": [
+           "rule"
+          ],
+          "additionalProperties": false
+         }
+        ]
+       },
+       "heal": {
+        "type": "boolean"
+       },
+       "mods": {
+        "type": "object",
+        "properties": {
+         "atkFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "atkPct": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "atkFinal": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "defFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "defPct": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "hpFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "hpPct": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "resFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "aspd": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "batPct": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "blockCnt": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "rangeExtend": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "defIgnoreFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "defIgnorePct": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "resIgnoreFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "resIgnorePct": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "dodgePhys": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "dodgeArts": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "spRecoveryFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "maxTargets": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "taunt": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "hpRegen": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "hpRegenRatio": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "spCostFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "moveFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "massFlat": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "blockRadiusScale": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "atkMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "defMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "hpMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "resMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "moveMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "dmgDealtMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "dmgTakenMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "physTakenMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "artsTakenMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "trueTakenMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "elemTakenMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "elementalTakenMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "healingDealtMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "healingTakenMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "spRecoveryMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "costMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "redeployMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "atkScaleMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "physDealtMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         },
+         "artsDealtMul": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       },
+       "flags": {
+        "type": "object",
+        "properties": {
+         "stun": {
+          "type": "boolean"
+         },
+         "freeze": {
+          "type": "boolean"
+         },
+         "sleep": {
+          "type": "boolean"
+         },
+         "silence": {
+          "type": "boolean"
+         },
+         "disarm": {
+          "type": "boolean"
+         },
+         "stealth": {
+          "type": "boolean"
+         },
+         "invulnerable": {
+          "type": "boolean"
+         },
+         "unblockable": {
+          "type": "boolean"
+         },
+         "levitate": {
+          "type": "boolean"
+         },
+         "fear": {
+          "type": "boolean"
+         },
+         "cold": {
+          "type": "boolean"
+         },
+         "reveal": {
+          "type": "boolean"
+         },
+         "bind": {
+          "type": "boolean"
+         },
+         "noHeal": {
+          "type": "boolean"
+         },
+         "untargetable": {
+          "type": "boolean"
+         },
+         "blockFly": {
+          "type": "boolean"
+         },
+         "noMove": {
+          "type": "boolean"
+         },
+         "noSp": {
+          "type": "boolean"
+         },
+         "burstLock": {
+          "type": "boolean"
+         },
+         "hidden": {
+          "type": "boolean"
+         },
+         "noBlock": {
+          "type": "boolean"
+         },
+         "tremble": {
+          "type": "boolean"
+         },
+         "hitCount": {
+          "type": "boolean"
+         },
+         "hitCountArts": {
+          "type": "boolean"
+         },
+         "attract": {
+          "type": "boolean"
+         },
+         "float": {
+          "type": "boolean"
+         },
+         "noDisplace": {
+          "type": "boolean"
+         },
+         "isolated": {
+          "type": "boolean"
+         },
+         "camou": {
+          "type": "boolean"
+         },
+         "liftoff": {
+          "type": "boolean"
+         },
+         "selfBound": {
+          "type": "boolean"
+         },
+         "healFree": {
+          "type": "boolean"
+         },
+         "stealthOff": {
+          "type": "boolean"
+         },
+         "exile": {
+          "type": "boolean"
+         },
+         "groundbind": {
+          "type": "boolean"
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       },
+       "targeting": {
+        "type": "object",
+        "properties": {
+         "maxTargets": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+         },
+         "rangeGrid": {
+          "type": "array",
+          "maxItems": 1024,
+          "items": {
+           "type": "array",
+           "minItems": 2,
+           "maxItems": 2,
+           "items": {
+            "type": "integer",
+            "minimum": -64,
+            "maximum": 64
+           }
+          }
+         },
+         "rangeExtend": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 64
+         },
+         "priority": {
+          "enum": [
+           "default",
+           "fly",
+           "ranged",
+           "lowDef",
+           "highDef",
+           "lowestHp",
+           "highestHp",
+           "lowestHpRatio",
+           "highestAtk",
+           "boss",
+           "elite",
+           "notBurst",
+           "ground",
+           "heaviest",
+           "nearest",
+           "farthest"
+          ]
+         },
+         "allInRange": {
+          "type": "boolean"
+         },
+         "canHitFly": {
+          "type": "boolean"
+         },
+         "noRangeExtend": {
+          "type": "boolean"
+         },
+         "showOwnRange": {
+          "type": "boolean"
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       },
+       "attack": {
+        "type": "object",
+        "properties": {
+         "dmgType": {
+          "enum": [
+           "phys",
+           "arts",
+           "true",
+           "heal",
+           "elemental"
+          ]
+         },
+         "atkScale": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "healScale": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "splashRadius": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "splashScale": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "hits": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+         },
+         "funnelMul": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "funnelBodyHits": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+         },
+         "projectile": {
+          "enum": [
+           "none",
+           "beam",
+           "arrow",
+           "bolt",
+           "bomb",
+           "lob",
+           "orb",
+           "drone",
+           "boomerang"
+          ]
+         },
+         "maxTargets": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+         },
+         "dmgMul": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000
+         },
+         "chain": {
+          "type": "object",
+          "properties": {
+           "count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+           },
+           "falloff": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+           },
+           "radius": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1000000000
+           },
+           "sluggish": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1000000000
+           }
+          },
+          "required": [],
+          "additionalProperties": false
+         },
+         "heal": {
+          "type": "object",
+          "properties": {
+           "mode": {
+            "enum": [
+             "single",
+             "multi",
+             "chain",
+             "all"
+            ]
+           },
+           "count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+           },
+           "falloff": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+           },
+           "hpAtMost": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+           }
+          },
+          "required": [],
+          "additionalProperties": false
+         },
+         "onHitStatus": {
+          "type": "object",
+          "properties": {
+           "key": {
+            "enum": [
+             "stun",
+             "freeze",
+             "cold",
+             "sleep",
+             "slow",
+             "sluggish",
+             "bind",
+             "fragile",
+             "artsFragile",
+             "physFragile",
+             "elemFragile",
+             "silence",
+             "fear",
+             "tremble",
+             "disarm",
+             "stealth",
+             "camou",
+             "reveal",
+             "invulnerable",
+             "levitate",
+             "groundbind",
+             "palsy",
+             "taunt",
+             "weaken",
+             "resist"
+            ]
+           },
+           "duration": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1000000000
+           },
+           "value": {
+            "type": "number",
+            "minimum": -1000000000,
+            "maximum": 1000000000
+           }
+          },
+          "required": [
+           "key",
+           "duration"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       }
+      },
+      "required": [
+       "kind"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "cases": [
+     {
+      "schema": "grid",
+      "val": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        -64
+       ],
+       [
+        2,
+        64
+       ]
+      ],
+      "out": true
+     },
+     {
+      "schema": "grid",
+      "val": [],
+      "out": true
+     },
+     {
+      "schema": "grid",
+      "val": [
+       [
+        0
+       ]
+      ],
+      "out": false
+     },
+     {
+      "schema": "grid",
+      "val": [
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "out": false
+     },
+     {
+      "schema": "grid",
+      "val": [
+       [
+        0,
+        65
+       ]
+      ],
+      "out": false
+     },
+     {
+      "schema": "grid",
+      "val": [
+       [
+        0,
+        -65
+       ]
+      ],
+      "out": false
+     },
+     {
+      "schema": "grid",
+      "val": [
+       [
+        0,
+        1.5
+       ]
+      ],
+      "out": false
+     },
+     {
+      "schema": "grid",
+      "val": [
+       [
+        0,
+        "1"
+       ]
+      ],
+      "out": false
+     },
+     {
+      "schema": "grid",
+      "val": "x",
+      "out": false
+     },
+     {
+      "schema": "grid",
+      "val": null,
+      "out": false
+     },
+     {
+      "schema": "grid",
+      "val": {},
+      "out": false
+     },
+     {
+      "schema": "mods",
+      "val": {},
+      "out": true
+     },
+     {
+      "schema": "mods",
+      "val": {
+       "atkFlat": 5
+      },
+      "out": true
+     },
+     {
+      "schema": "mods",
+      "val": {
+       "atkFlat": -1000000000
+      },
+      "out": true
+     },
+     {
+      "schema": "mods",
+      "val": {
+       "atkFlat": 1000000001
+      },
+      "out": false
+     },
+     {
+      "schema": "mods",
+      "val": {
+       "atkFlat": "5"
+      },
+      "out": false
+     },
+     {
+      "schema": "mods",
+      "val": {
+       "atkFlat": 1.5
+      },
+      "out": true
+     },
+     {
+      "schema": "mods",
+      "val": {
+       "nope": 1
+      },
+      "out": false
+     },
+     {
+      "schema": "mods",
+      "val": {
+       "__proto__": 1
+      },
+      "out": true
+     },
+     {
+      "schema": "mods",
+      "val": {
+       "toString": "x"
+      },
+      "out": true
+     },
+     {
+      "schema": "mods",
+      "val": null,
+      "out": false
+     },
+     {
+      "schema": "mods",
+      "val": [],
+      "out": false
+     },
+     {
+      "schema": "flags",
+      "val": {},
+      "out": true
+     },
+     {
+      "schema": "flags",
+      "val": {
+       "stun": true
+      },
+      "out": true
+     },
+     {
+      "schema": "flags",
+      "val": {
+       "stun": 1
+      },
+      "out": false
+     },
+     {
+      "schema": "flags",
+      "val": {
+       "nope": true
+      },
+      "out": false
+     },
+     {
+      "schema": "flags",
+      "val": null,
+      "out": false
+     },
+     {
+      "schema": "trigger",
+      "val": "DEFAULT",
+      "out": true
+     },
+     {
+      "schema": "trigger",
+      "val": "MANUAL",
+      "out": true
+     },
+     {
+      "schema": "trigger",
+      "val": "NOPE",
+      "out": false
+     },
+     {
+      "schema": "trigger",
+      "val": {
+       "rule": "DEFAULT"
+      },
+      "out": true
+     },
+     {
+      "schema": "trigger",
+      "val": {
+       "rule": "DEFAULT",
+       "grid": [
+        [
+         0,
+         0
+        ]
+       ],
+       "allies": true,
+       "enemies": false,
+       "hpAtMost": 0.5
+      },
+      "out": true
+     },
+     {
+      "schema": "trigger",
+      "val": {
+       "rule": "DEFAULT",
+       "hpAtMost": 1.5
+      },
+      "out": false
+     },
+     {
+      "schema": "trigger",
+      "val": {
+       "rule": "DEFAULT",
+       "extra": 1
+      },
+      "out": false
+     },
+     {
+      "schema": "trigger",
+      "val": {
+       "rule": "NOPE"
+      },
+      "out": false
+     },
+     {
+      "schema": "trigger",
+      "val": {
+       "grid": [
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      "out": false
+     },
+     {
+      "schema": "trigger",
+      "val": null,
+      "out": false
+     },
+     {
+      "schema": "trigger",
+      "val": 5,
+      "out": false
+     },
+     {
+      "schema": "targeting",
+      "val": {},
+      "out": true
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "maxTargets": 1
+      },
+      "out": true
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "maxTargets": 0
+      },
+      "out": false
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "maxTargets": 100
+      },
+      "out": true
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "maxTargets": 101
+      },
+      "out": false
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "priority": "boss"
+      },
+      "out": true
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "priority": "nope"
+      },
+      "out": false
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      "out": true
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "rangeExtend": 64
+      },
+      "out": true
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "rangeExtend": 65
+      },
+      "out": false
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "allInRange": true
+      },
+      "out": true
+     },
+     {
+      "schema": "targeting",
+      "val": {
+       "allInRange": 1
+      },
+      "out": false
+     },
+     {
+      "schema": "attack",
+      "val": {},
+      "out": true
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "dmgType": "phys"
+      },
+      "out": true
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "dmgType": "nope"
+      },
+      "out": false
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "hits": 1
+      },
+      "out": true
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "hits": 0
+      },
+      "out": false
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "chain": {
+        "count": 2,
+        "falloff": 0.5,
+        "radius": 1,
+        "sluggish": 1
+       }
+      },
+      "out": true
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "chain": {
+        "count": 2,
+        "falloff": 1.5
+       }
+      },
+      "out": false
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "heal": {
+        "mode": "multi",
+        "count": 2
+       }
+      },
+      "out": true
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "heal": {
+        "mode": "nope"
+       }
+      },
+      "out": false
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "onHitStatus": {
+        "key": "stun",
+        "duration": 1
+       }
+      },
+      "out": true
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "onHitStatus": {
+        "key": "stun"
+       }
+      },
+      "out": false
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "onHitStatus": {
+        "key": "nope",
+        "duration": 1
+       }
+      },
+      "out": false
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "onHitStatus": {
+        "key": "stun",
+        "duration": 1,
+        "value": -5
+       }
+      },
+      "out": true
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "projectile": "beam"
+      },
+      "out": true
+     },
+     {
+      "schema": "attack",
+      "val": {
+       "projectile": "nope"
+      },
+      "out": false
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration"
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "nope"
+      },
+      "out": false
+     },
+     {
+      "schema": "skillSpec",
+      "val": {},
+      "out": false
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "duration": 1
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "duration": -1
+      },
+      "out": false
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "ammo": 1
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "ammo": 0
+      },
+      "out": false
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "activateOnDeploy": true
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "activateOnDeploy": 1
+      },
+      "out": false
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "mods": {
+        "atkFlat": 1
+       }
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "mods": {
+        "nope": 1
+       }
+      },
+      "out": false
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "flags": {
+        "stun": true
+       }
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "targeting": {
+        "maxTargets": 1
+       }
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "attack": {
+        "dmgType": "arts"
+       }
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "trigger": "DEFAULT"
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "trigger": {
+        "rule": "ALWAYS"
+       }
+      },
+      "out": true
+     },
+     {
+      "schema": "skillSpec",
+      "val": {
+       "kind": "duration",
+       "extra": 1
+      },
+      "out": false
+     }
+    ],
+    "synthetic": [
+     {
+      "schema": {
+       "type": "string",
+       "minLength": 2,
+       "maxLength": 4
+      },
+      "val": "ab",
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "string",
+       "minLength": 2,
+       "maxLength": 4
+      },
+      "val": "a",
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "string",
+       "minLength": 2,
+       "maxLength": 4
+      },
+      "val": "abcde",
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "string",
+       "pattern": "^[A-Za-z0-9_-]+$"
+      },
+      "val": "a_b-1",
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "string",
+       "pattern": "^[A-Za-z0-9_-]+$"
+      },
+      "val": "a b",
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "string",
+       "pattern": "^[A-Za-z0-9_-]+$"
+      },
+      "val": "ab\n",
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "string",
+       "pattern": "^a$"
+      },
+      "val": "a",
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "string",
+       "pattern": "^a$"
+      },
+      "val": "a\n",
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "null"
+      },
+      "val": null,
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "null"
+      },
+      "val": 0,
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "boolean"
+      },
+      "val": true,
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "boolean"
+      },
+      "val": 1,
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 10
+      },
+      "val": 5,
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 10
+      },
+      "val": 5.5,
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 10
+      },
+      "val": -1,
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "number",
+       "minimum": -1000000000,
+       "maximum": 1000000000
+      },
+      "val": 1000000000,
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "object",
+       "minProperties": 2
+      },
+      "val": {
+       "a": 1,
+       "b": 2
+      },
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "object",
+       "minProperties": 2
+      },
+      "val": {
+       "a": 1
+      },
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "object",
+       "additionalProperties": true,
+       "properties": {
+        "a": {
+         "type": "number"
+        }
+       }
+      },
+      "val": {
+       "a": 1,
+       "b": "x"
+      },
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "object",
+       "additionalProperties": false,
+       "properties": {
+        "a": {
+         "type": "number"
+        }
+       }
+      },
+      "val": {
+       "a": 1,
+       "b": "x"
+      },
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "object",
+       "required": [
+        "a"
+       ]
+      },
+      "val": {
+       "a": 1
+      },
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "object",
+       "required": [
+        "a"
+       ]
+      },
+      "val": {
+       "b": 1
+      },
+      "out": false
+     },
+     {
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "number"
+        }
+       ]
+      },
+      "val": "x",
+      "out": true
+     },
+     {
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "number"
+        }
+       ]
+      },
+      "val": 1,
+      "out": true
+     },
+     {
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "number"
+        }
+       ]
+      },
+      "val": true,
+      "out": false
+     },
+     {
+      "schema": {},
+      "val": "anything",
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 3
+      },
+      "val": [
+       1,
+       2
+      ],
+      "out": true
+     },
+     {
+      "schema": {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 3
+      },
+      "val": [
+       1
+      ],
+      "out": false
+     },
+     {
+      "schema": {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 3
+      },
+      "val": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "out": false
+     }
+    ],
+    "validates": [
+     {
+      "val": null,
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_SKILL_SPEC",
+        "path": "skillSpec",
+        "message": "unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)"
+       }
+      ]
+     },
+     {
+      "val": [],
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_SKILL_SPEC",
+        "path": "skillSpec",
+        "message": "unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)"
+       }
+      ]
+     },
+     {
+      "val": "x",
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_SKILL_SPEC",
+        "path": "skillSpec",
+        "message": "unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)"
+       }
+      ]
+     },
+     {
+      "val": {
+       "kind": "duration"
+      },
+      "path": "skillSpec",
+      "out": []
+     },
+     {
+      "val": {
+       "kind": "duration",
+       "duration": 1
+      },
+      "path": "a.b",
+      "out": []
+     },
+     {
+      "val": {
+       "kind": "nope"
+      },
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_SKILL_SPEC",
+        "path": "skillSpec",
+        "message": "unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)"
+       }
+      ]
+     },
+     {
+      "val": {
+       "kind": "duration",
+       "mods": {
+        "atkFlat": 2000000000
+       }
+      },
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_DATA_NUMBER",
+        "path": "skillSpec.mods.atkFlat",
+        "message": "number must be finite and within ±1e9"
+       },
+       {
+        "code": "PLUGIN_SKILL_SPEC",
+        "path": "skillSpec",
+        "message": "unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)"
+       }
+      ]
+     },
+     {
+      "val": {
+       "kind": "duration",
+       "mods": {
+        "atkFlat": 1,
+        "nope": 2
+       }
+      },
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_SKILL_SPEC",
+        "path": "skillSpec",
+        "message": "unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)"
+       }
+      ]
+     },
+     {
+      "val": {
+       "kind": "duration",
+       "attack": {
+        "onHitStatus": {
+         "key": "stun"
+        }
+       }
+      },
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_SKILL_SPEC",
+        "path": "skillSpec",
+        "message": "unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)"
+       }
+      ]
+     },
+     {
+      "val": {
+       "kind": "duration",
+       "__proto__": {
+        "x": 1
+       }
+      },
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_DATA_PATH",
+        "path": "skillSpec.__proto__",
+        "message": "prototype keys are forbidden"
+       }
+      ]
+     },
+     {
+      "val": {
+       "kind": "duration",
+       "constructor": 1
+      },
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_DATA_PATH",
+        "path": "skillSpec.constructor",
+        "message": "prototype keys are forbidden"
+       }
+      ]
+     },
+     {
+      "val": {
+       "kind": "duration",
+       "attack": {
+        "dmgType": "phys",
+        "nested": {
+         "__proto__": {}
+        }
+       }
+      },
+      "path": "skillSpec",
+      "out": [
+       {
+        "code": "PLUGIN_DATA_PATH",
+        "path": "skillSpec.attack.nested.__proto__",
+        "message": "prototype keys are forbidden"
+       },
+       {
+        "code": "PLUGIN_SKILL_SPEC",
+        "path": "skillSpec",
+        "message": "unknown, missing or ill-typed JSON SkillSpec field (SIM §7.3)"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 960" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff8bf"/><stop offset=".45" stop-color="#da9651"/><stop offset="1" stop-color="#ffe7a6"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fffde4"/><stop offset="1" stop-color="#ffd85a" stop-opacity="0"/></radialGradient>
+ <g id="spark"><circle r="21" fill="url(#glow)"/><path fill="#fffee3" d="M0-18Q1-1 14 0Q1 1 0 18Q-1 1-14 0Q-1-1 0-18"/></g>
+ <path id="drop" d="M0-42V0M0-12L4 0L0 7L-4 0Z" fill="#aeecff" stroke="#c9f4ff"/>
+</defs>
+<g transform="translate(573 40)">
+ <path d="M-104 0Q-60 3-47-16L-23-5L0-32L23-5L47-16Q60 3 104 0L46 10L0 22L-46 10Z" fill="#23366b" stroke="url(#metal)" stroke-width="2"/>
+ <path d="M-56-20L-26-2L-18-17L0-7L18-17L26-2L56-20L37 7Q0 23-37 7Z" fill="url(#metal)"/>
+ <path d="M0-22L14-2L0 18L-14-2Z" fill="#006776" stroke="#fff3a8" stroke-width="2"/>
+ <use href="#spark" y="-2"/><use href="#spark" transform="translate(-55 -20) scale(.48)"/><use href="#spark" transform="translate(55 -20) scale(.48)"/>
+ <path d="M-162 33Q-107 19-42 30M162 33Q107 19 42 30" stroke="#fce69e" fill="none"/>
+</g>
+<use href="#spark" x="347" y="47"/><use href="#spark" x="739" y="187"/>
+<g transform="translate(0 240)">
+ <path d="M484 48Q527 54 573 23Q619 54 662 48L573 64Z" fill="#122649" stroke="#9fbede"/>
+ <path d="M573 19L594 40L577 37L568 46L552 40ZM594 48L573 71L552 48L568 54L578 44Z" fill="#96c8ea" stroke="#e0f5ff"/>
+ <use href="#drop" x="365" y="104"/><use href="#drop" x="388" y="85"/><use href="#drop" x="728" y="102"/><use href="#drop" x="745" y="155"/>
+</g>
+<g transform="translate(573 519)" fill="none" stroke-width="3">
+ <ellipse cx="-19" rx="32" ry="16" transform="rotate(-12)" stroke="#79e3df"/>
+ <ellipse cx="19" rx="32" ry="16" transform="rotate(12)" stroke="#ffe7a5"/>
+ <use href="#spark" x="-35" y="6"/><use href="#spark" x="35" y="6"/>
+</g>
+<g transform="translate(573 759)">
+ <ellipse rx="72" ry="14" fill="none" stroke="#91faff" stroke-width="2" transform="rotate(-12)"/>
+ <use href="#spark" x="58" y="-5"/><use href="#spark" transform="scale(1.5)"/>
+</g>
+</svg>

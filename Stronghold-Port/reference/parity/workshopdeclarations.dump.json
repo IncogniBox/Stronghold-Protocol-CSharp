@@ -1,0 +1,704 @@
+{
+ "checks": [
+  {
+   "name": "workshoppaneldecls",
+   "spec": {
+    "cases": [
+     {
+      "name": "empty",
+      "loaded": {}
+     },
+     {
+      "name": "no-client",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a"
+        }
+       ]
+      }
+     },
+     {
+      "name": "minimal",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "abcdef0123456789",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "root.overlays",
+            "module": "mods/a.js"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "screen",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "screens": [
+           {
+            "id": "s1",
+            "route": "title",
+            "module": "mods/a.js"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "styles",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "mods/a.js",
+            "styles": [
+             "mods/a.css"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "passthrough",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "mods/a.js",
+            "data": [
+             "chess"
+            ],
+            "messages": [
+             "chan"
+            ],
+            "scope": "lobby",
+            "wraps": [
+             {
+              "component": "hud",
+              "mode": "wrap"
+             }
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "order-and-gate",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p2",
+            "slot": "x",
+            "module": "mods/a.js",
+            "order": 2
+           },
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "mods/a.js",
+            "order": 1.5,
+            "gate": ""
+           },
+           {
+            "id": "p3",
+            "slot": "x",
+            "module": "mods/a.js",
+            "gate": "session.x"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "two-packs-sorted",
+      "loaded": {
+       "packs": [
+        {
+         "id": "b",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p",
+            "slot": "x",
+            "module": "mods/b.js",
+            "order": 1
+           }
+          ]
+         }
+        },
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p",
+            "slot": "x",
+            "module": "mods/a.js",
+            "order": 1
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-module",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "mods/nope.js"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "custom-dir",
+      "loaded": {
+       "packs": [
+        {
+         "id": "c",
+         "dir": "/w/c",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "custom.js"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "base-url",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "abcdef0123456789",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "root.overlays",
+            "module": "mods/a.js"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "baseUrl": "/p//"
+     }
+    ]
+   },
+   "out": "[{\"errors\":[],\"panels\":[]},{\"errors\":[],\"panels\":[]},{\"errors\":[],\"panels\":[{\"gate\":null,\"hash\":\"abcdef0123456789\",\"id\":\"p1\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"root.overlays\",\"url\":\"/workshop-panels/a/mods/a.js?v=abcdef012345\"}]},{\"errors\":[],\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"s1\",\"kind\":\"screen\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"route\":\"title\",\"slot\":\"root.overlays\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"}]},{\"errors\":[],\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"p1\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"styles\":[{\"path\":\"mods/a.css\",\"url\":\"/workshop-panels/a/mods/a.css?v=h\"}],\"url\":\"/workshop-panels/a/mods/a.js?v=h\"}]},{\"errors\":[],\"panels\":[{\"data\":[\"chess\"],\"gate\":null,\"hash\":\"h\",\"id\":\"p1\",\"messages\":[\"chan\"],\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"scope\":\"lobby\",\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\",\"wraps\":[{\"component\":\"hud\",\"mode\":\"wrap\"}]}]},{\"errors\":[],\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"p1\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"},{\"gate\":\"session.x\",\"hash\":\"h\",\"id\":\"p3\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"},{\"gate\":null,\"hash\":\"h\",\"id\":\"p2\",\"module\":\"mods/a.js\",\"order\":0x4000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"}]},{\"errors\":[],\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"p\",\"module\":\"mods/a.js\",\"order\":0x3ff0000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"},{\"gate\":null,\"hash\":\"h\",\"id\":\"p\",\"module\":\"mods/b.js\",\"order\":0x3ff0000000000000,\"pack\":\"b\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/b/mods/b.js?v=h\"}]},{\"errors\":[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"id\":\"p1\",\"pack\":\"a\",\"reason\":\"client.panels[\\\"p1\\\"].module \\\"mods/nope.js\\\" is declared in pack.json but is not a readable file inside the pack\"}],\"panels\":[]},{\"errors\":[],\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"p1\",\"module\":\"custom.js\",\"order\":0x0000000000000000,\"pack\":\"c\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/c/custom.js?v=h\"}]},{\"errors\":[],\"panels\":[{\"gate\":null,\"hash\":\"abcdef0123456789\",\"id\":\"p1\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"root.overlays\",\"url\":\"/p/a/mods/a.js?v=abcdef012345\"}]}]"
+  },
+  {
+   "name": "workshopthemedecls",
+   "spec": {
+    "cases": [
+     {
+      "name": "none",
+      "loaded": {}
+     },
+     {
+      "name": "one",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "client": {
+          "theme": {
+           "vars": {
+            "--a": "#111"
+           }
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "conflict",
+      "loaded": {
+       "packs": [
+        {
+         "id": "b",
+         "client": {
+          "theme": {
+           "vars": {
+            "--a": "#222"
+           }
+          }
+         }
+        },
+        {
+         "id": "a",
+         "client": {
+          "theme": {
+           "vars": {
+            "--a": "#111"
+           }
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "empty-vars",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "client": {
+          "theme": {
+           "vars": {}
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-theme-shape",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "client": {
+          "theme": "x"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "vars-not-plain",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "client": {
+          "theme": {
+           "vars": []
+          }
+         }
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "out": "[{\"errors\":[],\"theme\":null},{\"errors\":[],\"theme\":{\"vars\":{\"--a\":\"#111\"}}},{\"errors\":[{\"code\":\"CLIENT_THEME_VAR_TAKEN\",\"name\":\"--a\",\"pack\":\"b\",\"reason\":\"client.theme.vars[\\\"--a\\\"] is already written by pack \\\"a\\\" — the pack with the smaller id keeps it (DESIGN §28.3); rename the variable, or let \\\"a\\\" drop it\"}],\"theme\":{\"vars\":{\"--a\":\"#111\"}}},{\"errors\":[],\"theme\":null},{\"errors\":[],\"theme\":null},{\"errors\":[],\"theme\":null}]"
+  },
+  {
+   "name": "workshopmoddecls",
+   "spec": {
+    "cases": [
+     {
+      "name": "empty",
+      "loaded": {}
+     },
+     {
+      "name": "no-client",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a"
+        }
+       ]
+      }
+     },
+     {
+      "name": "minimal",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "abcdef0123456789",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "root.overlays",
+            "module": "mods/a.js"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "screen",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "screens": [
+           {
+            "id": "s1",
+            "route": "title",
+            "module": "mods/a.js"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "styles",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "mods/a.js",
+            "styles": [
+             "mods/a.css"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "passthrough",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "mods/a.js",
+            "data": [
+             "chess"
+            ],
+            "messages": [
+             "chan"
+            ],
+            "scope": "lobby",
+            "wraps": [
+             {
+              "component": "hud",
+              "mode": "wrap"
+             }
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "order-and-gate",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p2",
+            "slot": "x",
+            "module": "mods/a.js",
+            "order": 2
+           },
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "mods/a.js",
+            "order": 1.5,
+            "gate": ""
+           },
+           {
+            "id": "p3",
+            "slot": "x",
+            "module": "mods/a.js",
+            "gate": "session.x"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "two-packs-sorted",
+      "loaded": {
+       "packs": [
+        {
+         "id": "b",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p",
+            "slot": "x",
+            "module": "mods/b.js",
+            "order": 1
+           }
+          ]
+         }
+        },
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p",
+            "slot": "x",
+            "module": "mods/a.js",
+            "order": 1
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "bad-module",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "mods/nope.js"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "custom-dir",
+      "loaded": {
+       "packs": [
+        {
+         "id": "c",
+         "dir": "/w/c",
+         "hash": "h",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "x",
+            "module": "custom.js"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "base-url",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "hash": "abcdef0123456789",
+         "client": {
+          "panels": [
+           {
+            "id": "p1",
+            "slot": "root.overlays",
+            "module": "mods/a.js"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "baseUrl": "/p//"
+     }
+    ]
+   },
+   "out": "[{\"panels\":[],\"theme\":null},{\"panels\":[],\"theme\":null},{\"panels\":[{\"gate\":null,\"hash\":\"abcdef0123456789\",\"id\":\"p1\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"root.overlays\",\"url\":\"/workshop-panels/a/mods/a.js?v=abcdef012345\"}],\"theme\":null},{\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"s1\",\"kind\":\"screen\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"route\":\"title\",\"slot\":\"root.overlays\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"}],\"theme\":null},{\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"p1\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"styles\":[{\"path\":\"mods/a.css\",\"url\":\"/workshop-panels/a/mods/a.css?v=h\"}],\"url\":\"/workshop-panels/a/mods/a.js?v=h\"}],\"theme\":null},{\"panels\":[{\"data\":[\"chess\"],\"gate\":null,\"hash\":\"h\",\"id\":\"p1\",\"messages\":[\"chan\"],\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"scope\":\"lobby\",\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\",\"wraps\":[{\"component\":\"hud\",\"mode\":\"wrap\"}]}],\"theme\":null},{\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"p1\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"},{\"gate\":\"session.x\",\"hash\":\"h\",\"id\":\"p3\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"},{\"gate\":null,\"hash\":\"h\",\"id\":\"p2\",\"module\":\"mods/a.js\",\"order\":0x4000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"}],\"theme\":null},{\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"p\",\"module\":\"mods/a.js\",\"order\":0x3ff0000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/a/mods/a.js?v=h\"},{\"gate\":null,\"hash\":\"h\",\"id\":\"p\",\"module\":\"mods/b.js\",\"order\":0x3ff0000000000000,\"pack\":\"b\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/b/mods/b.js?v=h\"}],\"theme\":null},{\"panels\":[],\"theme\":null},{\"panels\":[{\"gate\":null,\"hash\":\"h\",\"id\":\"p1\",\"module\":\"custom.js\",\"order\":0x0000000000000000,\"pack\":\"c\",\"requires\":[],\"slot\":\"x\",\"url\":\"/workshop-panels/c/custom.js?v=h\"}],\"theme\":null},{\"panels\":[{\"gate\":null,\"hash\":\"abcdef0123456789\",\"id\":\"p1\",\"module\":\"mods/a.js\",\"order\":0x0000000000000000,\"pack\":\"a\",\"requires\":[],\"slot\":\"root.overlays\",\"url\":\"/workshop-panels/a/mods/a.js?v=abcdef012345\"}],\"theme\":null}]"
+  },
+  {
+   "name": "workshopdropdispatch",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-hooks",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a"
+        },
+        {
+         "id": "b"
+        }
+       ]
+      }
+     },
+     {
+      "name": "removes-one",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a"
+        },
+        {
+         "id": "b"
+        }
+       ],
+       "errors": [
+        {
+         "pack": "z",
+         "reason": "old"
+        }
+       ]
+      },
+      "hooks": [
+       {
+        "pack": "b",
+        "code": "PREDISPATCH_BAD_MODULE",
+        "reason": "nope"
+       }
+      ]
+     },
+     {
+      "name": "first-code-wins",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a"
+        }
+       ]
+      },
+      "hooks": [
+       {
+        "pack": "a",
+        "code": "X",
+        "reason": "first"
+       },
+       {
+        "pack": "a",
+        "code": "Y",
+        "reason": "second"
+       }
+      ]
+     },
+     {
+      "name": "defaults",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a"
+        }
+       ]
+      },
+      "hooks": [
+       {
+        "pack": "a"
+       }
+      ]
+     },
+     {
+      "name": "ignores-non-string-pack",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a"
+        }
+       ]
+      },
+      "hooks": [
+       {
+        "pack": 5,
+        "code": "X"
+       },
+       {
+        "pack": ""
+       }
+      ]
+     }
+    ]
+   },
+   "out": "[{\"errors\":[],\"packs\":[{\"id\":\"a\"},{\"id\":\"b\"}],\"removed\":[]},{\"errors\":[{\"pack\":\"z\",\"reason\":\"old\"},{\"pack\":\"b\",\"reason\":\"PREDISPATCH_BAD_MODULE: nope\"}],\"packs\":[{\"id\":\"a\"}],\"removed\":[{\"code\":\"PREDISPATCH_BAD_MODULE\",\"pack\":\"b\",\"reason\":\"nope\"}]},{\"errors\":[{\"pack\":\"a\",\"reason\":\"X: first\"}],\"packs\":[],\"removed\":[{\"code\":\"X\",\"pack\":\"a\",\"reason\":\"first\"}]},{\"errors\":[{\"pack\":\"a\",\"reason\":\"PREDISPATCH_UNAVAILABLE: \"}],\"packs\":[],\"removed\":[{\"code\":\"PREDISPATCH_UNAVAILABLE\",\"pack\":\"a\",\"reason\":\"\"}]},{\"errors\":[],\"packs\":[{\"id\":\"a\"}],\"removed\":[]}]"
+  }
+ ]
+}

@@ -1,0 +1,1824 @@
+{
+ "items": [
+  {
+   "name": "case.gates",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[],\"logLen\":0x0000000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[],\"seq\":0x0000000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"TEST_FORBIDDEN\"}}]}"
+  },
+  {
+   "name": "case.gates-host",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"funds\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"NOT_HOST\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"NOT_HOST\"}}]}"
+  },
+  {
+   "name": "case.gates-spectator",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"funds\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"SPECTATOR\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"SPECTATOR\"}}]}"
+  },
+  {
+   "name": "case.gates-shape",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4020000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"funds\",0x4018000000000000],[\"invalid\",0x3ff0000000000000],[\"phase\",0x3ff0000000000000]],\"seq\":0x4020000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"BAD_MSG\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"BAD_MSG\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4008000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"invalid\",\"code\":\"BAD_MSG\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4010000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4014000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4018000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"BAD_MSG\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x401c000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4020000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"oversize\":\"BAD_TARGET\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"oversize\":\"BAD_MSG\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"extra\":0x3ff0000000000000,\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"msg\":{\"cmd\":\"nope\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"msg\":{\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"amount\":0xbff0000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000,\"x\":0x3ff0000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_MSG\"}},{\"msg\":{\"args\":{\"name\":\"nope\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.quiet",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4000000000000000,\"phase\":\"COMBAT\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"funds\",0x3ff0000000000000],[\"lp\",0x3ff0000000000000]],\"seq\":0x4000000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"value\":0x4008000000000000},\"at\":0x408f400000000000,\"cmd\":\"lp\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}},{\"msg\":{\"args\":{\"value\":0x4008000000000000},\"cmd\":\"lp\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.quiet-field",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4000000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"funds\",0x3ff0000000000000],[\"strategy\",0x3ff0000000000000]],\"seq\":0x4000000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"id\":\"band_bldsk\"},\"at\":0x408f400000000000,\"cmd\":\"strategy\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}},{\"msg\":{\"args\":{\"id\":\"band_bldsk\"},\"cmd\":\"strategy\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.funds-lp-bond",
+   "want": "{\"final\":{\"actions\":0x4010000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"addFunds\",0x4020000000000000,\"test\"],[\"markPublic\"],[\"dirty\"],[\"markPrivate\",\"p0\"],[\"markPublic\"],[\"addLayers\",\"yanShip\",0x4008000000000000,\"test\",0x4008000000000000],[\"markPublic\"],[\"markPublic\"],[\"recompute\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x401c000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{\"yanShip\":0x4000000000000000},\"funds\":0x4026000000000000,\"hand\":[],\"layers\":{\"yanShip\":0x4014000000000000},\"lp\":0x4010000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"bond\",0x4014000000000000],[\"funds\",0x3ff0000000000000],[\"lp\",0x3ff0000000000000]],\"seq\":0x401c000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"amount\":0x4026000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"value\":0x4010000000000000},\"at\":0x408f400000000000,\"cmd\":\"lp\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"id\":\"yanShip\",\"layers\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"bond\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4008000000000000},{\"args\":{\"id\":\"yanShip\",\"layers\":0x4008000000000000},\"at\":0x408f400000000000,\"cmd\":\"bond\",\"code\":\"BAD_TARGET\",\"detail\":\"layers\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4010000000000000},{\"args\":{\"count\":0x4000000000000000,\"id\":\"yanShip\",\"layers\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"bond\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4014000000000000},{\"args\":{\"count\":0x3ff0000000000000,\"id\":\"yanShip\",\"layers\":0x4010000000000000},\"at\":0x408f400000000000,\"cmd\":\"bond\",\"code\":\"BAD_TARGET\",\"detail\":\"layers\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4018000000000000},{\"args\":{\"id\":\"bond_nope\",\"layers\":0x3ff0000000000000},\"at\":0x408f400000000000,\"cmd\":\"bond\",\"code\":\"BAD_TARGET\",\"detail\":\"bond\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x401c000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"amount\":0x4026000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"value\":0x4010000000000000},\"cmd\":\"lp\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"id\":\"yanShip\",\"layers\":0x4014000000000000},\"cmd\":\"bond\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"id\":\"yanShip\",\"layers\":0x4008000000000000},\"cmd\":\"bond\",\"t\":\"g.test\"},\"res\":{\"detail\":\"layers\",\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"count\":0x4000000000000000,\"id\":\"yanShip\",\"layers\":0x4014000000000000},\"cmd\":\"bond\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"count\":0x3ff0000000000000,\"id\":\"yanShip\",\"layers\":0x4010000000000000},\"cmd\":\"bond\",\"t\":\"g.test\"},\"res\":{\"detail\":\"layers\",\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"id\":\"bond_nope\",\"layers\":0x3ff0000000000000},\"cmd\":\"bond\",\"t\":\"g.test\"},\"res\":{\"detail\":\"bond\",\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.bond-cap",
+   "want": "{\"final\":{\"actions\":0x4000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"addLayers\",\"yanShip\",0x3ff0000000000000,\"test\",0x3ff0000000000000],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4008000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{\"yanShip\":0x408f380000000000},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"bond\",0x4008000000000000]],\"seq\":0x4008000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"id\":\"yanShip\",\"layers\":0x408f380000000000},\"at\":0x408f400000000000,\"cmd\":\"bond\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"id\":\"yanShip\",\"layers\":0x408f380000000000},\"at\":0x408f400000000000,\"cmd\":\"bond\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"bond\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4008000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"id\":\"yanShip\",\"layers\":0x408f380000000000},\"cmd\":\"bond\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"id\":\"yanShip\",\"layers\":0x408f380000000000},\"cmd\":\"bond\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"id\":\"yanShip\",\"layers\":0x408f600000000000},\"cmd\":\"bond\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.strategy-level",
+   "want": "{\"final\":{\"actions\":0x4008000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"bandTaken\",\"band_bldsk\",\"p0\"],[\"dirty\"],[\"markPrivate\",\"p0\"],[\"markPublic\"],[\"markPublic\"],[\"bandTaken\",\"band_bldsk\",\"p0\"],[\"dirty\"],[\"markPrivate\",\"p0\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"levelUp\"],[\"markPublic\"]],\"logLen\":0x4010000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x403c000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"level\",0x3ff0000000000000],[\"strategy\",0x4008000000000000]],\"seq\":0x4010000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"id\":\"band_bldsk\"},\"at\":0x408f400000000000,\"cmd\":\"strategy\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"id\":\"band_bldsk\",\"resetLp\":true},\"at\":0x408f400000000000,\"cmd\":\"strategy\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"id\":\"band_nope\"},\"at\":0x408f400000000000,\"cmd\":\"strategy\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4008000000000000},{\"args\":{},\"at\":0x408f400000000000,\"cmd\":\"level\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4010000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"id\":\"band_bldsk\"},\"cmd\":\"strategy\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"id\":\"band_bldsk\",\"resetLp\":true},\"cmd\":\"strategy\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"id\":\"band_nope\"},\"cmd\":\"strategy\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{},\"cmd\":\"level\",\"t\":\"g.test\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.strategy-draft",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"pickBand\",\"p0\",\"band_bldsk\"],[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"BAND_DRAFT\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"strategy\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"id\":\"band_bldsk\",\"resetLp\":true},\"at\":0x408f400000000000,\"cmd\":\"strategy\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"id\":\"band_bldsk\",\"resetLp\":true},\"cmd\":\"strategy\",\"t\":\"g.test\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.strategy-taken",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"bandTaken\",\"band_bldsk\",\"p0\"],[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"strategy\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"id\":\"band_bldsk\"},\"at\":0x408f400000000000,\"cmd\":\"strategy\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"id\":\"band_bldsk\"},\"cmd\":\"strategy\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.grant-chess",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"acquireChess\",\"chess_char_1_01_a\",\"grant\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4008000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"chess\",0x4008000000000000]],\"seq\":0x4008000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"id\":\"chess_char_1_01_a\"},\"at\":0x408f400000000000,\"cmd\":\"chess\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"id\":\"chess_nope\"},\"at\":0x408f400000000000,\"cmd\":\"chess\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"id\":\"chess_nope\"},\"at\":0x408f400000000000,\"cmd\":\"chess\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4008000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"id\":\"chess_char_1_01_a\"},\"cmd\":\"chess\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"id\":\"chess_nope\"},\"cmd\":\"chess\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"id\":\"chess_nope\"},\"cmd\":\"chess\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.grant-item",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"acquireItem\",\"chess_item_1_01_e_a\",\"grant\",true],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4000000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"item\",0x4000000000000000]],\"seq\":0x4000000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"id\":\"chess_item_1_01_e_a\"},\"at\":0x408f400000000000,\"cmd\":\"item\",\"code\":\"SOLD_OUT\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"id\":\"item_nope\"},\"at\":0x408f400000000000,\"cmd\":\"item\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"id\":\"chess_item_1_01_e_a\"},\"cmd\":\"item\",\"t\":\"g.test\"},\"res\":{\"error\":\"SOLD_OUT\"}},{\"msg\":{\"args\":{\"id\":\"item_nope\"},\"cmd\":\"item\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.grant-token",
+   "want": "{\"final\":{\"actions\":0x4000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"newPiece\",\"token\",\"token_10000_silent_healrb\",0x3ff0000000000000,0x401c000000000000],[\"stow\",\"token_10000_silent_healrb\",true],[\"dirty\"],[\"markPublic\"],[\"newPiece\",\"token\",\"token_10000_silent_healrb\",0x3ff0000000000000,0x401c000000000000],[\"stow\",\"token_10000_silent_healrb\",true],[\"dirty\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4010000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[{\"id\":\"token_10000_silent_healrb\",\"kind\":\"token\",\"uid\":0x4069000000000000},{\"id\":\"token_10000_silent_healrb\",\"kind\":\"token\",\"uid\":0x4069000000000000}],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"token\",0x4010000000000000]],\"seq\":0x4010000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"id\":\"token_10000_silent_healrb\",\"ownerUid\":0x401c000000000000},\"at\":0x408f400000000000,\"cmd\":\"token\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"id\":\"token_10000_silent_healrb\",\"ownerUid\":0x401c000000000000},\"at\":0x408f400000000000,\"cmd\":\"token\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"id\":\"tk_nope\",\"ownerUid\":0x401c000000000000},\"at\":0x408f400000000000,\"cmd\":\"token\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4008000000000000},{\"args\":{\"id\":\"token_10000_silent_healrb\",\"ownerUid\":0x4020000000000000},\"at\":0x408f400000000000,\"cmd\":\"token\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4010000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"id\":\"token_10000_silent_healrb\",\"ownerUid\":0x401c000000000000},\"cmd\":\"token\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"id\":\"token_10000_silent_healrb\",\"ownerUid\":0x401c000000000000},\"cmd\":\"token\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"id\":\"tk_nope\",\"ownerUid\":0x401c000000000000},\"cmd\":\"token\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"id\":\"token_10000_silent_healrb\",\"ownerUid\":0x4020000000000000},\"cmd\":\"token\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.bounty",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"addBounty\",\"p0\",{\"coin\":0x0000000000000000,\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1000_gopro_2\",\"name\":\"猎狗pro\",\"payout\":\"kill\",\"rounds\":0x3ff0000000000000}],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4008000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"bounty\",0x4008000000000000]],\"seq\":0x4008000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"enemyKey\":\"enemy_1000_gopro_2\"},\"at\":0x408f400000000000,\"cmd\":\"bounty\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"enemyKey\":\"enemy_none\"},\"at\":0x408f400000000000,\"cmd\":\"bounty\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"enemyKey\":\"enemy_nope\"},\"at\":0x408f400000000000,\"cmd\":\"bounty\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4008000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"enemyKey\":\"enemy_1000_gopro_2\"},\"cmd\":\"bounty\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"enemyKey\":\"enemy_none\"},\"cmd\":\"bounty\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"enemyKey\":\"enemy_nope\"},\"cmd\":\"bounty\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.round",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"eliminateBroken\"],[\"setDeadline\",0x0000000000000000,false,false],[\"startRound\",0x4008000000000000],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4000000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"round\",0x4000000000000000]],\"seq\":0x4000000000000000,\"startedRounds\":[0x4008000000000000],\"teamLp\":null,\"testLog\":[{\"args\":{\"round\":0x4008000000000000},\"at\":0x408f400000000000,\"cmd\":\"round\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"round\":0x4058c00000000000},\"at\":0x408f400000000000,\"cmd\":\"round\",\"code\":\"BAD_TARGET\",\"detail\":\"round|{\\\"hi\\\":15}\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"round\":0x4008000000000000},\"cmd\":\"round\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"round\":0x4058c00000000000},\"cmd\":\"round\",\"t\":\"g.test\"},\"res\":{\"detail\":\"round|{\\\"hi\\\":15}\",\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.round-no-band",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"round\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"round\":0x4008000000000000},\"at\":0x408f400000000000,\"cmd\":\"round\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"round\":0x4008000000000000},\"cmd\":\"round\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.phase",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":{\"seconds\":0x4014000000000000,\"silent\":false},\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":{\"seconds\":0x4014000000000000,\"silent\":false},\"log\":[[\"markPublic\"],[\"setDeadline\",0x0000000000000000,false,false],[\"enterPrep\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4010000000000000,\"phase\":\"ROUND_START\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"phase\",0x4010000000000000]],\"seq\":0x4010000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"name\":\"sp\"},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"name\":\"prep\"},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"name\":\"battleCheck\"},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4008000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4010000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"name\":\"sp\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}},{\"msg\":{\"args\":{\"name\":\"prep\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"name\":\"battleCheck\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}},{\"msg\":{\"args\":{\"name\":\"nope\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.phase-battlecheck",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"finishBandDraft\"],[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"BAND_DRAFT\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"phase\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"name\":\"battleCheck\"},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"name\":\"battleCheck\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.phase-spdraft",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"SP_DRAFT\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"phase\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"name\":\"prep\"},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"name\":\"prep\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.phase-spdraft-done",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"finishSpDraft\"],[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"SP_DRAFT\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"phase\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"name\":\"prep\"},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"name\":\"prep\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.phase-combat",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"prepDeadline\"],[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"phase\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"name\":\"combat\"},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"name\":\"combat\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.advance",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"heldFn\"],[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"SETTLE\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"phase\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"name\":\"advance\"},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"name\":\"advance\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.advance-none",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"SETTLE\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"phase\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"name\":\"advance\"},\"at\":0x408f400000000000,\"cmd\":\"phase\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"name\":\"advance\"},\"cmd\":\"phase\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.timers",
+   "want": "{\"final\":{\"actions\":0x4008000000000000,\"armed\":{\"seconds\":0x4010000000000000,\"silent\":true},\"bossHp\":null,\"deadline\":0x40b3880000000000,\"held\":null,\"log\":[[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"setDeadline\",0x4010000000000000,true,true],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4008000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"timers\",0x4008000000000000]],\"seq\":0x4008000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"on\":true},\"at\":0x408f400000000000,\"cmd\":\"timers\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"on\":false},\"at\":0x408f400000000000,\"cmd\":\"timers\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"on\":true},\"at\":0x408f400000000000,\"cmd\":\"timers\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4008000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"on\":true},\"cmd\":\"timers\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"on\":false},\"cmd\":\"timers\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"on\":true},\"cmd\":\"timers\",\"t\":\"g.test\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.timers-phase",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"COMBAT\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"timers\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"on\":false},\"at\":0x408f400000000000,\"cmd\":\"timers\",\"code\":\"WRONG_PHASE\",\"detail\":\"timers\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"on\":false},\"cmd\":\"timers\",\"t\":\"g.test\"},\"res\":{\"detail\":\"timers\",\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.shop",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4000000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"shop\",0x4000000000000000]],\"seq\":0x4000000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"shop\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"slots\":[{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\"},{\"id\":\"chess_item_1_01_e_a\",\"kind\":\"item\"}]},\"at\":0x408f400000000000,\"cmd\":\"shop\",\"code\":\"BAD_TARGET\",\"detail\":\"shop|{\\\"chess\\\":4,\\\"item\\\":1}\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"slots\":[]},\"cmd\":\"shop\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"slots\":[{\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\"},{\"id\":\"chess_item_1_01_e_a\",\"kind\":\"item\"}]},\"cmd\":\"shop\",\"t\":\"g.test\"},\"res\":{\"detail\":\"shop|{\\\"chess\\\":4,\\\"item\\\":1}\",\"error\":\"BAD_TARGET\"}}]}"
+  },
+  {
+   "name": "case.hp",
+   "want": "{\"final\":{\"actions\":0x4000000000000000,\"armed\":null,\"bossHp\":0x0000000000000000,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"broadcastPool\",true],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"broadcastPool\",true],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4008000000000000,\"phase\":\"FINAL_ASSAULT\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"hp\",0x4008000000000000]],\"seq\":0x4008000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"value\":0x4062c00000000000},\"at\":0x408f400000000000,\"cmd\":\"hp\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"value\":0x406f400000000000},\"at\":0x408f400000000000,\"cmd\":\"hp\",\"code\":\"BAD_TARGET\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"value\":0x0000000000000000},\"at\":0x408f400000000000,\"cmd\":\"hp\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4008000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"value\":0x4062c00000000000},\"cmd\":\"hp\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"value\":0x406f400000000000},\"cmd\":\"hp\",\"t\":\"g.test\"},\"res\":{\"error\":\"BAD_TARGET\"}},{\"msg\":{\"args\":{\"value\":0x0000000000000000},\"cmd\":\"hp\",\"t\":\"g.test\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.hp-none",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"hp\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"value\":0x4024000000000000},\"at\":0x408f400000000000,\"cmd\":\"hp\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"value\":0x4024000000000000},\"cmd\":\"hp\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.teamLp",
+   "want": "{\"final\":{\"actions\":0x3ff0000000000000,\"armed\":null,\"bossHp\":0x4014000000000000,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"broadcastPool\",true],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"SETTLE\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"teamLp\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":0x401c000000000000,\"testLog\":[{\"args\":{\"value\":0x401c000000000000},\"at\":0x408f400000000000,\"cmd\":\"teamLp\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"value\":0x401c000000000000},\"cmd\":\"teamLp\",\"t\":\"g.test\"},\"res\":{\"ok\":true}}]}"
+  },
+  {
+   "name": "case.teamLp-none",
+   "want": "{\"final\":{\"actions\":0x0000000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"markPublic\"]],\"logLen\":0x3ff0000000000000,\"phase\":\"SETTLE\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x0000000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"teamLp\",0x3ff0000000000000]],\"seq\":0x3ff0000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"value\":0x401c000000000000},\"at\":0x408f400000000000,\"cmd\":\"teamLp\",\"code\":\"WRONG_PHASE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"value\":0x401c000000000000},\"cmd\":\"teamLp\",\"t\":\"g.test\"},\"res\":{\"error\":\"WRONG_PHASE\"}}]}"
+  },
+  {
+   "name": "case.rate",
+   "want": "{\"final\":{\"actions\":0x4020000000000000,\"armed\":null,\"bossHp\":null,\"deadline\":0x0000000000000000,\"held\":null,\"log\":[[\"addFunds\",0x4014000000000000,\"test\"],[\"markPublic\"],[\"addFunds\",0x0000000000000000,\"test\"],[\"markPublic\"],[\"addFunds\",0x0000000000000000,\"test\"],[\"markPublic\"],[\"addFunds\",0x0000000000000000,\"test\"],[\"markPublic\"],[\"addFunds\",0x0000000000000000,\"test\"],[\"markPublic\"],[\"addFunds\",0x0000000000000000,\"test\"],[\"markPublic\"],[\"addFunds\",0x0000000000000000,\"test\"],[\"markPublic\"],[\"addFunds\",0x0000000000000000,\"test\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"]],\"logLen\":0x4024000000000000,\"phase\":\"PREP\",\"player\":{\"bandId\":\"band_bldsk\",\"bondCountBonus\":{},\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"lp\":0x4024000000000000,\"shopLevel\":0x4008000000000000,\"temp\":[],\"testShopNext\":null},\"rate\":[[\"funds\",0x4020000000000000]],\"seq\":0x4024000000000000,\"startedRounds\":[],\"teamLp\":null,\"testLog\":[{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4008000000000000},{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4010000000000000},{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4014000000000000},{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4018000000000000},{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x401c000000000000},{\"args\":{\"amount\":0x4014000000000000},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x4020000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"RATE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4022000000000000},{\"args\":{\"rejected\":true},\"at\":0x408f400000000000,\"cmd\":\"funds\",\"code\":\"RATE\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4024000000000000}],\"testTimers\":true,\"timers\":[]},\"results\":[{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"ok\":true}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"RATE\"}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"res\":{\"error\":\"RATE\"}}]}"
+  }
+ ],
+ "probes": {
+  "gd": {
+   "tokenChess": "chess_char_2_02_a",
+   "tokenId": "token_10000_silent_healrb",
+   "itemId": "chess_item_1_01_e_a",
+   "bandId": "band_bldsk",
+   "bondId": "yanShip",
+   "enemyKey": "enemy_1000_gopro_2",
+   "inactiveEnemy": "enemy_none",
+   "plainChess": "chess_char_1_01_a",
+   "goldenChess": null,
+   "cap": 999
+  },
+  "cases": [
+   {
+    "name": "gates",
+    "test": false,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     }
+    ]
+   },
+   {
+    "name": "gates-host",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "pX",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     }
+    ]
+   },
+   {
+    "name": "gates-spectator",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": true,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     }
+    ]
+   },
+   {
+    "name": "gates-shape",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      },
+      "oversize": "BAD_TARGET"
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      },
+      "oversize": "BAD_MSG"
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      },
+      "extra": 1
+     },
+     {
+      "t": "g.test",
+      "cmd": "nope"
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds"
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": -1
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5,
+       "x": 1
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "nope"
+      }
+     }
+    ]
+   },
+   {
+    "name": "quiet",
+    "test": true,
+    "phase": "COMBAT",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "lp",
+      "args": {
+       "value": 3
+      }
+     }
+    ]
+   },
+   {
+    "name": "quiet-field",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [
+     {
+      "live": true
+     }
+    ],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "strategy",
+      "args": {
+       "id": "band_bldsk"
+      }
+     }
+    ]
+   },
+   {
+    "name": "funds-lp-bond",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 3,
+    "lp": 7,
+    "bandId": "band_bldsk",
+    "layers": {
+     "yanShip": 2
+    },
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 11
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "lp",
+      "args": {
+       "value": 4
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "bond",
+      "args": {
+       "id": "yanShip",
+       "layers": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "bond",
+      "args": {
+       "id": "yanShip",
+       "layers": 3
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "bond",
+      "args": {
+       "id": "yanShip",
+       "layers": 5,
+       "count": 2
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "bond",
+      "args": {
+       "id": "yanShip",
+       "layers": 4,
+       "count": 1
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "bond",
+      "args": {
+       "id": "bond_nope",
+       "layers": 1
+      }
+     }
+    ]
+   },
+   {
+    "name": "bond-cap",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {
+     "yanShip": 998
+    },
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "bond",
+      "args": {
+       "id": "yanShip",
+       "layers": 999
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "bond",
+      "args": {
+       "id": "yanShip",
+       "layers": 999
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "bond",
+      "args": {
+       "id": "yanShip",
+       "layers": 1004
+      }
+     }
+    ]
+   },
+   {
+    "name": "strategy-level",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "strategy",
+      "args": {
+       "id": "band_bldsk"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "strategy",
+      "args": {
+       "id": "band_bldsk",
+       "resetLp": true
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "strategy",
+      "args": {
+       "id": "band_nope"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "level",
+      "args": {}
+     }
+    ]
+   },
+   {
+    "name": "strategy-draft",
+    "test": true,
+    "phase": "BAND_DRAFT",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": {
+     "picks": {}
+    },
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "strategy",
+      "args": {
+       "id": "band_bldsk",
+       "resetLp": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "strategy-taken",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [
+     "band_bldsk"
+    ],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "strategy",
+      "args": {
+       "id": "band_bldsk"
+      }
+     }
+    ]
+   },
+   {
+    "name": "grant-chess",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "chess",
+      "args": {
+       "id": "chess_char_1_01_a"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "chess",
+      "args": {
+       "id": "chess_nope"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "chess",
+      "args": {
+       "id": "chess_nope"
+      }
+     }
+    ]
+   },
+   {
+    "name": "grant-item",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [
+     "chess_item_1_01_e_a"
+    ],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "item",
+      "args": {
+       "id": "chess_item_1_01_e_a"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "item",
+      "args": {
+       "id": "item_nope"
+      }
+     }
+    ]
+   },
+   {
+    "name": "grant-token",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [
+     {
+      "uid": 7,
+      "kind": "chess",
+      "id": "chess_char_2_02_a",
+      "count": 1
+     }
+    ],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "token",
+      "args": {
+       "id": "token_10000_silent_healrb",
+       "ownerUid": 7
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "token",
+      "args": {
+       "id": "token_10000_silent_healrb",
+       "ownerUid": 7
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "token",
+      "args": {
+       "id": "tk_nope",
+       "ownerUid": 7
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "token",
+      "args": {
+       "id": "token_10000_silent_healrb",
+       "ownerUid": 8
+      }
+     }
+    ]
+   },
+   {
+    "name": "bounty",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "bounty",
+      "args": {
+       "enemyKey": "enemy_1000_gopro_2"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "bounty",
+      "args": {
+       "enemyKey": "enemy_none"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "bounty",
+      "args": {
+       "enemyKey": "enemy_nope"
+      }
+     }
+    ]
+   },
+   {
+    "name": "round",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "round",
+      "args": {
+       "round": 3
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "round",
+      "args": {
+       "round": 99
+      }
+     }
+    ]
+   },
+   {
+    "name": "round-no-band",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "round",
+      "args": {
+       "round": 3
+      }
+     }
+    ]
+   },
+   {
+    "name": "phase",
+    "test": true,
+    "phase": "ROUND_START",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": {
+     "seconds": 5,
+     "silent": false
+    },
+    "armed": {
+     "seconds": 5,
+     "silent": false
+    },
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "sp"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "prep"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "battleCheck"
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "nope"
+      }
+     }
+    ]
+   },
+   {
+    "name": "phase-battlecheck",
+    "test": true,
+    "phase": "BAND_DRAFT",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": {
+     "picks": {}
+    },
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "battleCheck"
+      }
+     }
+    ]
+   },
+   {
+    "name": "phase-spdraft",
+    "test": true,
+    "phase": "SP_DRAFT",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": {
+     "order": [
+      "p0"
+     ],
+     "picks": {}
+    },
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "prep"
+      }
+     }
+    ]
+   },
+   {
+    "name": "phase-spdraft-done",
+    "test": true,
+    "phase": "SP_DRAFT",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": {
+     "order": [
+      "p0"
+     ],
+     "picks": {
+      "p0": "c1"
+     }
+    },
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "prep"
+      }
+     }
+    ]
+   },
+   {
+    "name": "phase-combat",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "combat"
+      }
+     }
+    ]
+   },
+   {
+    "name": "advance",
+    "test": true,
+    "phase": "SETTLE",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": {
+     "seconds": 0,
+     "silent": true
+    },
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "advance"
+      }
+     }
+    ]
+   },
+   {
+    "name": "advance-none",
+    "test": true,
+    "phase": "SETTLE",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "phase",
+      "args": {
+       "name": "advance"
+      }
+     }
+    ]
+   },
+   {
+    "name": "timers",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": {
+     "seconds": 4,
+     "silent": true
+    },
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "timers",
+      "args": {
+       "on": true
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "timers",
+      "args": {
+       "on": false
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "timers",
+      "args": {
+       "on": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "timers-phase",
+    "test": true,
+    "phase": "COMBAT",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "timers",
+      "args": {
+       "on": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "shop",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "shop",
+      "args": {
+       "slots": []
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "shop",
+      "args": {
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a"
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "name": "hp",
+    "test": true,
+    "phase": "FINAL_ASSAULT",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": {
+     "hp": 100,
+     "maxHp": 200
+    },
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "hp",
+      "args": {
+       "value": 150
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "hp",
+      "args": {
+       "value": 250
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "hp",
+      "args": {
+       "value": 0
+      }
+     }
+    ]
+   },
+   {
+    "name": "hp-none",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "hp",
+      "args": {
+       "value": 10
+      }
+     }
+    ]
+   },
+   {
+    "name": "teamLp",
+    "test": true,
+    "phase": "SETTLE",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": 12,
+    "bossPool": {
+     "hp": 5,
+     "maxHp": 9
+    },
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "teamLp",
+      "args": {
+       "value": 7
+      }
+     }
+    ]
+   },
+   {
+    "name": "teamLp-none",
+    "test": true,
+    "phase": "SETTLE",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "teamLp",
+      "args": {
+       "value": 7
+      }
+     }
+    ]
+   },
+   {
+    "name": "rate",
+    "test": true,
+    "phase": "PREP",
+    "hostId": "p0",
+    "spectator": false,
+    "alive": true,
+    "funds": 0,
+    "lp": 10,
+    "bandId": "band_bldsk",
+    "layers": {},
+    "shopLevel": 3,
+    "hand": [],
+    "temp": [],
+    "owned": [],
+    "failGrant": [],
+    "failItem": [],
+    "taken": [],
+    "now": 1000,
+    "deadline": 0,
+    "teamLp": null,
+    "bossPool": null,
+    "fields": [],
+    "testTimers": true,
+    "held": null,
+    "armed": null,
+    "sp": null,
+    "draft": null,
+    "routes": [],
+    "bountyId": null,
+    "msgs": [
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     },
+     {
+      "t": "g.test",
+      "cmd": "funds",
+      "args": {
+       "amount": 5
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

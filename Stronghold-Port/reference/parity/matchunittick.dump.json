@@ -1,0 +1,41 @@
+{
+ "items": [
+  {
+   "name": "tick.single",
+   "want": "{\"first\":{\"key\":\"{\\\"p0\\\":2}\",\"log\":[[\"markPublic\"]]},\"second\":{\"key\":\"{\\\"p0\\\":2}\",\"log\":[[\"markPublic\"]]}}"
+  },
+  {
+   "name": "tick.guards",
+   "want": "{\"key\":null,\"log\":[]}"
+  },
+  {
+   "name": "tick.many",
+   "want": "{\"first\":{\"key\":\"{\\\"p0\\\":1}\",\"log\":[[\"markPublic\"]]},\"second\":{\"key\":\"{\\\"p0\\\":1}\",\"log\":[[\"markPublic\"]]}}"
+  },
+  {
+   "name": "tick.manyGuard",
+   "want": "{\"key\":null,\"log\":[]}"
+  },
+  {
+   "name": "tick.changed",
+   "want": "{\"key\":\"{\\\"p0\\\":1}\",\"log\":[[\"markPublic\"]]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "tick.single"
+  },
+  {
+   "name": "tick.guards"
+  },
+  {
+   "name": "tick.many"
+  },
+  {
+   "name": "tick.manyGuard"
+  },
+  {
+   "name": "tick.changed"
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "checks": [
+  {
+   "name": "panelscreensync",
+   "spec": {
+    "cases": [
+     {
+      "name": "idle",
+      "screens": [],
+      "route": "lobby"
+     },
+     {
+      "name": "no-host-parent",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "hostParent": false
+     },
+     {
+      "name": "no-root",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "root": false
+     },
+     {
+      "name": "styles-fail",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": [
+         {
+          "url": "/a.css"
+         }
+        ]
+       }
+      ],
+      "route": "game",
+      "stylesFail": true
+     },
+     {
+      "name": "base-style-fail",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "baseStyleFail": true
+     },
+     {
+      "name": "create-fail",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "createFail": true
+     },
+     {
+      "name": "import-fail",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "importFail": true,
+      "importError": "nope"
+     },
+     {
+      "name": "no-mount-export",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "exports": "none"
+     },
+     {
+      "name": "mount-throws",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "exports": "mountScreen",
+      "mountThrows": true,
+      "mountError": "kaput"
+     },
+     {
+      "name": "ok-function",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": [
+         {
+          "url": "/a.css"
+         },
+         {
+          "url": "/b.css"
+         }
+        ]
+       }
+      ],
+      "route": "game",
+      "exports": "mountScreen",
+      "result": "function"
+     },
+     {
+      "name": "ok-default",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "exports": "default",
+      "result": "unmount"
+     },
+     {
+      "name": "ok-no-cleanup",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "exports": "mountScreen",
+      "result": "none"
+     },
+     {
+      "name": "stale-disposed",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "exports": "mountScreen",
+      "result": "function",
+      "disposeOnMount": true
+     },
+     {
+      "name": "stale-route",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "exports": "mountScreen",
+      "result": "function",
+      "routeAfterMount": "lobby"
+     },
+     {
+      "name": "keep-active",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "active": {
+       "key": "s/a",
+       "url": "/s/a.js",
+       "screenRoute": "game"
+      },
+      "exports": "mountScreen",
+      "result": "function"
+     },
+     {
+      "name": "swap-screen",
+      "screens": [
+       {
+        "key": "s/new",
+        "url": "/s/new.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/new",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "active": {
+       "key": "s/old",
+       "url": "/s/old.js",
+       "screenRoute": "game"
+      },
+      "exports": "mountScreen",
+      "result": "function"
+     },
+     {
+      "name": "desired-null",
+      "screens": [],
+      "route": "game",
+      "active": {
+       "key": "s/old",
+       "url": "/s/old.js",
+       "screenRoute": "game"
+      }
+     },
+     {
+      "name": "blocked-desired",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "blockedPanels": [
+       "s/a"
+      ],
+      "active": {
+       "key": "s/old",
+       "url": "/s/old.js",
+       "screenRoute": "game"
+      }
+     },
+     {
+      "name": "route-changed",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "active": {
+       "key": "s/old",
+       "url": "/s/old.js",
+       "screenRoute": "lobby"
+      },
+      "exports": "mountScreen",
+      "result": "function"
+     },
+     {
+      "name": "new-screen-blocked",
+      "screens": [
+       {
+        "key": "s/a",
+        "url": "/s/a.js",
+        "screenRoute": "game",
+        "pack": "p",
+        "id": "s/a",
+        "styles": []
+       }
+      ],
+      "route": "game",
+      "blockedPanels": [
+       "s/a"
+      ]
+     }
+    ]
+   },
+   "out": "[{\"active\":null,\"blockedPanels\":[],\"hidden\":null,\"mounted\":[],\"ops\":[],\"refusals\":[],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[\"fail:CLIENT_SCREEN_NO_HOST\"],\"refusals\":[{\"code\":\"CLIENT_SCREEN_NO_HOST\",\"detail\":\"screen \\\"s/a\\\" cannot replace a route because no screen host/root is available\"}],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[\"fail:CLIENT_SCREEN_NO_HOST\"],\"refusals\":[{\"code\":\"CLIENT_SCREEN_NO_HOST\",\"detail\":\"screen \\\"s/a\\\" cannot replace a route because no screen host/root is available\"}],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[\"fail:CLIENT_SCREEN_STYLE_FAILED\"],\"refusals\":[{\"code\":\"CLIENT_SCREEN_STYLE_FAILED\",\"detail\":\"screen \\\"s/a\\\" could not inject its declared stylesheets; native screen remains visible\"}],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[\"fail:CLIENT_SCREEN_STYLE_HOST\"],\"refusals\":[{\"code\":\"CLIENT_SCREEN_STYLE_HOST\",\"detail\":\"screen \\\"s/a\\\" cannot install the native-screen fallback style\"}],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[\"fail:CLIENT_SCREEN_NO_HOST\"],\"refusals\":[{\"code\":\"CLIENT_SCREEN_NO_HOST\",\"detail\":\"screen \\\"s/a\\\" could not create the full-screen host; native screen remains visible\"}],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[\"fail:CLIENT_SCREEN_IMPORT_FAILED\"],\"refusals\":[{\"code\":\"CLIENT_SCREEN_IMPORT_FAILED\",\"detail\":\"screen \\\"s/a\\\" could not import /s/a.js: nope; native screen remains visible\"}],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[\"fail:CLIENT_SCREEN_NO_MOUNT\"],\"refusals\":[{\"code\":\"CLIENT_SCREEN_NO_MOUNT\",\"detail\":\"screen \\\"s/a\\\" module must export mountScreen(ctx) or a default function; native screen remains visible\"}],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[\"fail:CLIENT_SCREEN_MOUNT_FAILED\"],\"refusals\":[{\"code\":\"CLIENT_SCREEN_MOUNT_FAILED\",\"detail\":\"screen \\\"s/a\\\" mountScreen(ctx) threw: kaput; native screen remains visible\"}],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":\"s/a\",\"blockedPanels\":[],\"hidden\":true,\"mounted\":[\"s/a\"],\"ops\":[\"claim:s/a\"],\"refusals\":[],\"rootActive\":\"true\",\"rootRoute\":\"game\",\"styleCount\":0x4000000000000000,\"visibility\":\"visible\"},{\"active\":\"s/a\",\"blockedPanels\":[],\"hidden\":true,\"mounted\":[\"s/a\"],\"ops\":[\"claim:s/a\"],\"refusals\":[],\"rootActive\":\"true\",\"rootRoute\":\"game\",\"styleCount\":0x0000000000000000,\"visibility\":\"visible\"},{\"active\":\"s/a\",\"blockedPanels\":[],\"hidden\":true,\"mounted\":[\"s/a\"],\"ops\":[\"claim:s/a\"],\"refusals\":[],\"rootActive\":\"true\",\"rootRoute\":\"game\",\"styleCount\":0x0000000000000000,\"visibility\":\"visible\"},{\"active\":null,\"blockedPanels\":[],\"hidden\":null,\"mounted\":[],\"ops\":[\"stale:s/a\"],\"refusals\":[],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[],\"hidden\":null,\"mounted\":[],\"ops\":[\"stale:s/a\"],\"refusals\":[],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":\"s/a\",\"blockedPanels\":[],\"hidden\":true,\"mounted\":[],\"ops\":[],\"refusals\":[],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":\"s/new\",\"blockedPanels\":[],\"hidden\":true,\"mounted\":[\"s/new\"],\"ops\":[\"unmount:s/old\",\"claim:s/new\"],\"refusals\":[],\"rootActive\":\"true\",\"rootRoute\":\"game\",\"styleCount\":0x0000000000000000,\"visibility\":\"visible\"},{\"active\":null,\"blockedPanels\":[],\"hidden\":null,\"mounted\":[],\"ops\":[\"unmount:s/old\"],\"refusals\":[],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[\"unmount:s/old\"],\"refusals\":[],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null},{\"active\":\"s/a\",\"blockedPanels\":[],\"hidden\":true,\"mounted\":[\"s/a\"],\"ops\":[\"unmount:s/old\",\"claim:s/a\"],\"refusals\":[],\"rootActive\":\"true\",\"rootRoute\":\"game\",\"styleCount\":0x0000000000000000,\"visibility\":\"visible\"},{\"active\":null,\"blockedPanels\":[\"s/a\"],\"hidden\":null,\"mounted\":[],\"ops\":[],\"refusals\":[],\"rootActive\":null,\"rootRoute\":null,\"styleCount\":0x0000000000000000,\"visibility\":null}]"
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "checks": [
+  {
+   "name": "ownership",
+   "out": "{\"byTier\":[{\"list\":[\"c_b\",\"c_a\"],\"tier\":0x3ff0000000000000},{\"list\":[\"recon_x\"],\"tier\":0x4000000000000000}],\"clean\":[[],[],[\"a\",\"b\"],[\"x\"],[\"id0\",\"id1\",\"id10\",\"id100\",\"id101\",\"id102\",\"id103\",\"id104\",\"id105\",\"id106\",\"id107\",\"id108\",\"id109\",\"id11\",\"id110\",\"id111\",\"id112\",\"id113\",\"id114\",\"id115\",\"id116\",\"id117\",\"id118\",\"id119\",\"id12\",\"id120\",\"id121\",\"id122\",\"id123\",\"id124\",\"id125\",\"id126\",\"id127\",\"id128\",\"id129\",\"id13\",\"id130\",\"id131\",\"id132\",\"id133\",\"id134\",\"id135\",\"id136\",\"id137\",\"id138\",\"id139\",\"id14\",\"id140\",\"id141\",\"id142\",\"id143\",\"id144\",\"id145\",\"id146\",\"id147\",\"id148\",\"id149\",\"id15\",\"id150\",\"id151\",\"id152\",\"id153\",\"id154\",\"id155\",\"id156\",\"id157\",\"id158\",\"id159\",\"id16\",\"id17\",\"id18\",\"id19\",\"id2\",\"id20\",\"id21\",\"id22\",\"id23\",\"id24\",\"id25\",\"id26\",\"id27\",\"id28\",\"id29\",\"id3\",\"id30\",\"id31\",\"id32\",\"id33\",\"id34\",\"id35\",\"id36\",\"id37\",\"id38\",\"id39\",\"id4\",\"id40\",\"id41\",\"id42\",\"id43\",\"id44\",\"id45\",\"id46\",\"id47\",\"id48\",\"id49\",\"id5\",\"id50\",\"id51\",\"id52\",\"id53\",\"id54\",\"id55\",\"id56\",\"id57\",\"id58\",\"id59\",\"id6\",\"id60\",\"id61\",\"id62\",\"id63\",\"id64\",\"id65\",\"id66\",\"id67\",\"id68\",\"id69\",\"id7\",\"id70\",\"id71\",\"id72\",\"id73\",\"id74\",\"id75\",\"id76\",\"id77\",\"id78\",\"id79\",\"id8\",\"id80\",\"id81\",\"id82\",\"id83\",\"id84\",\"id85\",\"id86\",\"id87\",\"id88\",\"id89\",\"id9\",\"id90\",\"id91\",\"id92\",\"id93\",\"id94\",\"id95\",\"id96\",\"id97\",\"id98\",\"id99\"]],\"count\":[0x3ff0000000000000,0x0000000000000000,0x0000000000000000],\"export\":[{\"count\":0x4000000000000000,\"exportedAt\":\"1970-01-01T00:00:00.000Z\",\"kind\":\"stronghold.ownership\",\"notOwnedChars\":[\"a\",\"b\"],\"v\":0x4000000000000000},{\"count\":0x3ff0000000000000,\"exportedAt\":\"2023-11-14T22:13:20.123Z\",\"kind\":\"stronghold.ownership\",\"notOwnedChars\":[\"b\"],\"v\":0x4000000000000000},{\"count\":0x0000000000000000,\"exportedAt\":\"1970-01-01T00:00:00.000Z\",\"kind\":\"stronghold.ownership\",\"notOwnedChars\":[],\"v\":0x4000000000000000}],\"import\":[{\"notOwned\":[\"a\",\"b\"],\"ok\":true},{\"notOwned\":[\"a\",\"b\"],\"ok\":true},{\"notOwned\":[\"b\"],\"ok\":true},{\"error\":\"里面没有干员持有的数据\",\"ok\":false},{\"error\":\"这不是干员持有的数据\",\"ok\":false},{\"error\":\"里面没有干员持有的数据\",\"ok\":false},{\"error\":\"没有可导入的内容\",\"ok\":false},{\"error\":\"无法识别的内容\",\"ok\":false},{\"error\":\"内容过长，无法导入\",\"ok\":false},{\"error\":\"无法识别的格式\",\"ok\":false},{\"error\":\"无法识别的格式\",\"ok\":false}],\"isOwned\":[false,true,true,true],\"kind\":\"stronghold.ownership\",\"maxBytes\":0x40f0000000000000,\"parseStored\":[[],[\"a\",\"b\"],[\"b\",\"c\"],[],[]],\"pref\":\"ownership\",\"roster\":[\"c_b\",\"c_a\",\"recon_x\"],\"sanitize\":[[],[],[\"c_a\"],[\"c_a\"],[]],\"serialize\":\"{\\n  \\\"kind\\\": \\\"stronghold.ownership\\\",\\n  \\\"v\\\": 2,\\n  \\\"exportedAt\\\": \\\"1970-01-01T00:00:00.000Z\\\",\\n  \\\"count\\\": 1,\\n  \\\"notOwnedChars\\\": [\\n    \\\"b\\\"\\n  ]\\n}\",\"setOwned\":[[\"c_b\"],[\"c_a\",\"c_b\",\"c_c\"],[\"c_a\"],[\"c_a\",\"c_b\"],[\"c_a\"]],\"summary\":[{\"appellation\":\"\",\"charId\":null,\"name\":\"补位甲\",\"profession\":\"WARRIOR\",\"rarity\":0x4010000000000000,\"record\":{\"appellation\":\"\",\"assets\":{\"avatar\":null,\"portrait\":null,\"skillIcon\":null,\"spine\":null,\"subProfIcon\":null},\"attackKind\":null,\"backup\":{\"charId\":\"bk_a\",\"skillIndex\":0x0000000000000000},\"canHitFly\":null,\"charId\":null,\"chessId\":\"c_a\",\"chessType\":\"NORMAL\",\"dmgType\":null,\"immunities\":null,\"module\":null,\"name\":\"补位甲\",\"nationId\":null,\"position\":null,\"profession\":\"WARRIOR\",\"projectile\":null,\"rangeGrid\":null,\"rangeId\":null,\"rarity\":0x4010000000000000,\"shopSortId\":0x4000000000000000,\"skill\":{\"index\":0x0000000000000000,\"name\":\"技能一\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"技能一\"}],\"standInFor\":\"char_a\",\"stats\":null,\"subProfessionId\":null,\"subProfessionName\":\"近卫\",\"talents\":[],\"targetPriority\":null,\"tier\":0x3ff0000000000000,\"tokens\":[],\"trait\":null,\"visible\":true},\"skill\":{\"index\":0x0000000000000000,\"name\":\"技能一\"},\"subProfessionName\":\"近卫\"},{\"appellation\":\"\",\"charId\":null,\"name\":\"补位乙\",\"profession\":null,\"rarity\":0x4008000000000000,\"record\":{\"appellation\":null,\"assets\":{\"avatar\":null,\"portrait\":null,\"skillIcon\":null,\"spine\":null,\"subProfIcon\":null},\"attackKind\":null,\"backup\":{\"charId\":\"bk_b\"},\"canHitFly\":null,\"charId\":null,\"chessId\":\"c_b\",\"chessType\":\"NORMAL\",\"dmgType\":null,\"immunities\":null,\"module\":null,\"name\":\"补位乙\",\"nationId\":null,\"position\":null,\"profession\":null,\"projectile\":null,\"rangeGrid\":null,\"rangeId\":null,\"rarity\":0x4008000000000000,\"shopSortId\":0x3ff0000000000000,\"skill\":null,\"skills\":[],\"standInFor\":\"char_b\",\"stats\":null,\"subProfessionId\":null,\"subProfessionName\":null,\"talents\":[],\"targetPriority\":null,\"tier\":0x3ff0000000000000,\"tokens\":[],\"trait\":null},\"skill\":null,\"subProfessionName\":\"\"},null,null],\"toStored\":[{\"notOwnedChars\":[\"a\",\"b\"],\"v\":0x4000000000000000},{\"notOwnedChars\":[],\"v\":0x4000000000000000}],\"version\":0x4000000000000000}",
+   "spec": {
+    "chess": {
+     "c_a": {
+      "chessId": "c_a",
+      "charId": "char_a",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_a",
+       "skillIndex": 0
+      },
+      "tier": 1,
+      "shopSortId": 2,
+      "visible": true
+     },
+     "c_b": {
+      "chessId": "c_b",
+      "charId": "char_b",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_b"
+      },
+      "tier": 1,
+      "shopSortId": 1
+     },
+     "c_c": {
+      "chessId": "c_c",
+      "charId": "char_c",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 2,
+      "shopSortId": 0,
+      "isHidden": true
+     },
+     "c_d": {
+      "chessId": "c_d",
+      "charId": "char_d",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 2,
+      "shopSortId": 0,
+      "visible": false
+     },
+     "recon_x": {
+      "chessId": "recon_x",
+      "charId": "char_e",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 2
+     },
+     "c_e": {
+      "chessId": "c_e",
+      "charId": "char_e",
+      "chessType": "PRESET",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 3
+     },
+     "c_f": {
+      "chessId": "c_f",
+      "charId": "char_f",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "char_f"
+      },
+      "tier": 3
+     }
+    },
+    "list": [
+     {
+      "chessId": "c_a",
+      "charId": "char_a",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_a",
+       "skillIndex": 0
+      },
+      "tier": 1,
+      "shopSortId": 2,
+      "visible": true
+     },
+     {
+      "chessId": "c_b",
+      "charId": "char_b",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_b"
+      },
+      "tier": 1,
+      "shopSortId": 1
+     },
+     {
+      "chessId": "c_c",
+      "charId": "char_c",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 2,
+      "shopSortId": 0,
+      "isHidden": true
+     },
+     {
+      "chessId": "c_d",
+      "charId": "char_d",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 2,
+      "shopSortId": 0,
+      "visible": false
+     },
+     {
+      "chessId": "recon_x",
+      "charId": "char_e",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 2
+     },
+     {
+      "chessId": "c_e",
+      "charId": "char_e",
+      "chessType": "PRESET",
+      "backup": {
+       "charId": "bk_a"
+      },
+      "tier": 3
+     },
+     {
+      "chessId": "c_f",
+      "charId": "char_f",
+      "chessType": "NORMAL",
+      "backup": {
+       "charId": "char_f"
+      },
+      "tier": 3
+     }
+    ],
+    "backups": {
+     "units": {
+      "bk_a": {
+       "name": "补位甲",
+       "appellation": "",
+       "profession": "WARRIOR",
+       "subProfessionName": "近卫",
+       "rarity": 4,
+       "forms": {
+        "0/1/1/0": {
+         "skills": [
+          {
+           "index": 0,
+           "name": "技能一"
+          }
+         ],
+         "modules": []
+        }
+       }
+      },
+      "bk_b": {
+       "name": "补位乙",
+       "rarity": 3,
+       "forms": {
+        "0/1/1/0": {
+         "skills": [],
+         "modules": []
+        }
+       }
+      }
+     }
+    },
+    "clean": [
+     null,
+     [],
+     [
+      "b",
+      "a",
+      "a"
+     ],
+     [
+      "__proto__",
+      "bad id",
+      "x"
+     ],
+     [
+      "id0",
+      "id1",
+      "id2",
+      "id3",
+      "id4",
+      "id5",
+      "id6",
+      "id7",
+      "id8",
+      "id9",
+      "id10",
+      "id11",
+      "id12",
+      "id13",
+      "id14",
+      "id15",
+      "id16",
+      "id17",
+      "id18",
+      "id19",
+      "id20",
+      "id21",
+      "id22",
+      "id23",
+      "id24",
+      "id25",
+      "id26",
+      "id27",
+      "id28",
+      "id29",
+      "id30",
+      "id31",
+      "id32",
+      "id33",
+      "id34",
+      "id35",
+      "id36",
+      "id37",
+      "id38",
+      "id39",
+      "id40",
+      "id41",
+      "id42",
+      "id43",
+      "id44",
+      "id45",
+      "id46",
+      "id47",
+      "id48",
+      "id49",
+      "id50",
+      "id51",
+      "id52",
+      "id53",
+      "id54",
+      "id55",
+      "id56",
+      "id57",
+      "id58",
+      "id59",
+      "id60",
+      "id61",
+      "id62",
+      "id63",
+      "id64",
+      "id65",
+      "id66",
+      "id67",
+      "id68",
+      "id69",
+      "id70",
+      "id71",
+      "id72",
+      "id73",
+      "id74",
+      "id75",
+      "id76",
+      "id77",
+      "id78",
+      "id79",
+      "id80",
+      "id81",
+      "id82",
+      "id83",
+      "id84",
+      "id85",
+      "id86",
+      "id87",
+      "id88",
+      "id89",
+      "id90",
+      "id91",
+      "id92",
+      "id93",
+      "id94",
+      "id95",
+      "id96",
+      "id97",
+      "id98",
+      "id99",
+      "id100",
+      "id101",
+      "id102",
+      "id103",
+      "id104",
+      "id105",
+      "id106",
+      "id107",
+      "id108",
+      "id109",
+      "id110",
+      "id111",
+      "id112",
+      "id113",
+      "id114",
+      "id115",
+      "id116",
+      "id117",
+      "id118",
+      "id119",
+      "id120",
+      "id121",
+      "id122",
+      "id123",
+      "id124",
+      "id125",
+      "id126",
+      "id127",
+      "id128",
+      "id129",
+      "id130",
+      "id131",
+      "id132",
+      "id133",
+      "id134",
+      "id135",
+      "id136",
+      "id137",
+      "id138",
+      "id139",
+      "id140",
+      "id141",
+      "id142",
+      "id143",
+      "id144",
+      "id145",
+      "id146",
+      "id147",
+      "id148",
+      "id149",
+      "id150",
+      "id151",
+      "id152",
+      "id153",
+      "id154",
+      "id155",
+      "id156",
+      "id157",
+      "id158",
+      "id159",
+      "id160",
+      "id161",
+      "id162",
+      "id163",
+      "id164",
+      "id165",
+      "id166",
+      "id167",
+      "id168",
+      "id169",
+      "id170",
+      "id171",
+      "id172",
+      "id173",
+      "id174",
+      "id175",
+      "id176",
+      "id177",
+      "id178",
+      "id179",
+      "id180",
+      "id181",
+      "id182",
+      "id183",
+      "id184",
+      "id185",
+      "id186",
+      "id187",
+      "id188",
+      "id189",
+      "id190",
+      "id191",
+      "id192",
+      "id193",
+      "id194",
+      "id195",
+      "id196",
+      "id197",
+      "id198",
+      "id199"
+     ]
+    ],
+    "stored": [
+     null,
+     [
+      "b",
+      "a"
+     ],
+     {
+      "v": 1,
+      "notOwned": [
+       "c",
+       "b"
+      ]
+     },
+     {
+      "notOwned": "x"
+     },
+     {
+      "v": 1
+     }
+    ],
+    "notOwned": [
+     null,
+     [],
+     [
+      "c_a"
+     ],
+     [
+      "c_e",
+      "c_a",
+      "zzz"
+     ],
+     [
+      "c_f"
+     ]
+    ]
+   }
+  }
+ ]
+}

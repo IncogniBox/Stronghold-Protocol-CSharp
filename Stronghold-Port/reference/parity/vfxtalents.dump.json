@@ -1,0 +1,2575 @@
+{
+ "checks": [
+  {
+   "name": "vxt.active",
+   "out": "{\"lists\":[[\"t_trait\",\"tal_a\",\"tal_b\",\"x\"],[\"t_trait\",\"tal_a\",\"x\"],null,[\"t_trait\",\"x\"],null,null,null]}",
+   "spec": {
+    "idx": {
+     "prefabs": {
+      "p_once": {},
+      "p_loop": {
+       "looping": true
+      },
+      "p_hit": {},
+      "p_tick": {
+       "looping": true
+      },
+      "p_start": {
+       "looping": true
+      },
+      "p_mid": {},
+      "p_end": {}
+     },
+     "projectiles": {},
+     "units": {
+      "opT": {
+       "kind": "operator",
+       "talentKeys": {
+        "trait": [
+         "t_trait",
+         "x",
+         5
+        ],
+        "base": {
+         "0": [
+          "tal_a"
+         ],
+         "1": [
+          "tal_b"
+         ],
+         "2": [
+          "tal_mod"
+         ]
+        },
+        "modules": {
+         "mod_x": {
+          "0": [
+           "tal_a"
+          ],
+          "1": [
+           "tal_c"
+          ]
+         }
+        }
+       },
+       "modes": [
+        {
+         "name": "Default"
+        },
+        {
+         "name": "Stand"
+        },
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        }
+       ],
+       "talents": {
+        "tal_a": {
+         "bb": "tal_a",
+         "nodes": [
+          {
+           "node": "N1",
+           "class": "PassiveBuffAbility",
+           "ability": "A",
+           "when": "passive"
+          },
+          {
+           "node": "N1",
+           "class": "AppearTalent",
+           "ability": "B"
+          },
+          {
+           "node": "N2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Husk"
+           },
+           "triggers": [
+            {
+             "event": "ON_BEFORE_TRY_SET_HP_ZERO"
+            }
+           ],
+           "switchMode": [
+            {
+             "mode": "Stand"
+            },
+            {
+             "mode": "Nope"
+            }
+           ]
+          },
+          {
+           "node": "N2",
+           "same": 2,
+           "mode": "S2"
+          },
+          {
+           "node": "N3",
+           "class": "X",
+           "skills": [
+            0,
+            2
+           ]
+          }
+         ],
+         "uses": [
+          {
+           "node": "N1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "A._buffs"
+          },
+          {
+           "node": "N1",
+           "ability": "B",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "X._buffs"
+          },
+          {
+           "node": "N1",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "AppearTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "keys": [
+            "p_once"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "mode": "S2",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N3",
+           "keys": [
+            "p_start"
+           ],
+           "from": "X"
+          },
+          {
+           "node": "N9",
+           "keys": [
+            "p_end"
+           ],
+           "from": "X"
+          }
+         ],
+         "abilities": [
+          {
+           "node": "AT",
+           "class": "Attack",
+           "uses": [
+            {
+             "node": "AT",
+             "keys": [
+              "p_mid"
+             ],
+             "from": "Attack._buffs"
+            }
+           ]
+          }
+         ]
+        },
+        "tal_b": {
+         "nodes": [
+          {
+           "node": "M1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "M1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        },
+        "tal_mod": {
+         "nodes": [
+          {
+           "node": "D1",
+           "class": "Y"
+          }
+         ],
+         "uses": [
+          {
+           "node": "D1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Y"
+          }
+         ]
+        },
+        "tal_c": {
+         "nodes": [
+          {
+           "node": "C1",
+           "class": "Z"
+          }
+         ],
+         "uses": [
+          {
+           "node": "C1",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "Z"
+          }
+         ]
+        }
+       },
+       "abilities": [
+        {
+         "name": "ab1",
+         "class": "Attack",
+         "kind": "common",
+         "uses": [
+          {
+           "keys": [
+            "p_once"
+           ],
+           "from": "X"
+          }
+         ],
+         "triggers": [
+          {
+           "event": "ON_SKILL_START"
+          }
+         ]
+        },
+        {
+         "class": "Second",
+         "kind": "general",
+         "modes": [
+          "S1"
+         ],
+         "uses": []
+        }
+       ]
+      },
+      "enemy1": {
+       "kind": "enemy",
+       "talents": {
+        "e_tal": {
+         "bb": "e",
+         "nodes": [
+          {
+           "node": "E1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "E1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        }
+       }
+      },
+      "noKeys": {
+       "kind": "operator",
+       "talents": {
+        "k_tal": {
+         "nodes": [
+          {
+           "node": "K1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "K1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Aura"
+          }
+         ]
+        }
+       }
+      },
+      "huskUnit": {
+       "kind": "operator",
+       "modes": [
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        },
+        {
+         "name": "Stand"
+        }
+       ],
+       "talents": {
+        "h_tal": {
+         "nodes": [
+          {
+           "node": "H1",
+           "class": "ManualTriggerRebornTalent",
+           "mode": "Husk",
+           "reborn": {
+            "mode": "Revived"
+           }
+          },
+          {
+           "node": "H2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Nope"
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    "cases": [
+     {
+      "unitKey": "opT",
+      "rec": {
+       "talents": [
+        {
+         "index": 0
+        },
+        {
+         "index": 1
+        },
+        {
+         "index": 2,
+         "fromModule": true
+        }
+       ],
+       "module": {
+        "id": "mod_x"
+       }
+      }
+     },
+     {
+      "unitKey": "opT",
+      "rec": {
+       "talents": [
+        {
+         "index": 0
+        },
+        {
+         "index": 2,
+         "fromModule": true
+        }
+       ],
+       "module": {
+        "id": "mod_x",
+        "active": false
+       }
+      }
+     },
+     {
+      "unitKey": "opT",
+      "rec": null
+     },
+     {
+      "unitKey": "opT",
+      "rec": {
+       "talents": [
+        {
+         "index": 7
+        },
+        {
+         "index": "x"
+        },
+        null
+       ]
+      }
+     },
+     {
+      "unitKey": "enemy1",
+      "rec": {
+       "talents": [
+        {
+         "index": 0
+        }
+       ]
+      }
+     },
+     {
+      "unitKey": "noKeys",
+      "rec": {
+       "talents": [
+        {
+         "index": 0
+        }
+       ]
+      }
+     },
+     {
+      "unitKey": null,
+      "rec": {
+       "talents": []
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxt.nodeUses",
+   "out": "{\"uses\":[[{\"from\":\"A._buffs\",\"keys\":[\"p_once\"],\"node\":\"N1\"}],[{\"ability\":\"B\",\"from\":\"X._buffs\",\"keys\":[\"p_loop\"],\"node\":\"N1\"},{\"from\":\"AppearTalent._buffs\",\"keys\":[\"p_hit\"],\"node\":\"N1\"}],[{\"from\":\"RebornTalent._buffs\",\"keys\":[\"p_once\"],\"node\":\"N2\"},{\"from\":\"RebornTalent._buffs\",\"keys\":[\"p_hit\"],\"mode\":\"S2\",\"node\":\"N2\"}],[{\"from\":\"RebornTalent._buffs\",\"keys\":[\"p_once\"],\"node\":\"N2\"},{\"from\":\"RebornTalent._buffs\",\"keys\":[\"p_hit\"],\"mode\":\"S2\",\"node\":\"N2\"}],[{\"from\":\"X\",\"keys\":[\"p_start\"],\"node\":\"N3\"}],[],[]]}",
+   "spec": {
+    "idx": {
+     "prefabs": {
+      "p_once": {},
+      "p_loop": {
+       "looping": true
+      },
+      "p_hit": {},
+      "p_tick": {
+       "looping": true
+      },
+      "p_start": {
+       "looping": true
+      },
+      "p_mid": {},
+      "p_end": {}
+     },
+     "projectiles": {},
+     "units": {
+      "opT": {
+       "kind": "operator",
+       "talentKeys": {
+        "trait": [
+         "t_trait",
+         "x",
+         5
+        ],
+        "base": {
+         "0": [
+          "tal_a"
+         ],
+         "1": [
+          "tal_b"
+         ],
+         "2": [
+          "tal_mod"
+         ]
+        },
+        "modules": {
+         "mod_x": {
+          "0": [
+           "tal_a"
+          ],
+          "1": [
+           "tal_c"
+          ]
+         }
+        }
+       },
+       "modes": [
+        {
+         "name": "Default"
+        },
+        {
+         "name": "Stand"
+        },
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        }
+       ],
+       "talents": {
+        "tal_a": {
+         "bb": "tal_a",
+         "nodes": [
+          {
+           "node": "N1",
+           "class": "PassiveBuffAbility",
+           "ability": "A",
+           "when": "passive"
+          },
+          {
+           "node": "N1",
+           "class": "AppearTalent",
+           "ability": "B"
+          },
+          {
+           "node": "N2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Husk"
+           },
+           "triggers": [
+            {
+             "event": "ON_BEFORE_TRY_SET_HP_ZERO"
+            }
+           ],
+           "switchMode": [
+            {
+             "mode": "Stand"
+            },
+            {
+             "mode": "Nope"
+            }
+           ]
+          },
+          {
+           "node": "N2",
+           "same": 2,
+           "mode": "S2"
+          },
+          {
+           "node": "N3",
+           "class": "X",
+           "skills": [
+            0,
+            2
+           ]
+          }
+         ],
+         "uses": [
+          {
+           "node": "N1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "A._buffs"
+          },
+          {
+           "node": "N1",
+           "ability": "B",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "X._buffs"
+          },
+          {
+           "node": "N1",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "AppearTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "keys": [
+            "p_once"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "mode": "S2",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N3",
+           "keys": [
+            "p_start"
+           ],
+           "from": "X"
+          },
+          {
+           "node": "N9",
+           "keys": [
+            "p_end"
+           ],
+           "from": "X"
+          }
+         ],
+         "abilities": [
+          {
+           "node": "AT",
+           "class": "Attack",
+           "uses": [
+            {
+             "node": "AT",
+             "keys": [
+              "p_mid"
+             ],
+             "from": "Attack._buffs"
+            }
+           ]
+          }
+         ]
+        },
+        "tal_b": {
+         "nodes": [
+          {
+           "node": "M1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "M1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        },
+        "tal_mod": {
+         "nodes": [
+          {
+           "node": "D1",
+           "class": "Y"
+          }
+         ],
+         "uses": [
+          {
+           "node": "D1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Y"
+          }
+         ]
+        },
+        "tal_c": {
+         "nodes": [
+          {
+           "node": "C1",
+           "class": "Z"
+          }
+         ],
+         "uses": [
+          {
+           "node": "C1",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "Z"
+          }
+         ]
+        }
+       },
+       "abilities": [
+        {
+         "name": "ab1",
+         "class": "Attack",
+         "kind": "common",
+         "uses": [
+          {
+           "keys": [
+            "p_once"
+           ],
+           "from": "X"
+          }
+         ],
+         "triggers": [
+          {
+           "event": "ON_SKILL_START"
+          }
+         ]
+        },
+        {
+         "class": "Second",
+         "kind": "general",
+         "modes": [
+          "S1"
+         ],
+         "uses": []
+        }
+       ]
+      },
+      "enemy1": {
+       "kind": "enemy",
+       "talents": {
+        "e_tal": {
+         "bb": "e",
+         "nodes": [
+          {
+           "node": "E1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "E1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        }
+       }
+      },
+      "noKeys": {
+       "kind": "operator",
+       "talents": {
+        "k_tal": {
+         "nodes": [
+          {
+           "node": "K1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "K1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Aura"
+          }
+         ]
+        }
+       }
+      },
+      "huskUnit": {
+       "kind": "operator",
+       "modes": [
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        },
+        {
+         "name": "Stand"
+        }
+       ],
+       "talents": {
+        "h_tal": {
+         "nodes": [
+          {
+           "node": "H1",
+           "class": "ManualTriggerRebornTalent",
+           "mode": "Husk",
+           "reborn": {
+            "mode": "Revived"
+           }
+          },
+          {
+           "node": "H2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Nope"
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    "unitKey": "opT",
+    "cases": [
+     {
+      "t": "tal_a",
+      "i": 0
+     },
+     {
+      "t": "tal_a",
+      "i": 1
+     },
+     {
+      "t": "tal_a",
+      "i": 2
+     },
+     {
+      "t": "tal_a",
+      "i": 3
+     },
+     {
+      "t": "tal_a",
+      "i": 4
+     },
+     {
+      "t": "tal_a",
+      "i": 9
+     },
+     {
+      "t": "nope",
+      "i": 0
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxt.bindings",
+   "out": "{\"lists\":[[{\"ability\":\"A\",\"bb\":\"tal_a\",\"class\":\"PassiveBuffAbility\",\"id\":\"t:tal_a#0\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"A._buffs\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":\"passive\"},{\"ability\":\"B\",\"bb\":\"tal_a\",\"class\":\"AppearTalent\",\"id\":\"t:tal_a#1\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"X._buffs\",\"key\":\"p_loop\",\"reason\":\"other\",\"role\":null},{\"from\":\"AppearTalent._buffs\",\"key\":\"p_hit\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x4000000000000000,\"when\":null},{\"ability\":null,\"bb\":\"tal_a\",\"class\":\"RebornTalent\",\"id\":\"t:tal_a#2\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N2\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"RebornTalent._buffs\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null},{\"from\":\"RebornTalent._buffs\",\"key\":\"p_hit\",\"reason\":\"other\",\"role\":null}]},\"reborn\":{\"mode\":\"Husk\"},\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":[{\"mode\":\"Stand\"},{\"mode\":\"Nope\"}],\"toggle\":null,\"triggers\":[{\"event\":\"ON_BEFORE_TRY_SET_HP_ZERO\"}],\"uses\":0x4000000000000000,\"when\":null},{\"ability\":null,\"bb\":\"tal_a\",\"class\":null,\"id\":\"t:tal_a#3\",\"key\":\"tal_a\",\"kind\":null,\"mode\":\"S2\",\"modes\":null,\"node\":\"N2\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"RebornTalent._buffs\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null},{\"from\":\"RebornTalent._buffs\",\"key\":\"p_hit\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x4000000000000000,\"when\":null},{\"ability\":null,\"bb\":\"tal_a\",\"class\":\"X\",\"id\":\"t:tal_a#4\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N3\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"X\",\"key\":\"p_start\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":[0x0000000000000000,0x4000000000000000],\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":null,\"bb\":null,\"class\":\"Aura\",\"id\":\"t:tal_b#0\",\"key\":\"tal_b\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"M1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_b\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"Aura._buffs\",\"key\":\"p_tick\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":\"Attack\",\"bb\":null,\"class\":\"Attack\",\"id\":\"a:ab1#0\",\"key\":\"ab1\",\"kind\":\"common\",\"mode\":null,\"modes\":null,\"node\":null,\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"ab1\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"X\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"ability\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":[{\"event\":\"ON_SKILL_START\"}],\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":\"Second\",\"bb\":null,\"class\":\"Second\",\"id\":\"a:1#1\",\"key\":null,\"kind\":\"general\",\"mode\":null,\"modes\":[\"S1\"],\"node\":null,\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"ability1\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[]},\"reborn\":null,\"skills\":null,\"source\":\"ability\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x0000000000000000,\"when\":null}],[{\"ability\":\"A\",\"bb\":\"tal_a\",\"class\":\"PassiveBuffAbility\",\"id\":\"t:tal_a#0\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"A._buffs\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":\"passive\"},{\"ability\":\"B\",\"bb\":\"tal_a\",\"class\":\"AppearTalent\",\"id\":\"t:tal_a#1\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"X._buffs\",\"key\":\"p_loop\",\"reason\":\"other\",\"role\":null},{\"from\":\"AppearTalent._buffs\",\"key\":\"p_hit\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x4000000000000000,\"when\":null},{\"ability\":null,\"bb\":\"tal_a\",\"class\":\"RebornTalent\",\"id\":\"t:tal_a#2\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N2\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"RebornTalent._buffs\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null},{\"from\":\"RebornTalent._buffs\",\"key\":\"p_hit\",\"reason\":\"other\",\"role\":null}]},\"reborn\":{\"mode\":\"Husk\"},\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":[{\"mode\":\"Stand\"},{\"mode\":\"Nope\"}],\"toggle\":null,\"triggers\":[{\"event\":\"ON_BEFORE_TRY_SET_HP_ZERO\"}],\"uses\":0x4000000000000000,\"when\":null},{\"ability\":null,\"bb\":\"tal_a\",\"class\":null,\"id\":\"t:tal_a#3\",\"key\":\"tal_a\",\"kind\":null,\"mode\":\"S2\",\"modes\":null,\"node\":\"N2\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"RebornTalent._buffs\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null},{\"from\":\"RebornTalent._buffs\",\"key\":\"p_hit\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x4000000000000000,\"when\":null},{\"ability\":null,\"bb\":\"tal_a\",\"class\":\"X\",\"id\":\"t:tal_a#4\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N3\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"X\",\"key\":\"p_start\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":[0x0000000000000000,0x4000000000000000],\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":null,\"bb\":null,\"class\":\"Aura\",\"id\":\"t:tal_b#0\",\"key\":\"tal_b\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"M1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_b\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"Aura._buffs\",\"key\":\"p_tick\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":\"Attack\",\"bb\":null,\"class\":\"Attack\",\"id\":\"a:ab1#0\",\"key\":\"ab1\",\"kind\":\"common\",\"mode\":null,\"modes\":null,\"node\":null,\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"ab1\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"X\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"ability\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":[{\"event\":\"ON_SKILL_START\"}],\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":\"Second\",\"bb\":null,\"class\":\"Second\",\"id\":\"a:1#1\",\"key\":null,\"kind\":\"general\",\"mode\":null,\"modes\":[\"S1\"],\"node\":null,\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"ability1\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[]},\"reborn\":null,\"skills\":null,\"source\":\"ability\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x0000000000000000,\"when\":null}],[{\"ability\":\"A\",\"bb\":\"tal_a\",\"class\":\"PassiveBuffAbility\",\"id\":\"t:tal_a#0\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"A._buffs\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":\"passive\"},{\"ability\":\"B\",\"bb\":\"tal_a\",\"class\":\"AppearTalent\",\"id\":\"t:tal_a#1\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"X._buffs\",\"key\":\"p_loop\",\"reason\":\"other\",\"role\":null},{\"from\":\"AppearTalent._buffs\",\"key\":\"p_hit\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x4000000000000000,\"when\":null},{\"ability\":null,\"bb\":\"tal_a\",\"class\":\"RebornTalent\",\"id\":\"t:tal_a#2\",\"key\":\"tal_a\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"N2\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"RebornTalent._buffs\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null},{\"from\":\"RebornTalent._buffs\",\"key\":\"p_hit\",\"reason\":\"other\",\"role\":null}]},\"reborn\":{\"mode\":\"Husk\"},\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":[{\"mode\":\"Stand\"},{\"mode\":\"Nope\"}],\"toggle\":null,\"triggers\":[{\"event\":\"ON_BEFORE_TRY_SET_HP_ZERO\"}],\"uses\":0x4000000000000000,\"when\":null},{\"ability\":null,\"bb\":\"tal_a\",\"class\":null,\"id\":\"t:tal_a#3\",\"key\":\"tal_a\",\"kind\":null,\"mode\":\"S2\",\"modes\":null,\"node\":\"N2\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_a\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"RebornTalent._buffs\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null},{\"from\":\"RebornTalent._buffs\",\"key\":\"p_hit\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x4000000000000000,\"when\":null},{\"ability\":null,\"bb\":null,\"class\":\"Aura\",\"id\":\"t:tal_b#0\",\"key\":\"tal_b\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"M1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_b\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"Aura._buffs\",\"key\":\"p_tick\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":null,\"bb\":null,\"class\":\"Y\",\"id\":\"t:tal_mod#0\",\"key\":\"tal_mod\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"D1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_mod\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"Y\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":null,\"bb\":null,\"class\":\"Z\",\"id\":\"t:tal_c#0\",\"key\":\"tal_c\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"C1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"tal_c\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"Z\",\"key\":\"p_loop\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":\"Attack\",\"bb\":null,\"class\":\"Attack\",\"id\":\"a:ab1#0\",\"key\":\"ab1\",\"kind\":\"common\",\"mode\":null,\"modes\":null,\"node\":null,\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"ab1\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"X\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"ability\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":[{\"event\":\"ON_SKILL_START\"}],\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":\"Second\",\"bb\":null,\"class\":\"Second\",\"id\":\"a:1#1\",\"key\":null,\"kind\":\"general\",\"mode\":null,\"modes\":[\"S1\"],\"node\":null,\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"ability1\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[]},\"reborn\":null,\"skills\":null,\"source\":\"ability\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x0000000000000000,\"when\":null}],[{\"ability\":null,\"bb\":\"e\",\"class\":\"Aura\",\"id\":\"t:e_tal#0\",\"key\":\"e_tal\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"E1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"e_tal\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"enemy1\",\"unmapped\":[{\"from\":\"Aura._buffs\",\"key\":\"p_tick\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":null}],[{\"ability\":null,\"bb\":null,\"class\":\"Aura\",\"id\":\"t:k_tal#0\",\"key\":\"k_tal\",\"kind\":null,\"mode\":null,\"modes\":null,\"node\":\"K1\",\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"k_tal\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"noKeys\",\"unmapped\":[{\"from\":\"Aura\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"talent\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x3ff0000000000000,\"when\":null}],[],[{\"ability\":\"Attack\",\"bb\":null,\"class\":\"Attack\",\"id\":\"a:ab1#0\",\"key\":\"ab1\",\"kind\":\"common\",\"mode\":null,\"modes\":null,\"node\":null,\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"ab1\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[{\"from\":\"X\",\"key\":\"p_once\",\"reason\":\"other\",\"role\":null}]},\"reborn\":null,\"skills\":null,\"source\":\"ability\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":[{\"event\":\"ON_SKILL_START\"}],\"uses\":0x3ff0000000000000,\"when\":null},{\"ability\":\"Second\",\"bb\":null,\"class\":\"Second\",\"id\":\"a:1#1\",\"key\":null,\"kind\":\"general\",\"mode\":null,\"modes\":[\"S1\"],\"node\":null,\"plan\":{\"attacks\":[],\"cond\":[],\"each\":{\"cast\":[],\"hit\":[[]]},\"end\":[],\"kind\":null,\"loop\":[],\"mode\":null,\"modeName\":null,\"projectiles\":[],\"pulse\":[],\"range\":[],\"ready\":[],\"rootClass\":null,\"skillId\":\"ability1\",\"start\":[],\"targets\":[],\"trigger\":[],\"triggers\":[],\"unitKey\":\"opT\",\"unmapped\":[]},\"reborn\":null,\"skills\":null,\"source\":\"ability\",\"stops\":null,\"switchMode\":null,\"toggle\":null,\"triggers\":null,\"uses\":0x0000000000000000,\"when\":null}]]}",
+   "spec": {
+    "idx": {
+     "prefabs": {
+      "p_once": {},
+      "p_loop": {
+       "looping": true
+      },
+      "p_hit": {},
+      "p_tick": {
+       "looping": true
+      },
+      "p_start": {
+       "looping": true
+      },
+      "p_mid": {},
+      "p_end": {}
+     },
+     "projectiles": {},
+     "units": {
+      "opT": {
+       "kind": "operator",
+       "talentKeys": {
+        "trait": [
+         "t_trait",
+         "x",
+         5
+        ],
+        "base": {
+         "0": [
+          "tal_a"
+         ],
+         "1": [
+          "tal_b"
+         ],
+         "2": [
+          "tal_mod"
+         ]
+        },
+        "modules": {
+         "mod_x": {
+          "0": [
+           "tal_a"
+          ],
+          "1": [
+           "tal_c"
+          ]
+         }
+        }
+       },
+       "modes": [
+        {
+         "name": "Default"
+        },
+        {
+         "name": "Stand"
+        },
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        }
+       ],
+       "talents": {
+        "tal_a": {
+         "bb": "tal_a",
+         "nodes": [
+          {
+           "node": "N1",
+           "class": "PassiveBuffAbility",
+           "ability": "A",
+           "when": "passive"
+          },
+          {
+           "node": "N1",
+           "class": "AppearTalent",
+           "ability": "B"
+          },
+          {
+           "node": "N2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Husk"
+           },
+           "triggers": [
+            {
+             "event": "ON_BEFORE_TRY_SET_HP_ZERO"
+            }
+           ],
+           "switchMode": [
+            {
+             "mode": "Stand"
+            },
+            {
+             "mode": "Nope"
+            }
+           ]
+          },
+          {
+           "node": "N2",
+           "same": 2,
+           "mode": "S2"
+          },
+          {
+           "node": "N3",
+           "class": "X",
+           "skills": [
+            0,
+            2
+           ]
+          }
+         ],
+         "uses": [
+          {
+           "node": "N1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "A._buffs"
+          },
+          {
+           "node": "N1",
+           "ability": "B",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "X._buffs"
+          },
+          {
+           "node": "N1",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "AppearTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "keys": [
+            "p_once"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "mode": "S2",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N3",
+           "keys": [
+            "p_start"
+           ],
+           "from": "X"
+          },
+          {
+           "node": "N9",
+           "keys": [
+            "p_end"
+           ],
+           "from": "X"
+          }
+         ],
+         "abilities": [
+          {
+           "node": "AT",
+           "class": "Attack",
+           "uses": [
+            {
+             "node": "AT",
+             "keys": [
+              "p_mid"
+             ],
+             "from": "Attack._buffs"
+            }
+           ]
+          }
+         ]
+        },
+        "tal_b": {
+         "nodes": [
+          {
+           "node": "M1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "M1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        },
+        "tal_mod": {
+         "nodes": [
+          {
+           "node": "D1",
+           "class": "Y"
+          }
+         ],
+         "uses": [
+          {
+           "node": "D1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Y"
+          }
+         ]
+        },
+        "tal_c": {
+         "nodes": [
+          {
+           "node": "C1",
+           "class": "Z"
+          }
+         ],
+         "uses": [
+          {
+           "node": "C1",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "Z"
+          }
+         ]
+        }
+       },
+       "abilities": [
+        {
+         "name": "ab1",
+         "class": "Attack",
+         "kind": "common",
+         "uses": [
+          {
+           "keys": [
+            "p_once"
+           ],
+           "from": "X"
+          }
+         ],
+         "triggers": [
+          {
+           "event": "ON_SKILL_START"
+          }
+         ]
+        },
+        {
+         "class": "Second",
+         "kind": "general",
+         "modes": [
+          "S1"
+         ],
+         "uses": []
+        }
+       ]
+      },
+      "enemy1": {
+       "kind": "enemy",
+       "talents": {
+        "e_tal": {
+         "bb": "e",
+         "nodes": [
+          {
+           "node": "E1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "E1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        }
+       }
+      },
+      "noKeys": {
+       "kind": "operator",
+       "talents": {
+        "k_tal": {
+         "nodes": [
+          {
+           "node": "K1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "K1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Aura"
+          }
+         ]
+        }
+       }
+      },
+      "huskUnit": {
+       "kind": "operator",
+       "modes": [
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        },
+        {
+         "name": "Stand"
+        }
+       ],
+       "talents": {
+        "h_tal": {
+         "nodes": [
+          {
+           "node": "H1",
+           "class": "ManualTriggerRebornTalent",
+           "mode": "Husk",
+           "reborn": {
+            "mode": "Revived"
+           }
+          },
+          {
+           "node": "H2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Nope"
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    "cases": [
+     {
+      "label": "op-base",
+      "unitKey": "opT",
+      "info": {
+       "skillIndex": 0
+      },
+      "rec": {
+       "talents": [
+        {
+         "index": 0
+        },
+        {
+         "index": 1
+        },
+        {
+         "index": 2,
+         "fromModule": true
+        }
+       ],
+       "module": {
+        "id": "mod_x"
+       }
+      }
+     },
+     {
+      "label": "op-skill2",
+      "unitKey": "opT",
+      "info": {
+       "diy": {
+        "skillIndex": 2
+       }
+      },
+      "rec": {
+       "talents": [
+        {
+         "index": 0
+        },
+        {
+         "index": 1
+        }
+       ]
+      }
+     },
+     {
+      "label": "op-norec",
+      "unitKey": "opT",
+      "info": {},
+      "rec": null
+     },
+     {
+      "label": "enemy",
+      "unitKey": "enemy1",
+      "info": {},
+      "rec": null
+     },
+     {
+      "label": "nokeys",
+      "unitKey": "noKeys",
+      "info": {},
+      "rec": {}
+     },
+     {
+      "label": "nosuch-unit",
+      "unitKey": "zzz",
+      "info": {},
+      "rec": null
+     },
+     {
+      "label": "mapped",
+      "unitKey": "opT",
+      "info": {},
+      "rec": {
+       "fx": {
+        "unit": "opT"
+       },
+       "skills": [
+        {
+         "index": 0,
+         "skillId": "skchr_opT_2"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxt.triggerKinds",
+   "out": "{\"kinds\":[[\"substitute\",\"undying\"],[\"swap\",\"dollEnd\"],[\"skill\",\"born\"],[],[\"skill\"],[]]}",
+   "spec": {
+    "cases": [
+     {
+      "triggers": [
+       {
+        "event": "ON_BEFORE_TRY_SET_HP_ZERO"
+       }
+      ]
+     },
+     {
+      "triggers": [
+       {
+        "event": "ON_BUFF_FINISH",
+        "template": "xi_standin_b"
+       },
+       {
+        "event": "ON_BUFF_FINISH",
+        "buff": "STANDIN"
+       }
+      ]
+     },
+     {
+      "triggers": [
+       {
+        "event": "ON_SKILL_START"
+       },
+       {
+        "event": "ON_OWNER_BORN"
+       },
+       {
+        "event": "ON_ATTACK"
+       }
+      ]
+     },
+     {
+      "triggers": []
+     },
+     {
+      "triggers": [
+       null,
+       5,
+       {
+        "event": "ON_SKILL_START"
+       }
+      ]
+     },
+     null
+    ]
+   }
+  },
+  {
+   "name": "vxt.formModes",
+   "out": "{\"forms\":[{\"doll\":\"Stand\",\"form2\":\"Husk\"},{\"husk\":\"Husk\",\"revived\":\"Revived\"},{},{},{}]}",
+   "spec": {
+    "idx": {
+     "prefabs": {
+      "p_once": {},
+      "p_loop": {
+       "looping": true
+      },
+      "p_hit": {},
+      "p_tick": {
+       "looping": true
+      },
+      "p_start": {
+       "looping": true
+      },
+      "p_mid": {},
+      "p_end": {}
+     },
+     "projectiles": {},
+     "units": {
+      "opT": {
+       "kind": "operator",
+       "talentKeys": {
+        "trait": [
+         "t_trait",
+         "x",
+         5
+        ],
+        "base": {
+         "0": [
+          "tal_a"
+         ],
+         "1": [
+          "tal_b"
+         ],
+         "2": [
+          "tal_mod"
+         ]
+        },
+        "modules": {
+         "mod_x": {
+          "0": [
+           "tal_a"
+          ],
+          "1": [
+           "tal_c"
+          ]
+         }
+        }
+       },
+       "modes": [
+        {
+         "name": "Default"
+        },
+        {
+         "name": "Stand"
+        },
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        }
+       ],
+       "talents": {
+        "tal_a": {
+         "bb": "tal_a",
+         "nodes": [
+          {
+           "node": "N1",
+           "class": "PassiveBuffAbility",
+           "ability": "A",
+           "when": "passive"
+          },
+          {
+           "node": "N1",
+           "class": "AppearTalent",
+           "ability": "B"
+          },
+          {
+           "node": "N2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Husk"
+           },
+           "triggers": [
+            {
+             "event": "ON_BEFORE_TRY_SET_HP_ZERO"
+            }
+           ],
+           "switchMode": [
+            {
+             "mode": "Stand"
+            },
+            {
+             "mode": "Nope"
+            }
+           ]
+          },
+          {
+           "node": "N2",
+           "same": 2,
+           "mode": "S2"
+          },
+          {
+           "node": "N3",
+           "class": "X",
+           "skills": [
+            0,
+            2
+           ]
+          }
+         ],
+         "uses": [
+          {
+           "node": "N1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "A._buffs"
+          },
+          {
+           "node": "N1",
+           "ability": "B",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "X._buffs"
+          },
+          {
+           "node": "N1",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "AppearTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "keys": [
+            "p_once"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "mode": "S2",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N3",
+           "keys": [
+            "p_start"
+           ],
+           "from": "X"
+          },
+          {
+           "node": "N9",
+           "keys": [
+            "p_end"
+           ],
+           "from": "X"
+          }
+         ],
+         "abilities": [
+          {
+           "node": "AT",
+           "class": "Attack",
+           "uses": [
+            {
+             "node": "AT",
+             "keys": [
+              "p_mid"
+             ],
+             "from": "Attack._buffs"
+            }
+           ]
+          }
+         ]
+        },
+        "tal_b": {
+         "nodes": [
+          {
+           "node": "M1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "M1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        },
+        "tal_mod": {
+         "nodes": [
+          {
+           "node": "D1",
+           "class": "Y"
+          }
+         ],
+         "uses": [
+          {
+           "node": "D1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Y"
+          }
+         ]
+        },
+        "tal_c": {
+         "nodes": [
+          {
+           "node": "C1",
+           "class": "Z"
+          }
+         ],
+         "uses": [
+          {
+           "node": "C1",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "Z"
+          }
+         ]
+        }
+       },
+       "abilities": [
+        {
+         "name": "ab1",
+         "class": "Attack",
+         "kind": "common",
+         "uses": [
+          {
+           "keys": [
+            "p_once"
+           ],
+           "from": "X"
+          }
+         ],
+         "triggers": [
+          {
+           "event": "ON_SKILL_START"
+          }
+         ]
+        },
+        {
+         "class": "Second",
+         "kind": "general",
+         "modes": [
+          "S1"
+         ],
+         "uses": []
+        }
+       ]
+      },
+      "enemy1": {
+       "kind": "enemy",
+       "talents": {
+        "e_tal": {
+         "bb": "e",
+         "nodes": [
+          {
+           "node": "E1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "E1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        }
+       }
+      },
+      "noKeys": {
+       "kind": "operator",
+       "talents": {
+        "k_tal": {
+         "nodes": [
+          {
+           "node": "K1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "K1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Aura"
+          }
+         ]
+        }
+       }
+      },
+      "huskUnit": {
+       "kind": "operator",
+       "modes": [
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        },
+        {
+         "name": "Stand"
+        }
+       ],
+       "talents": {
+        "h_tal": {
+         "nodes": [
+          {
+           "node": "H1",
+           "class": "ManualTriggerRebornTalent",
+           "mode": "Husk",
+           "reborn": {
+            "mode": "Revived"
+           }
+          },
+          {
+           "node": "H2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Nope"
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    "cases": [
+     "opT",
+     "huskUnit",
+     "enemy1",
+     "nobody",
+     null
+    ]
+   }
+  },
+  {
+   "name": "vxt.toggle",
+   "out": "{\"toggles\":[{\"mem\":{},\"r\":true},{\"mem\":{},\"r\":false},{\"mem\":{},\"r\":false},{\"mem\":{},\"r\":true},{\"mem\":{},\"r\":true},{\"mem\":{},\"r\":false},{\"mem\":{},\"r\":false},{\"mem\":{},\"r\":null},{\"mem\":{},\"r\":null},{\"mem\":{},\"r\":true},{\"mem\":{},\"r\":false},{\"mem\":{},\"r\":true},{\"mem\":{},\"r\":false},{\"mem\":{},\"r\":true},{\"mem\":{},\"r\":true},{\"mem\":{},\"r\":false},{\"mem\":{},\"r\":true},{\"mem\":{},\"r\":null},{\"mem\":{\"blockedAt\":0x4014000000000000},\"r\":false},{\"mem\":{\"blockedAt\":0x4010000000000000},\"r\":false},{\"mem\":{\"blockedAt\":0xc024000000000000},\"r\":true},{\"mem\":{},\"r\":null},{\"mem\":{},\"r\":null},{\"mem\":{},\"r\":null},{\"mem\":{},\"r\":null},{\"mem\":{},\"r\":true}]}",
+   "spec": {
+    "cases": [
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker",
+         "minHpRatio": 0.2,
+         "maxHpRatio": 0.8
+        }
+       ]
+      },
+      "v": {
+       "flags": 0,
+       "hp": 0.5,
+       "maxHp": 1
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker",
+         "minHpRatio": 0.2,
+         "maxHpRatio": 0.8
+        }
+       ]
+      },
+      "v": {
+       "flags": 0,
+       "hp": 0.1,
+       "maxHp": 1
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker",
+         "minHpRatio": 0.2,
+         "maxHpRatio": 0.8,
+         "useLTForMax": 1
+        }
+       ]
+      },
+      "v": {
+       "flags": 0,
+       "hp": 0.8,
+       "maxHp": 1
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker",
+         "maxHpRatio": 0.5
+        }
+       ]
+      },
+      "v": {
+       "flags": 0,
+       "hp": 0.5,
+       "maxHp": 1
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker"
+        }
+       ]
+      },
+      "v": {
+       "flags": 0,
+       "hp": 0.9,
+       "maxHp": 1
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker"
+        }
+       ]
+      },
+      "v": {
+       "flags": 0,
+       "hp": 0.9,
+       "maxHp": 1
+      },
+      "mem": {},
+      "now": 0,
+      "bbs": {
+       "bb": {
+        "hp_ratio": 0.5
+       },
+       "prefix": null
+      }
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker",
+         "loadMinHpRatioFromBlackboard": 1
+        }
+       ]
+      },
+      "v": {
+       "flags": 0,
+       "hp": 0.6,
+       "maxHp": 1
+      },
+      "mem": {},
+      "now": 0,
+      "bbs": {
+       "bb": {
+        "p.hp_ratio": 0.7
+       },
+       "prefix": "P"
+      }
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker"
+        }
+       ]
+      },
+      "v": {
+       "flags": 0,
+       "hp": 0.5,
+       "maxHp": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker"
+        }
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "BlockedToggleChecker",
+         "blockMinCnt": 1
+        }
+       ]
+      },
+      "v": {
+       "flags": 1
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "BlockedToggleChecker",
+         "blockMinCnt": 1
+        }
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "BlockedToggleChecker",
+         "blockMaxCnt": 0
+        }
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "BlockedToggleChecker",
+         "blockMaxCnt": 0
+        }
+       ]
+      },
+      "v": {
+       "flags": 1
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "BlockedToggleChecker"
+        }
+       ]
+      },
+      "v": {
+       "flags": 3
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "key": "invisible_state",
+       "toggle": [
+        {
+         "class": "AdvancedCompoundToggleChecker"
+        }
+       ]
+      },
+      "v": {
+       "flags": 8
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "key": "invisible_state",
+       "toggle": [
+        {
+         "class": "AdvancedCompoundToggleChecker"
+        }
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "plan": {
+        "loop": [
+         {
+          "key": "common_invisible"
+         }
+        ]
+       },
+       "toggle": [
+        {
+         "class": "AdvancedCompoundToggleChecker"
+        }
+       ]
+      },
+      "v": {
+       "flags": 8
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "AdvancedCompoundToggleChecker"
+        }
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "AdvancedCompoundToggleChecker",
+         "disableWhenBlocked": 1,
+         "restoreDelay": 2
+        }
+       ]
+      },
+      "v": {
+       "flags": 1
+      },
+      "mem": {},
+      "now": 5
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "AdvancedCompoundToggleChecker",
+         "disableWhenBlocked": 1,
+         "restoreDelay": 2
+        }
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {
+       "blockedAt": 4
+      },
+      "now": 5
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "AdvancedCompoundToggleChecker",
+         "disableWhenBlocked": 1
+        }
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {
+       "blockedAt": -10
+      },
+      "now": 5
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "AdvancedCompoundToggleChecker",
+         "disableWhenMoving": 1
+        }
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": []
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        null
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "Unknown"
+        }
+       ]
+      },
+      "v": {
+       "flags": 0
+      },
+      "mem": {},
+      "now": 0
+     },
+     {
+      "b": {
+       "toggle": [
+        {
+         "class": "HpRatioToggleChecker",
+         "minHpRatio": 0.2
+        },
+        {
+         "class": "BlockedToggleChecker",
+         "blockMinCnt": 1
+        }
+       ]
+      },
+      "v": {
+       "flags": 1,
+       "hp": 0.5,
+       "maxHp": 1
+      },
+      "mem": {},
+      "now": 0
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxt.bindingKeys",
+   "out": "{\"bindable\":[{\"ok\":false,\"reason\":\"unmapped\"},{\"ok\":false,\"reason\":\"unmapped\"},{\"ok\":false,\"reason\":\"unmapped\"},{\"ok\":false,\"reason\":\"unmapped\"},{\"ok\":false,\"reason\":\"unmapped\"},{\"ok\":false,\"reason\":\"unmapped\"},{\"ok\":false,\"reason\":\"no-effects\"}],\"extra\":[{\"ok\":false,\"reason\":\"no-plan\"},{\"ok\":false,\"reason\":\"no-plan\"},{\"ok\":false,\"reason\":\"no-effects\"},{\"ok\":false,\"reason\":\"attack\"},{\"ok\":false,\"reason\":\"no-trigger-signal\"},{\"ok\":false,\"reason\":\"targets-only\"},{\"ok\":false,\"reason\":\"unmapped\"},{\"ok\":false,\"reason\":\"no-effects\"},{\"ok\":true,\"reason\":null},[]],\"keys\":[[],[],[],[],[],[],[]]}",
+   "spec": {
+    "idx": {
+     "prefabs": {
+      "p_once": {},
+      "p_loop": {
+       "looping": true
+      },
+      "p_hit": {},
+      "p_tick": {
+       "looping": true
+      },
+      "p_start": {
+       "looping": true
+      },
+      "p_mid": {},
+      "p_end": {}
+     },
+     "projectiles": {},
+     "units": {
+      "opT": {
+       "kind": "operator",
+       "talentKeys": {
+        "trait": [
+         "t_trait",
+         "x",
+         5
+        ],
+        "base": {
+         "0": [
+          "tal_a"
+         ],
+         "1": [
+          "tal_b"
+         ],
+         "2": [
+          "tal_mod"
+         ]
+        },
+        "modules": {
+         "mod_x": {
+          "0": [
+           "tal_a"
+          ],
+          "1": [
+           "tal_c"
+          ]
+         }
+        }
+       },
+       "modes": [
+        {
+         "name": "Default"
+        },
+        {
+         "name": "Stand"
+        },
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        }
+       ],
+       "talents": {
+        "tal_a": {
+         "bb": "tal_a",
+         "nodes": [
+          {
+           "node": "N1",
+           "class": "PassiveBuffAbility",
+           "ability": "A",
+           "when": "passive"
+          },
+          {
+           "node": "N1",
+           "class": "AppearTalent",
+           "ability": "B"
+          },
+          {
+           "node": "N2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Husk"
+           },
+           "triggers": [
+            {
+             "event": "ON_BEFORE_TRY_SET_HP_ZERO"
+            }
+           ],
+           "switchMode": [
+            {
+             "mode": "Stand"
+            },
+            {
+             "mode": "Nope"
+            }
+           ]
+          },
+          {
+           "node": "N2",
+           "same": 2,
+           "mode": "S2"
+          },
+          {
+           "node": "N3",
+           "class": "X",
+           "skills": [
+            0,
+            2
+           ]
+          }
+         ],
+         "uses": [
+          {
+           "node": "N1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "A._buffs"
+          },
+          {
+           "node": "N1",
+           "ability": "B",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "X._buffs"
+          },
+          {
+           "node": "N1",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "AppearTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "keys": [
+            "p_once"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N2",
+           "mode": "S2",
+           "keys": [
+            "p_hit"
+           ],
+           "from": "RebornTalent._buffs"
+          },
+          {
+           "node": "N3",
+           "keys": [
+            "p_start"
+           ],
+           "from": "X"
+          },
+          {
+           "node": "N9",
+           "keys": [
+            "p_end"
+           ],
+           "from": "X"
+          }
+         ],
+         "abilities": [
+          {
+           "node": "AT",
+           "class": "Attack",
+           "uses": [
+            {
+             "node": "AT",
+             "keys": [
+              "p_mid"
+             ],
+             "from": "Attack._buffs"
+            }
+           ]
+          }
+         ]
+        },
+        "tal_b": {
+         "nodes": [
+          {
+           "node": "M1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "M1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        },
+        "tal_mod": {
+         "nodes": [
+          {
+           "node": "D1",
+           "class": "Y"
+          }
+         ],
+         "uses": [
+          {
+           "node": "D1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Y"
+          }
+         ]
+        },
+        "tal_c": {
+         "nodes": [
+          {
+           "node": "C1",
+           "class": "Z"
+          }
+         ],
+         "uses": [
+          {
+           "node": "C1",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "Z"
+          }
+         ]
+        }
+       },
+       "abilities": [
+        {
+         "name": "ab1",
+         "class": "Attack",
+         "kind": "common",
+         "uses": [
+          {
+           "keys": [
+            "p_once"
+           ],
+           "from": "X"
+          }
+         ],
+         "triggers": [
+          {
+           "event": "ON_SKILL_START"
+          }
+         ]
+        },
+        {
+         "class": "Second",
+         "kind": "general",
+         "modes": [
+          "S1"
+         ],
+         "uses": []
+        }
+       ]
+      },
+      "enemy1": {
+       "kind": "enemy",
+       "talents": {
+        "e_tal": {
+         "bb": "e",
+         "nodes": [
+          {
+           "node": "E1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "E1",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        }
+       }
+      },
+      "noKeys": {
+       "kind": "operator",
+       "talents": {
+        "k_tal": {
+         "nodes": [
+          {
+           "node": "K1",
+           "class": "Aura"
+          }
+         ],
+         "uses": [
+          {
+           "node": "K1",
+           "keys": [
+            "p_once"
+           ],
+           "from": "Aura"
+          }
+         ]
+        }
+       }
+      },
+      "huskUnit": {
+       "kind": "operator",
+       "modes": [
+        {
+         "name": "Husk"
+        },
+        {
+         "name": "Revived"
+        },
+        {
+         "name": "Stand"
+        }
+       ],
+       "talents": {
+        "h_tal": {
+         "nodes": [
+          {
+           "node": "H1",
+           "class": "ManualTriggerRebornTalent",
+           "mode": "Husk",
+           "reborn": {
+            "mode": "Revived"
+           }
+          },
+          {
+           "node": "H2",
+           "class": "RebornTalent",
+           "reborn": {
+            "mode": "Nope"
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    "unitKey": "opT",
+    "info": {},
+    "rec": {
+     "talents": [
+      {
+       "index": 0
+      },
+      {
+       "index": 1
+      },
+      {
+       "index": 2,
+       "fromModule": true
+      }
+     ],
+     "module": {
+      "id": "mod_x"
+     }
+    },
+    "extras": [
+     null,
+     {
+      "plan": null
+     },
+     {
+      "when": "toggle",
+      "plan": {
+       "start": [],
+       "loop": [],
+       "end": [],
+       "range": [],
+       "attacks": [],
+       "targets": [],
+       "unmapped": [],
+       "toggle": []
+      }
+     },
+     {
+      "when": "attack",
+      "plan": {
+       "start": [
+        {}
+       ],
+       "loop": [],
+       "end": [],
+       "range": [],
+       "attacks": [],
+       "targets": [],
+       "unmapped": []
+      }
+     },
+     {
+      "when": null,
+      "plan": {
+       "start": [
+        {}
+       ],
+       "loop": [],
+       "end": [],
+       "range": [],
+       "attacks": [],
+       "targets": [],
+       "unmapped": [],
+       "triggers": []
+      }
+     },
+     {
+      "when": null,
+      "plan": {
+       "start": [],
+       "loop": [],
+       "end": [],
+       "range": [],
+       "attacks": [],
+       "targets": [
+        {
+         "key": "t"
+        }
+       ],
+       "unmapped": []
+      }
+     },
+     {
+      "when": null,
+      "plan": {
+       "start": [],
+       "loop": [],
+       "end": [],
+       "range": [],
+       "attacks": [],
+       "targets": [],
+       "unmapped": [
+        {
+         "key": "u"
+        }
+       ]
+      }
+     },
+     {
+      "when": null,
+      "plan": {
+       "start": [],
+       "loop": [],
+       "end": [],
+       "range": [],
+       "attacks": [],
+       "targets": [],
+       "unmapped": []
+      }
+     },
+     {
+      "when": "reborn",
+      "plan": {
+       "start": [],
+       "loop": [],
+       "end": [],
+       "range": [],
+       "attacks": [
+        {
+         "cast": [],
+         "range": [],
+         "hit": [
+          [
+           {}
+          ]
+         ]
+        }
+       ],
+       "targets": [],
+       "unmapped": []
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

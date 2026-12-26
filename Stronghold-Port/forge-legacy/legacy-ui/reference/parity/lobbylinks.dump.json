@@ -1,0 +1,50 @@
+{
+ "checks": [
+  {
+   "name": "lobbylinks",
+   "default": "FUNNY",
+   "spec": {
+    "searches": [
+     null,
+     null,
+     "",
+     "?",
+     "?&",
+     "&&",
+     "?playtest",
+     "playtest=1",
+     "?playtest=1",
+     "?playtest=",
+     "?playtest=0",
+     "?playtest=false",
+     "?playtest=FALSE",
+     "?playtest=%20false%20",
+     "?playtest=true",
+     "?playtest=yes",
+     "?playtest=%31",
+     "?playtest=%20",
+     "?playtest=+1+",
+     "?playtest=1&difficulty=hard",
+     "?playtest=1&difficulty=ABYSS",
+     "?playtest=1&difficulty=zzz",
+     "?playtest=1&difficulty=",
+     "?difficulty=hard",
+     "?playtest=1&playtest=0",
+     "?playtest=0&playtest=1",
+     "?playtest=1&difficulty=%68ard",
+     "?playtest=1&difficulty=+hard+",
+     "?playtest=1&difficulty=HaRd",
+     "?playtest=1&difficulty=%E7%BB%9D%E5%A2%83",
+     "?playtest=1&difficulty=%E4%BD",
+     "?playtest=%",
+     "?playtest=1&difficulty=%zz",
+     "?playtest=1&difficulty=fu%2Bnny",
+     "?a=1&playtest=1&difficulty=NORMAL&b=2",
+     "?playtest=1#x",
+     "?playtest=1&difficulty=normal%20"
+    ]
+   },
+   "out": "[null,null,null,null,null,null,null,{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},null,null,null,null,null,{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},null,{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"HARD\",\"mode\":\"solo\"},{\"difficulty\":\"ABYSS\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},null,{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},null,{\"difficulty\":\"HARD\",\"mode\":\"solo\"},{\"difficulty\":\"HARD\",\"mode\":\"solo\"},{\"difficulty\":\"HARD\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"NORMAL\",\"mode\":\"solo\"},{\"difficulty\":\"FUNNY\",\"mode\":\"solo\"},{\"difficulty\":\"NORMAL\",\"mode\":\"solo\"}]"
+  }
+ ]
+}

@@ -1,0 +1,571 @@
+{
+ "items": [
+  {
+   "name": "case.plain-pools",
+   "want": "{\"log\":[[\"init\",null],[\"keys\",null],[\"poolFor\",\"p0\",null]]}"
+  },
+  {
+   "name": "case.non-recon-queries",
+   "want": "{\"log\":[[\"selfBan\",\"p0\",null],[\"lean\",\"p0\",null],[\"apply\"],[\"poolFor\",\"p0\",null]]}"
+  },
+  {
+   "name": "case.pairs",
+   "want": "{\"log\":[[\"init\",[\"p0+p1\",\"p2+p3\",\"p4\"]],[\"keys\",{\"byPlayer\":[\"p0+p1\",\"p0+p1\",\"p2+p3\",\"p2+p3\",\"p4\"],\"keys\":[[\"p0+p1\",[\"p0\",\"p1\"]],[\"p2+p3\",[\"p2\",\"p3\"]],[\"p4\",[\"p4\"]]]}],[\"poolFor\",\"p0\",{\"caps\":[[\"chess_char_1_01_a\",0x0000000000000000,0x0000000000000000],[\"chess_char_1_02_a\",0x4039000000000000,0x4039000000000000],[\"chess_char_1_03_a\",0x4038000000000000,0x4038000000000000],[\"chess_char_1_04_a\",0x4038000000000000,0x4038000000000000],[\"chess_char_1_06_a\",0x4038000000000000,0x4038000000000000],[\"chess_char_1_07_a\",0x4034000000000000,0x4034000000000000]],\"size\":0x405bc00000000000}],[\"poolFor\",\"p1\",{\"caps\":[[\"chess_char_1_01_a\",0x0000000000000000,0x0000000000000000],[\"chess_char_1_02_a\",0x4039000000000000,0x4039000000000000],[\"chess_char_1_03_a\",0x4038000000000000,0x4038000000000000],[\"chess_char_1_04_a\",0x4038000000000000,0x4038000000000000],[\"chess_char_1_06_a\",0x4038000000000000,0x4038000000000000],[\"chess_char_1_07_a\",0x4034000000000000,0x4034000000000000]],\"size\":0x405bc00000000000}],[\"poolFor\",\"p4\",{\"caps\":[[\"chess_char_1_01_a\",0x0000000000000000,0x0000000000000000],[\"chess_char_1_02_a\",0x4039000000000000,0x4039000000000000],[\"chess_char_1_03_a\",0x4038000000000000,0x4038000000000000],[\"chess_char_1_04_a\",0x4038000000000000,0x4038000000000000],[\"chess_char_1_06_a\",0x4038000000000000,0x4038000000000000],[\"chess_char_1_07_a\",0x4034000000000000,0x4034000000000000]],\"size\":0x405bc00000000000}],[\"poolFor\",\"nobody\",null]]}"
+  },
+  {
+   "name": "case.self-ban",
+   "want": "{\"log\":[[\"selfBan\",\"p0\",[\"chess_char_1_04_a\",\"chess_char_2_07_a\",\"chess_char_3_08_a\",\"chess_char_4_12_a\",\"chess_char_5_05_a\",\"chess_char_5_08_a\",\"chess_char_6_04_a\"]],[\"selfBan\",\"p1\",null],[\"selfBan\",\"nobody\",null],[\"selfBan\",\"p0\",[\"chess_char_3_08_a\",\"chess_char_5_08_a\"]]]}"
+  },
+  {
+   "name": "case.self-ban-static",
+   "want": "{\"log\":[[\"selfBan\",\"p0\",[\"chess_char_1_04_a\",\"chess_char_2_07_a\",\"chess_char_4_12_a\",\"chess_char_5_05_a\",\"chess_char_6_04_a\"]]]}"
+  },
+  {
+   "name": "case.lean-core",
+   "want": "{\"log\":[[\"lean\",\"p0\",null],[\"lean\",\"p1\",[[\"chess_char_1_01_a\",0x3fee2be2be2be2be],[\"chess_char_1_02_a\",0x3fee2be2be2be2be],[\"chess_char_1_03_a\",0x3fec57c57c57c57c],[\"chess_char_1_04_a\",0x3ffccccccccccccd],[\"chess_char_1_06_a\",0x3fee2be2be2be2be],[\"chess_char_1_07_a\",0x3fec57c57c57c57c],[\"chess_char_1_08_a\",0x3fee2be2be2be2be],[\"chess_char_1_09_a\",0x3ff0000000000000],[\"chess_char_1_10_a\",0x3ff0000000000000],[\"chess_char_1_12_a\",0x3fec57c57c57c57c],[\"chess_char_1_13_a\",0x3ff0000000000000],[\"chess_char_1_14_a\",0x3ff0000000000000],[\"chess_char_1_17_a\",0x3ff0000000000000],[\"chess_char_1_18_a\",0x3ff0000000000000],[\"chess_char_1_19_a\",0x3fee2be2be2be2be],[\"chess_char_1_20_a\",0x3ff0000000000000],[\"chess_char_2_01_a\",0x3fee2be2be2be2be],[\"chess_char_2_02_a\",0x3ff0000000000000],[\"chess_char_2_04_a\",0x3fee2be2be2be2be],[\"chess_char_2_05_a\",0x3fec57c57c57c57c],[\"chess_char_2_06_a\",0x3fec57c57c57c57c],[\"chess_char_2_07_a\",0x3ffccccccccccccd],[\"chess_char_2_08_a\",0x3fee2be2be2be2be],[\"chess_char_2_09_a\",0x3ff0000000000000],[\"chess_char_2_10_a\",0x3fee2be2be2be2be],[\"chess_char_2_11_a\",0x3ff0000000000000],[\"chess_char_2_12_a\",0x3fee2be2be2be2be],[\"chess_char_2_13_a\",0x3ff0000000000000],[\"chess_char_2_14_a\",0x3ff0000000000000],[\"chess_char_2_16_a\",0x3fec57c57c57c57c],[\"chess_char_2_17_a\",0x3ff0000000000000],[\"chess_char_2_18_a\",0x3fee2be2be2be2be],[\"chess_char_2_19_a\",0x3ff0000000000000],[\"chess_char_3_01_a\",0x3fee2be2be2be2be],[\"chess_char_3_02_a\",0x3ff0000000000000],[\"chess_char_3_03_a\",0x3fee2be2be2be2be],[\"chess_char_3_04_a\",0x3fee2be2be2be2be],[\"chess_char_3_05_a\",0x3ff4444444444444],[\"chess_char_3_06_a\",0x3fec57c57c57c57c],[\"chess_char_3_08_a\",0x3fec57c57c57c57c],[\"chess_char_3_09_a\",0x3ff6666666666666],[\"chess_char_3_10_a\",0x3ff0000000000000],[\"chess_char_3_11_a\",0x3fee2be2be2be2be],[\"chess_char_3_12_a\",0x3fee2be2be2be2be],[\"chess_char_3_13_a\",0x3fee2be2be2be2be],[\"chess_char_3_14_a\",0x3fee2be2be2be2be],[\"chess_char_3_16_a\",0x3ff0000000000000],[\"chess_char_3_17_a\",0x3fee2be2be2be2be],[\"chess_char_3_18_a\",0x3fee2be2be2be2be],[\"chess_char_3_19_a\",0x3fee2be2be2be2be],[\"chess_char_3_20_a\",0x3fee2be2be2be2be],[\"chess_char_3_21_a\",0x3fee2be2be2be2be],[\"chess_char_4_01_a\",0x3fee2be2be2be2be],[\"chess_char_4_02_a\",0x3fee2be2be2be2be],[\"chess_char_4_04_a\",0x3ff0000000000000],[\"chess_char_4_06_a\",0x3ff0000000000000],[\"chess_char_4_07_a\",0x3feec7ec7ec7ec7f],[\"chess_char_4_09_a\",0x3ff6666666666666],[\"chess_char_4_10_a\",0x3fee2be2be2be2be],[\"chess_char_4_11_a\",0x3fee2be2be2be2be],[\"chess_char_4_12_a\",0x3ffccccccccccccd],[\"chess_char_4_13_a\",0x3fee2be2be2be2be],[\"chess_char_4_14_a\",0x3ff0000000000000],[\"chess_char_4_16_a\",0x3fee2be2be2be2be],[\"chess_char_4_17_a\",0x3fec57c57c57c57c],[\"chess_char_4_18_a\",0x3ff0000000000000],[\"chess_char_4_19_a\",0x3fec57c57c57c57c],[\"chess_char_4_20_a\",0x3fee2be2be2be2be],[\"chess_char_4_21_a\",0x3ff0000000000000],[\"chess_char_4_22_a\",0x3fec57c57c57c57c],[\"chess_char_4_23_a\",0x3fec57c57c57c57c],[\"chess_char_4_24_a\",0x3fee2be2be2be2be],[\"chess_char_4_25_a\",0x3ff0000000000000],[\"chess_char_4_26_a\",0x3ff0000000000000],[\"chess_char_5_01_a\",0x3fee2be2be2be2be],[\"chess_char_5_02_a\",0x3fee2be2be2be2be],[\"chess_char_5_03_a\",0x3fec57c57c57c57c],[\"chess_char_5_05_a\",0x3ffccccccccccccd],[\"chess_char_5_06_a\",0x3ff0000000000000],[\"chess_char_5_07_a\",0x3ff0000000000000],[\"chess_char_5_08_a\",0x3fec57c57c57c57c],[\"chess_char_5_10_a\",0x3fee2be2be2be2be],[\"chess_char_5_11_a\",0x3ff0000000000000],[\"chess_char_5_12_a\",0x3fee2be2be2be2be],[\"chess_char_5_13_a\",0x3ff6666666666666],[\"chess_char_5_14_a\",0x3feec7ec7ec7ec7f],[\"chess_char_5_15_a\",0x3ff0000000000000],[\"chess_char_5_17_a\",0x3ff0000000000000],[\"chess_char_5_19_a\",0x3fec57c57c57c57c],[\"chess_char_5_20_a\",0x3fee2be2be2be2be],[\"chess_char_5_21_a\",0x3ff0000000000000],[\"chess_char_5_22_a\",0x3ff0000000000000],[\"chess_char_5_23_a\",0x3fee2be2be2be2be],[\"chess_char_6_01_a\",0x3fee2be2be2be2be],[\"chess_char_6_02_a\",0x3fee2be2be2be2be],[\"chess_char_6_03_a\",0x3fee2be2be2be2be],[\"chess_char_6_04_a\",0x3ffccccccccccccd],[\"chess_char_6_05_a\",0x3feec7ec7ec7ec7f],[\"chess_char_6_06_a\",0x3fee2be2be2be2be],[\"chess_char_6_07_a\",0x3fee2be2be2be2be],[\"chess_char_6_08_a\",0x3fee2be2be2be2be],[\"chess_char_6_09_a\",0x3fec57c57c57c57c],[\"chess_char_6_11_a\",0x3ff0000000000000],[\"chess_char_6_12_a\",0x3ff0000000000000],[\"chess_char_6_13_a\",0x3fec57c57c57c57c],[\"chess_char_6_14_a\",0x3ff0000000000000],[\"chess_char_6_15_a\",0x3fee2be2be2be2be],[\"chess_char_6_16_a\",0x3ff0000000000000],[\"chess_char_6_17_a\",0x3fee2be2be2be2be],[\"chess_char_6_18_a\",0x3fec57c57c57c57c],[\"chess_char_6_19_a\",0x3fed8fd8fd8fd8fd],[\"chess_char_6_20_a\",0x3ff0000000000000]]],[\"keys\",null]]}"
+  },
+  {
+   "name": "case.lean-multi",
+   "want": "{\"log\":[[\"lean\",\"p1\",[[\"chess_char_1_01_a\",0x3fea702702702702],[\"chess_char_1_02_a\",0x3fea702702702702],[\"chess_char_1_03_a\",0x3febbbbbbbbbbbbc],[\"chess_char_1_04_a\",0x3ff6666666666666],[\"chess_char_1_06_a\",0x3fea702702702702],[\"chess_char_1_07_a\",0x3febbbbbbbbbbbbc],[\"chess_char_1_08_a\",0x3fea702702702702],[\"chess_char_1_09_a\",0x3fe9249249249248],[\"chess_char_1_10_a\",0x3fe9249249249248],[\"chess_char_1_12_a\",0x3febbbbbbbbbbbbc],[\"chess_char_1_13_a\",0x3fe9249249249248],[\"chess_char_1_14_a\",0x3fe9249249249248],[\"chess_char_1_17_a\",0x4003249249249249],[\"chess_char_1_18_a\",0x3fe9249249249248],[\"chess_char_1_19_a\",0x3ff17c57c57c57c5],[\"chess_char_1_20_a\",0x3fe9249249249248],[\"chess_char_2_01_a\",0x3fea702702702702],[\"chess_char_2_02_a\",0x3fe9249249249248],[\"chess_char_2_04_a\",0x3fea702702702702],[\"chess_char_2_05_a\",0x3febbbbbbbbbbbbc],[\"chess_char_2_06_a\",0x3febbbbbbbbbbbbc],[\"chess_char_2_07_a\",0x3ff6666666666666],[\"chess_char_2_08_a\",0x3fea702702702702],[\"chess_char_2_09_a\",0x3fe9249249249248],[\"chess_char_2_10_a\",0x4003777777777778],[\"chess_char_2_11_a\",0x3fe9249249249248],[\"chess_char_2_12_a\",0x3ff17c57c57c57c5],[\"chess_char_2_13_a\",0x3fe9249249249248],[\"chess_char_2_14_a\",0x3fe9249249249248],[\"chess_char_2_16_a\",0x3febbbbbbbbbbbbc],[\"chess_char_2_17_a\",0x3fe9249249249248],[\"chess_char_2_18_a\",0x3ff17c57c57c57c5],[\"chess_char_2_19_a\",0x3fe9249249249248],[\"chess_char_3_01_a\",0x3fea702702702702],[\"chess_char_3_02_a\",0x3fe9249249249248],[\"chess_char_3_03_a\",0x3fea702702702702],[\"chess_char_3_04_a\",0x3fea702702702702],[\"chess_char_3_05_a\",0x3fefb1fb1fb1fb1f],[\"chess_char_3_06_a\",0x3febbbbbbbbbbbbc],[\"chess_char_3_08_a\",0x3febbbbbbbbbbbbc],[\"chess_char_3_09_a\",0x400599999999999a],[\"chess_char_3_10_a\",0x3fe9249249249248],[\"chess_char_3_11_a\",0x3fea702702702702],[\"chess_char_3_12_a\",0x3ff17c57c57c57c5],[\"chess_char_3_13_a\",0x3fea702702702702],[\"chess_char_3_14_a\",0x3fea702702702702],[\"chess_char_3_16_a\",0x3fe9249249249248],[\"chess_char_3_17_a\",0x3ff17c57c57c57c5],[\"chess_char_3_18_a\",0x3fea702702702702],[\"chess_char_3_19_a\",0x3fea702702702702],[\"chess_char_3_20_a\",0x3fea702702702702],[\"chess_char_3_21_a\",0x3fea702702702702],[\"chess_char_4_01_a\",0x3fea702702702702],[\"chess_char_4_02_a\",0x4003777777777778],[\"chess_char_4_04_a\",0x3fe9249249249248],[\"chess_char_4_06_a\",0x3fe9249249249248],[\"chess_char_4_07_a\",0x3fea01a01a01a019],[\"chess_char_4_09_a\",0x3ff17c57c57c57c5],[\"chess_char_4_10_a\",0x4003777777777778],[\"chess_char_4_11_a\",0x3fea702702702702],[\"chess_char_4_12_a\",0x3ff6666666666666],[\"chess_char_4_13_a\",0x3fea702702702702],[\"chess_char_4_14_a\",0x3fe9249249249248],[\"chess_char_4_16_a\",0x3fea702702702702],[\"chess_char_4_17_a\",0x3febbbbbbbbbbbbc],[\"chess_char_4_18_a\",0x3fe9249249249248],[\"chess_char_4_19_a\",0x3ff6666666666666],[\"chess_char_4_20_a\",0x3ff17c57c57c57c5],[\"chess_char_4_21_a\",0x3fe9249249249248],[\"chess_char_4_22_a\",0x3febbbbbbbbbbbbc],[\"chess_char_4_23_a\",0x3febbbbbbbbbbbbc],[\"chess_char_4_24_a\",0x3fea702702702702],[\"chess_char_4_25_a\",0x3fe9249249249248],[\"chess_char_4_26_a\",0x3fe9249249249248],[\"chess_char_5_01_a\",0x3fea702702702702],[\"chess_char_5_02_a\",0x3fea702702702702],[\"chess_char_5_03_a\",0x3febbbbbbbbbbbbc],[\"chess_char_5_05_a\",0x3ff6666666666666],[\"chess_char_5_06_a\",0x3fe9249249249248],[\"chess_char_5_07_a\",0x4003249249249249],[\"chess_char_5_08_a\",0x3febbbbbbbbbbbbc],[\"chess_char_5_10_a\",0x3fea702702702702],[\"chess_char_5_11_a\",0x3fe9249249249248],[\"chess_char_5_12_a\",0x4003777777777778],[\"chess_char_5_13_a\",0x3ff17c57c57c57c5],[\"chess_char_5_14_a\",0x3fea01a01a01a019],[\"chess_char_5_15_a\",0x3fe9249249249248],[\"chess_char_5_17_a\",0x3fe9249249249248],[\"chess_char_5_19_a\",0x3ff6666666666666],[\"chess_char_5_20_a\",0x3fea702702702702],[\"chess_char_5_21_a\",0x3fe9249249249248],[\"chess_char_5_22_a\",0x3fe9249249249248],[\"chess_char_5_23_a\",0x3fea702702702702],[\"chess_char_6_01_a\",0x3fea702702702702],[\"chess_char_6_02_a\",0x4003777777777778],[\"chess_char_6_03_a\",0x3fea702702702702],[\"chess_char_6_04_a\",0x3ff6666666666666],[\"chess_char_6_05_a\",0x3fea01a01a01a019],[\"chess_char_6_06_a\",0x3fea702702702702],[\"chess_char_6_07_a\",0x3fea702702702702],[\"chess_char_6_08_a\",0x3fea702702702702],[\"chess_char_6_09_a\",0x3febbbbbbbbbbbbc],[\"chess_char_6_11_a\",0x3fe9249249249248],[\"chess_char_6_12_a\",0x3fe9249249249248],[\"chess_char_6_13_a\",0x3febbbbbbbbbbbbc],[\"chess_char_6_14_a\",0x3fe9249249249248],[\"chess_char_6_15_a\",0x3fea702702702702],[\"chess_char_6_16_a\",0x4003249249249249],[\"chess_char_6_17_a\",0x3ff17c57c57c57c5],[\"chess_char_6_18_a\",0x3febbbbbbbbbbbbc],[\"chess_char_6_19_a\",0x3ff0478478478478],[\"chess_char_6_20_a\",0x3fe9249249249248]]],[\"lean\",\"p1\",[[\"chess_char_1_01_a\",0x3fea702702702702],[\"chess_char_1_02_a\",0x3fea702702702702],[\"chess_char_1_03_a\",0x3febbbbbbbbbbbbc],[\"chess_char_1_04_a\",0x3ff6666666666666],[\"chess_char_1_06_a\",0x3fea702702702702],[\"chess_char_1_07_a\",0x3febbbbbbbbbbbbc],[\"chess_char_1_08_a\",0x3fea702702702702],[\"chess_char_1_09_a\",0x3fe9249249249248],[\"chess_char_1_10_a\",0x3fe9249249249248],[\"chess_char_1_12_a\",0x3febbbbbbbbbbbbc],[\"chess_char_1_13_a\",0x3fe9249249249248],[\"chess_char_1_14_a\",0x3fe9249249249248],[\"chess_char_1_17_a\",0x4003249249249249],[\"chess_char_1_18_a\",0x3fe9249249249248],[\"chess_char_1_19_a\",0x3ff17c57c57c57c5],[\"chess_char_1_20_a\",0x3fe9249249249248],[\"chess_char_2_01_a\",0x3fea702702702702],[\"chess_char_2_02_a\",0x3fe9249249249248],[\"chess_char_2_04_a\",0x3fea702702702702],[\"chess_char_2_05_a\",0x3febbbbbbbbbbbbc],[\"chess_char_2_06_a\",0x3febbbbbbbbbbbbc],[\"chess_char_2_07_a\",0x3ff6666666666666],[\"chess_char_2_08_a\",0x3fea702702702702],[\"chess_char_2_09_a\",0x3fe9249249249248],[\"chess_char_2_10_a\",0x4003777777777778],[\"chess_char_2_11_a\",0x3fe9249249249248],[\"chess_char_2_12_a\",0x3ff17c57c57c57c5],[\"chess_char_2_13_a\",0x3fe9249249249248],[\"chess_char_2_14_a\",0x3fe9249249249248],[\"chess_char_2_16_a\",0x3febbbbbbbbbbbbc],[\"chess_char_2_17_a\",0x3fe9249249249248],[\"chess_char_2_18_a\",0x3ff17c57c57c57c5],[\"chess_char_2_19_a\",0x3fe9249249249248],[\"chess_char_3_01_a\",0x3fea702702702702],[\"chess_char_3_02_a\",0x3fe9249249249248],[\"chess_char_3_03_a\",0x3fea702702702702],[\"chess_char_3_04_a\",0x3fea702702702702],[\"chess_char_3_05_a\",0x3fefb1fb1fb1fb1f],[\"chess_char_3_06_a\",0x3febbbbbbbbbbbbc],[\"chess_char_3_08_a\",0x3febbbbbbbbbbbbc],[\"chess_char_3_09_a\",0x400599999999999a],[\"chess_char_3_10_a\",0x3fe9249249249248],[\"chess_char_3_11_a\",0x3fea702702702702],[\"chess_char_3_12_a\",0x3ff17c57c57c57c5],[\"chess_char_3_13_a\",0x3fea702702702702],[\"chess_char_3_14_a\",0x3fea702702702702],[\"chess_char_3_16_a\",0x3fe9249249249248],[\"chess_char_3_17_a\",0x3ff17c57c57c57c5],[\"chess_char_3_18_a\",0x3fea702702702702],[\"chess_char_3_19_a\",0x3fea702702702702],[\"chess_char_3_20_a\",0x3fea702702702702],[\"chess_char_3_21_a\",0x3fea702702702702],[\"chess_char_4_01_a\",0x3fea702702702702],[\"chess_char_4_02_a\",0x4003777777777778],[\"chess_char_4_04_a\",0x3fe9249249249248],[\"chess_char_4_06_a\",0x3fe9249249249248],[\"chess_char_4_07_a\",0x3fea01a01a01a019],[\"chess_char_4_09_a\",0x3ff17c57c57c57c5],[\"chess_char_4_10_a\",0x4003777777777778],[\"chess_char_4_11_a\",0x3fea702702702702],[\"chess_char_4_12_a\",0x3ff6666666666666],[\"chess_char_4_13_a\",0x3fea702702702702],[\"chess_char_4_14_a\",0x3fe9249249249248],[\"chess_char_4_16_a\",0x3fea702702702702],[\"chess_char_4_17_a\",0x3febbbbbbbbbbbbc],[\"chess_char_4_18_a\",0x3fe9249249249248],[\"chess_char_4_19_a\",0x3ff6666666666666],[\"chess_char_4_20_a\",0x3ff17c57c57c57c5],[\"chess_char_4_21_a\",0x3fe9249249249248],[\"chess_char_4_22_a\",0x3febbbbbbbbbbbbc],[\"chess_char_4_23_a\",0x3febbbbbbbbbbbbc],[\"chess_char_4_24_a\",0x3fea702702702702],[\"chess_char_4_25_a\",0x3fe9249249249248],[\"chess_char_4_26_a\",0x3fe9249249249248],[\"chess_char_5_01_a\",0x3fea702702702702],[\"chess_char_5_02_a\",0x3fea702702702702],[\"chess_char_5_03_a\",0x3febbbbbbbbbbbbc],[\"chess_char_5_05_a\",0x3ff6666666666666],[\"chess_char_5_06_a\",0x3fe9249249249248],[\"chess_char_5_07_a\",0x4003249249249249],[\"chess_char_5_08_a\",0x3febbbbbbbbbbbbc],[\"chess_char_5_10_a\",0x3fea702702702702],[\"chess_char_5_11_a\",0x3fe9249249249248],[\"chess_char_5_12_a\",0x4003777777777778],[\"chess_char_5_13_a\",0x3ff17c57c57c57c5],[\"chess_char_5_14_a\",0x3fea01a01a01a019],[\"chess_char_5_15_a\",0x3fe9249249249248],[\"chess_char_5_17_a\",0x3fe9249249249248],[\"chess_char_5_19_a\",0x3ff6666666666666],[\"chess_char_5_20_a\",0x3fea702702702702],[\"chess_char_5_21_a\",0x3fe9249249249248],[\"chess_char_5_22_a\",0x3fe9249249249248],[\"chess_char_5_23_a\",0x3fea702702702702],[\"chess_char_6_01_a\",0x3fea702702702702],[\"chess_char_6_02_a\",0x4003777777777778],[\"chess_char_6_03_a\",0x3fea702702702702],[\"chess_char_6_04_a\",0x3ff6666666666666],[\"chess_char_6_05_a\",0x3fea01a01a01a019],[\"chess_char_6_06_a\",0x3fea702702702702],[\"chess_char_6_07_a\",0x3fea702702702702],[\"chess_char_6_08_a\",0x3fea702702702702],[\"chess_char_6_09_a\",0x3febbbbbbbbbbbbc],[\"chess_char_6_11_a\",0x3fe9249249249248],[\"chess_char_6_12_a\",0x3fe9249249249248],[\"chess_char_6_13_a\",0x3febbbbbbbbbbbbc],[\"chess_char_6_14_a\",0x3fe9249249249248],[\"chess_char_6_15_a\",0x3fea702702702702],[\"chess_char_6_16_a\",0x4003249249249249],[\"chess_char_6_17_a\",0x3ff17c57c57c57c5],[\"chess_char_6_18_a\",0x3febbbbbbbbbbbbc],[\"chess_char_6_19_a\",0x3ff0478478478478],[\"chess_char_6_20_a\",0x3fe9249249249248]]]]}"
+  },
+  {
+   "name": "case.lean-none",
+   "want": "{\"log\":[[\"lean\",\"p0\",null],[\"lean\",\"p1\",null]]}"
+  },
+  {
+   "name": "case.apply-bans",
+   "want": "{\"log\":[[\"diy\",\"p0\",[\"egirShip\",\"victoriaShip\"]],[\"diy\",\"p3\",[\"kazimierzShip\",\"victoriaShip\"]],[\"apply\"]]}"
+  }
+ ],
+ "probes": {
+  "cases": [
+   {
+    "name": "plain-pools",
+    "mode": "plain",
+    "order": [
+     {
+      "playerId": "p0",
+      "seat": 0
+     },
+     {
+      "playerId": "p1",
+      "seat": 1
+     },
+     {
+      "playerId": "p2",
+      "seat": 2
+     },
+     {
+      "playerId": "p3",
+      "seat": 3
+     },
+     {
+      "playerId": "p4",
+      "seat": 4
+     }
+    ],
+    "bannedChess": [],
+    "supportSupply": [],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "reconChoices": null,
+    "ops": [
+     {
+      "op": "init"
+     },
+     {
+      "op": "keys"
+     },
+     {
+      "op": "poolFor",
+      "pid": "p0",
+      "ids": [
+       "chess_char_1_01_a",
+       "chess_char_1_02_a",
+       "chess_char_1_03_a",
+       "chess_char_1_04_a",
+       "chess_char_1_06_a",
+       "chess_char_1_07_a"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "non-recon-queries",
+    "mode": "plain",
+    "order": [
+     {
+      "playerId": "p0",
+      "seat": 0
+     },
+     {
+      "playerId": "p1",
+      "seat": 1
+     },
+     {
+      "playerId": "p2",
+      "seat": 2
+     },
+     {
+      "playerId": "p3",
+      "seat": 3
+     },
+     {
+      "playerId": "p4",
+      "seat": 4
+     }
+    ],
+    "bannedChess": [],
+    "supportSupply": [],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "reconChoices": {
+     "p0": {
+      "ban": "egirShip",
+      "major": [
+       "egirShip"
+      ],
+      "story": []
+     }
+    },
+    "ops": [
+     {
+      "op": "selfBan",
+      "pid": "p0"
+     },
+     {
+      "op": "lean",
+      "pid": "p0"
+     },
+     {
+      "op": "apply"
+     },
+     {
+      "op": "poolFor",
+      "pid": "p0"
+     }
+    ]
+   },
+   {
+    "name": "pairs",
+    "mode": "recon",
+    "order": [
+     {
+      "playerId": "p3",
+      "seat": 3
+     },
+     {
+      "playerId": "p0",
+      "seat": 0
+     },
+     {
+      "playerId": "p1",
+      "seat": 1
+     },
+     {
+      "playerId": "p4",
+      "seat": 4
+     },
+     {
+      "playerId": "p2",
+      "seat": 2
+     }
+    ],
+    "bannedChess": [
+     "chess_char_1_01_a"
+    ],
+    "supportSupply": [
+     "chess_char_1_02_a"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "reconChoices": null,
+    "ops": [
+     {
+      "op": "init"
+     },
+     {
+      "op": "keys"
+     },
+     {
+      "op": "poolFor",
+      "pid": "p0",
+      "ids": [
+       "chess_char_1_01_a",
+       "chess_char_1_02_a",
+       "chess_char_1_03_a",
+       "chess_char_1_04_a",
+       "chess_char_1_06_a",
+       "chess_char_1_07_a"
+      ]
+     },
+     {
+      "op": "poolFor",
+      "pid": "p1",
+      "ids": [
+       "chess_char_1_01_a",
+       "chess_char_1_02_a",
+       "chess_char_1_03_a",
+       "chess_char_1_04_a",
+       "chess_char_1_06_a",
+       "chess_char_1_07_a"
+      ]
+     },
+     {
+      "op": "poolFor",
+      "pid": "p4",
+      "ids": [
+       "chess_char_1_01_a",
+       "chess_char_1_02_a",
+       "chess_char_1_03_a",
+       "chess_char_1_04_a",
+       "chess_char_1_06_a",
+       "chess_char_1_07_a"
+      ]
+     },
+     {
+      "op": "poolFor",
+      "pid": "nobody"
+     }
+    ]
+   },
+   {
+    "name": "self-ban",
+    "mode": "recon",
+    "order": [
+     {
+      "playerId": "p0",
+      "seat": 0
+     },
+     {
+      "playerId": "p1",
+      "seat": 1
+     },
+     {
+      "playerId": "p2",
+      "seat": 2
+     },
+     {
+      "playerId": "p3",
+      "seat": 3
+     },
+     {
+      "playerId": "p4",
+      "seat": 4
+     }
+    ],
+    "bannedChess": [],
+    "supportSupply": [],
+    "disabledBonds": [
+     "victoriaShip"
+    ],
+    "staticInactiveBonds": [],
+    "reconChoices": {
+     "p0": {
+      "ban": "egirShip"
+     }
+    },
+    "ops": [
+     {
+      "op": "selfBan",
+      "pid": "p0"
+     },
+     {
+      "op": "selfBan",
+      "pid": "p1"
+     },
+     {
+      "op": "selfBan",
+      "pid": "nobody"
+     },
+     {
+      "op": "setChoices",
+      "choices": {
+       "p0": {
+        "ban": "bond_nope"
+       }
+      }
+     },
+     {
+      "op": "selfBan",
+      "pid": "p0"
+     }
+    ]
+   },
+   {
+    "name": "self-ban-static",
+    "mode": "recon",
+    "order": [
+     {
+      "playerId": "p0",
+      "seat": 0
+     },
+     {
+      "playerId": "p1",
+      "seat": 1
+     },
+     {
+      "playerId": "p2",
+      "seat": 2
+     },
+     {
+      "playerId": "p3",
+      "seat": 3
+     },
+     {
+      "playerId": "p4",
+      "seat": 4
+     }
+    ],
+    "bannedChess": [],
+    "supportSupply": [],
+    "disabledBonds": [],
+    "staticInactiveBonds": [
+     "egirShip"
+    ],
+    "reconChoices": {
+     "p0": {
+      "ban": "egirShip"
+     }
+    },
+    "ops": [
+     {
+      "op": "selfBan",
+      "pid": "p0"
+     }
+    ]
+   },
+   {
+    "name": "lean-core",
+    "mode": "recon",
+    "order": [
+     {
+      "playerId": "p0",
+      "seat": 0
+     },
+     {
+      "playerId": "p1",
+      "seat": 1
+     },
+     {
+      "playerId": "p2",
+      "seat": 2
+     },
+     {
+      "playerId": "p3",
+      "seat": 3
+     },
+     {
+      "playerId": "p4",
+      "seat": 4
+     }
+    ],
+    "bannedChess": [],
+    "supportSupply": [],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "reconChoices": {
+     "p1": {
+      "major": [
+       "egirShip"
+      ],
+      "minor": [],
+      "story": []
+     }
+    },
+    "ops": [
+     {
+      "op": "lean",
+      "pid": "p0"
+     },
+     {
+      "op": "lean",
+      "pid": "p1"
+     },
+     {
+      "op": "keys"
+     }
+    ]
+   },
+   {
+    "name": "lean-multi",
+    "mode": "recon",
+    "order": [
+     {
+      "playerId": "p0",
+      "seat": 0
+     },
+     {
+      "playerId": "p1",
+      "seat": 1
+     },
+     {
+      "playerId": "p2",
+      "seat": 2
+     },
+     {
+      "playerId": "p3",
+      "seat": 3
+     },
+     {
+      "playerId": "p4",
+      "seat": 4
+     }
+    ],
+    "bannedChess": [],
+    "supportSupply": [],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "reconChoices": {
+     "p1": {
+      "major": [
+       "egirShip",
+       "kazimierzShip"
+      ],
+      "minor": [
+       "arcaneShip"
+      ],
+      "story": [
+       null
+      ]
+     }
+    },
+    "ops": [
+     {
+      "op": "lean",
+      "pid": "p1"
+     },
+     {
+      "op": "lean",
+      "pid": "p1"
+     }
+    ]
+   },
+   {
+    "name": "lean-none",
+    "mode": "recon",
+    "order": [
+     {
+      "playerId": "p0",
+      "seat": 0
+     },
+     {
+      "playerId": "p1",
+      "seat": 1
+     },
+     {
+      "playerId": "p2",
+      "seat": 2
+     },
+     {
+      "playerId": "p3",
+      "seat": 3
+     },
+     {
+      "playerId": "p4",
+      "seat": 4
+     }
+    ],
+    "bannedChess": [],
+    "supportSupply": [],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "reconChoices": {
+     "p0": {},
+     "p1": {
+      "major": [],
+      "minor": [],
+      "story": ""
+     }
+    },
+    "ops": [
+     {
+      "op": "lean",
+      "pid": "p0"
+     },
+     {
+      "op": "lean",
+      "pid": "p1"
+     }
+    ]
+   },
+   {
+    "name": "apply-bans",
+    "mode": "recon",
+    "order": [
+     {
+      "playerId": "p0",
+      "seat": 0
+     },
+     {
+      "playerId": "p1",
+      "seat": 1
+     },
+     {
+      "playerId": "p2",
+      "seat": 2,
+      "noDiy": true
+     },
+     {
+      "playerId": "p3",
+      "seat": 3
+     }
+    ],
+    "bannedChess": [],
+    "supportSupply": [],
+    "disabledBonds": [
+     "victoriaShip"
+    ],
+    "staticInactiveBonds": [],
+    "reconChoices": {
+     "p0": {
+      "ban": "egirShip"
+     },
+     "p1": {},
+     "p3": {
+      "ban": "kazimierzShip"
+     }
+    },
+    "ops": [
+     {
+      "op": "apply"
+     }
+    ]
+   }
+  ],
+  "picks": {
+   "core": [
+    "egirShip",
+    "kazimierzShip",
+    "kjeragShip",
+    "lateranoShip",
+    "sargonShip",
+    "siracusaShip",
+    "victoriaShip",
+    "yanShip"
+   ],
+   "addon": [
+    "arcaneShip",
+    "deputShip",
+    "indomShip",
+    "miraShip",
+    "preciShip",
+    "raidShip",
+    "skillfulShip",
+    "soloShip",
+    "steadShip",
+    "swiftShip",
+    "visiShip"
+   ],
+   "story": [],
+   "ids": [
+    "chess_char_1_01_a",
+    "chess_char_1_02_a",
+    "chess_char_1_03_a",
+    "chess_char_1_04_a",
+    "chess_char_1_06_a",
+    "chess_char_1_07_a"
+   ]
+  }
+ }
+}

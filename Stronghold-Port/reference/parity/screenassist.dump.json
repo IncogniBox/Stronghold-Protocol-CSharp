@@ -1,0 +1,289 @@
+{
+ "checks": [
+  {
+   "name": "screenassist",
+   "spec": {
+    "privs": [
+     null,
+     {},
+     {
+      "shop": null
+     },
+     {
+      "shop": {}
+     },
+     {
+      "shop": {
+       "rewardOffer": null
+      }
+     },
+     {
+      "shop": {
+       "rewardOffer": {}
+      }
+     },
+     {
+      "shop": {
+       "rewardOffer": {
+        "slots": []
+       }
+      }
+     },
+     {
+      "shop": {
+       "rewardOffer": {
+        "slots": null
+       }
+      }
+     },
+     {
+      "shop": {
+       "rewardOffer": {
+        "slots": [
+         {}
+        ]
+       }
+      }
+     },
+     {
+      "shop": {
+       "rewardOffer": {
+        "slots": [
+         {
+          "kind": "item"
+         }
+        ],
+        "label": "L",
+        "queued": 2,
+        "tier": 0
+       }
+      }
+     },
+     {
+      "shop": {
+       "rewardOffer": {
+        "slots": [
+         {}
+        ],
+        "queued": "2",
+        "tier": 2.5
+       }
+      }
+     },
+     {
+      "shop": {
+       "rewardOffer": {
+        "slots": [
+         {}
+        ],
+        "queued": 1,
+        "tier": 2
+       }
+      }
+     },
+     {
+      "shop": {
+       "rewardOffer": {
+        "slots": [
+         {}
+        ],
+        "source": "merge"
+       }
+      }
+     },
+     {
+      "shop": {
+       "rewardOffer": {
+        "slots": [
+         {}
+        ],
+        "source": "event",
+        "label": "X"
+       }
+      }
+     }
+    ],
+    "minimized": [
+     true,
+     false
+    ],
+    "widths": [
+     0,
+     -5,
+     100,
+     162.4,
+     640
+    ],
+    "heights": [
+     0,
+     90,
+     100.6
+    ],
+    "dprs": [
+     0,
+     1,
+     2,
+     1.5
+    ],
+    "hosts": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      true
+     ],
+     [
+      true,
+      false
+     ],
+     [
+      true,
+      true
+     ]
+    ],
+    "selections": [
+     [
+      false,
+      0,
+      5,
+      5
+     ],
+     [
+      true,
+      0,
+      5,
+      5
+     ],
+     [
+      true,
+      0,
+      4,
+      5
+     ],
+     [
+      true,
+      1,
+      5,
+      5
+     ],
+     [
+      true,
+      0,
+      0,
+      0
+     ]
+    ],
+    "gates": [
+     [
+      [
+       "begin",
+       true,
+       5
+      ],
+      [
+       "load"
+      ],
+      [
+       "load"
+      ],
+      [
+       "load"
+      ],
+      [
+       "load"
+      ],
+      [
+       "load"
+      ]
+     ],
+     [
+      [
+       "begin",
+       true,
+       5
+      ],
+      [
+       "load"
+      ],
+      [
+       "load"
+      ],
+      [
+       "error"
+      ],
+      [
+       "load"
+      ],
+      [
+       "load"
+      ],
+      [
+       "load"
+      ]
+     ],
+     [
+      [
+       "begin",
+       false,
+       5
+      ],
+      [
+       "load"
+      ]
+     ],
+     [
+      [
+       "begin",
+       true,
+       5
+      ],
+      [
+       "begin",
+       true,
+       5
+      ],
+      [
+       "load"
+      ]
+     ],
+     [
+      [
+       "begin",
+       true,
+       0
+      ]
+     ],
+     [
+      [
+       "begin",
+       true,
+       1
+      ],
+      [
+       "load"
+      ]
+     ],
+     [
+      [
+       "load"
+      ],
+      [
+       "begin",
+       true,
+       2
+      ],
+      [
+       "load"
+      ],
+      [
+       "load"
+      ]
+     ]
+    ]
+   },
+   "out": "{\"consts\":{\"bannerKeys\":[\"battleReady/bg_terrain\",\"battleReady/rhodes_outline\",\"settle/common_logo\",\"battleReady/bg_ring\",\"roundStartDialog/round_emoji_head\"],\"bannerMs\":0x409a900000000000,\"popupKeys\":[\"effectChoose/bg_circle\",\"effectChoose/square_1\",\"effectChoose/square_2\",\"effectChoose/plus\",\"effectChoose/bottom\"],\"popupMs\":0x4092c00000000000},\"fits\":[[[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4056800000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4066800000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4060e00000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4059400000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4069200000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4062e00000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35}]],[[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4056800000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4066800000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4060e00000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4059400000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4069200000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4062e00000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35}]],[[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x3ff0000000000000,\"scaleX\":0xbfd0fcd6e9e06522,\"scaleY\":0x3fd0fcd6e9e06522,\"w\":0x4059000000000000,\"x\":0x4052fb425ed097b4,\"y\":0x4061ab74f0329162},{\"h\":0x3ff0000000000000,\"scaleX\":0xbfe0fcd6e9e06522,\"scaleY\":0x3fe0fcd6e9e06522,\"w\":0x4069000000000000,\"x\":0x4062fb425ed097b4,\"y\":0x4071ab74f0329162},{\"h\":0x3ff0000000000000,\"scaleX\":0xbfd97b425ed097b4,\"scaleY\":0x3fd97b425ed097b4,\"w\":0x4062c00000000000,\"x\":0x405c78e38e38e38e,\"y\":0x406a812f684bda13}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4056800000000000,\"scaleX\":0xbfd0fcd6e9e06522,\"scaleY\":0x3fd0fcd6e9e06522,\"w\":0x4059000000000000,\"x\":0x4052fb425ed097b4,\"y\":0x4061ab74f0329162},{\"h\":0x4066800000000000,\"scaleX\":0xbfe0fcd6e9e06522,\"scaleY\":0x3fe0fcd6e9e06522,\"w\":0x4069000000000000,\"x\":0x4062fb425ed097b4,\"y\":0x4071ab74f0329162},{\"h\":0x4060e00000000000,\"scaleX\":0xbfd97b425ed097b4,\"scaleY\":0x3fd97b425ed097b4,\"w\":0x4062c00000000000,\"x\":0x405c78e38e38e38e,\"y\":0x406a812f684bda13}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4059400000000000,\"scaleX\":0xbfd0fcd6e9e06522,\"scaleY\":0x3fd0fcd6e9e06522,\"w\":0x4059000000000000,\"x\":0x4052fb425ed097b4,\"y\":0x4061ab74f0329162},{\"h\":0x4069200000000000,\"scaleX\":0xbfe0fcd6e9e06522,\"scaleY\":0x3fe0fcd6e9e06522,\"w\":0x4069000000000000,\"x\":0x4062fb425ed097b4,\"y\":0x4071ab74f0329162},{\"h\":0x4062e00000000000,\"scaleX\":0xbfd97b425ed097b4,\"scaleY\":0x3fd97b425ed097b4,\"w\":0x4062c00000000000,\"x\":0x405c78e38e38e38e,\"y\":0x406a812f684bda13}]],[[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x3ff0000000000000,\"scaleX\":0xbfdb851eb851eb85,\"scaleY\":0x3fdb851eb851eb85,\"w\":0x4064400000000000,\"x\":0x405ec00000000000,\"y\":0x406ca00000000000},{\"h\":0x3ff0000000000000,\"scaleX\":0xbfeb9add3c0ca458,\"scaleY\":0x3feb9add3c0ca458,\"w\":0x4074500000000000,\"x\":0x406ed84bda12f685,\"y\":0x407cb69e06522c3f},{\"h\":0x3ff0000000000000,\"scaleX\":0xbfe4b9958df82977,\"scaleY\":0x3fe4b9958df82977,\"w\":0x406e800000000000,\"x\":0x4067284bda12f685,\"y\":0x40758e9e06522c3f}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4056800000000000,\"scaleX\":0xbfdb851eb851eb85,\"scaleY\":0x3fdb851eb851eb85,\"w\":0x4064400000000000,\"x\":0x405ec00000000000,\"y\":0x406ca00000000000},{\"h\":0x4066800000000000,\"scaleX\":0xbfeb9add3c0ca458,\"scaleY\":0x3feb9add3c0ca458,\"w\":0x4074500000000000,\"x\":0x406ed84bda12f685,\"y\":0x407cb69e06522c3f},{\"h\":0x4060e00000000000,\"scaleX\":0xbfe4b9958df82977,\"scaleY\":0x3fe4b9958df82977,\"w\":0x406e800000000000,\"x\":0x4067284bda12f685,\"y\":0x40758e9e06522c3f}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4059400000000000,\"scaleX\":0xbfdb851eb851eb85,\"scaleY\":0x3fdb851eb851eb85,\"w\":0x4064400000000000,\"x\":0x405ec00000000000,\"y\":0x406ca00000000000},{\"h\":0x4069200000000000,\"scaleX\":0xbfeb9add3c0ca458,\"scaleY\":0x3feb9add3c0ca458,\"w\":0x4074500000000000,\"x\":0x406ed84bda12f685,\"y\":0x407cb69e06522c3f},{\"h\":0x4062e00000000000,\"scaleX\":0xbfe4b9958df82977,\"scaleY\":0x3fe4b9958df82977,\"w\":0x406e800000000000,\"x\":0x4067284bda12f685,\"y\":0x40758e9e06522c3f}]],[[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x3ff0000000000000,\"scaleX\":0xbffb2e24a9670837,\"scaleY\":0x3ffb2e24a9670837,\"w\":0x4084000000000000,\"x\":0x407e5ed097b425ed,\"y\":0x408c4587e6b74f03},{\"h\":0x3ff0000000000000,\"scaleX\":0xc00b2e24a9670837,\"scaleY\":0x400b2e24a9670837,\"w\":0x4094000000000000,\"x\":0x408e5ed097b425ed,\"y\":0x409c4587e6b74f03},{\"h\":0x3ff0000000000000,\"scaleX\":0xc004629b7f0d4629,\"scaleY\":0x4004629b7f0d4629,\"w\":0x408e000000000000,\"x\":0x4086c71c71c71c71,\"y\":0x40953425ed097b42}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4056800000000000,\"scaleX\":0xbffb2e24a9670837,\"scaleY\":0x3ffb2e24a9670837,\"w\":0x4084000000000000,\"x\":0x407e5ed097b425ed,\"y\":0x408c4587e6b74f03},{\"h\":0x4066800000000000,\"scaleX\":0xc00b2e24a9670837,\"scaleY\":0x400b2e24a9670837,\"w\":0x4094000000000000,\"x\":0x408e5ed097b425ed,\"y\":0x409c4587e6b74f03},{\"h\":0x4060e00000000000,\"scaleX\":0xc004629b7f0d4629,\"scaleY\":0x4004629b7f0d4629,\"w\":0x408e000000000000,\"x\":0x4086c71c71c71c71,\"y\":0x40953425ed097b42}],[{\"h\":0x3ff0000000000000,\"scaleX\":0xbf65be83bab8d35f,\"scaleY\":0x3f65be83bab8d35f,\"w\":0x3ff0000000000000,\"x\":0x3fe84bda12f684bd,\"y\":0x3ff69e06522c3f35},{\"h\":0x4059400000000000,\"scaleX\":0xbffb2e24a9670837,\"scaleY\":0x3ffb2e24a9670837,\"w\":0x4084000000000000,\"x\":0x407e5ed097b425ed,\"y\":0x408c4587e6b74f03},{\"h\":0x4069200000000000,\"scaleX\":0xc00b2e24a9670837,\"scaleY\":0x400b2e24a9670837,\"w\":0x4094000000000000,\"x\":0x408e5ed097b425ed,\"y\":0x409c4587e6b74f03},{\"h\":0x4062e00000000000,\"scaleX\":0xc004629b7f0d4629,\"scaleY\":0x4004629b7f0d4629,\"w\":0x408e000000000000,\"x\":0x4086c71c71c71c71,\"y\":0x40953425ed097b42}]]],\"gates\":[[{\"left\":0x4014000000000000,\"ret\":true,\"state\":false},{\"left\":0x4010000000000000,\"ret\":null,\"state\":false},{\"left\":0x4008000000000000,\"ret\":null,\"state\":false},{\"left\":0x4000000000000000,\"ret\":null,\"state\":false},{\"left\":0x3ff0000000000000,\"ret\":null,\"state\":false},{\"left\":0x0000000000000000,\"ret\":null,\"state\":true}],[{\"left\":0x4014000000000000,\"ret\":true,\"state\":false},{\"left\":0x4010000000000000,\"ret\":null,\"state\":false},{\"left\":0x4008000000000000,\"ret\":null,\"state\":false},{\"left\":0xbff0000000000000,\"ret\":null,\"state\":false},{\"left\":0xc000000000000000,\"ret\":null,\"state\":false},{\"left\":0xc008000000000000,\"ret\":null,\"state\":false},{\"left\":0xc010000000000000,\"ret\":null,\"state\":false}],[{\"left\":0x0000000000000000,\"ret\":false,\"state\":false},{\"left\":0xbff0000000000000,\"ret\":null,\"state\":false}],[{\"left\":0x4014000000000000,\"ret\":true,\"state\":false},{\"left\":0x4014000000000000,\"ret\":false,\"state\":false},{\"left\":0x4010000000000000,\"ret\":null,\"state\":false}],[{\"left\":0x0000000000000000,\"ret\":true,\"state\":false}],[{\"left\":0x3ff0000000000000,\"ret\":true,\"state\":false},{\"left\":0x0000000000000000,\"ret\":null,\"state\":true}],[{\"left\":0xbff0000000000000,\"ret\":null,\"state\":null},{\"left\":0x4000000000000000,\"ret\":true,\"state\":false},{\"left\":0x3ff0000000000000,\"ret\":null,\"state\":false},{\"left\":0x0000000000000000,\"ret\":null,\"state\":true}]],\"hosts\":[false,false,false,true],\"pills\":[[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[{\"icon\":\"crown\",\"more\":null,\"pill\":\"晋升奖励待选择\",\"queued\":0x0000000000000000,\"showQueued\":false,\"showTier\":false,\"tier\":null},null],[{\"icon\":\"refresh\",\"more\":\"之后还有 2 项\",\"pill\":\"L待选择\",\"queued\":0x4000000000000000,\"showQueued\":true,\"showTier\":true,\"tier\":0x0000000000000000},null],[{\"icon\":\"crown\",\"more\":null,\"pill\":\"晋升奖励待选择\",\"queued\":0x0000000000000000,\"showQueued\":false,\"showTier\":false,\"tier\":null},null],[{\"icon\":\"crown\",\"more\":\"之后还有 1 项\",\"pill\":\"晋升奖励待选择\",\"queued\":0x3ff0000000000000,\"showQueued\":true,\"showTier\":true,\"tier\":0x4000000000000000},null],[{\"icon\":\"crown\",\"more\":null,\"pill\":\"晋升奖励待选择\",\"queued\":0x0000000000000000,\"showQueued\":false,\"showTier\":false,\"tier\":null},null],[{\"icon\":\"refresh\",\"more\":null,\"pill\":\"X待选择\",\"queued\":0x0000000000000000,\"showQueued\":false,\"showTier\":false,\"tier\":null},null]],\"selections\":[false,true,false,false,true],\"style\":\"position:fixed;left:-9999px;top:0;opacity:0;font-size:16px\"}"
+  }
+ ]
+}

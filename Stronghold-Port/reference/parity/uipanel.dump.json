@@ -1,0 +1,240 @@
+{
+ "checks": [
+  {
+   "name": "uipanel",
+   "out": "{\"places\":[\"left\",\"beside\",\"besideR\",\"left\",\"right\",\"besideR\",\"beside\",\"left\"],\"sides\":[\"left\",\"left\",\"left\",\"left\",\"right\",\"left\",\"right\"],\"slotCases\":[{\"left\":{\"bottom\":0x408e900000000000,\"left\":0x406cbfffffffffff,\"right\":0x4086800000000000,\"top\":0x406a400000000000},\"right\":{\"bottom\":0x408e900000000000,\"left\":0x4094f00000000000,\"right\":0x409c980000000000,\"top\":0x406a400000000000}},{\"left\":{\"bottom\":0x4065000000000000,\"left\":0x4042666666666666,\"right\":0x405ccccccccccccd,\"top\":0x4040cccccccccccd},\"right\":{\"bottom\":0x40909eb851eb851f,\"left\":0x409c8ccccccccccd,\"right\":0x409dc66666666666,\"top\":0x4040cccccccccccd}},{\"left\":{\"bottom\":0x4065000000000000,\"left\":0x4042666666666666,\"right\":0x405ccccccccccccd,\"top\":0x4040cccccccccccd},\"right\":{\"bottom\":0x408fdc28f5c28f5c,\"left\":0x409c8ccccccccccd,\"right\":0x409dc66666666666,\"top\":0x4040cccccccccccd}},{\"left\":{\"bottom\":0x4064a80000000000,\"left\":0x4044600000000000,\"right\":0x4059800000000000,\"top\":0x404e200000000000},\"right\":{\"bottom\":0x40836a0000000000,\"left\":0x40871c0000000000,\"right\":0x4089060000000000,\"top\":0x404e200000000000}},{\"left\":{\"bottom\":0xc05ac00000000000,\"left\":0x406cbfffffffffff,\"right\":0x4086800000000000,\"top\":0x406a400000000000},\"right\":{\"bottom\":0x4073600000000000,\"left\":0x4094f00000000000,\"right\":0x409c980000000000,\"top\":0x406a400000000000}},{\"left\":{\"bottom\":0x407f200000000000,\"left\":0x406cbfffffffffff,\"right\":0x4086800000000000,\"top\":0x406a400000000000},\"right\":{\"bottom\":0x407f200000000000,\"left\":0x406b7ffffffffffc,\"right\":0x4086300000000000,\"top\":0x406a400000000000}},{\"left\":{\"bottom\":0x4065000000000000,\"left\":0x4042666666666666,\"right\":0x405ccccccccccccd,\"top\":0x4040cccccccccccd},\"right\":{\"bottom\":0x406170a3d70a3d71,\"left\":0x4070b33333333333,\"right\":0x407599999999999a,\"top\":0x4040cccccccccccd}}]}",
+   "spec": {
+    "slotCases": [
+     [
+      null,
+      100,
+      false
+     ],
+     [
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16,
+      false
+     ],
+     [
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16,
+      true
+     ],
+     [
+      {
+       "width": 800,
+       "height": 600,
+       "left": 12,
+       "top": 34
+      },
+      12.5,
+      false
+     ],
+     [
+      {
+       "width": 0,
+       "height": -5
+      },
+      0,
+      true
+     ],
+     [
+      {
+       "width": "800",
+       "height": "600"
+      },
+      -2,
+      false
+     ],
+     [
+      {
+       "width": 360,
+       "height": 200
+      },
+      16,
+      true
+     ]
+    ],
+    "sides": [
+     [
+      null,
+      null,
+      16
+     ],
+     [
+      {
+       "left": 0,
+       "right": 100,
+       "top": 0,
+       "bottom": 100
+      },
+      null,
+      16
+     ],
+     [
+      null,
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16
+     ],
+     [
+      {
+       "left": 0,
+       "right": 10,
+       "top": 0,
+       "bottom": 10
+      },
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16
+     ],
+     [
+      {
+       "left": 10,
+       "right": 400,
+       "top": 10,
+       "bottom": 400
+      },
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16
+     ],
+     [
+      {
+       "left": 1500,
+       "right": 2000,
+       "top": 10,
+       "bottom": 300
+      },
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16
+     ],
+     [
+      {
+       "left": 10,
+       "right": 1800,
+       "top": 10,
+       "bottom": 400
+      },
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16
+     ]
+    ],
+    "placeCases": [
+     [
+      null,
+      null,
+      100,
+      null
+     ],
+     [
+      null,
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16,
+      "left"
+     ],
+     [
+      null,
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16,
+      "right"
+     ],
+     [
+      {
+       "left": 0,
+       "right": 10,
+       "top": 0,
+       "bottom": 10
+      },
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16,
+      null
+     ],
+     [
+      {
+       "left": 80,
+       "right": 200,
+       "top": 30,
+       "bottom": 200
+      },
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16,
+      "left"
+     ],
+     [
+      {
+       "left": 80,
+       "right": 200,
+       "top": 30,
+       "bottom": 200
+      },
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16,
+      "right"
+     ],
+     [
+      {
+       "left": 0,
+       "right": 1900,
+       "top": 0,
+       "bottom": 1080
+      },
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16,
+      "left"
+     ],
+     [
+      {
+       "left": 1400,
+       "right": 1900,
+       "top": 20,
+       "bottom": 200
+      },
+      {
+       "width": 1920,
+       "height": 1080
+      },
+      16,
+      "waiting"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "checks": [
+  {
+   "name": "sharedplacement",
+   "out": "{\"PLACE_ON_RANGED\":\"可以放置于远程位\",\"baseTraits\":[\"\",\"\",\"可以放置于远程位\",\"可以放置于远程位\",\"a\",\"可以放置于远程位\",\"\",\"\",\"可以放置于远程位置附近\"],\"capacities\":[0x4000000000000000,0x4000000000000000,0x4008000000000000,0x4000000000000000,0x4000000000000000,0x4000000000000000,0x4000000000000000,0x4010000000000000,0x4000000000000000,0x4000000000000000,0x4000000000000000],\"grids\":[[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x0000000000000000],[0x0000000000000000,0xbff0000000000000],[0xbff0000000000000,0x0000000000000000]],null,null,null],\"melee\":[false,false,true,false,true,false,false,true]}",
+   "spec": {
+    "traits": [
+     null,
+     {},
+     {
+      "trait": {
+       "desc": "可以放置于远程位"
+      }
+     },
+     {
+      "traitBase": {
+       "desc": "可以放置于远程位"
+      },
+      "trait": {
+       "desc": "x"
+      }
+     },
+     {
+      "traitBase": {
+       "desc": "a"
+      },
+      "trait": {
+       "desc": "可以放置于远程位"
+      }
+     },
+     {
+      "traitBase": null,
+      "trait": {
+       "desc": "可以放置于远程位"
+      }
+     },
+     {
+      "trait": {
+       "desc": 5
+      }
+     },
+     {
+      "trait": "可以放置于远程位"
+     },
+     {
+      "trait": {
+       "desc": "可以放置于远程位置附近"
+      }
+     }
+    ],
+    "melee": [
+     null,
+     {},
+     {
+      "position": "MELEE",
+      "placeOnRanged": true
+     },
+     {
+      "position": "MELEE",
+      "placeOnRanged": 1
+     },
+     {
+      "position": "MELEE",
+      "trait": {
+       "desc": "可以放置于远程位"
+      }
+     },
+     {
+      "position": "RANGED",
+      "placeOnRanged": true
+     },
+     {
+      "position": "MELEE"
+     },
+     {
+      "position": "MELEE",
+      "traitBase": {
+       "desc": "可以放置于远程位"
+      }
+     }
+    ],
+    "capCases": [
+     {
+      "rec": null,
+      "fallback": 2
+     },
+     {
+      "rec": {},
+      "fallback": 2
+     },
+     {
+      "rec": {
+       "equipSlotNum": 3
+      },
+      "fallback": 2
+     },
+     {
+      "rec": {
+       "equipSlotNum": 0
+      },
+      "fallback": 2
+     },
+     {
+      "rec": {
+       "equipSlotNum": -3
+      },
+      "fallback": 2
+     },
+     {
+      "rec": {
+       "equipSlotNum": "3"
+      },
+      "fallback": 2
+     },
+     {
+      "rec": {
+       "equipSlotNum": 1.5
+      },
+      "fallback": 2
+     },
+     {
+      "rec": {
+       "equipSlotNum": 4
+      },
+      "fallback": null
+     },
+     {
+      "rec": {},
+      "fallback": null
+     },
+     {
+      "rec": {},
+      "fallback": 0
+     },
+     {
+      "rec": {},
+      "fallback": 1.5
+     }
+    ],
+    "gridIds": [
+     "token_10032_jesca2_jckshd",
+     "token_x",
+     null,
+     5
+    ]
+   }
+  }
+ ]
+}

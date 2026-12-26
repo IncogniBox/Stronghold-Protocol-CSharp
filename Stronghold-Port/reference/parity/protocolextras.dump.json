@@ -1,0 +1,2275 @@
+{
+ "checks": [
+  {
+   "name": "protocolextras",
+   "spec": {
+    "constants": {
+     "RESULT_LIMITS": {
+      "players": 4,
+      "leaked": 400,
+      "unitsEnd": 64,
+      "unitStats": 160,
+      "layerGains": 40,
+      "mods": 16,
+      "unspawned": 400
+     },
+     "SKIN_LIMITS": {
+      "entries": 256,
+      "idLen": 64,
+      "charIdLen": 64
+     },
+     "CHAR_ID": {}
+    },
+    "results": [
+     {
+      "v": null,
+      "out": false
+     },
+     {
+      "v": "x",
+      "out": false
+     },
+     {
+      "v": [],
+      "out": false
+     },
+     {
+      "v": {},
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "timeout",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "forced",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "x",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": -1,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       },
+       "killed": 1.5
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {}
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "bad id": {}
+       }
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": "x",
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e",
+           "mods": {
+            "a": 1
+           },
+           "lpr": 2
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e",
+           "mods": {
+            "a": {}
+           }
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": null,
+           "hpPct": 1,
+           "sp": 2,
+           "alive": false,
+           "skillActive": true,
+           "defId": "d"
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1,
+         "residue": 1
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "a": -1
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1,
+         "marks": {
+          "m": "x"
+         }
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1,
+         "marks": {
+          "m": {}
+         }
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1,
+         "unitStats": [
+          {
+           "uid": 1,
+           "dmg": 10
+          }
+         ]
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1,
+         "unitStats": [
+          {
+           "uid": 1,
+           "dmg": -1
+          }
+         ]
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       },
+       "unspawned": [
+        {
+         "enemyKey": "e"
+        }
+       ]
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       },
+       "unspawned": [
+        {
+         "enemyKey": "bad id"
+        }
+       ]
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       },
+       "errors": 2,
+       "bossHpLeft": 5
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "reason": "cleared",
+       "time": 12.5,
+       "perPlayer": {
+        "p1": {
+         "killed": 3,
+         "total": 4,
+         "perfect": false,
+         "leaked": [
+          {
+           "enemyKey": "e1"
+          }
+         ],
+         "layerGains": {
+          "b1": 2
+         },
+         "unitsEnd": [
+          {
+           "uid": 1,
+           "hpPct": 0.5,
+           "sp": 10,
+           "alive": true
+          }
+         ],
+         "coins": 1
+        }
+       },
+       "errors": 10000000000
+      },
+      "out": false
+     }
+    ],
+    "skinIds": [
+     {
+      "v": null,
+      "out": false
+     },
+     {
+      "v": "",
+      "out": false
+     },
+     {
+      "v": "a",
+      "out": true
+     },
+     {
+      "v": "char_002_amiya@winter#1",
+      "out": true
+     },
+     {
+      "v": "x+y",
+      "out": true
+     },
+     {
+      "v": "a b",
+      "out": false
+     },
+     {
+      "v": "a.b-c",
+      "out": true
+     },
+     {
+      "v": "_x",
+      "out": true
+     },
+     {
+      "v": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "out": false
+     },
+     {
+      "v": 5,
+      "out": false
+     }
+    ],
+    "charIds": [
+     {
+      "v": null,
+      "out": false
+     },
+     {
+      "v": "",
+      "out": false
+     },
+     {
+      "v": "char_498_inside",
+      "out": true
+     },
+     {
+      "v": "char_x_myOp",
+      "out": true
+     },
+     {
+      "v": "char_x_",
+      "out": false
+     },
+     {
+      "v": "chess_char_1_01_a",
+      "out": false
+     },
+     {
+      "v": "char_abc",
+      "out": false
+     },
+     {
+      "v": "char_1_a",
+      "out": true
+     },
+     {
+      "v": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "out": false
+     }
+    ],
+    "skinSel": [
+     {
+      "v": null,
+      "out": false
+     },
+     {
+      "v": "x",
+      "out": false
+     },
+     {
+      "v": [],
+      "out": false
+     },
+     {
+      "v": {},
+      "out": true
+     },
+     {
+      "v": {
+       "char_1_a": "sk"
+      },
+      "out": true
+     },
+     {
+      "v": {
+       "char_1_a": "a b"
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "chess_x_a": "sk"
+      },
+      "out": false
+     },
+     {
+      "v": {
+       "char_0_a": "s",
+       "char_1_a": "s",
+       "char_2_a": "s",
+       "char_3_a": "s",
+       "char_4_a": "s",
+       "char_5_a": "s",
+       "char_6_a": "s",
+       "char_7_a": "s",
+       "char_8_a": "s",
+       "char_9_a": "s",
+       "char_10_a": "s",
+       "char_11_a": "s",
+       "char_12_a": "s",
+       "char_13_a": "s",
+       "char_14_a": "s",
+       "char_15_a": "s",
+       "char_16_a": "s",
+       "char_17_a": "s",
+       "char_18_a": "s",
+       "char_19_a": "s",
+       "char_20_a": "s",
+       "char_21_a": "s",
+       "char_22_a": "s",
+       "char_23_a": "s",
+       "char_24_a": "s",
+       "char_25_a": "s",
+       "char_26_a": "s",
+       "char_27_a": "s",
+       "char_28_a": "s",
+       "char_29_a": "s",
+       "char_30_a": "s",
+       "char_31_a": "s",
+       "char_32_a": "s",
+       "char_33_a": "s",
+       "char_34_a": "s",
+       "char_35_a": "s",
+       "char_36_a": "s",
+       "char_37_a": "s",
+       "char_38_a": "s",
+       "char_39_a": "s",
+       "char_40_a": "s",
+       "char_41_a": "s",
+       "char_42_a": "s",
+       "char_43_a": "s",
+       "char_44_a": "s",
+       "char_45_a": "s",
+       "char_46_a": "s",
+       "char_47_a": "s",
+       "char_48_a": "s",
+       "char_49_a": "s",
+       "char_50_a": "s",
+       "char_51_a": "s",
+       "char_52_a": "s",
+       "char_53_a": "s",
+       "char_54_a": "s",
+       "char_55_a": "s",
+       "char_56_a": "s",
+       "char_57_a": "s",
+       "char_58_a": "s",
+       "char_59_a": "s",
+       "char_60_a": "s",
+       "char_61_a": "s",
+       "char_62_a": "s",
+       "char_63_a": "s",
+       "char_64_a": "s",
+       "char_65_a": "s",
+       "char_66_a": "s",
+       "char_67_a": "s",
+       "char_68_a": "s",
+       "char_69_a": "s",
+       "char_70_a": "s",
+       "char_71_a": "s",
+       "char_72_a": "s",
+       "char_73_a": "s",
+       "char_74_a": "s",
+       "char_75_a": "s",
+       "char_76_a": "s",
+       "char_77_a": "s",
+       "char_78_a": "s",
+       "char_79_a": "s",
+       "char_80_a": "s",
+       "char_81_a": "s",
+       "char_82_a": "s",
+       "char_83_a": "s",
+       "char_84_a": "s",
+       "char_85_a": "s",
+       "char_86_a": "s",
+       "char_87_a": "s",
+       "char_88_a": "s",
+       "char_89_a": "s",
+       "char_90_a": "s",
+       "char_91_a": "s",
+       "char_92_a": "s",
+       "char_93_a": "s",
+       "char_94_a": "s",
+       "char_95_a": "s",
+       "char_96_a": "s",
+       "char_97_a": "s",
+       "char_98_a": "s",
+       "char_99_a": "s",
+       "char_100_a": "s",
+       "char_101_a": "s",
+       "char_102_a": "s",
+       "char_103_a": "s",
+       "char_104_a": "s",
+       "char_105_a": "s",
+       "char_106_a": "s",
+       "char_107_a": "s",
+       "char_108_a": "s",
+       "char_109_a": "s",
+       "char_110_a": "s",
+       "char_111_a": "s",
+       "char_112_a": "s",
+       "char_113_a": "s",
+       "char_114_a": "s",
+       "char_115_a": "s",
+       "char_116_a": "s",
+       "char_117_a": "s",
+       "char_118_a": "s",
+       "char_119_a": "s",
+       "char_120_a": "s",
+       "char_121_a": "s",
+       "char_122_a": "s",
+       "char_123_a": "s",
+       "char_124_a": "s",
+       "char_125_a": "s",
+       "char_126_a": "s",
+       "char_127_a": "s",
+       "char_128_a": "s",
+       "char_129_a": "s",
+       "char_130_a": "s",
+       "char_131_a": "s",
+       "char_132_a": "s",
+       "char_133_a": "s",
+       "char_134_a": "s",
+       "char_135_a": "s",
+       "char_136_a": "s",
+       "char_137_a": "s",
+       "char_138_a": "s",
+       "char_139_a": "s",
+       "char_140_a": "s",
+       "char_141_a": "s",
+       "char_142_a": "s",
+       "char_143_a": "s",
+       "char_144_a": "s",
+       "char_145_a": "s",
+       "char_146_a": "s",
+       "char_147_a": "s",
+       "char_148_a": "s",
+       "char_149_a": "s",
+       "char_150_a": "s",
+       "char_151_a": "s",
+       "char_152_a": "s",
+       "char_153_a": "s",
+       "char_154_a": "s",
+       "char_155_a": "s",
+       "char_156_a": "s",
+       "char_157_a": "s",
+       "char_158_a": "s",
+       "char_159_a": "s",
+       "char_160_a": "s",
+       "char_161_a": "s",
+       "char_162_a": "s",
+       "char_163_a": "s",
+       "char_164_a": "s",
+       "char_165_a": "s",
+       "char_166_a": "s",
+       "char_167_a": "s",
+       "char_168_a": "s",
+       "char_169_a": "s",
+       "char_170_a": "s",
+       "char_171_a": "s",
+       "char_172_a": "s",
+       "char_173_a": "s",
+       "char_174_a": "s",
+       "char_175_a": "s",
+       "char_176_a": "s",
+       "char_177_a": "s",
+       "char_178_a": "s",
+       "char_179_a": "s",
+       "char_180_a": "s",
+       "char_181_a": "s",
+       "char_182_a": "s",
+       "char_183_a": "s",
+       "char_184_a": "s",
+       "char_185_a": "s",
+       "char_186_a": "s",
+       "char_187_a": "s",
+       "char_188_a": "s",
+       "char_189_a": "s",
+       "char_190_a": "s",
+       "char_191_a": "s",
+       "char_192_a": "s",
+       "char_193_a": "s",
+       "char_194_a": "s",
+       "char_195_a": "s",
+       "char_196_a": "s",
+       "char_197_a": "s",
+       "char_198_a": "s",
+       "char_199_a": "s",
+       "char_200_a": "s",
+       "char_201_a": "s",
+       "char_202_a": "s",
+       "char_203_a": "s",
+       "char_204_a": "s",
+       "char_205_a": "s",
+       "char_206_a": "s",
+       "char_207_a": "s",
+       "char_208_a": "s",
+       "char_209_a": "s",
+       "char_210_a": "s",
+       "char_211_a": "s",
+       "char_212_a": "s",
+       "char_213_a": "s",
+       "char_214_a": "s",
+       "char_215_a": "s",
+       "char_216_a": "s",
+       "char_217_a": "s",
+       "char_218_a": "s",
+       "char_219_a": "s",
+       "char_220_a": "s",
+       "char_221_a": "s",
+       "char_222_a": "s",
+       "char_223_a": "s",
+       "char_224_a": "s",
+       "char_225_a": "s",
+       "char_226_a": "s",
+       "char_227_a": "s",
+       "char_228_a": "s",
+       "char_229_a": "s",
+       "char_230_a": "s",
+       "char_231_a": "s",
+       "char_232_a": "s",
+       "char_233_a": "s",
+       "char_234_a": "s",
+       "char_235_a": "s",
+       "char_236_a": "s",
+       "char_237_a": "s",
+       "char_238_a": "s",
+       "char_239_a": "s",
+       "char_240_a": "s",
+       "char_241_a": "s",
+       "char_242_a": "s",
+       "char_243_a": "s",
+       "char_244_a": "s",
+       "char_245_a": "s",
+       "char_246_a": "s",
+       "char_247_a": "s",
+       "char_248_a": "s",
+       "char_249_a": "s",
+       "char_250_a": "s",
+       "char_251_a": "s",
+       "char_252_a": "s",
+       "char_253_a": "s",
+       "char_254_a": "s",
+       "char_255_a": "s",
+       "char_256_a": "s"
+      },
+      "out": false
+     }
+    ],
+    "checkSkin": [
+     {
+      "v": null,
+      "hasOperator": "char_1_a",
+      "out": {
+       "ok": true,
+       "value": {
+        "error": "BAD_MSG",
+        "detail": "bad skin selection"
+       }
+      }
+     },
+     {
+      "v": "x",
+      "hasOperator": "char_1_a",
+      "out": {
+       "ok": true,
+       "value": {
+        "error": "BAD_MSG",
+        "detail": "bad skin selection"
+       }
+      }
+     },
+     {
+      "v": [],
+      "hasOperator": "char_1_a",
+      "out": {
+       "ok": true,
+       "value": {
+        "error": "BAD_MSG",
+        "detail": "bad skin selection"
+       }
+      }
+     },
+     {
+      "v": {},
+      "hasOperator": "char_1_a",
+      "out": {
+       "ok": true,
+       "value": {
+        "ok": true,
+        "skins": {},
+        "dropped": 0
+       }
+      }
+     },
+     {
+      "v": {
+       "char_1_a": "sk"
+      },
+      "hasOperator": "char_1_a",
+      "out": {
+       "ok": true,
+       "value": {
+        "ok": true,
+        "skins": {
+         "char_1_a": "sk"
+        },
+        "dropped": 0
+       }
+      }
+     },
+     {
+      "v": {
+       "char_1_a": "a b"
+      },
+      "hasOperator": "char_1_a",
+      "out": {
+       "ok": true,
+       "value": {
+        "error": "BAD_MSG",
+        "detail": "bad skin selection"
+       }
+      }
+     },
+     {
+      "v": {
+       "chess_x_a": "sk"
+      },
+      "hasOperator": "char_1_a",
+      "out": {
+       "ok": true,
+       "value": {
+        "error": "BAD_MSG",
+        "detail": "bad skin selection"
+       }
+      }
+     },
+     {
+      "v": {
+       "char_0_a": "s",
+       "char_1_a": "s",
+       "char_2_a": "s",
+       "char_3_a": "s",
+       "char_4_a": "s",
+       "char_5_a": "s",
+       "char_6_a": "s",
+       "char_7_a": "s",
+       "char_8_a": "s",
+       "char_9_a": "s",
+       "char_10_a": "s",
+       "char_11_a": "s",
+       "char_12_a": "s",
+       "char_13_a": "s",
+       "char_14_a": "s",
+       "char_15_a": "s",
+       "char_16_a": "s",
+       "char_17_a": "s",
+       "char_18_a": "s",
+       "char_19_a": "s",
+       "char_20_a": "s",
+       "char_21_a": "s",
+       "char_22_a": "s",
+       "char_23_a": "s",
+       "char_24_a": "s",
+       "char_25_a": "s",
+       "char_26_a": "s",
+       "char_27_a": "s",
+       "char_28_a": "s",
+       "char_29_a": "s",
+       "char_30_a": "s",
+       "char_31_a": "s",
+       "char_32_a": "s",
+       "char_33_a": "s",
+       "char_34_a": "s",
+       "char_35_a": "s",
+       "char_36_a": "s",
+       "char_37_a": "s",
+       "char_38_a": "s",
+       "char_39_a": "s",
+       "char_40_a": "s",
+       "char_41_a": "s",
+       "char_42_a": "s",
+       "char_43_a": "s",
+       "char_44_a": "s",
+       "char_45_a": "s",
+       "char_46_a": "s",
+       "char_47_a": "s",
+       "char_48_a": "s",
+       "char_49_a": "s",
+       "char_50_a": "s",
+       "char_51_a": "s",
+       "char_52_a": "s",
+       "char_53_a": "s",
+       "char_54_a": "s",
+       "char_55_a": "s",
+       "char_56_a": "s",
+       "char_57_a": "s",
+       "char_58_a": "s",
+       "char_59_a": "s",
+       "char_60_a": "s",
+       "char_61_a": "s",
+       "char_62_a": "s",
+       "char_63_a": "s",
+       "char_64_a": "s",
+       "char_65_a": "s",
+       "char_66_a": "s",
+       "char_67_a": "s",
+       "char_68_a": "s",
+       "char_69_a": "s",
+       "char_70_a": "s",
+       "char_71_a": "s",
+       "char_72_a": "s",
+       "char_73_a": "s",
+       "char_74_a": "s",
+       "char_75_a": "s",
+       "char_76_a": "s",
+       "char_77_a": "s",
+       "char_78_a": "s",
+       "char_79_a": "s",
+       "char_80_a": "s",
+       "char_81_a": "s",
+       "char_82_a": "s",
+       "char_83_a": "s",
+       "char_84_a": "s",
+       "char_85_a": "s",
+       "char_86_a": "s",
+       "char_87_a": "s",
+       "char_88_a": "s",
+       "char_89_a": "s",
+       "char_90_a": "s",
+       "char_91_a": "s",
+       "char_92_a": "s",
+       "char_93_a": "s",
+       "char_94_a": "s",
+       "char_95_a": "s",
+       "char_96_a": "s",
+       "char_97_a": "s",
+       "char_98_a": "s",
+       "char_99_a": "s",
+       "char_100_a": "s",
+       "char_101_a": "s",
+       "char_102_a": "s",
+       "char_103_a": "s",
+       "char_104_a": "s",
+       "char_105_a": "s",
+       "char_106_a": "s",
+       "char_107_a": "s",
+       "char_108_a": "s",
+       "char_109_a": "s",
+       "char_110_a": "s",
+       "char_111_a": "s",
+       "char_112_a": "s",
+       "char_113_a": "s",
+       "char_114_a": "s",
+       "char_115_a": "s",
+       "char_116_a": "s",
+       "char_117_a": "s",
+       "char_118_a": "s",
+       "char_119_a": "s",
+       "char_120_a": "s",
+       "char_121_a": "s",
+       "char_122_a": "s",
+       "char_123_a": "s",
+       "char_124_a": "s",
+       "char_125_a": "s",
+       "char_126_a": "s",
+       "char_127_a": "s",
+       "char_128_a": "s",
+       "char_129_a": "s",
+       "char_130_a": "s",
+       "char_131_a": "s",
+       "char_132_a": "s",
+       "char_133_a": "s",
+       "char_134_a": "s",
+       "char_135_a": "s",
+       "char_136_a": "s",
+       "char_137_a": "s",
+       "char_138_a": "s",
+       "char_139_a": "s",
+       "char_140_a": "s",
+       "char_141_a": "s",
+       "char_142_a": "s",
+       "char_143_a": "s",
+       "char_144_a": "s",
+       "char_145_a": "s",
+       "char_146_a": "s",
+       "char_147_a": "s",
+       "char_148_a": "s",
+       "char_149_a": "s",
+       "char_150_a": "s",
+       "char_151_a": "s",
+       "char_152_a": "s",
+       "char_153_a": "s",
+       "char_154_a": "s",
+       "char_155_a": "s",
+       "char_156_a": "s",
+       "char_157_a": "s",
+       "char_158_a": "s",
+       "char_159_a": "s",
+       "char_160_a": "s",
+       "char_161_a": "s",
+       "char_162_a": "s",
+       "char_163_a": "s",
+       "char_164_a": "s",
+       "char_165_a": "s",
+       "char_166_a": "s",
+       "char_167_a": "s",
+       "char_168_a": "s",
+       "char_169_a": "s",
+       "char_170_a": "s",
+       "char_171_a": "s",
+       "char_172_a": "s",
+       "char_173_a": "s",
+       "char_174_a": "s",
+       "char_175_a": "s",
+       "char_176_a": "s",
+       "char_177_a": "s",
+       "char_178_a": "s",
+       "char_179_a": "s",
+       "char_180_a": "s",
+       "char_181_a": "s",
+       "char_182_a": "s",
+       "char_183_a": "s",
+       "char_184_a": "s",
+       "char_185_a": "s",
+       "char_186_a": "s",
+       "char_187_a": "s",
+       "char_188_a": "s",
+       "char_189_a": "s",
+       "char_190_a": "s",
+       "char_191_a": "s",
+       "char_192_a": "s",
+       "char_193_a": "s",
+       "char_194_a": "s",
+       "char_195_a": "s",
+       "char_196_a": "s",
+       "char_197_a": "s",
+       "char_198_a": "s",
+       "char_199_a": "s",
+       "char_200_a": "s",
+       "char_201_a": "s",
+       "char_202_a": "s",
+       "char_203_a": "s",
+       "char_204_a": "s",
+       "char_205_a": "s",
+       "char_206_a": "s",
+       "char_207_a": "s",
+       "char_208_a": "s",
+       "char_209_a": "s",
+       "char_210_a": "s",
+       "char_211_a": "s",
+       "char_212_a": "s",
+       "char_213_a": "s",
+       "char_214_a": "s",
+       "char_215_a": "s",
+       "char_216_a": "s",
+       "char_217_a": "s",
+       "char_218_a": "s",
+       "char_219_a": "s",
+       "char_220_a": "s",
+       "char_221_a": "s",
+       "char_222_a": "s",
+       "char_223_a": "s",
+       "char_224_a": "s",
+       "char_225_a": "s",
+       "char_226_a": "s",
+       "char_227_a": "s",
+       "char_228_a": "s",
+       "char_229_a": "s",
+       "char_230_a": "s",
+       "char_231_a": "s",
+       "char_232_a": "s",
+       "char_233_a": "s",
+       "char_234_a": "s",
+       "char_235_a": "s",
+       "char_236_a": "s",
+       "char_237_a": "s",
+       "char_238_a": "s",
+       "char_239_a": "s",
+       "char_240_a": "s",
+       "char_241_a": "s",
+       "char_242_a": "s",
+       "char_243_a": "s",
+       "char_244_a": "s",
+       "char_245_a": "s",
+       "char_246_a": "s",
+       "char_247_a": "s",
+       "char_248_a": "s",
+       "char_249_a": "s",
+       "char_250_a": "s",
+       "char_251_a": "s",
+       "char_252_a": "s",
+       "char_253_a": "s",
+       "char_254_a": "s",
+       "char_255_a": "s",
+       "char_256_a": "s"
+      },
+      "hasOperator": "char_1_a",
+      "out": {
+       "ok": true,
+       "value": {
+        "error": "BAD_MSG",
+        "detail": "bad skin selection"
+       }
+      }
+     }
+    ],
+    "operatorIds": [
+     {
+      "v": null,
+      "out": {}
+     },
+     {
+      "v": {
+       "chess": {
+        "c1": {
+         "chessId": "c1",
+         "charId": "char_1_a"
+        },
+        "c2": {
+         "chessId": "c2",
+         "charId": "char_2_b",
+         "visible": false
+        },
+        "c3": {
+         "chessId": "c3_b",
+         "charId": "char_3_c",
+         "isGolden": true
+        }
+       },
+       "backups": {
+        "units": {
+         "char_4_d": {
+          "maxHp": 1
+         },
+         "bad id": {}
+        },
+        "diy": {
+         "ownedPool": [
+          "char_5_e",
+          "bad id"
+         ],
+         "operators": {
+          "char_6_f": {},
+          "x": {}
+         }
+        }
+       }
+      },
+      "out": {}
+     },
+     {
+      "v": {
+       "chess": "x"
+      },
+      "out": {}
+     },
+     {
+      "v": {},
+      "out": {}
+     },
+     {
+      "v": {
+       "backup": 1
+      },
+      "out": {}
+     }
+    ],
+    "cultivation": [
+     {
+      "v": null,
+      "out": {}
+     },
+     {
+      "v": {
+       "chess": {
+        "c1": {
+         "chessId": "c1",
+         "charId": "char_1_a"
+        },
+        "c2": {
+         "chessId": "c2",
+         "charId": "char_2_b",
+         "visible": false
+        },
+        "c3": {
+         "chessId": "c3_b",
+         "charId": "char_3_c",
+         "isGolden": true
+        }
+       },
+       "backups": {
+        "units": {
+         "char_4_d": {
+          "maxHp": 1
+         },
+         "bad id": {}
+        },
+        "diy": {
+         "ownedPool": [
+          "char_5_e",
+          "bad id"
+         ],
+         "operators": {
+          "char_6_f": {},
+          "x": {}
+         }
+        }
+       }
+      },
+      "out": {}
+     },
+     {
+      "v": {},
+      "out": {}
+     },
+     {
+      "v": {
+       "chess": {
+        "a": {
+         "charId": "char_1_a"
+        }
+       }
+      },
+      "out": {}
+     }
+    ],
+    "potentialChanges": [
+     {
+      "id": "char_1_a",
+      "data": {
+       "chess": {
+        "a": {
+         "charId": "char_x_1",
+         "bb": {
+          "x": 1
+         }
+        },
+        "b": {
+         "charId": "char_x_2"
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_3": {
+          "forms": {
+           "f": {
+            "potential": {}
+           }
+          }
+         },
+         "char_x_4": {}
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "id": "char_x_1",
+      "data": {
+       "chess": {
+        "a": {
+         "charId": "char_x_1",
+         "bb": {
+          "x": 1
+         }
+        },
+        "b": {
+         "charId": "char_x_2"
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_3": {
+          "forms": {
+           "f": {
+            "potential": {}
+           }
+          }
+         },
+         "char_x_4": {}
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "id": "char_x_2",
+      "data": {
+       "chess": {
+        "a": {
+         "charId": "char_x_1",
+         "bb": {
+          "x": 1
+         }
+        },
+        "b": {
+         "charId": "char_x_2"
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_3": {
+          "forms": {
+           "f": {
+            "potential": {}
+           }
+          }
+         },
+         "char_x_4": {}
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "id": "char_x_3",
+      "data": {
+       "chess": {
+        "a": {
+         "charId": "char_x_1",
+         "bb": {
+          "x": 1
+         }
+        },
+        "b": {
+         "charId": "char_x_2"
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_3": {
+          "forms": {
+           "f": {
+            "potential": {}
+           }
+          }
+         },
+         "char_x_4": {}
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "id": "char_x_4",
+      "data": {
+       "chess": {
+        "a": {
+         "charId": "char_x_1",
+         "bb": {
+          "x": 1
+         }
+        },
+        "b": {
+         "charId": "char_x_2"
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_3": {
+          "forms": {
+           "f": {
+            "potential": {}
+           }
+          }
+         },
+         "char_x_4": {}
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "id": "char_x_9",
+      "data": {
+       "chess": {
+        "a": {
+         "charId": "char_x_1",
+         "bb": {
+          "x": 1
+         }
+        },
+        "b": {
+         "charId": "char_x_2"
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_3": {
+          "forms": {
+           "f": {
+            "potential": {}
+           }
+          }
+         },
+         "char_x_4": {}
+        }
+       }
+      },
+      "out": false
+     },
+     {
+      "id": null,
+      "data": {
+       "chess": {
+        "a": {
+         "charId": "char_x_1",
+         "bb": {
+          "x": 1
+         }
+        },
+        "b": {
+         "charId": "char_x_2"
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_3": {
+          "forms": {
+           "f": {
+            "potential": {}
+           }
+          }
+         },
+         "char_x_4": {}
+        }
+       }
+      },
+      "out": true
+     },
+     {
+      "id": "char_x_1",
+      "data": null,
+      "out": false
+     }
+    ],
+    "unitStats": [
+     {
+      "u": null,
+      "s": null,
+      "out": {
+       "id": null,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 0,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 0,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "uid": 2,
+       "defId": "d1",
+       "hp": 10.4,
+       "alive": true
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": 2,
+       "defId": "d1",
+       "hp": 10,
+       "alive": true,
+       "maxHp": 0,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 0,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "hp": -3,
+       "alive": false,
+       "base": {
+        "maxHp": 100,
+        "atk": 10,
+        "def": 5,
+        "res": 0.25,
+        "bat": 1.2,
+        "aspd": 120,
+        "blockCnt": 1.6,
+        "moveSpeed": 1.05
+       }
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": false,
+       "maxHp": 100,
+       "atk": 10,
+       "def": 5,
+       "res": 0.3,
+       "interval": 1,
+       "blockCnt": 2,
+       "moveSpeed": 1.05,
+       "base": {
+        "maxHp": 100,
+        "atk": 10,
+        "def": 5,
+        "res": 0.3,
+        "interval": 1,
+        "blockCnt": 2,
+        "moveSpeed": 1.05
+       },
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "base": {
+        "maxHp": 100
+       },
+       "cultMul": {
+        "atk": 2,
+        "def": 3,
+        "hp": 4
+       }
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 400,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 400,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "side": "enemy",
+       "liveRangeGrid": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         2
+        ]
+       ]
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 0,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 0,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "side": "ally",
+       "liveRangeGrid": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         "x",
+         1
+        ]
+       ]
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 0,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 0,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "range": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "side": "ally",
+       "liveRangeGrid": "x"
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 0,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 0,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "dir": "UP"
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 0,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 0,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "dir": "UP",
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "dir": "X"
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 0,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 0,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "base": {
+        "maxHp": 10
+       },
+       "flags": {
+        "silence": true
+       }
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 10,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 10,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1,
+       "base": {
+        "maxHp": 10,
+        "interval": 0.456,
+        "flags": {
+         "silence": 1
+        }
+       }
+      },
+      "s": null,
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 10,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": 0.46,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 10,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": 0.46,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": true
+      }
+     }
+    ],
+    "unitStatsS": [
+     {
+      "u": {
+       "id": 1,
+       "base": {
+        "maxHp": 1
+       }
+      },
+      "s": {
+       "maxHp": 50,
+       "atk": 5
+      },
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 50,
+       "atk": 5,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 1,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": false
+      }
+     },
+     {
+      "u": {
+       "id": 1
+      },
+      "s": "x",
+      "out": {
+       "id": 1,
+       "uid": null,
+       "defId": null,
+       "hp": 0,
+       "alive": true,
+       "maxHp": 0,
+       "atk": 0,
+       "def": 0,
+       "res": 0,
+       "interval": null,
+       "blockCnt": 0,
+       "moveSpeed": 0,
+       "base": {
+        "maxHp": 0,
+        "atk": 0,
+        "def": 0,
+        "res": 0,
+        "interval": null,
+        "blockCnt": 0,
+        "moveSpeed": 0
+       },
+       "silenced": false
+      }
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"CHAR_ID\":{\"__re\":\"^char_(?:x_[A-Za-z0-9_-]+|[0-9]+_[A-Za-z0-9_]+)$/\"},\"RESULT_LIMITS\":{\"layerGains\":0x4044000000000000,\"leaked\":0x4079000000000000,\"mods\":0x4030000000000000,\"players\":0x4010000000000000,\"unitStats\":0x4064000000000000,\"unitsEnd\":0x4050000000000000,\"unspawned\":0x4079000000000000},\"SKIN_LIMITS\":{\"charIdLen\":0x4050000000000000,\"entries\":0x4070000000000000,\"idLen\":0x4050000000000000}}",
+    "results": "[{\"out\":false,\"v\":null},{\"out\":false,\"v\":\"x\"},{\"out\":false,\"v\":[]},{\"out\":false,\"v\":{}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"timeout\",\"time\":0x4029000000000000}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"forced\",\"time\":0x4029000000000000}},{\"out\":false,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"x\",\"time\":0x4029000000000000}},{\"out\":false,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0xbff0000000000000}},{\"out\":false,\"v\":{\"killed\":0x3ff8000000000000,\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":false,\"v\":{\"perPlayer\":{},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":false,\"v\":{\"perPlayer\":{\"bad id\":{}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":false,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":\"x\",\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e\",\"lpr\":0x4000000000000000,\"mods\":{\"a\":0x3ff0000000000000}}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":false,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e\",\"mods\":{\"a\":{}}}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":false,\"defId\":\"d\",\"hpPct\":0x3ff0000000000000,\"skillActive\":true,\"sp\":0x4000000000000000,\"uid\":null}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"residue\":0x3ff0000000000000,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":false,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"a\":0xbff0000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"marks\":{\"m\":\"x\"},\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"marks\":{\"m\":{}},\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitStats\":[{\"dmg\":0x4024000000000000,\"uid\":0x3ff0000000000000}],\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":false,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitStats\":[{\"dmg\":0xbff0000000000000,\"uid\":0x3ff0000000000000}],\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":true,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000,\"unspawned\":[{\"enemyKey\":\"e\"}]}},{\"out\":false,\"v\":{\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000,\"unspawned\":[{\"enemyKey\":\"bad id\"}]}},{\"out\":true,\"v\":{\"bossHpLeft\":0x4014000000000000,\"errors\":0x4000000000000000,\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}},{\"out\":false,\"v\":{\"errors\":0x4202a05f20000000,\"perPlayer\":{\"p1\":{\"coins\":0x3ff0000000000000,\"killed\":0x4008000000000000,\"layerGains\":{\"b1\":0x4000000000000000},\"leaked\":[{\"enemyKey\":\"e1\"}],\"perfect\":false,\"total\":0x4010000000000000,\"unitsEnd\":[{\"alive\":true,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}},\"reason\":\"cleared\",\"time\":0x4029000000000000}}]",
+    "skinIds": "[{\"out\":false,\"v\":null},{\"out\":false,\"v\":\"\"},{\"out\":true,\"v\":\"a\"},{\"out\":true,\"v\":\"char_002_amiya@winter#1\"},{\"out\":true,\"v\":\"x+y\"},{\"out\":false,\"v\":\"a b\"},{\"out\":true,\"v\":\"a.b-c\"},{\"out\":true,\"v\":\"_x\"},{\"out\":false,\"v\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},{\"out\":false,\"v\":0x4014000000000000}]",
+    "charIds": "[{\"out\":false,\"v\":null},{\"out\":false,\"v\":\"\"},{\"out\":true,\"v\":\"char_498_inside\"},{\"out\":true,\"v\":\"char_x_myOp\"},{\"out\":false,\"v\":\"char_x_\"},{\"out\":false,\"v\":\"chess_char_1_01_a\"},{\"out\":false,\"v\":\"char_abc\"},{\"out\":true,\"v\":\"char_1_a\"},{\"out\":false,\"v\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}]",
+    "skinSel": "[{\"out\":false,\"v\":null},{\"out\":false,\"v\":\"x\"},{\"out\":false,\"v\":[]},{\"out\":true,\"v\":{}},{\"out\":true,\"v\":{\"char_1_a\":\"sk\"}},{\"out\":false,\"v\":{\"char_1_a\":\"a b\"}},{\"out\":false,\"v\":{\"chess_x_a\":\"sk\"}},{\"out\":false,\"v\":{\"char_0_a\":\"s\",\"char_100_a\":\"s\",\"char_101_a\":\"s\",\"char_102_a\":\"s\",\"char_103_a\":\"s\",\"char_104_a\":\"s\",\"char_105_a\":\"s\",\"char_106_a\":\"s\",\"char_107_a\":\"s\",\"char_108_a\":\"s\",\"char_109_a\":\"s\",\"char_10_a\":\"s\",\"char_110_a\":\"s\",\"char_111_a\":\"s\",\"char_112_a\":\"s\",\"char_113_a\":\"s\",\"char_114_a\":\"s\",\"char_115_a\":\"s\",\"char_116_a\":\"s\",\"char_117_a\":\"s\",\"char_118_a\":\"s\",\"char_119_a\":\"s\",\"char_11_a\":\"s\",\"char_120_a\":\"s\",\"char_121_a\":\"s\",\"char_122_a\":\"s\",\"char_123_a\":\"s\",\"char_124_a\":\"s\",\"char_125_a\":\"s\",\"char_126_a\":\"s\",\"char_127_a\":\"s\",\"char_128_a\":\"s\",\"char_129_a\":\"s\",\"char_12_a\":\"s\",\"char_130_a\":\"s\",\"char_131_a\":\"s\",\"char_132_a\":\"s\",\"char_133_a\":\"s\",\"char_134_a\":\"s\",\"char_135_a\":\"s\",\"char_136_a\":\"s\",\"char_137_a\":\"s\",\"char_138_a\":\"s\",\"char_139_a\":\"s\",\"char_13_a\":\"s\",\"char_140_a\":\"s\",\"char_141_a\":\"s\",\"char_142_a\":\"s\",\"char_143_a\":\"s\",\"char_144_a\":\"s\",\"char_145_a\":\"s\",\"char_146_a\":\"s\",\"char_147_a\":\"s\",\"char_148_a\":\"s\",\"char_149_a\":\"s\",\"char_14_a\":\"s\",\"char_150_a\":\"s\",\"char_151_a\":\"s\",\"char_152_a\":\"s\",\"char_153_a\":\"s\",\"char_154_a\":\"s\",\"char_155_a\":\"s\",\"char_156_a\":\"s\",\"char_157_a\":\"s\",\"char_158_a\":\"s\",\"char_159_a\":\"s\",\"char_15_a\":\"s\",\"char_160_a\":\"s\",\"char_161_a\":\"s\",\"char_162_a\":\"s\",\"char_163_a\":\"s\",\"char_164_a\":\"s\",\"char_165_a\":\"s\",\"char_166_a\":\"s\",\"char_167_a\":\"s\",\"char_168_a\":\"s\",\"char_169_a\":\"s\",\"char_16_a\":\"s\",\"char_170_a\":\"s\",\"char_171_a\":\"s\",\"char_172_a\":\"s\",\"char_173_a\":\"s\",\"char_174_a\":\"s\",\"char_175_a\":\"s\",\"char_176_a\":\"s\",\"char_177_a\":\"s\",\"char_178_a\":\"s\",\"char_179_a\":\"s\",\"char_17_a\":\"s\",\"char_180_a\":\"s\",\"char_181_a\":\"s\",\"char_182_a\":\"s\",\"char_183_a\":\"s\",\"char_184_a\":\"s\",\"char_185_a\":\"s\",\"char_186_a\":\"s\",\"char_187_a\":\"s\",\"char_188_a\":\"s\",\"char_189_a\":\"s\",\"char_18_a\":\"s\",\"char_190_a\":\"s\",\"char_191_a\":\"s\",\"char_192_a\":\"s\",\"char_193_a\":\"s\",\"char_194_a\":\"s\",\"char_195_a\":\"s\",\"char_196_a\":\"s\",\"char_197_a\":\"s\",\"char_198_a\":\"s\",\"char_199_a\":\"s\",\"char_19_a\":\"s\",\"char_1_a\":\"s\",\"char_200_a\":\"s\",\"char_201_a\":\"s\",\"char_202_a\":\"s\",\"char_203_a\":\"s\",\"char_204_a\":\"s\",\"char_205_a\":\"s\",\"char_206_a\":\"s\",\"char_207_a\":\"s\",\"char_208_a\":\"s\",\"char_209_a\":\"s\",\"char_20_a\":\"s\",\"char_210_a\":\"s\",\"char_211_a\":\"s\",\"char_212_a\":\"s\",\"char_213_a\":\"s\",\"char_214_a\":\"s\",\"char_215_a\":\"s\",\"char_216_a\":\"s\",\"char_217_a\":\"s\",\"char_218_a\":\"s\",\"char_219_a\":\"s\",\"char_21_a\":\"s\",\"char_220_a\":\"s\",\"char_221_a\":\"s\",\"char_222_a\":\"s\",\"char_223_a\":\"s\",\"char_224_a\":\"s\",\"char_225_a\":\"s\",\"char_226_a\":\"s\",\"char_227_a\":\"s\",\"char_228_a\":\"s\",\"char_229_a\":\"s\",\"char_22_a\":\"s\",\"char_230_a\":\"s\",\"char_231_a\":\"s\",\"char_232_a\":\"s\",\"char_233_a\":\"s\",\"char_234_a\":\"s\",\"char_235_a\":\"s\",\"char_236_a\":\"s\",\"char_237_a\":\"s\",\"char_238_a\":\"s\",\"char_239_a\":\"s\",\"char_23_a\":\"s\",\"char_240_a\":\"s\",\"char_241_a\":\"s\",\"char_242_a\":\"s\",\"char_243_a\":\"s\",\"char_244_a\":\"s\",\"char_245_a\":\"s\",\"char_246_a\":\"s\",\"char_247_a\":\"s\",\"char_248_a\":\"s\",\"char_249_a\":\"s\",\"char_24_a\":\"s\",\"char_250_a\":\"s\",\"char_251_a\":\"s\",\"char_252_a\":\"s\",\"char_253_a\":\"s\",\"char_254_a\":\"s\",\"char_255_a\":\"s\",\"char_256_a\":\"s\",\"char_25_a\":\"s\",\"char_26_a\":\"s\",\"char_27_a\":\"s\",\"char_28_a\":\"s\",\"char_29_a\":\"s\",\"char_2_a\":\"s\",\"char_30_a\":\"s\",\"char_31_a\":\"s\",\"char_32_a\":\"s\",\"char_33_a\":\"s\",\"char_34_a\":\"s\",\"char_35_a\":\"s\",\"char_36_a\":\"s\",\"char_37_a\":\"s\",\"char_38_a\":\"s\",\"char_39_a\":\"s\",\"char_3_a\":\"s\",\"char_40_a\":\"s\",\"char_41_a\":\"s\",\"char_42_a\":\"s\",\"char_43_a\":\"s\",\"char_44_a\":\"s\",\"char_45_a\":\"s\",\"char_46_a\":\"s\",\"char_47_a\":\"s\",\"char_48_a\":\"s\",\"char_49_a\":\"s\",\"char_4_a\":\"s\",\"char_50_a\":\"s\",\"char_51_a\":\"s\",\"char_52_a\":\"s\",\"char_53_a\":\"s\",\"char_54_a\":\"s\",\"char_55_a\":\"s\",\"char_56_a\":\"s\",\"char_57_a\":\"s\",\"char_58_a\":\"s\",\"char_59_a\":\"s\",\"char_5_a\":\"s\",\"char_60_a\":\"s\",\"char_61_a\":\"s\",\"char_62_a\":\"s\",\"char_63_a\":\"s\",\"char_64_a\":\"s\",\"char_65_a\":\"s\",\"char_66_a\":\"s\",\"char_67_a\":\"s\",\"char_68_a\":\"s\",\"char_69_a\":\"s\",\"char_6_a\":\"s\",\"char_70_a\":\"s\",\"char_71_a\":\"s\",\"char_72_a\":\"s\",\"char_73_a\":\"s\",\"char_74_a\":\"s\",\"char_75_a\":\"s\",\"char_76_a\":\"s\",\"char_77_a\":\"s\",\"char_78_a\":\"s\",\"char_79_a\":\"s\",\"char_7_a\":\"s\",\"char_80_a\":\"s\",\"char_81_a\":\"s\",\"char_82_a\":\"s\",\"char_83_a\":\"s\",\"char_84_a\":\"s\",\"char_85_a\":\"s\",\"char_86_a\":\"s\",\"char_87_a\":\"s\",\"char_88_a\":\"s\",\"char_89_a\":\"s\",\"char_8_a\":\"s\",\"char_90_a\":\"s\",\"char_91_a\":\"s\",\"char_92_a\":\"s\",\"char_93_a\":\"s\",\"char_94_a\":\"s\",\"char_95_a\":\"s\",\"char_96_a\":\"s\",\"char_97_a\":\"s\",\"char_98_a\":\"s\",\"char_99_a\":\"s\",\"char_9_a\":\"s\"}}]",
+    "checkSkin": "[{\"hasOperator\":\"char_1_a\",\"out\":{\"ok\":true,\"value\":{\"detail\":\"bad skin selection\",\"error\":\"BAD_MSG\"}},\"v\":null},{\"hasOperator\":\"char_1_a\",\"out\":{\"ok\":true,\"value\":{\"detail\":\"bad skin selection\",\"error\":\"BAD_MSG\"}},\"v\":\"x\"},{\"hasOperator\":\"char_1_a\",\"out\":{\"ok\":true,\"value\":{\"detail\":\"bad skin selection\",\"error\":\"BAD_MSG\"}},\"v\":[]},{\"hasOperator\":\"char_1_a\",\"out\":{\"ok\":true,\"value\":{\"dropped\":0x0000000000000000,\"ok\":true,\"skins\":{}}},\"v\":{}},{\"hasOperator\":\"char_1_a\",\"out\":{\"ok\":true,\"value\":{\"dropped\":0x0000000000000000,\"ok\":true,\"skins\":{\"char_1_a\":\"sk\"}}},\"v\":{\"char_1_a\":\"sk\"}},{\"hasOperator\":\"char_1_a\",\"out\":{\"ok\":true,\"value\":{\"detail\":\"bad skin selection\",\"error\":\"BAD_MSG\"}},\"v\":{\"char_1_a\":\"a b\"}},{\"hasOperator\":\"char_1_a\",\"out\":{\"ok\":true,\"value\":{\"detail\":\"bad skin selection\",\"error\":\"BAD_MSG\"}},\"v\":{\"chess_x_a\":\"sk\"}},{\"hasOperator\":\"char_1_a\",\"out\":{\"ok\":true,\"value\":{\"detail\":\"bad skin selection\",\"error\":\"BAD_MSG\"}},\"v\":{\"char_0_a\":\"s\",\"char_100_a\":\"s\",\"char_101_a\":\"s\",\"char_102_a\":\"s\",\"char_103_a\":\"s\",\"char_104_a\":\"s\",\"char_105_a\":\"s\",\"char_106_a\":\"s\",\"char_107_a\":\"s\",\"char_108_a\":\"s\",\"char_109_a\":\"s\",\"char_10_a\":\"s\",\"char_110_a\":\"s\",\"char_111_a\":\"s\",\"char_112_a\":\"s\",\"char_113_a\":\"s\",\"char_114_a\":\"s\",\"char_115_a\":\"s\",\"char_116_a\":\"s\",\"char_117_a\":\"s\",\"char_118_a\":\"s\",\"char_119_a\":\"s\",\"char_11_a\":\"s\",\"char_120_a\":\"s\",\"char_121_a\":\"s\",\"char_122_a\":\"s\",\"char_123_a\":\"s\",\"char_124_a\":\"s\",\"char_125_a\":\"s\",\"char_126_a\":\"s\",\"char_127_a\":\"s\",\"char_128_a\":\"s\",\"char_129_a\":\"s\",\"char_12_a\":\"s\",\"char_130_a\":\"s\",\"char_131_a\":\"s\",\"char_132_a\":\"s\",\"char_133_a\":\"s\",\"char_134_a\":\"s\",\"char_135_a\":\"s\",\"char_136_a\":\"s\",\"char_137_a\":\"s\",\"char_138_a\":\"s\",\"char_139_a\":\"s\",\"char_13_a\":\"s\",\"char_140_a\":\"s\",\"char_141_a\":\"s\",\"char_142_a\":\"s\",\"char_143_a\":\"s\",\"char_144_a\":\"s\",\"char_145_a\":\"s\",\"char_146_a\":\"s\",\"char_147_a\":\"s\",\"char_148_a\":\"s\",\"char_149_a\":\"s\",\"char_14_a\":\"s\",\"char_150_a\":\"s\",\"char_151_a\":\"s\",\"char_152_a\":\"s\",\"char_153_a\":\"s\",\"char_154_a\":\"s\",\"char_155_a\":\"s\",\"char_156_a\":\"s\",\"char_157_a\":\"s\",\"char_158_a\":\"s\",\"char_159_a\":\"s\",\"char_15_a\":\"s\",\"char_160_a\":\"s\",\"char_161_a\":\"s\",\"char_162_a\":\"s\",\"char_163_a\":\"s\",\"char_164_a\":\"s\",\"char_165_a\":\"s\",\"char_166_a\":\"s\",\"char_167_a\":\"s\",\"char_168_a\":\"s\",\"char_169_a\":\"s\",\"char_16_a\":\"s\",\"char_170_a\":\"s\",\"char_171_a\":\"s\",\"char_172_a\":\"s\",\"char_173_a\":\"s\",\"char_174_a\":\"s\",\"char_175_a\":\"s\",\"char_176_a\":\"s\",\"char_177_a\":\"s\",\"char_178_a\":\"s\",\"char_179_a\":\"s\",\"char_17_a\":\"s\",\"char_180_a\":\"s\",\"char_181_a\":\"s\",\"char_182_a\":\"s\",\"char_183_a\":\"s\",\"char_184_a\":\"s\",\"char_185_a\":\"s\",\"char_186_a\":\"s\",\"char_187_a\":\"s\",\"char_188_a\":\"s\",\"char_189_a\":\"s\",\"char_18_a\":\"s\",\"char_190_a\":\"s\",\"char_191_a\":\"s\",\"char_192_a\":\"s\",\"char_193_a\":\"s\",\"char_194_a\":\"s\",\"char_195_a\":\"s\",\"char_196_a\":\"s\",\"char_197_a\":\"s\",\"char_198_a\":\"s\",\"char_199_a\":\"s\",\"char_19_a\":\"s\",\"char_1_a\":\"s\",\"char_200_a\":\"s\",\"char_201_a\":\"s\",\"char_202_a\":\"s\",\"char_203_a\":\"s\",\"char_204_a\":\"s\",\"char_205_a\":\"s\",\"char_206_a\":\"s\",\"char_207_a\":\"s\",\"char_208_a\":\"s\",\"char_209_a\":\"s\",\"char_20_a\":\"s\",\"char_210_a\":\"s\",\"char_211_a\":\"s\",\"char_212_a\":\"s\",\"char_213_a\":\"s\",\"char_214_a\":\"s\",\"char_215_a\":\"s\",\"char_216_a\":\"s\",\"char_217_a\":\"s\",\"char_218_a\":\"s\",\"char_219_a\":\"s\",\"char_21_a\":\"s\",\"char_220_a\":\"s\",\"char_221_a\":\"s\",\"char_222_a\":\"s\",\"char_223_a\":\"s\",\"char_224_a\":\"s\",\"char_225_a\":\"s\",\"char_226_a\":\"s\",\"char_227_a\":\"s\",\"char_228_a\":\"s\",\"char_229_a\":\"s\",\"char_22_a\":\"s\",\"char_230_a\":\"s\",\"char_231_a\":\"s\",\"char_232_a\":\"s\",\"char_233_a\":\"s\",\"char_234_a\":\"s\",\"char_235_a\":\"s\",\"char_236_a\":\"s\",\"char_237_a\":\"s\",\"char_238_a\":\"s\",\"char_239_a\":\"s\",\"char_23_a\":\"s\",\"char_240_a\":\"s\",\"char_241_a\":\"s\",\"char_242_a\":\"s\",\"char_243_a\":\"s\",\"char_244_a\":\"s\",\"char_245_a\":\"s\",\"char_246_a\":\"s\",\"char_247_a\":\"s\",\"char_248_a\":\"s\",\"char_249_a\":\"s\",\"char_24_a\":\"s\",\"char_250_a\":\"s\",\"char_251_a\":\"s\",\"char_252_a\":\"s\",\"char_253_a\":\"s\",\"char_254_a\":\"s\",\"char_255_a\":\"s\",\"char_256_a\":\"s\",\"char_25_a\":\"s\",\"char_26_a\":\"s\",\"char_27_a\":\"s\",\"char_28_a\":\"s\",\"char_29_a\":\"s\",\"char_2_a\":\"s\",\"char_30_a\":\"s\",\"char_31_a\":\"s\",\"char_32_a\":\"s\",\"char_33_a\":\"s\",\"char_34_a\":\"s\",\"char_35_a\":\"s\",\"char_36_a\":\"s\",\"char_37_a\":\"s\",\"char_38_a\":\"s\",\"char_39_a\":\"s\",\"char_3_a\":\"s\",\"char_40_a\":\"s\",\"char_41_a\":\"s\",\"char_42_a\":\"s\",\"char_43_a\":\"s\",\"char_44_a\":\"s\",\"char_45_a\":\"s\",\"char_46_a\":\"s\",\"char_47_a\":\"s\",\"char_48_a\":\"s\",\"char_49_a\":\"s\",\"char_4_a\":\"s\",\"char_50_a\":\"s\",\"char_51_a\":\"s\",\"char_52_a\":\"s\",\"char_53_a\":\"s\",\"char_54_a\":\"s\",\"char_55_a\":\"s\",\"char_56_a\":\"s\",\"char_57_a\":\"s\",\"char_58_a\":\"s\",\"char_59_a\":\"s\",\"char_5_a\":\"s\",\"char_60_a\":\"s\",\"char_61_a\":\"s\",\"char_62_a\":\"s\",\"char_63_a\":\"s\",\"char_64_a\":\"s\",\"char_65_a\":\"s\",\"char_66_a\":\"s\",\"char_67_a\":\"s\",\"char_68_a\":\"s\",\"char_69_a\":\"s\",\"char_6_a\":\"s\",\"char_70_a\":\"s\",\"char_71_a\":\"s\",\"char_72_a\":\"s\",\"char_73_a\":\"s\",\"char_74_a\":\"s\",\"char_75_a\":\"s\",\"char_76_a\":\"s\",\"char_77_a\":\"s\",\"char_78_a\":\"s\",\"char_79_a\":\"s\",\"char_7_a\":\"s\",\"char_80_a\":\"s\",\"char_81_a\":\"s\",\"char_82_a\":\"s\",\"char_83_a\":\"s\",\"char_84_a\":\"s\",\"char_85_a\":\"s\",\"char_86_a\":\"s\",\"char_87_a\":\"s\",\"char_88_a\":\"s\",\"char_89_a\":\"s\",\"char_8_a\":\"s\",\"char_90_a\":\"s\",\"char_91_a\":\"s\",\"char_92_a\":\"s\",\"char_93_a\":\"s\",\"char_94_a\":\"s\",\"char_95_a\":\"s\",\"char_96_a\":\"s\",\"char_97_a\":\"s\",\"char_98_a\":\"s\",\"char_99_a\":\"s\",\"char_9_a\":\"s\"}}]",
+    "operatorIds": "[{\"out\":{\"__set\":[]},\"v\":null},{\"out\":{\"__set\":[\"char_1_a\",\"char_2_b\",\"char_3_c\",\"char_4_d\",\"char_5_e\",\"char_6_f\"]},\"v\":{\"backups\":{\"diy\":{\"operators\":{\"char_6_f\":{},\"x\":{}},\"ownedPool\":[\"char_5_e\",\"bad id\"]},\"units\":{\"bad id\":{},\"char_4_d\":{\"maxHp\":0x3ff0000000000000}}},\"chess\":{\"c1\":{\"charId\":\"char_1_a\",\"chessId\":\"c1\"},\"c2\":{\"charId\":\"char_2_b\",\"chessId\":\"c2\",\"visible\":false},\"c3\":{\"charId\":\"char_3_c\",\"chessId\":\"c3_b\",\"isGolden\":true}}}},{\"out\":{\"__set\":[]},\"v\":{\"chess\":\"x\"}},{\"out\":{\"__set\":[]},\"v\":{}},{\"out\":{\"__set\":[]},\"v\":{\"backup\":0x3ff0000000000000}}]",
+    "cultivation": "[{\"out\":{\"__set\":[]},\"v\":null},{\"out\":{\"__set\":[\"char_1_a\",\"char_5_e\"]},\"v\":{\"backups\":{\"diy\":{\"operators\":{\"char_6_f\":{},\"x\":{}},\"ownedPool\":[\"char_5_e\",\"bad id\"]},\"units\":{\"bad id\":{},\"char_4_d\":{\"maxHp\":0x3ff0000000000000}}},\"chess\":{\"c1\":{\"charId\":\"char_1_a\",\"chessId\":\"c1\"},\"c2\":{\"charId\":\"char_2_b\",\"chessId\":\"c2\",\"visible\":false},\"c3\":{\"charId\":\"char_3_c\",\"chessId\":\"c3_b\",\"isGolden\":true}}}},{\"out\":{\"__set\":[]},\"v\":{}},{\"out\":{\"__set\":[\"char_1_a\"]},\"v\":{\"chess\":{\"a\":{\"charId\":\"char_1_a\"}}}}]",
+    "potentialChanges": "[{\"data\":{\"backups\":{\"units\":{\"char_x_3\":{\"forms\":{\"f\":{\"potential\":{}}}},\"char_x_4\":{}}},\"chess\":{\"a\":{\"bb\":{\"x\":0x3ff0000000000000},\"charId\":\"char_x_1\"},\"b\":{\"charId\":\"char_x_2\"}}},\"id\":\"char_1_a\",\"out\":true},{\"data\":{\"backups\":{\"units\":{\"char_x_3\":{\"forms\":{\"f\":{\"potential\":{}}}},\"char_x_4\":{}}},\"chess\":{\"a\":{\"bb\":{\"x\":0x3ff0000000000000},\"charId\":\"char_x_1\"},\"b\":{\"charId\":\"char_x_2\"}}},\"id\":\"char_x_1\",\"out\":false},{\"data\":{\"backups\":{\"units\":{\"char_x_3\":{\"forms\":{\"f\":{\"potential\":{}}}},\"char_x_4\":{}}},\"chess\":{\"a\":{\"bb\":{\"x\":0x3ff0000000000000},\"charId\":\"char_x_1\"},\"b\":{\"charId\":\"char_x_2\"}}},\"id\":\"char_x_2\",\"out\":false},{\"data\":{\"backups\":{\"units\":{\"char_x_3\":{\"forms\":{\"f\":{\"potential\":{}}}},\"char_x_4\":{}}},\"chess\":{\"a\":{\"bb\":{\"x\":0x3ff0000000000000},\"charId\":\"char_x_1\"},\"b\":{\"charId\":\"char_x_2\"}}},\"id\":\"char_x_3\",\"out\":false},{\"data\":{\"backups\":{\"units\":{\"char_x_3\":{\"forms\":{\"f\":{\"potential\":{}}}},\"char_x_4\":{}}},\"chess\":{\"a\":{\"bb\":{\"x\":0x3ff0000000000000},\"charId\":\"char_x_1\"},\"b\":{\"charId\":\"char_x_2\"}}},\"id\":\"char_x_4\",\"out\":false},{\"data\":{\"backups\":{\"units\":{\"char_x_3\":{\"forms\":{\"f\":{\"potential\":{}}}},\"char_x_4\":{}}},\"chess\":{\"a\":{\"bb\":{\"x\":0x3ff0000000000000},\"charId\":\"char_x_1\"},\"b\":{\"charId\":\"char_x_2\"}}},\"id\":\"char_x_9\",\"out\":false},{\"data\":{\"backups\":{\"units\":{\"char_x_3\":{\"forms\":{\"f\":{\"potential\":{}}}},\"char_x_4\":{}}},\"chess\":{\"a\":{\"bb\":{\"x\":0x3ff0000000000000},\"charId\":\"char_x_1\"},\"b\":{\"charId\":\"char_x_2\"}}},\"id\":null,\"out\":true},{\"data\":null,\"id\":\"char_x_1\",\"out\":false}]",
+    "unitStats": "[{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":null,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":null,\"u\":null},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":\"d1\",\"hp\":0x4024000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":0x4000000000000000},\"s\":null,\"u\":{\"alive\":true,\"defId\":\"d1\",\"hp\":0x4024cccccccccccd,\"id\":0x3ff0000000000000,\"uid\":0x4000000000000000}},{\"out\":{\"alive\":false,\"atk\":0x4024000000000000,\"base\":{\"atk\":0x4024000000000000,\"blockCnt\":0x4000000000000000,\"def\":0x4014000000000000,\"interval\":0x3ff0000000000000,\"maxHp\":0x4059000000000000,\"moveSpeed\":0x3ff0cccccccccccd,\"res\":0x3fd3333333333333},\"blockCnt\":0x4000000000000000,\"def\":0x4014000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":0x3ff0000000000000,\"maxHp\":0x4059000000000000,\"moveSpeed\":0x3ff0cccccccccccd,\"res\":0x3fd3333333333333,\"silenced\":false,\"uid\":null},\"s\":null,\"u\":{\"alive\":false,\"base\":{\"aspd\":0x405e000000000000,\"atk\":0x4024000000000000,\"bat\":0x3ff3333333333333,\"blockCnt\":0x3ff999999999999a,\"def\":0x4014000000000000,\"maxHp\":0x4059000000000000,\"moveSpeed\":0x3ff0cccccccccccd,\"res\":0x3fd0000000000000},\"hp\":0xc008000000000000,\"id\":0x3ff0000000000000}},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x4079000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x4079000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":null,\"u\":{\"base\":{\"maxHp\":0x4059000000000000},\"cultMul\":{\"atk\":0x4000000000000000,\"def\":0x4008000000000000,\"hp\":0x4010000000000000},\"id\":0x3ff0000000000000}},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":null,\"u\":{\"id\":0x3ff0000000000000,\"liveRangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x4000000000000000]],\"side\":\"enemy\"}},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"range\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x4000000000000000]],\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":null,\"u\":{\"id\":0x3ff0000000000000,\"liveRangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x4000000000000000],[\"x\",0x3ff0000000000000]],\"side\":\"ally\"}},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":null,\"u\":{\"id\":0x3ff0000000000000,\"liveRangeGrid\":\"x\",\"side\":\"ally\"}},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"dir\":\"UP\",\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":null,\"u\":{\"dir\":\"UP\",\"id\":0x3ff0000000000000}},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":null,\"u\":{\"dir\":\"X\",\"id\":0x3ff0000000000000}},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x4024000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x4024000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":null,\"u\":{\"base\":{\"maxHp\":0x4024000000000000},\"flags\":{\"silence\":true},\"id\":0x3ff0000000000000}},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":0x3fdd70a3d70a3d71,\"maxHp\":0x4024000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":0x3fdd70a3d70a3d71,\"maxHp\":0x4024000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":true,\"uid\":null},\"s\":null,\"u\":{\"base\":{\"flags\":{\"silence\":0x3ff0000000000000},\"interval\":0x3fdd2f1a9fbe76c9,\"maxHp\":0x4024000000000000},\"id\":0x3ff0000000000000}}]",
+    "unitStatsS": "[{\"out\":{\"alive\":true,\"atk\":0x4014000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x3ff0000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x4049000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":{\"atk\":0x4014000000000000,\"maxHp\":0x4049000000000000},\"u\":{\"base\":{\"maxHp\":0x3ff0000000000000},\"id\":0x3ff0000000000000}},{\"out\":{\"alive\":true,\"atk\":0x0000000000000000,\"base\":{\"atk\":0x0000000000000000,\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000},\"blockCnt\":0x0000000000000000,\"def\":0x0000000000000000,\"defId\":null,\"hp\":0x0000000000000000,\"id\":0x3ff0000000000000,\"interval\":null,\"maxHp\":0x0000000000000000,\"moveSpeed\":0x0000000000000000,\"res\":0x0000000000000000,\"silenced\":false,\"uid\":null},\"s\":\"x\",\"u\":{\"id\":0x3ff0000000000000}}]"
+   }
+  }
+ ]
+}

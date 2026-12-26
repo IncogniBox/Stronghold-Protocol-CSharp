@@ -1,0 +1,1102 @@
+{
+ "checks": [
+  {
+   "name": "vxtfx.trace",
+   "out": "[{\"op\":\"deployed\",\"plays\":[{\"id\":\"a1\",\"key\":\"p_once\",\"o\":{\"flipFrom\":null,\"follow\":false,\"fxOwner\":null,\"important\":false,\"loop\":false,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_trig\",\"o\":{\"flipFrom\":null,\"follow\":false,\"fxOwner\":null,\"important\":false,\"loop\":false,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_tloop\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":true,\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"sync\",\"plays\":[{\"id\":\"a1\",\"key\":\"p_loop\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_tick\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":null,\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"sync\",\"plays\":[],\"ret\":null,\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"frame\",\"plays\":[],\"ret\":null,\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"sync\",\"plays\":[{\"id\":\"a1\",\"key\":\"lay1\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":null,\"stops\":0x3ff0000000000000,\"time\":0x0000000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"advance\",\"plays\":[],\"ret\":null,\"stops\":0x4000000000000000,\"time\":0x4010000000000000,\"timers\":0x0000000000000000},{\"op\":\"form\",\"plays\":[{\"id\":\"a1\",\"key\":\"p_held\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":true,\"stops\":0x4000000000000000,\"time\":0x4010000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"form\",\"plays\":[{\"id\":\"a1\",\"key\":\"p_end\",\"o\":{\"flipFrom\":null,\"follow\":false,\"fxOwner\":null,\"important\":false,\"loop\":false,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_once2\",\"o\":{\"flipFrom\":null,\"follow\":false,\"fxOwner\":null,\"important\":false,\"loop\":false,\"toward\":null}}],\"ret\":true,\"stops\":0x4008000000000000,\"time\":0x4010000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"sync\",\"plays\":[{\"id\":\"a1\",\"key\":\"p_tick\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_post\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_inv\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":null,\"stops\":0x4010000000000000,\"time\":0x4010000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"advance\",\"plays\":[],\"ret\":null,\"stops\":0x4010000000000000,\"time\":0x401c000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"sync\",\"plays\":[],\"ret\":null,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"fx\",\"plays\":[{\"id\":\"a1\",\"key\":\"p_cast\",\"o\":{\"flipFrom\":null,\"follow\":false,\"fxOwner\":null,\"important\":false,\"loop\":false,\"toward\":\"t1\"}},{\"id\":\"t1\",\"key\":\"p_hit\",\"o\":{\"flipFrom\":\"a1\",\"follow\":false,\"fxOwner\":null,\"important\":false,\"loop\":false,\"toward\":null}}],\"ret\":true,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x3ff0000000000000},{\"op\":\"skill\",\"plays\":[{\"id\":\"a1\",\"key\":\"p_trig\",\"o\":{\"flipFrom\":null,\"follow\":false,\"fxOwner\":null,\"important\":false,\"loop\":false,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_tloop\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":true,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4000000000000000},{\"op\":\"fx\",\"plays\":[{\"id\":\"a1\",\"key\":\"p_trig\",\"o\":{\"flipFrom\":null,\"follow\":false,\"fxOwner\":null,\"important\":false,\"loop\":false,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_tloop\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":true,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"fx\",\"plays\":[],\"ret\":false,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"sync\",\"plays\":[],\"ret\":null,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"fx\",\"plays\":[],\"ret\":false,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"sync\",\"plays\":[{\"id\":\"c1\",\"key\":\"p_shield\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":null,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"deployed\",\"plays\":[],\"ret\":false,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"form\",\"plays\":[],\"ret\":false,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"frame\",\"plays\":[],\"ret\":null,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"sync\",\"plays\":[],\"ret\":null,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"frame\",\"plays\":[],\"ret\":null,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"sync\",\"plays\":[{\"id\":\"b1\",\"key\":\"p_mode\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":null,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"frame\",\"plays\":[],\"ret\":null,\"stops\":0x4014000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"sync\",\"plays\":[],\"ret\":null,\"stops\":0x4018000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"expire\",\"plays\":[],\"ret\":null,\"stops\":0x4018000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"sync\",\"plays\":[],\"ret\":null,\"stops\":0x4018000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"active\",\"plays\":[],\"ret\":null,\"stops\":0x4018000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"sync\",\"plays\":[],\"ret\":null,\"stops\":0x4024000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"active\",\"plays\":[],\"ret\":null,\"stops\":0x4024000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"frame\",\"plays\":[],\"ret\":null,\"stops\":0x4024000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"sync\",\"plays\":[{\"id\":\"a1\",\"key\":\"p_loop\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_tick\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}},{\"id\":\"a1\",\"key\":\"p_post\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"toward\":null}}],\"ret\":null,\"stops\":0x4024000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"release\",\"plays\":[],\"ret\":null,\"stops\":0x402a000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"keys\",\"plays\":[],\"ret\":[\"p_loop\",\"p_once\",\"p_tick\",\"lay1\",\"lay2\",\"lay3\",\"p_held\",\"p_post\",\"p_inv\",\"p_once2\",\"p_end\",\"p_cast\",\"p_hit\",\"p_trig\",\"p_tloop\",\"p_mode\",\"p_shield\",\"p_husk\",\"p_husk2\"],\"stops\":0x402a000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"clear\",\"plays\":[],\"ret\":null,\"stops\":0x402a000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000},{\"op\":\"keys\",\"plays\":[],\"ret\":[\"p_loop\",\"p_once\",\"p_tick\",\"lay1\",\"lay2\",\"lay3\",\"p_held\",\"p_post\",\"p_inv\",\"p_once2\",\"p_end\",\"p_cast\",\"p_hit\",\"p_trig\",\"p_tloop\"],\"stops\":0x402a000000000000,\"time\":0x401c000000000000,\"timers\":0x4008000000000000}]",
+   "spec": {
+    "idx": {
+     "prefabs": {
+      "p_loop": {
+       "looping": true
+      },
+      "p_once": {},
+      "p_tick": {
+       "looping": true
+      },
+      "p_cast": {},
+      "p_hit": {},
+      "p_end": {},
+      "p_mode": {
+       "looping": true
+      },
+      "p_gen": {
+       "looping": true
+      },
+      "p_held": {
+       "looping": true
+      },
+      "p_post": {
+       "looping": true
+      },
+      "p_inv": {
+       "looping": true
+      },
+      "p_once2": {},
+      "p_trig": {},
+      "p_tloop": {
+       "looping": true
+      },
+      "p_husk": {},
+      "p_husk2": {},
+      "p_shield": {
+       "looping": true
+      },
+      "lay1": {
+       "looping": true
+      },
+      "lay2": {
+       "looping": true
+      },
+      "lay3": {
+       "looping": true
+      }
+     },
+     "projectiles": {},
+     "units": {
+      "opA": {
+       "kind": "operator",
+       "talentKeys": {
+        "trait": [
+         "tal_passive"
+        ],
+        "base": {
+         "0": [
+          "tal_deploy"
+         ],
+         "1": [
+          "tal_toggle"
+         ],
+         "2": [
+          "tal_layers"
+         ],
+         "3": [
+          "tal_reborn"
+         ],
+         "4": [
+          "tal_attack"
+         ],
+         "5": [
+          "tal_trigger"
+         ]
+        }
+       },
+       "talents": {
+        "tal_passive": {
+         "nodes": [
+          {
+           "node": "P1",
+           "class": "Aura",
+           "when": "passive"
+          }
+         ],
+         "uses": [
+          {
+           "node": "P1",
+           "role": "loop",
+           "keys": [
+            "p_loop"
+           ],
+           "from": "Aura._buffs"
+          }
+         ]
+        },
+        "tal_deploy": {
+         "nodes": [
+          {
+           "node": "D1",
+           "class": "X",
+           "when": "deploy"
+          }
+         ],
+         "uses": [
+          {
+           "node": "D1",
+           "role": "start",
+           "keys": [
+            "p_once"
+           ],
+           "from": "X"
+          }
+         ]
+        },
+        "tal_toggle": {
+         "nodes": [
+          {
+           "node": "T1",
+           "class": "Y",
+           "when": "toggle",
+           "toggle": [
+            {
+             "class": "HpRatioToggleChecker",
+             "minHpRatio": 0.5
+            }
+           ]
+          }
+         ],
+         "uses": [
+          {
+           "node": "T1",
+           "role": "loop",
+           "keys": [
+            "p_tick"
+           ],
+           "from": "Y"
+          }
+         ]
+        },
+        "tal_layers": {
+         "nodes": [
+          {
+           "node": "L1",
+           "class": "Z",
+           "when": "passive"
+          }
+         ],
+         "uses": [
+          {
+           "node": "L1",
+           "role": "loop",
+           "keys": [
+            "lay1"
+           ],
+           "from": "Z",
+           "action": "CreateBuff",
+           "event": "ON_BUFF_START"
+          },
+          {
+           "node": "L1",
+           "role": "loop",
+           "keys": [
+            "lay2"
+           ],
+           "from": "Z",
+           "action": "CreateBuff",
+           "event": "ON_BUFF_START"
+          },
+          {
+           "node": "L1",
+           "role": "loop",
+           "keys": [
+            "lay3"
+           ],
+           "from": "Z",
+           "action": "CreateBuff",
+           "event": "ON_BUFF_START"
+          }
+         ]
+        },
+        "tal_reborn": {
+         "nodes": [
+          {
+           "node": "R1",
+           "class": "RebornTalent",
+           "when": "reborn"
+          }
+         ],
+         "uses": [
+          {
+           "node": "R1",
+           "role": "loop",
+           "keys": [
+            "p_held"
+           ],
+           "from": "X",
+           "ability": "ActiveBuffAbility"
+          },
+          {
+           "node": "R1",
+           "role": "end",
+           "keys": [
+            "p_end"
+           ],
+           "from": "Y"
+          },
+          {
+           "node": "R1",
+           "role": "loop",
+           "keys": [
+            "p_post"
+           ],
+           "from": "RebornTalent._buffs",
+           "life": {
+            "type": "INFINITY"
+           }
+          },
+          {
+           "node": "R1",
+           "role": "loop",
+           "keys": [
+            "p_inv"
+           ],
+           "from": "RebornTalent._buffs",
+           "life": {
+            "type": "LIMITED",
+            "time": 2
+           }
+          },
+          {
+           "node": "R1",
+           "role": "loop",
+           "keys": [
+            "p_once2"
+           ],
+           "from": "RebornTalent._buffs",
+           "life": {
+            "type": "IMMEDIATELY"
+           }
+          }
+         ]
+        },
+        "tal_attack": {
+         "nodes": [
+          {
+           "node": "A1",
+           "class": "AttackTalent",
+           "when": "attack"
+          }
+         ],
+         "uses": [
+          {
+           "node": "A1",
+           "role": "start",
+           "keys": [
+            "p_cast"
+           ],
+           "ability": "RangedAttack",
+           "from": "Y"
+          },
+          {
+           "node": "A1",
+           "role": "hit",
+           "keys": [
+            "p_hit"
+           ],
+           "ability": "RangedAttack",
+           "from": "X._hitGroups"
+          }
+         ]
+        },
+        "tal_trigger": {
+         "nodes": [
+          {
+           "node": "TR1",
+           "class": "TrigTalent",
+           "triggers": [
+            {
+             "event": "ON_OWNER_BORN"
+            },
+            {
+             "event": "ON_SKILL_START"
+            },
+            {
+             "event": "ON_BEFORE_TRY_SET_HP_ZERO"
+            }
+           ]
+          }
+         ],
+         "uses": [
+          {
+           "node": "TR1",
+           "role": "start",
+           "keys": [
+            "p_trig"
+           ],
+           "from": "Z"
+          },
+          {
+           "node": "TR1",
+           "role": "loop",
+           "keys": [
+            "p_tloop"
+           ],
+           "from": "Z"
+          }
+         ]
+        }
+       }
+      },
+      "opB": {
+       "kind": "operator",
+       "talentKeys": {
+        "trait": [],
+        "base": {
+         "0": [
+          "tal_mode"
+         ]
+        }
+       },
+       "talents": {
+        "tal_mode": {
+         "nodes": [
+          {
+           "node": "M1",
+           "class": "X",
+           "when": "passive",
+           "mode": "S2"
+          }
+         ],
+         "uses": [
+          {
+           "node": "M1",
+           "role": "loop",
+           "keys": [
+            "p_mode"
+           ],
+           "from": "X"
+          }
+         ]
+        }
+       },
+       "abilities": [
+        {
+         "name": "gen",
+         "kind": "general",
+         "modes": [
+          "S1"
+         ],
+         "uses": [
+          {
+           "role": "loop",
+           "keys": [
+            "p_gen"
+           ],
+           "from": "X"
+          }
+         ]
+        }
+       ]
+      },
+      "enemy1": {
+       "kind": "enemy",
+       "talents": {
+        "husk": {
+         "nodes": [
+          {
+           "node": "H1",
+           "class": "ManualTriggerRebornTalent",
+           "when": "reborn"
+          },
+          {
+           "node": "H2",
+           "class": "RallyPointRebornTalent",
+           "when": "reborn"
+          }
+         ],
+         "uses": [
+          {
+           "node": "H1",
+           "role": "start",
+           "keys": [
+            "p_husk"
+           ],
+           "from": "ManualTriggerRebornTalent._buffs"
+          },
+          {
+           "node": "H2",
+           "role": "start",
+           "keys": [
+            "p_husk2"
+           ],
+           "from": "RallyPointRebornTalent._buffs"
+          }
+         ]
+        }
+       }
+      },
+      "opC": {
+       "kind": "operator",
+       "talentKeys": {
+        "trait": [],
+        "base": {
+         "0": [
+          "tal_shield"
+         ]
+        }
+       },
+       "talents": {
+        "tal_shield": {
+         "nodes": [
+          {
+           "node": "S1",
+           "class": "W",
+           "when": "passive"
+          }
+         ],
+         "uses": [
+          {
+           "node": "S1",
+           "role": "loop",
+           "keys": [
+            "p_shield"
+           ],
+           "from": "W"
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    "defs": {
+     "lay1": {
+      "pauses": []
+     },
+     "lay2": {
+      "pauses": [
+       {
+        "key": "lay3"
+       }
+      ]
+     },
+     "lay3": {
+      "pauses": [
+       {
+        "key": "lay2"
+       },
+       {
+        "key": "lay1"
+       }
+      ]
+     }
+    },
+    "recs": {
+     "opA": {
+      "talents": [
+       {
+        "index": 0
+       },
+       {
+        "index": 1
+       },
+       {
+        "index": 2
+       },
+       {
+        "index": 3
+       },
+       {
+        "index": 4
+       },
+       {
+        "index": 5
+       }
+      ]
+     },
+     "opB": {
+      "talents": [
+       {
+        "index": 0
+       }
+      ]
+     },
+     "enemy1": {
+      "talents": []
+     },
+     "opC": {
+      "talents": [
+       {
+        "index": 0
+       }
+      ]
+     }
+    },
+    "views": {
+     "a1": {
+      "id": "a1",
+      "key": "opA",
+      "info": {
+       "id": "a1",
+       "kind": "operator",
+       "side": "ally",
+       "recKey": "opA"
+      },
+      "hp": 1,
+      "maxHp": 1,
+      "layers": 0,
+      "alive": true,
+      "dirIndex": 1
+     },
+     "t1": {
+      "id": "t1",
+      "key": "opA",
+      "info": {
+       "id": "t1",
+       "kind": "operator",
+       "side": "enemy",
+       "recKey": "opA"
+      }
+     },
+     "b1": {
+      "id": "b1",
+      "key": "opB",
+      "info": {
+       "id": "b1",
+       "kind": "operator",
+       "side": "ally",
+       "recKey": "opB"
+      },
+      "mode": {
+       "name": "Default"
+      },
+      "flags": 0,
+      "alive": true
+     },
+     "e1": {
+      "id": "e1",
+      "key": "enemy1",
+      "info": {
+       "id": "e1",
+       "kind": "enemy",
+       "side": "enemy",
+       "recKey": "enemy1"
+      },
+      "alive": true
+     },
+     "c1": {
+      "id": "c1",
+      "key": "opC",
+      "info": {
+       "id": "c1",
+       "kind": "operator",
+       "side": "ally",
+       "recKey": "opC"
+      },
+      "alive": true
+     }
+    },
+    "targets": {
+     "a1": {
+      "id": "t1"
+     }
+    },
+    "ops": [
+     {
+      "op": "deployed",
+      "v": {
+       "id": "a1",
+       "key": "opA",
+       "info": {
+        "id": "a1",
+        "kind": "operator",
+        "side": "ally",
+        "recKey": "opA"
+       },
+       "hp": 1,
+       "maxHp": 1,
+       "layers": 0,
+       "alive": true,
+       "dirIndex": 1
+      }
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "a1",
+        "key": "opA",
+        "info": {
+         "id": "a1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opA"
+        },
+        "hp": 1,
+        "maxHp": 1,
+        "layers": 0,
+        "alive": true,
+        "dirIndex": 1
+       }
+      ]
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "a1",
+        "key": "opA",
+        "info": {
+         "id": "a1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opA"
+        },
+        "hp": 0.2,
+        "maxHp": 1,
+        "layers": 0,
+        "alive": true,
+        "dirIndex": 1
+       }
+      ]
+     },
+     {
+      "op": "frame",
+      "n": 1
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "a1",
+        "key": "opA",
+        "info": {
+         "id": "a1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opA"
+        },
+        "hp": 0.2,
+        "maxHp": 1,
+        "layers": 1,
+        "alive": true,
+        "dirIndex": 1
+       }
+      ]
+     },
+     {
+      "op": "advance",
+      "dt": 4
+     },
+     {
+      "op": "form",
+      "v": {
+       "id": "a1",
+       "key": "opA",
+       "info": {
+        "id": "a1",
+        "kind": "operator",
+        "side": "ally",
+        "recKey": "opA"
+       },
+       "hp": 1,
+       "maxHp": 1,
+       "layers": 0,
+       "alive": true,
+       "dirIndex": 1
+      },
+      "form": "reborn",
+      "extra": {
+       "dur": 5
+      }
+     },
+     {
+      "op": "form",
+      "v": {
+       "id": "a1",
+       "key": "opA",
+       "info": {
+        "id": "a1",
+        "kind": "operator",
+        "side": "ally",
+        "recKey": "opA"
+       },
+       "hp": 1,
+       "maxHp": 1,
+       "layers": 0,
+       "alive": true,
+       "dirIndex": 1
+      },
+      "form": "form2"
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "a1",
+        "key": "opA",
+        "info": {
+         "id": "a1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opA"
+        },
+        "hp": 1,
+        "maxHp": 1,
+        "layers": 0,
+        "alive": true,
+        "dirIndex": 1
+       }
+      ]
+     },
+     {
+      "op": "advance",
+      "dt": 3
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "a1",
+        "key": "opA",
+        "info": {
+         "id": "a1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opA"
+        },
+        "hp": 1,
+        "maxHp": 1,
+        "layers": 0,
+        "alive": true,
+        "dirIndex": 1
+       }
+      ]
+     },
+     {
+      "op": "fx",
+      "kind": "extraAttack",
+      "extra": {
+       "id": "a1"
+      }
+     },
+     {
+      "op": "skill",
+      "v": {
+       "id": "a1",
+       "key": "opA",
+       "info": {
+        "id": "a1",
+        "kind": "operator",
+        "side": "ally",
+        "recKey": "opA"
+       },
+       "hp": 1,
+       "maxHp": 1,
+       "layers": 0,
+       "alive": true,
+       "dirIndex": 1
+      },
+      "on": true
+     },
+     {
+      "op": "fx",
+      "kind": "substitute",
+      "extra": {
+       "id": "a1"
+      }
+     },
+     {
+      "op": "fx",
+      "kind": "shieldBreak",
+      "extra": {
+       "id": "c1"
+      }
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "c1",
+        "key": "opC",
+        "info": {
+         "id": "c1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opC"
+        },
+        "alive": true
+       }
+      ]
+     },
+     {
+      "op": "fx",
+      "kind": "phase",
+      "extra": {
+       "id": "c1",
+       "kind": "artsBarrier"
+      }
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "c1",
+        "key": "opC",
+        "info": {
+         "id": "c1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opC"
+        },
+        "alive": true
+       }
+      ]
+     },
+     {
+      "op": "deployed",
+      "v": {
+       "id": "e1",
+       "key": "enemy1",
+       "info": {
+        "id": "e1",
+        "kind": "enemy",
+        "side": "enemy",
+        "recKey": "enemy1"
+       },
+       "alive": true
+      }
+     },
+     {
+      "op": "form",
+      "v": {
+       "id": "e1",
+       "key": "enemy1",
+       "info": {
+        "id": "e1",
+        "kind": "enemy",
+        "side": "enemy",
+        "recKey": "enemy1"
+       },
+       "alive": true
+      },
+      "form": "revived"
+     },
+     {
+      "op": "frame",
+      "n": 2
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "b1",
+        "key": "opB",
+        "info": {
+         "id": "b1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opB"
+        },
+        "mode": {
+         "name": "Default"
+        },
+        "flags": 0,
+        "alive": true
+       }
+      ]
+     },
+     {
+      "op": "frame",
+      "n": 3
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "b1",
+        "key": "opB",
+        "info": {
+         "id": "b1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opB"
+        },
+        "mode": {
+         "name": "S2"
+        },
+        "flags": 0,
+        "alive": true
+       }
+      ]
+     },
+     {
+      "op": "frame",
+      "n": 4
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "b1",
+        "key": "opB",
+        "info": {
+         "id": "b1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opB"
+        },
+        "mode": {
+         "name": "S1"
+        },
+        "flags": 0,
+        "alive": true
+       }
+      ]
+     },
+     {
+      "op": "expire"
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "b1",
+        "key": "opB",
+        "info": {
+         "id": "b1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opB"
+        },
+        "mode": {
+         "name": "S2"
+        },
+        "flags": 0,
+        "alive": true
+       }
+      ]
+     },
+     {
+      "op": "active",
+      "value": false
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "a1",
+        "key": "opA",
+        "info": {
+         "id": "a1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opA"
+        },
+        "hp": 1,
+        "maxHp": 1,
+        "layers": 0,
+        "alive": true,
+        "dirIndex": 1
+       }
+      ]
+     },
+     {
+      "op": "active",
+      "value": true
+     },
+     {
+      "op": "frame",
+      "n": 5
+     },
+     {
+      "op": "sync",
+      "views": [
+       {
+        "id": "a1",
+        "key": "opA",
+        "info": {
+         "id": "a1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opA"
+        },
+        "hp": 1,
+        "maxHp": 1,
+        "layers": 0,
+        "alive": true,
+        "dirIndex": 1
+       }
+      ]
+     },
+     {
+      "op": "release",
+      "v": {
+       "id": "a1",
+       "key": "opA",
+       "info": {
+        "id": "a1",
+        "kind": "operator",
+        "side": "ally",
+        "recKey": "opA"
+       },
+       "hp": 1,
+       "maxHp": 1,
+       "layers": 0,
+       "alive": true,
+       "dirIndex": 1
+      }
+     },
+     {
+      "op": "keys",
+      "views": [
+       {
+        "id": "a1",
+        "key": "opA",
+        "info": {
+         "id": "a1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opA"
+        },
+        "hp": 1,
+        "maxHp": 1,
+        "layers": 0,
+        "alive": true,
+        "dirIndex": 1
+       },
+       {
+        "id": "b1",
+        "key": "opB",
+        "info": {
+         "id": "b1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opB"
+        },
+        "mode": {
+         "name": "Default"
+        },
+        "flags": 0,
+        "alive": true
+       },
+       {
+        "id": "c1",
+        "key": "opC",
+        "info": {
+         "id": "c1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opC"
+        },
+        "alive": true
+       },
+       {
+        "id": "e1",
+        "key": "enemy1",
+        "info": {
+         "id": "e1",
+         "kind": "enemy",
+         "side": "enemy",
+         "recKey": "enemy1"
+        },
+        "alive": true
+       }
+      ]
+     },
+     {
+      "op": "clear"
+     },
+     {
+      "op": "keys",
+      "views": [
+       {
+        "id": "a1",
+        "key": "opA",
+        "info": {
+         "id": "a1",
+         "kind": "operator",
+         "side": "ally",
+         "recKey": "opA"
+        },
+        "hp": 1,
+        "maxHp": 1,
+        "layers": 0,
+        "alive": true,
+        "dirIndex": 1
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

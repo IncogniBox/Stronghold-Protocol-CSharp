@@ -1,0 +1,266 @@
+{
+ "checks": [
+  {
+   "name": "i18npacks",
+   "out": "{\"canonical\":[\"en\",\"pt-BR\",\"zh-Hant-TW\",\"en-US\",\"sr-Latn-RS\",null,null,null,null,null,\"zh\",null,\"zh-TW\",\"es-419\",\"de-CH-1901\",null,null,null,\"en-US\",\"fr\"],\"chains\":[[\"en\",\"fr\",\"pt\"],[\"fr\",\"pt\",\"en\"],[\"pt-BR\",\"pt\",\"en\",\"fr\"],[\"ja\"],[\"zh-TW\"],[],[\"de\",\"en\",\"fr\",\"pt\"],[\"cyc1\",\"cyc2\"],[\"xx\"],[\"deep0\",\"deep1\",\"deep2\",\"deep3\",\"deep4\",\"deep5\",\"deep6\",\"deep7\",\"deep8\"],[\"en-US\",\"en\",\"fr\",\"pt\"],[]],\"chainsNoFr\":[[\"en\"],[],[\"pt-BR\",\"pt\",\"en\"],[\"ja\"],[\"zh-TW\"],[],[\"de\",\"en\"],[\"cyc1\",\"cyc2\"],[\"xx\"],[\"deep0\",\"deep1\",\"deep2\",\"deep3\",\"deep4\",\"deep5\",\"deep6\",\"deep7\",\"deep8\"],[\"en-US\",\"en\"],[]],\"countStrings\":[0x0000000000000000,0x0000000000000000,0x3ff0000000000000,0x3ff0000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000],\"isLang\":[false,false,false,true,false,false,false,false,false,false,true,false,false,true,true,false,false,false,false,false],\"langFields\":[{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"base\":\"pt\",\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"base\":null,\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"base\":null,\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"base\":null,\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"base\":null,\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"complete\":false,\"fallback\":[\"fr\"],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"complete\":true,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":true,\"numberUnits\":null},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":[\"万\",\"亿\"]},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":null},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":[\"万\",\"亿\"]},{\"complete\":false,\"fallback\":[],\"lang\":\"en\",\"machineTranslated\":false,\"numberUnits\":[\"12345678\",\"亿\"]},{\"base\":\"pt\",\"complete\":true,\"fallback\":[\"fr\"],\"lang\":\"en\",\"machineTranslated\":true,\"numberUnits\":[\"万\",\"億\"]}],\"langList\":[[],[\"en\"],[\"en\"],[],[\"ja\",\"ja-JP\"],[],[]],\"primary\":[\"pt\",\"en\",\"null\",\"zh\"],\"scripts\":[\"alphabetic\",\"cjk\",\"cjk\",\"cjk\",\"cjk\",\"cjk\",\"alphabetic\",\"alphabetic\",\"alphabetic\",\"alphabetic\",\"cjk\"],\"sourceLang\":\"zh\"}",
+   "spec": {
+    "langs": [
+     "EN",
+     "pt_br",
+     "zh-hant-tw",
+     "en-US",
+     "sr-latn-RS",
+     "x",
+     "english",
+     "en-",
+     "-en",
+     "en--us",
+     "zh",
+     "",
+     "zh_TW",
+     "es-419",
+     "de-CH-1901",
+     "a-b",
+     null,
+     5,
+     "EN-us",
+     " fr "
+    ],
+    "lists": [
+     null,
+     "en",
+     [
+      "en",
+      "EN",
+      "zh",
+      "en"
+     ],
+     "bad!",
+     [
+      "ja",
+      "ja-JP"
+     ],
+     [
+      "zh"
+     ],
+     5
+    ],
+    "meta": [
+     {},
+     {
+      "base": "pt"
+     },
+     {
+      "base": null
+     },
+     {
+      "base": "zh"
+     },
+     {
+      "base": "en"
+     },
+     {
+      "base": "bad!"
+     },
+     {
+      "base": 5
+     },
+     {
+      "fallback": "en"
+     },
+     {
+      "fallback": [
+       "en",
+       "fr",
+       "en",
+       "zh"
+      ]
+     },
+     {
+      "fallback": "zh"
+     },
+     {
+      "complete": true
+     },
+     {
+      "complete": 1
+     },
+     {
+      "machineTranslated": true
+     },
+     {
+      "numberUnits": [
+       "万",
+       "亿"
+      ]
+     },
+     {
+      "numberUnits": [
+       "万"
+      ]
+     },
+     {
+      "numberUnits": [
+       "万",
+       5
+      ]
+     },
+     {
+      "numberUnits": [
+       "  万  ",
+       "亿"
+      ]
+     },
+     {
+      "numberUnits": [
+       "123456789",
+       "亿"
+      ]
+     },
+     {
+      "base": "pt",
+      "fallback": [
+       "en",
+       "fr"
+      ],
+      "complete": true,
+      "machineTranslated": true,
+      "numberUnits": [
+       "万",
+       "億"
+      ]
+     }
+    ],
+    "strings": [
+     null,
+     {},
+     {
+      "_meta": {},
+      "a": "x",
+      "b": "",
+      "c": 5,
+      "_x": "y"
+     },
+     {
+      "a": "中"
+     },
+     [],
+     "x",
+     {
+      "_a": "x"
+     }
+    ],
+    "chains": [
+     "en",
+     "fr",
+     "pt-BR",
+     "ja",
+     "zh-TW",
+     "zh",
+     "de",
+     "cyc1",
+     "xx",
+     "deep0",
+     "en-US",
+     null
+    ],
+    "chainMeta": {
+     "en": {
+      "fallback": [
+       "fr"
+      ]
+     },
+     "fr": {
+      "base": "pt"
+     },
+     "pt-BR": {
+      "base": "pt"
+     },
+     "pt": {
+      "fallback": [
+       "en"
+      ]
+     },
+     "ja": {},
+     "zh-TW": {},
+     "de": {
+      "fallback": [
+       "zh",
+       "en"
+      ]
+     },
+     "cyc1": {
+      "base": "cyc2"
+     },
+     "cyc2": {
+      "base": "cyc1"
+     },
+     "deep0": {
+      "fallback": [
+       "deep1"
+      ]
+     },
+     "deep1": {
+      "fallback": [
+       "deep2"
+      ]
+     },
+     "deep2": {
+      "fallback": [
+       "deep3"
+      ]
+     },
+     "deep3": {
+      "fallback": [
+       "deep4"
+      ]
+     },
+     "deep4": {
+      "fallback": [
+       "deep5"
+      ]
+     },
+     "deep5": {
+      "fallback": [
+       "deep6"
+      ]
+     },
+     "deep6": {
+      "fallback": [
+       "deep7"
+      ]
+     },
+     "deep7": {
+      "fallback": [
+       "deep8"
+      ]
+     },
+     "deep8": {
+      "fallback": [
+       "deep9"
+      ]
+     },
+     "deep9": {
+      "fallback": [
+       "deep10"
+      ]
+     },
+     "deep10": {}
+    },
+    "scripts": [
+     "abc",
+     "中文",
+     "こんにちは",
+     "한국",
+     "１２３",
+     "ＦＵＬＬ",
+     "Ω",
+     "",
+     null,
+     5,
+     "abc中"
+    ]
+   }
+  }
+ ]
+}

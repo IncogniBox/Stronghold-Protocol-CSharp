@@ -1,0 +1,137 @@
+{
+  "id": "provokeShip",
+  "iconFile": "provokeShip.png",
+  "members": {
+    "mode": "explicit",
+    "ids": [
+      "chess_x_stardust_4183mortis_a",
+      "chess_x_stardust_1035wisdel_a",
+      "chess_x_stardust_214kafka_a",
+      "chess_char_1_20_a"
+    ]
+  },
+  "bond": {
+    "bondId": "provokeShip",
+    "name": "激发",
+    "identifier": 30,
+    "isCore": false,
+    "bondType": "REGULAR",
+    "bondOrder": 2,
+    "powerIdList": [],
+    "iconId": "icon_provokeShip",
+    "activeCount": 2,
+    "thresholds": [
+      2
+    ],
+    "maxCount": null,
+    "thresholdTemplate": "count_threshold_upward",
+    "countMode": "BOARD",
+    "countsHand": false,
+    "countsGoldenOnly": false,
+    "activeType": "BATTLE",
+    "isActiveInDeck": false,
+    "noStack": false,
+    "weight": 10,
+    "maxInactiveBondCount": -1,
+    "layerMilestones": [],
+    "phaseType": "STACK_COUNT",
+    "phaseCounts": [
+      0,
+      40
+    ],
+    "desc": "【激发】干员技能开启时，使自身与身前一格地块上的敌方目标或干员获得特殊效果\n敌方目标：受到我方干员攻击时，额外受到一定数值（受层数影响）的狂躁损伤，狂躁损伤爆发期间造成的伤害降低一定比例（受层数影响）。\n干员：未处于损伤爆发期间时，每秒受到200点狂躁损伤；狂躁损伤期间受到的元素伤害降低80%，且每次攻击都会使自身在本场战斗中造成的伤害提高一定比例（受层数影响），至多提升一定比例（受层数影响）。\n\n<达到40层>特殊效果地块延长至自身与身前两格，【激发】干员处于损伤爆发期间时自身造成的伤害变为元素伤害。",
+    "descRaw": "【激发】干员技能开启时，使自身与身前一格地块上的敌方目标或干员获得特殊效果\n敌方目标：受到我方干员攻击时，额外受到<@ba.vup>一定数值</><@autochess.gray>（受层数影响）</>的狂躁损伤，狂躁损伤爆发期间造成的伤害降低<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>。\n干员：未处于损伤爆发期间时，每秒受到<@ba.vup>200</>点狂躁损伤；狂躁损伤期间受到的元素伤害降低<@ba.vup>80%</>，且每次攻击都会使自身在本场战斗中造成的伤害提高<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>，至多提升<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>。\n\n<达到<@autochess.dgreen>40</>层>特殊效果地块延长至自身与身前两格，【激发】干员处于损伤爆发期间时自身造成的伤害变为<@ba.vup>元素伤害</>。",
+    "effectId": "bondeffect_provoke",
+    "effectName": "激发",
+    "effectDesc": "【激发】干员技能开启时，使自身与身前一格地块上的敌方目标或干员获得特殊效果\n敌方目标：受到我方干员攻击时额外受到狂躁损伤，爆发期间造成的伤害降低\n干员：持续受到狂躁损伤，爆发期间元素伤害降低，每次攻击提高自身本场伤害\n达到40层后地块延长至身前两格，爆发期间自身伤害变为元素伤害",
+    "effectDescRaw": "【激发】干员技能开启时，使自身与身前一格地块上的敌方目标或干员获得特殊效果\n敌方目标：受到我方干员攻击时额外受到狂躁损伤，爆发期间造成的伤害降低\n干员：持续受到狂躁损伤，爆发期间元素伤害降低，每次攻击提高自身本场伤害\n<达到<@autochess.dgreen>40</>层>地块延长至身前<@autochess.dgreen>两</>格，爆发期间自身伤害变为元素伤害",
+    "effectDescParams": [],
+    "bb": {
+      "mania_base": 50,
+      "mania_per_stack": 1,
+      "enemy_dmg_down": 0.2,
+      "enemy_dmg_down_per_stack": 0.0007,
+      "ally_mania_tick": 200,
+      "ally_elem_taken": 0.8,
+      "ally_dmg_up_base": 0.02,
+      "ally_dmg_up_per_stack": 0.0001,
+      "ally_dmg_cap_base": 50,
+      "ally_dmg_cap_per_stack": 0.333,
+      "extend_layer": 40
+    },
+    "bbStr": {
+      "key": "stardust_bond_eff_provoke"
+    },
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "bb": {
+          "mania_base": 50,
+          "mania_per_stack": 1,
+          "enemy_dmg_down": 0.2,
+          "enemy_dmg_down_per_stack": 0.0007,
+          "ally_mania_tick": 200,
+          "ally_elem_taken": 0.8,
+          "ally_dmg_up_base": 0.02,
+          "ally_dmg_up_per_stack": 0.0001,
+          "ally_dmg_cap_base": 50,
+          "ally_dmg_cap_per_stack": 0.333,
+          "extend_layer": 40
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_provoke"
+        }
+      }
+    ],
+    "baseParams": [],
+    "perStackParams": [],
+    "members": [],
+    "visibleMembers": [],
+    "spec": {
+      "source": "新增盟约文档 5",
+      "tiers": [
+        {
+          "need": "2 distinct",
+          "effect": "Skill activation marks a special tile; enemy / ally effects on that tile"
+        },
+        {
+          "need": "L >= 40",
+          "effect": "Tile extends two tiles forward; during mania burst the member's damage becomes elemental"
+        }
+      ]
+    }
+  },
+  "effect": {
+    "effectId": "bondeffect_provoke",
+    "effectType": "BOND",
+    "name": "激发",
+    "desc": "【激发】干员技能开启时，使自身与身前一格地块上的敌方目标或干员获得特殊效果\n敌方目标：受到我方干员攻击时，额外受到一定数值（受层数影响）的狂躁损伤，狂躁损伤爆发期间造成的伤害降低一定比例（受层数影响）。\n干员：未处于损伤爆发期间时，每秒受到200点狂躁损伤；狂躁损伤期间受到的元素伤害降低80%，且每次攻击都会使自身在本场战斗中造成的伤害提高一定比例（受层数影响），至多提升一定比例（受层数影响）。\n\n<达到40层>特殊效果地块延长至自身与身前两格，【激发】干员处于损伤爆发期间时自身造成的伤害变为元素伤害。",
+    "descRaw": "【激发】干员技能开启时，使自身与身前一格地块上的敌方目标或干员获得特殊效果\n敌方目标：受到我方干员攻击时，额外受到<@ba.vup>一定数值</><@autochess.gray>（受层数影响）</>的狂躁损伤，狂躁损伤爆发期间造成的伤害降低<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>。\n干员：未处于损伤爆发期间时，每秒受到<@ba.vup>200</>点狂躁损伤；狂躁损伤期间受到的元素伤害降低<@ba.vup>80%</>，且每次攻击都会使自身在本场战斗中造成的伤害提高<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>，至多提升<@ba.vup>一定比例</><@autochess.gray>（受层数影响）</>。\n\n<达到<@autochess.dgreen>40</>层>特殊效果地块延长至自身与身前两格，【激发】干员处于损伤爆发期间时自身造成的伤害变为<@ba.vup>元素伤害</>。",
+    "phaseType": "STACK_COUNT",
+    "phaseCounts": [
+      0,
+      40
+    ],
+    "counterType": "NONE",
+    "continuedRound": -1,
+    "decoIconId": null,
+    "enemyPrice": 0,
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "countType": "NONE",
+        "bb": {
+          "mania_base": 50,
+          "mania_per_stack": 1
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_provoke"
+        }
+      }
+    ],
+    "params": {
+      "mania_base": 50,
+      "mania_per_stack": 1
+    }
+  }
+}

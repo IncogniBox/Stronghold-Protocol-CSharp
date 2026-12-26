@@ -1,0 +1,278 @@
+{
+ "checks": [
+  {
+   "name": "emoteview",
+   "spec": {
+    "css": [
+     {
+      "hasHead": true,
+      "hasQuery": true,
+      "existing": true
+     },
+     {
+      "hasHead": true,
+      "hasQuery": true,
+      "existing": false
+     },
+     {
+      "hasHead": false,
+      "hasQuery": true,
+      "existing": false
+     },
+     {
+      "hasHead": true,
+      "hasQuery": false,
+      "existing": false
+     }
+    ],
+    "arts": [
+     [
+      "/a.png",
+      "autochess_battle_happy",
+      true
+     ],
+     [
+      "/a.png",
+      "nope",
+      true
+     ],
+     [
+      null,
+      "autochess_battle_happy",
+      true
+     ],
+     [
+      null,
+      "autochess_battle_happy",
+      false
+     ],
+     [
+      null,
+      "nope",
+      false
+     ],
+     [
+      "",
+      "autochess_battle_happy",
+      true
+     ]
+    ],
+    "lives": [
+     null,
+     0,
+     300,
+     299,
+     1500.5,
+     3000,
+     "2500",
+     "x"
+    ],
+    "styles": [
+     [
+      3000,
+      0,
+      null
+     ],
+     [
+      3000,
+      0,
+      "/bg.png"
+     ],
+     [
+      1200,
+      450.4,
+      ""
+     ],
+     [
+      3000,
+      1200.5,
+      "/b.png"
+     ]
+    ],
+    "a11y": [
+     "autochess_battle_happy",
+     "nope",
+     null
+    ],
+    "gos": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      -1,
+      9
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      3.9
+     ],
+     [
+      0,
+      "2"
+     ],
+     [
+      0,
+      null
+     ]
+    ],
+    "gates": [
+     [
+      true,
+      false,
+      false,
+      0,
+      true
+     ],
+     [
+      false,
+      true,
+      false,
+      0,
+      true
+     ],
+     [
+      false,
+      false,
+      true,
+      0,
+      true
+     ],
+     [
+      false,
+      false,
+      false,
+      500,
+      true
+     ],
+     [
+      false,
+      false,
+      false,
+      0,
+      true
+     ],
+     [
+      false,
+      false,
+      false,
+      0,
+      false
+     ]
+    ],
+    "keys": [
+     [
+      "ArrowRight",
+      {},
+      false,
+      0
+     ],
+     [
+      "ArrowLeft",
+      {},
+      false,
+      0
+     ],
+     [
+      "ArrowRight",
+      {},
+      false,
+      5
+     ],
+     [
+      "ArrowLeft",
+      {},
+      false,
+      9
+     ],
+     [
+      "a",
+      {},
+      false,
+      0
+     ],
+     [
+      "ArrowRight",
+      {
+       "ctrl": true
+      },
+      false,
+      0
+     ],
+     [
+      "ArrowLeft",
+      {},
+      true,
+      3
+     ]
+    ],
+    "drags": [
+     [
+      10,
+      0
+     ],
+     [
+      -10,
+      5
+     ],
+     [
+      10,
+      3
+     ],
+     [
+      -10,
+      3
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "offs": [
+     7,
+     8,
+     -8,
+     40,
+     -40,
+     39
+    ],
+    "sprites": [
+     [
+      false,
+      false
+     ],
+     [
+      true,
+      false
+     ],
+     [
+      false,
+      true
+     ],
+     [
+      true,
+      true
+     ]
+    ],
+    "cooldownMs": 1000
+   },
+   "out": "{\"a11y\":[{\"dataEmote\":\"autochess_battle_happy\",\"label\":\"开心\"},{\"dataEmote\":\"\",\"label\":\"表情\"},{\"dataEmote\":\"\",\"label\":\"表情\"}],\"arts\":[\"image\",\"image\",\"pending\",\"glyph\",\"glyph\",\"pending\"],\"css\":[{\"appended\":null,\"created\":false},{\"appended\":[\"stylesheet\",\"/css/emotes.css\"],\"created\":true},{\"appended\":null,\"created\":false},{\"appended\":null,\"created\":false}],\"drags\":[0x400aaaaaaaaaaaab,0xc00aaaaaaaaaaaab,0x4024000000000000,0xc024000000000000,0x0000000000000000],\"ends\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0xbff0000000000000,0x3ff0000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000],\"gates\":[{\"send\":false,\"swallow\":true},{\"send\":false,\"swallow\":false},{\"send\":false,\"swallow\":false},{\"send\":false,\"swallow\":false},{\"send\":true,\"swallow\":false},{\"send\":false,\"swallow\":false}],\"gos\":[{\"changed\":false,\"dir\":0x0000000000000000,\"page\":0x0000000000000000},{\"changed\":true,\"dir\":0x3ff0000000000000,\"page\":0x3ff0000000000000},{\"changed\":true,\"dir\":0xbff0000000000000,\"page\":0x0000000000000000},{\"changed\":false,\"dir\":0x0000000000000000,\"page\":0x4014000000000000},{\"changed\":true,\"dir\":0x3ff0000000000000,\"page\":0x4014000000000000},{\"changed\":false,\"dir\":0x0000000000000000,\"page\":0x4000000000000000},{\"changed\":true,\"dir\":0x3ff0000000000000,\"page\":0x4008000000000000},{\"changed\":true,\"dir\":0x3ff0000000000000,\"page\":0x4000000000000000},{\"changed\":false,\"dir\":0x0000000000000000,\"page\":0x0000000000000000}],\"keys\":[{\"changed\":true,\"handled\":true,\"page\":0x3ff0000000000000},{\"changed\":false,\"handled\":true,\"page\":0x0000000000000000},{\"changed\":false,\"handled\":true,\"page\":0x4014000000000000},{\"changed\":true,\"handled\":true,\"page\":0x4014000000000000},{\"changed\":false,\"handled\":false,\"page\":null},{\"changed\":false,\"handled\":false,\"page\":null},{\"changed\":false,\"handled\":false,\"page\":null}],\"lives\":[0x40a7700000000000,0x40a7700000000000,0x4072c00000000000,0x4072c00000000000,0x4097720000000000,0x40a7700000000000,0x40a3880000000000,0x40a7700000000000],\"moved\":[false,true,true,true,true,true],\"sprites\":[\"emoji_btn\",\"emoji_btn_disable\",\"emoji_btn_disable\",\"emoji_btn_disable\"],\"styles\":[\"--ebubble-ttl:3000ms\",\"--ebubble-ttl:3000ms;--ebubble-bg:url(\\\"/bg.png\\\")\",\"--ebubble-ttl:1200ms;--ebubble-age:450ms\",\"--ebubble-ttl:3000ms;--ebubble-age:1201ms;--ebubble-bg:url(\\\"/b.png\\\")\"]}"
+  }
+ ]
+}

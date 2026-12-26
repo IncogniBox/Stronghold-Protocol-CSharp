@@ -1,0 +1,76 @@
+{
+ "items": [
+  {
+   "name": "fill",
+   "want": "{\"board\":[],\"buys\":0x4000000000000000,\"frozen\":false,\"funds\":0x4010000000000000,\"hand\":[[0x3ff0000000000000,\"chess_char_3_03_a\"],null,null,null,null,null,null,null,[0x408f480000000000,\"chess_char_1_03_a\"],[0x408f400000000000,\"chess_char_6_03_a\"]],\"merges\":0x0000000000000000,\"offers\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"slots\":[[\"chess\",\"chess_char_1_03_a\",true],[\"chess\",\"chess_char_6_03_a\",true]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "fullMerge",
+   "want": "{\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_02_a\"],[\"10,6\",0x4000000000000000,\"chess_char_1_02_a\"],[\"10,7\",0x4008000000000000,\"chess_char_1_02_a\"],[\"11,5\",0x4010000000000000,\"chess_char_1_02_a\"],[\"11,6\",0x4014000000000000,\"chess_char_1_02_a\"],[\"11,7\",0x4018000000000000,\"chess_char_1_02_a\"],[\"12,5\",0x401c000000000000,\"chess_char_1_02_a\"],[\"12,6\",0x4020000000000000,\"chess_char_1_02_a\"]],\"buys\":0x4000000000000000,\"frozen\":false,\"funds\":0x4010000000000000,\"hand\":[null,null,null,null,null,null,null,null,[0x408f500000000000,\"chess_char_6_03_a\"],[0x408f480000000000,\"chess_char_1_03_b\"]],\"merges\":0x3ff0000000000000,\"offers\":0x3ff0000000000000,\"refreshes\":0x0000000000000000,\"slots\":[[\"chess\",\"chess_char_1_03_a\",true],[\"chess\",\"chess_char_6_03_a\",true]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "fullUpgrade",
+   "want": "{\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_02_a\"],[\"10,6\",0x4000000000000000,\"chess_char_1_02_a\"],[\"10,7\",0x4008000000000000,\"chess_char_1_02_a\"],[\"11,5\",0x4010000000000000,\"chess_char_1_02_a\"],[\"11,6\",0x4014000000000000,\"chess_char_1_02_a\"],[\"11,7\",0x4018000000000000,\"chess_char_1_02_a\"],[\"12,5\",0x408f500000000000,\"chess_char_1_02_b\"]],\"buys\":0x4000000000000000,\"frozen\":false,\"funds\":0x4010000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x408f400000000000,\"chess_char_6_03_a\"]],\"merges\":0x3ff0000000000000,\"offers\":0x3ff0000000000000,\"refreshes\":0x0000000000000000,\"slots\":[[\"chess\",\"chess_char_1_02_a\",true],[\"chess\",\"chess_char_6_03_a\",true]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "reserve",
+   "want": "{\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_02_a\"],[\"10,6\",0x4000000000000000,\"chess_char_1_02_a\"],[\"10,7\",0x4008000000000000,\"chess_char_1_02_a\"],[\"11,5\",0x4010000000000000,\"chess_char_1_02_a\"],[\"11,6\",0x4014000000000000,\"chess_char_1_02_a\"],[\"11,7\",0x4018000000000000,\"chess_char_1_02_a\"],[\"12,5\",0x401c000000000000,\"chess_char_1_02_a\"],[\"12,6\",0x4020000000000000,\"chess_char_1_02_a\"]],\"buys\":0x0000000000000000,\"frozen\":false,\"funds\":0x4018000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"merges\":0x0000000000000000,\"offers\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"slots\":[[\"chess\",\"chess_char_6_03_a\",false]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "reserveFree",
+   "want": "{\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_02_a\"],[\"10,6\",0x4000000000000000,\"chess_char_1_02_a\"],[\"10,7\",0x4008000000000000,\"chess_char_1_02_a\"],[\"11,5\",0x4010000000000000,\"chess_char_1_02_a\"],[\"11,6\",0x4014000000000000,\"chess_char_1_02_a\"],[\"11,7\",0x4018000000000000,\"chess_char_1_02_a\"],[\"12,5\",0x401c000000000000,\"chess_char_1_02_a\"],[\"12,6\",0x4020000000000000,\"chess_char_1_02_a\"]],\"buys\":0x3ff0000000000000,\"frozen\":false,\"funds\":0x4000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x408f400000000000,\"chess_char_6_03_a\"]],\"merges\":0x0000000000000000,\"offers\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"slots\":[[\"chess\",\"chess_char_6_03_a\",true]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "secondCopy",
+   "want": "{\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_02_a\"],[\"10,6\",0x4000000000000000,\"chess_char_1_02_a\"],[\"10,7\",0x4008000000000000,\"chess_char_1_02_a\"],[\"11,5\",0x4010000000000000,\"chess_char_1_02_a\"],[\"11,6\",0x4014000000000000,\"chess_char_1_02_a\"],[\"11,7\",0x4018000000000000,\"chess_char_1_02_a\"],[\"12,5\",0x401c000000000000,\"chess_char_1_02_a\"],[\"12,6\",0x4020000000000000,\"chess_char_1_02_a\"]],\"buys\":0x3ff0000000000000,\"frozen\":false,\"funds\":0x4020000000000000,\"hand\":[[0x4022000000000000,\"chess_char_1_03_a\"],[0x4024000000000000,\"chess_char_2_02_a\"],[0x4026000000000000,\"chess_char_2_02_a\"],[0x4028000000000000,\"chess_char_2_02_a\"],[0x402a000000000000,\"chess_char_2_02_a\"],[0x402c000000000000,\"chess_char_2_02_a\"],[0x402e000000000000,\"chess_char_2_02_a\"],[0x4030000000000000,\"chess_char_2_02_a\"],null,[0x408f400000000000,\"chess_char_1_03_a\"]],\"merges\":0x0000000000000000,\"offers\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"slots\":[[\"chess\",\"chess_char_1_03_a\",true]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "item",
+   "want": "{\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_03_a\"]],\"buys\":0x0000000000000000,\"frozen\":false,\"funds\":0x4024000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"merges\":0x0000000000000000,\"offers\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"slots\":[[\"item\",\"chess_item_1_01_e_a\",false]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "refresh",
+   "want": "{\"board\":[],\"buys\":0x3ff0000000000000,\"frozen\":false,\"funds\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,[0x408f400000000000,\"chess_char_1_02_a\"]],\"merges\":0x0000000000000000,\"offers\":0x0000000000000000,\"refreshes\":0x3ff0000000000000,\"slots\":[[\"chess\",\"chess_char_1_02_a\",true],[\"chess\",\"chess_char_1_07_a\",false],[\"chess\",\"chess_char_4_25_a\",false],[\"chess\",\"chess_char_4_02_a\",false],[\"chess\",\"chess_char_3_11_a\",false],[\"item\",\"chess_item_3_05_e_a\",false]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "freeze",
+   "want": "{\"board\":[],\"buys\":0x0000000000000000,\"frozen\":true,\"funds\":0x3ff0000000000000,\"hand\":[[0x3ff0000000000000,\"chess_char_1_03_a\"],[0x4000000000000000,\"chess_char_1_03_a\"],null,null,null,null,null,null,null,null],\"merges\":0x0000000000000000,\"offers\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"slots\":[[\"chess\",\"chess_char_1_03_a\",false]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "nofreeze",
+   "want": "{\"board\":[],\"buys\":0x0000000000000000,\"frozen\":false,\"funds\":0x4024000000000000,\"hand\":[[0x3ff0000000000000,\"chess_char_1_03_a\"],[0x4000000000000000,\"chess_char_1_03_a\"],null,null,null,null,null,null,null,null],\"merges\":0x0000000000000000,\"offers\":0x0000000000000000,\"refreshes\":0x0000000000000000,\"slots\":[[\"chess\",\"chess_char_1_03_a\",false]],\"temp\":[null,null,null,null,null]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "fill"
+  },
+  {
+   "name": "fullMerge"
+  },
+  {
+   "name": "fullUpgrade"
+  },
+  {
+   "name": "reserve"
+  },
+  {
+   "name": "reserveFree"
+  },
+  {
+   "name": "secondCopy"
+  },
+  {
+   "name": "item"
+  },
+  {
+   "name": "refresh"
+  },
+  {
+   "name": "freeze"
+  },
+  {
+   "name": "nofreeze"
+  }
+ ]
+}

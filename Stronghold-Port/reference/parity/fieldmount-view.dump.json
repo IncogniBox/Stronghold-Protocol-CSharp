@@ -1,0 +1,72 @@
+{
+ "checks": [
+  {
+   "name": "fieldmount-view",
+   "spec": {
+    "cases": [
+     {
+      "name": "prefFallback",
+      "pref": "fallback"
+     },
+     {
+      "name": "engineOk",
+      "assets": true,
+      "raw": {
+       "assets": "A"
+      },
+      "dataAssets": "D"
+     },
+     {
+      "name": "engineImportFails",
+      "assets": true,
+      "raw": {
+       "assets": "A"
+      },
+      "engineMode": "throw"
+     },
+     {
+      "name": "viewMissingMethod",
+      "create": "missing"
+     },
+     {
+      "name": "factoryThrows",
+      "create": "throw"
+     },
+     {
+      "name": "factoryTimesOut",
+      "create": "never"
+     },
+     {
+      "name": "preAborted",
+      "abortBefore": true
+     },
+     {
+      "name": "assetsImportFails",
+      "assetsMode": "throw",
+      "assets": true,
+      "raw": {
+       "assets": "A"
+      }
+     },
+     {
+      "name": "assetsNotReady",
+      "assets": false,
+      "raw": {
+       "assets": "A"
+      }
+     },
+     {
+      "name": "abortDuringEngineImport",
+      "engineMode": "never",
+      "abortDuring": true
+     },
+     {
+      "name": "noCreateFieldView",
+      "create": "absent"
+     }
+    ]
+   },
+   "out": "[{\"disposed\":[],\"engineSeesAssets\":[],\"error\":null,\"fallbackSeesAssets\":[true],\"kind\":\"fallback\",\"ok\":true,\"seeded\":[],\"warns\":[]},{\"disposed\":[],\"engineSeesAssets\":[true],\"error\":null,\"fallbackSeesAssets\":[],\"kind\":\"engine\",\"ok\":true,\"seeded\":[[\"assets\",\"A\"]],\"warns\":[]},{\"disposed\":[],\"engineSeesAssets\":[],\"error\":null,\"fallbackSeesAssets\":[true],\"kind\":\"fallback\",\"ok\":true,\"seeded\":[[\"assets\",\"A\"]],\"warns\":[\"[field] render engine unavailable, using the simplified view: engine import failed\"]},{\"disposed\":[\"engine\"],\"engineSeesAssets\":[true],\"error\":null,\"fallbackSeesAssets\":[true],\"kind\":\"fallback\",\"ok\":true,\"seeded\":[],\"warns\":[\"[field] render engine unavailable, using the simplified view: view lacks setStage\"]},{\"disposed\":[],\"engineSeesAssets\":[true],\"error\":null,\"fallbackSeesAssets\":[true],\"kind\":\"fallback\",\"ok\":true,\"seeded\":[],\"warns\":[\"[field] render engine unavailable, using the simplified view: factory boom\"]},{\"disposed\":[],\"engineSeesAssets\":[true],\"error\":null,\"fallbackSeesAssets\":[true],\"kind\":\"fallback\",\"ok\":true,\"seeded\":[],\"warns\":[\"[field] render engine unavailable, using the simplified view: createFieldView timed out\"]},{\"disposed\":[],\"engineSeesAssets\":[],\"error\":{\"code\":\"AbortError\",\"message\":null},\"fallbackSeesAssets\":[],\"kind\":null,\"ok\":false,\"seeded\":[],\"warns\":[]},{\"disposed\":[],\"engineSeesAssets\":[true],\"error\":null,\"fallbackSeesAssets\":[],\"kind\":\"engine\",\"ok\":true,\"seeded\":[],\"warns\":[]},{\"disposed\":[],\"engineSeesAssets\":[true],\"error\":null,\"fallbackSeesAssets\":[],\"kind\":\"engine\",\"ok\":true,\"seeded\":[],\"warns\":[]},{\"disposed\":[],\"engineSeesAssets\":[],\"error\":{\"code\":\"AbortError\",\"message\":null},\"fallbackSeesAssets\":[],\"kind\":null,\"ok\":false,\"seeded\":[],\"warns\":[]},{\"disposed\":[],\"engineSeesAssets\":[],\"error\":null,\"fallbackSeesAssets\":[true],\"kind\":\"fallback\",\"ok\":true,\"seeded\":[],\"warns\":[\"[field] render engine unavailable, using the simplified view: createFieldView missing\"]}]"
+  }
+ ]
+}

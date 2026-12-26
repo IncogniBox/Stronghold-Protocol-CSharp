@@ -1,0 +1,506 @@
+{
+ "checks": [
+  {
+   "name": "vxunits",
+   "out": "{\"boxes\":[{\"box\":{\"h\":0x403a99999999999a,\"over\":[],\"w\":0x403a99999999999a,\"x0\":0xc02099999999999a,\"y0\":0xc02099999999999a},\"label\":\"idle-only\"},{\"box\":{\"h\":0x403cb851eb851eb8,\"over\":[\"b\"],\"w\":0x403cb851eb851eb8,\"x0\":0xc020b851eb851eb8,\"y0\":0xc020b851eb851eb8},\"label\":\"grow\"},{\"box\":{\"h\":0x403a99999999999a,\"over\":[\"bad\",\"big\"],\"w\":0x403a99999999999a,\"x0\":0xc02099999999999a,\"y0\":0xc02099999999999a},\"label\":\"false-rect\"},{\"box\":{\"h\":0x40343d70a3d70a3d,\"over\":[\"m\"],\"w\":0x40343d70a3d70a3d,\"x0\":0xc0203d70a3d70a3d,\"y0\":0xc0203d70a3d70a3d},\"label\":\"no-idle\"},{\"box\":null,\"label\":\"none\"},{\"box\":{\"h\":0x40332e147ae147ae,\"over\":[],\"w\":0x40332e147ae147ae,\"x0\":0xc0202e147ae147ae,\"y0\":0xc0202e147ae147ae},\"label\":\"sort-tie\"},{\"box\":{\"h\":0x40321eb851eb851f,\"over\":[],\"w\":0x40321eb851eb851f,\"x0\":0xc0201eb851eb851f,\"y0\":0xc0201eb851eb851f},\"label\":\"bad-idle\"}],\"clips\":[{\"entries\":[[\"I\",false],[\"D\",true],[\"R\",false],[\"AL\",false],[\"AI\",false],[\"ML\",false],[\"MB\",true],[\"ME\",true],[\"RL\",false],[\"RB\",true],[\"S\",false]],\"label\":\"anims-basic\"},{\"entries\":[[\"I\",false],[\"SL\",false],[\"SI\",false],[\"SB\",true],[\"SE\",true],[\"S2L\",false]],\"label\":\"skills\"},{\"entries\":[[\"I\",false],[\"Start_B\",true],[\"Die_B\",true],[\"Start_2\",true],[\"Idle_B\",false],[\"Die_B_2\",false]],\"label\":\"ghost2\"},{\"entries\":[[\"I\",false],[\"Revive\",true],[\"Idle_2\",false],[\"Die\",false],[\"Move_2\",false],[\"Stun_2\",false]],\"label\":\"mcmstr\"},{\"entries\":[[\"I\",false],[\"Idle_1\",false],[\"Start\",true],[\"Stun\",false],[\"Attack\",false],[\"Change_A\",true],[\"A_Idle\",false],[\"A_Start\",true],[\"Die\",false],[\"A_Attack\",false],[\"A_Stun\",false],[\"Change_B\",true],[\"B_Idle\",false],[\"B_Start\",true],[\"B_Die\",false],[\"B_Attack\",false],[\"B_Stun\",false]],\"label\":\"manifold\"},{\"entries\":[[\"Idle2\",false],[\"Die2\",false],[\"Attack2\",false],[\"Move2\",false],[\"Idle3\",false],[\"Die3\",false],[\"Attack3\",false],[\"Move3\",false]],\"label\":\"vofsd\"},{\"entries\":[],\"label\":\"empty\"}],\"consts\":{\"ALIAS_TINT\":{\"enemy_1305_mhslim\":0x416ff89140000000,\"enemy_1305_mhslim_2\":0x416ff20e00000000},\"AMMO_BAR\":{\"height\":0x3feb333333333333,\"minCell\":0x4000000000000000},\"DIE_CLIP_MAX\":0x4020000000000000,\"DIR_STEP\":{\"DOWN\":[0x0000000000000000,0xbff0000000000000],\"LEFT\":[0xbff0000000000000,0x0000000000000000],\"RIGHT\":[0x3ff0000000000000,0x0000000000000000],\"UP\":[0x0000000000000000,0x3ff0000000000000]},\"DISPLACE_SLIDE\":0x3fc1eb851eb851ec,\"DOWN_LOOK\":{\"alpha\":0x3fed70a3d70a3d71,\"height\":0x3ff051eb851eb852,\"ring\":{\"0\":0x4153b62bc0000000,\"1\":0x416ff8c000000000,\"2\":0x416fe967c0000000},\"size\":0x3fdae147ae147ae1,\"tint\":0x4166969680000000},\"DOWN_STATE\":{\"COUNTING\":0x0000000000000000,\"WAIT_DP\":0x3ff0000000000000,\"WAIT_TILE\":0x4000000000000000},\"EL_BAR\":{\"enemy\":0x3fe999999999999a,\"gap\":0x3ff0000000000000,\"icon\":0x3fc3333333333333,\"max\":0x402e000000000000,\"min\":0x4020000000000000,\"pulse\":0x3fdccccccccccccd,\"pulseHz\":0x3ff8000000000000},\"ENEMY_MODEL_FACES_LEFT\":false,\"FLY_HOVER\":0x3ff4cccccccccccd,\"HEAD_TILES_CAP\":0x400199999999999a,\"HEAD_TILES_CAP_BOSS\":0x400999999999999a,\"HEAD_TOP_K\":0x3fed70a3d70a3d71,\"IMP_BOX\":{\"pad\":0x3f9eb851eb851eb8,\"padMin\":0x4020000000000000,\"steady\":0x4014000000000000,\"transient\":0x4000000000000000},\"SLIDE_FRICTION\":0x3ff0000000000000,\"SPINE_RETRY_MS\":[0x409f400000000000,0x40b7700000000000,0x40cd4c0000000000,0x40dd4c0000000000],\"SPINE_STUCK_MS\":0x40b3880000000000,\"START_CLIP_FALLBACK\":0x3ff0000000000000,\"STEALTH_FORMS\":{\"enemy_9008_acbunn\":\"revealed\"},\"WOLF_PIPS\":{\"dim\":0x3fd0000000000000,\"gap\":0x4000000000000000,\"max\":0x4022000000000000,\"min\":0x4014000000000000,\"pad\":0x3ff8000000000000,\"size\":0x3fb999999999999a}},\"depths\":[0xc068ffef9db22d0e,0xc063ffef9db22d0e,0x3f647ae147ae147b],\"dieDurs\":[0x4008000000000000,0x4000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff8000000000000],\"dirs\":[\"UP\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"RIGHT\",\"RIGHT\",\"RIGHT\"],\"forms\":{\"char_1023_ghost2\":{\"doll\":{\"change\":\"Start_B\",\"end\":\"Die_B\",\"leave\":\"Start_2\",\"roles\":{\"attack\":null,\"attackDown\":null,\"deploy\":\"Idle_B\",\"die\":\"Die_B_2\",\"idle\":\"Idle_B\",\"skill\":null}}},\"char_4016_kazema\":{\"doll\":{\"change\":\"Start_B\",\"leave\":\"Start\",\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_B\"},\"attackDown\":null,\"deploy\":\"Idle_B\",\"die\":\"Die_B\",\"idle\":\"Idle_B\",\"skill\":null}}},\"enemy_10081_mpplai\":{\"translator_fuchou\":{\"change\":\"A_Die_B\",\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"B_Attack\",\"via\":\"attackAny\"},\"deploy\":\"B_Idle\",\"die\":\"B_Die\",\"idle\":\"B_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"B_Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"B_Attack\",\"via\":\"attack\"}}},\"translator_shushi\":{\"change\":\"A_Die_D\",\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"D_Attack\",\"via\":\"attackAny\"},\"deploy\":\"D_Idle\",\"die\":\"D_Die\",\"idle\":\"D_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"D_Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"D_Attack\",\"via\":\"attack\"}}},\"translator_youling\":{\"change\":\"A_Die_C\",\"roles\":{\"attack\":null,\"deploy\":\"C_Idle\",\"die\":\"C_Die\",\"idle\":\"C_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"C_Move\"},\"skill\":null}}},\"enemy_1040_bombd\":{\"bombed\":{\"roles\":{\"deploy\":\"Idle_2\",\"die\":\"Die_2\",\"idle\":\"Idle_2\",\"move\":{\"begin\":\"Move_Begin_2\",\"end\":\"Move_End_2\",\"loop\":\"Move_Loop_2\"}}}},\"enemy_1116_liprr\":{\"liberty\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack\",\"via\":\"attackAny\"},\"deploy\":\"Idle\",\"die\":\"Die\",\"idle\":\"Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack\",\"via\":\"attack\"}}},\"warning\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack2\",\"via\":\"attackAny\"},\"deploy\":\"Idle2\",\"die\":\"Die2\",\"idle\":\"Idle2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move2\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack2\",\"via\":\"attack\"}}}},\"enemy_1116_liprr_2\":{\"liberty\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack\",\"via\":\"attackAny\"},\"deploy\":\"Idle\",\"die\":\"Die\",\"idle\":\"Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack\",\"via\":\"attack\"}}},\"warning\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack2\",\"via\":\"attackAny\"},\"deploy\":\"Idle2\",\"die\":\"Die2\",\"idle\":\"Idle2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move2\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack2\",\"via\":\"attack\"}}}},\"enemy_1118_lidbox_2\":{\"liberty\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_red\",\"via\":\"attackAny\"},\"deploy\":\"Idle_red\",\"die\":\"Die_red\",\"idle\":\"Idle_red\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_red\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_red\",\"via\":\"attack\"}}},\"warning\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_orange\",\"via\":\"attackAny\"},\"deploy\":\"Idle_orange\",\"die\":\"Die_orange\",\"idle\":\"Idle_orange\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_orange\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_orange\",\"via\":\"attack\"}}}},\"enemy_1119_vofsd\":{\"liberty\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack3\",\"via\":\"attackAny\"},\"deploy\":\"Idle3\",\"die\":\"Die3\",\"idle\":\"Idle3\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move3\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack3\",\"via\":\"attack\"}}},\"warning\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack2\",\"via\":\"attackAny\"},\"deploy\":\"Idle2\",\"die\":\"Die2\",\"idle\":\"Idle2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move2\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack2\",\"via\":\"attack\"}}}},\"enemy_1121_lifbos\":{\"liberty\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_red\",\"via\":\"attackAny\"},\"deploy\":\"Idle_red\",\"die\":\"Die_red\",\"idle\":\"Idle_red\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_red\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_red\",\"via\":\"attack\"}}},\"warning\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_orange\",\"via\":\"attackAny\"},\"deploy\":\"Idle_orange\",\"die\":\"Die_orange\",\"idle\":\"Idle_orange\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_orange\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_orange\",\"via\":\"attack\"}}}},\"enemy_1121_lifbos_2\":{\"liberty\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_red\",\"via\":\"attackAny\"},\"deploy\":\"Idle_red\",\"die\":\"Die_red\",\"idle\":\"Idle_red\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_red\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_red\",\"via\":\"attack\"}}},\"warning\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_orange\",\"via\":\"attackAny\"},\"deploy\":\"Idle_orange\",\"die\":\"Die_orange\",\"idle\":\"Idle_orange\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_orange\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_orange\",\"via\":\"attack\"}}}},\"enemy_1172_dugago\":{\"fly\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_2\",\"via\":\"attackAny\"},\"deploy\":\"Idle_2\",\"die\":\"Die_2\",\"idle\":\"Idle_2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_2\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_2\",\"via\":\"attack\"}}},\"stone\":{\"change\":null,\"roles\":{\"attack\":null,\"deploy\":\"Sleep\",\"idle\":\"Sleep\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Sleep\"},\"skill\":null,\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"Sleep\"}}}},\"enemy_1172_dugago_2\":{\"fly\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_2\",\"via\":\"attackAny\"},\"deploy\":\"Idle_2\",\"die\":\"Die_2\",\"idle\":\"Idle_2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_2\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_2\",\"via\":\"attack\"}}},\"stone\":{\"change\":null,\"roles\":{\"attack\":null,\"deploy\":\"Sleep\",\"idle\":\"Sleep\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Sleep\"},\"skill\":null,\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"Sleep\"}}}},\"enemy_1288_duskls\":{\"husk\":{\"change\":\"Die\",\"end\":\"Revive\",\"next\":\"revived\",\"roles\":{\"attack\":null,\"deploy\":\"Idle_2\",\"die\":\"Die_2\",\"idle\":\"Idle_2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_2\"},\"skill\":null}},\"revived\":{\"change\":null,\"roles\":{}}},\"enemy_1288_duskls_2\":{\"husk\":{\"change\":\"Die\",\"end\":\"Revive\",\"next\":\"revived\",\"roles\":{\"attack\":null,\"deploy\":\"Idle_2\",\"die\":\"Die_2\",\"idle\":\"Idle_2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_2\"},\"skill\":null}},\"revived\":{\"change\":null,\"roles\":{}}},\"enemy_1292_duskld\":{\"husk\":{\"change\":\"Die\",\"end\":\"Revive\",\"next\":\"revived\",\"roles\":{\"attack\":null,\"deploy\":\"Idle_2\",\"die\":\"Die_2\",\"idle\":\"Idle_2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_2\"},\"skill\":null}},\"revived\":{\"change\":null,\"roles\":{}}},\"enemy_1388_wingnt\":{\"thrown\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"B_Attack\",\"via\":\"attackAny\"},\"deploy\":\"B_Idle\",\"die\":\"B_Die\",\"idle\":\"B_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"B_Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"B_Attack\",\"via\":\"attack\"}}}},\"enemy_1388_wingnt_2\":{\"thrown\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"B_Attack\",\"via\":\"attackAny\"},\"deploy\":\"B_Idle\",\"die\":\"B_Die\",\"idle\":\"B_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"B_Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"B_Attack\",\"via\":\"attack\"}}}},\"enemy_1512_mcmstr\":{\"form2\":{\"change\":null,\"roles\":{\"attack\":null,\"deploy\":\"Idle_2\",\"die\":\"Die\",\"idle\":\"Idle_2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_2\"},\"skill\":null,\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"Stun_2\"}}},\"reborn\":{\"change\":\"Revive\",\"next\":\"form2\",\"roles\":{\"attack\":null,\"deploy\":\"Idle_2\",\"idle\":\"Idle_2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Idle_2\"},\"skill\":null,\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"Idle_2\"}}}},\"enemy_1516_jakill\":{\"form2\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"C2_Attack\",\"via\":\"attackAny\"},\"deploy\":\"C2_Idle\",\"die\":\"C2_Die\",\"idle\":\"C2_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"C2_Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"C2_Attack\",\"via\":\"attack\"}}},\"reborn\":{\"change\":\"C1_Die\",\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"C2_Attack\",\"via\":\"attackAny\"},\"deploy\":\"C2_Idle\",\"die\":\"C2_Die\",\"idle\":\"C2_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"C2_Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"C2_Attack\",\"via\":\"attack\"}}}},\"enemy_1517_xi\":{\"form2\":{\"change\":null,\"roles\":{}},\"reborn\":{\"change\":\"Revive_01\",\"next\":\"form2\",\"roles\":{}}},\"enemy_1525_blkswb\":{\"form2\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"B_Attack\",\"via\":\"attackAny\"},\"deploy\":\"B_Idle\",\"die\":\"B_Die\",\"idle\":\"B_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"B_Move\"}}},\"reborn\":{\"change\":\"Revive1\",\"end\":\"Revive3\",\"next\":\"form2\",\"roles\":{\"attack\":null,\"deploy\":\"Revive2\",\"idle\":\"Revive2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Revive2\"},\"skill\":null,\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"Revive2\"}}}},\"enemy_1535_wlfmster\":{\"form2\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"B_Attack\",\"via\":\"attackAny\"},\"deploy\":\"B_Idle\",\"die\":\"B_Die\",\"idle\":\"B_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"B_Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"B_Attack\",\"via\":\"attack\"}}},\"reborn\":{\"change\":\"A_revive_1\",\"end\":\"A_revive_3\",\"next\":\"form2\",\"roles\":{\"attack\":null,\"deploy\":\"A_revive_2\",\"idle\":\"A_revive_2\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"A_revive_2\"},\"skill\":null,\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"A_revive_2\"}}}},\"enemy_1539_reid\":{\"form2\":{\"change\":null,\"roles\":{}},\"reborn\":{\"change\":\"Revive_Begin\",\"end\":\"Revive_End\",\"next\":\"form2\",\"roles\":{\"attack\":null,\"deploy\":\"Revive_Loop\",\"idle\":\"Revive_Loop\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Revive_Loop\"},\"skill\":null,\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"Revive_Loop\"}}}},\"enemy_2025_syufo\":{\"crawl\":{\"change\":\"Change\",\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_02\",\"via\":\"attackAny\"},\"deploy\":\"Idle_02\",\"die\":\"Die_02\",\"idle\":\"Idle_02\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_02\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_02\",\"via\":\"attack\"}}}},\"enemy_9008_acbunn\":{\"revealed\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack_B\",\"via\":\"attackAny\"},\"deploy\":\"Idle_B\",\"die\":\"Die_B\",\"idle\":\"Idle_B\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"Move_B\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack_B\",\"via\":\"attack\"}}}},\"enemy_9010_acpupp\":{\"husk\":{\"change\":\"A_Die\",\"end\":\"B_Revive\",\"next\":\"revived\",\"roles\":{\"attack\":null,\"deploy\":\"B_Idle\",\"die\":\"B_Die\",\"idle\":\"B_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"B_Move\"},\"skill\":null}},\"revived\":{\"change\":null,\"roles\":{}}},\"enemy_9011_acrefr\":{\"stopped\":{\"change\":null,\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"B_Attack\",\"via\":\"attackAny\"},\"deploy\":\"B_Idle\",\"die\":\"B_Die\",\"idle\":\"B_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":\"B_Move\"},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"B_Attack\",\"via\":\"attack\"}}}},\"token_10030_mlyss_wtrman\":{\"Default\":{\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"Attack\",\"via\":\"attackAny\"},\"deploy\":\"Start\",\"die\":\"Stun\",\"idle\":\"Idle_1\",\"move\":{\"begin\":null,\"end\":null,\"loop\":null},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"Attack\",\"via\":\"attack\"},\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"Stun\"}}},\"Melee\":{\"change\":\"Change_A\",\"combat\":\"A_Combat\",\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"A_Attack\",\"via\":\"attackAny\"},\"attackDown\":null,\"deploy\":\"A_Start\",\"die\":\"Die\",\"idle\":\"A_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":null},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"A_Attack\",\"via\":\"attack\"},\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"A_Stun\"}}},\"Range\":{\"change\":\"Change_B\",\"combat\":\"B_Combat\",\"roles\":{\"attack\":{\"begin\":null,\"end\":null,\"loop\":\"B_Attack\",\"via\":\"attackAny\"},\"attackDown\":null,\"deploy\":\"B_Start\",\"die\":\"B_Die\",\"idle\":\"B_Idle\",\"move\":{\"begin\":null,\"end\":null,\"loop\":null},\"skill\":{\"begin\":null,\"end\":null,\"idle\":null,\"index\":0x0000000000000000,\"loop\":\"B_Attack\",\"via\":\"attack\"},\"stun\":{\"begin\":null,\"end\":null,\"loop\":\"B_Stun\"}}}}},\"grounds\":[{\"calls\":[0x4000000000000000],\"ground\":0x3fd999999999999a,\"parent\":\"L2\",\"y\":0x4003333333333333,\"z\":0x3fd3333333333333},{\"calls\":[],\"ground\":0x3fd999999999999a,\"parent\":\"fallback\",\"y\":0x4003333333333333,\"z\":0x3fbeb851eb851eb8},{\"calls\":[0x4000000000000000],\"ground\":0x3fd999999999999a,\"parent\":\"L2\",\"y\":0x3ff999999999999a,\"z\":0x3fc999999999999a},{\"calls\":[0x0000000000000000],\"ground\":0x3fd999999999999a,\"parent\":\"fallback\",\"y\":0x3fc999999999999a,\"z\":0x3fe0000000000000}],\"heads\":[0x3ff2e147ae147ae1,0x3fe199999999999a,0x3fed3f2e48e8a720,0x400199999999999a,0x400199999999999a,0x3ffa3ae03b3e9a6f,0x3ff2e147ae147ae1,0x400199999999999a],\"scaleYs\":[0x3ff4353f7ced9168,0x3ff0000000000000,0x3fcae147ae147ae1,0x3ff0000000000000,0x4013f5c28f5c28f6,0x3ff0000000000000,0x3ff0000000000000],\"scales\":[0x3fc47ae147ae147b,0x3ff0000000000000,0x3faa1cac083126e9,0x3ff0000000000000,0x4033e66666666666,0x3fe0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000]}",
+   "spec": {
+    "dir": [
+     {
+      "info": {
+       "dir": "up"
+      }
+     },
+     {
+      "info": {
+       "dir": "Left"
+      }
+     },
+     {
+      "info": {
+       "dir": "x"
+      }
+     },
+     {
+      "info": {
+       "facing": -1
+      }
+     },
+     {
+      "info": {
+       "facing": 1
+      }
+     },
+     {
+      "info": {}
+     },
+     {
+      "info": null
+     },
+     {
+      "info": {
+       "dir": "RIGHT",
+       "facing": -1
+      }
+     }
+    ],
+    "scales": [
+     {
+      "rec": {
+       "modelScale": 0.16
+      }
+     },
+     {
+      "rec": {
+       "modelScale": 0.05
+      }
+     },
+     {
+      "rec": {
+       "modelScale": 0.051
+      }
+     },
+     {
+      "rec": {
+       "modelScale": 20
+      }
+     },
+     {
+      "rec": {
+       "modelScale": 19.9
+      }
+     },
+     {
+      "rec": {
+       "modelScale": "0.5"
+      }
+     },
+     {
+      "rec": {
+       "modelScale": null
+      }
+     },
+     {
+      "rec": {}
+     },
+     {
+      "rec": null
+     }
+    ],
+    "scaleYs": [
+     {
+      "rec": {
+       "modelScaleY": 1.263
+      }
+     },
+     {
+      "rec": {
+       "modelScaleY": 0.2
+      }
+     },
+     {
+      "rec": {
+       "modelScaleY": 0.21
+      }
+     },
+     {
+      "rec": {
+       "modelScaleY": 5
+      }
+     },
+     {
+      "rec": {
+       "modelScaleY": 4.99
+      }
+     },
+     {
+      "rec": {}
+     },
+     {
+      "rec": null
+     }
+    ],
+    "die": [
+     {
+      "entry": {
+       "animations": {
+        "Die": 2,
+        "die": 3
+       },
+       "anims": {
+        "die": "die"
+       }
+      }
+     },
+     {
+      "entry": {
+       "animations": {
+        "Die": 2
+       }
+      }
+     },
+     {
+      "entry": {
+       "animations": {
+        "Die": 0
+       }
+      }
+     },
+     {
+      "entry": {
+       "animations": {}
+      }
+     },
+     {
+      "entry": {
+       "animations": null
+      }
+     },
+     {
+      "entry": null
+     },
+     {
+      "entry": {
+       "animations": {
+        "Die": "1.5"
+       }
+      }
+     }
+    ],
+    "head": [
+     {
+      "o": {
+       "isEnemy": false,
+       "isBoss": false,
+       "spineShown": true,
+       "bounds": {
+        "y": 1,
+        "height": 100
+       },
+       "modelK": 1,
+       "modelKY": 1
+      }
+     },
+     {
+      "o": {
+       "isEnemy": true,
+       "isBoss": false,
+       "spineShown": true,
+       "bounds": {
+        "y": -3.7,
+        "height": 100
+       },
+       "modelK": 1,
+       "modelKY": 1
+      }
+     },
+     {
+      "o": {
+       "isEnemy": true,
+       "isBoss": false,
+       "spineShown": true,
+       "bounds": {
+        "y": -404.7,
+        "height": 722.6
+       },
+       "modelK": 1,
+       "modelKY": 1
+      }
+     },
+     {
+      "o": {
+       "isEnemy": true,
+       "isBoss": true,
+       "spineShown": true,
+       "bounds": {
+        "height": 10
+       },
+       "modelK": 1,
+       "modelKY": 1
+      }
+     },
+     {
+      "o": {
+       "isEnemy": true,
+       "isBoss": true,
+       "spineShown": false,
+       "modelK": 1,
+       "modelKY": 1
+      }
+     },
+     {
+      "o": {
+       "isEnemy": true,
+       "isBoss": false,
+       "spineShown": true,
+       "bounds": null,
+       "modelK": 1.263,
+       "modelKY": 1.1
+      }
+     },
+     {
+      "o": {
+       "isEnemy": true,
+       "isBoss": false,
+       "spineShown": false,
+       "modelK": 2,
+       "modelKY": 1
+      }
+     },
+     {
+      "o": {
+       "isEnemy": true,
+       "isBoss": false,
+       "spineShown": true,
+       "bounds": {
+        "y": 5,
+        "height": 900
+       },
+       "modelK": 1,
+       "modelKY": 1
+      }
+     }
+    ],
+    "clips": [
+     {
+      "label": "anims-basic",
+      "anims": {
+       "idle": "I",
+       "deploy": "D",
+       "die": "R",
+       "move": {
+        "begin": "MB",
+        "loop": "ML",
+        "end": "ME"
+       },
+       "run": {
+        "loop": "RL",
+        "begin": "RB"
+       },
+       "stun": {
+        "loop": "S"
+       },
+       "attack": {
+        "idle": "AI",
+        "loop": "AL"
+       }
+      }
+     },
+     {
+      "label": "skills",
+      "anims": {
+       "idle": "I",
+       "skills": {
+        "s1": {
+         "idle": "SI",
+         "loop": "SL",
+         "begin": "SB",
+         "end": "SE"
+        },
+        "s2": {
+         "loop": "S2L"
+        }
+       }
+      }
+     },
+     {
+      "label": "ghost2",
+      "anims": {
+       "idle": "I"
+      },
+      "formsKey": "char_1023_ghost2"
+     },
+     {
+      "label": "mcmstr",
+      "anims": {
+       "idle": "I"
+      },
+      "formsKey": "enemy_1512_mcmstr"
+     },
+     {
+      "label": "manifold",
+      "anims": {
+       "idle": "I"
+      },
+      "formsKey": "token_10030_mlyss_wtrman"
+     },
+     {
+      "label": "vofsd",
+      "anims": {},
+      "formsKey": "enemy_1119_vofsd"
+     },
+     {
+      "label": "empty"
+     }
+    ],
+    "boxes": [
+     {
+      "label": "idle-only",
+      "idle": [
+       0,
+       0,
+       10,
+       10
+      ],
+      "clips": []
+     },
+     {
+      "label": "grow",
+      "idle": [
+       0,
+       0,
+       10,
+       10
+      ],
+      "clips": [
+       [
+        "a",
+        [
+         1,
+         1,
+         12,
+         12
+        ],
+        false
+       ],
+       [
+        "b",
+        [
+         -5,
+         0,
+         10,
+         10
+        ],
+        true
+       ]
+      ]
+     },
+     {
+      "label": "false-rect",
+      "idle": [
+       0,
+       0,
+       10,
+       10
+      ],
+      "clips": [
+       [
+        "bad",
+        false,
+        false
+       ],
+       [
+        "big",
+        [
+         0,
+         0,
+         100,
+         100
+        ],
+        false
+       ]
+      ]
+     },
+     {
+      "label": "no-idle",
+      "idle": null,
+      "clips": [
+       [
+        "l",
+        [
+         0,
+         0,
+         4,
+         4
+        ],
+        false
+       ],
+       [
+        "m",
+        [
+         2,
+         2,
+         6,
+         6
+        ],
+        true
+       ]
+      ]
+     },
+     {
+      "label": "none",
+      "idle": null,
+      "clips": []
+     },
+     {
+      "label": "sort-tie",
+      "idle": [
+       0,
+       0,
+       2,
+       2
+      ],
+      "clips": [
+       [
+        "b",
+        [
+         0,
+         0,
+         3,
+         3
+        ],
+        false
+       ],
+       [
+        "a",
+        [
+         0,
+         0,
+         3,
+         3
+        ],
+        false
+       ]
+      ]
+     },
+     {
+      "label": "bad-idle",
+      "idle": [
+       0,
+       0
+      ],
+      "clips": [
+       [
+        "a",
+        [
+         0,
+         0,
+         2,
+         2
+        ],
+        false
+       ]
+      ]
+     }
+    ],
+    "grounds": [
+     {
+      "y": 2.4,
+      "z": 0.3
+     },
+     {
+      "y": 2.4,
+      "z": 0.12
+     },
+     {
+      "y": 1.6,
+      "z": 0.2
+     },
+     {
+      "y": 0.2,
+      "z": 0.5
+     }
+    ]
+   }
+  }
+ ]
+}

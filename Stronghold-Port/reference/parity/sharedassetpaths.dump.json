@@ -1,0 +1,95 @@
+{
+ "checks": [
+  {
+   "name": "sharedassetpaths",
+   "out": "{\"cats\":[\"assets\",\"audio\",\"code\",\"data\",\"other\"],\"hashHex\":0x4030000000000000,\"hashed\":[\"/assets/~0123456789abcdef/x.png\",\"/assets/x.png\",\"/assets/~aaaaaaaaaaaaaaaa/x\",\"/x\",\"/assets/\",\"/media/a.mp3\",\"/fonts/f.woff\",\"\"],\"media\":{\"exts\":[\".mp3\",\".m4a\",\".aac\",\".ogg\",\".oga\",\".opus\",\".wav\"],\"prefix\":\"/media/\"},\"roots\":[\"/assets/\",\"/fonts/\",\"/media/\"],\"split\":[{\"hash\":\"0123456789abcdef\",\"path\":\"/assets/x.png\"},{\"hash\":null,\"path\":\"/assets/x.png\"},{\"hash\":null,\"path\":\"/fonts/~deadBEEF/x\"},{\"hash\":null,\"path\":\"/fonts/~deadbeef/x\"},{\"hash\":\"0123456789abcdef\",\"path\":\"/media/bgm/a\"},{\"hash\":null,\"path\":\"/media/~0123456789abcdef\"},{\"hash\":null,\"path\":\"/assets/\"},{\"hash\":null,\"path\":\"/\"},{\"hash\":null,\"path\":\"/p/~0123456789abcdef/a.mp3\"},{\"hash\":null,\"path\":\"\"},{\"hash\":null,\"path\":\"5\"}],\"traffic\":[\"audio\",\"audio\",\"audio\",\"audio\",\"audio\",\"assets\",\"audio\",\"assets\",\"assets\",\"assets\",\"assets\",\"data\",\"assets\",\"data\",\"data\",\"data\",\"code\",\"code\",\"code\",\"code\",\"code\",\"code\",\"code\",\"code\",\"code\",\"code\",\"code\",\"other\",\"other\"],\"unhashed\":[\"/assets/x.png\",\"/assets/x.png\",\"/media/a\",0x4014000000000000,null]}",
+   "spec": {
+    "split": [
+     "/assets/~0123456789abcdef/x.png",
+     "/assets/x.png",
+     "/fonts/~deadBEEF/x",
+     "/fonts/~deadbeef/x",
+     "/media/~0123456789abcdef/bgm/a",
+     "/media/~0123456789abcdef",
+     "/assets/",
+     "/",
+     "/p/~0123456789abcdef/a.mp3",
+     null,
+     5
+    ],
+    "hashed": [
+     [
+      "/assets/x.png",
+      "0123456789abcdef"
+     ],
+     [
+      "/assets/x.png",
+      "XYZ"
+     ],
+     [
+      "/assets/~aaaaaaaaaaaaaaaa/x",
+      "0123456789abcdef"
+     ],
+     [
+      "/x",
+      "0123456789abcdef"
+     ],
+     [
+      "/assets/",
+      "0123456789abcdef"
+     ],
+     [
+      "/media/a.mp3",
+      null
+     ],
+     [
+      "/fonts/f.woff",
+      "DEADBEEF01234567"
+     ],
+     [
+      null,
+      "0123456789abcdef"
+     ]
+    ],
+    "unhashed": [
+     "/assets/~0123456789abcdef/x.png",
+     "/assets/x.png",
+     "/media/~0123456789abcdef/a",
+     5,
+     null
+    ],
+    "traffic": [
+     "/media/bgm/a",
+     "/assets/~0123456789abcdef/audio/x",
+     "/assets/audio/x.mp3",
+     "/p/a.mp3",
+     "/p/a.ogg",
+     "/p/a.png",
+     "/p/noext",
+     "/p/a.bin",
+     "/assets/char/x.png",
+     "/fonts/f.woff",
+     "/icons/i.png",
+     "/packs/p/x.json",
+     "/packs/p/x.png",
+     "/data/x.json",
+     "/i18n/en.json",
+     "/x.json",
+     "/",
+     "/lobby/",
+     "/app.js",
+     "/x.mjs",
+     "/a.css",
+     "/a.html",
+     "/a.map",
+     "/x.webmanifest",
+     "/vendor/x",
+     "/sim/x",
+     "/shared/x",
+     "/healthz",
+     "/other"
+    ]
+   }
+  }
+ ]
+}

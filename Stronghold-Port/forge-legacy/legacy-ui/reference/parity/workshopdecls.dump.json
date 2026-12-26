@@ -1,0 +1,1323 @@
+{
+ "checks": [
+  {
+   "name": "workshopdecls",
+   "spec": {
+    "constants": {
+     "PACK_ID_RE": {},
+     "PACK_FIELDS": [
+      "id",
+      "name",
+      "version",
+      "author",
+      "license",
+      "description",
+      "gameVersion",
+      "game",
+      "api",
+      "layer",
+      "combat",
+      "content",
+      "overrides",
+      "voices",
+      "voiceLangs",
+      "bondIcons",
+      "itemIcons",
+      "art",
+      "skins",
+      "support",
+      "operators",
+      "i18n",
+      "forms",
+      "fx",
+      "notices",
+      "playtest",
+      "stripDiyOverlaps",
+      "enabled",
+      "callBudget",
+      "variants",
+      "behaviour",
+      "assets",
+      "client",
+      "server",
+      "routes",
+      "matchKinds",
+      "target",
+      "dependencies",
+      "conflicts"
+     ],
+     "PACK_TARGETS": [
+      "forge",
+      "stardust"
+     ],
+     "STARDUST_TARGET_FIELDS": [
+      "type",
+      "capabilities",
+      "englishName",
+      "authors",
+      "app"
+     ],
+     "STARDUST_CAPABILITY_FIELDS": {
+      "announcements": [
+       "announcements"
+      ]
+     },
+     "OVERRIDE_ENTRY_RE": {},
+     "VOICE_CDN_FIELDS": [
+      "url",
+      "sha256",
+      "file"
+     ],
+     "VOICE_CDN_AUDIO_EXTS": [
+      ".mp3",
+      ".ogg",
+      ".wav",
+      ".m4a"
+     ],
+     "WORKSHOP_PANEL_PREFIX": "/workshop-panels/",
+     "ASSETS_SERVER_POLICIES": [
+      "serve",
+      "cache-only"
+     ],
+     "ASSETS_VERIFY_ALGORITHMS": [
+      "sha256"
+     ],
+     "ASSETS_MIRROR_FIELDS": [
+      "id",
+      "base",
+      "sha256"
+     ],
+     "ASSETS_MIRROR_MAX": 4,
+     "ASSETS_MIRROR_ID_RE": {},
+     "CLIENT_PANEL_SLOTS": [
+      "root.overlays",
+      "root.guide",
+      "screen.game.aside",
+      "screen.result.footer",
+      "screen.game.shopCard",
+      "screen.game.bondStrip",
+      "screen.game.hud",
+      "screen.game.overlay",
+      "screen.loadout.detail",
+      "screen.loadout.card",
+      "screen.diy.card",
+      "screen.room.aside",
+      "screen.lobby.aside",
+      "screen.room.chat",
+      "screen.title.entry",
+      "screen.stats.profile"
+     ],
+     "CLIENT_PANEL_REPEATABLE": [
+      "screen.game.shopCard",
+      "screen.diy.card"
+     ],
+     "CLIENT_WRAP_COMPONENTS": [
+      "game.bondStrip",
+      "game.hud.topBar",
+      "game.shopCard",
+      "loadout.detail",
+      "lobby.modPicker",
+      "lobby.modManager",
+      "room.modManager",
+      "briefing.bonds",
+      "briefing.banned",
+      "sweep.bonds"
+     ],
+     "CLIENT_WRAP_MODES": [
+      "wrap",
+      "replace"
+     ],
+     "CLIENT_SCREEN_FIELDS": [
+      "id",
+      "route",
+      "module",
+      "order",
+      "styles",
+      "data",
+      "messages"
+     ],
+     "CLIENT_SCREEN_ROUTES": [
+      "title",
+      "lobby",
+      "room",
+      "game"
+     ],
+     "CLIENT_PANEL_DATA_TABLES": [
+      "chess",
+      "bonds",
+      "items",
+      "bands",
+      "enemies",
+      "bosses",
+      "stages",
+      "tokens",
+      "choices",
+      "config",
+      "assets",
+      "backups",
+      "local",
+      "notices"
+     ],
+     "CLIENT_REQUIRES": [
+      "serviceWorker",
+      "cacheStorage",
+      "webCrypto"
+     ],
+     "ROOM_FIELDS": [
+      "module",
+      "hold"
+     ],
+     "SERVER_MODULE_USES": [
+      "boot",
+      "shutdown",
+      "matchClass",
+      "healthz",
+      "metrics",
+      "route",
+      "lane",
+      "tickets"
+     ],
+     "MAX_SERVER_MODULES": 8,
+     "MAX_SERVER_MODULE_CHANNELS": 8,
+     "META_KEY_CLASSES": [
+      "garrison",
+      "band",
+      "bond",
+      "item",
+      "choice",
+      "effect",
+      "global"
+     ],
+     "ROUTE_CACHE_POLICIES": [
+      "no-cache",
+      "no-store",
+      "public"
+     ],
+     "SERVER_MEMBERS": [
+      "preDispatch",
+      "meta",
+      "modules",
+      "battle",
+      "room",
+      "transport"
+     ],
+     "TRANSPORT_FIELDS": [
+      "deflate",
+      "threshold",
+      "level",
+      "memLevel",
+      "concurrencyLimit",
+      "serverNoContextTakeover",
+      "clientNoContextTakeover",
+      "serverMaxWindowBits",
+      "clientMaxWindowBits"
+     ],
+     "TRANSPORT_BOUNDS": {
+      "threshold": [
+       0,
+       1048576
+      ],
+      "level": [
+       0,
+       9
+      ],
+      "memLevel": [
+       1,
+       9
+      ],
+      "concurrencyLimit": [
+       1,
+       1000
+      ],
+      "serverMaxWindowBits": [
+       8,
+       15
+      ],
+      "clientMaxWindowBits": [
+       8,
+       15
+      ]
+     },
+     "MATCH_KIND_FIELDS": [
+      "id",
+      "seats",
+      "label"
+     ],
+     "MATCH_KIND_ID_RE": {},
+     "MAX_PACK_MATCH_KINDS": 4,
+     "MATCH_KIND_SEATS_MAX": 12,
+     "SKIN_FIELDS": [
+      "id",
+      "charId",
+      "name",
+      "series",
+      "desc",
+      "art",
+      "voices",
+      "sfx"
+     ],
+     "SKIN_ID_RE": {},
+     "ART_TABLES": {
+      "chars": {
+       "urls": [
+        "avatar",
+        "avatarE2",
+        "portrait",
+        "portraitE2"
+       ],
+       "strings": [],
+       "spine": "sides"
+      },
+      "enemies": {
+       "urls": [
+        "icon"
+       ],
+       "strings": [
+        "spineAliasOf"
+       ],
+       "spine": "flat"
+      },
+      "tokens": {
+       "urls": [
+        "avatar",
+        "portrait"
+       ],
+       "strings": [
+        "owner",
+        "spineVariant"
+       ],
+       "spine": "flat"
+      },
+      "skills": {
+       "flat": true,
+       "target": [
+        "skills"
+       ]
+      },
+      "profSub": {
+       "flat": true,
+       "target": [
+        "prof",
+        "sub"
+       ]
+      },
+      "bonds": {
+       "flat": true,
+       "target": [
+        "bonds"
+       ]
+      },
+      "bands": {
+       "flat": true,
+       "target": [
+        "bands"
+       ]
+      },
+      "sfxUnits": {
+       "flat": false,
+       "target": [
+        "audio",
+        "sfx",
+        "units"
+       ],
+       "urls": [
+        "attack",
+        "hit",
+        "skill",
+        "die",
+        "born"
+       ],
+       "strings": [],
+       "maps": [
+        "skills",
+        "attacks",
+        "hits"
+       ],
+       "objects": [
+        "mix",
+        "attackMix",
+        "hitMix"
+       ]
+      }
+     },
+     "OVERRIDE_REPLACE_KEYS": [
+      "skill",
+      "skills",
+      "trait",
+      "traitBase",
+      "traitOverride",
+      "modules",
+      "rangeGrid",
+      "attackRangeGrid",
+      "assets",
+      "diy",
+      "bonds"
+     ],
+     "OVERRIDE_KEYED_LISTS": {
+      "talents": "index",
+      "talentsBase": "index",
+      "talentChanges": "talentIndex"
+     },
+     "OVERRIDE_UNION_LISTS": [
+      "members",
+      "visibleMembers"
+     ]
+    },
+    "merges": [
+     {
+      "base": {
+       "a": 1,
+       "b": {
+        "x": 1,
+        "y": 2
+       }
+      },
+      "patch": {
+       "b": {
+        "x": 9
+       },
+       "c": 3
+      },
+      "out": {
+       "a": 1,
+       "b": {
+        "x": 9,
+        "y": 2
+       },
+       "c": 3
+      }
+     },
+     {
+      "base": {
+       "skill": {
+        "a": 1,
+        "b": 2
+       },
+       "k": 1
+      },
+      "patch": {
+       "skill": {
+        "a": 9
+       }
+      },
+      "out": {
+       "skill": {
+        "a": 9
+       },
+       "k": 1
+      }
+     },
+     {
+      "base": {
+       "list": [
+        {
+         "a": 1
+        }
+       ],
+       "n": 0
+      },
+      "patch": {
+       "list": [
+        {
+         "b": 2
+        }
+       ]
+      },
+      "out": {
+       "list": [
+        {
+         "b": 2
+        }
+       ],
+       "n": 0
+      }
+     },
+     {
+      "base": {
+       "talents": [
+        {
+         "index": 0,
+         "name": "a"
+        },
+        {
+         "index": 1,
+         "name": "b"
+        }
+       ]
+      },
+      "patch": {
+       "talents": [
+        {
+         "index": 1,
+         "name": "B"
+        },
+        {
+         "index": 3,
+         "name": "c"
+        }
+       ]
+      },
+      "out": {
+       "talents": [
+        {
+         "index": 0,
+         "name": "a"
+        },
+        {
+         "index": 1,
+         "name": "B"
+        },
+        {
+         "index": 3,
+         "name": "c"
+        }
+       ]
+      }
+     },
+     {
+      "base": {
+       "talentsBase": [
+        {
+         "index": 0,
+         "potMin": 2,
+         "name": "a"
+        }
+       ]
+      },
+      "patch": {
+       "talentsBase": [
+        {
+         "index": 0,
+         "name": "A"
+        }
+       ]
+      },
+      "out": {
+       "talentsBase": [
+        {
+         "index": 0,
+         "potMin": 2,
+         "name": "A"
+        }
+       ]
+      }
+     },
+     {
+      "base": {
+       "talentChanges": [
+        {
+         "talentIndex": -1,
+         "name": "x"
+        },
+        {
+         "talentIndex": -1,
+         "name": "y"
+        }
+       ]
+      },
+      "patch": {
+       "talentChanges": [
+        {
+         "talentIndex": -1,
+         "name": "z"
+        }
+       ]
+      },
+      "out": {
+       "talentChanges": [
+        {
+         "talentIndex": -1,
+         "name": "z"
+        }
+       ]
+      }
+     },
+     {
+      "base": {
+       "members": [
+        "a",
+        "b"
+       ]
+      },
+      "patch": {
+       "members": [
+        "b",
+        "c",
+        "c"
+       ]
+      },
+      "out": {
+       "members": [
+        "a",
+        "b",
+        "c"
+       ]
+      }
+     },
+     {
+      "base": {},
+      "patch": {
+       "visibleMembers": [
+        "x",
+        "x"
+       ]
+      },
+      "out": {
+       "visibleMembers": [
+        "x"
+       ]
+      }
+     },
+     {
+      "base": {
+       "modules": [
+        {
+         "i": 1
+        }
+       ]
+      },
+      "patch": {
+       "modules": [
+        {
+         "i": 2
+        }
+       ]
+      },
+      "out": {
+       "modules": [
+        {
+         "i": 2
+        }
+       ]
+      }
+     },
+     {
+      "base": {
+       "talents": [
+        {
+         "index": 0,
+         "name": "a"
+        }
+       ]
+      },
+      "patch": {
+       "talents": [
+        {
+         "name": "q"
+        }
+       ]
+      },
+      "out": {
+       "talents": [
+        {
+         "index": 0,
+         "name": "a"
+        },
+        {
+         "name": "q"
+        }
+       ]
+      }
+     },
+     {
+      "base": null,
+      "patch": {
+       "a": 1
+      },
+      "out": {
+       "a": 1
+      }
+     },
+     {
+      "base": {
+       "a": 1
+      },
+      "patch": null,
+      "out": null
+     },
+     {
+      "base": {
+       "a": 1
+      },
+      "patch": [
+       1,
+       2
+      ],
+      "out": [
+       1,
+       2
+      ]
+     },
+     {
+      "base": [
+       1
+      ],
+      "patch": {
+       "a": 1
+      },
+      "out": {
+       "a": 1
+      }
+     },
+     {
+      "base": {
+       "a": {
+        "b": {
+         "c": 1,
+         "d": 2
+        }
+       }
+      },
+      "patch": {
+       "a": {
+        "b": {
+         "d": 3
+        }
+       }
+      },
+      "out": {
+       "a": {
+        "b": {
+         "c": 1,
+         "d": 3
+        }
+       }
+      }
+     },
+     {
+      "base": {
+       "0": "zero"
+      },
+      "patch": {
+       "0": 5
+      },
+      "out": {
+       "0": 5
+      }
+     }
+    ],
+    "unknown": [
+     {
+      "base": {
+       "a": 1,
+       "b": 2
+      },
+      "patch": {
+       "a": 9,
+       "c": 3
+      },
+      "out": [
+       "c"
+      ]
+     },
+     {
+      "base": {
+       "a": 1
+      },
+      "patch": {},
+      "out": []
+     },
+     {
+      "base": null,
+      "patch": {
+       "a": 1
+      },
+      "out": null
+     },
+     {
+      "base": {
+       "a": 1
+      },
+      "patch": null,
+      "out": null
+     },
+     {
+      "base": {
+       "a": 1
+      },
+      "patch": [
+       1
+      ],
+      "out": null
+     }
+    ],
+    "strip": [
+     {
+      "packs": [
+       {
+        "id": "p1",
+        "files": {
+         "chess": {
+          "c1": {
+           "charId": "x"
+          },
+          "c2": {
+           "charId": "keep"
+          }
+         }
+        }
+       }
+      ],
+      "apply": false,
+      "noBackups": false,
+      "before": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      },
+      "out": {
+       "overlaps": [
+        {
+         "pack": "p1",
+         "charId": "keep",
+         "inPoolBefore": true,
+         "poolEntry": false,
+         "optedIn": false,
+         "entryFrom": "c2",
+         "strip": false,
+         "note": "\"keep\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \"c2\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \"diyPoolOverlap\": \"strip\" (see the loader report)"
+        },
+        {
+         "pack": "p1",
+         "charId": "x",
+         "inPoolBefore": true,
+         "poolEntry": false,
+         "optedIn": false,
+         "entryFrom": "c1",
+         "strip": false,
+         "note": "\"x\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \"c1\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \"diyPoolOverlap\": \"strip\" (see the loader report)"
+        }
+       ],
+       "stripped": [
+        "keep",
+        "x"
+       ],
+       "declaredStripped": [],
+       "applied": false
+      },
+      "data": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "p1",
+        "files": {
+         "chess": {
+          "c1": {
+           "charId": "x"
+          }
+         }
+        }
+       }
+      ],
+      "apply": true,
+      "noBackups": false,
+      "before": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      },
+      "out": {
+       "overlaps": [
+        {
+         "pack": "p1",
+         "charId": "x",
+         "inPoolBefore": true,
+         "poolEntry": false,
+         "optedIn": false,
+         "entryFrom": "c1",
+         "strip": true,
+         "note": "\"x\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \"c1\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool (opt-in): the pool offers one fewer operator and the golden corpus moves with it"
+        }
+       ],
+       "stripped": [
+        "x"
+       ],
+       "declaredStripped": [],
+       "applied": true
+      },
+      "data": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "p1",
+        "stripDiyOverlaps": true,
+        "files": {
+         "chess": {
+          "c1": {
+           "charId": "x"
+          }
+         }
+        }
+       }
+      ],
+      "apply": false,
+      "noBackups": false,
+      "before": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      },
+      "out": {
+       "overlaps": [
+        {
+         "pack": "p1",
+         "charId": "x",
+         "inPoolBefore": true,
+         "poolEntry": false,
+         "optedIn": true,
+         "entryFrom": "c1",
+         "strip": true,
+         "note": "\"x\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \"c1\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool by this pack's OWN \"diyPoolOverlap\": \"strip\" declaration (pack.json behaviour): the pool offers one fewer operator and the golden corpus moves with it"
+        }
+       ],
+       "stripped": [
+        "x"
+       ],
+       "declaredStripped": [
+        "x"
+       ],
+       "applied": true
+      },
+      "data": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "p1",
+        "files": {
+         "chess": {
+          "c1": {
+           "charId": "x"
+          }
+         }
+        }
+       }
+      ],
+      "apply": false,
+      "noBackups": false,
+      "before": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      },
+      "out": {
+       "overlaps": [
+        {
+         "pack": "p1",
+         "charId": "x",
+         "inPoolBefore": true,
+         "poolEntry": false,
+         "optedIn": false,
+         "entryFrom": "c1",
+         "strip": false,
+         "note": "\"x\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \"c1\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \"diyPoolOverlap\": \"strip\" (see the loader report)"
+        }
+       ],
+       "stripped": [
+        "x"
+       ],
+       "declaredStripped": [],
+       "applied": false
+      },
+      "data": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "p2",
+        "operators": {
+         "y": {}
+        },
+        "files": {
+         "chess": {
+          "c1": {
+           "charId": "y"
+          }
+         }
+        }
+       },
+       {
+        "id": "p1",
+        "operators": {
+         "z": {}
+        },
+        "files": {
+         "chess": {
+          "c1": {
+           "charId": "z"
+          }
+         }
+        }
+       }
+      ],
+      "apply": false,
+      "noBackups": false,
+      "before": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      },
+      "out": {
+       "overlaps": [
+        {
+         "pack": "p1",
+         "charId": "z",
+         "inPoolBefore": false,
+         "poolEntry": true,
+         "optedIn": false,
+         "entryFrom": "c1",
+         "strip": false,
+         "note": "this pack puts \"z\" into the 自选 pool through pack.json operators AND ships the chess piece \"c1\" for the same operator — one operator with two ways in. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \"diyPoolOverlap\": \"strip\" (see the loader report)"
+        },
+        {
+         "pack": "p2",
+         "charId": "y",
+         "inPoolBefore": false,
+         "poolEntry": true,
+         "optedIn": false,
+         "entryFrom": "c1",
+         "strip": false,
+         "note": "this pack puts \"y\" into the 自选 pool through pack.json operators AND ships the chess piece \"c1\" for the same operator — one operator with two ways in. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \"diyPoolOverlap\": \"strip\" (see the loader report)"
+        }
+       ],
+       "stripped": [],
+       "declaredStripped": [],
+       "applied": false
+      },
+      "data": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "b",
+        "files": {
+         "chess": {
+          "cb": {
+           "charId": "x"
+          }
+         }
+        }
+       },
+       {
+        "id": "a",
+        "files": {
+         "chess": {
+          "ca": {
+           "charId": "x"
+          },
+          "ck": {
+           "charId": "keep"
+          }
+         }
+        }
+       }
+      ],
+      "apply": true,
+      "noBackups": false,
+      "before": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      },
+      "out": {
+       "overlaps": [
+        {
+         "pack": "a",
+         "charId": "keep",
+         "inPoolBefore": true,
+         "poolEntry": false,
+         "optedIn": false,
+         "entryFrom": "ck",
+         "strip": true,
+         "note": "\"keep\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \"ck\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool (opt-in): the pool offers one fewer operator and the golden corpus moves with it"
+        },
+        {
+         "pack": "a",
+         "charId": "x",
+         "inPoolBefore": true,
+         "poolEntry": false,
+         "optedIn": false,
+         "entryFrom": "ca",
+         "strip": true,
+         "note": "\"x\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \"ca\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool (opt-in): the pool offers one fewer operator and the golden corpus moves with it"
+        },
+        {
+         "pack": "b",
+         "charId": "x",
+         "inPoolBefore": true,
+         "poolEntry": false,
+         "optedIn": false,
+         "entryFrom": "cb",
+         "strip": true,
+         "note": "\"x\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \"cb\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool (opt-in): the pool offers one fewer operator and the golden corpus moves with it"
+        }
+       ],
+       "stripped": [
+        "keep",
+        "x",
+        "x"
+       ],
+       "declaredStripped": [],
+       "applied": true
+      },
+      "data": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "p1",
+        "files": {
+         "chess": {
+          "c1": {
+           "charId": "x"
+          },
+          "c2": {
+           "charId": ""
+          },
+          "c3": "nope"
+         }
+        }
+       }
+      ],
+      "apply": false,
+      "noBackups": false,
+      "before": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      },
+      "out": {
+       "overlaps": [
+        {
+         "pack": "p1",
+         "charId": "x",
+         "inPoolBefore": true,
+         "poolEntry": false,
+         "optedIn": false,
+         "entryFrom": "c1",
+         "strip": false,
+         "note": "\"x\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \"c1\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \"diyPoolOverlap\": \"strip\" (see the loader report)"
+        }
+       ],
+       "stripped": [
+        "x"
+       ],
+       "declaredStripped": [],
+       "applied": false
+      },
+      "data": {
+       "backups": {
+        "units": {
+         "a": 1
+        },
+        "diy": {
+         "ownedPool": [
+          "x",
+          "keep"
+         ],
+         "operators": {
+          "x": {}
+         }
+        }
+       }
+      }
+     },
+     {
+      "packs": [
+       {
+        "id": "p1",
+        "files": {
+         "chess": {
+          "c1": {
+           "charId": "x"
+          }
+         }
+        }
+       }
+      ],
+      "apply": false,
+      "noBackups": true,
+      "before": {},
+      "out": {
+       "overlaps": [],
+       "stripped": [],
+       "declaredStripped": [],
+       "applied": false
+      },
+      "data": {}
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"ART_TABLES\":{\"bands\":{\"flat\":true,\"target\":[\"bands\"]},\"bonds\":{\"flat\":true,\"target\":[\"bonds\"]},\"chars\":{\"spine\":\"sides\",\"strings\":[],\"urls\":[\"avatar\",\"avatarE2\",\"portrait\",\"portraitE2\"]},\"enemies\":{\"spine\":\"flat\",\"strings\":[\"spineAliasOf\"],\"urls\":[\"icon\"]},\"profSub\":{\"flat\":true,\"target\":[\"prof\",\"sub\"]},\"sfxUnits\":{\"flat\":false,\"maps\":[\"skills\",\"attacks\",\"hits\"],\"objects\":[\"mix\",\"attackMix\",\"hitMix\"],\"strings\":[],\"target\":[\"audio\",\"sfx\",\"units\"],\"urls\":[\"attack\",\"hit\",\"skill\",\"die\",\"born\"]},\"skills\":{\"flat\":true,\"target\":[\"skills\"]},\"tokens\":{\"spine\":\"flat\",\"strings\":[\"owner\",\"spineVariant\"],\"urls\":[\"avatar\",\"portrait\"]}},\"ASSETS_MIRROR_FIELDS\":[\"id\",\"base\",\"sha256\"],\"ASSETS_MIRROR_ID_RE\":{\"__re\":\"^[a-z][a-z0-9_-]{0,31}$\"},\"ASSETS_MIRROR_MAX\":0x4010000000000000,\"ASSETS_SERVER_POLICIES\":[\"serve\",\"cache-only\"],\"ASSETS_VERIFY_ALGORITHMS\":[\"sha256\"],\"CLIENT_PANEL_DATA_TABLES\":[\"chess\",\"bonds\",\"items\",\"bands\",\"enemies\",\"bosses\",\"stages\",\"tokens\",\"choices\",\"config\",\"assets\",\"backups\",\"local\",\"notices\"],\"CLIENT_PANEL_REPEATABLE\":[\"screen.game.shopCard\",\"screen.diy.card\"],\"CLIENT_PANEL_SLOTS\":[\"root.overlays\",\"root.guide\",\"screen.game.aside\",\"screen.result.footer\",\"screen.game.shopCard\",\"screen.game.bondStrip\",\"screen.game.hud\",\"screen.game.overlay\",\"screen.loadout.detail\",\"screen.loadout.card\",\"screen.diy.card\",\"screen.room.aside\",\"screen.lobby.aside\",\"screen.room.chat\",\"screen.title.entry\",\"screen.stats.profile\"],\"CLIENT_REQUIRES\":[\"serviceWorker\",\"cacheStorage\",\"webCrypto\"],\"CLIENT_SCREEN_FIELDS\":[\"id\",\"route\",\"module\",\"order\",\"styles\",\"data\",\"messages\"],\"CLIENT_SCREEN_ROUTES\":[\"title\",\"lobby\",\"room\",\"game\"],\"CLIENT_WRAP_COMPONENTS\":[\"game.bondStrip\",\"game.hud.topBar\",\"game.shopCard\",\"loadout.detail\",\"lobby.modPicker\",\"lobby.modManager\",\"room.modManager\",\"briefing.bonds\",\"briefing.banned\",\"sweep.bonds\"],\"CLIENT_WRAP_MODES\":[\"wrap\",\"replace\"],\"MATCH_KIND_FIELDS\":[\"id\",\"seats\",\"label\"],\"MATCH_KIND_ID_RE\":{\"__re\":\"^[a-z][a-z0-9_-]{0,63}$\"},\"MATCH_KIND_SEATS_MAX\":0x4028000000000000,\"MAX_PACK_MATCH_KINDS\":0x4010000000000000,\"MAX_SERVER_MODULES\":0x4020000000000000,\"MAX_SERVER_MODULE_CHANNELS\":0x4020000000000000,\"META_KEY_CLASSES\":[\"garrison\",\"band\",\"bond\",\"item\",\"choice\",\"effect\",\"global\"],\"OVERRIDE_ENTRY_RE\":{\"__re\":\"^([a-z]+):([A-Za-z0-9_\\\\-.:]{1,64})$\"},\"OVERRIDE_KEYED_LISTS\":{\"talentChanges\":\"talentIndex\",\"talents\":\"index\",\"talentsBase\":\"index\"},\"OVERRIDE_REPLACE_KEYS\":[\"skill\",\"skills\",\"trait\",\"traitBase\",\"traitOverride\",\"modules\",\"rangeGrid\",\"attackRangeGrid\",\"assets\",\"diy\",\"bonds\"],\"OVERRIDE_UNION_LISTS\":[\"members\",\"visibleMembers\"],\"PACK_FIELDS\":[\"id\",\"name\",\"version\",\"author\",\"license\",\"description\",\"gameVersion\",\"game\",\"api\",\"layer\",\"combat\",\"content\",\"overrides\",\"voices\",\"voiceLangs\",\"bondIcons\",\"itemIcons\",\"art\",\"skins\",\"support\",\"operators\",\"i18n\",\"forms\",\"fx\",\"notices\",\"playtest\",\"stripDiyOverlaps\",\"enabled\",\"callBudget\",\"variants\",\"behaviour\",\"assets\",\"client\",\"server\",\"routes\",\"matchKinds\",\"target\",\"dependencies\",\"conflicts\"],\"PACK_ID_RE\":{\"__re\":\"^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$\"},\"PACK_TARGETS\":[\"forge\",\"stardust\"],\"ROOM_FIELDS\":[\"module\",\"hold\"],\"ROUTE_CACHE_POLICIES\":[\"no-cache\",\"no-store\",\"public\"],\"SERVER_MEMBERS\":[\"preDispatch\",\"meta\",\"modules\",\"battle\",\"room\",\"transport\"],\"SERVER_MODULE_USES\":[\"boot\",\"shutdown\",\"matchClass\",\"healthz\",\"metrics\",\"route\",\"lane\",\"tickets\"],\"SKIN_FIELDS\":[\"id\",\"charId\",\"name\",\"series\",\"desc\",\"art\",\"voices\",\"sfx\"],\"SKIN_ID_RE\":{\"__re\":\"^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$\"},\"STARDUST_CAPABILITY_FIELDS\":{\"announcements\":[\"announcements\"]},\"STARDUST_TARGET_FIELDS\":[\"type\",\"capabilities\",\"englishName\",\"authors\",\"app\"],\"TRANSPORT_BOUNDS\":{\"clientMaxWindowBits\":[0x4020000000000000,0x402e000000000000],\"concurrencyLimit\":[0x3ff0000000000000,0x408f400000000000],\"level\":[0x0000000000000000,0x4022000000000000],\"memLevel\":[0x3ff0000000000000,0x4022000000000000],\"serverMaxWindowBits\":[0x4020000000000000,0x402e000000000000],\"threshold\":[0x0000000000000000,0x4130000000000000]},\"TRANSPORT_FIELDS\":[\"deflate\",\"threshold\",\"level\",\"memLevel\",\"concurrencyLimit\",\"serverNoContextTakeover\",\"clientNoContextTakeover\",\"serverMaxWindowBits\",\"clientMaxWindowBits\"],\"VOICE_CDN_AUDIO_EXTS\":[\".mp3\",\".ogg\",\".wav\",\".m4a\"],\"VOICE_CDN_FIELDS\":[\"url\",\"sha256\",\"file\"],\"WORKSHOP_PANEL_PREFIX\":\"/workshop-panels/\"}",
+    "merges": "[{\"base\":{\"a\":0x3ff0000000000000,\"b\":{\"x\":0x3ff0000000000000,\"y\":0x4000000000000000}},\"out\":{\"a\":0x3ff0000000000000,\"b\":{\"x\":0x4022000000000000,\"y\":0x4000000000000000},\"c\":0x4008000000000000},\"patch\":{\"b\":{\"x\":0x4022000000000000},\"c\":0x4008000000000000}},{\"base\":{\"k\":0x3ff0000000000000,\"skill\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000}},\"out\":{\"k\":0x3ff0000000000000,\"skill\":{\"a\":0x4022000000000000}},\"patch\":{\"skill\":{\"a\":0x4022000000000000}}},{\"base\":{\"list\":[{\"a\":0x3ff0000000000000}],\"n\":0x0000000000000000},\"out\":{\"list\":[{\"b\":0x4000000000000000}],\"n\":0x0000000000000000},\"patch\":{\"list\":[{\"b\":0x4000000000000000}]}},{\"base\":{\"talents\":[{\"index\":0x0000000000000000,\"name\":\"a\"},{\"index\":0x3ff0000000000000,\"name\":\"b\"}]},\"out\":{\"talents\":[{\"index\":0x0000000000000000,\"name\":\"a\"},{\"index\":0x3ff0000000000000,\"name\":\"B\"},{\"index\":0x4008000000000000,\"name\":\"c\"}]},\"patch\":{\"talents\":[{\"index\":0x3ff0000000000000,\"name\":\"B\"},{\"index\":0x4008000000000000,\"name\":\"c\"}]}},{\"base\":{\"talentsBase\":[{\"index\":0x0000000000000000,\"name\":\"a\",\"potMin\":0x4000000000000000}]},\"out\":{\"talentsBase\":[{\"index\":0x0000000000000000,\"name\":\"A\",\"potMin\":0x4000000000000000}]},\"patch\":{\"talentsBase\":[{\"index\":0x0000000000000000,\"name\":\"A\"}]}},{\"base\":{\"talentChanges\":[{\"name\":\"x\",\"talentIndex\":0xbff0000000000000},{\"name\":\"y\",\"talentIndex\":0xbff0000000000000}]},\"out\":{\"talentChanges\":[{\"name\":\"z\",\"talentIndex\":0xbff0000000000000}]},\"patch\":{\"talentChanges\":[{\"name\":\"z\",\"talentIndex\":0xbff0000000000000}]}},{\"base\":{\"members\":[\"a\",\"b\"]},\"out\":{\"members\":[\"a\",\"b\",\"c\"]},\"patch\":{\"members\":[\"b\",\"c\",\"c\"]}},{\"base\":{},\"out\":{\"visibleMembers\":[\"x\"]},\"patch\":{\"visibleMembers\":[\"x\",\"x\"]}},{\"base\":{\"modules\":[{\"i\":0x3ff0000000000000}]},\"out\":{\"modules\":[{\"i\":0x4000000000000000}]},\"patch\":{\"modules\":[{\"i\":0x4000000000000000}]}},{\"base\":{\"talents\":[{\"index\":0x0000000000000000,\"name\":\"a\"}]},\"out\":{\"talents\":[{\"index\":0x0000000000000000,\"name\":\"a\"},{\"name\":\"q\"}]},\"patch\":{\"talents\":[{\"name\":\"q\"}]}},{\"base\":null,\"out\":{\"a\":0x3ff0000000000000},\"patch\":{\"a\":0x3ff0000000000000}},{\"base\":{\"a\":0x3ff0000000000000},\"out\":null,\"patch\":null},{\"base\":{\"a\":0x3ff0000000000000},\"out\":[0x3ff0000000000000,0x4000000000000000],\"patch\":[0x3ff0000000000000,0x4000000000000000]},{\"base\":[0x3ff0000000000000],\"out\":{\"a\":0x3ff0000000000000},\"patch\":{\"a\":0x3ff0000000000000}},{\"base\":{\"a\":{\"b\":{\"c\":0x3ff0000000000000,\"d\":0x4000000000000000}}},\"out\":{\"a\":{\"b\":{\"c\":0x3ff0000000000000,\"d\":0x4008000000000000}}},\"patch\":{\"a\":{\"b\":{\"d\":0x4008000000000000}}}},{\"base\":{\"0\":\"zero\"},\"out\":{\"0\":0x4014000000000000},\"patch\":{\"0\":0x4014000000000000}}]",
+    "unknown": "[{\"base\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000},\"out\":[\"c\"],\"patch\":{\"a\":0x4022000000000000,\"c\":0x4008000000000000}},{\"base\":{\"a\":0x3ff0000000000000},\"out\":[],\"patch\":{}},{\"base\":null,\"out\":null,\"patch\":{\"a\":0x3ff0000000000000}},{\"base\":{\"a\":0x3ff0000000000000},\"out\":null,\"patch\":null},{\"base\":{\"a\":0x3ff0000000000000},\"out\":null,\"patch\":[0x3ff0000000000000]}]",
+    "strip": "[{\"apply\":false,\"before\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"data\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"noBackups\":false,\"out\":{\"applied\":false,\"declaredStripped\":[],\"overlaps\":[{\"charId\":\"keep\",\"entryFrom\":\"c2\",\"inPoolBefore\":true,\"note\":\"\\\"keep\\\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \\\"c2\\\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \\\"diyPoolOverlap\\\": \\\"strip\\\" (see the loader report)\",\"optedIn\":false,\"pack\":\"p1\",\"poolEntry\":false,\"strip\":false},{\"charId\":\"x\",\"entryFrom\":\"c1\",\"inPoolBefore\":true,\"note\":\"\\\"x\\\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \\\"c1\\\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \\\"diyPoolOverlap\\\": \\\"strip\\\" (see the loader report)\",\"optedIn\":false,\"pack\":\"p1\",\"poolEntry\":false,\"strip\":false}],\"stripped\":[\"keep\",\"x\"]},\"packs\":[{\"files\":{\"chess\":{\"c1\":{\"charId\":\"x\"},\"c2\":{\"charId\":\"keep\"}}},\"id\":\"p1\"}]},{\"apply\":true,\"before\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"data\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"noBackups\":false,\"out\":{\"applied\":true,\"declaredStripped\":[],\"overlaps\":[{\"charId\":\"x\",\"entryFrom\":\"c1\",\"inPoolBefore\":true,\"note\":\"\\\"x\\\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \\\"c1\\\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool (opt-in): the pool offers one fewer operator and the golden corpus moves with it\",\"optedIn\":false,\"pack\":\"p1\",\"poolEntry\":false,\"strip\":true}],\"stripped\":[\"x\"]},\"packs\":[{\"files\":{\"chess\":{\"c1\":{\"charId\":\"x\"}}},\"id\":\"p1\"}]},{\"apply\":false,\"before\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"data\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"noBackups\":false,\"out\":{\"applied\":true,\"declaredStripped\":[\"x\"],\"overlaps\":[{\"charId\":\"x\",\"entryFrom\":\"c1\",\"inPoolBefore\":true,\"note\":\"\\\"x\\\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \\\"c1\\\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool by this pack's OWN \\\"diyPoolOverlap\\\": \\\"strip\\\" declaration (pack.json behaviour): the pool offers one fewer operator and the golden corpus moves with it\",\"optedIn\":true,\"pack\":\"p1\",\"poolEntry\":false,\"strip\":true}],\"stripped\":[\"x\"]},\"packs\":[{\"files\":{\"chess\":{\"c1\":{\"charId\":\"x\"}}},\"id\":\"p1\",\"stripDiyOverlaps\":true}]},{\"apply\":false,\"before\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"data\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"noBackups\":false,\"out\":{\"applied\":false,\"declaredStripped\":[],\"overlaps\":[{\"charId\":\"x\",\"entryFrom\":\"c1\",\"inPoolBefore\":true,\"note\":\"\\\"x\\\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \\\"c1\\\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \\\"diyPoolOverlap\\\": \\\"strip\\\" (see the loader report)\",\"optedIn\":false,\"pack\":\"p1\",\"poolEntry\":false,\"strip\":false}],\"stripped\":[\"x\"]},\"packs\":[{\"files\":{\"chess\":{\"c1\":{\"charId\":\"x\"}}},\"id\":\"p1\"}]},{\"apply\":false,\"before\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"data\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"noBackups\":false,\"out\":{\"applied\":false,\"declaredStripped\":[],\"overlaps\":[{\"charId\":\"z\",\"entryFrom\":\"c1\",\"inPoolBefore\":false,\"note\":\"this pack puts \\\"z\\\" into the 自选 pool through pack.json operators AND ships the chess piece \\\"c1\\\" for the same operator — one operator with two ways in. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \\\"diyPoolOverlap\\\": \\\"strip\\\" (see the loader report)\",\"optedIn\":false,\"pack\":\"p1\",\"poolEntry\":true,\"strip\":false},{\"charId\":\"y\",\"entryFrom\":\"c1\",\"inPoolBefore\":false,\"note\":\"this pack puts \\\"y\\\" into the 自选 pool through pack.json operators AND ships the chess piece \\\"c1\\\" for the same operator — one operator with two ways in. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \\\"diyPoolOverlap\\\": \\\"strip\\\" (see the loader report)\",\"optedIn\":false,\"pack\":\"p2\",\"poolEntry\":true,\"strip\":false}],\"stripped\":[]},\"packs\":[{\"files\":{\"chess\":{\"c1\":{\"charId\":\"y\"}}},\"id\":\"p2\",\"operators\":{\"y\":{}}},{\"files\":{\"chess\":{\"c1\":{\"charId\":\"z\"}}},\"id\":\"p1\",\"operators\":{\"z\":{}}}]},{\"apply\":true,\"before\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"data\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[]},\"units\":{\"a\":0x3ff0000000000000}}},\"noBackups\":false,\"out\":{\"applied\":true,\"declaredStripped\":[],\"overlaps\":[{\"charId\":\"keep\",\"entryFrom\":\"ck\",\"inPoolBefore\":true,\"note\":\"\\\"keep\\\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \\\"ck\\\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool (opt-in): the pool offers one fewer operator and the golden corpus moves with it\",\"optedIn\":false,\"pack\":\"a\",\"poolEntry\":false,\"strip\":true},{\"charId\":\"x\",\"entryFrom\":\"ca\",\"inPoolBefore\":true,\"note\":\"\\\"x\\\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \\\"ca\\\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool (opt-in): the pool offers one fewer operator and the golden corpus moves with it\",\"optedIn\":false,\"pack\":\"a\",\"poolEntry\":false,\"strip\":true},{\"charId\":\"x\",\"entryFrom\":\"cb\",\"inPoolBefore\":true,\"note\":\"\\\"x\\\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \\\"cb\\\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripped from the pool (opt-in): the pool offers one fewer operator and the golden corpus moves with it\",\"optedIn\":false,\"pack\":\"b\",\"poolEntry\":false,\"strip\":true}],\"stripped\":[\"keep\",\"x\",\"x\"]},\"packs\":[{\"files\":{\"chess\":{\"cb\":{\"charId\":\"x\"}}},\"id\":\"b\"},{\"files\":{\"chess\":{\"ca\":{\"charId\":\"x\"},\"ck\":{\"charId\":\"keep\"}}},\"id\":\"a\"}]},{\"apply\":false,\"before\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"data\":{\"backups\":{\"diy\":{\"operators\":{\"x\":{}},\"ownedPool\":[\"x\",\"keep\"]},\"units\":{\"a\":0x3ff0000000000000}}},\"noBackups\":false,\"out\":{\"applied\":false,\"declaredStripped\":[],\"overlaps\":[{\"charId\":\"x\",\"entryFrom\":\"c1\",\"inPoolBefore\":true,\"note\":\"\\\"x\\\" is in the 自选 pool (data/backups.json diy.ownedPool) AND this pack turns him into the chess piece \\\"c1\\\" — he can be fielded twice, and the 自选 slot bypasses the piece's own bond. Stripping him from the pool changes what the pool offers, so it is the maintainer's call — pass { apply: true } to do it, or let this pack declare behaviour \\\"diyPoolOverlap\\\": \\\"strip\\\" (see the loader report)\",\"optedIn\":false,\"pack\":\"p1\",\"poolEntry\":false,\"strip\":false}],\"stripped\":[\"x\"]},\"packs\":[{\"files\":{\"chess\":{\"c1\":{\"charId\":\"x\"},\"c2\":{\"charId\":\"\"},\"c3\":\"nope\"}},\"id\":\"p1\"}]},{\"apply\":false,\"before\":{},\"data\":{},\"noBackups\":true,\"out\":{\"applied\":false,\"declaredStripped\":[],\"overlaps\":[],\"stripped\":[]},\"packs\":[{\"files\":{\"chess\":{\"c1\":{\"charId\":\"x\"}}},\"id\":\"p1\"}]}]"
+   }
+  }
+ ]
+}

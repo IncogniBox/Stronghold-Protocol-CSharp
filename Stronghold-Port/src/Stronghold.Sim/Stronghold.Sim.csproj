@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>Stronghold.Sim</AssemblyName>
+    <RootNamespace>Stronghold.Sim</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- 本目录同时是 Unity 本地包：bin/obj 不能留在包内，否则 Unity 会把编译出的 dll 当插件导入（类型重复） -->
+    <BaseOutputPath>$(MSBuildThisFileDirectory)..\..\artifacts\Stronghold.Sim\bin\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)..\..\artifacts\Stronghold.Sim\obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,229 @@
+{
+ "checks": [
+  {
+   "name": "bondtimers",
+   "spec": {
+    "windowDuration": 10,
+    "cases": [
+     {
+      "name": "twoSargon",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [
+        {
+         "key": "bond:sargon",
+         "timeLeft": 2.04
+        },
+        {
+         "key": "bond:sargon",
+         "timeLeft": 4.5
+        }
+       ],
+       "mem": {}
+      },
+      "time": 0
+     },
+     {
+      "name": "mixed",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [
+        {
+         "key": "bond:sargon",
+         "timeLeft": 1e-10
+        },
+        {
+         "key": "bond:siracusa",
+         "timeLeft": 3.33
+        },
+        {
+         "key": "bond:siracusa:stealth",
+         "timeLeft": 5
+        },
+        {
+         "key": "other",
+         "timeLeft": 9
+        },
+        {
+         "key": "bond:sargon",
+         "timeLeft": "NaN"
+        },
+        {
+         "key": "bond:sargon",
+         "timeLeft": "Infinity"
+        },
+        {
+         "key": "bond:sargon",
+         "timeLeft": -2
+        }
+       ],
+       "mem": {}
+      },
+      "time": 1
+     },
+     {
+      "name": "window",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [],
+       "mem": {
+        "siraStealthEnd": 10
+       }
+      },
+      "time": 10.5
+     },
+     {
+      "name": "windowEdge",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [],
+       "mem": {
+        "siraStealthEnd": 0
+       }
+      },
+      "time": 10
+     },
+     {
+      "name": "windowJust",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [],
+       "mem": {
+        "siraStealthEnd": 0
+       }
+      },
+      "time": 9.95
+     },
+     {
+      "name": "windowMissing",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [],
+       "mem": {}
+      },
+      "time": 5
+     },
+     {
+      "name": "windowString",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [],
+       "mem": {
+        "siraStealthEnd": "x"
+       }
+      },
+      "time": 5
+     },
+     {
+      "name": "windowNaN",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [],
+       "mem": {
+        "siraStealthEnd": "NaN"
+       }
+      },
+      "time": 5
+     },
+     {
+      "name": "dead",
+      "unit": {
+       "alive": false,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [
+        {
+         "key": "bond:sargon",
+         "timeLeft": 2
+        }
+       ],
+       "mem": {}
+      },
+      "time": 1
+     },
+     {
+      "name": "undeployed",
+      "unit": {
+       "alive": true,
+       "deployed": false,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [],
+       "mem": {}
+      },
+      "time": 1
+     },
+     {
+      "name": "hidden",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": true,
+       "side": "ally",
+       "buffs": [],
+       "mem": {}
+      },
+      "time": 1
+     },
+     {
+      "name": "enemy",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "enemy",
+       "buffs": [],
+       "mem": {}
+      },
+      "time": 1
+     },
+     {
+      "name": "all",
+      "unit": {
+       "alive": true,
+       "deployed": true,
+       "hidden": false,
+       "side": "ally",
+       "buffs": [
+        {
+         "key": "bond:sargon",
+         "timeLeft": 2.04
+        }
+       ],
+       "mem": {
+        "siraStealthEnd": 100
+       }
+      },
+      "time": 90.5
+     }
+    ]
+   },
+   "out": "{\"rows\":[{\"name\":\"twoSargon\",\"out\":[{\"count\":0x4000000000000000,\"id\":\"sargon\",\"remaining\":0x4000cccccccccccd}]},{\"name\":\"mixed\",\"out\":[{\"count\":0x3ff0000000000000,\"id\":\"siracusaAspd\",\"remaining\":0x400b333333333333},{\"count\":0x3ff0000000000000,\"id\":\"siracusaStealth\",\"remaining\":0x4014000000000000}]},{\"name\":\"window\",\"out\":[{\"count\":0x3ff0000000000000,\"id\":\"siracusaAfter\",\"remaining\":0x4023000000000000}]},{\"name\":\"windowEdge\",\"out\":[]},{\"name\":\"windowJust\",\"out\":[{\"count\":0x3ff0000000000000,\"id\":\"siracusaAfter\",\"remaining\":0x3fb999999999999a}]},{\"name\":\"windowMissing\",\"out\":[]},{\"name\":\"windowString\",\"out\":[]},{\"name\":\"windowNaN\",\"out\":[]},{\"name\":\"dead\",\"out\":[]},{\"name\":\"undeployed\",\"out\":[]},{\"name\":\"hidden\",\"out\":[]},{\"name\":\"enemy\",\"out\":[]},{\"name\":\"all\",\"out\":[{\"count\":0x3ff0000000000000,\"id\":\"sargon\",\"remaining\":0x4000cccccccccccd},{\"count\":0x3ff0000000000000,\"id\":\"siracusaAfter\",\"remaining\":0x4033800000000000}]}]}"
+  }
+ ]
+}

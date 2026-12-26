@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "name": "clock.full",
+   "want": "{\"clock\":\"t250\",\"clockOn\":true,\"f1\":{\"bossAcked\":0x407f400000000000,\"bossBy\":{\"p0\":0x4079000000000000},\"lpAcked\":0x4034000000000000,\"lpReported\":0x4034000000000000},\"log\":[[\"overtime\",0x3ff0000000000000,0x4062c00000000000],[\"markPublic\"],[\"broadcast\",{\"acked\":{\"b1\":0x407f400000000000,\"b2\":0x0000000000000000,\"b3\":0x0000000000000000},\"hp\":0x4082c00000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4055400000000000}]],\"max\":0x408f400000000000,\"poolHp\":0x4082c00000000000,\"pubTimer\":null,\"teamLp\":0x4055400000000000,\"timers\":[[\"t250\",0x406f400000000000]]}"
+  },
+  {
+   "name": "clock.wrongPhase",
+   "want": "{\"clock\":null,\"clockOn\":true,\"log\":[]}"
+  },
+  {
+   "name": "clock.paused",
+   "want": "{\"clock\":null,\"clockOn\":true,\"log\":[]}"
+  },
+  {
+   "name": "clock.silence",
+   "want": "{\"clock\":\"t250\",\"clockOn\":true,\"log\":[[\"overtime\",0x4000000000000000,0x4062c00000000000],[\"info\",\"[match R1] b1: no progress from p0 — handing the field over\"],[\"handover\",\"b1\",\"silent\"],[\"broadcast\",{\"acked\":{\"b1\":0x0000000000000000,\"b2\":0x0000000000000000,\"b3\":0x0000000000000000},\"hp\":0x408f400000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4059000000000000}]],\"timers\":[[\"t250\",0x406f400000000000]]}"
+  },
+  {
+   "name": "clock.noRearm",
+   "want": "{\"clock\":null,\"clockOn\":false,\"log\":[[\"overtime\",0x4000000000000000,0x4062c00000000000],[\"broadcast\",{\"acked\":{\"b1\":0x0000000000000000},\"hp\":0x408f400000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4059000000000000}]]}"
+  },
+  {
+   "name": "endCheck.cleared",
+   "want": "{\"finalEnding\":\"cleared\",\"log\":[[\"broadcast\",{\"acked\":{\"c2\":0x0000000000000000},\"hp\":0x0000000000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4059000000000000}],[\"send\",\"p0\",{\"battleId\":\"b.c2\",\"fieldId\":\"c2\",\"reason\":\"cleared\",\"t\":\"b.end\"}]]}"
+  },
+  {
+   "name": "endCheck.forced",
+   "want": "{\"finalEnding\":\"forced\",\"log\":[[\"broadcast\",{\"acked\":{\"c2\":0x0000000000000000},\"hp\":0x408f400000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x0000000000000000}],[\"send\",\"p0\",{\"battleId\":\"b.c2\",\"fieldId\":\"c2\",\"reason\":\"forced\",\"t\":\"b.end\"}]]}"
+  },
+  {
+   "name": "endCheck.guards",
+   "want": "{\"ending\":{\"finalEnding\":\"cleared\",\"log\":[]},\"noCc\":{\"finalEnding\":null,\"log\":[]},\"noPool\":{\"finalEnding\":null,\"log\":[]},\"wrongPhase\":{\"finalEnding\":null,\"log\":[]}}"
+  },
+  {
+   "name": "end.main",
+   "want": "{\"fields\":[{\"battle\":0x3ff0000000000000,\"done\":true,\"fieldId\":\"s1\",\"result\":{\"perPlayer\":{\"p0\":{\"killed\":0x3ff0000000000000}},\"time\":0x3fb999999999999a},\"resultSource\":\"server\",\"wait\":null},{\"battle\":null,\"done\":true,\"fieldId\":\"h1\",\"result\":{\"perPlayer\":{\"p0\":{\"bossDamage\":0x0000000000000000,\"leaked\":[]}},\"time\":0x4000000000000000},\"resultSource\":\"client\",\"wait\":null},{\"battle\":null,\"done\":false,\"fieldId\":\"c1\",\"result\":null,\"resultSource\":null,\"wait\":\"t3000\"},{\"battle\":null,\"done\":true,\"fieldId\":\"d1\",\"result\":null,\"resultSource\":null,\"wait\":null},{\"battle\":null,\"done\":false,\"fieldId\":\"n1\",\"result\":null,\"resultSource\":null,\"wait\":null}],\"finalEnding\":\"cleared\",\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x0000000000000000,\"d1\":0x0000000000000000,\"h1\":0x0000000000000000,\"s1\":0x0000000000000000},\"hp\":0x408f400000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4059000000000000}],[\"send\",\"p0\",{\"battleId\":\"b.c2\",\"fieldId\":\"h1\",\"reason\":\"cleared\",\"t\":\"b.end\"}],[\"send\",\"p0\",{\"battleId\":\"b.c2\",\"fieldId\":\"c1\",\"reason\":\"cleared\",\"t\":\"b.end\"}],[\"fieldDone\",\"s1\"],[\"fieldDone\",\"h1\"]],\"pacer\":\"null\",\"timers\":[[\"t3000\",0x40a7700000000000]]}"
+  },
+  {
+   "name": "end.guard",
+   "want": "{\"finalEnding\":\"cleared\",\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x0000000000000000,\"d1\":0x0000000000000000,\"h1\":0x0000000000000000,\"s1\":0x0000000000000000},\"hp\":0x408f400000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4059000000000000}],[\"send\",\"p0\",{\"battleId\":\"b.c2\",\"fieldId\":\"h1\",\"reason\":\"cleared\",\"t\":\"b.end\"}],[\"send\",\"p0\",{\"battleId\":\"b.c2\",\"fieldId\":\"c1\",\"reason\":\"cleared\",\"t\":\"b.end\"}],[\"fieldDone\",\"s1\"],[\"fieldDone\",\"h1\"]]}"
+  },
+  {
+   "name": "end.waitTimer",
+   "want": "{\"delay\":0x40a7700000000000,\"done\":true,\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x0000000000000000},\"hp\":0x408f400000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4059000000000000}],[\"send\",\"p0\",{\"battleId\":\"b.c2\",\"fieldId\":\"c1\",\"reason\":\"forced\",\"t\":\"b.end\"}],[\"fieldDone\",\"c1\"]],\"result\":{\"errors\":0x0000000000000000,\"killed\":0x0000000000000000,\"perPlayer\":{\"p0\":{\"bossDamage\":0x4014000000000000,\"coins\":0x0000000000000000,\"damageDealt\":0x0000000000000000,\"deaths\":0x0000000000000000,\"healingDone\":0x0000000000000000,\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":true,\"resolved\":0x0000000000000000,\"total\":0x0000000000000000,\"unitStats\":[],\"unitsEnd\":[]}},\"reason\":\"forced\",\"synthetic\":true,\"time\":0x0000000000000000,\"total\":0x0000000000000000},\"wait\":null}"
+  },
+  {
+   "name": "pool.basic",
+   "want": "{\"dedupe\":{\"at\":0x408f400000000000,\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x401c000000000000,\"s1\":0x403e000000000000},\"hp\":0x405ee00000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4045800000000000}],[\"broadcast\",{\"acked\":{\"c1\":0x401c000000000000,\"s1\":0x403e000000000000},\"hp\":0x405ee00000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4045800000000000}]]},\"first\":{\"at\":0x408f400000000000,\"key\":\"{\\\"t\\\":\\\"b.pool\\\",\\\"hp\\\":123.5,\\\"max\\\":1000,\\\"teamLp\\\":43,\\\"acked\\\":{\\\"s1\\\":30,\\\"c1\\\":7}}\",\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x401c000000000000,\"s1\":0x403e000000000000},\"hp\":0x405ee00000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4045800000000000}],[\"broadcast\",{\"acked\":{\"c1\":0x401c000000000000,\"s1\":0x403e000000000000},\"hp\":0x405ee00000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4045800000000000}]],\"timer\":null},\"force\":{\"at\":0x4093880000000000,\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x401c000000000000,\"s1\":0x403e000000000000},\"hp\":0x405ee00000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4045800000000000}],[\"broadcast\",{\"acked\":{\"c1\":0x401c000000000000,\"s1\":0x403e000000000000},\"hp\":0x405ee00000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4045800000000000}]]}}"
+  },
+  {
+   "name": "pool.rateLimit",
+   "want": "{\"late\":{\"at\":0x4091f80000000000,\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x3ff0000000000000},\"hp\":0x4089000000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4059000000000000}]]},\"scheduled\":{\"at\":0x408c200000000000,\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x3ff0000000000000},\"hp\":0x4089000000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4059000000000000}]],\"timer\":\"t150\"}}"
+  },
+  {
+   "name": "pool.nullLp",
+   "want": "{\"forced\":{\"key\":\"{\\\"t\\\":\\\"b.pool\\\",\\\"hp\\\":0,\\\"max\\\":1000,\\\"teamLp\\\":99,\\\"acked\\\":{\\\"c1\\\":2}}\",\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x4000000000000000},\"hp\":0x0000000000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4058c00000000000}]]},\"nullLp\":{\"key\":\"{\\\"t\\\":\\\"b.pool\\\",\\\"hp\\\":0,\\\"max\\\":1000,\\\"teamLp\\\":null,\\\"acked\\\":{\\\"c1\\\":2}}\",\"log\":[[\"broadcast\",{\"acked\":{\"c1\":0x4000000000000000},\"hp\":0x0000000000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":null}]]}}"
+  },
+  {
+   "name": "pool.disposed",
+   "want": "{\"at\":0x0000000000000000,\"log\":[]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "clock.full"
+  },
+  {
+   "name": "clock.wrongPhase"
+  },
+  {
+   "name": "clock.paused"
+  },
+  {
+   "name": "clock.silence"
+  },
+  {
+   "name": "clock.noRearm"
+  },
+  {
+   "name": "endCheck"
+  },
+  {
+   "name": "end.main"
+  },
+  {
+   "name": "end.waitTimer"
+  },
+  {
+   "name": "pool.basic"
+  },
+  {
+   "name": "pool.rateLimit"
+  },
+  {
+   "name": "pool.nullLp"
+  },
+  {
+   "name": "pool.disposed"
+  }
+ ]
+}

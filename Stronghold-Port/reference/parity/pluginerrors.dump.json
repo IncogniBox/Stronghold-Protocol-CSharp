@@ -1,0 +1,197 @@
+{
+ "checks": [
+  {
+   "name": "pluginerrors",
+   "out": "{\"codes\":[\"PLUGIN_STUDIO_CHANGED\",\"PLUGIN_STUDIO_TRIAL_BUSY\",\"PLUGIN_STUDIO_TRIAL_TIMEOUT\",\"PLUGIN_STUDIO_TRIAL_FAILED\",\"PLUGIN_STUDIO_TRIAL_LIMIT\",\"PLUGIN_STUDIO_CONSOLE_SCENARIO\",\"PLUGIN_STUDIO_TRIAL_SCENARIO\",\"PLUGIN_CONSENT\",\"PLUGIN_TRUST_PUBLIC\",\"PLUGIN_TRUST_PIN\",\"PLUGIN_SCRIPTS_DISABLED\",\"PLUGIN_SCRIPT_CHECK\",\"PLUGIN_SCRIPT_OVERRIDE\",\"PLUGIN_SCRIPT_CONFLICT\",\"PLUGIN_WORKER_TIMEOUT\",\"PLUGIN_WORKER_FAILED\",\"PLUGIN_WORKER_STOPPED\",\"PLUGIN_SANDBOX_UNAVAILABLE\",\"PLUGIN_SANDBOX_DISABLED\",\"PLUGIN_SANDBOX_CLASS\",\"PLUGIN_SANDBOX_HASH\",\"PLUGIN_SANDBOX_IMPORT\",\"PLUGIN_SANDBOX_SYNTAX\",\"PLUGIN_SANDBOX_LIMIT\",\"PLUGIN_SANDBOX_MATH\",\"PLUGIN_UNKNOWN\",\"PLUGIN_BLOCKED\",\"PLUGIN_DEPENDENCY\",\"PLUGIN_CONFLICT\",\"PLUGIN_RULE_CONFLICT\",\"PLUGIN_RULES\",\"PLUGIN_LIMIT\",\"PLUGIN_INCOMPATIBLE\",\"PLUGIN_BUSY\",\"PLUGIN_NO_MANIFEST\",\"PLUGIN_JSON\",\"PLUGIN_JSON_LIMIT\",\"PLUGIN_MANIFEST_SHAPE\",\"PLUGIN_MANIFEST_VERSION\",\"PLUGIN_ID\",\"PLUGIN_ID_MISMATCH\",\"PLUGIN_FIELD_UNKNOWN\",\"PLUGIN_CLASS\",\"PLUGIN_TEXT\",\"PLUGIN_LANG_CODE\",\"PLUGIN_VERSION\",\"PLUGIN_VERSIONS\",\"PLUGIN_APP\",\"PLUGIN_APP_MISMATCH\",\"PLUGIN_API\",\"PLUGIN_SCOPE\",\"PLUGIN_HOMEPAGE\",\"PLUGIN_DEPS\",\"PLUGIN_ORDER_HINTS\",\"PLUGIN_SETTING\",\"PLUGIN_SETTING_FIELD\",\"PLUGIN_PART_CLASS\",\"PLUGIN_PART_SHAPE\",\"PLUGIN_ASSET_FILE\",\"PLUGIN_THEME_URL\",\"PLUGIN_THEME_UNUSED\",\"PLUGIN_THEME_NAME\",\"PLUGIN_THEME_VALUE\",\"PLUGIN_THEME_LIMIT\",\"PLUGIN_THEME_SHAPE\",\"PLUGIN_NOTICE_SHAPE\",\"PLUGIN_NOTICE_LIMIT\",\"PLUGIN_NOTICE_TEXT\",\"PLUGIN_NOTICE_LANG\",\"PLUGIN_ENTRY\",\"PLUGIN_LANG_ONLY\",\"PLUGIN_PERMISSION\",\"PLUGIN_PERMISSION_MISSING\",\"PLUGIN_PERMISSION_UNUSED\",\"PLUGIN_EMPTY\",\"PLUGIN_FILE_LINK\",\"PLUGIN_FILE_NAME\",\"PLUGIN_FILE_TYPE\",\"PLUGIN_FILE_FRAME\",\"PLUGIN_FILE_SIZE\",\"PLUGIN_FILE_MISSING\",\"PLUGIN_FILE_OUTSIDE\",\"PLUGIN_LANG\",\"PLUGIN_LANG_FILES\",\"PLUGIN_PACK\",\"PLUGIN_ASSETS_SHAPE\",\"PLUGIN_ASSET_KEY\",\"PLUGIN_ASSET_IGNORED\",\"PLUGIN_REF\",\"PLUGIN_SPINE\",\"PLUGIN_SPINE_PAGES\",\"PLUGIN_SPINE_NOTE\",\"PLUGIN_SPINE_PARSE\",\"PLUGIN_LOCK\",\"PLUGIN_LOCK_MISSING\",\"PLUGIN_LOCK_STALE\",\"PLUGIN_DUPLICATE\",\"PLUGIN_UNREADABLE\",\"PLUGIN_REQUIRES_MISSING\",\"PLUGIN_STUDIO_PATH\",\"PLUGIN_STUDIO_SIZE\",\"PLUGIN_STUDIO_EXISTS\",\"PLUGIN_STUDIO_TEMPLATE\",\"PLUGIN_STUDIO_TARGET\",\"PLUGIN_STUDIO_FILE_KIND\",\"PLUGIN_STUDIO_REQUEST\",\"PLUGIN_STUDIO_KEY\",\"PLUGIN_STUDIO_IN_USE\",\"PLUGIN_STUDIO_REMOVE\",\"PLUGIN_CONTENT_FILE\",\"PLUGIN_CONTENT_FORMAT\",\"PLUGIN_CONTENT_PERMISSION\",\"PLUGIN_DATA_LIMIT\",\"PLUGIN_DATA_NUMBER\",\"PLUGIN_DATA_TYPE\",\"PLUGIN_DATA_PATH\",\"PLUGIN_DATA_BOUND\",\"PLUGIN_DATA_REQUIRED\",\"PLUGIN_BOSS_CENTRE_DEPLOYABLE\",\"PLUGIN_DATA_REFERENCE\",\"PLUGIN_DATA_PAIR\",\"PLUGIN_PATCH_OP\",\"PLUGIN_PATCH_PATH\",\"PLUGIN_PATCH_TYPE\",\"PLUGIN_PATCH_SETTING\",\"PLUGIN_PATCH_OVERRIDE\",\"PLUGIN_RECORD_EXISTS\",\"PLUGIN_RECORD_DELETE\",\"PLUGIN_RECORD_ID\",\"PLUGIN_RECORD_HIDDEN\",\"PLUGIN_RECORD_PAIR\",\"PLUGIN_RECORD_ART\",\"PLUGIN_RECORD_ORIGIN\",\"PLUGIN_RECORD_TYPE\",\"PLUGIN_RECORD_SKILLS\",\"PLUGIN_KIT_REF\",\"PLUGIN_SKILL_SPEC\",\"PLUGIN_EFFECT_REF\",\"PLUGIN_I18N\",\"PLUGIN_UI_SLOTS\",\"PLUGIN_UI_NO_SLOT\",\"PLUGIN_SLOT\",\"PLUGIN_UI_SLOT_SHARED\",\"PLUGIN_RATE\",\"PLUGIN_STORAGE\",\"PLUGIN_INTENT\",\"PLUGIN_SHAPE\",\"PLUGIN_OFFER_REFERENCE\",\"PLUGIN_OFFER_SHAPE\",\"PLUGIN_OFFER_ROUNDS\",\"PLUGIN_DSL_SHAPE\",\"PLUGIN_DSL_VERSION\",\"PLUGIN_DSL_PLUGIN_ID\",\"PLUGIN_DSL_BUDGET\",\"PLUGIN_DSL_LOOP\",\"PLUGIN_DSL_TRIGGER\",\"PLUGIN_DSL_CONDITION\",\"PLUGIN_DSL_ACTION\",\"PLUGIN_DSL_TARGET\",\"PLUGIN_DSL_EVERY\",\"PLUGIN_DSL_NUMBER\",\"PLUGIN_DSL_DIV0\",\"PLUGIN_DSL_VALUE\",\"PLUGIN_DSL_SKILL\",\"PLUGIN_DSL_META\",\"PLUGIN_DSL_TALENT\",\"PLUGIN_CATALOG_SHAPE\",\"PLUGIN_CATALOG_URL\",\"PLUGIN_CATALOG_HASH\",\"PLUGIN_CATALOG_ID\",\"PLUGIN_CATALOG_FIELD\",\"PLUGIN_CATALOG_SIZE\",\"PLUGIN_CATALOG_FETCH\",\"PLUGIN_INSTALL_URL\",\"PLUGIN_INSTALL_HASH\",\"PLUGIN_INSTALL_SIZE\",\"PLUGIN_INSTALL_TIMEOUT\",\"PLUGIN_INSTALL_FETCH\",\"PLUGIN_INSTALL_REDIRECT\",\"PLUGIN_INSTALL_ZIP\",\"PLUGIN_INSTALL_CHECK\",\"PLUGIN_INSTALL_EXISTS\",\"PLUGIN_FORGE_INPUT\",\"PLUGIN_FORGE_ZIP\",\"PLUGIN_FORGE_JSON\",\"PLUGIN_FORGE_ID\",\"PLUGIN_FORGE_EXISTS\",\"PLUGIN_FORGE_MOUNT\",\"PLUGIN_FORGE_PANEL_SCRIPT\",\"PLUGIN_FORGE_SCRIPT\",\"PLUGIN_INVALID\"],\"errorLang\":[\"zh\",\"zh\",\"en\",\"zh\",\"zh\",\"en\",\"en\",\"zh\"],\"fillText\":[\"x 3\",\"x \",\"1, x, 2\",\"{\\\"k\\\":1,\\\"s\\\":\\\"v\\\"}\",\"no placeholders\",\"true\",\"version: semver\",\"\"],\"isCode\":[true,true,false,false,false,false],\"issuesOf\":[[],[{\"code\":\"PLUGIN_INVALID\",\"level\":\"problem\",\"params\":{\"detail\":\"a\"},\"text\":\"a\"},{\"code\":\"PLUGIN_INVALID\",\"level\":\"warning\",\"params\":{\"detail\":\"b\"},\"text\":\"b\"}],[{\"code\":\"PLUGIN_X\",\"level\":\"problem\",\"text\":\"a\"}],[{\"code\":\"PLUGIN_INVALID\",\"level\":\"warning\",\"params\":{\"detail\":\"b\"},\"text\":\"b\"}],[],[]],\"lists\":[{\"issues\":[],\"problems\":[],\"warnings\":[]},{\"issues\":[{\"code\":\"PLUGIN_VERSION\",\"level\":\"problem\",\"params\":{},\"text\":\"a\"}],\"problems\":[\"a\"],\"warnings\":[]},{\"issues\":[{\"code\":\"PLUGIN_VERSION\",\"level\":\"problem\",\"params\":{},\"text\":\"a\"},{\"code\":\"PLUGIN_TEXT\",\"level\":\"warning\",\"params\":{},\"text\":\"b\"}],\"problems\":[\"a\"],\"warnings\":[\"b\"]},{\"issues\":[{\"code\":\"PLUGIN_INVALID\",\"level\":\"problem\",\"params\":{\"detail\":\"p1\"},\"text\":\"p1\"},{\"code\":\"PLUGIN_INVALID\",\"level\":\"warning\",\"params\":{\"detail\":\"w1\"},\"text\":\"w1\"}],\"problems\":[\"p1\"],\"warnings\":[\"w1\"]},{\"issues\":[{\"code\":\"PLUGIN_X\",\"level\":\"problem\",\"text\":\"p1\"},{\"code\":\"PLUGIN_Y\",\"level\":\"warning\",\"text\":\"w1\"}],\"problems\":[\"p1\"],\"warnings\":[\"w1\"]},{\"issues\":[],\"problems\":[],\"warnings\":[]},{\"issues\":[{\"code\":\"PLUGIN_INVALID\",\"level\":\"problem\",\"params\":{\"detail\":\"p1\"},\"text\":\"p1\"}],\"problems\":[\"p1\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"version\"],\"code\":\"PLUGIN_VERSION\",\"level\":\"problem\",\"params\":{},\"text\":\"bad version\"},{\"code\":\"PLUGIN_INVALID\",\"level\":\"problem\",\"params\":{\"detail\":\"p2\"},\"text\":\"p2\"},{\"code\":\"PLUGIN_INVALID\",\"level\":\"warning\",\"params\":{\"detail\":\"w2\"},\"text\":\"w2\"}],\"problems\":[\"bad version\",\"p2\"],\"warnings\":[\"w2\"]}],\"make\":[{\"at\":[\"version\"],\"code\":\"PLUGIN_VERSION\",\"level\":\"problem\",\"params\":{\"need\":\"semver\"},\"text\":\"bad version\"},{\"code\":\"PLUGIN_TEXT\",\"file\":\"plugin.json\",\"level\":\"warning\",\"params\":{\"max\":0x4069000000000000},\"text\":\"text too long\"},{\"code\":\"PLUGIN_INVALID\",\"level\":\"problem\",\"params\":{\"code\":\"NOPE_CODE\",\"detail\":\"unknown\"},\"text\":\"unknown\"},{\"code\":\"PLUGIN_ID\",\"level\":\"warning\",\"params\":{},\"text\":\"5\"},{\"code\":\"PLUGIN_ID\",\"level\":\"problem\",\"params\":{},\"text\":\"x\"},{\"at\":[\"5\",\"a\"],\"code\":\"PLUGIN_ID\",\"level\":\"problem\",\"params\":{},\"text\":\"x\"},{\"at\":[\"api\"],\"code\":\"PLUGIN_API\",\"level\":\"problem\",\"params\":{},\"text\":\"api\"}],\"where\":[\"a.b\",\"f\",\"f\",\"\",\"x\",\"g\"]}",
+   "spec": {
+    "make": [
+     [
+      "problem",
+      "PLUGIN_VERSION",
+      "bad version",
+      {
+       "at": [
+        "version"
+       ],
+       "need": "semver"
+      }
+     ],
+     [
+      "warning",
+      "PLUGIN_TEXT",
+      "text too long",
+      {
+       "file": "plugin.json",
+       "max": 200
+      }
+     ],
+     [
+      "problem",
+      "NOPE_CODE",
+      "unknown",
+      {
+       "detail": "x",
+       "at": []
+      }
+     ],
+     [
+      "warning",
+      "PLUGIN_ID",
+      5,
+      null
+     ],
+     [
+      "problem",
+      "PLUGIN_ID",
+      "x",
+      "not an object"
+     ],
+     [
+      "problem",
+      "PLUGIN_ID",
+      "x",
+      {
+       "at": [
+        5,
+        "a"
+       ],
+       "file": ""
+      }
+     ],
+     [
+      "problem",
+      "PLUGIN_API",
+      "api",
+      {
+       "at": [
+        "api"
+       ]
+      }
+     ]
+    ],
+    "issuesOf": [
+     null,
+     {
+      "problems": [
+       "a"
+      ],
+      "warnings": [
+       "b"
+      ]
+     },
+     {
+      "problems": [
+       "a"
+      ],
+      "warnings": [],
+      "issues": [
+       {
+        "level": "problem",
+        "code": "PLUGIN_X",
+        "text": "a"
+       }
+      ]
+     },
+     {
+      "problems": [],
+      "warnings": [
+       "b"
+      ],
+      "issues": []
+     },
+     {
+      "problems": "x",
+      "issues": "y"
+     },
+     {
+      "issues": []
+     }
+    ],
+    "fill": [
+     [
+      "{a} {b}",
+      {
+       "a": "x",
+       "b": 3
+      }
+     ],
+     [
+      "{a} {b}",
+      {
+       "a": "x"
+      }
+     ],
+     [
+      "{a}",
+      {
+       "a": [
+        1,
+        "x",
+        [
+         2
+        ]
+       ]
+      }
+     ],
+     [
+      "{a}",
+      {
+       "a": {
+        "k": 1,
+        "s": "v"
+       }
+      }
+     ],
+     [
+      "no placeholders",
+      null
+     ],
+     [
+      "{n}",
+      {
+       "n": true
+      }
+     ],
+     [
+      "{where}: {need}",
+      {
+       "where": "version",
+       "need": "semver"
+      }
+     ],
+     [
+      "{a}",
+      {
+       "a": null
+      }
+     ]
+    ],
+    "where": [
+     {
+      "at": [
+       "a",
+       "b"
+      ]
+     },
+     {
+      "at": [],
+      "file": "f"
+     },
+     {
+      "file": "f"
+     },
+     {},
+     {
+      "at": [
+       "x"
+      ]
+     },
+     {
+      "at": null,
+      "file": "g"
+     }
+    ]
+   }
+  }
+ ]
+}

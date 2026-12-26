@@ -1,0 +1,512 @@
+{
+ "checks": [
+  {
+   "name": "vxsr.unitKey",
+   "out": "{\"keys\":[\"char_2_a\",\"char_2\",\"char_1\",null,null]}",
+   "spec": {
+    "idx": {
+     "units": {
+      "char_1": {
+       "kind": "operator",
+       "skills": {
+        "sk_a": {
+         "skillId": "sk_a",
+         "index": 0
+        },
+        "sk_b": {
+         "skillId": "sk_b",
+         "index": 1
+        }
+       }
+      },
+      "char_2": {
+       "kind": "operator",
+       "skills": {
+        "sk_c": {
+         "skillId": "sk_c"
+        }
+       }
+      },
+      "char_2_a": {
+       "kind": "token",
+       "skills": {
+        "sktok_only": {
+         "skillId": "sktok_only"
+        }
+       }
+      },
+      "char_enemy": {
+       "kind": "enemy",
+       "skills": {}
+      },
+      "plugin:my-mod:unit1": {
+       "kind": "operator",
+       "skills": {
+        "sk_p": {
+         "skillId": "sk_p"
+        }
+       }
+      },
+      "char_3": {
+       "kind": "token",
+       "skills": {
+        "a": {},
+        "b": {}
+       }
+      }
+     },
+     "skills": {
+      "sk_global": {
+       "skillId": "sk_global"
+      }
+     },
+     "pluginUnits": {
+      "char_pm": "plugin:my-mod:unit1"
+     }
+    },
+    "cases": [
+     {
+      "label": "array",
+      "cands": [
+       "nope",
+       "char_2_a",
+       null,
+       5
+      ]
+     },
+     {
+      "label": "suffix",
+      "cands": [
+       "char_2_1"
+      ]
+     },
+     {
+      "label": "single",
+      "cands": "char_1"
+     },
+     {
+      "label": "none",
+      "cands": [
+       "zzz"
+      ]
+     },
+     {
+      "label": "empty",
+      "cands": null
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxsr.ids",
+   "out": "{\"ids\":[[\"sk_a\",\"sk_a[2]\"],[\"sk_b\"],[\"sk_a[2]\",\"sk_a\"],[],[]]}",
+   "spec": {
+    "recs": [
+     {
+      "prefabId": "SK_A",
+      "skillId": "sk_a[2]"
+     },
+     {
+      "prefabId": null,
+      "skillId": "Sk_B"
+     },
+     {
+      "prefabId": "sk_a[2]",
+      "skillId": "sk_a"
+     },
+     {
+      "skillId": null
+     },
+     null
+    ]
+   }
+  },
+  {
+   "name": "vxsr.records",
+   "out": "{\"records\":[{\"index\":0x4000000000000000,\"skillId\":\"sktok_2\",\"skillType\":\"MANUAL\"},{\"duration\":0x4014000000000000,\"durationType\":null,\"skillId\":\"sktok_1\",\"skillType\":\"MANUAL\",\"spType\":null},{\"skillId\":\"sktok_1\"},{\"index\":0x3ff0000000000000,\"skillId\":\"b\"},{\"index\":0x4000000000000000,\"skillId\":\"c\"},{\"skillId\":\"c\"},{\"index\":0x3ff0000000000000,\"isDefault\":true},null],\"tokens\":[{\"index\":0x4000000000000000,\"skillId\":\"sktok_2\",\"skillType\":\"MANUAL\"},{\"duration\":0x4014000000000000,\"durationType\":null,\"skillId\":\"sktok_1\",\"skillType\":\"MANUAL\",\"spType\":null},null]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "token-index",
+      "rec": {
+       "variants": {
+        "owner1": {
+         "skill": {
+          "skillType": "MANUAL",
+          "index": 1,
+          "skillId": "sktok_1",
+          "duration": 5
+         },
+         "bySkill": {
+          "2": {
+           "skill": {
+            "skillType": "MANUAL",
+            "index": 2,
+            "skillId": "sktok_2"
+           }
+          }
+         }
+        },
+        "owner2": {
+         "skill": {
+          "skillType": "MANUAL",
+          "index": 1,
+          "skillId": "sktok_1",
+          "duration": 7
+         }
+        }
+       },
+       "skill": {
+        "skillId": "sktok_1",
+        "duration": 9
+       }
+      },
+      "index": 2
+     },
+     {
+      "label": "token-noidx",
+      "rec": {
+       "variants": {
+        "owner1": {
+         "skill": {
+          "skillType": "MANUAL",
+          "index": 1,
+          "skillId": "sktok_1",
+          "duration": 5
+         },
+         "bySkill": {
+          "2": {
+           "skill": {
+            "skillType": "MANUAL",
+            "index": 2,
+            "skillId": "sktok_2"
+           }
+          }
+         }
+        },
+        "owner2": {
+         "skill": {
+          "skillType": "MANUAL",
+          "index": 1,
+          "skillId": "sktok_1",
+          "duration": 7
+         }
+        }
+       },
+       "skill": {
+        "skillId": "sktok_1",
+        "duration": 9
+       }
+      }
+     },
+     {
+      "label": "token-miss",
+      "rec": {
+       "variants": {
+        "o": {
+         "skill": {
+          "skillType": "MANUAL",
+          "index": 0,
+          "skillId": "other"
+         }
+        }
+       },
+       "skill": {
+        "skillId": "sktok_1"
+       }
+      },
+      "index": 1
+     },
+     {
+      "label": "list",
+      "rec": {
+       "skills": [
+        {
+         "index": 0,
+         "skillId": "a"
+        },
+        {
+         "index": 1,
+         "skillId": "b"
+        }
+       ]
+      },
+      "index": 1
+     },
+     {
+      "label": "skill",
+      "rec": {
+       "skill": {
+        "index": 2,
+        "skillId": "c"
+       }
+      },
+      "index": 2
+     },
+     {
+      "label": "skill-noindex",
+      "rec": {
+       "skill": {
+        "skillId": "c"
+       }
+      },
+      "index": 0
+     },
+     {
+      "label": "default",
+      "rec": {
+       "skills": [
+        {
+         "index": 0
+        },
+        {
+         "index": 1,
+         "isDefault": true
+        }
+       ]
+      }
+     },
+     {
+      "label": "none",
+      "rec": null,
+      "index": 0
+     }
+    ]
+   }
+  },
+  {
+   "name": "vxsr.resolve",
+   "out": "{\"resolves\":[{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_1\",\"via\":null},{\"reason\":null,\"skill\":{\"index\":0x3ff0000000000000,\"skillId\":\"sk_b\"},\"skillId\":\"sk_b\",\"unitKey\":\"char_1\",\"via\":\"record\"},{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"plugin:my-mod:unit1\",\"via\":null},{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_2\",\"via\":null},{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_2\",\"via\":null},{\"reason\":\"no-unit\",\"skill\":null,\"skillId\":null,\"unitKey\":null,\"via\":null},{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_1\",\"via\":null},{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_1\",\"via\":null},{\"reason\":null,\"skill\":{\"skillId\":\"sktok_only\"},\"skillId\":\"sktok_only\",\"unitKey\":\"char_2_a\",\"via\":\"only\"},{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_2\",\"via\":null},{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_2\",\"via\":null},{\"reason\":null,\"skill\":{\"skillId\":\"sktok_only\"},\"skillId\":\"sktok_only\",\"unitKey\":\"char_2_a\",\"via\":\"only\"},{\"reason\":\"token-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_3\",\"via\":null},{\"reason\":\"enemy-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_enemy\",\"via\":null},{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_2\",\"via\":null},{\"reason\":\"no-skill\",\"skill\":null,\"skillId\":null,\"unitKey\":\"char_2\",\"via\":null}]}",
+   "spec": {
+    "idx": {
+     "units": {
+      "char_1": {
+       "kind": "operator",
+       "skills": {
+        "sk_a": {
+         "skillId": "sk_a",
+         "index": 0
+        },
+        "sk_b": {
+         "skillId": "sk_b",
+         "index": 1
+        }
+       }
+      },
+      "char_2": {
+       "kind": "operator",
+       "skills": {
+        "sk_c": {
+         "skillId": "sk_c"
+        }
+       }
+      },
+      "char_2_a": {
+       "kind": "token",
+       "skills": {
+        "sktok_only": {
+         "skillId": "sktok_only"
+        }
+       }
+      },
+      "char_enemy": {
+       "kind": "enemy",
+       "skills": {}
+      },
+      "plugin:my-mod:unit1": {
+       "kind": "operator",
+       "skills": {
+        "sk_p": {
+         "skillId": "sk_p"
+        }
+       }
+      },
+      "char_3": {
+       "kind": "token",
+       "skills": {
+        "a": {},
+        "b": {}
+       }
+      }
+     },
+     "skills": {
+      "sk_global": {
+       "skillId": "sk_global"
+      }
+     },
+     "pluginUnits": {
+      "char_pm": "plugin:my-mod:unit1"
+     }
+    },
+    "cases": [
+     {
+      "label": "by-fx-unit",
+      "rec": {
+       "fx": {
+        "unit": "char_1"
+       },
+       "skills": [
+        {
+         "index": 0,
+         "skillId": "sk_a"
+        }
+       ]
+      },
+      "info": {}
+     },
+     {
+      "label": "by-fx-unit-index",
+      "rec": {
+       "fx": {
+        "unit": "char_1"
+       },
+       "skills": [
+        {
+         "index": 1,
+         "prefabId": "sk_b"
+        }
+       ]
+      },
+      "info": {
+       "diy": {
+        "skillIndex": 1
+       }
+      }
+     },
+     {
+      "label": "plugin-unit",
+      "rec": {
+       "charId": "char_pm"
+      },
+      "info": {}
+     },
+     {
+      "label": "explicit-key",
+      "rec": null,
+      "info": {},
+      "unitKey": "char_2"
+     },
+     {
+      "label": "candidates",
+      "rec": {
+       "charId": "char_2"
+      },
+      "info": {
+       "diy": {
+        "charId": "char_2"
+       }
+      }
+     },
+     {
+      "label": "no-unit",
+      "rec": null,
+      "info": {}
+     },
+     {
+      "label": "mapping-slot",
+      "rec": {
+       "fx": {
+        "unit": "char_1",
+        "skills": {
+         "0": "sk_global"
+        }
+       },
+       "skills": [
+        {
+         "index": 0
+        }
+       ]
+      },
+      "info": {}
+     },
+     {
+      "label": "mapping-id",
+      "rec": {
+       "fx": {
+        "unit": "char_1",
+        "skills": {
+         "sk_b": "sk_b"
+        }
+       },
+       "skills": [
+        {
+         "index": 5,
+         "skillId": "sk_b"
+        }
+       ]
+      },
+      "info": {}
+     },
+     {
+      "label": "token-skill",
+      "rec": null,
+      "info": {
+       "tokenSkill": "sktok_only"
+      },
+      "unitKey": "char_2_a"
+     },
+     {
+      "label": "record-id",
+      "rec": {
+       "skills": [
+        {
+         "index": 0,
+         "skillId": "sk_c"
+        }
+       ]
+      },
+      "info": {},
+      "unitKey": "char_2"
+     },
+     {
+      "label": "name",
+      "rec": null,
+      "info": {
+       "diy": {
+        "skillIndex": 0
+       }
+      },
+      "unitKey": "char_2"
+     },
+     {
+      "label": "token-only",
+      "rec": null,
+      "info": {},
+      "unitKey": "char_2_a"
+     },
+     {
+      "label": "token-many",
+      "rec": null,
+      "info": {},
+      "unitKey": "char_3"
+     },
+     {
+      "label": "enemy",
+      "rec": null,
+      "info": {},
+      "unitKey": "char_enemy"
+     },
+     {
+      "label": "not-in-index",
+      "rec": {
+       "skills": [
+        {
+         "index": 0,
+         "skillId": "sk_missing"
+        }
+       ]
+      },
+      "info": {},
+      "unitKey": "char_2"
+     },
+     {
+      "label": "no-skill",
+      "rec": null,
+      "info": {},
+      "unitKey": "char_2"
+     }
+    ]
+   }
+  }
+ ]
+}

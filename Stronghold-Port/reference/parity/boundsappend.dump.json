@@ -1,0 +1,421 @@
+{
+ "checks": [
+  {
+   "name": "boundsappend",
+   "out": "{\"cases\":[{\"drop\":false,\"muts\":[],\"name\":\"clean\",\"out\":\"[]\"},{\"drop\":false,\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\",\"bb\",\"atk\"],\"value\":0x41cdcd6500000000}],\"name\":\"bb atk huge\",\"out\":\"[[\\\"chess.chess_char_1_01_a.skill.bb.atk\\\",\\\"黑板 atk 的值 1000000000 超过上限 300（原版最大 30）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\",\"bb\",\"atk\"],\"value\":0xc1cdcd6500000000}],\"name\":\"bb atk negative\",\"out\":\"[[\\\"chess.chess_char_1_01_a.skill.bb.atk\\\",\\\"黑板 atk 的值 -1000000000 超过上限 300（原版最大 30）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\",\"bb\",\"interval\"],\"value\":0x3f1a36e2eb1c432d}],\"name\":\"bb interval tiny\",\"out\":\"[[\\\"chess.chess_char_1_01_a.skill.bb.interval\\\",\\\"黑板 interval 的值 0.0001 低于最小步长 0.003（原版最小正值 0.03）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\",\"bb\",\"interval\"],\"value\":0x3f9eb851eb851eb8}],\"name\":\"bb interval official\",\"out\":\"[]\"},{\"drop\":false,\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\",\"bb\",\"zzz_unknown\"],\"value\":0x4050400000000000}],\"name\":\"bb unknown 65\",\"out\":\"[[\\\"chess.chess_char_1_01_a.skill.bb.zzz_unknown\\\",\\\"黑板 zzz_unknown 的值 65 超过上限 64（原版没有这个键）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\",\"bb\",\"zzz_unknown\"],\"value\":0x4050000000000000}],\"name\":\"bb unknown 64\",\"out\":\"[]\"},{\"drop\":false,\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\",\"spCost\"],\"value\":0x41cdcd6500000000}],\"name\":\"field spCost\",\"out\":\"[[\\\"chess.chess_char_1_01_a.skill.spCost\\\",\\\"字段 skill.spCost 的值 1000000000 超过上限 1200（原版最大 120）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"enemies\",\"enemy_1045_hammer\",\"sp\",\"maxSp\"],\"value\":0x41cdcd6500000000}],\"name\":\"enemy sp maxSp\",\"out\":\"[[\\\"enemies.enemy_1045_hammer.sp.maxSp\\\",\\\"字段 enemy.sp.maxSp 的值 1000000000 超过上限 550（原版最大 55）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\",\"bb\",\"z1\"],\"value\":0x41cdcd6500000000}],\"name\":\"skill bb array\",\"out\":\"[[\\\"chess.chess_char_1_01_a.skill.bb.z1\\\",\\\"黑板 z1 的值 1000000000 超过上限 64（原版没有这个键）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"config\",\"economy\",\"rewardOffer\",\"count\"],\"value\":0x401c000000000000}],\"name\":\"offer count 7\",\"out\":\"[[\\\"config.economy.rewardOffer.count\\\",\\\"字段 config.economy.rewardOffer.count 的值 7 不是 1 到 6 的整数（一次招募最多显示 6 个）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"config\",\"economy\",\"rewardOffer\",\"count\"],\"value\":0x0000000000000000}],\"name\":\"offer count 0\",\"out\":\"[[\\\"config.economy.rewardOffer.count\\\",\\\"字段 config.economy.rewardOffer.count 的值 0 不是 1 到 6 的整数（一次招募最多显示 6 个）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"config\",\"economy\",\"rewardOffer\",\"count\"],\"value\":0x4018000000000000}],\"name\":\"offer count 6\",\"out\":\"[]\"},{\"drop\":false,\"muts\":[{\"path\":[\"config\",\"economy\",\"rewardOffer\",\"count\"],\"value\":0x3ff8000000000000}],\"name\":\"offer count fraction\",\"out\":\"[[\\\"config.economy.rewardOffer.count\\\",\\\"字段 config.economy.rewardOffer.count 的值 1.5 不是 1 到 6 的整数（一次招募最多显示 6 个）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"config\",\"economy\",\"rewardOffer\",\"count\"],\"value\":null}],\"name\":\"offer count null\",\"out\":\"[[\\\"config.economy.rewardOffer.count\\\",\\\"字段 config.economy.rewardOffer.count 的值 null 不是 1 到 6 的整数（一次招募最多显示 6 个）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"factions\",\"generation\",\"maxReplacedEnemyCount\"],\"value\":0x4049800000000000}],\"name\":\"faction replaced 51\",\"out\":\"[[\\\"factions.generation.maxReplacedEnemyCount\\\",\\\"字段 factions.generation.maxReplacedEnemyCount 的值 51 超过上限 50（原版最大 5）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"factions\",\"generation\",\"maxReplacedEnemyCount\"],\"value\":0x4049000000000000}],\"name\":\"faction replaced 50\",\"out\":\"[]\"},{\"drop\":false,\"muts\":[{\"path\":[\"factions\",\"generation\",\"maxReplacedEnemyCount\"],\"value\":0x41cdcd6500000000}],\"name\":\"faction replaced huge\",\"out\":\"[[\\\"factions.generation.maxReplacedEnemyCount\\\",\\\"字段 factions.generation.maxReplacedEnemyCount 的值 1000000000 超过上限 50（原版最大 5）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"factions\",\"generation\",\"specialEnemyNum\"],\"value\":0x41cdcd6500000000}],\"name\":\"faction specialEnemyNum huge\",\"out\":\"[[\\\"factions.generation.specialEnemyNum\\\",\\\"字段 factions.generation.specialEnemyNum 的值 1000000000 超过上限 64（原版最大 3）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"factions\",\"generation\",\"typeSlots\",\"FLY\"],\"value\":0x41cdcd6500000000}],\"name\":\"faction typeSlots\",\"out\":\"[[\\\"factions.generation.typeSlots.FLY\\\",\\\"字段 factions.generation.typeSlots 的值 1000000000 超过上限 64（原版最大 3）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"factions\",\"types\",\"SPECIAL\",\"count\"],\"value\":0x41cdcd6500000000}],\"name\":\"faction type count\",\"out\":\"[[\\\"factions.types.SPECIAL.count\\\",\\\"字段 factions.types.count 的值 1000000000 超过上限 64（原版最大 3）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"factions\",\"types\",\"SPECIAL\",\"weight\"],\"value\":0x41cdcd6500000000}],\"name\":\"faction type weight\",\"out\":\"[[\\\"factions.types.SPECIAL.weight\\\",\\\"字段 factions.types.weight 的值 1000000000 超过上限 64（原版最大 3）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"factions\",\"entries\",\"enemy_1005_yokai_3\",\"weight\"],\"value\":0x41cdcd6500000000}],\"name\":\"faction entry weight\",\"out\":\"[[\\\"factions.entries.enemy_1005_yokai_3.weight\\\",\\\"字段 factions.entries.weight 的值 1000000000 超过上限 150（原版最大 15）\\\",\\\"PLUGIN_DATA_BOUND\\\"]]\"},{\"drop\":false,\"muts\":[{\"path\":[\"factions\",\"entries\",\"enemy_1005_yokai_3\",\"weight\"],\"value\":\"9\"}],\"name\":\"faction entry weight string\",\"out\":\"[]\"},{\"drop\":true,\"muts\":[],\"name\":\"no tables\",\"out\":\"[]\"}],\"ranges\":[{\"key\":\"atk\",\"out\":\"{\\\"max\\\":0x4072c00000000000,\\\"min\\\":0xc072c00000000000,\\\"officialMax\\\":0x403e000000000000,\\\"positiveMin\\\":0x0000000000000000}\"},{\"key\":\"interval\",\"out\":\"{\\\"max\\\":0x4072c00000000000,\\\"min\\\":0xc072c00000000000,\\\"officialMax\\\":0x403e000000000000,\\\"positiveMin\\\":0x3f689374bc6a7efa}\"},{\"key\":\"cost\",\"out\":\"{\\\"max\\\":0x4061800000000000,\\\"min\\\":0xc061800000000000,\\\"officialMax\\\":0x402c000000000000,\\\"positiveMin\\\":0x3fb999999999999a}\"},{\"key\":\"coin_cnt\",\"out\":\"{\\\"max\\\":0x4081300000000000,\\\"min\\\":0xc081300000000000,\\\"officialMax\\\":0x404b800000000000,\\\"positiveMin\\\":0x4000000000000000}\"},{\"key\":\"period\",\"out\":\"{\\\"max\\\":0x4050000000000000,\\\"min\\\":0xc050000000000000,\\\"officialMax\\\":0x0000000000000000,\\\"positiveMin\\\":0x3f6b4e81b4e81b4e}\"},{\"key\":\"none_key\",\"out\":\"{\\\"max\\\":0x4050000000000000,\\\"min\\\":0xc050000000000000,\\\"officialMax\\\":0x0000000000000000,\\\"positiveMin\\\":0x0000000000000000}\"}]}",
+   "spec": {
+    "cases": [
+     {
+      "name": "clean",
+      "muts": [],
+      "drop": false,
+      "out": "[]"
+     },
+     {
+      "name": "bb atk huge",
+      "muts": [
+       {
+        "path": [
+         "chess",
+         "chess_char_1_01_a",
+         "skill",
+         "bb",
+         "atk"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"chess.chess_char_1_01_a.skill.bb.atk\",\"黑板 atk 的值 1000000000 超过上限 300（原版最大 30）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "bb atk negative",
+      "muts": [
+       {
+        "path": [
+         "chess",
+         "chess_char_1_01_a",
+         "skill",
+         "bb",
+         "atk"
+        ],
+        "value": -1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"chess.chess_char_1_01_a.skill.bb.atk\",\"黑板 atk 的值 -1000000000 超过上限 300（原版最大 30）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "bb interval tiny",
+      "muts": [
+       {
+        "path": [
+         "chess",
+         "chess_char_1_01_a",
+         "skill",
+         "bb",
+         "interval"
+        ],
+        "value": 0.0001
+       }
+      ],
+      "drop": false,
+      "out": "[[\"chess.chess_char_1_01_a.skill.bb.interval\",\"黑板 interval 的值 0.0001 低于最小步长 0.003（原版最小正值 0.03）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "bb interval official",
+      "muts": [
+       {
+        "path": [
+         "chess",
+         "chess_char_1_01_a",
+         "skill",
+         "bb",
+         "interval"
+        ],
+        "value": 0.03
+       }
+      ],
+      "drop": false,
+      "out": "[]"
+     },
+     {
+      "name": "bb unknown 65",
+      "muts": [
+       {
+        "path": [
+         "chess",
+         "chess_char_1_01_a",
+         "skill",
+         "bb",
+         "zzz_unknown"
+        ],
+        "value": 65
+       }
+      ],
+      "drop": false,
+      "out": "[[\"chess.chess_char_1_01_a.skill.bb.zzz_unknown\",\"黑板 zzz_unknown 的值 65 超过上限 64（原版没有这个键）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "bb unknown 64",
+      "muts": [
+       {
+        "path": [
+         "chess",
+         "chess_char_1_01_a",
+         "skill",
+         "bb",
+         "zzz_unknown"
+        ],
+        "value": 64
+       }
+      ],
+      "drop": false,
+      "out": "[]"
+     },
+     {
+      "name": "field spCost",
+      "muts": [
+       {
+        "path": [
+         "chess",
+         "chess_char_1_01_a",
+         "skill",
+         "spCost"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"chess.chess_char_1_01_a.skill.spCost\",\"字段 skill.spCost 的值 1000000000 超过上限 1200（原版最大 120）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "enemy sp maxSp",
+      "muts": [
+       {
+        "path": [
+         "enemies",
+         "enemy_1045_hammer",
+         "sp",
+         "maxSp"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"enemies.enemy_1045_hammer.sp.maxSp\",\"字段 enemy.sp.maxSp 的值 1000000000 超过上限 550（原版最大 55）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "skill bb array",
+      "muts": [
+       {
+        "path": [
+         "chess",
+         "chess_char_1_01_a",
+         "skill",
+         "bb",
+         "z1"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"chess.chess_char_1_01_a.skill.bb.z1\",\"黑板 z1 的值 1000000000 超过上限 64（原版没有这个键）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "offer count 7",
+      "muts": [
+       {
+        "path": [
+         "config",
+         "economy",
+         "rewardOffer",
+         "count"
+        ],
+        "value": 7
+       }
+      ],
+      "drop": false,
+      "out": "[[\"config.economy.rewardOffer.count\",\"字段 config.economy.rewardOffer.count 的值 7 不是 1 到 6 的整数（一次招募最多显示 6 个）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "offer count 0",
+      "muts": [
+       {
+        "path": [
+         "config",
+         "economy",
+         "rewardOffer",
+         "count"
+        ],
+        "value": 0
+       }
+      ],
+      "drop": false,
+      "out": "[[\"config.economy.rewardOffer.count\",\"字段 config.economy.rewardOffer.count 的值 0 不是 1 到 6 的整数（一次招募最多显示 6 个）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "offer count 6",
+      "muts": [
+       {
+        "path": [
+         "config",
+         "economy",
+         "rewardOffer",
+         "count"
+        ],
+        "value": 6
+       }
+      ],
+      "drop": false,
+      "out": "[]"
+     },
+     {
+      "name": "offer count fraction",
+      "muts": [
+       {
+        "path": [
+         "config",
+         "economy",
+         "rewardOffer",
+         "count"
+        ],
+        "value": 1.5
+       }
+      ],
+      "drop": false,
+      "out": "[[\"config.economy.rewardOffer.count\",\"字段 config.economy.rewardOffer.count 的值 1.5 不是 1 到 6 的整数（一次招募最多显示 6 个）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "offer count null",
+      "muts": [
+       {
+        "path": [
+         "config",
+         "economy",
+         "rewardOffer",
+         "count"
+        ],
+        "value": null
+       }
+      ],
+      "drop": false,
+      "out": "[[\"config.economy.rewardOffer.count\",\"字段 config.economy.rewardOffer.count 的值 null 不是 1 到 6 的整数（一次招募最多显示 6 个）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "faction replaced 51",
+      "muts": [
+       {
+        "path": [
+         "factions",
+         "generation",
+         "maxReplacedEnemyCount"
+        ],
+        "value": 51
+       }
+      ],
+      "drop": false,
+      "out": "[[\"factions.generation.maxReplacedEnemyCount\",\"字段 factions.generation.maxReplacedEnemyCount 的值 51 超过上限 50（原版最大 5）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "faction replaced 50",
+      "muts": [
+       {
+        "path": [
+         "factions",
+         "generation",
+         "maxReplacedEnemyCount"
+        ],
+        "value": 50
+       }
+      ],
+      "drop": false,
+      "out": "[]"
+     },
+     {
+      "name": "faction replaced huge",
+      "muts": [
+       {
+        "path": [
+         "factions",
+         "generation",
+         "maxReplacedEnemyCount"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"factions.generation.maxReplacedEnemyCount\",\"字段 factions.generation.maxReplacedEnemyCount 的值 1000000000 超过上限 50（原版最大 5）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "faction specialEnemyNum huge",
+      "muts": [
+       {
+        "path": [
+         "factions",
+         "generation",
+         "specialEnemyNum"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"factions.generation.specialEnemyNum\",\"字段 factions.generation.specialEnemyNum 的值 1000000000 超过上限 64（原版最大 3）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "faction typeSlots",
+      "muts": [
+       {
+        "path": [
+         "factions",
+         "generation",
+         "typeSlots",
+         "FLY"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"factions.generation.typeSlots.FLY\",\"字段 factions.generation.typeSlots 的值 1000000000 超过上限 64（原版最大 3）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "faction type count",
+      "muts": [
+       {
+        "path": [
+         "factions",
+         "types",
+         "SPECIAL",
+         "count"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"factions.types.SPECIAL.count\",\"字段 factions.types.count 的值 1000000000 超过上限 64（原版最大 3）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "faction type weight",
+      "muts": [
+       {
+        "path": [
+         "factions",
+         "types",
+         "SPECIAL",
+         "weight"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"factions.types.SPECIAL.weight\",\"字段 factions.types.weight 的值 1000000000 超过上限 64（原版最大 3）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "faction entry weight",
+      "muts": [
+       {
+        "path": [
+         "factions",
+         "entries",
+         "enemy_1005_yokai_3",
+         "weight"
+        ],
+        "value": 1000000000
+       }
+      ],
+      "drop": false,
+      "out": "[[\"factions.entries.enemy_1005_yokai_3.weight\",\"字段 factions.entries.weight 的值 1000000000 超过上限 150（原版最大 15）\",\"PLUGIN_DATA_BOUND\"]]"
+     },
+     {
+      "name": "faction entry weight string",
+      "muts": [
+       {
+        "path": [
+         "factions",
+         "entries",
+         "enemy_1005_yokai_3",
+         "weight"
+        ],
+        "value": "9"
+       }
+      ],
+      "drop": false,
+      "out": "[]"
+     },
+     {
+      "name": "no tables",
+      "muts": [],
+      "drop": true,
+      "out": "[]"
+     }
+    ],
+    "ranges": [
+     {
+      "key": "atk",
+      "out": "{\"max\":0x4072c00000000000,\"min\":0xc072c00000000000,\"officialMax\":0x403e000000000000,\"positiveMin\":0x0000000000000000}"
+     },
+     {
+      "key": "interval",
+      "out": "{\"max\":0x4072c00000000000,\"min\":0xc072c00000000000,\"officialMax\":0x403e000000000000,\"positiveMin\":0x3f689374bc6a7efa}"
+     },
+     {
+      "key": "cost",
+      "out": "{\"max\":0x4061800000000000,\"min\":0xc061800000000000,\"officialMax\":0x402c000000000000,\"positiveMin\":0x3fb999999999999a}"
+     },
+     {
+      "key": "coin_cnt",
+      "out": "{\"max\":0x4081300000000000,\"min\":0xc081300000000000,\"officialMax\":0x404b800000000000,\"positiveMin\":0x4000000000000000}"
+     },
+     {
+      "key": "period",
+      "out": "{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x3f6b4e81b4e81b4e}"
+     },
+     {
+      "key": "none_key",
+      "out": "{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000}"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "checks": [
+  {
+   "name": "cultivation",
+   "spec": {
+    "ns": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     -1,
+     1.5,
+     "1",
+     "01",
+     "x",
+     null
+    ],
+    "effects": {
+     "effects": {
+      "aceffect_char_1": {
+       "name": "未精英化（官方）",
+       "desc": "攻击力、防御力和最大生命值+0%"
+      },
+      "aceffect_char_2": {
+       "name": "精英阶段1（官方）",
+       "desc": "攻击力、防御力和最大生命值+10%"
+      },
+      "aceffect_char_3": {
+       "name": "精英阶段2（官方）"
+      },
+      "aceffect_char_4": {
+       "name": "",
+       "desc": "满级"
+      }
+     }
+    },
+    "noEffects": {
+     "effects": {}
+    },
+    "chess": {
+     "chess": {
+      "c1": {
+       "charId": "char_1",
+       "skills": [],
+       "potential": [
+        {
+         "rank": 1
+        }
+       ]
+      },
+      "px": {
+       "charId": "char_x_p",
+       "skills": [],
+       "potential": [
+        {
+         "rank": 1
+        }
+       ]
+      },
+      "pn": {
+       "charId": "char_x_n",
+       "skills": [],
+       "potential": []
+      }
+     },
+     "backups": {
+      "units": {
+       "char_x_u": {
+        "potential": [
+         {
+          "rank": 1
+         }
+        ]
+       }
+      }
+     }
+    },
+    "edits": [
+     [
+      "char_1",
+      null
+     ],
+     [
+      "char_x_p",
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       }
+      }
+     ],
+     [
+      "char_x_n",
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       }
+      }
+     ],
+     [
+      "char_x_u",
+      {
+       "chess": {},
+       "backups": {
+        "units": {
+         "char_x_u": {
+          "potential": [
+           {
+            "rank": 1
+           }
+          ]
+         }
+        }
+       }
+      }
+     ],
+     [
+      "char_x_u",
+      {
+       "chess": {},
+       "backups": {
+        "units": {}
+       }
+      }
+     ],
+     [
+      "char_x_z",
+      {
+       "chess": {},
+       "backups": {}
+      }
+     ],
+     [
+      "",
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_u": {
+          "potential": [
+           {
+            "rank": 1
+           }
+          ]
+         }
+        }
+       }
+      }
+     ],
+     [
+      null,
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_u": {
+          "potential": [
+           {
+            "rank": 1
+           }
+          ]
+         }
+        }
+       }
+      }
+     ]
+    ],
+    "ops": [
+     null,
+     {},
+     {
+      "char_1": {
+       "potential": 3,
+       "cultivate": 1
+      }
+     },
+     {
+      "char_1": {
+       "potential": 6,
+       "cultivate": 3
+      }
+     },
+     {
+      "char_1": {
+       "potential": 6,
+       "cultivate": 0
+      }
+     },
+     {
+      "char_1": "x"
+     },
+     {
+      "char_1": {
+       "potential": 9,
+       "cultivate": -1
+      }
+     },
+     {
+      "char_x_p": {
+       "potential": 2,
+       "cultivate": 0
+      }
+     }
+    ],
+    "views": [
+     [
+      "char_1",
+      null,
+      null
+     ],
+     [
+      "char_1",
+      {
+       "char_1": {
+        "potential": 3,
+        "cultivate": 1
+       }
+      },
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_u": {
+          "potential": [
+           {
+            "rank": 1
+           }
+          ]
+         }
+        }
+       }
+      }
+     ],
+     [
+      "char_1",
+      {
+       "char_1": {
+        "potential": 6,
+        "cultivate": 3
+       }
+      },
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_u": {
+          "potential": [
+           {
+            "rank": 1
+           }
+          ]
+         }
+        }
+       }
+      }
+     ],
+     [
+      "char_1",
+      {
+       "char_1": {
+        "potential": 6,
+        "cultivate": 0
+       }
+      },
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_u": {
+          "potential": [
+           {
+            "rank": 1
+           }
+          ]
+         }
+        }
+       }
+      }
+     ],
+     [
+      "char_1",
+      {
+       "char_1": "x"
+      },
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_u": {
+          "potential": [
+           {
+            "rank": 1
+           }
+          ]
+         }
+        }
+       }
+      }
+     ],
+     [
+      "char_1",
+      {
+       "char_1": {
+        "potential": 9,
+        "cultivate": -1
+       }
+      },
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_u": {
+          "potential": [
+           {
+            "rank": 1
+           }
+          ]
+         }
+        }
+       }
+      }
+     ],
+     [
+      "char_x_p",
+      {
+       "char_x_p": {
+        "potential": 2,
+        "cultivate": 0
+       }
+      },
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       }
+      }
+     ],
+     [
+      "char_x_n",
+      {
+       "char_x_p": {
+        "potential": 2,
+        "cultivate": 0
+       }
+      },
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       }
+      }
+     ],
+     [
+      "",
+      {
+       "char_1": {
+        "potential": 3,
+        "cultivate": 1
+       }
+      },
+      {
+       "chess": {
+        "c1": {
+         "charId": "char_1",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "px": {
+         "charId": "char_x_p",
+         "skills": [],
+         "potential": [
+          {
+           "rank": 1
+          }
+         ]
+        },
+        "pn": {
+         "charId": "char_x_n",
+         "skills": [],
+         "potential": []
+        }
+       },
+       "backups": {
+        "units": {
+         "char_x_u": {
+          "potential": [
+           {
+            "rank": 1
+           }
+          ]
+         }
+        }
+       }
+      }
+     ]
+    ]
+   },
+   "out": "{\"descsWith\":[\"攻击力、防御力和最大生命值+0%\",\"攻击力、防御力和最大生命值+10%\",\"\",\"满级\",\"\",\"\",\"\",\"攻击力、防御力和最大生命值+10%\",\"\",\"\",\"\"],\"descsWithout\":[\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"],\"edits\":[true,false,false,false,false,false,true,true],\"namesWith\":[\"未精英化（官方）\",\"精英阶段1（官方）\",\"精英阶段2（官方）\",\"精英阶段2-60级\",\"\",\"\",\"\",\"精英阶段1（官方）\",\"\",\"\",\"\"],\"namesWithout\":[\"未精英化\",\"精英阶段1\",\"精英阶段2\",\"精英阶段2-60级\",\"\",\"\",\"\",\"精英阶段1\",\"\",\"\",\"\"],\"views\":[{\"changed\":false,\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000,\"potentialOn\":true},{\"changed\":true,\"cultivate\":0x3ff0000000000000,\"potential\":0x4008000000000000,\"potentialOn\":true},{\"changed\":false,\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000,\"potentialOn\":true},{\"changed\":true,\"cultivate\":0x0000000000000000,\"potential\":0x4018000000000000,\"potentialOn\":true},{\"changed\":false,\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000,\"potentialOn\":true},{\"changed\":false,\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000,\"potentialOn\":true},{\"changed\":true,\"cultivate\":0x0000000000000000,\"potential\":0x4000000000000000,\"potentialOn\":false},{\"changed\":false,\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000,\"potentialOn\":false},{\"changed\":false,\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000,\"potentialOn\":true}]}"
+  }
+ ]
+}

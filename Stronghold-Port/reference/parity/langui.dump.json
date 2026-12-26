@@ -1,0 +1,244 @@
+{
+ "checks": [
+  {
+   "name": "htmllang",
+   "out": "[\"zh-CN\",\"en\",null,0x4014000000000000,\"\"]",
+   "spec": {
+    "cases": [
+     "zh",
+     "en",
+     null,
+     5,
+     ""
+    ]
+   }
+  },
+  {
+   "name": "menu",
+   "out": "[{\"items\":[],\"kind\":\"buttons\"},{\"items\":[],\"kind\":\"buttons\"},{\"items\":[{\"code\":\"zh\",\"htmlLang\":\"zh-CN\",\"label\":\"中文\",\"on\":false,\"title\":\"Chinese\"},{\"code\":\"en\",\"htmlLang\":\"en\",\"label\":\"English\",\"on\":true,\"title\":\"\"},{\"code\":\"ja\",\"htmlLang\":\"ja\",\"label\":\"日本語\",\"on\":false,\"title\":\"\"},{\"code\":\"fr\",\"htmlLang\":\"fr\",\"label\":\"fr\",\"on\":false,\"title\":\"\"}],\"kind\":\"buttons\"},{\"items\":[{\"code\":\"zh\",\"htmlLang\":\"zh-CN\",\"label\":\"zh\",\"on\":true,\"title\":\"\"},{\"code\":\"en\",\"htmlLang\":\"en\",\"label\":\"English\",\"on\":false,\"title\":\"\"}],\"kind\":\"buttons\"}]",
+   "spec": {
+    "cases": [
+     {
+      "langs": null,
+      "current": "zh"
+     },
+     {
+      "langs": [],
+      "current": "zh"
+     },
+     {
+      "langs": [
+       null,
+       false,
+       {
+        "code": "zh",
+        "name": "中文",
+        "englishName": "Chinese"
+       },
+       {
+        "code": "en",
+        "name": "English",
+        "englishName": "English"
+       },
+       {
+        "code": "ja",
+        "name": "日本語"
+       },
+       {
+        "code": "fr"
+       }
+      ],
+      "current": "en"
+     },
+     {
+      "langs": [
+       {
+        "code": "zh",
+        "name": ""
+       },
+       {
+        "code": "en",
+        "name": "English",
+        "englishName": ""
+       }
+      ],
+      "current": "zh"
+     }
+    ]
+   }
+  },
+  {
+   "name": "wire",
+   "out": "[\"\",\"\",\"NO_FUNDS\",\"hi 2\",\"\",\"hello\",\"\",\"X\",\"z\",\"A\"]",
+   "spec": {
+    "cases": [
+     null,
+     {},
+     {
+      "msgid": "NO_FUNDS"
+     },
+     {
+      "msgid": "hi {x}",
+      "params": {
+       "x": 2
+      }
+     },
+     {
+      "msgid": ""
+     },
+     {
+      "text": "hello"
+     },
+     {
+      "text": ""
+     },
+     {
+      "msgid": "X",
+      "text": "y"
+     },
+     {
+      "msgid": 0,
+      "text": "z"
+     },
+     {
+      "msgid": "A",
+      "params": [
+       7
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "ticker",
+   "out": "[\"NO_FUNDS\",\"Alice 击中 N(3)\",\"\",\"wire 1\",\"\",\"A 击中 {1}\",\"xN()\",\"\",\"\"]",
+   "spec": {
+    "cases": [
+     {
+      "lang": "zh",
+      "broadcasts": [],
+      "msg": {
+       "msgid": "NO_FUNDS"
+      }
+     },
+     {
+      "lang": "en",
+      "broadcasts": [
+       {
+        "id": "b1",
+        "text": "{0} 击中 {1}"
+       }
+      ],
+      "msg": {
+       "id": "b1",
+       "args": [
+        "Alice",
+        3
+       ]
+      }
+     },
+     {
+      "lang": "en",
+      "broadcasts": [
+       {
+        "id": "b1",
+        "text": "{0} 击中 {1}"
+       }
+      ],
+      "msg": {
+       "id": "b2",
+       "args": [
+        "Alice"
+       ]
+      }
+     },
+     {
+      "lang": "en",
+      "broadcasts": [],
+      "msg": {
+       "msgid": "wire {0}",
+       "params": [
+        1
+       ]
+      }
+     },
+     {
+      "lang": "en",
+      "broadcasts": [
+       {
+        "id": "b1",
+        "text": 5
+       }
+      ],
+      "msg": {
+       "id": "b1",
+       "args": [
+        "Alice"
+       ]
+      }
+     },
+     {
+      "lang": "en",
+      "broadcasts": [
+       {
+        "id": "b1",
+        "text": "{0} 击中 {1}"
+       }
+      ],
+      "msg": {
+       "id": "b1",
+       "args": [
+        "A"
+       ],
+       "text": "wire {0}"
+      }
+     },
+     {
+      "lang": "en",
+      "broadcasts": [
+       {
+        "id": "b1",
+        "text": "{0}x{1}"
+       }
+      ],
+      "msg": {
+       "id": "b1",
+       "args": [
+        null,
+        null
+       ]
+      }
+     },
+     {
+      "lang": "en",
+      "broadcasts": [
+       {
+        "id": "b1",
+        "text": "{0}"
+       }
+      ],
+      "msg": {
+       "id": "b1",
+       "args": "x"
+      }
+     },
+     {
+      "lang": "zh",
+      "broadcasts": [
+       {
+        "id": "b1",
+        "text": "{0}"
+       }
+      ],
+      "msg": {
+       "id": "b1",
+       "args": [
+        "A"
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

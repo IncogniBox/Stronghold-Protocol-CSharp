@@ -1,0 +1,863 @@
+{
+ "checks": [
+  {
+   "name": "kitauthoring",
+   "spec": {
+    "constants": {
+     "HOOK_BUS": {
+      "file": "server/sim/battle/hooks.js",
+      "register": "on",
+      "fire": "emit"
+     },
+     "HOOK_EVENTS": [
+      "ammoUsed",
+      "attack",
+      "bardRegen",
+      "battleEnd",
+      "battleStart",
+      "beforeAttack",
+      "beforeStatus",
+      "blocked",
+      "boomerangCaught",
+      "damaged",
+      "death",
+      "deploy",
+      "dodge",
+      "dollSwap",
+      "dollSwitch",
+      "elementBurst",
+      "elementHit",
+      "enemyAttackStart",
+      "enemyLeak",
+      "enemySpawn",
+      "fatal",
+      "heal",
+      "hit",
+      "hpDamage",
+      "kill",
+      "layerGain",
+      "lpLoss",
+      "merchantPay",
+      "nearl2:knockdown",
+      "palsyTrigger",
+      "skillEnd",
+      "skillStart",
+      "spGain",
+      "statusApplied",
+      "summonKill",
+      "tick"
+     ],
+     "KIT_FORBIDDEN_GLOBALS": [
+      [
+       "Math.random",
+       "the server recomputes this battle to verify the result — a different random draw rejects the player"
+      ],
+      [
+       "Date.now",
+       "wall-clock time differs between the player and the server"
+      ],
+      [
+       "performance.now",
+       "wall-clock time differs between the player and the server"
+      ],
+      [
+       "new Date",
+       "wall-clock time differs between the player and the server"
+      ],
+      [
+       "fetch",
+       "a kit runs inside the battle loop, in the player's browser — it must not talk to the network"
+      ],
+      [
+       "XMLHttpRequest",
+       "a kit runs inside the battle loop, in the player's browser — it must not talk to the network"
+      ],
+      [
+       "WebSocket",
+       "a kit runs inside the battle loop, in the player's browser — it must not talk to the network"
+      ],
+      [
+       "document",
+       "a kit has no DOM (the sim also runs headless on the server)"
+      ],
+      [
+       "window",
+       "a kit has no window (the sim also runs headless on the server)"
+      ],
+      [
+       "localStorage",
+       "a kit must not read or write player-machine state"
+      ],
+      [
+       "setTimeout",
+       "the battle has its own clock (battle.after / battle.every) — a real timer desynchronises it"
+      ],
+      [
+       "setInterval",
+       "the battle has its own clock (battle.after / battle.every) — a real timer desynchronises it"
+      ]
+     ],
+     "SERVER_CODE_FORBIDDEN_GLOBALS": [
+      [
+       "process",
+       "a server-side match/battle module runs inside the match loop — reading the environment makes the same seed play out differently on another machine"
+      ],
+      [
+       "globalThis",
+       "a server-side match/battle module must not reach outside what the engine hands it (the registry / ctx, or the battle itself)"
+      ],
+      [
+       "require",
+       "the engine loads this file as ESM — require() does not exist here, and a CommonJS escape hatch would bypass this scan"
+      ],
+      [
+       "eval",
+       "eval defeats the deterministic scan (the scan is what keeps the golden corpus meaningful)"
+      ],
+      [
+       "new Function",
+       "new Function defeats the deterministic scan, like eval"
+      ]
+     ]
+    },
+    "strip": [
+     {
+      "src": "",
+      "out": ""
+     },
+     {
+      "src": "// c\nconst a = 1;",
+      "out": "\nconst a = 1;"
+     },
+     {
+      "src": "const u = \"https://x\"; // tail",
+      "out": "const u = \"https://x\"; \n"
+     },
+     {
+      "src": "const s = 'it\\'s'; /* block */ const t = 2;",
+      "out": "const s = 'it\\'s';   const t = 2;"
+     },
+     {
+      "src": "const t = `a // not a comment`;",
+      "out": "const t = `a // not a comment`;"
+     },
+     {
+      "src": "/* unterminated",
+      "out": " "
+     },
+     {
+      "src": "const s = 'unterminated\nnext",
+      "out": "const s = 'unterminated\nnext"
+     },
+     {
+      "src": "a/*b*/c//d\ne",
+      "out": "a c\ne"
+     }
+    ],
+    "mentions": [
+     {
+      "code": "Math.random()",
+      "needle": "Math.random",
+      "out": true
+     },
+     {
+      "code": "myMath.random()",
+      "needle": "Math.random",
+      "out": false
+     },
+     {
+      "code": "x.Math.random",
+      "needle": "Math.random",
+      "out": false
+     },
+     {
+      "code": "Math.randomize()",
+      "needle": "Math.random",
+      "out": false
+     },
+     {
+      "code": "obj.Math.random()",
+      "needle": "Math.random",
+      "out": false
+     },
+     {
+      "code": "",
+      "needle": "x",
+      "out": false
+     },
+     {
+      "code": "x",
+      "needle": "x",
+      "out": true
+     },
+     {
+      "code": "xx",
+      "needle": "x",
+      "out": false
+     },
+     {
+      "code": "x.x",
+      "needle": "x",
+      "out": true
+     },
+     {
+      "code": "$x",
+      "needle": "x",
+      "out": false
+     },
+     {
+      "code": "x$",
+      "needle": "x",
+      "out": false
+     },
+     {
+      "code": "a x b",
+      "needle": "x",
+      "out": true
+     },
+     {
+      "code": "x",
+      "needle": "longer",
+      "out": false
+     },
+     {
+      "code": "document.title",
+      "needle": "document",
+      "out": true
+     },
+     {
+      "code": "myDocument.title",
+      "needle": "document",
+      "out": false
+     },
+     {
+      "code": "battle.setTimeout(1)",
+      "needle": "setTimeout",
+      "out": false
+     },
+     {
+      "code": "setTimeout(1)",
+      "needle": "setTimeout",
+      "out": true
+     },
+     {
+      "code": "process.env",
+      "needle": "process",
+      "out": true
+     },
+     {
+      "code": "new Function(\"x\")",
+      "needle": "new Function",
+      "out": true
+     }
+    ],
+    "hooks": [
+     {
+      "src": "",
+      "out": {
+       "on": [],
+       "emit": [],
+       "dynamicOn": 0
+      }
+     },
+     {
+      "src": "battle.on('tick', fn)",
+      "out": {
+       "on": [
+        "tick"
+       ],
+       "emit": [],
+       "dynamicOn": 0
+      }
+     },
+     {
+      "src": "battle.on(\"beforeAttack\", fn); battle.emit(\"tick\")",
+      "out": {
+       "on": [
+        "beforeAttack"
+       ],
+       "emit": [
+        "tick"
+       ],
+       "dynamicOn": 0
+      }
+     },
+     {
+      "src": "battle.hasHook('death')",
+      "out": {
+       "on": [
+        "death"
+       ],
+       "emit": [],
+       "dynamicOn": 0
+      }
+     },
+     {
+      "src": "battle.on(name, fn)",
+      "out": {
+       "on": [],
+       "emit": [],
+       "dynamicOn": 1
+      }
+     },
+     {
+      "src": "battle.on(`tick`, fn)",
+      "out": {
+       "on": [],
+       "emit": [],
+       "dynamicOn": 1
+      }
+     },
+     {
+      "src": "x.on('a'); y.emit('b'); z.on ( 'c' )",
+      "out": {
+       "on": [
+        "a"
+       ],
+       "emit": [
+        "b"
+       ],
+       "dynamicOn": 0
+      }
+     },
+     {
+      "src": "// battle.on('tick')\nbattle.emit('mypack:ready')",
+      "out": {
+       "on": [],
+       "emit": [
+        "mypack:ready"
+       ],
+       "dynamicOn": 0
+      }
+     },
+     {
+      "src": "battle.on('tick') battle.on('tick')",
+      "out": {
+       "on": [
+        "tick",
+        "tick"
+       ],
+       "emit": [],
+       "dynamicOn": 0
+      }
+     },
+     {
+      "src": "something.on('tick', fn)",
+      "out": {
+       "on": [
+        "tick"
+       ],
+       "emit": [],
+       "dynamicOn": 0
+      }
+     }
+    ],
+    "nearest": [
+     {
+      "name": "beforeAttck",
+      "known": null,
+      "out": "beforeAttack"
+     },
+     {
+      "name": "tick",
+      "known": null,
+      "out": "tick"
+     },
+     {
+      "name": "tickk",
+      "known": null,
+      "out": "tick"
+     },
+     {
+      "name": "xy",
+      "known": null,
+      "out": null
+     },
+     {
+      "name": "abcdefghij",
+      "known": null,
+      "out": null
+     },
+     {
+      "name": "zzzzzzzzzzzz",
+      "known": null,
+      "out": null
+     },
+     {
+      "name": "",
+      "known": null,
+      "out": null
+     },
+     {
+      "name": "abcdefghi",
+      "known": null,
+      "out": null
+     },
+     {
+      "name": "alpha",
+      "known": [
+       "alpha",
+       "beta"
+      ],
+      "out": "alpha"
+     },
+     {
+      "name": "alphx",
+      "known": [
+       "alpha",
+       "beta"
+      ],
+      "out": "alpha"
+     },
+     {
+      "name": "zzz",
+      "known": [
+       "alpha"
+      ],
+      "out": null
+     },
+     {
+      "name": "nope",
+      "known": [],
+      "out": null
+     }
+    ],
+    "validate": [
+     {
+      "name": "ok",
+      "source": "export default function kit(bb, chess, def) {\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\n  const r = battle.rng();\n  return {};\n}",
+      "opts": {
+       "id": "chess_ws_x_a",
+       "ownChessIds": [
+        "chess_ws_x_a"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "empty",
+      "source": "",
+      "opts": {
+       "id": "x"
+      },
+      "out": [
+       {
+        "field": "source",
+        "code": "EMPTY_KIT",
+        "message": "the kit file is empty",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "not-string",
+      "source": 5,
+      "opts": {
+       "id": "x"
+      },
+      "out": [
+       {
+        "field": "source",
+        "code": "EMPTY_KIT",
+        "message": "the kit file is empty",
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "name": "no-id",
+      "source": "export default function kit(bb, chess, def) {\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\n  const r = battle.rng();\n  return {};\n}",
+      "opts": {},
+      "out": [
+       {
+        "field": "id",
+        "code": "BAD_KIT_ID",
+        "message": "\"\" is not a usable kit id",
+        "severity": "error",
+        "hint": "the file name (without .js) must equal the chess id it belongs to"
+       }
+      ]
+     },
+     {
+      "name": "bad-id",
+      "source": "export default function kit(bb, chess, def) {\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\n  const r = battle.rng();\n  return {};\n}",
+      "opts": {
+       "id": "bad id!"
+      },
+      "out": [
+       {
+        "field": "id",
+        "code": "BAD_KIT_ID",
+        "message": "\"bad id!\" is not a usable kit id",
+        "severity": "error",
+        "hint": "the file name (without .js) must equal the chess id it belongs to"
+       }
+      ]
+     },
+     {
+      "name": "no-default",
+      "source": "const x = 1;",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": [
+       {
+        "field": "source",
+        "code": "NO_DEFAULT_EXPORT",
+        "message": "a kit must default-export the kit function (bb, chess, def) => Kit",
+        "severity": "error",
+        "hint": "the loader reads mod.default, so the file is reported and skipped without it"
+       }
+      ]
+     },
+     {
+      "name": "module-exports",
+      "source": "module.exports = kit;",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "no-target",
+      "source": "export default function kit(bb, chess, def) {\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\n  const r = battle.rng();\n  return {};\n}",
+      "opts": {
+       "id": "k"
+      },
+      "out": [
+       {
+        "field": "id",
+        "code": "KIT_NO_TARGET",
+        "message": "no chess record carries the id \"k\", and no summon does either, so this kit would never be used",
+        "severity": "error",
+        "hint": "name the file after an operator this pack defines (e.g. chess_ws_<slug>_a), after a 自选 charId it declares in pack.json operators, or after a summon it ships in tokens.json; to replace an official one, add \"chess:k\" (or \"tokens:k\") to pack.json overrides"
+       }
+      ]
+     },
+     {
+      "name": "char-target",
+      "source": "export default function kit(bb, chess, def) {\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\n  const r = battle.rng();\n  return {};\n}",
+      "opts": {
+       "id": "k",
+       "ownCharIds": [
+        "k"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "token-target",
+      "source": "export default function kit(bb, chess, def) {\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\n  const r = battle.rng();\n  return {};\n}",
+      "opts": {
+       "id": "k",
+       "ownTokenIds": [
+        "k"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "override-target",
+      "source": "export default function kit(bb, chess, def) {\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\n  const r = battle.rng();\n  return {};\n}",
+      "opts": {
+       "id": "k",
+       "overrides": [
+        "chess:k"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "override-token",
+      "source": "export default function kit(bb, chess, def) {\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\n  const r = battle.rng();\n  return {};\n}",
+      "opts": {
+       "id": "k",
+       "overrides": [
+        "tokens:k"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "ambiguous",
+      "source": "export default function kit(bb, chess, def) {\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\n  const r = battle.rng();\n  return {};\n}",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ],
+       "ambiguousIds": [
+        "k"
+       ]
+      },
+      "out": [
+       {
+        "field": "id",
+        "code": "KIT_TARGET_AMBIGUOUS",
+        "message": "\"k\" is both a chess id and a summon's token id, so this kit cannot say which one it is for",
+        "severity": "error",
+        "hint": "rename the record, or let the two key spaces keep different ids — otherwise the operator half wins the engine's lookup and the summon silently keeps its own behaviour"
+       }
+      ]
+     },
+     {
+      "name": "bad-import",
+      "source": "import x from './x.js';\nexport default function kit() {}",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "good-import",
+      "source": "import { tier1 } from '@kit/tier1.js';\nexport default function kit() {}",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "dynamic-import",
+      "source": "const m = import('x');\nexport default kit;",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": [
+       {
+        "field": "source",
+        "code": "KIT_IMPORT",
+        "message": "禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js",
+        "severity": "error",
+        "hint": "a kit may import only: @kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+       }
+      ]
+     },
+     {
+      "name": "require",
+      "source": "const m = require('x');\nexport default kit;",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": [
+       {
+        "field": "source",
+        "code": "KIT_IMPORT",
+        "message": "禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js",
+        "severity": "error",
+        "hint": "a kit may import only: @kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+       }
+      ]
+     },
+     {
+      "name": "forbidden-code",
+      "source": "export default function kit() { Math.random(); Date.now(); document.title; }",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": [
+       {
+        "field": "source",
+        "code": "KIT_NONDETERMINISTIC",
+        "message": "\"Math.random\" makes this kit non-deterministic or environment-bound",
+        "severity": "warning",
+        "hint": "the server recomputes this battle to verify the result — a different random draw rejects the player. Use battle.rng for randomness and the battle clock for time."
+       },
+       {
+        "field": "source",
+        "code": "KIT_NONDETERMINISTIC",
+        "message": "\"Date.now\" makes this kit non-deterministic or environment-bound",
+        "severity": "warning",
+        "hint": "wall-clock time differs between the player and the server. Use battle.rng for randomness and the battle clock for time."
+       },
+       {
+        "field": "source",
+        "code": "KIT_NONDETERMINISTIC",
+        "message": "\"document\" makes this kit non-deterministic or environment-bound",
+        "severity": "warning",
+        "hint": "a kit has no DOM (the sim also runs headless on the server). Use battle.rng for randomness and the battle clock for time."
+       }
+      ]
+     },
+     {
+      "name": "forbidden-string",
+      "source": "export default function kit() { const s = 'Math.random'; return s; }",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": [
+       {
+        "field": "source",
+        "code": "KIT_NONDETERMINISTIC",
+        "message": "\"Math.random\" makes this kit non-deterministic or environment-bound",
+        "severity": "warning",
+        "hint": "the server recomputes this battle to verify the result — a different random draw rejects the player. Use battle.rng for randomness and the battle clock for time."
+       }
+      ]
+     },
+     {
+      "name": "forbidden-comment",
+      "source": "// Math.random()\nexport default function kit() {}",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "unknown-hook",
+      "source": "export default function kit() { battle.on('beforeAttck', f); }",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": [
+       {
+        "field": "hooks.beforeAttck",
+        "code": "HOOK_UNKNOWN_EVENT",
+        "message": "nothing emits \"beforeAttck\", so this handler never runs",
+        "severity": "warning",
+        "hint": "did you mean \"beforeAttack\"?"
+       }
+      ]
+     },
+     {
+      "name": "emitted-hook",
+      "source": "export default function kit() { battle.on('mypack:x', f); battle.emit('mypack:x'); }",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "dynamic-hook",
+      "source": "export default function kit() { battle.on(name, f); }",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": [
+       {
+        "field": "hooks",
+        "code": "HOOK_DYNAMIC_NAME",
+        "message": "1 hook registration(s) use a computed event name",
+        "severity": "warning",
+        "hint": "a computed name cannot be checked — a typo there never fires and cannot be reported"
+       }
+      ]
+     },
+     {
+      "name": "known-events",
+      "source": "export default function kit() { battle.on('custom', f); }",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ],
+       "knownEvents": [
+        "custom"
+       ]
+      },
+      "out": []
+     },
+     {
+      "name": "prose-hook",
+      "source": "// battle.on('beforeAttck', f)\nexport default function kit() {}",
+      "opts": {
+       "id": "k",
+       "ownChessIds": [
+        "k"
+       ]
+      },
+      "out": []
+     }
+    ],
+    "errorsCases": [
+     {
+      "issues": [
+       {
+        "severity": "error"
+       },
+       {
+        "severity": "warning"
+       }
+      ],
+      "out": [
+       {
+        "severity": "error"
+       }
+      ]
+     },
+     {
+      "issues": [],
+      "out": []
+     },
+     {
+      "issues": null,
+      "out": []
+     },
+     {
+      "issues": "x",
+      "out": []
+     }
+    ],
+    "summary": [
+     {
+      "source": "",
+      "out": "无钩子"
+     },
+     {
+      "source": "battle.on('tick', f); battle.on('death', f); battle.on('tick', g)",
+      "out": "钩子 tick, death"
+     },
+     {
+      "source": "battle.on(name, f)",
+      "out": "无钩子"
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"HOOK_BUS\":{\"file\":\"server/sim/battle/hooks.js\",\"fire\":\"emit\",\"register\":\"on\"},\"HOOK_EVENTS\":[\"ammoUsed\",\"attack\",\"bardRegen\",\"battleEnd\",\"battleStart\",\"beforeAttack\",\"beforeStatus\",\"blocked\",\"boomerangCaught\",\"damaged\",\"death\",\"deploy\",\"dodge\",\"dollSwap\",\"dollSwitch\",\"elementBurst\",\"elementHit\",\"enemyAttackStart\",\"enemyLeak\",\"enemySpawn\",\"fatal\",\"heal\",\"hit\",\"hpDamage\",\"kill\",\"layerGain\",\"lpLoss\",\"merchantPay\",\"nearl2:knockdown\",\"palsyTrigger\",\"skillEnd\",\"skillStart\",\"spGain\",\"statusApplied\",\"summonKill\",\"tick\"],\"KIT_FORBIDDEN_GLOBALS\":[[\"Math.random\",\"the server recomputes this battle to verify the result — a different random draw rejects the player\"],[\"Date.now\",\"wall-clock time differs between the player and the server\"],[\"performance.now\",\"wall-clock time differs between the player and the server\"],[\"new Date\",\"wall-clock time differs between the player and the server\"],[\"fetch\",\"a kit runs inside the battle loop, in the player's browser — it must not talk to the network\"],[\"XMLHttpRequest\",\"a kit runs inside the battle loop, in the player's browser — it must not talk to the network\"],[\"WebSocket\",\"a kit runs inside the battle loop, in the player's browser — it must not talk to the network\"],[\"document\",\"a kit has no DOM (the sim also runs headless on the server)\"],[\"window\",\"a kit has no window (the sim also runs headless on the server)\"],[\"localStorage\",\"a kit must not read or write player-machine state\"],[\"setTimeout\",\"the battle has its own clock (battle.after / battle.every) — a real timer desynchronises it\"],[\"setInterval\",\"the battle has its own clock (battle.after / battle.every) — a real timer desynchronises it\"]],\"SERVER_CODE_FORBIDDEN_GLOBALS\":[[\"process\",\"a server-side match/battle module runs inside the match loop — reading the environment makes the same seed play out differently on another machine\"],[\"globalThis\",\"a server-side match/battle module must not reach outside what the engine hands it (the registry / ctx, or the battle itself)\"],[\"require\",\"the engine loads this file as ESM — require() does not exist here, and a CommonJS escape hatch would bypass this scan\"],[\"eval\",\"eval defeats the deterministic scan (the scan is what keeps the golden corpus meaningful)\"],[\"new Function\",\"new Function defeats the deterministic scan, like eval\"]]}",
+    "strip": "[{\"out\":\"\",\"src\":\"\"},{\"out\":\"\\nconst a = 1;\",\"src\":\"// c\\nconst a = 1;\"},{\"out\":\"const u = \\\"https://x\\\"; \\n\",\"src\":\"const u = \\\"https://x\\\"; // tail\"},{\"out\":\"const s = 'it\\\\'s';   const t = 2;\",\"src\":\"const s = 'it\\\\'s'; /* block */ const t = 2;\"},{\"out\":\"const t = `a // not a comment`;\",\"src\":\"const t = `a // not a comment`;\"},{\"out\":\" \",\"src\":\"/* unterminated\"},{\"out\":\"const s = 'unterminated\\nnext\",\"src\":\"const s = 'unterminated\\nnext\"},{\"out\":\"a c\\ne\",\"src\":\"a/*b*/c//d\\ne\"}]",
+    "mentions": "[{\"code\":\"Math.random()\",\"needle\":\"Math.random\",\"out\":true},{\"code\":\"myMath.random()\",\"needle\":\"Math.random\",\"out\":false},{\"code\":\"x.Math.random\",\"needle\":\"Math.random\",\"out\":false},{\"code\":\"Math.randomize()\",\"needle\":\"Math.random\",\"out\":false},{\"code\":\"obj.Math.random()\",\"needle\":\"Math.random\",\"out\":false},{\"code\":\"\",\"needle\":\"x\",\"out\":false},{\"code\":\"x\",\"needle\":\"x\",\"out\":true},{\"code\":\"xx\",\"needle\":\"x\",\"out\":false},{\"code\":\"x.x\",\"needle\":\"x\",\"out\":true},{\"code\":\"$x\",\"needle\":\"x\",\"out\":false},{\"code\":\"x$\",\"needle\":\"x\",\"out\":false},{\"code\":\"a x b\",\"needle\":\"x\",\"out\":true},{\"code\":\"x\",\"needle\":\"longer\",\"out\":false},{\"code\":\"document.title\",\"needle\":\"document\",\"out\":true},{\"code\":\"myDocument.title\",\"needle\":\"document\",\"out\":false},{\"code\":\"battle.setTimeout(1)\",\"needle\":\"setTimeout\",\"out\":false},{\"code\":\"setTimeout(1)\",\"needle\":\"setTimeout\",\"out\":true},{\"code\":\"process.env\",\"needle\":\"process\",\"out\":true},{\"code\":\"new Function(\\\"x\\\")\",\"needle\":\"new Function\",\"out\":true}]",
+    "hooks": "[{\"out\":{\"dynamicOn\":0x0000000000000000,\"emit\":[],\"on\":[]},\"src\":\"\"},{\"out\":{\"dynamicOn\":0x0000000000000000,\"emit\":[],\"on\":[\"tick\"]},\"src\":\"battle.on('tick', fn)\"},{\"out\":{\"dynamicOn\":0x0000000000000000,\"emit\":[\"tick\"],\"on\":[\"beforeAttack\"]},\"src\":\"battle.on(\\\"beforeAttack\\\", fn); battle.emit(\\\"tick\\\")\"},{\"out\":{\"dynamicOn\":0x0000000000000000,\"emit\":[],\"on\":[\"death\"]},\"src\":\"battle.hasHook('death')\"},{\"out\":{\"dynamicOn\":0x3ff0000000000000,\"emit\":[],\"on\":[]},\"src\":\"battle.on(name, fn)\"},{\"out\":{\"dynamicOn\":0x3ff0000000000000,\"emit\":[],\"on\":[]},\"src\":\"battle.on(`tick`, fn)\"},{\"out\":{\"dynamicOn\":0x0000000000000000,\"emit\":[\"b\"],\"on\":[\"a\"]},\"src\":\"x.on('a'); y.emit('b'); z.on ( 'c' )\"},{\"out\":{\"dynamicOn\":0x0000000000000000,\"emit\":[\"mypack:ready\"],\"on\":[]},\"src\":\"// battle.on('tick')\\nbattle.emit('mypack:ready')\"},{\"out\":{\"dynamicOn\":0x0000000000000000,\"emit\":[],\"on\":[\"tick\",\"tick\"]},\"src\":\"battle.on('tick') battle.on('tick')\"},{\"out\":{\"dynamicOn\":0x0000000000000000,\"emit\":[],\"on\":[\"tick\"]},\"src\":\"something.on('tick', fn)\"}]",
+    "nearest": "[{\"known\":null,\"name\":\"beforeAttck\",\"out\":\"beforeAttack\"},{\"known\":null,\"name\":\"tick\",\"out\":\"tick\"},{\"known\":null,\"name\":\"tickk\",\"out\":\"tick\"},{\"known\":null,\"name\":\"xy\",\"out\":null},{\"known\":null,\"name\":\"abcdefghij\",\"out\":null},{\"known\":null,\"name\":\"zzzzzzzzzzzz\",\"out\":null},{\"known\":null,\"name\":\"\",\"out\":null},{\"known\":null,\"name\":\"abcdefghi\",\"out\":null},{\"known\":[\"alpha\",\"beta\"],\"name\":\"alpha\",\"out\":\"alpha\"},{\"known\":[\"alpha\",\"beta\"],\"name\":\"alphx\",\"out\":\"alpha\"},{\"known\":[\"alpha\"],\"name\":\"zzz\",\"out\":null},{\"known\":[],\"name\":\"nope\",\"out\":null}]",
+    "validate": "[{\"name\":\"ok\",\"opts\":{\"id\":\"chess_ws_x_a\",\"ownChessIds\":[\"chess_ws_x_a\"]},\"out\":[],\"source\":\"export default function kit(bb, chess, def) {\\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\\n  const r = battle.rng();\\n  return {};\\n}\"},{\"name\":\"empty\",\"opts\":{\"id\":\"x\"},\"out\":[{\"code\":\"EMPTY_KIT\",\"field\":\"source\",\"message\":\"the kit file is empty\",\"severity\":\"error\"}],\"source\":\"\"},{\"name\":\"not-string\",\"opts\":{\"id\":\"x\"},\"out\":[{\"code\":\"EMPTY_KIT\",\"field\":\"source\",\"message\":\"the kit file is empty\",\"severity\":\"error\"}],\"source\":0x4014000000000000},{\"name\":\"no-id\",\"opts\":{},\"out\":[{\"code\":\"BAD_KIT_ID\",\"field\":\"id\",\"hint\":\"the file name (without .js) must equal the chess id it belongs to\",\"message\":\"\\\"\\\" is not a usable kit id\",\"severity\":\"error\"}],\"source\":\"export default function kit(bb, chess, def) {\\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\\n  const r = battle.rng();\\n  return {};\\n}\"},{\"name\":\"bad-id\",\"opts\":{\"id\":\"bad id!\"},\"out\":[{\"code\":\"BAD_KIT_ID\",\"field\":\"id\",\"hint\":\"the file name (without .js) must equal the chess id it belongs to\",\"message\":\"\\\"bad id!\\\" is not a usable kit id\",\"severity\":\"error\"}],\"source\":\"export default function kit(bb, chess, def) {\\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\\n  const r = battle.rng();\\n  return {};\\n}\"},{\"name\":\"no-default\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[{\"code\":\"NO_DEFAULT_EXPORT\",\"field\":\"source\",\"hint\":\"the loader reads mod.default, so the file is reported and skipped without it\",\"message\":\"a kit must default-export the kit function (bb, chess, def) => Kit\",\"severity\":\"error\"}],\"source\":\"const x = 1;\"},{\"name\":\"module-exports\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[],\"source\":\"module.exports = kit;\"},{\"name\":\"no-target\",\"opts\":{\"id\":\"k\"},\"out\":[{\"code\":\"KIT_NO_TARGET\",\"field\":\"id\",\"hint\":\"name the file after an operator this pack defines (e.g. chess_ws_<slug>_a), after a 自选 charId it declares in pack.json operators, or after a summon it ships in tokens.json; to replace an official one, add \\\"chess:k\\\" (or \\\"tokens:k\\\") to pack.json overrides\",\"message\":\"no chess record carries the id \\\"k\\\", and no summon does either, so this kit would never be used\",\"severity\":\"error\"}],\"source\":\"export default function kit(bb, chess, def) {\\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\\n  const r = battle.rng();\\n  return {};\\n}\"},{\"name\":\"char-target\",\"opts\":{\"id\":\"k\",\"ownCharIds\":[\"k\"]},\"out\":[],\"source\":\"export default function kit(bb, chess, def) {\\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\\n  const r = battle.rng();\\n  return {};\\n}\"},{\"name\":\"token-target\",\"opts\":{\"id\":\"k\",\"ownTokenIds\":[\"k\"]},\"out\":[],\"source\":\"export default function kit(bb, chess, def) {\\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\\n  const r = battle.rng();\\n  return {};\\n}\"},{\"name\":\"override-target\",\"opts\":{\"id\":\"k\",\"overrides\":[\"chess:k\"]},\"out\":[],\"source\":\"export default function kit(bb, chess, def) {\\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\\n  const r = battle.rng();\\n  return {};\\n}\"},{\"name\":\"override-token\",\"opts\":{\"id\":\"k\",\"overrides\":[\"tokens:k\"]},\"out\":[],\"source\":\"export default function kit(bb, chess, def) {\\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\\n  const r = battle.rng();\\n  return {};\\n}\"},{\"name\":\"ambiguous\",\"opts\":{\"ambiguousIds\":[\"k\"],\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[{\"code\":\"KIT_TARGET_AMBIGUOUS\",\"field\":\"id\",\"hint\":\"rename the record, or let the two key spaces keep different ids — otherwise the operator half wins the engine's lookup and the summon silently keeps its own behaviour\",\"message\":\"\\\"k\\\" is both a chess id and a summon's token id, so this kit cannot say which one it is for\",\"severity\":\"error\"}],\"source\":\"export default function kit(bb, chess, def) {\\n  battle.on('tick', () => { battle.emit('mypack:ready'); });\\n  const r = battle.rng();\\n  return {};\\n}\"},{\"name\":\"bad-import\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[],\"source\":\"import x from './x.js';\\nexport default function kit() {}\"},{\"name\":\"good-import\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[],\"source\":\"import { tier1 } from '@kit/tier1.js';\\nexport default function kit() {}\"},{\"name\":\"dynamic-import\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[{\"code\":\"KIT_IMPORT\",\"field\":\"source\",\"hint\":\"a kit may import only: @kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"message\":\"禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"severity\":\"error\"}],\"source\":\"const m = import('x');\\nexport default kit;\"},{\"name\":\"require\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[{\"code\":\"KIT_IMPORT\",\"field\":\"source\",\"hint\":\"a kit may import only: @kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"message\":\"禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"severity\":\"error\"}],\"source\":\"const m = require('x');\\nexport default kit;\"},{\"name\":\"forbidden-code\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[{\"code\":\"KIT_NONDETERMINISTIC\",\"field\":\"source\",\"hint\":\"the server recomputes this battle to verify the result — a different random draw rejects the player. Use battle.rng for randomness and the battle clock for time.\",\"message\":\"\\\"Math.random\\\" makes this kit non-deterministic or environment-bound\",\"severity\":\"warning\"},{\"code\":\"KIT_NONDETERMINISTIC\",\"field\":\"source\",\"hint\":\"wall-clock time differs between the player and the server. Use battle.rng for randomness and the battle clock for time.\",\"message\":\"\\\"Date.now\\\" makes this kit non-deterministic or environment-bound\",\"severity\":\"warning\"},{\"code\":\"KIT_NONDETERMINISTIC\",\"field\":\"source\",\"hint\":\"a kit has no DOM (the sim also runs headless on the server). Use battle.rng for randomness and the battle clock for time.\",\"message\":\"\\\"document\\\" makes this kit non-deterministic or environment-bound\",\"severity\":\"warning\"}],\"source\":\"export default function kit() { Math.random(); Date.now(); document.title; }\"},{\"name\":\"forbidden-string\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[{\"code\":\"KIT_NONDETERMINISTIC\",\"field\":\"source\",\"hint\":\"the server recomputes this battle to verify the result — a different random draw rejects the player. Use battle.rng for randomness and the battle clock for time.\",\"message\":\"\\\"Math.random\\\" makes this kit non-deterministic or environment-bound\",\"severity\":\"warning\"}],\"source\":\"export default function kit() { const s = 'Math.random'; return s; }\"},{\"name\":\"forbidden-comment\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[],\"source\":\"// Math.random()\\nexport default function kit() {}\"},{\"name\":\"unknown-hook\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[{\"code\":\"HOOK_UNKNOWN_EVENT\",\"field\":\"hooks.beforeAttck\",\"hint\":\"did you mean \\\"beforeAttack\\\"?\",\"message\":\"nothing emits \\\"beforeAttck\\\", so this handler never runs\",\"severity\":\"warning\"}],\"source\":\"export default function kit() { battle.on('beforeAttck', f); }\"},{\"name\":\"emitted-hook\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[],\"source\":\"export default function kit() { battle.on('mypack:x', f); battle.emit('mypack:x'); }\"},{\"name\":\"dynamic-hook\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[{\"code\":\"HOOK_DYNAMIC_NAME\",\"field\":\"hooks\",\"hint\":\"a computed name cannot be checked — a typo there never fires and cannot be reported\",\"message\":\"1 hook registration(s) use a computed event name\",\"severity\":\"warning\"}],\"source\":\"export default function kit() { battle.on(name, f); }\"},{\"name\":\"known-events\",\"opts\":{\"id\":\"k\",\"knownEvents\":[\"custom\"],\"ownChessIds\":[\"k\"]},\"out\":[],\"source\":\"export default function kit() { battle.on('custom', f); }\"},{\"name\":\"prose-hook\",\"opts\":{\"id\":\"k\",\"ownChessIds\":[\"k\"]},\"out\":[],\"source\":\"// battle.on('beforeAttck', f)\\nexport default function kit() {}\"}]",
+    "errorsCases": "[{\"issues\":[{\"severity\":\"error\"},{\"severity\":\"warning\"}],\"out\":[{\"severity\":\"error\"}]},{\"issues\":[],\"out\":[]},{\"issues\":null,\"out\":[]},{\"issues\":\"x\",\"out\":[]}]",
+    "summary": "[{\"out\":\"无钩子\",\"source\":\"\"},{\"out\":\"钩子 tick, death\",\"source\":\"battle.on('tick', f); battle.on('death', f); battle.on('tick', g)\"},{\"out\":\"无钩子\",\"source\":\"battle.on(name, f)\"}]"
+   }
+  }
+ ]
+}

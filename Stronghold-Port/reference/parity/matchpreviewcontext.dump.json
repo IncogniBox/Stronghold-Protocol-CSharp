@@ -1,0 +1,111 @@
+{
+ "items": [
+  {
+   "name": "keys",
+   "want": "[\"addFunds\",\"board\",\"bond\",\"data\",\"difficulty\",\"funds\",\"futureApi\",\"gd\",\"hook\",\"isCoop\",\"isSolo\",\"modeId\",\"name\",\"phase\",\"plainArr\",\"plainObj\",\"player\",\"playerId\",\"rng\",\"round\",\"seat\",\"setCounter\",\"source\",\"stats\",\"teammates\"]"
+  },
+  {
+   "name": "types",
+   "want": "{\"addFunds\":\"function\",\"board\":\"function\",\"bond\":\"function\",\"data\":\"object\",\"difficulty\":\"string\",\"funds\":\"function\",\"futureApi\":\"function\",\"gd\":\"object\",\"hook\":\"string\",\"isCoop\":\"boolean\",\"isSolo\":\"boolean\",\"modeId\":\"string\",\"name\":\"string\",\"phase\":\"string\",\"plainArr\":\"object\",\"plainObj\":\"object\",\"player\":\"function\",\"playerId\":\"string\",\"rng\":\"object\",\"round\":\"number\",\"seat\":\"number\",\"setCounter\":\"function\",\"source\":\"object\",\"stats\":\"function\",\"teammates\":\"function\"}"
+  },
+  {
+   "name": "funds",
+   "want": "{\"before\":0x4014000000000000,\"sameRef\":false,\"second\":0x4014000000000000,\"srcAfter\":0x4014000000000000}"
+  },
+  {
+   "name": "bond",
+   "want": "{\"liveName\":\"炎\",\"name\":\"炎\",\"sameRef\":false,\"second\":\"炎\"}"
+  },
+  {
+   "name": "noop",
+   "want": "{\"isFn\":true,\"isFn2\":true,\"isFn3\":true,\"ret\":true,\"ret2\":true,\"ret3\":true}"
+  },
+  {
+   "name": "plain",
+   "want": "{\"before\":{\"len\":0x4008000000000000,\"nested\":0x3ff0000000000000},\"ctxLen\":0x4008000000000000,\"ctxNested\":0x3ff0000000000000,\"outLen\":0x4010000000000000,\"outNested\":0x4022000000000000,\"sameObj\":false}"
+  },
+  {
+   "name": "view",
+   "want": "{\"chessFn\":\"function\",\"chessFnStable\":true,\"notGd\":true,\"sameAsState\":true}"
+  },
+  {
+   "name": "lookups",
+   "want": "{\"bond\":\"炎\",\"chess\":\"隐现\",\"difficulty\":\"HARD\",\"isSolo\":false,\"item\":\"维式重锤\",\"maxShopLevel\":0x4018000000000000,\"missing\":true,\"refreshPrice\":0x3ff0000000000000}"
+  },
+  {
+   "name": "hidden",
+   "want": "{\"bandBonds\":true,\"constructor\":true,\"standIns\":true,\"unknown\":true}"
+  },
+  {
+   "name": "clone",
+   "want": "{\"again\":\"隐现\",\"live\":\"隐现\",\"name0\":\"隐现\"}"
+  },
+  {
+   "name": "traps",
+   "want": "{\"afterDelete\":\"function\",\"define\":false,\"del\":false,\"newKey\":true,\"proto\":false,\"set\":true,\"setValue\":\"function\"}"
+  },
+  {
+   "name": "wiring",
+   "want": "{\"pl\":true,\"plNull\":true,\"playerFn\":true,\"rng\":true,\"teammateFn\":true,\"tm\":true}"
+  },
+  {
+   "name": "data",
+   "want": "{\"isRaw\":true,\"liveName\":\"隐现\",\"nameBefore\":\"隐现\",\"notLiveRaw\":true,\"tableKeys\":[\"bands\",\"bonds\",\"bosses\",\"chess\",\"config\",\"enemies\",\"factions\",\"garrisons\",\"items\",\"stages\",\"tokens\",\"waves\"],\"viewName\":\"MUT2\"}"
+  },
+  {
+   "name": "second",
+   "want": "{\"sameData\":true,\"sameKeyCount\":true,\"sameView\":true}"
+  },
+  {
+   "name": "more",
+   "want": "{\"bandCount\":0x4044000000000000,\"chessPrice\":0x4000000000000000,\"income3\":0x4018000000000000,\"tierOf\":0x3ff0000000000000}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "keys"
+  },
+  {
+   "name": "types"
+  },
+  {
+   "name": "funds"
+  },
+  {
+   "name": "bond"
+  },
+  {
+   "name": "noop"
+  },
+  {
+   "name": "plain"
+  },
+  {
+   "name": "view"
+  },
+  {
+   "name": "lookups"
+  },
+  {
+   "name": "hidden"
+  },
+  {
+   "name": "clone"
+  },
+  {
+   "name": "traps"
+  },
+  {
+   "name": "wiring"
+  },
+  {
+   "name": "data"
+  },
+  {
+   "name": "second"
+  },
+  {
+   "name": "more"
+  }
+ ]
+}

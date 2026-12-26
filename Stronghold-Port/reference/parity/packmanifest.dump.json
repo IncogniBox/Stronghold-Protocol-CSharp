@@ -1,0 +1,321 @@
+{
+ "checks": [
+  {
+   "name": "packmanifest",
+   "out": "{\"cases\":[{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"},{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\",\"no \\\"files.ui\\\"\"],\"warnings\":[]},{\"issues\":[{\"code\":\"PLUGIN_MANIFEST_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"the manifest is not a JSON object\"},{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"},{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"}],\"manifest\":null,\"problems\":[\"the manifest is not a JSON object\",\"no \\\"lang\\\" (the language code)\",\"no \\\"files.ui\\\"\"],\"warnings\":[]},{\"issues\":[{\"code\":\"PLUGIN_MANIFEST_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"the manifest is not a JSON object\"},{\"at\":[\"type\"],\"code\":\"PLUGIN_PACK\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"type\\\"\"}],\"manifest\":null,\"problems\":[\"the manifest is not a JSON object\",\"no \\\"type\\\"\"],\"warnings\":[]},{\"issues\":[{\"code\":\"PLUGIN_MANIFEST_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"the manifest is not a JSON object\"},{\"at\":[\"type\"],\"code\":\"PLUGIN_PACK\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"type\\\"\"}],\"manifest\":null,\"problems\":[\"the manifest is not a JSON object\",\"no \\\"type\\\"\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"type\"],\"code\":\"PLUGIN_PACK\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"type\\\"\"}],\"manifest\":null,\"problems\":[\"no \\\"type\\\"\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"}],\"manifest\":null,\"problems\":[\"no \\\"files.ui\\\"\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"lang\\\": \\\"EN\\\" read as en\"}],\"manifest\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"complete\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"E\",\"entry\":{},\"fallback\":[],\"files\":{},\"homepage\":\"\",\"id\":\"p1\",\"lang\":\"en\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x3ff0000000000000,\"name\":\"E\",\"names\":{},\"numberUnits\":null,\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"\"},\"problems\":[],\"warnings\":[\"\\\"lang\\\": \\\"EN\\\" read as en\"]},{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"zh\\\" is the source language (the msgids), never a pack\"}],\"manifest\":null,\"problems\":[\"\\\"zh\\\" is the source language (the msgids), never a pack\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"lang\\\": \\\"bad code\\\" is not a language code\"}],\"manifest\":null,\"problems\":[\"\\\"lang\\\": \\\"bad code\\\" is not a language code\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"machineTranslated\"],\"code\":\"PLUGIN_LANG\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"machineTranslated\\\": 5 is not true or false (read as false)\"}],\"manifest\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"complete\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"J\",\"entry\":{},\"fallback\":[],\"files\":{},\"homepage\":\"\",\"id\":\"p1\",\"lang\":\"ja\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x3ff0000000000000,\"name\":\"J\",\"names\":{},\"numberUnits\":null,\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"\"},\"problems\":[],\"warnings\":[\"\\\"machineTranslated\\\": 5 is not true or false (read as false)\"]},{\"issues\":[],\"manifest\":{\"api\":null,\"app\":\"\",\"authors\":[],\"base\":null,\"class\":\"lang\",\"compatible\":true,\"complete\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"N\",\"entry\":{},\"fallback\":[\"fr\"],\"files\":{\"data\":\"data.json\",\"ui\":\"ui.json\"},\"homepage\":\"\",\"id\":\"p1\",\"lang\":\"en\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x3ff0000000000000,\"name\":\"N\",\"names\":{},\"numberUnits\":[\"万\",\"亿\"],\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"\"},\"problems\":[],\"warnings\":[]},{\"issues\":[],\"manifest\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"cosmetic\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"p1\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"p1\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x3ff0000000000000,\"name\":\"p1\",\"names\":{},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\",\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"assets\",\"version\":\"\"},\"problems\":[],\"warnings\":[]},{\"issues\":[{\"at\":[\"type\"],\"code\":\"PLUGIN_PACK\",\"level\":\"problem\",\"params\":{},\"text\":\"unknown type \\\"nope\\\" (known: lang, assets, data)\"}],\"manifest\":null,\"problems\":[\"unknown type \\\"nope\\\" (known: lang, assets, data)\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"type\"],\"code\":\"PLUGIN_PACK\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"type\\\": \\\"assets\\\" where a data pack belongs\"}],\"manifest\":null,\"problems\":[\"\\\"type\\\": \\\"assets\\\" where a data pack belongs\"],\"warnings\":[]},{\"issues\":[{\"code\":\"PLUGIN_PACK\",\"level\":\"problem\",\"params\":{\"id\":\"a b\"},\"text\":\"\\\"a b\\\" is not a pack id (letters, digits, . _ -)\"},{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"}],\"manifest\":null,\"problems\":[\"\\\"a b\\\" is not a pack id (letters, digits, . _ -)\",\"no \\\"lang\\\" (the language code)\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"id\"],\"code\":\"PLUGIN_ID_MISMATCH\",\"level\":\"warning\",\"params\":{\"id\":\"p1\"},\"text\":\"\\\"id\\\": \\\"other\\\" is not \\\"p1\\\" (the folder or file name decides)\"},{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\"],\"warnings\":[\"\\\"id\\\": \\\"other\\\" is not \\\"p1\\\" (the folder or file name decides)\"]},{\"issues\":[{\"at\":[\"app\"],\"code\":\"PLUGIN_APP\",\"level\":\"warning\",\"params\":{\"app\":\"0.4.2\"},\"text\":\"\\\"app\\\": \\\"abc\\\" is not a version range (\\\">=0.2.0\\\", \\\"0.2.x\\\" …)\"},{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\"],\"warnings\":[\"\\\"app\\\": \\\"abc\\\" is not a version range (\\\">=0.2.0\\\", \\\"0.2.x\\\" …)\"]},{\"issues\":[{\"at\":[\"app\"],\"code\":\"PLUGIN_APP_MISMATCH\",\"level\":\"warning\",\"params\":{\"app\":\"0.4.2\",\"range\":\">=9.0.0\"},\"text\":\"made for app >=9.0.0; this is 0.4.2\"},{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\"],\"warnings\":[\"made for app >=9.0.0; this is 0.4.2\"]},{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"},{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\",\"no \\\"files.ui\\\"\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"},{\"at\":[\"files\",\"data\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"files.data\\\" must be a .json file\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\",\"\\\"files.data\\\" must be a .json file\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"},{\"at\":[\"files\",\"extra\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"files.extra\\\" is not a role of a lang pack (ignored)\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\"],\"warnings\":[\"\\\"files.extra\\\" is not a role of a lang pack (ignored)\"]},{\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\"],\"warnings\":[]},{\"issues\":[],\"manifest\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"N\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"p1\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x3ff0000000000000,\"name\":\"N\",\"names\":{},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"\"},\"problems\":[],\"warnings\":[]}]}",
+   "spec": {
+    "cases": [
+     [
+      false,
+      null,
+      {
+       "id": "p1",
+       "type": "lang",
+       "folder": true
+      }
+     ],
+     [
+      true,
+      null,
+      {
+       "id": "p1",
+       "type": "lang",
+       "folder": true
+      }
+     ],
+     [
+      true,
+      "x",
+      {
+       "id": "p1"
+      }
+     ],
+     [
+      true,
+      [],
+      {
+       "id": "p1"
+      }
+     ],
+     [
+      true,
+      {},
+      {
+       "id": "p1"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "lang": "en",
+       "name": "English",
+       "englishName": "English"
+      },
+      {
+       "id": "p1",
+       "type": "lang",
+       "folder": true
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "lang": "EN",
+       "name": "E",
+       "englishName": "E"
+      },
+      {
+       "id": "p1",
+       "type": "lang"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "lang": "zh",
+       "name": "Z"
+      },
+      {
+       "id": "p1",
+       "type": "lang"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "name": "N"
+      },
+      {
+       "id": "p1",
+       "type": "lang"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "lang": "bad code",
+       "name": "N"
+      },
+      {
+       "id": "p1",
+       "type": "lang"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "lang": "ja",
+       "name": "J",
+       "englishName": "J",
+       "machineTranslated": 5
+      },
+      {
+       "id": "p1",
+       "type": "lang"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "lang": "en",
+       "name": "N",
+       "englishName": "N",
+       "base": "en",
+       "fallback": [
+        "fr"
+       ],
+       "complete": true,
+       "numberUnits": [
+        "万",
+        "亿"
+       ],
+       "files": {
+        "ui": "ui.json",
+        "data": "data.json"
+       }
+      },
+      {
+       "id": "p1",
+       "type": "lang",
+       "folder": true
+      }
+     ],
+     [
+      true,
+      {
+       "type": "assets"
+      },
+      {
+       "id": "p1",
+       "type": "assets",
+       "folder": true
+      }
+     ],
+     [
+      true,
+      {
+       "type": "nope"
+      },
+      {
+       "id": "p1"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "assets"
+      },
+      {
+       "id": "p1",
+       "type": "data"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "name": "N"
+      },
+      {
+       "id": "a b",
+       "type": "lang"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "id": "other",
+       "name": "N"
+      },
+      {
+       "id": "p1",
+       "type": "lang"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "app": "abc",
+       "name": "N"
+      },
+      {
+       "id": "p1",
+       "type": "lang"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "app": ">=9.0.0",
+       "name": "N"
+      },
+      {
+       "id": "p1",
+       "type": "lang"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "app": ">=0.2.0",
+       "name": "N"
+      },
+      {
+       "id": "p1",
+       "type": "lang",
+       "app": "0.3.1"
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "name": "N",
+       "files": {
+        "data": "d.json"
+       }
+      },
+      {
+       "id": "p1",
+       "type": "lang",
+       "folder": true
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "name": "N",
+       "files": {
+        "ui": "a/b.json",
+        "data": "x.txt"
+       }
+      },
+      {
+       "id": "p1",
+       "type": "lang",
+       "folder": true
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "name": "N",
+       "files": {
+        "ui": "ui.json",
+        "extra": "e.json"
+       }
+      },
+      {
+       "id": "p1",
+       "type": "lang",
+       "folder": true
+      }
+     ],
+     [
+      true,
+      {
+       "type": "lang",
+       "name": "N",
+       "files": {
+        "ui": "ui.json"
+       }
+      },
+      {
+       "id": "p1",
+       "type": "lang",
+       "folder": false
+      }
+     ],
+     [
+      true,
+      {
+       "type": "data",
+       "name": "N",
+       "files": {
+        "ui": "ui.json"
+       }
+      },
+      {
+       "id": "p1",
+       "type": "data",
+       "folder": true
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

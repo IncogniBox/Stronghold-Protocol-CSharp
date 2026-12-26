@@ -1,0 +1,856 @@
+{
+ "checks": [
+  {
+   "name": "uistandin",
+   "out": "{\"card\":[null,null,null,{\"baseId\":\"n1\",\"charId\":\"char_z\",\"chessId\":\"si\",\"name\":\"替补X\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true}],\"standInFor\":\"char_z\",\"stats\":{\"atk\":0x3ff0000000000000,\"def\":0x4000000000000000,\"maxHp\":0x4008000000000000}}],\"deployed\":[{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true},{\"index\":0x3ff0000000000000}]},{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true},{\"index\":0x3ff0000000000000}]},{\"baseId\":\"n1\",\"charId\":\"char_z\",\"chessId\":\"si\",\"name\":\"替补X\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true}],\"standInFor\":\"char_z\",\"stats\":{\"atk\":0x3ff0000000000000,\"def\":0x4000000000000000,\"maxHp\":0x4008000000000000}},{\"baseId\":\"plain\",\"charId\":\"char_p\",\"chessId\":\"plain\",\"skill\":{\"index\":0x0000000000000000}},null],\"fields\":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true,true,true,false,false,false,false,false,false,true,false,false,true,true,true,false,false,false,false,false,false,false,false,false],\"forText\":[\"银灰的替补\",\"的替补\",\"的替补\"],\"getter\":[{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true},{\"index\":0x3ff0000000000000}]},{\"baseId\":\"n1\",\"charId\":\"char_z\",\"chessId\":\"si\",\"name\":\"替补X\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true}],\"standInFor\":\"char_z\",\"stats\":{\"atk\":0x3ff0000000000000,\"def\":0x4000000000000000,\"maxHp\":0x4008000000000000}},null,null],\"ids\":[[],[],[],[\"n1\"],[\"plain\"],[\"n1\"],[]],\"label\":[\"替补\",null,null],\"member\":[null,null,null,null,null,null],\"moduleId\":[null,\"m1\",null,null,null],\"of\":[{\"baseId\":\"n1\",\"charId\":\"char_z\",\"chessId\":\"si\",\"name\":\"替补X\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true}],\"standInFor\":\"char_z\",\"stats\":{\"atk\":0x3ff0000000000000,\"def\":0x4000000000000000,\"maxHp\":0x4008000000000000}},{\"baseId\":\"n1\",\"charId\":\"char_z\",\"chessId\":\"si\",\"name\":\"替补X\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true}],\"standInFor\":\"char_z\",\"stats\":{\"atk\":0x3ff0000000000000,\"def\":0x4000000000000000,\"maxHp\":0x4008000000000000}},null,null,null,null],\"own\":[null,null,null,null,null,null,null],\"standInLoadout\":[{\"changed\":false,\"choices\":0x3ff0000000000000,\"cultivation\":null,\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_z\",\"chessId\":\"si\",\"name\":\"替补X\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true}],\"standInFor\":\"char_z\",\"stats\":{\"atk\":0x3ff0000000000000,\"def\":0x4000000000000000,\"maxHp\":0x4008000000000000}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true},\"skillIndex\":0x0000000000000000},{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"skill\":{\"index\":0x0000000000000000},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true},{\"index\":0x3ff0000000000000}]},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true},\"skillIndex\":0x0000000000000000},null],\"tip\":[\"未持有银灰：由替补干员 替补X 上场（盟约、特质、阶级与价格不变）\",\"未持有：由替补干员 替补X 上场（盟约、特质、阶级与价格不变）\",\"\",\"\"]}",
+   "spec": {
+    "chess": {
+     "n1": {
+      "chessId": "n1",
+      "baseId": "n1",
+      "charId": "char_n1",
+      "goldenId": "g1",
+      "skill": {
+       "index": 0
+      },
+      "skills": [
+       {
+        "index": 0,
+        "isDefault": true
+       },
+       {
+        "index": 1
+       }
+      ]
+     },
+     "g1": {
+      "chessId": "g1",
+      "baseId": "n1",
+      "charId": "char_n1",
+      "isGolden": true,
+      "skills": [
+       {
+        "index": 0,
+        "isDefault": true
+       }
+      ],
+      "modules": [
+       {
+        "uniEquipId": "m1",
+        "isDefault": true,
+        "name": "M1"
+       },
+       {
+        "uniEquipId": "m2",
+        "name": "M2"
+       }
+      ],
+      "module": {
+       "active": true,
+       "id": "m1"
+      }
+     },
+     "si": {
+      "chessId": "si",
+      "baseId": "n1",
+      "charId": "char_z",
+      "standInFor": "char_z",
+      "name": "替补X",
+      "skill": {
+       "index": 0
+      },
+      "skills": [
+       {
+        "index": 0,
+        "isDefault": true
+       }
+      ],
+      "stats": {
+       "atk": 1,
+       "def": 2,
+       "maxHp": 3
+      }
+     },
+     "plain": {
+      "chessId": "plain",
+      "baseId": "plain",
+      "charId": "char_p",
+      "skill": {
+       "index": 0
+      }
+     },
+     "novisible": {
+      "chessId": 1
+     }
+    },
+    "privs": [
+     null,
+     {},
+     {
+      "standIns": "x"
+     },
+     {
+      "standIns": [
+       "n1",
+       5
+      ]
+     },
+     {
+      "standIns": [
+       "plain"
+      ],
+      "loadout": {
+       "plain": {
+        "skill": 1
+       }
+      }
+     },
+     {
+      "standIns": [
+       "n1"
+      ],
+      "board": [
+       {
+        "id": "n1_b",
+        "standInFor": "char_z"
+       }
+      ],
+      "hand": [],
+      "temp": []
+     },
+     {
+      "board": [
+       {
+        "id": "n1_b",
+        "standInFor": ""
+       }
+      ],
+      "hand": [
+       {
+        "id": "x_b",
+        "standInFor": "char_z"
+       }
+      ]
+     }
+    ],
+    "backups": {
+     "units": {
+      "char_z": {
+       "name": "Z",
+       "code": "cz"
+      }
+     }
+    },
+    "fields": [
+     {
+      "priv": null,
+      "id": "n1"
+     },
+     {
+      "priv": null,
+      "id": "g1"
+     },
+     {
+      "priv": null,
+      "id": "si"
+     },
+     {
+      "priv": null,
+      "id": "plain"
+     },
+     {
+      "priv": null,
+      "id": "novisible"
+     },
+     {
+      "priv": null,
+      "id": null
+     },
+     {
+      "priv": {},
+      "id": "n1"
+     },
+     {
+      "priv": {},
+      "id": "g1"
+     },
+     {
+      "priv": {},
+      "id": "si"
+     },
+     {
+      "priv": {},
+      "id": "plain"
+     },
+     {
+      "priv": {},
+      "id": "novisible"
+     },
+     {
+      "priv": {},
+      "id": null
+     },
+     {
+      "priv": {
+       "standIns": "x"
+      },
+      "id": "n1"
+     },
+     {
+      "priv": {
+       "standIns": "x"
+      },
+      "id": "g1"
+     },
+     {
+      "priv": {
+       "standIns": "x"
+      },
+      "id": "si"
+     },
+     {
+      "priv": {
+       "standIns": "x"
+      },
+      "id": "plain"
+     },
+     {
+      "priv": {
+       "standIns": "x"
+      },
+      "id": "novisible"
+     },
+     {
+      "priv": {
+       "standIns": "x"
+      },
+      "id": null
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1",
+        5
+       ]
+      },
+      "id": "n1"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1",
+        5
+       ]
+      },
+      "id": "g1"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1",
+        5
+       ]
+      },
+      "id": "si"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1",
+        5
+       ]
+      },
+      "id": "plain"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1",
+        5
+       ]
+      },
+      "id": "novisible"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1",
+        5
+       ]
+      },
+      "id": null
+     },
+     {
+      "priv": {
+       "standIns": [
+        "plain"
+       ],
+       "loadout": {
+        "plain": {
+         "skill": 1
+        }
+       }
+      },
+      "id": "n1"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "plain"
+       ],
+       "loadout": {
+        "plain": {
+         "skill": 1
+        }
+       }
+      },
+      "id": "g1"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "plain"
+       ],
+       "loadout": {
+        "plain": {
+         "skill": 1
+        }
+       }
+      },
+      "id": "si"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "plain"
+       ],
+       "loadout": {
+        "plain": {
+         "skill": 1
+        }
+       }
+      },
+      "id": "plain"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "plain"
+       ],
+       "loadout": {
+        "plain": {
+         "skill": 1
+        }
+       }
+      },
+      "id": "novisible"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "plain"
+       ],
+       "loadout": {
+        "plain": {
+         "skill": 1
+        }
+       }
+      },
+      "id": null
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1"
+       ],
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": "char_z"
+        }
+       ],
+       "hand": [],
+       "temp": []
+      },
+      "id": "n1"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1"
+       ],
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": "char_z"
+        }
+       ],
+       "hand": [],
+       "temp": []
+      },
+      "id": "g1"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1"
+       ],
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": "char_z"
+        }
+       ],
+       "hand": [],
+       "temp": []
+      },
+      "id": "si"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1"
+       ],
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": "char_z"
+        }
+       ],
+       "hand": [],
+       "temp": []
+      },
+      "id": "plain"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1"
+       ],
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": "char_z"
+        }
+       ],
+       "hand": [],
+       "temp": []
+      },
+      "id": "novisible"
+     },
+     {
+      "priv": {
+       "standIns": [
+        "n1"
+       ],
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": "char_z"
+        }
+       ],
+       "hand": [],
+       "temp": []
+      },
+      "id": null
+     },
+     {
+      "priv": {
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": ""
+        }
+       ],
+       "hand": [
+        {
+         "id": "x_b",
+         "standInFor": "char_z"
+        }
+       ]
+      },
+      "id": "n1"
+     },
+     {
+      "priv": {
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": ""
+        }
+       ],
+       "hand": [
+        {
+         "id": "x_b",
+         "standInFor": "char_z"
+        }
+       ]
+      },
+      "id": "g1"
+     },
+     {
+      "priv": {
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": ""
+        }
+       ],
+       "hand": [
+        {
+         "id": "x_b",
+         "standInFor": "char_z"
+        }
+       ]
+      },
+      "id": "si"
+     },
+     {
+      "priv": {
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": ""
+        }
+       ],
+       "hand": [
+        {
+         "id": "x_b",
+         "standInFor": "char_z"
+        }
+       ]
+      },
+      "id": "plain"
+     },
+     {
+      "priv": {
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": ""
+        }
+       ],
+       "hand": [
+        {
+         "id": "x_b",
+         "standInFor": "char_z"
+        }
+       ]
+      },
+      "id": "novisible"
+     },
+     {
+      "priv": {
+       "board": [
+        {
+         "id": "n1_b",
+         "standInFor": ""
+        }
+       ],
+       "hand": [
+        {
+         "id": "x_b",
+         "standInFor": "char_z"
+        }
+       ]
+      },
+      "id": null
+     }
+    ],
+    "ofCases": [
+     {
+      "id": "si",
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     },
+     {
+      "id": "si",
+      "backups": null
+     },
+     {
+      "id": "n1",
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     },
+     {
+      "id": "plain",
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     },
+     {
+      "id": "n1",
+      "backups": null
+     },
+     {
+      "id": null,
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     }
+    ],
+    "cardCases": [
+     {
+      "id": "n1",
+      "priv": 3,
+      "unit": null
+     },
+     {
+      "id": "n1",
+      "priv": 3,
+      "unit": {
+       "standInFor": "char_z"
+      }
+     },
+     {
+      "id": "n1",
+      "priv": 3,
+      "unit": {
+       "standInFor": ""
+      }
+     },
+     {
+      "id": "si",
+      "priv": null,
+      "unit": {
+       "standInFor": "char_z"
+      }
+     }
+    ],
+    "memberCases": [
+     {
+      "priv": 4,
+      "id": "n1"
+     },
+     {
+      "priv": 5,
+      "id": "n1"
+     },
+     {
+      "priv": 6,
+      "id": "n1"
+     },
+     {
+      "priv": 6,
+      "id": "plain"
+     },
+     {
+      "priv": null,
+      "id": "n1"
+     },
+     {
+      "priv": 4,
+      "id": null
+     }
+    ],
+    "getterIds": [
+     "n1",
+     "si",
+     "missing",
+     null
+    ],
+    "loadoutCases": [
+     {
+      "id": "si",
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     },
+     {
+      "id": "n1",
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     },
+     {
+      "id": null,
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     }
+    ],
+    "deployedCases": [
+     {
+      "id": "n1",
+      "priv": {
+       "standIns": [
+        "n1",
+        5
+       ]
+      },
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     },
+     {
+      "id": "n1",
+      "priv": {
+       "standIns": [
+        "plain"
+       ],
+       "loadout": {
+        "plain": {
+         "skill": 1
+        }
+       }
+      },
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     },
+     {
+      "id": "si",
+      "priv": null,
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     },
+     {
+      "id": "plain",
+      "priv": {
+       "standIns": [
+        "plain"
+       ],
+       "loadout": {
+        "plain": {
+         "skill": 1
+        }
+       }
+      },
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     },
+     {
+      "id": null,
+      "priv": {
+       "standIns": [
+        "plain"
+       ],
+       "loadout": {
+        "plain": {
+         "skill": 1
+        }
+       }
+      },
+      "backups": {
+       "units": {
+        "char_z": {
+         "name": "Z",
+         "code": "cz"
+        }
+       }
+      }
+     }
+    ],
+    "moduleCases": [
+     {
+      "id": "n1",
+      "priv": 4
+     },
+     {
+      "id": "g1",
+      "priv": 3
+     },
+     {
+      "id": "si",
+      "priv": null
+     },
+     {
+      "id": "plain",
+      "priv": null
+     },
+     {
+      "id": null,
+      "priv": null
+     }
+    ],
+    "labelIds": [
+     "si",
+     "n1",
+     null
+    ],
+    "forNames": [
+     "银灰",
+     "",
+     null
+    ],
+    "tipCases": [
+     {
+      "id": "si",
+      "name": "银灰"
+     },
+     {
+      "id": "si",
+      "name": null
+     },
+     {
+      "id": "n1",
+      "name": "银灰"
+     },
+     {
+      "id": null,
+      "name": "x"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "items": [
+  {
+   "name": "battleCheck",
+   "want": "{\"after\":{\"bossId\":\"boss_1\",\"bossPairs\":null,\"devBossRound\":null,\"hands\":[],\"hiddenBossId\":\"boss_2\",\"log\":[[\"deadline\",0x4008000000000000],[\"markPublic\"],[\"startRound\",0x3ff0000000000000]],\"ps\":[],\"timers\":[],\"waves\":[]},\"entered\":{\"bossId\":\"boss_1\",\"bossPairs\":null,\"devBossRound\":null,\"hands\":[],\"hiddenBossId\":\"boss_2\",\"log\":[[\"deadline\",0x4008000000000000],[\"markPublic\"],[\"startRound\",0x3ff0000000000000]],\"ps\":[],\"timers\":[],\"waves\":[]}}"
+  },
+  {
+   "name": "planBoss",
+   "want": "{\"bossId\":\"boss_1\",\"bossPairs\":[[\"p1\",\"p0\"]],\"devBossRound\":null,\"hands\":[[],[]],\"hiddenBossId\":\"boss_2\",\"log\":[],\"ps\":[{\"bandId\":null,\"id\":\"p0\",\"infoReady\":false,\"lp\":0x0000000000000000},{\"bandId\":null,\"id\":\"p1\",\"infoReady\":false,\"lp\":0x0000000000000000}],\"timers\":[],\"waves\":[{\"players\":[\"p1\",\"p0\"],\"spawns\":0x0000000000000000,\"waveId\":null}]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "battleCheck"
+  },
+  {
+   "name": "planBoss"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "checks": [
+  {
+   "name": "loadoutwrites",
+   "spec": {
+    "states": [
+     {
+      "entries": {},
+      "ops": {}
+     },
+     {
+      "entries": {
+       "chess_char_1_01_a": {
+        "skill": 0
+       }
+      },
+      "ops": {
+       "chess_char_1_01_a": {
+        "potential": 3
+       }
+      }
+     },
+     {
+      "entries": {
+       "unknown_id": {
+        "skill": 2
+       }
+      },
+      "ops": {
+       "unknown_id": {
+        "potential": 2
+       }
+      }
+     }
+    ],
+    "entryCases": [
+     null,
+     {},
+     {
+      "unknown_id": {
+       "skill": 1
+      }
+     },
+     {
+      "chess_char_1_01_a": {
+       "skill": 0
+      }
+     },
+     {
+      "chess_char_1_01_a": {
+       "skill": -99
+      }
+     },
+     {
+      "chess_char_1_01_a": {}
+     }
+    ],
+    "opsCases": [
+     null,
+     {},
+     {
+      "unknown_id": {
+       "potential": 3
+      }
+     },
+     {
+      "chess_char_1_01_a": {
+       "potential": 3
+      }
+     },
+     {
+      "chess_char_1_01_a": {
+       "potential": 6
+      }
+     }
+    ],
+    "notOwned": [
+     null,
+     [],
+     [
+      "unknown_id"
+     ],
+     [
+      "chess_char_1_01_a",
+      "chess_char_1_02_a",
+      "chess_char_1_03_a"
+     ]
+    ],
+    "diy": [
+     null,
+     {},
+     {
+      "slot_x": {
+       "charId": "char_x"
+      }
+     },
+     {
+      "recon_a": {
+       "charId": "char_x"
+      }
+     }
+    ],
+    "pickId": "chess_char_1_01_a",
+    "pickSkill": 0,
+    "operatorIds": [
+     "chess_char_1_01_a",
+     "chess_char_1_02_a",
+     "chess_char_1_03_a",
+     "chess_char_1_04_a",
+     "chess_char_1_06_a",
+     "chess_char_1_07_a",
+     "chess_char_1_08_a",
+     "chess_char_1_09_a",
+     "chess_char_1_10_a",
+     "chess_char_1_12_a",
+     "chess_char_1_13_a",
+     "chess_char_1_14_a",
+     "chess_char_1_17_a",
+     "chess_char_1_18_a",
+     "chess_char_1_19_a",
+     "chess_char_1_20_a",
+     "chess_char_2_01_a",
+     "chess_char_2_02_a",
+     "chess_char_2_04_a",
+     "chess_char_2_05_a",
+     "chess_char_2_06_a",
+     "chess_char_2_07_a",
+     "chess_char_2_08_a",
+     "chess_char_2_09_a",
+     "chess_char_2_10_a",
+     "chess_char_2_11_a",
+     "chess_char_2_12_a",
+     "chess_char_2_13_a",
+     "chess_char_2_14_a",
+     "chess_char_2_16_a",
+     "chess_char_2_17_a",
+     "chess_char_2_18_a",
+     "chess_char_2_19_a",
+     "chess_char_3_01_a",
+     "chess_char_3_02_a",
+     "chess_char_3_03_a",
+     "chess_char_3_04_a",
+     "chess_char_3_05_a",
+     "chess_char_3_06_a",
+     "chess_char_3_08_a",
+     "chess_char_3_09_a",
+     "chess_char_3_10_a",
+     "chess_char_3_11_a",
+     "chess_char_3_12_a",
+     "chess_char_3_13_a",
+     "chess_char_3_14_a",
+     "chess_char_3_16_a",
+     "chess_char_3_17_a",
+     "chess_char_3_18_a",
+     "chess_char_3_19_a",
+     "chess_char_3_20_a",
+     "chess_char_3_21_a",
+     "chess_char_4_01_a",
+     "chess_char_4_02_a",
+     "chess_char_4_04_a",
+     "chess_char_4_06_a",
+     "chess_char_4_07_a",
+     "chess_char_4_09_a",
+     "chess_char_4_10_a",
+     "chess_char_4_11_a",
+     "chess_char_4_12_a",
+     "chess_char_4_13_a",
+     "chess_char_4_14_a",
+     "chess_char_4_16_a",
+     "chess_char_4_17_a",
+     "chess_char_4_18_a",
+     "chess_char_4_19_a",
+     "chess_char_4_20_a",
+     "chess_char_4_21_a",
+     "chess_char_4_22_a",
+     "chess_char_4_23_a",
+     "chess_char_4_24_a",
+     "chess_char_4_25_a",
+     "chess_char_4_26_a",
+     "chess_char_5_01_a",
+     "chess_char_5_02_a",
+     "chess_char_5_03_a",
+     "chess_char_5_05_a",
+     "chess_char_5_06_a",
+     "chess_char_5_07_a",
+     "chess_char_5_08_a",
+     "chess_char_5_10_a",
+     "chess_char_5_11_a",
+     "chess_char_5_12_a",
+     "chess_char_5_13_a",
+     "chess_char_5_14_a",
+     "chess_char_5_15_a",
+     "chess_char_5_17_a",
+     "chess_char_5_19_a",
+     "chess_char_5_20_a",
+     "chess_char_5_21_a",
+     "chess_char_5_22_a",
+     "chess_char_5_23_a",
+     "chess_char_6_01_a",
+     "chess_char_6_02_a",
+     "chess_char_6_03_a",
+     "chess_char_6_04_a",
+     "chess_char_6_05_a",
+     "chess_char_6_06_a",
+     "chess_char_6_07_a",
+     "chess_char_6_08_a",
+     "chess_char_6_09_a",
+     "chess_char_6_11_a",
+     "chess_char_6_12_a",
+     "chess_char_6_13_a",
+     "chess_char_6_14_a",
+     "chess_char_6_15_a",
+     "chess_char_6_16_a",
+     "chess_char_6_17_a",
+     "chess_char_6_18_a",
+     "chess_char_6_19_a",
+     "chess_char_6_20_a"
+    ]
+   },
+   "out": "{\"applyDiy\":[[{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}]],\"applyLoadout\":[[[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"patch\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}]],[[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000,\"ops\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000,\"ops\":0x3ff0000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"patch\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"patch\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}]]],[[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}]],[[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000,\"ops\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000,\"ops\":0x3ff0000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}]]],[[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"patch\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}]],[[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000,\"ops\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x0000000000000000,\"ops\":0x3ff0000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000}}],[{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x3ff0000000000000,\"dropped\":0x3ff0000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"patch\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}]],[[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"patch\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000,\"ops\":0x3ff0000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}],[{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000,\"ops\":0x0000000000000000}},{\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4000000000000000}}]]]],\"applyOwnership\":[{\"patch\":{\"notOwned\":[]},\"pref\":{\"key\":\"ownership\",\"value\":{\"notOwned\":[],\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"patch\":{\"notOwned\":[]},\"pref\":{\"key\":\"ownership\",\"value\":{\"notOwned\":[],\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x0000000000000000}},{\"patch\":{\"notOwned\":[]},\"pref\":{\"key\":\"ownership\",\"value\":{\"notOwned\":[],\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x3ff0000000000000}},{\"patch\":{\"notOwned\":[]},\"pref\":{\"key\":\"ownership\",\"value\":{\"notOwned\":[],\"v\":0x3ff0000000000000}},\"result\":{\"applied\":0x0000000000000000,\"dropped\":0x4008000000000000}}],\"setDiy\":[{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"diy\":{}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"diy\":{\"slot_x\":{\"charId\":\"char_x\"}}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{\"slot_x\":{\"charId\":\"char_x\"}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"diy\":{\"recon_a\":{\"charId\":\"char_x\"}}},\"pref\":{\"key\":\"diy\",\"value\":{\"picks\":{\"recon_a\":{\"charId\":\"char_x\"}},\"v\":0x3ff0000000000000}}}],\"setEntries\":[[{\"patch\":{\"entries\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"unknown_id\":{\"skill\":0x3ff0000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x3ff0000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0xc058c00000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0xc058c00000000000}},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{}},\"ops\":{},\"v\":0x3ff0000000000000}}}],[{\"patch\":{\"entries\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"unknown_id\":{\"skill\":0x3ff0000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x3ff0000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0xc058c00000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0xc058c00000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}}],[{\"patch\":{\"entries\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"unknown_id\":{\"skill\":0x3ff0000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x3ff0000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0xc058c00000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0xc058c00000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"entries\":{\"chess_char_1_01_a\":{}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{}},\"ops\":{\"unknown_id\":{\"potential\":0x4000000000000000}},\"v\":0x3ff0000000000000}}}]],\"setNotOwned\":[{\"patch\":{\"notOwned\":[]},\"pref\":{\"key\":\"ownership\",\"value\":{\"notOwned\":[],\"v\":0x3ff0000000000000}}},{\"patch\":{\"notOwned\":[]},\"pref\":{\"key\":\"ownership\",\"value\":{\"notOwned\":[],\"v\":0x3ff0000000000000}}},{\"patch\":{\"notOwned\":[\"unknown_id\"]},\"pref\":{\"key\":\"ownership\",\"value\":{\"notOwned\":[\"unknown_id\"],\"v\":0x3ff0000000000000}}},{\"patch\":{\"notOwned\":[\"chess_char_1_01_a\",\"chess_char_1_02_a\",\"chess_char_1_03_a\"]},\"pref\":{\"key\":\"ownership\",\"value\":{\"notOwned\":[\"chess_char_1_01_a\",\"chess_char_1_02_a\",\"chess_char_1_03_a\"],\"v\":0x3ff0000000000000}}}],\"setOpsMap\":[[{\"patch\":{\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{\"unknown_id\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"unknown_id\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4018000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4018000000000000}},\"v\":0x3ff0000000000000}}}],[{\"patch\":{\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{\"unknown_id\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4018000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"chess_char_1_01_a\":{\"skill\":0x0000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4018000000000000}},\"v\":0x3ff0000000000000}}}],[{\"patch\":{\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{\"unknown_id\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"unknown_id\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4008000000000000}},\"v\":0x3ff0000000000000}}},{\"patch\":{\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4018000000000000}}},\"pref\":{\"key\":\"loadout\",\"value\":{\"entries\":{\"unknown_id\":{\"skill\":0x4000000000000000}},\"ops\":{\"chess_char_1_01_a\":{\"potential\":0x4018000000000000}},\"v\":0x3ff0000000000000}}}]]}"
+  }
+ ]
+}

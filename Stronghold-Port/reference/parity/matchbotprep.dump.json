@@ -1,0 +1,27 @@
+{
+ "items": [
+  {
+   "name": "prepBasic",
+   "want": "{\"arts\":0x3ff0000000000000,\"autoPick\":0x4000000000000000,\"board\":[[\"10,5\",0x408f580000000000,\"chess_char_3_03_b\",[]],[\"10,6\",0x408f880000000000,\"chess_char_5_12_a\",[]],[\"11,4\",0x408f900000000000,\"chess_char_2_04_a\",[]],[\"11,5\",0x408f700000000000,\"chess_char_1_02_b\",[]],[\"12,4\",0x408f480000000000,\"chess_char_6_03_a\",[]],[\"12,5\",0x408f780000000000,\"chess_char_1_10_a\",[\"chess_item_5_08_e_a\"]],[\"12,6\",0x408f600000000000,\"chess_char_1_03_a\",[]],[\"9,5\",0x408f800000000000,\"chess_char_5_23_a\",[]]],\"buys\":0x4018000000000000,\"equipped\":0x3ff0000000000000,\"funds\":0x3ff0000000000000,\"hand\":[[0x4010000000000000,\"chess_char_1_03_a\"],null,null,null,null,null,null,null,null,null],\"merges\":0x4000000000000000,\"offers\":0x0000000000000000,\"ready\":true,\"refreshes\":0x4010000000000000,\"shopFrozen\":false,\"shopLevel\":0x4010000000000000,\"slots\":[[\"chess\",\"chess_char_4_09_a\",false],[\"chess\",\"chess_char_1_09_a\",false],[\"chess\",\"chess_char_4_21_a\",false],[\"chess\",\"chess_char_3_13_a\",false],[\"chess\",\"chess_char_3_18_a\",false],[\"item\",\"chess_item_4_12_e_a\",false]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "prepReady",
+   "want": "{\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_02_a\",[]],[\"10,6\",0x4000000000000000,\"chess_char_1_02_a\",[]],[\"10,7\",0x4008000000000000,\"chess_char_1_02_a\",[]]],\"buys\":0x0000000000000000,\"equipped\":0x0000000000000000,\"funds\":0x4034000000000000,\"hand\":[[0x4010000000000000,\"chess_char_1_03_a\"],null,null,null,null,null,null,null,null,null],\"merges\":0x0000000000000000,\"offers\":0x0000000000000000,\"ready\":true,\"refreshes\":0x0000000000000000,\"shopFrozen\":false,\"shopLevel\":0x4010000000000000,\"slots\":[[\"chess\",\"chess_char_1_03_a\",false],[\"chess\",\"chess_char_1_02_a\",false],[\"chess\",\"chess_char_3_03_a\",false],[\"chess\",\"chess_char_6_03_a\",false],[\"chess\",\"chess_char_1_10_a\",false],[\"item\",\"chess_item_1_01_e_a\",false]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "prepFull",
+   "want": "{\"arts\":0x0000000000000000,\"autoPick\":0x4000000000000000,\"board\":[[\"10,5\",0x408f780000000000,\"chess_char_3_03_a\",[]],[\"10,6\",0x408f480000000000,\"chess_char_1_03_b\",[]],[\"11,4\",0x408f680000000000,\"chess_char_5_12_a\",[]],[\"11,5\",0x408f600000000000,\"chess_char_1_02_b\",[]],[\"12,4\",0x408f700000000000,\"chess_char_6_03_a\",[]],[\"12,5\",0x408f900000000000,\"chess_char_2_13_a\",[]],[\"12,6\",0x408f500000000000,\"chess_char_5_03_a\",[]],[\"9,5\",0x408f880000000000,\"chess_char_2_04_a\",[]]],\"buys\":0x4018000000000000,\"equipped\":0x0000000000000000,\"funds\":0x4026000000000000,\"hand\":[null,[0x4024000000000000,\"chess_char_2_02_a\"],[0x4026000000000000,\"chess_char_2_02_a\"],null,[0x408f800000000000,\"chess_char_1_10_a\"],null,null,null,null,null],\"merges\":0x4000000000000000,\"offers\":0x0000000000000000,\"ready\":true,\"refreshes\":0x4010000000000000,\"shopFrozen\":false,\"shopLevel\":0x4010000000000000,\"slots\":[[\"chess\",\"chess_char_4_09_a\",false],[\"chess\",\"chess_char_1_09_a\",false],[\"chess\",\"chess_char_4_21_a\",false],[\"chess\",\"chess_char_3_13_a\",false],[\"chess\",\"chess_char_3_18_a\",false],[\"item\",\"chess_item_4_12_e_a\",false]],\"temp\":[null,null,null,null,null]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "prepBasic"
+  },
+  {
+   "name": "prepReady"
+  },
+  {
+   "name": "prepFull"
+  }
+ ]
+}

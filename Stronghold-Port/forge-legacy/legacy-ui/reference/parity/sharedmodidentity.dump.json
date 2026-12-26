@@ -1,0 +1,723 @@
+{
+ "checks": [
+  {
+   "name": "sharedmodidentity",
+   "out": "{\"canonical\":[\"null\",\"5\",\"\\\"x\\\"\",\"true\",\"[1,\\\"a\\\"]\",\"{\\\"a\\\":[2],\\\"b\\\":1,\\\"c\\\":null}\",\"{\\\"z\\\":{\\\"y\\\":[{\\\"x\\\":1}]}}\"],\"digest\":[\"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\"f5af1f048c491595a90d718a69b9b9f76e8257b2b60f6885371dcbb2e3a94250\",\"767c7a773e3c8288bcda671e40e60c5fa266148d68ee7685ab4749b3dcc9df52\",\"f5af1f048c491595a90d718a69b9b9f76e8257b2b60f6885371dcbb2e3a94250\"],\"digestable\":[true,false,false,false],\"drift\":[{\"changed\":[],\"missing\":[],\"ok\":true},{\"changed\":[],\"missing\":[],\"ok\":true},{\"changed\":[],\"missing\":[],\"ok\":true},{\"changed\":[{\"id\":\"pack-a\",\"now\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"was\":\"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}],\"missing\":[\"pack-b\"],\"ok\":false},{\"changed\":[],\"missing\":[],\"ok\":true},{\"changed\":[],\"missing\":[],\"ok\":true},{\"changed\":[],\"missing\":[],\"ok\":true}],\"entries\":[true,true,false,false,false,false,false,false,false,true,false],\"ids\":[true,true,false,false,false,false,false,true],\"layers\":[\"A\",\"B\",\"C\"],\"limits\":{\"api\":0x404e000000000000,\"hash\":0x4050000000000000,\"id\":0x4050000000000000,\"packs\":0x4050000000000000},\"lists\":[true,false,true,false,true,false,false],\"manifestDigest\":[\"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\"932450484981c2e96be7fd4b72ab7b3e985afed65f4364a97550acd01779b49a\",\"825e08d7ee6c783bde0de40a977a94397f99a607fe5d7c3ad2ef1c1435719e76\",\"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\"],\"set\":[null,{\"digest\":\"f5af1f048c491595a90d718a69b9b9f76e8257b2b60f6885371dcbb2e3a94250\",\"packs\":[{\"combat\":false,\"hash\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"id\":\"pack-a\",\"layer\":\"A\"}]},{\"digest\":\"767c7a773e3c8288bcda671e40e60c5fa266148d68ee7685ab4749b3dcc9df52\",\"packs\":[{\"combat\":false,\"hash\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"id\":\"pack-a\",\"layer\":\"A\"},{\"api\":\">=0.3.0\",\"combat\":true,\"hash\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"id\":\"pack-b\",\"layer\":\"C\"}]},{\"digest\":\"f5af1f048c491595a90d718a69b9b9f76e8257b2b60f6885371dcbb2e3a94250\",\"packs\":[{\"combat\":false,\"hash\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"id\":\"pack-a\",\"layer\":\"A\"}]}],\"sha\":[\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"72726d8818f693066ceb69afa364218b692e62ea92b385782363780f47529c21\",\"09ecb6ebc8bcefc733f6f2ec44f791abeed6a99edf0cc31519637898aebd52d8\"]}",
+   "spec": {
+    "ids": [
+     "abc",
+     "a",
+     "-bad",
+     "a b",
+     "",
+     5,
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "A_1-x"
+    ],
+    "entries": [
+     {
+      "id": "pack-a",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "layer": "A",
+      "combat": false
+     },
+     {
+      "id": "pack-b",
+      "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "layer": "C",
+      "combat": true,
+      "api": ">=0.3.0"
+     },
+     null,
+     "x",
+     {
+      "id": "p",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "id": "p",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "layer": "D",
+      "combat": true
+     },
+     {
+      "id": "p",
+      "hash": "XYZ",
+      "layer": "A",
+      "combat": true
+     },
+     {
+      "id": "p",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "layer": "A",
+      "combat": "true"
+     },
+     {
+      "id": "p",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "layer": "A",
+      "combat": true,
+      "api": 5
+     },
+     {
+      "id": "p",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "layer": "A",
+      "combat": true,
+      "api": null
+     },
+     {
+      "id": "p",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "layer": "A",
+      "combat": true,
+      "api": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ],
+    "lists": [
+     [],
+     null,
+     [
+      {
+       "id": "pack-a",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      }
+     ],
+     [
+      {
+       "id": "pack-a",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "pack-a",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      }
+     ],
+     [
+      {
+       "id": "pack-b",
+       "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+       "layer": "C",
+       "combat": true,
+       "api": ">=0.3.0"
+      },
+      {
+       "id": "pack-a",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      }
+     ],
+     [
+      null
+     ],
+     [
+      {
+       "id": "p0",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p1",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p2",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p3",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p4",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p5",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p6",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p7",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p8",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p9",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p10",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p11",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p12",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p13",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p14",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p15",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p16",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p17",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p18",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p19",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p20",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p21",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p22",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p23",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p24",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p25",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p26",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p27",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p28",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p29",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p30",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p31",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p32",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p33",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p34",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p35",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p36",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p37",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p38",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p39",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p40",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p41",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p42",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p43",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p44",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p45",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p46",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p47",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p48",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p49",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p50",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p51",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p52",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p53",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p54",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p55",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p56",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p57",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p58",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p59",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p60",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p61",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p62",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p63",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      },
+      {
+       "id": "p64",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      }
+     ]
+    ],
+    "strings": [
+     "",
+     "abc",
+     "中文",
+     "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    ],
+    "canon": [
+     null,
+     5,
+     "x",
+     true,
+     [
+      1,
+      "a"
+     ],
+     {
+      "b": 1,
+      "a": [
+       2
+      ],
+      "c": null
+     },
+     {
+      "z": {
+       "y": [
+        {
+         "x": 1
+        }
+       ]
+      }
+     }
+    ],
+    "manifests": [
+     null,
+     [],
+     [
+      {
+       "path": "b.js",
+       "hash": "b"
+      },
+      {
+       "path": "a.js",
+       "hash": "a"
+      }
+     ],
+     [
+      {
+       "path": "a.js",
+       "hash": "a"
+      },
+      {
+       "path": "a.js",
+       "hash": "c"
+      }
+     ],
+     [
+      {
+       "path": 5,
+       "hash": "a"
+      },
+      {
+       "path": "a.js"
+      }
+     ]
+    ],
+    "digests": [
+     null,
+     [],
+     [
+      {
+       "id": "pack-a",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      }
+     ],
+     [
+      {
+       "id": "pack-b",
+       "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+       "layer": "C",
+       "combat": true,
+       "api": ">=0.3.0"
+      },
+      {
+       "id": "pack-a",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      }
+     ],
+     [
+      {
+       "id": "p",
+       "hash": "x"
+      },
+      {
+       "id": "pack-a",
+       "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "layer": "A",
+       "combat": false
+      }
+     ]
+    ],
+    "pins": [
+     [
+      null,
+      []
+     ],
+     [
+      {
+       "packs": []
+      },
+      [
+       {
+        "id": "pack-a",
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "layer": "A",
+        "combat": false
+       }
+      ]
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "pack-a",
+         "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      [
+       {
+        "id": "pack-a",
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "layer": "A",
+        "combat": false
+       }
+      ]
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "pack-a",
+         "hash": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        },
+        {
+         "id": "pack-b",
+         "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+       ]
+      },
+      [
+       {
+        "id": "pack-a",
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "layer": "A",
+        "combat": false
+       }
+      ]
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "pack-a",
+         "hash": ""
+        }
+       ]
+      },
+      [
+       {
+        "id": "pack-a",
+        "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "layer": "A",
+        "combat": false
+       }
+      ]
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "pack-a"
+        }
+       ]
+      },
+      [
+       {
+        "id": "pack-a",
+        "hash": ""
+       }
+      ]
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "-bad",
+         "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      []
+     ]
+    ]
+   }
+  }
+ ]
+}

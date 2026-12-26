@@ -1,0 +1,90 @@
+{
+ "items": [
+  {
+   "name": "artCopy",
+   "want": "{\"artLog\":[{\"col\":0x4018000000000000,\"dir\":\"RIGHT\",\"row\":0x4026000000000000,\"targets\":[0x4000000000000000],\"uid\":0x4010000000000000}],\"arts\":0x3ff0000000000000,\"autoPick\":0x0000000000000000,\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_03_a\",[]],[\"11,6\",0x4000000000000000,\"chess_char_6_03_a\",[]],[\"12,7\",0x4008000000000000,\"chess_char_3_03_a\",[]]],\"equipped\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "bountyNotPerfect",
+   "want": "{\"artLog\":[],\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_03_a\",[]]],\"equipped\":0x0000000000000000,\"hand\":[[0x4000000000000000,\"chess_item_6_01_m\"],null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "bountyLowLp",
+   "want": "{\"artLog\":[],\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_03_a\",[]]],\"equipped\":0x0000000000000000,\"hand\":[[0x4000000000000000,\"chess_item_6_01_m\"],null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "bountyLeaked",
+   "want": "{\"artLog\":[],\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_03_a\",[]]],\"equipped\":0x0000000000000000,\"hand\":[[0x4000000000000000,\"chess_item_6_01_m\"],null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "bountyOk",
+   "want": "{\"artLog\":[{\"col\":0x4014000000000000,\"dir\":\"RIGHT\",\"row\":0x4024000000000000,\"targets\":[0x3ff0000000000000],\"uid\":0x4000000000000000}],\"arts\":0x3ff0000000000000,\"autoPick\":0x3ff0000000000000,\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_03_a\",[]]],\"equipped\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "equip",
+   "want": "{\"artLog\":[{\"col\":0x4018000000000000,\"dir\":\"RIGHT\",\"row\":0x4026000000000000,\"targets\":[0x4000000000000000],\"uid\":0x4008000000000000}],\"arts\":0x3ff0000000000000,\"autoPick\":0x0000000000000000,\"board\":[[\"10,5\",0x3ff0000000000000,\"chess_char_1_03_a\",[]],[\"11,6\",0x4000000000000000,\"chess_char_6_03_a\",[\"chess_item_1_01_e_a\"]]],\"equipped\":0x3ff0000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "freeSlotArt",
+   "want": "{\"ok\":true,\"state\":{\"artLog\":[],\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[],\"equipped\":0x0000000000000000,\"hand\":[null,[0x4000000000000000,\"chess_char_2_02_a\"],[0x4008000000000000,\"chess_char_2_02_a\"],[0x4010000000000000,\"chess_char_2_02_a\"],[0x4014000000000000,\"chess_char_2_02_a\"],[0x4018000000000000,\"chess_char_2_02_a\"],[0x401c000000000000,\"chess_char_2_02_a\"],[0x4020000000000000,\"chess_char_2_02_a\"],[0x4022000000000000,\"chess_char_2_02_a\"],[0x4024000000000000,\"chess_char_2_02_a\"]],\"temp\":[null,null,null,null,null]}}"
+  },
+  {
+   "name": "freeSlotSell",
+   "want": "{\"ok\":true,\"state\":{\"artLog\":[],\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[],\"equipped\":0x0000000000000000,\"hand\":[null,[0x4000000000000000,\"chess_char_1_02_a\"],[0x4008000000000000,\"chess_char_1_02_a\"],[0x4010000000000000,\"chess_char_1_02_a\"],[0x4014000000000000,\"chess_char_1_02_a\"],[0x4018000000000000,\"chess_char_1_02_a\"],[0x401c000000000000,\"chess_char_1_02_a\"],[0x4020000000000000,\"chess_char_1_02_a\"],[0x4022000000000000,\"chess_char_1_02_a\"],[0x4024000000000000,\"chess_char_1_02_a\"]],\"temp\":[null,null,null,null,null]}}"
+  },
+  {
+   "name": "roomSell",
+   "want": "{\"ok\":true,\"state\":{\"artLog\":[],\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[],\"equipped\":0x0000000000000000,\"hand\":[[0x4026000000000000,\"chess_item_5_08_e_a\"],[0x4000000000000000,\"chess_char_1_02_a\"],[0x4008000000000000,\"chess_char_1_02_a\"],[0x4010000000000000,\"chess_char_1_02_a\"],[0x4014000000000000,\"chess_char_1_02_a\"],[0x4018000000000000,\"chess_char_1_02_a\"],[0x401c000000000000,\"chess_char_1_02_a\"],[0x4020000000000000,\"chess_char_1_02_a\"],[0x4022000000000000,\"chess_char_1_02_a\"],[0x4024000000000000,\"chess_char_1_02_a\"]],\"temp\":[null,null,null,null,null]}}"
+  },
+  {
+   "name": "roomJunk",
+   "want": "{\"ok\":true,\"state\":{\"artLog\":[],\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[],\"equipped\":0x0000000000000000,\"hand\":[[0x4026000000000000,\"chess_item_5_08_e_a\"],[0x4000000000000000,\"chess_item_1_01_e_a\"],[0x4008000000000000,\"chess_item_1_01_e_a\"],[0x4010000000000000,\"chess_item_1_01_e_a\"],[0x4014000000000000,\"chess_item_1_01_e_a\"],[0x4018000000000000,\"chess_item_1_01_e_a\"],[0x401c000000000000,\"chess_item_1_01_e_a\"],[0x4020000000000000,\"chess_item_1_01_e_a\"],[0x4022000000000000,\"chess_item_1_01_e_a\"],[0x4024000000000000,\"chess_item_1_01_e_a\"]],\"temp\":[null,null,null,null,null]}}"
+  },
+  {
+   "name": "tempRoom",
+   "want": "{\"artLog\":[],\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[],\"equipped\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,[0x3ff0000000000000,\"chess_char_1_03_a\"],[0x4000000000000000,\"chess_item_5_08_e_a\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "tempFull",
+   "want": "{\"artLog\":[],\"arts\":0x0000000000000000,\"autoPick\":0x0000000000000000,\"board\":[],\"equipped\":0x0000000000000000,\"hand\":[[0x4028000000000000,\"chess_item_5_08_e_a\"],[0x4000000000000000,\"chess_char_1_02_a\"],[0x4008000000000000,\"chess_char_1_02_a\"],[0x4010000000000000,\"chess_char_1_02_a\"],[0x4014000000000000,\"chess_char_1_02_a\"],[0x4018000000000000,\"chess_char_1_02_a\"],[0x401c000000000000,\"chess_char_1_02_a\"],[0x4020000000000000,\"chess_char_1_02_a\"],[0x4022000000000000,\"chess_char_1_02_a\"],[0x4024000000000000,\"chess_char_1_02_a\"]],\"temp\":[null,null,null,null,null]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "artCopy"
+  },
+  {
+   "name": "bountyNotPerfect"
+  },
+  {
+   "name": "bountyLowLp"
+  },
+  {
+   "name": "bountyLeaked"
+  },
+  {
+   "name": "bountyOk"
+  },
+  {
+   "name": "equip"
+  },
+  {
+   "name": "freeSlotArt"
+  },
+  {
+   "name": "freeSlotSell"
+  },
+  {
+   "name": "roomSell"
+  },
+  {
+   "name": "roomJunk"
+  },
+  {
+   "name": "tempRoom"
+  },
+  {
+   "name": "tempFull"
+  }
+ ]
+}

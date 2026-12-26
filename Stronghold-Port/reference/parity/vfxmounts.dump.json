@@ -1,0 +1,3303 @@
+{
+ "checks": [
+  {
+   "name": "vfxmounts.consts",
+   "out": "{\"pointNames\":{\"head\":[\"HeadPoint\",\"HeadAnchor\",\"Head\"],\"hit\":[\"HitPoint\",\"Hit\",\"hitPoint\"],\"muzzle\":[\"Muzzle\",\"MuzzlePoint\",\"muzzle\"]},\"skeletonTilt\":0x403e000000000000}",
+   "spec": {}
+  },
+  {
+   "name": "vfxmounts.kinds",
+   "out": "{\"mount\":[null,\"hit\",\"muzzle\",\"head\",null,\"s0\",\"s1\",null,\"s2\",\"s3\",\"s4\",\"s5\",\"s6\",\"s7\",\"s8\",\"s9\",\"s10\",\"s11\",\"s12\",\"s13\",\"s14\",\"s15\",\"s16\",\"s17\",\"s18\",\"s19\",\"s20\",\"s21\",\"s22\",\"s23\",null],\"rot\":[null,null,\"graphic\",\"graphic\",\"muzzle\",\"graphic\",null,null,null,\"s0\",\"s3\",null,\"s4\",\"s7\",null,\"s8\",\"s15\",null,\"s16\",\"s23\",null,null],\"rotKind\":[null,null,null,null,\"muzzle\",null,null,null,null,\"s0\",\"s3\",null,\"s4\",\"s7\",null,\"s8\",\"s15\",null,\"s16\",\"s23\",null,null],\"spawn\":[null,null,null,\"hit\",\"muzzle\",\"head\",null,\"muzzle\",null,\"s0\",\"s3\",null,\"s4\",\"s7\",null,\"s8\",\"s15\",null,\"s16\",\"s23\",null,null]}",
+   "spec": {
+    "spawns": [
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     12,
+     13,
+     16,
+     17,
+     18,
+     25,
+     26,
+     27,
+     34,
+     35,
+     3.5
+    ]
+   }
+  },
+  {
+   "name": "vfxmounts.graphic",
+   "out": "{\"bad\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"defaulted\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523],\"skin\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523]}",
+   "spec": {
+    "skins": {
+     "skin": {
+      "graphic": {
+       "rot": [
+        -0.258819,
+        0,
+        0,
+        0.965926
+       ]
+      },
+      "points": {
+       "HitPoint": {
+        "front": {
+         "pos": [
+          0.05,
+          0.3,
+          0.02
+         ]
+        },
+        "back": {
+         "pos": [
+          0.07,
+          0.32,
+          0.03
+         ],
+         "bone": "BackHit",
+         "followRot": false
+        }
+       },
+       "Hit": {
+        "all": {
+         "pos": [
+          0.06,
+          0.31,
+          0.02
+         ]
+        }
+       },
+       "Muzzle": {
+        "front": {
+         "pos": [
+          0.2,
+          0.45,
+          0.1
+         ],
+         "bone": "Muzzle",
+         "rot": [
+          0,
+          0,
+          0.258819,
+          0.965926
+         ]
+        }
+       },
+       "MuzzlePoint": {
+        "front": {
+         "pos": [
+          0.22,
+          0.47,
+          0.12
+         ]
+        }
+       },
+       "HeadPoint": {
+        "all": {
+         "pos": [
+          0,
+          0.9,
+          0.05
+         ]
+        }
+       },
+       "Special1": {
+        "front": {
+         "pos": [
+          0.1,
+          0.2,
+          0
+         ],
+         "bone": "Sp1"
+        }
+       },
+       "SpecialPoint2": {
+        "front": {
+         "pos": [
+          0.15,
+          0.25,
+          0
+         ],
+         "bone": "Sp2",
+         "followRot": false,
+         "rot": [
+          0.258819,
+          0,
+          0,
+          0.965926
+         ]
+        }
+       }
+      }
+     },
+     "defaults": {
+      "points": {}
+     },
+     "bad": {
+      "graphic": {
+       "rot": [
+        0,
+        0.2,
+        0.9
+       ]
+      },
+      "points": {}
+     }
+    }
+   }
+  },
+  {
+   "name": "vfxmounts.shift",
+   "out": "{\"cases\":[{\"a\":[0xbff3333333333333,0xbfd28f5c28f5c290,0x0000000000000000],\"b\":[0xbff3333333333333,0xbfd28f5c28f5c290,0x0000000000000000],\"label\":\"shifted\",\"version\":0x3ff0000000000000},{\"a\":null,\"b\":null,\"label\":\"normal\",\"version\":0x3ff0000000000000},{\"a\":null,\"b\":null,\"label\":\"empty\",\"version\":0x3ff0000000000000},{\"a\":null,\"b\":null,\"label\":\"none\",\"version\":0x3ff0000000000000},{\"a\":null,\"b\":null,\"label\":\"shifted\",\"version\":0x4000000000000000},{\"a\":null,\"b\":null,\"label\":\"normal\",\"version\":0x4000000000000000},{\"a\":null,\"b\":null,\"label\":\"empty\",\"version\":0x4000000000000000},{\"a\":null,\"b\":null,\"label\":\"none\",\"version\":0x4000000000000000}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "shifted",
+      "skin": {
+       "graphic": {
+        "rot": [
+         0.1,
+         0,
+         0.2,
+         0.9
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "all": {
+          "pos": [
+           1.2,
+           0.2,
+           0.1
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           1.2,
+           -0.3
+          ]
+         }
+        }
+       }
+      }
+     },
+     {
+      "label": "normal",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      }
+     },
+     {
+      "label": "empty",
+      "skin": {
+       "points": {}
+      }
+     },
+     {
+      "label": "none",
+      "skin": null
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxmounts.points",
+   "out": "{\"cases\":[{\"label\":\"hit-front\",\"offset\":[0x3fa999999999999a,0x3fd3333333333333,0x3f947ae147ae147b],\"point\":{\"bones\":null,\"followRot\":false,\"pos\":[0x3fa999999999999a,0x3fd3333333333333,0x3f947ae147ae147b],\"rot\":null}},{\"label\":\"hit-back\",\"offset\":[0x3fb1eb851eb851ec,0x3fd47ae147ae147b,0x3f9eb851eb851eb8],\"point\":{\"bones\":[\"BackHit\"],\"followRot\":false,\"pos\":[0x3fb1eb851eb851ec,0x3fd47ae147ae147b,0x3f9eb851eb851eb8],\"rot\":null}},{\"label\":\"muzzle\",\"offset\":[0x3fc999999999999a,0x3fdccccccccccccd,0x3fb999999999999a],\"point\":{\"bones\":[\"Muzzle\"],\"followRot\":true,\"pos\":[0x3fc999999999999a,0x3fdccccccccccccd,0x3fb999999999999a],\"rot\":[0x0000000000000000,0x0000000000000000,0x3fd0907d912556d2,0x3feee8dda48b6523]}},{\"label\":\"head\",\"offset\":[0x0000000000000000,0x3feccccccccccccd,0x3fa999999999999a],\"point\":{\"bones\":null,\"followRot\":false,\"pos\":[0x0000000000000000,0x3feccccccccccccd,0x3fa999999999999a],\"rot\":null}},{\"label\":\"s1\",\"offset\":[0x3fb999999999999a,0x3fc999999999999a,0x0000000000000000],\"point\":{\"bones\":[\"Sp1\"],\"followRot\":true,\"pos\":[0x3fb999999999999a,0x3fc999999999999a,0x0000000000000000],\"rot\":null}},{\"label\":\"s2\",\"offset\":[0x3fc3333333333333,0x3fd0000000000000,0x0000000000000000],\"point\":{\"bones\":[\"Sp2\"],\"followRot\":false,\"pos\":[0x3fc3333333333333,0x3fd0000000000000,0x0000000000000000],\"rot\":[0x3fd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523]}},{\"label\":\"s9\",\"offset\":null,\"point\":null},{\"label\":\"unknown\",\"offset\":null,\"point\":null},{\"label\":\"empty\",\"offset\":null,\"point\":null},{\"label\":\"shifted\",\"offset\":[0x0000000000000000,0xbfb70a3d70a3d70c,0x3fb999999999999a],\"point\":{\"bones\":null,\"followRot\":false,\"pos\":[0x0000000000000000,0xbfb70a3d70a3d70c,0x3fb999999999999a],\"rot\":null}}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "hit-front",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "hit",
+      "back": false
+     },
+     {
+      "label": "hit-back",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "hit",
+      "back": true
+     },
+     {
+      "label": "muzzle",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "muzzle",
+      "back": false
+     },
+     {
+      "label": "head",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "head",
+      "back": false
+     },
+     {
+      "label": "s1",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "s1",
+      "back": false
+     },
+     {
+      "label": "s2",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "s2",
+      "back": false
+     },
+     {
+      "label": "s9",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "s9",
+      "back": false
+     },
+     {
+      "label": "unknown",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "weird",
+      "back": false
+     },
+     {
+      "label": "empty",
+      "skin": {
+       "points": {}
+      },
+      "kind": "hit",
+      "back": false
+     },
+     {
+      "label": "shifted",
+      "skin": {
+       "graphic": {
+        "rot": [
+         0.1,
+         0,
+         0.2,
+         0.9
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "all": {
+          "pos": [
+           1.2,
+           0.2,
+           0.1
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           1.2,
+           -0.3
+          ]
+         }
+        }
+       }
+      },
+      "kind": "hit",
+      "back": false
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxmounts.unit",
+   "out": "{\"cases\":[{\"label\":\"feet\",\"point\":[0xc013000000000000,0xc004ccccccccccce,0x3f947ae147ae147b]},{\"label\":\"left\",\"point\":[0xc013666666666666,0xc004ccccccccccce,0x3f947ae147ae147b]},{\"label\":\"back\",\"point\":[0xc012eb851eb851eb,0xc004a3d70a3d70a5,0x3f9eb851eb851eb8]},{\"label\":\"scale\",\"point\":[0xc01c000000000000,0xc00d333333333333,0xbff6cccccccccccd]},{\"label\":\"tilt\",\"point\":[0xc01b333333333333,0xc012333333333333,0x3fb999999999999a]},{\"label\":\"missing\",\"point\":[0xc01c000000000000,0xc0129d495182a993,0xbfc999999999999a]},{\"label\":\"ground\",\"point\":[0xc01c000000000000,0xc014000000000000,0x8000000000000000]},{\"label\":\"bone\",\"point\":[0xc01b851eb851eb85,0xc0113a8d4f2a5ebc,0xbfd9999999999999]},{\"label\":\"bone-left\",\"point\":[0xc01b851eb851eb85,0xc0113a8d4f2a5ebc,0xbfd9999999999999]},{\"label\":\"bone-off\",\"point\":[0xc01ccccccccccccd,0xc012333333333333,0x3fb999999999999a]},{\"label\":\"special\",\"point\":[0xc01c333333333333,0xc012f5f4fdafe386,0xbfc3333333333332]}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "feet",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "hit",
+      "unit": {
+       "x": 5.2,
+       "y": 6.1,
+       "z": 0
+      }
+     },
+     {
+      "label": "left",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "hit",
+      "unit": {
+       "x": 5.2,
+       "y": 6.1,
+       "z": 0,
+       "left": true
+      }
+     },
+     {
+      "label": "back",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "hit",
+      "unit": {
+       "x": 5.2,
+       "y": 6.1,
+       "z": 0,
+       "back": true
+      }
+     },
+     {
+      "label": "scale",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "head",
+      "unit": {
+       "x": 3,
+       "y": 4,
+       "z": 1.5,
+       "scale": 1.5
+      }
+     },
+     {
+      "label": "tilt",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "muzzle",
+      "unit": {
+       "x": 3,
+       "y": 4,
+       "z": 0,
+       "tilt": 17.5
+      }
+     },
+     {
+      "label": "missing",
+      "skin": {
+       "points": {}
+      },
+      "kind": "muzzle",
+      "unit": {
+       "x": 3,
+       "y": 4,
+       "z": 0
+      }
+     },
+     {
+      "label": "ground",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": null,
+      "unit": {
+       "x": 3,
+       "y": 4,
+       "z": 0
+      }
+     },
+     {
+      "label": "bone",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "muzzle",
+      "unit": {
+       "x": 3,
+       "y": 4,
+       "z": 0,
+       "bone": {
+        "x": 0.12,
+        "up": 0.8,
+        "angle": 30,
+        "flip": 1
+       }
+      }
+     },
+     {
+      "label": "bone-left",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "muzzle",
+      "unit": {
+       "x": 3,
+       "y": 4,
+       "z": 0,
+       "bone": {
+        "x": 0.12,
+        "up": 0.8,
+        "angle": 30,
+        "flip": -1
+       }
+      }
+     },
+     {
+      "label": "bone-off",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "muzzle",
+      "unit": {
+       "x": 3,
+       "y": 4,
+       "z": 0,
+       "left": true,
+       "bone": {
+        "x": 0.12,
+        "up": 0.8,
+        "angle": 30,
+        "flip": 1,
+        "on": false
+       }
+      }
+     },
+     {
+      "label": "special",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "s2",
+      "unit": {
+       "x": 3,
+       "y": 4,
+       "z": 0,
+       "bone": {
+        "x": -0.05,
+        "up": 0.3,
+        "angle": -15,
+        "flip": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxmounts.rotation",
+   "out": "{\"cases\":[{\"label\":\"none\",\"out\":null},{\"label\":\"foot\",\"out\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523]},{\"label\":\"foot-left\",\"out\":[0x0000000000000000,0x3feee8dda48b6523,0xbfd0907d912556d2,0x0000000000000000]},{\"label\":\"hit\",\"out\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523]},{\"label\":\"head\",\"out\":[0x0000000000000000,0x3feee8dda48b6523,0xbfd0907d912556d2,0x0000000000000000]},{\"label\":\"muzzle-bone\",\"out\":[0xbfce9b679df76664,0x3fb95b0fd4338195,0x3fd7a83ecad15a0e,0x3fec8e88e54b1331]},{\"label\":\"muzzle-left-bone\",\"out\":[0xbfc5783809ce203e,0x3fee70a6cdfae6ed,0xbfd050116302c5d1,0xbfa702d3dc0b4262]},{\"label\":\"special2\",\"out\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000053d0c365]},{\"label\":\"bad-graphic\",\"out\":[0xbfd0907d912556d2,0x0000000000000000,0x0000000000000000,0x3feee8dda48b6523]},{\"label\":\"shifted-skin\",\"out\":[0x3fb999999999999a,0x0000000000000000,0x3fc999999999999a,0x3feccccccccccccd]}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "none",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": null,
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     },
+     {
+      "label": "foot",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "foot",
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     },
+     {
+      "label": "foot-left",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "foot",
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "left": true
+      }
+     },
+     {
+      "label": "hit",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "hit",
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     },
+     {
+      "label": "head",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "head",
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "left": true
+      }
+     },
+     {
+      "label": "muzzle-bone",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "muzzle",
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "bone": {
+        "x": 0.1,
+        "up": 0.4,
+        "angle": 45,
+        "flip": 1
+       }
+      }
+     },
+     {
+      "label": "muzzle-left-bone",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "muzzle",
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "bone": {
+        "x": 0.1,
+        "up": 0.4,
+        "angle": -20,
+        "flip": -1
+       }
+      }
+     },
+     {
+      "label": "special2",
+      "skin": {
+       "graphic": {
+        "rot": [
+         -0.258819,
+         0,
+         0,
+         0.965926
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "front": {
+          "pos": [
+           0.05,
+           0.3,
+           0.02
+          ]
+         },
+         "back": {
+          "pos": [
+           0.07,
+           0.32,
+           0.03
+          ],
+          "bone": "BackHit",
+          "followRot": false
+         }
+        },
+        "Hit": {
+         "all": {
+          "pos": [
+           0.06,
+           0.31,
+           0.02
+          ]
+         }
+        },
+        "Muzzle": {
+         "front": {
+          "pos": [
+           0.2,
+           0.45,
+           0.1
+          ],
+          "bone": "Muzzle",
+          "rot": [
+           0,
+           0,
+           0.258819,
+           0.965926
+          ]
+         }
+        },
+        "MuzzlePoint": {
+         "front": {
+          "pos": [
+           0.22,
+           0.47,
+           0.12
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           0.9,
+           0.05
+          ]
+         }
+        },
+        "Special1": {
+         "front": {
+          "pos": [
+           0.1,
+           0.2,
+           0
+          ],
+          "bone": "Sp1"
+         }
+        },
+        "SpecialPoint2": {
+         "front": {
+          "pos": [
+           0.15,
+           0.25,
+           0
+          ],
+          "bone": "Sp2",
+          "followRot": false,
+          "rot": [
+           0.258819,
+           0,
+           0,
+           0.965926
+          ]
+         }
+        }
+       }
+      },
+      "kind": "s2",
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "bone": {
+        "x": 0.1,
+        "up": 0.4,
+        "angle": 60,
+        "flip": 1
+       }
+      }
+     },
+     {
+      "label": "bad-graphic",
+      "skin": {
+       "graphic": {
+        "rot": [
+         0,
+         0.2,
+         0.9
+        ]
+       },
+       "points": {}
+      },
+      "kind": "hit",
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     },
+     {
+      "label": "shifted-skin",
+      "skin": {
+       "graphic": {
+        "rot": [
+         0.1,
+         0,
+         0.2,
+         0.9
+        ]
+       },
+       "points": {
+        "HitPoint": {
+         "all": {
+          "pos": [
+           1.2,
+           0.2,
+           0.1
+          ]
+         }
+        },
+        "HeadPoint": {
+         "all": {
+          "pos": [
+           0,
+           1.2,
+           -0.3
+          ]
+         }
+        }
+       }
+      },
+      "kind": "head",
+      "unit": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

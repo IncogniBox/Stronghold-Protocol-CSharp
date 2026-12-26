@@ -1,0 +1,86 @@
+{
+ "checks": [
+  {
+   "name": "matchpopups",
+   "out": "{\"boss\":[null,null,0x4000000000000000,0x4008000000000000,null,null,null,0x3ff0000000000000,0x4000000000000000,null,0x4008000000000000],\"digits\":[\"00\",\"01\",\"09\",\"10\",\"99\",\"00\",\"01\",\"00\",\"02\",\"00\",\"07\",\"01\"],\"ms\":[0x409a900000000000],\"popup\":[null,{\"chev\":true,\"duration\":0x40a4500000000000,\"faces\":true,\"sub\":null,\"title\":null,\"tone\":\"orange\"},{\"chev\":true,\"duration\":0x40a4500000000000,\"faces\":true,\"sub\":null,\"title\":\"联防开始\",\"tone\":\"orange\"},{\"chev\":true,\"duration\":0x40a4500000000000,\"faces\":true,\"sub\":null,\"title\":\"x\",\"tone\":\"orange\"},{\"chev\":true,\"duration\":0x40a4500000000000,\"faces\":true,\"sub\":\"队友\",\"title\":\"x\",\"tone\":\"orange\"},null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]}",
+   "spec": {
+    "ns": [
+     0,
+     1,
+     9,
+     10,
+     99,
+     100,
+     101,
+     -1,
+     2.7,
+     null,
+     "7",
+     true
+    ],
+    "pubs": [
+     null,
+     {},
+     {
+      "round": 3,
+      "bossRound": 5
+     },
+     {
+      "round": 3,
+      "bossRound": 6
+     },
+     {
+      "round": 3,
+      "bossRound": 7
+     },
+     {
+      "round": 3,
+      "bossRound": 3
+     },
+     {
+      "round": 0,
+      "bossRound": 2
+     },
+     {
+      "round": "4",
+      "bossRound": "5"
+     },
+     {
+      "round": 1.9,
+      "bossRound": 3.2
+     },
+     {
+      "round": 2,
+      "bossRound": null
+     },
+     {
+      "round": 2,
+      "bossRound": 5,
+      "hidden": true
+     }
+    ],
+    "banners": [
+     null,
+     {},
+     {
+      "title": "联防开始"
+     },
+     {
+      "title": "x",
+      "sub": ""
+     },
+     {
+      "title": "x",
+      "sub": "队友"
+     }
+    ],
+    "phases": [
+     "UNITE",
+     "COMBAT",
+     "PREP",
+     null
+    ]
+   }
+  }
+ ]
+}

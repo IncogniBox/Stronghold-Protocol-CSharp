@@ -1,0 +1,3681 @@
+{
+ "items": [
+  {
+   "name": "case.0.valid",
+   "want": "[]"
+  },
+  {
+   "name": "case.1.funds",
+   "want": "[\"p1: funds -1\"]"
+  },
+  {
+   "name": "case.2.hand9",
+   "want": "[\"p1: hand has 9 slots\"]"
+  },
+  {
+   "name": "case.3.tempWhileHandFree",
+   "want": "[\"p1: a temp piece waits while a hand slot is free\"]"
+  },
+  {
+   "name": "case.4.shopLevel",
+   "want": "[\"p1: shop level 0\"]"
+  },
+  {
+   "name": "case.5.staleBonds",
+   "want": "[\"p1: stale bonds (missing recompute)\"]"
+  },
+  {
+   "name": "case.6.dupUid",
+   "want": "[\"p1: duplicate uid 1\"]"
+  },
+  {
+   "name": "case.7.unknownChess",
+   "want": "[\"p1: unknown chess chess_does_not_exist\"]"
+  },
+  {
+   "name": "case.8.poolUntaken",
+   "want": "[\"pool chess_char_1_01_a: left 24 + held 1 != cap 24\"]"
+  },
+  {
+   "name": "case.9.bannedShop",
+   "want": "[\"p1: banned chess chess_char_1_02_a in the shop\"]"
+  },
+  {
+   "name": "case.10.eliminatedKeeps",
+   "want": "[\"p1: eliminated but keeps hand/temp pieces\"]"
+  },
+  {
+   "name": "case.11.personalChoice",
+   "want": "[\"p1: a personal choice outside its own prep (PREP R3, offered in R2)\"]"
+  },
+  {
+   "name": "case.12.combatFields",
+   "want": "[\"combat fields n:p1 != alive n:p1,n:p2\"]"
+  },
+  {
+   "name": "case.13.layers",
+   "want": "[\"p1: yanShip layers 1000\"]"
+  },
+  {
+   "name": "case.14.bossPool",
+   "want": "[\"boss pool 5/3\"]"
+  }
+ ],
+ "probes": {
+  "cases": [
+   {
+    "name": "valid",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "funds",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": -1,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "hand9",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "tempWhileHandFree",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 2,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      2
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "shopLevel",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 0,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "staleBonds",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {},
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "dupUid",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [
+       [
+        "10,4",
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "uid": 1,
+         "dir": "RIGHT",
+         "items": [],
+         "poolCopies": 1
+        }
+       ]
+      ],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 1,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 1,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      2
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "unknownChess",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       {
+        "kind": "chess",
+        "id": "chess_does_not_exist",
+        "uid": 3,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "poolUntaken",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "bannedShop",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [
+     "chess_char_1_02_a"
+    ],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "eliminatedKeeps",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 0,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": false,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": null,
+       "slots": []
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "personalChoice",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": {
+       "round": 2,
+       "cards": [
+        {
+         "effectId": "x"
+        },
+        {
+         "effectId": "y"
+        }
+       ]
+      }
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "combatFields",
+    "phase": "COMBAT",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [
+     "n:p1"
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     },
+     {
+      "playerId": "p2",
+      "seat": 1,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": null,
+       "slots": []
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "layers",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": null,
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {
+       "yanShip": 1000
+      },
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 1000
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   },
+   {
+    "name": "bossPool",
+    "phase": "PREP",
+    "round": 3,
+    "teamLp": null,
+    "variant": false,
+    "bossPool": {
+     "hp": 5,
+     "maxHp": 3
+    },
+    "bannedChess": [],
+    "fields": [],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0,
+      "funds": 10,
+      "pendingFunds": 0,
+      "lp": 20,
+      "alive": true,
+      "bandId": "band_bldsk",
+      "ready": false,
+      "left": false,
+      "hand": [
+       {
+        "kind": "chess",
+        "id": "chess_char_1_01_a",
+        "uid": 1,
+        "dir": "RIGHT",
+        "items": [],
+        "poolCopies": 1
+       },
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "temp": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "board": [],
+      "shop": {
+       "level": 1,
+       "upgradePrice": 5,
+       "freeRefreshes": 0,
+       "layout": {
+        "chess": 3,
+        "item": 1
+       },
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "chess_char_1_01_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_02_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "chess",
+         "id": "chess_char_1_03_a",
+         "basePrice": 2
+        },
+        {
+         "kind": "item",
+         "id": "chess_item_1_01_e_a",
+         "basePrice": 2
+        }
+       ]
+      },
+      "layers": {},
+      "bonds": {
+       "yanShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "sargonShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "victoriaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kjeragShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "lateranoShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "egirShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "siracusaShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "kazimierzShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "preciShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "swiftShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "skillfulShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "arcaneShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "steadShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "deputShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "visiShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "miraShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "investShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "raidShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "indomShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "maniShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "emptyShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "soloShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       },
+       "suntShip": {
+        "count": 0,
+        "active": false,
+        "tier": 0,
+        "layers": 0
+       }
+      },
+      "offers": [],
+      "bounties": [],
+      "personalChoice": null
+     }
+    ],
+    "poolTakes": [
+     [
+      "chess_char_1_01_a",
+      1
+     ]
+    ],
+    "map": {
+     "10,4": "melee",
+     "10,5": "ranged",
+     "11,4": "melee",
+     "11,5": "ranged"
+    }
+   }
+  ]
+ }
+}

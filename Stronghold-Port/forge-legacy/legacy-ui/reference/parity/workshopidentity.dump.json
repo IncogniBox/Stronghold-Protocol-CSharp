@@ -1,0 +1,308 @@
+{
+ "checks": [
+  {
+   "name": "workshopidentity",
+   "spec": {
+    "cases": [
+     {
+      "name": "minimal",
+      "pack": {
+       "id": "p"
+      }
+     },
+     {
+      "name": "kit",
+      "pack": {
+       "id": "p"
+      }
+     },
+     {
+      "name": "kit-underscore-only",
+      "pack": {
+       "id": "p"
+      },
+      "tree": {
+       "/w/p": [
+        {
+         "name": "kits",
+         "kind": "d"
+        }
+       ],
+       "/w/p/kits": [
+        {
+         "name": "_h.js",
+         "kind": "f"
+        }
+       ]
+      }
+     },
+     {
+      "name": "kit-subdir",
+      "pack": {
+       "id": "p"
+      },
+      "tree": {
+       "/w/p": [
+        {
+         "name": "kits",
+         "kind": "d"
+        }
+       ],
+       "/w/p/kits": [
+        {
+         "name": "sub",
+         "kind": "d"
+        }
+       ],
+       "/w/p/kits/sub": [
+        {
+         "name": "x.js",
+         "kind": "f"
+        }
+       ]
+      }
+     },
+     {
+      "name": "layer-declared",
+      "pack": {
+       "id": "p",
+       "layer": "C"
+      }
+     },
+     {
+      "name": "combat-declared-false",
+      "pack": {
+       "id": "p",
+       "combat": false
+      }
+     },
+     {
+      "name": "media",
+      "pack": {
+       "id": "p",
+       "voices": {
+        "char_1": {
+         "cn": "a.mp3"
+        }
+       }
+      }
+     },
+     {
+      "name": "theme",
+      "pack": {
+       "id": "p",
+       "client": {
+        "theme": {
+         "vars": {
+          "--x": "#fff"
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "panels",
+      "pack": {
+       "id": "p",
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "client/helper.js",
+          "styles": [
+           "client/a.css"
+          ]
+         }
+        ]
+       }
+      }
+     },
+     {
+      "name": "panels-outside",
+      "pack": {
+       "id": "p",
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "../evil.js"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "name": "server-meta",
+      "pack": {
+       "id": "p",
+       "server": {
+        "meta": {
+         "module": "meta.mjs"
+        }
+       }
+      }
+     },
+     {
+      "name": "server-modules",
+      "pack": {
+       "id": "p",
+       "server": {
+        "modules": [
+         {
+          "id": "a",
+          "entry": "meta.mjs"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "name": "server-room",
+      "pack": {
+       "id": "p",
+       "server": {
+        "room": {
+         "module": "meta.mjs"
+        }
+       }
+      }
+     },
+     {
+      "name": "server-battle",
+      "pack": {
+       "id": "p",
+       "server": {
+        "battle": {
+         "module": "meta.mjs"
+        }
+       }
+      }
+     },
+     {
+      "name": "assets-digest",
+      "pack": {
+       "id": "p",
+       "assets": {
+        "container": "c",
+        "manifest": "m"
+       }
+      },
+      "assetsDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "name": "i18n-notices",
+      "pack": {
+       "id": "p",
+       "i18n": {
+        "en": "client/helper.js"
+       },
+       "notices": {
+        "markdown": "meta.mjs"
+       }
+      }
+     },
+     {
+      "name": "content-files",
+      "pack": {
+       "id": "p"
+      },
+      "files": {
+       "chess": [
+        {
+         "id": "x"
+        }
+       ],
+       "units": {}
+      }
+     },
+     {
+      "name": "dedupe-module-decl",
+      "pack": {
+       "id": "p",
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "meta.mjs"
+         }
+        ]
+       },
+       "server": {
+        "meta": {
+         "module": "meta.mjs"
+        }
+       }
+      }
+     },
+     {
+      "name": "api-game",
+      "pack": {
+       "id": "p",
+       "api": "2",
+       "gameVersion": "0.3"
+      }
+     },
+     {
+      "name": "layer-empty-string",
+      "pack": {
+       "id": "p",
+       "layer": ""
+      }
+     }
+    ],
+    "dir": "/w/p",
+    "tree": {
+     "/w/p": [
+      {
+       "name": "pack.json",
+       "kind": "f"
+      },
+      {
+       "name": "meta.mjs",
+       "kind": "f"
+      },
+      {
+       "name": "client",
+       "kind": "d"
+      },
+      {
+       "name": "kits",
+       "kind": "d"
+      }
+     ],
+     "/w/p/client": [
+      {
+       "name": "helper.js",
+       "kind": "f"
+      },
+      {
+       "name": "a.css",
+       "kind": "f"
+      }
+     ],
+     "/w/p/kits": [
+      {
+       "name": "a.js",
+       "kind": "f"
+      },
+      {
+       "name": "_helper.js",
+       "kind": "f"
+      },
+      {
+       "name": "sub",
+       "kind": "d"
+      }
+     ],
+     "/w/p/kits/sub": [
+      {
+       "name": "x.js",
+       "kind": "f"
+      }
+     ]
+    }
+   },
+   "out": "[{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"74ccd18edef50ece5df59687535a91432cfa2dc986333178b1a7e5dd940911b0\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"c0ab2f1e038b57e3088c7857959b981afc19305bc6acd2bc084f7235a777dd75\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"74ccd18edef50ece5df59687535a91432cfa2dc986333178b1a7e5dd940911b0\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"c0ab2f1e038b57e3088c7857959b981afc19305bc6acd2bc084f7235a777dd75\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":false,\"game\":null,\"hash\":\"1144b1a564c38b1ff5e83dabefb41695bfb33208b3d4c84cb32b1e21939a3287\",\"layer\":\"A\",\"manifest\":[{\"hash\":\"6df2d3000a6a515f6f7ab8b3f2ce249467fb3b1cd7649fb6b7ff3b293238fe59\",\"path\":\"kits/_h.js\"},{\"hash\":\"c0ab2f1e038b57e3088c7857959b981afc19305bc6acd2bc084f7235a777dd75\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":false,\"game\":null,\"hash\":\"6f99dbeba0c1d6a241b5d8561043716ff1dafee2982422be68c1902ad6dce49f\",\"layer\":\"A\",\"manifest\":[{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"c0ab2f1e038b57e3088c7857959b981afc19305bc6acd2bc084f7235a777dd75\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"dfd8f114d283e9e62bac0e97a6bd4b2ab326049549400f9023d31e35bd542b8e\",\"layer\":\"C\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"c204498d5cb3e9d224894cd1b62e09d0c60c501b168831f9ee11c28d001d8f24\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":false,\"game\":null,\"hash\":\"e2ef857ddc3ae47738923ef57b2edd95e07ee5a122cbbbdf5af8b9e00c0e1233\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"62c7e4b2037d03ad72109c5a2455ed6948a69e215b08e635f952e60e807215cf\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"52d2a7813205f73c4f2b4d0300adfd4c2cb2581167f6b636ca199898b5344870\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"1c554f12b6ff8a9635c8024ac0f8ffd20b7b1d8cf0e925b6463dfb4257e8721c\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"2228f29fee984eaa365d63064aceeb162d74aaf6ddafa7d0775f307ff19d57f2\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"1c5833df783ada4de5f1aacb35d5eab70b380a3e5fc3b21bf3cfb9bbe35b08e3\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"27f71512dd6a16d4c85a7e93083d81cc9ab5d0105db2cd12a16e599bfff20e51\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"bdf3d831804e583090f81881198a223b14ca67f9ae4346faa5de541432603cb4\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"89a1f34303bf4b8698f40b7c168864a8c44d71e34c5685012077ec8f2645fe0b\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"8b286985ff8736abfb207a5526cd3f10f3b764925b66daeee3f84e3136148d7d\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"16e77ebf455fe331da70c79e0b02d70b532c5aeaee09eed15723f0b721aae128\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"28068021fb046cbd2cf9bc6e6ca52e491b7ffd6b9b0b7d60374e97498eac789a\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"91dd4d03736db3d2ca2dc07058e8237e208588c9b05dd20d1ee04f645c18c715\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"366da35a36f25e80741b46361cbb32e89eacf5a63fd3843944566ce5b0fa525b\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"697010abd47f3cfa6e94aec785a197a016fe3a3309b96f19fe70094558030881\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"6e0fc1b29ab7d03ecee7c6a3fab5ac530e159baeb687298dc59b207f1078efba\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"c7c1e92ffa8de07169d4bfa74209336c3c9020b355416e3965cfb6fa1a2a1952\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"bc737809e344cab011a1aa1a2dc9a910e6cdff00917a5586486fe770e9f832d9\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"65051d85f8174dd098779a9576c35c4cb49c221d2ac0b7590e127a88e33ffbbd\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"path\":\"assets.container.sha256\"},{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"bbb5ae701ba05563342417e025d128b2c2af19dd007c4cef64fcc716afaa77d2\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"7e0fc1ef3a32057f4c017d838e053d01e0f58bafff533907db68aac6443afc87\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"106b1feea86b7c4e210cd1a0f23f60e2461b9267385dd1d50bd8224a4ddbd996\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"e7843a1dc8c9aa0d080d2905c6a36c7a331fe984f045802201e6bcc043ce332e\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"66a687dfc2694176d84b63a338c9a36e6d7c631cea43b90fa166145cb43da479\",\"path\":\"chess.json\"},{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"c0ab2f1e038b57e3088c7857959b981afc19305bc6acd2bc084f7235a777dd75\",\"path\":\"pack.json\"},{\"hash\":\"44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a\",\"path\":\"units.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"a986114955e7578fadc810f6380cd66c9db855c9ab43dfc4ef1da3ba468ef893\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"2d16872b2909f4f3b578f87579908f55b93cb70e2ac4cc29215365f860fc5661\",\"path\":\"pack.json\"}]},{\"api\":\"2\",\"combat\":true,\"game\":\"0.3\",\"hash\":\"ceb6127843402cad436ad18a37586f57dc1f42f22a3e7c03023336a8bea70efc\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"5b110384e881abf7816c8e7000ebb730152515885d965f9ded146a1e641445fb\",\"path\":\"pack.json\"}]},{\"api\":null,\"combat\":true,\"game\":null,\"hash\":\"baf87202fb682809fc9e8fc613753fd32fefd3ef58989f90bb11502926f0629e\",\"layer\":\"B\",\"manifest\":[{\"hash\":\"ef35177666337e120f8d691eb2138f5208e0459cb268429e40a38abe95803e84\",\"path\":\"client/a.css\"},{\"hash\":\"ed345fda4f30c04a0cc91dfa29c6991287caec66a5c71e55443240af54855111\",\"path\":\"client/helper.js\"},{\"hash\":\"702a9681c96439f7107823a7d0de4ac0c93c554d068626338547bd205508ee95\",\"path\":\"kits/_helper.js\"},{\"hash\":\"ba17a344330d0ec5979b0f8c549ea6a4f6002a70772355c6076ae76e6a664693\",\"path\":\"kits/a.js\"},{\"hash\":\"83006f7972719f0452beaf850b5aa5220fde8f62d31eddfdb04e580a8b09f14b\",\"path\":\"kits/sub/x.js\"},{\"hash\":\"61865ca5800cb31f81f9d5cab5fb0634e449577e774fea5ed50008c480fb9bb1\",\"path\":\"meta.mjs\"},{\"hash\":\"cba66f5178220eb1582fd9f9e0ffaab71e73b8550f0e5fa12fc6cd5a79446510\",\"path\":\"pack.json\"}]}]"
+  }
+ ]
+}

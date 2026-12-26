@@ -1,0 +1,387 @@
+{
+ "checks": [
+  {
+   "name": "theme",
+   "out": "{\"colour\":[\"#fff\",\"#ffff\",\"#ffffff\",\"#ffffffff\",null,null,\"#FFF\",\"rgb(1 2 3)\",\"rgb(1,2,3)\",\"rgb(1%,2%,3%)\",null,\"rgba(1 2 3 / 0.5)\",\"rgba(1 2 3 / 50%)\",\"rgb(1 2 3 / 0.5)\",\"rgb(1,2,3,0.5)\",\"hsl(120 50% 50%)\",\"hsl(120,50%,50%)\",null,null,null,null,null,null,null,null,null,null,null,null,\"hsl(120 50% 50% / 0.5)\",\"rgb( 1 , 2 , 3 )\",null],\"decl\":[{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[],\"vars\":{}},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[],\"vars\":{}},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[],\"vars\":{\"--bg-0\":\"#fff\"}},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[],\"vars\":{\"--bg-0\":\"#fff\"}},{\"problems\":[{\"at\":[\"theme\",\"vars\",\"--nope\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--nope\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"}],\"vars\":null},{\"problems\":[{\"at\":[\"theme\",\"vars\",\"--bg-0\"],\"code\":\"PLUGIN_THEME_URL\",\"name\":\"--bg-0\",\"text\":\"\\\"theme\\\" names a URL (a theme sets colours, times and easings)\"}],\"vars\":null},{\"problems\":[{\"at\":[\"theme\",\"vars\",\"--bg-0\"],\"code\":\"PLUGIN_THEME_VALUE\",\"name\":\"--bg-0\",\"text\":\"\\\"theme\\\" has a value this token does not allow\"}],\"vars\":null},{\"problems\":[{\"at\":[\"theme\",\"vars\",\"--bg-0\"],\"code\":\"PLUGIN_THEME_VALUE\",\"name\":\"--bg-0\",\"text\":\"\\\"theme\\\" has a value this token does not allow\"}],\"vars\":null},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_LIMIT\",\"name\":\"\",\"text\":\"\\\"theme\\\" sets more than 64 variables\"},{\"at\":[\"theme\",\"vars\",\"--t0\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t0\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t1\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t1\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t2\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t2\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t3\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t3\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t4\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t4\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t5\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t5\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t6\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t6\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t7\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t7\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t8\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t8\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t9\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t9\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t10\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t10\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t11\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t11\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t12\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t12\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t13\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t13\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t14\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t14\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t15\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t15\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t16\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t16\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t17\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t17\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t18\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t18\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t19\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t19\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t20\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t20\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t21\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t21\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t22\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t22\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t23\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t23\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t24\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t24\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t25\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t25\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t26\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t26\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t27\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t27\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t28\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t28\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t29\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t29\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t30\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t30\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t31\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t31\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t32\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t32\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t33\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t33\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t34\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t34\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t35\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t35\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t36\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t36\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t37\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t37\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t38\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t38\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t39\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t39\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t40\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t40\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t41\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t41\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t42\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t42\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t43\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t43\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t44\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t44\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t45\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t45\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t46\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t46\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t47\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t47\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t48\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t48\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t49\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t49\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t50\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t50\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t51\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t51\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t52\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t52\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t53\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t53\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t54\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t54\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t55\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t55\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t56\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t56\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t57\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t57\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t58\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t58\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t59\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t59\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t60\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t60\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t61\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t61\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t62\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t62\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t63\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t63\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t64\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t64\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"}],\"vars\":null},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_URL\",\"name\":\"\",\"text\":\"\\\"theme\\\" names a URL (a theme sets colours, times and easings)\"},{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null}],\"declDrop\":[{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[],\"vars\":{}},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[],\"vars\":{}},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[],\"vars\":{\"--bg-0\":\"#fff\"}},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[],\"vars\":{\"--bg-0\":\"#fff\"}},{\"problems\":[{\"at\":[\"theme\",\"vars\",\"--nope\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--nope\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"}],\"vars\":{}},{\"problems\":[{\"at\":[\"theme\",\"vars\",\"--bg-0\"],\"code\":\"PLUGIN_THEME_URL\",\"name\":\"--bg-0\",\"text\":\"\\\"theme\\\" names a URL (a theme sets colours, times and easings)\"}],\"vars\":{}},{\"problems\":[{\"at\":[\"theme\",\"vars\",\"--bg-0\"],\"code\":\"PLUGIN_THEME_VALUE\",\"name\":\"--bg-0\",\"text\":\"\\\"theme\\\" has a value this token does not allow\"}],\"vars\":{}},{\"problems\":[{\"at\":[\"theme\",\"vars\",\"--bg-0\"],\"code\":\"PLUGIN_THEME_VALUE\",\"name\":\"--bg-0\",\"text\":\"\\\"theme\\\" has a value this token does not allow\"}],\"vars\":{}},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_LIMIT\",\"name\":\"\",\"text\":\"\\\"theme\\\" sets more than 64 variables\"},{\"at\":[\"theme\",\"vars\",\"--t0\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t0\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t1\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t1\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t2\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t2\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t3\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t3\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t4\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t4\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t5\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t5\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t6\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t6\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t7\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t7\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t8\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t8\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t9\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t9\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t10\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t10\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t11\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t11\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t12\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t12\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t13\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t13\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t14\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t14\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t15\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t15\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t16\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t16\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t17\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t17\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t18\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t18\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t19\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t19\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t20\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t20\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t21\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t21\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t22\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t22\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t23\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t23\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t24\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t24\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t25\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t25\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t26\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t26\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t27\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t27\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t28\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t28\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t29\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t29\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t30\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t30\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t31\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t31\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t32\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t32\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t33\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t33\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t34\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t34\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t35\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t35\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t36\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t36\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t37\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t37\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t38\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t38\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t39\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t39\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t40\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t40\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t41\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t41\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t42\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t42\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t43\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t43\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t44\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t44\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t45\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t45\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t46\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t46\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t47\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t47\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t48\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t48\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t49\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t49\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t50\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t50\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t51\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t51\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t52\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t52\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t53\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t53\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t54\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t54\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t55\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t55\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t56\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t56\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t57\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t57\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t58\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t58\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t59\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t59\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t60\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t60\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t61\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t61\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t62\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t62\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"},{\"at\":[\"theme\",\"vars\",\"--t63\"],\"code\":\"PLUGIN_THEME_NAME\",\"name\":\"--t63\",\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"}],\"vars\":{}},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_URL\",\"name\":\"\",\"text\":\"\\\"theme\\\" names a URL (a theme sets colours, times and easings)\"},{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null},{\"problems\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_THEME_SHAPE\",\"name\":\"\",\"text\":\"\\\"theme\\\" is not { \\\"vars\\\": { \\\"--token\\\": \\\"value\\\" } } or a flat map of --tokens\"}],\"vars\":null}],\"easing\":[\"linear\",\"ease\",\"cubic-bezier(0.1, 0.2, 0.3, 0.4)\",null,null,null,null,null,\"step-start\",\"cubic-bezier(0, 0, 1, 1)\",null,null],\"limit\":0x4050000000000000,\"resolve\":[[],[],[{\"name\":\"--bg-0\",\"pluginId\":\"pb\",\"value\":\"#111\"},{\"name\":\"--t-fast\",\"pluginId\":\"pa\",\"value\":\"1s\"}],[],[]],\"time\":[\"200ms\",\"0ms\",\"2000ms\",null,\"2s\",null,\"0s\",null,\".5s\",null,null,null,null,\"300ms\",null,null,null],\"tokens\":{\"--amber\":\"colour\",\"--amber-a20\":\"colour\",\"--bg-0\":\"colour\",\"--bg-1\":\"colour\",\"--bg-2\":\"colour\",\"--bg-3\":\"colour\",\"--bg-4\":\"colour\",\"--bg-glass\":\"colour\",\"--bg-ink\":\"colour\",\"--bk-c\":\"colour\",\"--diff-abyss\":\"colour\",\"--diff-funny\":\"colour\",\"--diff-hard\":\"colour\",\"--diff-normal\":\"colour\",\"--ease-in-out\":\"easing\",\"--ease-out\":\"easing\",\"--gold\":\"colour\",\"--gold-2\":\"colour\",\"--gold-a20\":\"colour\",\"--ice\":\"colour\",\"--ice-900\":\"colour\",\"--ice-a20\":\"colour\",\"--line\":\"colour\",\"--line-2\":\"colour\",\"--line-3\":\"colour\",\"--lv-1\":\"colour\",\"--lv-2\":\"colour\",\"--lv-3\":\"colour\",\"--lv-4\":\"colour\",\"--lv-5\":\"colour\",\"--lv-6\":\"colour\",\"--mint-400\":\"colour\",\"--mint-500\":\"colour\",\"--mint-600\":\"colour\",\"--mint-700\":\"colour\",\"--mint-800\":\"colour\",\"--mint-900\":\"colour\",\"--mint-a10\":\"colour\",\"--mint-a20\":\"colour\",\"--mint-a35\":\"colour\",\"--mint-glow\":\"colour\",\"--modal-bottom\":\"colour\",\"--modal-top\":\"colour\",\"--orange\":\"colour\",\"--orange-a20\":\"colour\",\"--orange-hi\":\"colour\",\"--red\":\"colour\",\"--red-a20\":\"colour\",\"--red-abyss\":\"colour\",\"--red-premium\":\"colour\",\"--t-fast\":\"time\",\"--t-med\":\"time\",\"--t-slow\":\"time\",\"--text-dim\":\"colour\",\"--text-hi\":\"colour\",\"--text-lo\":\"colour\",\"--text-md\":\"colour\",\"--text-on-mint\":\"colour\",\"--tier-1\":\"colour\",\"--tier-2\":\"colour\",\"--tier-3\":\"colour\",\"--tier-4\":\"colour\",\"--tier-5\":\"colour\",\"--tier-6\":\"colour\"},\"value\":[\"#fff\",\"200ms\",\"ease\",null,null,null,null,\"rgb(1 2 3)\",null,null,\"#000\",null,null],\"varsOf\":[null,null,null,null,{\"--bg-0\":\"#fff\"}]}",
+   "spec": {
+    "colours": [
+     "#fff",
+     "#ffff",
+     "#ffffff",
+     "#ffffffff",
+     "#ff",
+     "#ggg",
+     "#FFF",
+     " rgb(1 2 3) ",
+     "rgb(1,2,3)",
+     "rgb(1%,2%,3%)",
+     "rgb(1%,2,3)",
+     "rgba(1 2 3 / 0.5)",
+     "rgba(1 2 3 / 50%)",
+     "rgb(1 2 3 / 0.5)",
+     "rgb(1,2,3,0.5)",
+     "hsl(120 50% 50%)",
+     "hsl(120,50%,50%)",
+     "hsl(120 50 50)",
+     "rgb(1 2)",
+     "rgb(1 2 3 4)",
+     "rgb(1, 2 3)",
+     "RGB(1,2,3)",
+     "red",
+     "",
+     "abc",
+     null,
+     5,
+     "rgb(1 2 3 / 2.",
+     "rgb(1 2 3 / 0.5",
+     "hsl(120 50% 50% / 0.5)",
+     " rgb( 1 , 2 , 3 ) ",
+     "rgb(1 2 3 /)"
+    ],
+    "times": [
+     "200ms",
+     "0ms",
+     "2000ms",
+     "2001ms",
+     "2s",
+     "2.5s",
+     "0s",
+     "-1s",
+     ".5s",
+     "1e3ms",
+     "1 s",
+     "200MS",
+     "ms",
+     " 300ms ",
+     null,
+     5,
+     ""
+    ],
+    "easings": [
+     "linear",
+     "ease",
+     "cubic-bezier(0.1, 0.2, 0.3, 0.4)",
+     "cubic-bezier(1.1,0,0,0)",
+     "cubic-bezier(0,0,0)",
+     "cubic-bezier(a,0,0,0)",
+     "cubic-bezier(0,0,0,0,0)",
+     "EASE",
+     "step-start",
+     " cubic-bezier(0, 0, 1, 1) ",
+     null,
+     5
+    ],
+    "values": [
+     [
+      "--bg-0",
+      "#fff"
+     ],
+     [
+      "--t-fast",
+      "200ms"
+     ],
+     [
+      "--ease-out",
+      "ease"
+     ],
+     [
+      "--nope",
+      "#fff"
+     ],
+     [
+      "--bg-0",
+      "url(x)"
+     ],
+     [
+      "--bg-0",
+      "var(--x)"
+     ],
+     [
+      "--bg-0",
+      5
+     ],
+     [
+      "--bg-0",
+      "rgb(1 2 3)"
+     ],
+     [
+      "--bg-0",
+      "#fff;"
+     ],
+     [
+      "--t-fast",
+      "3s"
+     ],
+     [
+      "--bk-c",
+      "#000"
+     ],
+     [
+      null,
+      "#fff"
+     ],
+     [
+      "--bg-0",
+      ""
+     ]
+    ],
+    "decls": [
+     null,
+     {},
+     [],
+     {
+      "vars": {}
+     },
+     {
+      "vars": []
+     },
+     {
+      "--bg-0": "#fff"
+     },
+     {
+      "--bg-0": "#fff",
+      "bad": "#000"
+     },
+     {
+      "vars": {
+       "--bg-0": "#fff"
+      },
+      "extra": 1
+     },
+     {
+      "vars": {
+       "--bg-0": "#fff"
+      }
+     },
+     {
+      "vars": {
+       "--nope": "#fff"
+      }
+     },
+     {
+      "vars": {
+       "--bg-0": "url(x)"
+      }
+     },
+     {
+      "vars": {
+       "--bg-0": "#fff;"
+      }
+     },
+     {
+      "vars": {
+       "--bg-0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+     },
+     {
+      "vars": {
+       "--t0": "#fff",
+       "--t1": "#fff",
+       "--t2": "#fff",
+       "--t3": "#fff",
+       "--t4": "#fff",
+       "--t5": "#fff",
+       "--t6": "#fff",
+       "--t7": "#fff",
+       "--t8": "#fff",
+       "--t9": "#fff",
+       "--t10": "#fff",
+       "--t11": "#fff",
+       "--t12": "#fff",
+       "--t13": "#fff",
+       "--t14": "#fff",
+       "--t15": "#fff",
+       "--t16": "#fff",
+       "--t17": "#fff",
+       "--t18": "#fff",
+       "--t19": "#fff",
+       "--t20": "#fff",
+       "--t21": "#fff",
+       "--t22": "#fff",
+       "--t23": "#fff",
+       "--t24": "#fff",
+       "--t25": "#fff",
+       "--t26": "#fff",
+       "--t27": "#fff",
+       "--t28": "#fff",
+       "--t29": "#fff",
+       "--t30": "#fff",
+       "--t31": "#fff",
+       "--t32": "#fff",
+       "--t33": "#fff",
+       "--t34": "#fff",
+       "--t35": "#fff",
+       "--t36": "#fff",
+       "--t37": "#fff",
+       "--t38": "#fff",
+       "--t39": "#fff",
+       "--t40": "#fff",
+       "--t41": "#fff",
+       "--t42": "#fff",
+       "--t43": "#fff",
+       "--t44": "#fff",
+       "--t45": "#fff",
+       "--t46": "#fff",
+       "--t47": "#fff",
+       "--t48": "#fff",
+       "--t49": "#fff",
+       "--t50": "#fff",
+       "--t51": "#fff",
+       "--t52": "#fff",
+       "--t53": "#fff",
+       "--t54": "#fff",
+       "--t55": "#fff",
+       "--t56": "#fff",
+       "--t57": "#fff",
+       "--t58": "#fff",
+       "--t59": "#fff",
+       "--t60": "#fff",
+       "--t61": "#fff",
+       "--t62": "#fff",
+       "--t63": "#fff",
+       "--t64": "#fff"
+      }
+     },
+     {
+      "a": "url(http://x)"
+     },
+     [
+      "--bg-0"
+     ]
+    ],
+    "many": {
+     "--t0": "#fff",
+     "--t1": "#fff",
+     "--t2": "#fff",
+     "--t3": "#fff",
+     "--t4": "#fff",
+     "--t5": "#fff",
+     "--t6": "#fff",
+     "--t7": "#fff",
+     "--t8": "#fff",
+     "--t9": "#fff",
+     "--t10": "#fff",
+     "--t11": "#fff",
+     "--t12": "#fff",
+     "--t13": "#fff",
+     "--t14": "#fff",
+     "--t15": "#fff",
+     "--t16": "#fff",
+     "--t17": "#fff",
+     "--t18": "#fff",
+     "--t19": "#fff",
+     "--t20": "#fff",
+     "--t21": "#fff",
+     "--t22": "#fff",
+     "--t23": "#fff",
+     "--t24": "#fff",
+     "--t25": "#fff",
+     "--t26": "#fff",
+     "--t27": "#fff",
+     "--t28": "#fff",
+     "--t29": "#fff",
+     "--t30": "#fff",
+     "--t31": "#fff",
+     "--t32": "#fff",
+     "--t33": "#fff",
+     "--t34": "#fff",
+     "--t35": "#fff",
+     "--t36": "#fff",
+     "--t37": "#fff",
+     "--t38": "#fff",
+     "--t39": "#fff",
+     "--t40": "#fff",
+     "--t41": "#fff",
+     "--t42": "#fff",
+     "--t43": "#fff",
+     "--t44": "#fff",
+     "--t45": "#fff",
+     "--t46": "#fff",
+     "--t47": "#fff",
+     "--t48": "#fff",
+     "--t49": "#fff",
+     "--t50": "#fff",
+     "--t51": "#fff",
+     "--t52": "#fff",
+     "--t53": "#fff",
+     "--t54": "#fff",
+     "--t55": "#fff",
+     "--t56": "#fff",
+     "--t57": "#fff",
+     "--t58": "#fff",
+     "--t59": "#fff",
+     "--t60": "#fff",
+     "--t61": "#fff",
+     "--t62": "#fff",
+     "--t63": "#fff",
+     "--t64": "#fff"
+    },
+    "plugins": [
+     null,
+     [],
+     [
+      {
+       "id": "pb",
+       "vars": {
+        "--bg-0": "#111",
+        "--nope": "x"
+       }
+      },
+      {
+       "id": "pa",
+       "vars": {
+        "--bg-0": "#222",
+        "--t-fast": "1s"
+       }
+      }
+     ],
+     [
+      {
+       "id": "pa",
+       "vars": {
+        "--bg-0": "url(x)"
+       }
+      },
+      {
+       "id": "pb",
+       "vars": "x"
+      },
+      {
+       "vars": {
+        "--line": "#fff"
+       }
+      }
+     ],
+     [
+      {
+       "id": 5,
+       "vars": {
+        "--line": "#fff"
+       }
+      }
+     ]
+    ],
+    "entries": [
+     null,
+     {},
+     {
+      "theme": {}
+     },
+     {
+      "theme": {
+       "vars": {}
+      }
+     },
+     {
+      "theme": {
+       "vars": {
+        "--bg-0": "#fff",
+        "--nope": "x"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

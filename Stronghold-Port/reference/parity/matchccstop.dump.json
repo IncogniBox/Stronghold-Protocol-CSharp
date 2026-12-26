@@ -1,0 +1,137 @@
+{
+ "items": [
+  {
+   "name": "stop.log",
+   "want": "[[\"cancel\",\"p1\"],[\"cancel\",\"c1\"],[\"cancel\",\"b1\"],[\"syncTeamLp\"],[\"markPublic\"],[\"clearPause\"],[\"cancel\",\"q1\"],[\"pacerStop\"],[\"cancel\",\"d1\"],[\"cancel\",\"d2\"],[\"cancel\",\"w1\"],[\"cancel\",\"s1\"],[\"cancel\",\"v1\"]]"
+  },
+  {
+   "name": "stop.state",
+   "want": "{\"bossClock\":null,\"bossClockOn\":false,\"bossPub\":null,\"fields\":[{\"deadline\":null,\"done\":null,\"job\":null,\"slice\":null,\"verify\":null,\"verifyJob\":null,\"wait\":null},{\"deadline\":null,\"done\":null,\"job\":null,\"slice\":null,\"verify\":null,\"verifyJob\":null,\"wait\":null}],\"pool\":null,\"progress\":null}"
+  },
+  {
+   "name": "stop.empty",
+   "want": "{\"log\":[[\"clearPause\"]],\"state\":{\"bossClock\":null,\"bossClockOn\":false,\"bossPub\":null,\"fields\":[{\"deadline\":null,\"done\":null,\"job\":null,\"slice\":null,\"verify\":null,\"verifyJob\":null,\"wait\":null}],\"pool\":null,\"progress\":null}}"
+  },
+  {
+   "name": "ticker.arm",
+   "want": "{\"log\":[],\"state\":{\"bossClock\":null,\"bossClockOn\":false,\"bossPub\":null,\"fields\":[{\"deadline\":null,\"done\":null,\"job\":null,\"slice\":null,\"verify\":null,\"verifyJob\":null,\"wait\":null}],\"pool\":null,\"progress\":\"t1\"},\"timers\":[{\"delay\":0x408f400000000000,\"id\":\"t1\"}]}"
+  },
+  {
+   "name": "ticker.tick",
+   "want": "{\"log\":[[\"markPublic\"]],\"state\":{\"bossClock\":null,\"bossClockOn\":false,\"bossPub\":null,\"fields\":[{\"deadline\":null,\"done\":null,\"job\":null,\"slice\":null,\"verify\":null,\"verifyJob\":null,\"wait\":null}],\"pool\":null,\"progress\":\"t2\"},\"timers\":[{\"delay\":0x408f400000000000,\"id\":\"t1\"},{\"delay\":0x408f400000000000,\"id\":\"t2\"}]}"
+  },
+  {
+   "name": "ticker.idle",
+   "want": "{\"log\":[],\"state\":{\"bossClock\":null,\"bossClockOn\":false,\"bossPub\":null,\"fields\":[{\"deadline\":null,\"done\":null,\"job\":null,\"slice\":null,\"verify\":null,\"verifyJob\":null,\"wait\":null}],\"pool\":null,\"progress\":null},\"timers\":[{\"delay\":0x408f400000000000,\"id\":\"t1\"}]}"
+  },
+  {
+   "name": "ticker.instant",
+   "want": "{\"log\":[],\"state\":{\"bossClock\":null,\"bossClockOn\":false,\"bossPub\":null,\"fields\":[{\"deadline\":null,\"done\":null,\"job\":null,\"slice\":null,\"verify\":null,\"verifyJob\":null,\"wait\":null}],\"pool\":null,\"progress\":null},\"timers\":0x0000000000000000}"
+  },
+  {
+   "name": "ticker.armed",
+   "want": "{\"log\":[],\"state\":{\"bossClock\":null,\"bossClockOn\":false,\"bossPub\":null,\"fields\":[{\"deadline\":null,\"done\":null,\"job\":null,\"slice\":null,\"verify\":null,\"verifyJob\":null,\"wait\":null}],\"pool\":null,\"progress\":\"p9\"},\"timers\":0x0000000000000000}"
+  },
+  {
+   "name": "lost.log",
+   "want": "[[\"runOnServer\",\"n7\",\"left\"],[\"bossHandover\",\"b7\",\"left\"],[\"bossHandover\",\"h7\",\"left\"]]"
+  }
+ ],
+ "probes": [
+  {
+   "name": "stop"
+  },
+  {
+   "name": "stop.empty"
+  },
+  {
+   "name": "ticker"
+  },
+  {
+   "name": "ticker.idle"
+  },
+  {
+   "name": "ticker.instant"
+  },
+  {
+   "name": "ticker.armed"
+  },
+  {
+   "name": "lost",
+   "fields": [
+    {
+     "fieldId": "n7",
+     "kind": "normal",
+     "cc": true,
+     "done": false,
+     "mode": "client",
+     "authority": "p0",
+     "verifyJob": false
+    },
+    {
+     "fieldId": "b7",
+     "kind": "boss",
+     "cc": true,
+     "done": false,
+     "mode": "client",
+     "authority": "p0",
+     "verifyJob": false
+    },
+    {
+     "fieldId": "h7",
+     "kind": "hidden",
+     "cc": true,
+     "done": false,
+     "mode": "client",
+     "authority": "p0",
+     "verifyJob": false
+    },
+    {
+     "fieldId": "n8",
+     "kind": "normal",
+     "cc": true,
+     "done": true,
+     "mode": "client",
+     "authority": "p0",
+     "verifyJob": false
+    },
+    {
+     "fieldId": "n9",
+     "kind": "normal",
+     "cc": true,
+     "done": false,
+     "mode": "client",
+     "authority": "p1",
+     "verifyJob": false
+    },
+    {
+     "fieldId": "n10",
+     "kind": "normal",
+     "cc": true,
+     "done": false,
+     "mode": "server",
+     "authority": "p0",
+     "verifyJob": false
+    },
+    {
+     "fieldId": "n11",
+     "kind": "normal",
+     "cc": true,
+     "done": false,
+     "mode": "client",
+     "authority": "p0",
+     "verifyJob": true
+    },
+    {
+     "fieldId": "x12",
+     "kind": "normal",
+     "cc": false,
+     "done": false,
+     "mode": "client",
+     "authority": "p0",
+     "verifyJob": false
+    }
+   ]
+  }
+ ]
+}

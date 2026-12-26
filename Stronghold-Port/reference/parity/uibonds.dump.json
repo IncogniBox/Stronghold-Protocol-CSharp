@@ -1,0 +1,341 @@
+{
+ "checks": [
+  {
+   "name": "uibonds",
+   "out": "{\"bandLine\":[\"本局禁用【一】【二】盟约，此策略效果可能无法发挥\",\"\",\"\"],\"bandOff\":[[\"b1\",\"b3\"],[]],\"bannedPer\":[[\"b1\",0x4000000000000000],[\"b2\",0x0000000000000000],[\"b3\",0x0000000000000000],[\"b4\",0x0000000000000000]],\"disabled\":[{\"drawn\":[\"b1\",\"b2\",\"b9\"],\"off\":[\"b3\"]},{\"drawn\":[\"b1\"],\"off\":[]},{\"drawn\":[],\"off\":[]}],\"grantedDefault\":[\"b1\",\"b3\"],\"grantedNull\":[],\"grantedPlus\":[\"b1\"],\"harmony\":[[{\"id\":\"h1\",\"name\":\"调和\"}],[]],\"head\":[0x4010000000000000,0x4010000000000000,0x0000000000000000],\"members\":[{\"banned\":false,\"id\":\"a1\",\"inHand\":true,\"name\":\"一号\",\"onBoard\":true,\"owned\":true,\"tier\":0x3ff0000000000000},{\"banned\":false,\"diy\":true,\"id\":\"slotV\",\"inHand\":false,\"name\":\"自选甲\",\"onBoard\":true,\"owned\":true,\"pick\":{\"charId\":\"op1\"},\"rec\":{\"bonds\":[\"b1\"],\"diyFor\":\"slotV\",\"isDiy\":true,\"isGolden\":false,\"name\":\"自选甲\",\"tier\":0x3ff0000000000000},\"tier\":0x3ff0000000000000},{\"banned\":false,\"granted\":true,\"id\":\"g1\",\"inHand\":true,\"items\":[\"morph\",\"giver\"],\"name\":\"授予\",\"onBoard\":true,\"owned\":true,\"tier\":0x4000000000000000},{\"banned\":true,\"id\":\"h1\",\"inHand\":false,\"name\":\"调和\",\"onBoard\":true,\"owned\":true,\"tier\":0x4008000000000000},{\"banned\":false,\"id\":\"a1_b\",\"inHand\":false,\"name\":\"一号·进阶\",\"onBoard\":false,\"owned\":false,\"tier\":0x4000000000000000}],\"membersEmpty\":[{\"banned\":true,\"diy\":true,\"id\":\"slotEmpty\",\"inHand\":false,\"name\":\"自选乙\",\"onBoard\":false,\"owned\":false,\"rec\":{\"bonds\":[\"b2\"],\"diyFor\":\"slotEmpty\",\"isDiy\":true,\"isGolden\":false,\"name\":\"自选乙\",\"tier\":0x4000000000000000},\"tier\":0x4000000000000000}],\"modeOff\":[\"b1\",\"b2\",\"\"],\"next\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000,null,null],\"pairings\":[{\"bondId\":\"b1\",\"items\":[{\"id\":\"giverfam\",\"name\":\"授予件\",\"worn\":true}],\"name\":\"一\",\"off\":false,\"worn\":true},{\"bondId\":\"b3\",\"items\":[{\"id\":\"other\",\"name\":\"别的\",\"worn\":false}],\"name\":\"b3\",\"off\":true,\"worn\":false}],\"pairingsBare\":[],\"piece\":[[\"b1\"],[\"b1\"],[\"b1\"],[\"b1\"]],\"removed\":[[],[]],\"sort\":[\"x3\",\"x1\",\"x2\",\"b1\",\"b2\",\"\",\"x5\",\"x4\"],\"tiers\":[0x0000000000000000,0x4000000000000000,0x4008000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x4000000000000000],\"tips\":[\"甲：本局禁用（该盟约不会激活）\",\"甲：部分盟约所含干员阵容不完整\",\"甲：部分盟约所含干员阵容不完整（2 名干员无法出现）\",\"甲：部分盟约所含干员阵容不完整（1 名干员无法出现）\",\"甲\",\"甲：该核心盟约的干员无法出现，同属其他亮着的核心盟约的除外\",\"甲：该核心盟约的干员无法出现，同属其他亮着的核心盟约的除外\"]}",
+   "spec": {
+    "bonds": [
+     {
+      "bondId": "b1",
+      "name": "一",
+      "isCore": true,
+      "visibleMembers": [
+       "a1",
+       "a1_b",
+       "h1"
+      ]
+     },
+     {
+      "bondId": "b2",
+      "name": "二",
+      "visibleMembers": []
+     },
+     {
+      "bondId": "b3"
+     },
+     {
+      "bondId": "b4",
+      "name": ""
+     }
+    ],
+    "chess": {
+     "a1": {
+      "name": "一号",
+      "tier": 1,
+      "bonds": [
+       "b1"
+      ],
+      "baseId": "a1"
+     },
+     "a1_b": {
+      "name": "一号·进阶",
+      "tier": 2,
+      "bonds": [
+       "b1",
+       "b2"
+      ],
+      "baseId": "a1"
+     },
+     "g1": {
+      "name": "授予",
+      "tier": 2,
+      "bonds": []
+     },
+     "h1": {
+      "name": "调和",
+      "tier": 3,
+      "bonds": [
+       "maniShip"
+      ]
+     },
+     "h1_b": {
+      "name": "调和·进阶",
+      "tier": 4,
+      "bonds": [
+       "maniShip"
+      ],
+      "baseId": "h1"
+     },
+     "slotV": {
+      "isDiy": true,
+      "diyFor": "slotV",
+      "name": "自选甲",
+      "tier": 1,
+      "bonds": [
+       "b1"
+      ],
+      "isGolden": false
+     },
+     "slotEmpty": {
+      "isDiy": true,
+      "diyFor": "slotEmpty",
+      "name": "自选乙",
+      "tier": 2,
+      "bonds": [
+       "b2"
+      ],
+      "isGolden": false
+     },
+     "goldenSlot": {
+      "isDiy": true,
+      "diyFor": "goldenSlot",
+      "name": "自选丙",
+      "tier": 3,
+      "bonds": [
+       "b1"
+      ],
+      "isGolden": true
+     }
+    },
+    "items": {
+     "morph": {
+      "id": "morph",
+      "canGiveBond": true,
+      "name": "变形同构体",
+      "tier": 1
+     },
+     "giver": {
+      "id": "giver",
+      "giveBondId": "b1",
+      "name": "授予件",
+      "tier": 2,
+      "baseId": "giverfam"
+     },
+     "giver2": {
+      "id": "giver2",
+      "giveBondId": "b1",
+      "name": "授予件",
+      "tier": 1,
+      "baseId": "giverfam"
+     },
+     "other": {
+      "id": "other",
+      "giveBondId": "b3",
+      "name": "别的",
+      "tier": 3
+     }
+    },
+    "priv": {
+     "board": [
+      {
+       "kind": "chess",
+       "id": "a1"
+      },
+      {
+       "kind": "chess",
+       "id": "g1",
+       "items": [
+        "morph",
+        "giver"
+       ]
+      },
+      {
+       "kind": "chess",
+       "id": "h1"
+      },
+      {
+       "kind": "chess",
+       "id": "slotV",
+       "diy": {
+        "charId": "op1"
+       }
+      },
+      {
+       "kind": "enemy",
+       "id": "zz"
+      }
+     ],
+     "hand": [
+      {
+       "kind": "chess",
+       "id": "a1_b"
+      },
+      {
+       "kind": "chess",
+       "id": "g1",
+       "items": [
+        "morph",
+        "giver"
+       ]
+      }
+     ],
+     "temp": [
+      {
+       "kind": "chess",
+       "id": "h1_b"
+      }
+     ],
+     "diy": {
+      "slotV": {
+       "charId": "op1"
+      },
+      "slotEmpty": {
+       "charId": "op2"
+      }
+     },
+     "diyBanned": [
+      "slotEmpty"
+     ]
+    },
+    "sort": [
+     {
+      "bondId": "x1",
+      "active": true,
+      "layers": 1,
+      "count": 2,
+      "tier": 1
+     },
+     {
+      "bondId": "x2",
+      "layers": 3,
+      "count": 1,
+      "tier": 2
+     },
+     {
+      "bondId": "x3",
+      "active": true,
+      "layers": 1,
+      "count": 2,
+      "tier": 2
+     },
+     {
+      "bondId": "b2",
+      "layers": 1,
+      "count": 2,
+      "tier": 1
+     },
+     {
+      "bondId": "b1",
+      "layers": 1,
+      "count": 2,
+      "tier": 1
+     },
+     {
+      "bondId": "x4",
+      "off": true,
+      "layers": 9
+     },
+     {
+      "bondId": "x5",
+      "count": "x"
+     },
+     {
+      "bondId": ""
+     },
+     {
+      "bondId": 5
+     },
+     null
+    ],
+    "tiers": [
+     [
+      0,
+      [
+       1,
+       2,
+       3
+      ],
+      null
+     ],
+     [
+      2,
+      [
+       1,
+       2,
+       3
+      ],
+      null
+     ],
+     [
+      3,
+      [
+       1,
+       2,
+       3
+      ],
+      null
+     ],
+     [
+      4,
+      [
+       1,
+       2,
+       3
+      ],
+      2
+     ],
+     [
+      "x",
+      [
+       1,
+       2
+      ],
+      null
+     ],
+     [
+      2,
+      null,
+      null
+     ],
+     [
+      2,
+      [
+       1,
+       2,
+       3
+      ],
+      "x"
+     ]
+    ],
+    "next": [
+     [
+      0,
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     [
+      1,
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     [
+      2,
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     [
+      4,
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     [
+      0,
+      null
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1246 @@
+{
+ "checks": [
+  {
+   "name": "loadoutsync.cansend",
+   "spec": {
+    "scenarios": [
+     {
+      "app": {},
+      "content": {
+       "status": "loading"
+      },
+      "contentId": "c1"
+     },
+     {
+      "app": {
+       "room": {
+        "version": "act3autochess@V3_1",
+        "content": {
+         "vanilla": false,
+         "cs": "c1"
+        }
+       }
+      },
+      "content": {
+       "status": "ready",
+       "kind": "version",
+       "version": "act3autochess@V3_1",
+       "cs": "c1"
+      },
+      "contentId": "c1"
+     },
+     {
+      "app": {
+       "room": {
+        "version": "act3autochess@V3_1",
+        "content": {
+         "vanilla": false,
+         "cs": "c1"
+        }
+       }
+      },
+      "content": {
+       "status": "ready",
+       "kind": "version",
+       "version": "act3autochess@V3_1",
+       "cs": "c2"
+      },
+      "contentId": "c1"
+     },
+     {
+      "app": {
+       "room": {
+        "version": "act3autochess@V3_1",
+        "content": {
+         "vanilla": false,
+         "cs": "c1"
+        }
+       }
+      },
+      "content": {
+       "status": "ready",
+       "kind": "version",
+       "version": "act3autochess@V3_1",
+       "cs": "c1"
+      },
+      "contentId": "c9"
+     },
+     {
+      "app": {
+       "room": {
+        "content": {
+         "vanilla": false,
+         "cs": "p1"
+        }
+       }
+      },
+      "content": {
+       "status": "ready",
+       "kind": "plugins",
+       "cs": "p1"
+      },
+      "contentId": "p1"
+     },
+     {
+      "app": {
+       "room": {
+        "version": "act3autochess@V3_1"
+       }
+      },
+      "content": null,
+      "contentId": "c1"
+     },
+     {
+      "app": {
+       "room": {
+        "version": "act3autochess@V3_1"
+       }
+      },
+      "content": {
+       "status": "loading"
+      },
+      "contentId": "c1"
+     },
+     {
+      "app": {
+       "versions": [
+        {
+         "id": "act3autochess@V3_1",
+         "cs": "v1",
+         "default": true
+        }
+       ]
+      },
+      "content": {
+       "status": "ready",
+       "kind": "version",
+       "version": "act3autochess@V3_1",
+       "cs": "v1"
+      },
+      "contentId": "v1"
+     },
+     {
+      "app": {
+       "versions": [
+        {
+         "id": "act3autochess@V3_1",
+         "cs": "v1",
+         "default": true
+        }
+       ]
+      },
+      "content": {
+       "status": "ready",
+       "kind": "plugins",
+       "version": "act3autochess@V3_1",
+       "cs": "v1"
+      },
+      "contentId": "v1"
+     },
+     {
+      "app": {
+       "versions": [
+        {
+         "id": "act3autochess@V3_1",
+         "cs": "v1",
+         "default": true
+        }
+       ]
+      },
+      "content": {
+       "status": "ready",
+       "kind": "version",
+       "version": "act1autochess@V1_1",
+       "cs": "v1"
+      },
+      "contentId": "v1"
+     },
+     {
+      "app": {
+       "versions": [
+        {
+         "id": "act2autochess",
+         "cs": "v0",
+         "default": true
+        }
+       ]
+      },
+      "content": {
+       "status": "ready",
+       "kind": "version",
+       "version": "act2autochess",
+       "cs": "v0"
+      },
+      "contentId": null
+     },
+     {
+      "app": {
+       "versions": [
+        {
+         "id": "act2autochess",
+         "cs": "v0",
+         "default": true
+        }
+       ]
+      },
+      "content": {
+       "status": "ready",
+       "kind": "version",
+       "version": "act2autochess",
+       "cs": "v0"
+      },
+      "contentId": "v0"
+     },
+     {
+      "app": {},
+      "content": null,
+      "contentId": null
+     },
+     {
+      "app": {
+       "versions": [
+        {
+         "id": "act1autochess",
+         "cs": "a1"
+        }
+       ]
+      },
+      "content": null,
+      "contentId": null
+     },
+     {
+      "app": {
+       "room": null
+      },
+      "content": {
+       "status": "ready",
+       "kind": "version",
+       "version": "act2autochess",
+       "cs": "v0"
+      },
+      "contentId": null
+     },
+     {
+      "app": {
+       "room": {
+        "content": {
+         "vanilla": true,
+         "cs": "r1"
+        }
+       }
+      },
+      "content": {
+       "status": "ready",
+       "kind": "plugins",
+       "cs": "r1"
+      },
+      "contentId": "r1"
+     }
+    ]
+   },
+   "out": "[false,true,false,false,true,false,false,true,false,false,true,false,true,true,true,false]"
+  },
+  {
+   "name": "loadoutsync.imports",
+   "spec": {
+    "cases": [
+     {
+      "parsed": {
+       "byChar": {
+        "char_a": {
+         "module": "mod_a"
+        },
+        "char_zz": {
+         "module": "mod_z"
+        }
+       }
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "byChar": {
+        "char_a": {
+         "module": "mod_a"
+        }
+       }
+      },
+      "shown": null,
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "byChar": {}
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "entries": {
+        "chess_old_a": {
+         "module": "mod_a"
+        }
+       }
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "entries": {
+        "chess_old_a": {
+         "module": "mod_a"
+        }
+       }
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act2autochess"
+     },
+     {
+      "parsed": {
+       "entries": {
+        "chess_old_a": {
+         "module": "mod_a"
+        }
+       }
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": null,
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "entries": {
+        "chess_old_hidden": {
+         "module": "mod_h"
+        },
+        "chess_old_b": {
+         "module": "mod_b"
+        }
+       }
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "entries": {
+        "chess_old_b": {
+         "module": "mod_b"
+        },
+        "chess_old_hidden": {
+         "module": "mod_h"
+        }
+       }
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "entries": {
+        "chess_old_hidden": {}
+       }
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "notOwnedChars": [
+        "char_b",
+        "char_c",
+        "char_zz"
+       ]
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "notOwnedChars": []
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "notOwned": [
+        "chess_old_a",
+        "chess_old_hidden",
+        "chess_unknown"
+       ]
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "notOwned": [
+        "chess_old_a",
+        "chess_old_hidden",
+        "chess_unknown"
+       ]
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act2autochess"
+     },
+     {
+      "parsed": {
+       "notOwned": [
+        "chess_old_a",
+        "chess_unknown"
+       ]
+      },
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": null,
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {
+       "notOwnedChars": [
+        "char_a"
+       ]
+      },
+      "shown": null,
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     },
+     {
+      "parsed": {},
+      "shown": {
+       "toChar": [
+        [
+         "chess_a",
+         "char_a"
+        ],
+        [
+         "chess_b",
+         "char_b"
+        ],
+        [
+         "chess_c",
+         "char_c"
+        ],
+        [
+         "chess_c_hidden",
+         "char_c"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_a"
+        ],
+        [
+         "char_b",
+         "chess_b"
+        ],
+        [
+         "char_c",
+         "chess_c"
+        ]
+       ]
+      },
+      "def": {
+       "toChar": [
+        [
+         "chess_old_a",
+         "char_a"
+        ],
+        [
+         "chess_old_b",
+         "char_b"
+        ],
+        [
+         "chess_old_hidden",
+         "char_b"
+        ]
+       ],
+       "toChess": [
+        [
+         "char_a",
+         "chess_old_a"
+        ],
+        [
+         "char_b",
+         "chess_old_b"
+        ]
+       ]
+      },
+      "version": "act3autochess@V3_1"
+     }
+    ]
+   },
+   "out": "[{\"entries\":{\"chess_a\":{\"module\":\"mod_a\"}},\"notOwned\":[]},{\"entries\":{},\"notOwned\":[]},{\"entries\":{},\"notOwned\":[]},{\"entries\":{\"chess_a\":{\"module\":\"mod_a\"}},\"notOwned\":[]},{\"entries\":{\"chess_old_a\":{\"module\":\"mod_a\"}},\"notOwned\":[]},{\"entries\":{\"chess_old_a\":{\"module\":\"mod_a\"}},\"notOwned\":[]},{\"entries\":{\"chess_b\":{\"module\":\"mod_b\"}},\"notOwned\":[]},{\"entries\":{\"chess_b\":{\"module\":\"mod_b\"}},\"notOwned\":[]},{\"entries\":{\"chess_b\":{}},\"notOwned\":[]},{\"entries\":{},\"notOwned\":[\"chess_b\",\"chess_c\"]},{\"entries\":{},\"notOwned\":[]},{\"entries\":{},\"notOwned\":[\"chess_a\"]},{\"entries\":{},\"notOwned\":[\"chess_old_a\",\"chess_unknown\"]},{\"entries\":{},\"notOwned\":[\"chess_old_a\",\"chess_unknown\"]},{\"entries\":{},\"notOwned\":[]},{\"entries\":{},\"notOwned\":[]}]"
+  }
+ ]
+}

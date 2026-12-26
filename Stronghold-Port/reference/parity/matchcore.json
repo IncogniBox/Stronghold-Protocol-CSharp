@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "name": "offerLabel",
+   "want": "[null,null,\"重点监护\",\"覆盖策略\",\"效果名\",\"维式重锤\",\"覆盖装备\",\"隐现\",null,null,null]"
+  },
+  {
+   "name": "offerLabel.meta",
+   "want": "{\"bandId\":\"band_bldsk\",\"bandName\":\"重点监护\",\"chessId\":\"chess_char_1_01_a\",\"chessName\":\"隐现\",\"itemId\":\"chess_item_1_01_e_a\",\"itemName\":\"维式重锤\"}"
+  }
+ ],
+ "probes": {
+  "sources": [
+   null,
+   {},
+   {
+    "kind": "band",
+    "bandId": "band_bldsk"
+   },
+   {
+    "kind": "band",
+    "band": {
+     "name": "覆盖策略"
+    }
+   },
+   {
+    "kind": "band",
+    "band": {
+     "name": "",
+     "effectName": "效果名"
+    }
+   },
+   {
+    "kind": "item",
+    "piece": {
+     "id": "chess_item_1_01_e_a"
+    }
+   },
+   {
+    "kind": "item",
+    "item": {
+     "name": "覆盖装备"
+    }
+   },
+   {
+    "kind": "garrison",
+    "piece": {
+     "id": "chess_char_1_01_a"
+    }
+   },
+   {
+    "kind": "garrison"
+   },
+   {
+    "kind": "choice",
+    "card": {
+     "name": "卡"
+    }
+   },
+   "nope"
+  ],
+  "bandId": "band_bldsk",
+  "itemId": "chess_item_1_01_e_a",
+  "chessId": "chess_char_1_01_a"
+ }
+}

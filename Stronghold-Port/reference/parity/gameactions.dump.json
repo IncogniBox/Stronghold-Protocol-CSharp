@@ -1,0 +1,389 @@
+{
+ "checks": [
+  {
+   "name": "gameactions",
+   "spec": {
+    "moves": [
+     {
+      "uid": 3,
+      "to": 4
+     },
+     {
+      "uid": 3,
+      "to": 4,
+      "dir": null
+     },
+     {
+      "uid": 3,
+      "to": 4,
+      "dir": ""
+     },
+     {
+      "uid": 3,
+      "to": 4,
+      "dir": 0
+     },
+     {
+      "uid": 3,
+      "to": 4,
+      "dir": false
+     },
+     {
+      "uid": 3,
+      "to": 4,
+      "dir": "UP"
+     },
+     {
+      "uid": 3,
+      "to": 4,
+      "dir": "LEFT"
+     },
+     {
+      "uid": 3,
+      "to": 4,
+      "dir": 1
+     },
+     {
+      "uid": 3,
+      "to": 4,
+      "dir": "x"
+     },
+     {
+      "uid": 0,
+      "to": null,
+      "dir": "UP"
+     },
+     {
+      "uid": -1,
+      "to": "b",
+      "dir": ""
+     }
+    ],
+    "equips": [
+     {
+      "itemUid": 7,
+      "targetUid": 8
+     },
+     {
+      "itemUid": 7,
+      "targetUid": 8,
+      "replaceUid": null
+     },
+     {
+      "itemUid": 7,
+      "targetUid": 8,
+      "replaceUid": 0
+     },
+     {
+      "itemUid": 7,
+      "targetUid": 8,
+      "replaceUid": 3
+     },
+     {
+      "itemUid": 7,
+      "targetUid": 8,
+      "replaceUid": -2
+     },
+     {
+      "itemUid": 7,
+      "targetUid": 8,
+      "replaceUid": 3.5
+     },
+     {
+      "itemUid": 7,
+      "targetUid": 8,
+      "replaceUid": "3"
+     },
+     {
+      "itemUid": 7,
+      "targetUid": 8,
+      "replaceUid": null
+     }
+    ],
+    "arts": [
+     {
+      "itemUid": 9,
+      "row": 2,
+      "col": 5
+     },
+     {
+      "itemUid": 9,
+      "row": 2,
+      "col": 5,
+      "dir": ""
+     },
+     {
+      "itemUid": 9,
+      "row": 2,
+      "col": 5,
+      "dir": "DOWN"
+     },
+     {
+      "itemUid": 9,
+      "row": 2,
+      "col": 5,
+      "dir": 0
+     },
+     {
+      "itemUid": 9,
+      "row": 0,
+      "col": 0,
+      "dir": false
+     }
+    ],
+    "choices": [
+     {
+      "idx": 0
+     },
+     {
+      "idx": 1,
+      "choiceId": null
+     },
+     {
+      "idx": 2,
+      "choiceId": 0
+     },
+     {
+      "idx": 3,
+      "choiceId": ""
+     },
+     {
+      "idx": 4,
+      "choiceId": "c1"
+     }
+    ],
+    "watches": [
+     {
+      "fieldId": "f1"
+     },
+     {
+      "fieldId": "f1",
+      "playerId": null
+     },
+     {
+      "fieldId": "f1",
+      "playerId": ""
+     },
+     {
+      "fieldId": "f1",
+      "playerId": "p1"
+     },
+     {
+      "fieldId": "f1",
+      "playerId": 5
+     },
+     {
+      "fieldId": "f1",
+      "playerId": false
+     }
+    ],
+    "offers": [
+     {
+      "id": "o1",
+      "pluginId": "p1",
+      "seq": 2
+     },
+     {
+      "id": "o2",
+      "seq": null
+     },
+     {
+      "id": null,
+      "seq": null
+     },
+     {
+      "id": "o3",
+      "pluginId": "p3",
+      "seq": 0
+     }
+    ],
+    "cardIds": [
+     {
+      "has": false
+     },
+     {
+      "has": true,
+      "cardId": null
+     },
+     {
+      "has": true,
+      "cardId": "c9"
+     },
+     {
+      "has": true,
+      "cardId": 7
+     }
+    ],
+    "pauses": [
+     true,
+     false,
+     null,
+     null,
+     0,
+     1,
+     "",
+     "x"
+    ],
+    "sfxCases": [
+     {
+      "t": "g.buy"
+     },
+     {
+      "t": "g.buy"
+     },
+     {
+      "t": "g.buy",
+      "sfx": false
+     },
+     {
+      "t": "g.buy",
+      "sfx": null
+     },
+     {
+      "t": "g.buy",
+      "sfx": "click"
+     },
+     {
+      "t": "g.unknown"
+     },
+     {
+      "t": "g.unknown",
+      "sfx": ""
+     },
+     {
+      "t": "g.unknown",
+      "sfx": "x"
+     },
+     {
+      "t": "g.ready",
+      "sfx": 0
+     },
+     {
+      "t": "g.ready",
+      "sfx": ""
+     },
+     {
+      "t": "g.emote"
+     },
+     {
+      "t": "g.destroy",
+      "sfx": false
+     }
+    ],
+    "errCases": [
+     {
+      "t": "g.move",
+      "code": "BAD_TILE",
+      "quiet": false,
+      "clocks": [
+       1000,
+       1500
+      ]
+     },
+     {
+      "t": "g.move",
+      "code": "BAD_TARGET",
+      "quiet": true,
+      "clocks": [
+       1000,
+       3000
+      ]
+     },
+     {
+      "t": "g.equip",
+      "code": "BAD_TILE",
+      "quiet": false,
+      "clocks": [
+       5000,
+       5000
+      ]
+     },
+     {
+      "t": "g.art",
+      "code": "OTHER",
+      "quiet": false,
+      "clocks": [
+       0,
+       1
+      ]
+     },
+     {
+      "t": "g.refresh",
+      "code": "BAD_TILE",
+      "quiet": false,
+      "clocks": [
+       100,
+       2200
+      ]
+     },
+     {
+      "t": "g.sell",
+      "code": "BAD_TARGET",
+      "quiet": true,
+      "clocks": [
+       0,
+       2000
+      ]
+     },
+     {
+      "t": "g.move",
+      "quiet": false,
+      "clocks": [
+       0,
+       2001
+      ]
+     },
+     {
+      "t": "g.sell",
+      "code": null,
+      "quiet": false,
+      "clocks": [
+       10,
+       20
+      ]
+     }
+    ],
+    "refreshSteps": [
+     "begin",
+     "begin",
+     "end",
+     "begin",
+     "end",
+     "end",
+     "begin"
+    ],
+    "unequipCases": [
+     [
+      false,
+      false
+     ],
+     [
+      true,
+      false
+     ],
+     [
+      false,
+      true
+     ],
+     [
+      true,
+      true
+     ],
+     [
+      false,
+      5
+     ],
+     [
+      1,
+      false
+     ],
+     [
+      "x",
+      "y"
+     ]
+    ]
+   },
+   "out": "{\"errors\":[{\"asks\":[],\"results\":[{\"inflight\":0x0000000000000000,\"ok\":false},{\"inflight\":0x0000000000000000,\"ok\":false}],\"sfx\":[[\"error\",0x3fe3333333333333],[\"error\",0x3fe3333333333333]],\"toast\":[\"BAD_TILE\",\"BAD_TILE\"]},{\"asks\":[0x40a7700000000000],\"results\":[{\"inflight\":0x0000000000000000,\"ok\":false},{\"inflight\":0x0000000000000000,\"ok\":false}],\"sfx\":[],\"toast\":[]},{\"asks\":[0x40b3880000000000],\"results\":[{\"inflight\":0x0000000000000000,\"ok\":false},{\"inflight\":0x0000000000000000,\"ok\":false}],\"sfx\":[[\"error\",0x3fe3333333333333],[\"error\",0x3fe3333333333333]],\"toast\":[\"BAD_TILE\",\"BAD_TILE\"]},{\"asks\":[],\"results\":[{\"inflight\":0x0000000000000000,\"ok\":false},{\"inflight\":0x0000000000000000,\"ok\":false}],\"sfx\":[[\"error\",0x3fe3333333333333],[\"error\",0x3fe3333333333333]],\"toast\":[\"OTHER\",\"OTHER\"]},{\"asks\":[],\"results\":[{\"inflight\":0x0000000000000000,\"ok\":false},{\"inflight\":0x0000000000000000,\"ok\":false}],\"sfx\":[[\"error\",0x3fe3333333333333],[\"error\",0x3fe3333333333333]],\"toast\":[\"BAD_TILE\",\"BAD_TILE\"]},{\"asks\":[],\"results\":[{\"inflight\":0x0000000000000000,\"ok\":false},{\"inflight\":0x0000000000000000,\"ok\":false}],\"sfx\":[],\"toast\":[]},{\"asks\":[],\"results\":[{\"inflight\":0x0000000000000000,\"ok\":false},{\"inflight\":0x0000000000000000,\"ok\":false}],\"sfx\":[[\"error\",0x3fe3333333333333],[\"error\",0x3fe3333333333333]],\"toast\":[null,null]},{\"asks\":[],\"results\":[{\"inflight\":0x0000000000000000,\"ok\":false},{\"inflight\":0x0000000000000000,\"ok\":false}],\"sfx\":[[\"error\",0x3fe3333333333333],[\"error\",0x3fe3333333333333]],\"toast\":[null,null]}],\"intents\":[{\"json\":\"{\\\"uid\\\":3,\\\"to\\\":4}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":3,\\\"to\\\":4}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":3,\\\"to\\\":4}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":3,\\\"to\\\":4}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":3,\\\"to\\\":4}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":3,\\\"to\\\":4,\\\"dir\\\":\\\"UP\\\"}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":3,\\\"to\\\":4,\\\"dir\\\":\\\"LEFT\\\"}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":3,\\\"to\\\":4,\\\"dir\\\":1}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":3,\\\"to\\\":4,\\\"dir\\\":\\\"x\\\"}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":0,\\\"to\\\":null,\\\"dir\\\":\\\"UP\\\"}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"uid\\\":-1,\\\"to\\\":\\\"b\\\"}\",\"kind\":\"move\",\"type\":\"g.move\"},{\"json\":\"{\\\"itemUid\\\":7,\\\"targetUid\\\":8}\",\"kind\":\"equip\",\"type\":\"g.equip\"},{\"json\":\"{\\\"itemUid\\\":7,\\\"targetUid\\\":8}\",\"kind\":\"equip\",\"type\":\"g.equip\"},{\"json\":\"{\\\"itemUid\\\":7,\\\"targetUid\\\":8,\\\"replaceUid\\\":0}\",\"kind\":\"equip\",\"type\":\"g.equip\"},{\"json\":\"{\\\"itemUid\\\":7,\\\"targetUid\\\":8,\\\"replaceUid\\\":3}\",\"kind\":\"equip\",\"type\":\"g.equip\"},{\"json\":\"{\\\"itemUid\\\":7,\\\"targetUid\\\":8,\\\"replaceUid\\\":-2}\",\"kind\":\"equip\",\"type\":\"g.equip\"},{\"json\":\"{\\\"itemUid\\\":7,\\\"targetUid\\\":8}\",\"kind\":\"equip\",\"type\":\"g.equip\"},{\"json\":\"{\\\"itemUid\\\":7,\\\"targetUid\\\":8}\",\"kind\":\"equip\",\"type\":\"g.equip\"},{\"json\":\"{\\\"itemUid\\\":7,\\\"targetUid\\\":8}\",\"kind\":\"equip\",\"type\":\"g.equip\"},{\"json\":\"{\\\"itemUid\\\":9,\\\"row\\\":2,\\\"col\\\":5}\",\"kind\":\"art\",\"type\":\"g.art\"},{\"json\":\"{\\\"itemUid\\\":9,\\\"row\\\":2,\\\"col\\\":5}\",\"kind\":\"art\",\"type\":\"g.art\"},{\"json\":\"{\\\"itemUid\\\":9,\\\"row\\\":2,\\\"col\\\":5,\\\"dir\\\":\\\"DOWN\\\"}\",\"kind\":\"art\",\"type\":\"g.art\"},{\"json\":\"{\\\"itemUid\\\":9,\\\"row\\\":2,\\\"col\\\":5}\",\"kind\":\"art\",\"type\":\"g.art\"},{\"json\":\"{\\\"itemUid\\\":9,\\\"row\\\":0,\\\"col\\\":0}\",\"kind\":\"art\",\"type\":\"g.art\"},{\"json\":\"{\\\"idx\\\":0}\",\"kind\":\"choice\",\"type\":\"g.choice\"},{\"json\":\"{\\\"idx\\\":1,\\\"choiceId\\\":null}\",\"kind\":\"choice\",\"type\":\"g.choice\"},{\"json\":\"{\\\"idx\\\":2,\\\"choiceId\\\":0}\",\"kind\":\"choice\",\"type\":\"g.choice\"},{\"json\":\"{\\\"idx\\\":3,\\\"choiceId\\\":\\\"\\\"}\",\"kind\":\"choice\",\"type\":\"g.choice\"},{\"json\":\"{\\\"idx\\\":4,\\\"choiceId\\\":\\\"c1\\\"}\",\"kind\":\"choice\",\"type\":\"g.choice\"},{\"json\":\"{\\\"fieldId\\\":\\\"f1\\\"}\",\"kind\":\"watch\",\"type\":\"g.watch\"},{\"json\":\"{\\\"fieldId\\\":\\\"f1\\\"}\",\"kind\":\"watch\",\"type\":\"g.watch\"},{\"json\":\"{\\\"fieldId\\\":\\\"f1\\\"}\",\"kind\":\"watch\",\"type\":\"g.watch\"},{\"json\":\"{\\\"fieldId\\\":\\\"f1\\\",\\\"playerId\\\":\\\"p1\\\"}\",\"kind\":\"watch\",\"type\":\"g.watch\"},{\"json\":\"{\\\"fieldId\\\":\\\"f1\\\"}\",\"kind\":\"watch\",\"type\":\"g.watch\"},{\"json\":\"{\\\"fieldId\\\":\\\"f1\\\"}\",\"kind\":\"watch\",\"type\":\"g.watch\"},{\"json\":\"{\\\"offerId\\\":\\\"o1\\\",\\\"pluginId\\\":\\\"p1\\\",\\\"seq\\\":2,\\\"idx\\\":\\\"idx\\\"}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o1\\\",\\\"pluginId\\\":\\\"p1\\\",\\\"seq\\\":2,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":null}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o1\\\",\\\"pluginId\\\":\\\"p1\\\",\\\"seq\\\":2,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":\\\"c9\\\"}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o1\\\",\\\"pluginId\\\":\\\"p1\\\",\\\"seq\\\":2,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":7}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o1\\\",\\\"pluginId\\\":\\\"p1\\\",\\\"seq\\\":2,\\\"idx\\\":\\\"idx\\\"}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o1\\\",\\\"pluginId\\\":\\\"p1\\\",\\\"seq\\\":2,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":null}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o1\\\",\\\"pluginId\\\":\\\"p1\\\",\\\"seq\\\":2,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":\\\"c9\\\"}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o1\\\",\\\"pluginId\\\":\\\"p1\\\",\\\"seq\\\":2,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":7}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o2\\\",\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\"}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o2\\\",\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":null}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o2\\\",\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":\\\"c9\\\"}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o2\\\",\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":7}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o2\\\",\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\"}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o2\\\",\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":null}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o2\\\",\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":\\\"c9\\\"}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o2\\\",\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":7}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":null,\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\"}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":null,\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":null}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":null,\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":\\\"c9\\\"}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":null,\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":7}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":null,\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\"}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":null,\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":null}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":null,\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":\\\"c9\\\"}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":null,\\\"seq\\\":null,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":7}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o3\\\",\\\"pluginId\\\":\\\"p3\\\",\\\"seq\\\":0,\\\"idx\\\":\\\"idx\\\"}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o3\\\",\\\"pluginId\\\":\\\"p3\\\",\\\"seq\\\":0,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":null}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o3\\\",\\\"pluginId\\\":\\\"p3\\\",\\\"seq\\\":0,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":\\\"c9\\\"}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o3\\\",\\\"pluginId\\\":\\\"p3\\\",\\\"seq\\\":0,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":7}\",\"kind\":\"offer\",\"type\":\"g.offer\"},{\"json\":\"{\\\"offerId\\\":\\\"o3\\\",\\\"pluginId\\\":\\\"p3\\\",\\\"seq\\\":0,\\\"idx\\\":\\\"idx\\\"}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o3\\\",\\\"pluginId\\\":\\\"p3\\\",\\\"seq\\\":0,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":null}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o3\\\",\\\"pluginId\\\":\\\"p3\\\",\\\"seq\\\":0,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":\\\"c9\\\"}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"offerId\\\":\\\"o3\\\",\\\"pluginId\\\":\\\"p3\\\",\\\"seq\\\":0,\\\"idx\\\":\\\"idx\\\",\\\"cardId\\\":7}\",\"kind\":\"offer\",\"type\":\"g.offerRefresh\"},{\"json\":\"{\\\"on\\\":true}\",\"kind\":\"pause\",\"type\":\"g.pause\"},{\"json\":\"{\\\"on\\\":false}\",\"kind\":\"pause\",\"type\":\"g.pause\"},{\"json\":\"{\\\"on\\\":false}\",\"kind\":\"pause\",\"type\":\"g.pause\"},{\"json\":\"{\\\"on\\\":false}\",\"kind\":\"pause\",\"type\":\"g.pause\"},{\"json\":\"{\\\"on\\\":false}\",\"kind\":\"pause\",\"type\":\"g.pause\"},{\"json\":\"{\\\"on\\\":true}\",\"kind\":\"pause\",\"type\":\"g.pause\"},{\"json\":\"{\\\"on\\\":false}\",\"kind\":\"pause\",\"type\":\"g.pause\"},{\"json\":\"{\\\"on\\\":true}\",\"kind\":\"pause\",\"type\":\"g.pause\"}],\"refresh\":[{\"ok\":true,\"op\":\"begin\",\"pending\":true},{\"ok\":false,\"op\":\"begin\",\"pending\":true},{\"ok\":null,\"op\":\"end\",\"pending\":false},{\"ok\":true,\"op\":\"begin\",\"pending\":true},{\"ok\":null,\"op\":\"end\",\"pending\":false},{\"ok\":null,\"op\":\"end\",\"pending\":false},{\"ok\":true,\"op\":\"begin\",\"pending\":true}],\"sfx\":[{\"ok\":true,\"sfx\":[\"buy\"]},{\"ok\":true,\"sfx\":[\"buy\"]},{\"ok\":true,\"sfx\":[]},{\"ok\":true,\"sfx\":[]},{\"ok\":true,\"sfx\":[\"click\"]},{\"ok\":true,\"sfx\":[]},{\"ok\":true,\"sfx\":[]},{\"ok\":true,\"sfx\":[\"x\"]},{\"ok\":true,\"sfx\":[]},{\"ok\":true,\"sfx\":[]},{\"ok\":true,\"sfx\":[\"emote\"]},{\"ok\":true,\"sfx\":[]}],\"unequip\":[[false,false],[true,true],[false,true],[true,true],[false,false],[false,false],[false,false]]}"
+  }
+ ]
+}

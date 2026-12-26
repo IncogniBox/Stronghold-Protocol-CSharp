@@ -1,0 +1,1831 @@
+{
+ "checks": [
+  {
+   "name": "fieldrange",
+   "spec": {
+    "chess": {
+     "c1": {
+      "chessId": "c1",
+      "name": "A",
+      "rangeGrid": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "c2": {
+      "chessId": "c2",
+      "name": "B",
+      "rangeGrid": [
+       [
+        0,
+        2
+       ]
+      ]
+     }
+    },
+    "cases": [
+     {
+      "name": "detail-missing",
+      "target": null,
+      "detail": null,
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "detail-other",
+      "target": null,
+      "detail": {
+       "type": "item"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "piece-prep",
+      "target": {
+       "kind": "piece",
+       "uid": "p1"
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": true,
+      "pieces": {
+       "p1": {
+        "area": "board",
+        "row": 3,
+        "col": 4,
+        "piece": {
+         "dir": "down"
+        }
+       }
+      },
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "piece-no-prep",
+      "target": {
+       "kind": "piece",
+       "uid": "p1"
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {
+       "p1": {
+        "area": "board",
+        "row": 3,
+        "col": 4,
+        "piece": {
+         "dir": "down"
+        }
+       }
+      },
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "piece-bench",
+      "target": {
+       "kind": "piece",
+       "uid": "p1"
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": true,
+      "pieces": {
+       "p1": {
+        "area": "bench",
+        "row": 3,
+        "col": 4,
+        "piece": {
+         "dir": "down"
+        }
+       }
+      },
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "piece-missing",
+      "target": {
+       "kind": "piece",
+       "uid": "pX"
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": true,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-no-snapshot",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-snapshot",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-prep-field",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {
+       "prep": true
+      },
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-zero-count",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       0
+      ],
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-round",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       2.5,
+       -1.5,
+       10
+      ],
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-nan",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-enemy",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "enemy",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-device",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "device",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-bench-area",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1,
+        "area": "bench"
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-prep-token",
+      "target": {
+       "kind": "unit",
+       "prepMapChar": true,
+       "unit": {
+        "kind": "token",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "token",
+       "token": {
+        "tokenId": "t1",
+        "kind": "mapChar",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": true,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "unit-prep-notmap",
+      "target": {
+       "kind": "unit",
+       "prepMapChar": true,
+       "unit": {
+        "kind": "token",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "token",
+       "token": {
+        "tokenId": "t1",
+        "kind": "summon",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": true,
+      "pieces": {},
+      "field": {},
+      "snapshot": null,
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "dir-live",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {
+       "dir": "up"
+      },
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "dir-unit",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "down",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {
+       "dir": "nope"
+      },
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "dir-facing-left",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "facing": -1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "dir-facing-right",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "token-variant",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "token",
+       "token": {
+        "tokenId": "t1",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ]
+        ],
+        "variants": {
+         "p1": {
+          "rangeGrid": [
+           [
+            1,
+            0
+           ]
+          ]
+         }
+        }
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "standin",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "standIn": {
+        "standInFor": "c1",
+        "rangeGrid": [
+         [
+          0,
+          3
+         ]
+        ]
+       }
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "live-range",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "ownerId": "p1"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {
+       "range": [
+        [
+         9,
+         9
+        ],
+        [
+         8,
+         8
+        ]
+       ]
+      },
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "empty-grid",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c2",
+        "rangeGrid": []
+       }
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "record-null",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess"
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {},
+      "loadout": null,
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     },
+     {
+      "name": "diy-loadout",
+      "target": {
+       "kind": "unit",
+       "unit": {
+        "kind": "op",
+        "side": "ally",
+        "deployed": true,
+        "alive": true,
+        "x": 3,
+        "y": 4,
+        "dir": "UP",
+        "facing": 1
+       }
+      },
+      "detail": {
+       "type": "chess",
+       "chess": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "diy": true
+      },
+      "showPrep": false,
+      "pieces": {},
+      "field": {},
+      "snapshot": [
+       0,
+       5,
+       6,
+       10
+      ],
+      "live": {},
+      "loadout": {
+       "c1": {
+        "skill": 1
+       }
+      },
+      "chessMap": {
+       "c1": {
+        "chessId": "c1",
+        "name": "A",
+        "rangeGrid": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "c2": {
+        "chessId": "c2",
+        "name": "B",
+        "rangeGrid": [
+         [
+          0,
+          2
+         ]
+        ]
+       }
+      },
+      "backups": {}
+     }
+    ]
+   },
+   "out": "{\"cases\":[{\"got\":null,\"name\":\"detail-missing\"},{\"got\":null,\"name\":\"detail-other\"},{\"got\":{\"col\":0x4010000000000000,\"dir\":\"DOWN\",\"grid\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0x4008000000000000},\"name\":\"piece-prep\"},{\"got\":null,\"name\":\"piece-no-prep\"},{\"got\":null,\"name\":\"piece-bench\"},{\"got\":null,\"name\":\"piece-missing\"},{\"got\":null,\"name\":\"unit-no-snapshot\"},{\"got\":{\"col\":0x4014000000000000,\"dir\":\"UP\",\"grid\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0x4018000000000000},\"name\":\"unit-snapshot\"},{\"got\":{\"col\":0x4008000000000000,\"dir\":\"UP\",\"grid\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0x4010000000000000},\"name\":\"unit-prep-field\"},{\"got\":null,\"name\":\"unit-zero-count\"},{\"got\":{\"col\":0x4008000000000000,\"dir\":\"UP\",\"grid\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0xbff0000000000000},\"name\":\"unit-round\"},{\"got\":null,\"name\":\"unit-nan\"},{\"got\":null,\"name\":\"unit-enemy\"},{\"got\":null,\"name\":\"unit-device\"},{\"got\":null,\"name\":\"unit-bench-area\"},{\"got\":{\"col\":0x4008000000000000,\"dir\":\"UP\",\"grid\":[[0x0000000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0x4010000000000000},\"name\":\"unit-prep-token\"},{\"got\":null,\"name\":\"unit-prep-notmap\"},{\"got\":{\"col\":0x4014000000000000,\"dir\":\"UP\",\"grid\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0x4018000000000000},\"name\":\"dir-live\"},{\"got\":{\"col\":0x4014000000000000,\"dir\":\"DOWN\",\"grid\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0x4018000000000000},\"name\":\"dir-unit\"},{\"got\":{\"col\":0x4014000000000000,\"dir\":\"LEFT\",\"grid\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0x4018000000000000},\"name\":\"dir-facing-left\"},{\"got\":{\"col\":0x4014000000000000,\"dir\":\"RIGHT\",\"grid\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0x4018000000000000},\"name\":\"dir-facing-right\"},{\"got\":{\"col\":0x4014000000000000,\"dir\":\"UP\",\"grid\":[[0x3ff0000000000000,0x0000000000000000]],\"healing\":false,\"row\":0x4018000000000000},\"name\":\"token-variant\"},{\"got\":{\"col\":0x4014000000000000,\"dir\":\"UP\",\"grid\":[[0x0000000000000000,0x4008000000000000]],\"healing\":false,\"row\":0x4018000000000000},\"name\":\"standin\"},{\"got\":{\"col\":0x4014000000000000,\"dir\":\"UP\",\"grid\":[[0x4022000000000000,0x4022000000000000],[0x4020000000000000,0x4020000000000000]],\"healing\":false,\"row\":0x4018000000000000},\"name\":\"live-range\"},{\"got\":null,\"name\":\"empty-grid\"},{\"got\":null,\"name\":\"record-null\"},{\"got\":{\"col\":0x4014000000000000,\"dir\":\"UP\",\"grid\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x3ff0000000000000]],\"healing\":false,\"row\":0x4018000000000000},\"name\":\"diy-loadout\"}]}"
+  }
+ ]
+}

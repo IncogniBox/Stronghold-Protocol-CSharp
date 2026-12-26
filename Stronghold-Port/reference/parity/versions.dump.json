@@ -1,0 +1,169 @@
+{
+ "items": [
+  {
+   "name": "constants",
+   "want": "{\"DEFAULT\":\"act2autochess\",\"LOBBY_DEFAULT\":\"act3autochess@V3_1_1\"}"
+  },
+  {
+   "name": "table",
+   "want": "[{\"dir\":\"\",\"family\":\"covenant\",\"id\":\"act2autochess\",\"label\":\"第二期下半\",\"roomModes\":[\"solo\",\"coop\"],\"season\":\"act2autochess\"},{\"dir\":\"versions/act2autochess-v2_1/\",\"family\":\"covenant\",\"id\":\"act2autochess@V2_1\",\"label\":\"第二期上半\",\"roomModes\":[\"solo\",\"coop\"],\"season\":\"act2autochess\"},{\"dir\":\"versions/act1autochess/\",\"family\":\"covenant\",\"id\":\"act1autochess\",\"label\":\"第一期下半\",\"roomModes\":[\"solo\",\"coop\"],\"season\":\"act1autochess\"},{\"dir\":\"versions/act1autochess-v1_1/\",\"family\":\"covenant\",\"id\":\"act1autochess@V1_1\",\"label\":\"第一期上半\",\"roomModes\":[\"solo\",\"coop\"],\"season\":\"act1autochess\"},{\"dir\":\"versions/act3autochess-v3_1/\",\"family\":\"regulation\",\"id\":\"act3autochess@V3_1\",\"label\":\"第三期上半\",\"roomModes\":[\"solo\",\"coop\"],\"season\":\"act3autochess\"},{\"dir\":\"versions/act3autochess-v3_1_1/\",\"family\":\"regulation\",\"id\":\"act3autochess@V3_1_1\",\"label\":\"第三期下半\",\"roomModes\":[\"solo\",\"coop\"],\"season\":\"act3autochess\"},{\"dir\":\"versions/stardust-1/\",\"family\":\"regulation\",\"id\":\"act3autochess@V3_1_stardust\",\"label\":\"规程·序列Ⅰ（重返星尘）\",\"roomModes\":[\"solo\",\"coop\"],\"season\":\"act3autochess\"}]"
+  },
+  {
+   "name": "byId.act2autochess",
+   "want": "\"act2autochess\""
+  },
+  {
+   "name": "slug.act2autochess",
+   "want": "\"act2autochess\""
+  },
+  {
+   "name": "byId.act2autochess@V2_1",
+   "want": "\"act2autochess@V2_1\""
+  },
+  {
+   "name": "slug.act2autochess@V2_1",
+   "want": "\"act2autochess-v2_1\""
+  },
+  {
+   "name": "byId.act1autochess",
+   "want": "\"act1autochess\""
+  },
+  {
+   "name": "slug.act1autochess",
+   "want": "\"act1autochess\""
+  },
+  {
+   "name": "byId.act1autochess@V1_1",
+   "want": "\"act1autochess@V1_1\""
+  },
+  {
+   "name": "slug.act1autochess@V1_1",
+   "want": "\"act1autochess-v1_1\""
+  },
+  {
+   "name": "byId.act3autochess@V3_1",
+   "want": "\"act3autochess@V3_1\""
+  },
+  {
+   "name": "slug.act3autochess@V3_1",
+   "want": "\"act3autochess-v3_1\""
+  },
+  {
+   "name": "byId.act3autochess@V3_1_1",
+   "want": "\"act3autochess@V3_1_1\""
+  },
+  {
+   "name": "slug.act3autochess@V3_1_1",
+   "want": "\"act3autochess-v3_1_1\""
+  },
+  {
+   "name": "byId.act3autochess@V3_1_stardust",
+   "want": "\"act3autochess@V3_1_stardust\""
+  },
+  {
+   "name": "slug.act3autochess@V3_1_stardust",
+   "want": "\"stardust-1\""
+  },
+  {
+   "name": "byId.unknown",
+   "want": "null"
+  },
+  {
+   "name": "byId.null",
+   "want": "null"
+  },
+  {
+   "name": "byId.number",
+   "want": "null"
+  },
+  {
+   "name": "ofData.null",
+   "want": "\"act2autochess\""
+  },
+  {
+   "name": "ofData.empty",
+   "want": "\"act2autochess\""
+  },
+  {
+   "name": "ofData.noconfig",
+   "want": "\"act2autochess\""
+  },
+  {
+   "name": "ofData.noversion",
+   "want": "\"act2autochess\""
+  },
+  {
+   "name": "ofData.act1",
+   "want": "\"act1autochess\""
+  },
+  {
+   "name": "ofData.sub",
+   "want": "\"act1autochess@V1_1\""
+  },
+  {
+   "name": "ofData.nonstring",
+   "want": "\"act2autochess\""
+  },
+  {
+   "name": "mode.solo.FUNNY",
+   "want": "\"mode_single_funny\""
+  },
+  {
+   "name": "mode.solo.NORMAL",
+   "want": "\"mode_single_normal\""
+  },
+  {
+   "name": "mode.solo.HARD",
+   "want": "\"mode_single_hard\""
+  },
+  {
+   "name": "mode.solo.ABYSS",
+   "want": "\"mode_single_abyss\""
+  },
+  {
+   "name": "mode.coop.HARD",
+   "want": "\"mode_multi_hard\""
+  },
+  {
+   "name": "mode.solo.modeId",
+   "want": "\"mode_single_normal\""
+  },
+  {
+   "name": "mode.coop.modeId",
+   "want": "\"mode_multi_abyss\""
+  },
+  {
+   "name": "mode.solo.nonsense",
+   "want": "null"
+  },
+  {
+   "name": "mode.solo.number",
+   "want": "null"
+  },
+  {
+   "name": "ladder.NORMAL",
+   "want": "\"mode_single_n2\""
+  },
+  {
+   "name": "ladder.HARD",
+   "want": "null"
+  },
+  {
+   "name": "ladder.FUNNY",
+   "want": "\"mode_single_funny\""
+  },
+  {
+   "name": "ladder.coopHARD",
+   "want": "\"mode_multi_hard\""
+  },
+  {
+   "name": "ladder.coopEASY",
+   "want": "\"mode_multi_easy\""
+  },
+  {
+   "name": "ladder.coopABYSS",
+   "want": "null"
+  }
+ ],
+ "probes": []
+}

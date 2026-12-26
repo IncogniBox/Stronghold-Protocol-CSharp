@@ -1,0 +1,19 @@
+{
+ "checks": [
+  {
+   "name": "settingsui",
+   "spec": {
+    "names": [
+     "quality",
+     "officialFx",
+     "textScales",
+     "voiceLangTags",
+     "hotkeyNames",
+     "issuesUrl",
+     "diagNotes"
+    ]
+   },
+   "out": "{\"diagNotes\":{\"copied\":\"已复制诊断信息，可以粘贴到 GitHub issue 中\",\"refused\":\"无法写入剪贴板，请手动复制下面的内容\"},\"hotkeyNames\":{\"buy\":\"购买鼠标指向的商品\",\"freeze\":\"冻结 / 解冻商店\",\"levelUp\":\"升级调度中心\",\"ready\":\"准备就绪 / 暂停（独立模拟）\",\"refresh\":\"刷新商店\",\"retreat\":\"撤退干员（选中优先）\",\"sell\":\"出售干员（选中优先）\"},\"issuesUrl\":\"https://github.com/sganggs/Stronghold-Protocol/issues\",\"officialFx\":[[\"off\",\"关\"],[\"lite\",\"精简\"],[\"full\",\"完整\"]],\"quality\":[[\"low\",\"低\"],[\"medium\",\"中\"],[\"high\",\"高\"]],\"textScales\":[[\"sm\",\"小\"],[\"md\",\"中\"],[\"lg\",\"大\"],[\"xl\",\"特大\"]],\"voiceLangTags\":{\"cn\":\"zh\",\"en\":\"en\",\"jp\":\"ja\",\"kr\":\"ko\"}}"
+  }
+ ]
+}

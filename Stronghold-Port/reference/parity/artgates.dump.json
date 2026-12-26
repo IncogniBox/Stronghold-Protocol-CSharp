@@ -1,0 +1,162 @@
+{
+ "checks": [
+  {
+   "name": "artgates",
+   "spec": {
+    "bossAssets": {
+     "ui": {
+      "settle/round_info_boss_icon": "/u/0.png",
+      "settle/round_info_boss_icon_sp": "/u/1.png",
+      "settle/round_info_boss_complete": "/u/2.png",
+      "settle/round_info_boss_complete_sp": "/u/3.png",
+      "settle/settlemen_personal_fail": "/u/4.png",
+      "hudPanel/icon_hp": "/u/5.png",
+      "hudPanel/icon_warn": "/u/6.png"
+     }
+    },
+    "bossMissingAssets": {
+     "ui": {
+      "settle/round_info_boss_icon": "/u/0.png",
+      "settle/round_info_boss_icon_sp": "/u/1.png",
+      "settle/round_info_boss_complete": "/u/2.png",
+      "settle/round_info_boss_complete_sp": "/u/3.png",
+      "settle/settlemen_personal_fail": "/u/4.png",
+      "hudPanel/icon_hp": "/u/5.png"
+     }
+    },
+    "bootAssets": {
+     "ui": {
+      "battleReady/rhodes": "/u/0.png",
+      "battleReady/bg_terrain": "/u/1.png",
+      "battleReady/bg_mountain1": "/u/2.png",
+      "battleReady/bg_mountain2": "/u/3.png",
+      "battleReady/bg_ring": "/u/4.png",
+      "settle/common_logo": "/u/5.png",
+      "battleReady/rhodes_outline": "/u/6.png",
+      "roundStartDialog/round_emoji_head": "/u/7.png"
+     }
+    },
+    "bootMissingAssets": {
+     "ui": {
+      "battleReady/rhodes": "/u/0.png",
+      "battleReady/bg_terrain": "/u/1.png",
+      "battleReady/bg_mountain1": "/u/2.png",
+      "battleReady/bg_mountain2": "/u/3.png",
+      "battleReady/bg_ring": "/u/4.png",
+      "settle/common_logo": "/u/5.png",
+      "battleReady/rhodes_outline": "/u/6.png"
+     }
+    },
+    "downedAssets": {
+     "ui": {
+      "settle/settlemen_personal_fail": "/u/0.png"
+     }
+    },
+    "downedNoneAssets": {
+     "ui": {}
+    },
+    "hdFull": {
+     "icon_boss_normal_white": "/h/0.png",
+     "boss_sp_icon": "/h/1.png"
+    },
+    "hdMissing": {
+     "icon_boss_normal_white": "/h/0.png"
+    },
+    "bossPasses": [
+     {
+      "hasImage": true,
+      "events": [
+       "load",
+       "load",
+       "load",
+       "load",
+       "load",
+       "load",
+       "load"
+      ]
+     },
+     {
+      "hasImage": true,
+      "events": [
+       "load",
+       "load",
+       "load",
+       "load",
+       "load",
+       "load",
+       "error",
+       "load"
+      ]
+     },
+     {
+      "hasImage": true,
+      "events": []
+     },
+     {
+      "hasImage": false,
+      "events": []
+     }
+    ],
+    "downedPasses": [
+     {
+      "hasImage": true,
+      "events": [
+       "load"
+      ]
+     },
+     {
+      "hasImage": true,
+      "events": [
+       "error"
+      ]
+     },
+     {
+      "hasImage": true,
+      "events": []
+     },
+     {
+      "hasImage": false,
+      "events": []
+     }
+    ],
+    "bootPasses": [
+     {
+      "hasImage": true,
+      "events": [
+       "load",
+       "load",
+       "load",
+       "load",
+       "load",
+       "load",
+       "load",
+       "load"
+      ]
+     },
+     {
+      "hasImage": true,
+      "events": [
+       "load",
+       "load",
+       "load",
+       "load",
+       "load",
+       "error",
+       "load",
+       "load"
+      ]
+     },
+     {
+      "hasImage": true,
+      "events": []
+     },
+     {
+      "hasImage": false,
+      "events": []
+     }
+    ]
+   },
+   "out": "{\"boot\":[[false,false,false,false,false,false,false,false,true],[false,false,false,false,false,false,false,false,false],[false],[false]],\"bootArt\":[\"battleReady/rhodes\",\"battleReady/bg_terrain\",\"battleReady/bg_mountain1\",\"battleReady/bg_mountain2\",\"battleReady/bg_ring\",\"settle/common_logo\",\"battleReady/rhodes_outline\",\"roundStartDialog/round_emoji_head\"],\"bootMissing\":[false],\"boss\":[[false,false,false,false,false,false,false,true],[false,false,false,false,false,false,false,false],[false],[false]],\"bossArt\":[\"settle/round_info_boss_icon\",\"settle/round_info_boss_icon_sp\",\"settle/round_info_boss_complete\",\"settle/round_info_boss_complete_sp\",\"settle/settlemen_personal_fail\",\"hudPanel/icon_hp\",\"hudPanel/icon_warn\"],\"bossMissing\":[false,false,false,false],\"downed\":[[false,true],[false,false],[false],[false]],\"downedMissing\":[false],\"hd\":[[false,false,true],[false,false]],\"hdCrests\":{\"core\":\"boss_sp_icon\",\"leader\":\"icon_boss_normal_white\"},\"mapKey\":\"settle/settlemen_personal_fail\"}"
+  }
+ ]
+}

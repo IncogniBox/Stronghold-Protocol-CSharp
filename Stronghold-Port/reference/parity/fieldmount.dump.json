@@ -1,0 +1,272 @@
+{
+ "checks": [
+  {
+   "name": "fieldmount",
+   "spec": {
+    "renderCases": [
+     [
+      "",
+      null
+     ],
+     [
+      "?render=engine",
+      null
+     ],
+     [
+      "?render=fallback",
+      null
+     ],
+     [
+      "?render=engine&a=1",
+      null
+     ],
+     [
+      "a=1&render=fallback",
+      null
+     ],
+     [
+      "?render=x",
+      null
+     ],
+     [
+      "?render=x",
+      "fallback"
+     ],
+     [
+      "",
+      "fallback"
+     ],
+     [
+      null,
+      "engine"
+     ],
+     [
+      "?render=ENGINE",
+      null
+     ],
+     [
+      "?render=engine+",
+      null
+     ],
+     [
+      "?render=%65ngine",
+      null
+     ],
+     [
+      "?render",
+      null
+     ],
+     [
+      "?render=engine&render=fallback",
+      null
+     ]
+    ],
+    "guardCalls": {
+     "full": [
+      [
+       "setStage",
+       [
+        {
+         "id": 1
+        }
+       ]
+      ],
+      [
+       "resize",
+       []
+      ],
+      [
+       "on",
+       [
+        "evt",
+        "fn"
+       ]
+      ],
+      [
+       "pieceScreenRect",
+       [
+        7
+       ]
+      ],
+      [
+       "tileScreen",
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       "off",
+       [
+        "evt",
+        "fn"
+       ]
+      ],
+      [
+       "notWrapped",
+       []
+      ]
+     ],
+     "empty": [
+      [
+       "setStage",
+       []
+      ],
+      [
+       "on",
+       [
+        "x"
+       ]
+      ],
+      [
+       "off",
+       [
+        "a",
+        "b"
+       ]
+      ]
+     ],
+     "throwing": [
+      [
+       "setStage",
+       []
+      ],
+      [
+       "setStage",
+       []
+      ],
+      [
+       "on",
+       [
+        "e",
+        "f"
+       ]
+      ],
+      [
+       "resize",
+       []
+      ]
+     ],
+     "onNull": [
+      [
+       "on",
+       [
+        "e1",
+        "f1"
+       ]
+      ],
+      [
+       "on",
+       [
+        "e2",
+        "f2"
+       ]
+      ]
+     ],
+     "onNoOff": [
+      [
+       "on",
+       [
+        "e",
+        "f"
+       ]
+      ]
+     ],
+     "async": [
+      [
+       "pushEvents",
+       [
+        {
+         "ev": []
+        }
+       ]
+      ],
+      [
+       "pushEvents",
+       []
+      ],
+      [
+       "resize",
+       []
+      ]
+     ]
+    },
+    "seedCases": [
+     {
+      "store": true,
+      "seed": true,
+      "local": true,
+      "raw": {
+       "assets": "A",
+       "local": "L"
+      },
+      "load": {}
+     },
+     {
+      "store": true,
+      "seed": true,
+      "local": true,
+      "raw": {},
+      "load": {
+       "assets": "A2",
+       "local": "L2"
+      }
+     },
+     {
+      "store": true,
+      "seed": true,
+      "local": true,
+      "raw": {
+       "assets": ""
+      },
+      "load": {
+       "assets": "A3",
+       "local": null
+      }
+     },
+     {
+      "store": true,
+      "seed": true,
+      "local": true,
+      "raw": {},
+      "load": {
+       "assets": "reject",
+       "local": "L4"
+      }
+     },
+     {
+      "store": true,
+      "seed": false,
+      "local": true,
+      "raw": {},
+      "load": {
+       "local": "L5"
+      }
+     },
+     {
+      "store": false,
+      "seed": true,
+      "local": true,
+      "raw": {
+       "assets": "A"
+      },
+      "load": {}
+     },
+     {
+      "store": true,
+      "seed": true,
+      "local": true,
+      "raw": {
+       "assets": 0,
+       "local": false
+      },
+      "load": {
+       "assets": "A6"
+      }
+     }
+    ]
+   },
+   "out": "{\"guards\":[{\"calls\":[{\"method\":\"setStage\",\"out\":\"setStage\"},{\"method\":\"resize\",\"out\":\"resize\"},{\"method\":\"on\",\"out\":\"unsub\"},{\"method\":\"pieceScreenRect\",\"out\":{\"x\":0x3ff0000000000000,\"y\":0x4000000000000000}},{\"method\":\"tileScreen\",\"out\":\"tileScreen\"},{\"method\":\"off\",\"out\":null},{\"method\":\"notWrapped\",\"out\":\"absent\"}],\"kind\":\"engine\",\"offCalls\":[[\"evt\",\"fn\"]],\"rawSame\":true,\"subInvokes\":[\"full\"],\"warns\":[]},{\"calls\":[{\"method\":\"setStage\",\"out\":null},{\"method\":\"on\",\"out\":\"unsub\"},{\"method\":\"off\",\"out\":null}],\"kind\":\"engine\",\"offCalls\":[],\"rawSame\":true,\"subInvokes\":[],\"warns\":[]},{\"calls\":[{\"method\":\"setStage\",\"out\":null},{\"method\":\"setStage\",\"out\":null},{\"method\":\"on\",\"out\":\"unsub\"},{\"method\":\"resize\",\"out\":\"resize\"}],\"kind\":\"engine\",\"offCalls\":[],\"rawSame\":true,\"subInvokes\":[],\"warns\":[\"[field] engine view setStage failed\",\"[field] engine view on failed\"]},{\"calls\":[{\"method\":\"on\",\"out\":\"unsub\"},{\"method\":\"on\",\"out\":\"unsub\"}],\"kind\":\"engine\",\"offCalls\":[[\"e1\",\"f1\"],[\"e2\",\"f2\"]],\"rawSame\":true,\"subInvokes\":[],\"warns\":[]},{\"calls\":[{\"method\":\"on\",\"out\":\"unsub\"}],\"kind\":\"engine\",\"offCalls\":[],\"rawSame\":true,\"subInvokes\":[],\"warns\":[]},{\"calls\":[{\"method\":\"pushEvents\",\"out\":\"task\"},{\"method\":\"pushEvents\",\"out\":\"task\"},{\"method\":\"resize\",\"out\":\"task\"}],\"kind\":\"engine\",\"offCalls\":[],\"rawSame\":true,\"subInvokes\":[],\"warns\":[\"[field] pushEvents failed\"]}],\"render\":[\"auto\",\"engine\",\"fallback\",\"engine\",\"fallback\",\"auto\",\"fallback\",\"fallback\",\"auto\",\"auto\",\"auto\",\"engine\",\"auto\",\"engine\"],\"seeds\":[{\"loads\":[],\"seeds\":[[\"assets\",\"A\"],[\"local\",\"L\"]]},{\"loads\":[\"assets\",\"local\"],\"seeds\":[[\"assets\",\"A2\"],[\"local\",\"L2\"]]},{\"loads\":[\"assets\",\"local\"],\"seeds\":[[\"assets\",\"A3\"]]},{\"loads\":[\"assets\",\"local\"],\"seeds\":[[\"local\",\"L4\"]]},{\"loads\":[\"local\"],\"seeds\":[[\"local\",\"L5\"]]},{\"loads\":[],\"seeds\":[]},{\"loads\":[\"assets\",\"local\"],\"seeds\":[[\"assets\",\"A6\"]]}]}"
+  }
+ ]
+}

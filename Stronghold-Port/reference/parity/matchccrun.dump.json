@@ -1,0 +1,41 @@
+{
+ "items": [
+  {
+   "name": "spec.err",
+   "want": "{\"fieldId\":null,\"isDead\":true,\"kind\":\"normal\",\"log\":[[\"reportError\",\"battle null construct\",\"createBattleFromSpec: spec required\"]],\"reason\":\"forced\"}"
+  },
+  {
+   "name": "send",
+   "want": "{\"log\":[[\"send\",\"p0\",\"b.start\",\"n:p0\",null],[\"send\",\"p4\",\"b.start\",\"n:p0\",null]],\"p0\":true,\"p1\":false,\"p2\":false,\"p3\":false,\"p4watch\":true,\"p9\":false}"
+  },
+  {
+   "name": "run",
+   "want": "{\"f\":{\"authority\":null,\"doneTimer\":\"t1\",\"endGt\":0x3fb999999999999a,\"hasJob\":false,\"mode\":\"server\",\"result\":{\"perPlayer\":[\"p0\"],\"time\":0x3fb999999999999a},\"resultSource\":\"server\",\"sliceTimer\":null,\"timelineLen\":0x4000000000000000},\"log\":[[\"info\",\"[match R1] n:p0 R3: server takeover from p0 (timeout)\"],[\"send\",\"p0\",\"b.end\",\"n:p0\",\"takeover\"]],\"progressTimer\":\"t2\",\"takeovers\":0x3ff0000000000000,\"timers\":[{\"delay\":0x0000000000000000,\"id\":\"t1\"},{\"delay\":0x408f400000000000,\"id\":\"t2\"}]}"
+  },
+  {
+   "name": "run.boss",
+   "want": "{\"f\":{\"authority\":null,\"doneTimer\":null,\"endGt\":null,\"hasJob\":false,\"mode\":\"server\",\"result\":null,\"resultSource\":null,\"sliceTimer\":null,\"timelineLen\":null},\"log\":[[\"info\",\"[match R1] b1 R3: server takeover from p0 (left)\"],[\"send\",\"p0\",\"b.end\",\"b1\",\"takeover\"],[\"bossServerRun\",\"b1\"]]}"
+  },
+  {
+   "name": "run.slice",
+   "want": "{\"f\":{\"authority\":null,\"doneTimer\":null,\"endGt\":0x3ff5555555555555,\"hasJob\":false,\"mode\":\"server\",\"result\":{\"perPlayer\":[\"p0\"],\"time\":0x3ff5555555555555},\"resultSource\":\"server\",\"sliceTimer\":null,\"timelineLen\":0x4008000000000000},\"fires\":[{\"delay\":0x0000000000000000,\"hasJob\":true,\"id\":\"t1\",\"timelineLen\":0x3ff0000000000000},{\"delay\":0x0000000000000000,\"hasJob\":true,\"id\":\"t3\",\"timelineLen\":0x4000000000000000},{\"delay\":0x0000000000000000,\"hasJob\":false,\"id\":\"t4\",\"timelineLen\":0x4008000000000000},{\"delay\":0x0000000000000000,\"hasJob\":false,\"id\":\"t5\",\"timelineLen\":0x4008000000000000}],\"log\":[[\"info\",\"[match R1] n:p0 R3: server takeover from p0 (no-human)\"],[\"send\",\"p0\",\"b.end\",\"n:p0\",\"takeover\"]],\"takeovers\":0x3ff0000000000000}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "spec.err"
+  },
+  {
+   "name": "send"
+  },
+  {
+   "name": "run"
+  },
+  {
+   "name": "run.boss"
+  },
+  {
+   "name": "run.slice"
+  }
+ ]
+}

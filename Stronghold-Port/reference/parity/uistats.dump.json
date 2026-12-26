@@ -1,0 +1,3777 @@
+{
+ "checks": [
+  {
+   "name": "uistats",
+   "out": "{\"agg\":[{\"bands\":{\"b1\":{\"games\":0x3ff0000000000000,\"wins\":0x0000000000000000},\"b2\":{\"games\":0x3ff0000000000000,\"wins\":0x0000000000000000}},\"bonds\":{},\"byDifficulty\":{\"NORMAL\":{\"games\":0x4000000000000000,\"hiddenCleared\":0x0000000000000000,\"wins\":0x0000000000000000},\"TRAINING\":{\"games\":0x3ff0000000000000,\"hiddenCleared\":0x0000000000000000,\"wins\":0x3ff0000000000000}},\"byMode\":{\"coop\":{\"games\":0x3ff0000000000000,\"hiddenCleared\":0x0000000000000000,\"wins\":0x0000000000000000},\"solo\":{\"games\":0x4000000000000000,\"hiddenCleared\":0x0000000000000000,\"wins\":0x3ff0000000000000}},\"count\":0x4008000000000000,\"duration\":{\"totalMs\":0x409f400000000000},\"excluded\":0x0000000000000000,\"hidden\":{\"cleared\":0x0000000000000000,\"reached\":0x3ff0000000000000},\"maxima\":{\"gold\":0x401c000000000000,\"kills\":0x4010000000000000,\"merges\":0x4000000000000000},\"modded\":0x4000000000000000,\"rounds\":{\"max\":0x4008000000000000,\"total\":0x4014000000000000},\"sums\":{\"gold\":0x401c000000000000,\"merges\":0x4000000000000000},\"test\":0x3ff0000000000000,\"titles\":{\"t2\":{\"count\":0x3ff0000000000000}},\"total\":0x4018000000000000,\"trophies\":0x0000000000000000,\"wins\":0x3ff0000000000000},{\"bands\":{\"b1\":{\"games\":0x4000000000000000,\"wins\":0x3ff0000000000000},\"b2\":{\"games\":0x3ff0000000000000,\"wins\":0x0000000000000000}},\"bonds\":{\"bo1\":{\"games\":0x3ff0000000000000},\"bo2\":{\"games\":0x3ff0000000000000}},\"byDifficulty\":{\"HARD\":{\"games\":0x4000000000000000,\"hiddenCleared\":0x3ff0000000000000,\"wins\":0x4000000000000000},\"NORMAL\":{\"games\":0x4000000000000000,\"hiddenCleared\":0x0000000000000000,\"wins\":0x0000000000000000},\"TRAINING\":{\"games\":0x3ff0000000000000,\"hiddenCleared\":0x0000000000000000,\"wins\":0x3ff0000000000000}},\"byMode\":{\"coop\":{\"games\":0x4008000000000000,\"hiddenCleared\":0x3ff0000000000000,\"wins\":0x4000000000000000},\"solo\":{\"games\":0x4000000000000000,\"hiddenCleared\":0x0000000000000000,\"wins\":0x3ff0000000000000}},\"count\":0x4014000000000000,\"duration\":{\"totalMs\":0x40ab580000000000},\"excluded\":0x0000000000000000,\"hidden\":{\"cleared\":0x3ff0000000000000,\"reached\":0x4000000000000000},\"maxima\":{\"gold\":0x4024000000000000,\"kills\":0x4010000000000000,\"merges\":0x4000000000000000},\"modded\":0x0000000000000000,\"rounds\":{\"max\":0x4014000000000000,\"total\":0x4028000000000000},\"sums\":{\"dmgDealt\":0x4059000000000000,\"gold\":0x4032000000000000,\"kills\":0x4000000000000000,\"leaks\":0x3ff0000000000000,\"merges\":0x4000000000000000},\"test\":0x3ff0000000000000,\"titles\":{\"t1\":{\"count\":0x3ff0000000000000},\"t2\":{\"count\":0x3ff0000000000000}},\"total\":0x4018000000000000,\"trophies\":0x4008000000000000,\"wins\":0x4008000000000000}],\"appendRes\":[{\"added\":true,\"stats\":{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"n\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4024000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000}},{\"added\":false,\"stats\":{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4000000000000000}},{\"added\":false,\"stats\":{\"records\":[],\"v\":0x4000000000000000}},{\"added\":false,\"stats\":{\"records\":[],\"v\":0x4000000000000000}},{\"added\":false,\"stats\":{\"records\":[],\"v\":0x4000000000000000}}],\"badges\":[\"b2\",\"b1\"],\"bondMember\":[[{\"bonds\":[\"bo1\"],\"charId\":\"b\",\"chessId\":\"c2\",\"shopSortId\":0x4008000000000000,\"tier\":0x3ff0000000000000},{\"bonds\":[\"bo1\"],\"charId\":\"a\",\"chessId\":\"c1\",\"shopSortId\":0x4022000000000000,\"tier\":0x3ff0000000000000},{\"bonds\":[\"bo1\"],\"charId\":\"a\",\"chessId\":\"c3\",\"shopSortId\":0x4014000000000000,\"tier\":0x4000000000000000}],[{\"bonds\":[\"bo2\"],\"charId\":\"c\",\"chessId\":\"c5\",\"tier\":0x0000000000000000}],[],[]],\"build\":[{\"bossId\":\"boss\",\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"HARD\",\"durationMs\":0x40c1940000000000,\"end\":\"settled\",\"hiddenBossId\":\"hb\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.ecffbc6e\",\"lastRound\":0x4014000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":true,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[{\"golden\":false,\"id\":\"op1\",\"items\":[],\"tier\":0x4000000000000000}],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4014000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":\"complete\",\"roomMode\":\"coop\",\"roundsPassed\":0x4010000000000000,\"seed\":0x401c000000000000,\"selfId\":\"p1\",\"stageId\":\"st\",\"t\":0x4278bcfe56800000,\"teamLp\":0x4000000000000000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"bossId\":\"boss\",\"content\":null,\"difficulty\":\"HARD\",\"durationMs\":0x40c1940000000000,\"end\":\"settled\",\"hiddenBossId\":\"hb\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.ecffbc6e\",\"lastRound\":0x4014000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":true,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[{\"golden\":false,\"id\":\"op1\",\"items\":[],\"tier\":0x4000000000000000}],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4014000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":\"complete\",\"roomMode\":\"coop\",\"roundsPassed\":0x4010000000000000,\"seed\":0x401c000000000000,\"selfId\":\"p1\",\"stageId\":\"st\",\"t\":0x4014000000000000,\"teamLp\":0x4000000000000000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},null,null,null,null],\"cleared\":[0x4000000000000000,0x4008000000000000,0x0000000000000000,0x4010000000000000,0x0000000000000000],\"compact\":[{\"compact\":true,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":false,\"bandId\":\"band_x\",\"creditedKills\":0x401c000000000000,\"eliminatedRound\":0x4008000000000000,\"left\":true,\"playerId\":\"p1\",\"reward\":0x4008000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x3ff0000000000000,\"stats\":{\"gold\":0x4024000000000000,\"kills\":0x4000000000000000,\"longKey\":0x3ff0000000000000},\"title\":{\"id\":\"t1\"},\"trophies\":0x4000000000000000,\"usedBondIds\":[\"b1\",\"b3\"],\"victory\":true}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"selfId\":\"p1\",\"t\":0x4278bcfe56800000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"compact\":true,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"c.917f11e5\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":false,\"bandId\":\"band_x\",\"creditedKills\":0x401c000000000000,\"eliminatedRound\":0x4008000000000000,\"left\":true,\"playerId\":\"p1\",\"reward\":0x4008000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x3ff0000000000000,\"stats\":{\"gold\":0x4024000000000000,\"kills\":0x4000000000000000,\"longKey\":0x3ff0000000000000},\"title\":{\"id\":\"t1\"},\"trophies\":0x4000000000000000,\"usedBondIds\":[\"b1\",\"b3\"],\"victory\":true}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"selfId\":\"p1\",\"t\":0x4278bcfe56800000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"compact\":true,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"quit\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":null,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"selfId\":\"p1\",\"t\":0x4278bcfe56800000,\"v\":0x4008000000000000,\"victory\":true},{\"compact\":true,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"selfId\":\"p1\",\"t\":0x4278bcfe56800000,\"test\":true,\"testActions\":0x4028000000000000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"compact\":true,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"selfId\":\"p1\",\"t\":0x4278bcfe56800000,\"test\":true,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"compact\":true,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"selfId\":\"p1\",\"t\":0x4278bcfe56800000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"compact\":true,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"selfId\":\"p1\",\"t\":0x4278bcfe56800000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"}],\"content\":[null,null,{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},null,null,{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[\"a@1\",\"b@2\",\"c@?\"]},{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[\"yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\"]},{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[\"p0@1\",\"p1@1\",\"p2@1\",\"p3@1\",\"p4@1\",\"p5@1\",\"p6@1\",\"p7@1\",\"p8@1\",\"p9@1\",\"p10@1\",\"p11@1\",\"p12@1\",\"p13@1\",\"p14@1\",\"p15@1\",\"p16@1\",\"p17@1\",\"p18@1\",\"p19@1\",\"p20@1\",\"p21@1\",\"p22@1\",\"p23@1\",\"p24@1\",\"p25@1\",\"p26@1\",\"p27@1\",\"p28@1\",\"p29@1\",\"p30@1\",\"p31@1\"]}],\"counts\":[false,true,false,false,true,true,false,false],\"exportRes\":{\"app\":\"stronghold-protocol\",\"exportedAt\":\"2026-01-02T03:04:05.000Z\",\"kind\":\"local-stats\",\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"s0\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x0000000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"s1\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x3ff0000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x3ff0000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"s2\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4000000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000},\"fit\":[[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f400000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g0\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x0000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x0000000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x4059000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f480000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g1\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x3ff0000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x3ff0000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x3ff0000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x3ff0000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x4059400000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f500000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g2\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x4000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4000000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x4000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x4059800000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f580000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g3\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x4008000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4008000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x4008000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x4059c00000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f600000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g4\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x4010000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4010000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x4010000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405a000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f680000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g5\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x4014000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4014000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405a400000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f700000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g6\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x4018000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x3ff0000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4018000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x3ff0000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405a800000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f780000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g7\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x0000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x401c000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x4000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405ac00000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f800000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g8\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x3ff0000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4020000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x4008000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405b000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f880000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g9\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x4000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4022000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x4010000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405b400000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f900000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g10\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x4008000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4024000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405b800000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f980000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g11\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x4010000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x3ff0000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4026000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x3ff0000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405bc00000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fa00000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g12\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x4014000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4028000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x4000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405c000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fa80000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g13\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x4018000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x402a000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x4008000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405c400000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fb00000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g14\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x0000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x402c000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x4010000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405c800000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fb80000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g15\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x3ff0000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x402e000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405cc00000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fc00000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g16\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x4000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x3ff0000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4030000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x3ff0000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405d000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fc80000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g17\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x4008000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4031000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x4000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405d400000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fd00000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g18\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x4010000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4032000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x4008000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405d800000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fd80000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g19\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x4014000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4033000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x4010000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405dc00000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fe00000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g20\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x4018000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4034000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405e000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408fe80000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g21\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x0000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x3ff0000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4035000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x3ff0000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405e400000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408ff00000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g22\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x3ff0000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4036000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x4000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405e800000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408ff80000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g23\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x4000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4037000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x4008000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405ec00000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x4090000000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g24\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x4008000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4038000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x4010000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405f000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x4090040000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g25\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x4010000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4039000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405f400000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x4090080000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g26\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x4014000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x3ff0000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x403a000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x3ff0000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405f800000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x40900c0000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g27\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x4018000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x403b000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x4000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x405fc00000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x4090100000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g28\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x0000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x403c000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x4008000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x4060000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x4090140000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g29\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b2\",\"layers\":0x3ff0000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x403d000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x4010000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x4060200000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"compact\":true,\"durationMs\":0x4090180000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g30\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x403e000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"usedBondIds\":[\"b0\"],\"victory\":true}],\"roomMode\":\"solo\",\"roundsPassed\":0x0000000000000000,\"selfId\":\"p1\",\"t\":0x4060400000000000,\"v\":0x4008000000000000,\"victory\":true},{\"compact\":true,\"durationMs\":0x40901c0000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g31\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x3ff0000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x403f000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"usedBondIds\":[\"b1\"],\"victory\":false}],\"roomMode\":\"coop\",\"roundsPassed\":0x3ff0000000000000,\"selfId\":\"p1\",\"t\":0x4060600000000000,\"v\":0x4008000000000000,\"victory\":false},{\"compact\":true,\"durationMs\":0x4090200000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g32\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4040000000000000,\"kills\":0x4000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"usedBondIds\":[\"b2\"],\"victory\":true}],\"roomMode\":\"solo\",\"roundsPassed\":0x4000000000000000,\"selfId\":\"p1\",\"t\":0x4060800000000000,\"v\":0x4008000000000000,\"victory\":true},{\"compact\":true,\"durationMs\":0x4090240000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g33\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4040800000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"usedBondIds\":[\"b0\"],\"victory\":false}],\"roomMode\":\"coop\",\"roundsPassed\":0x4008000000000000,\"selfId\":\"p1\",\"t\":0x4060a00000000000,\"v\":0x4008000000000000,\"victory\":false},{\"compact\":true,\"durationMs\":0x4090280000000000,\"end\":\"settled\",\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g34\",\"players\":[{\"alive\":true,\"bandId\":null,\"eliminatedRound\":null,\"left\":false,\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x4041000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"usedBondIds\":[\"b1\"],\"victory\":true}],\"roomMode\":\"solo\",\"roundsPassed\":0x4010000000000000,\"selfId\":\"p1\",\"t\":0x4060c00000000000,\"v\":0x4008000000000000,\"victory\":true}],[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f400000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g0\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b0\",\"layers\":0x0000000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x0000000000000000,\"kills\":0x0000000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"solo\",\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x4059000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":0x408f480000000000,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"g1\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x3ff0000000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x3ff0000000000000,\"seat\":0x0000000000000000,\"stats\":{\"gold\":0x3ff0000000000000,\"kills\":0x3ff0000000000000},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[{\"active\":true,\"bondId\":\"bz\",\"layers\":0x4058c00000000000}],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4008000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":true}],\"reason\":null,\"roomMode\":\"coop\",\"roundsPassed\":0x3ff0000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x4059400000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],[]],\"ids\":[\"r1.ce4f299f\",\"r1.e6b24022\",\"r1.8fdb297c\",\"r1.edf239ca\",\"r1.229ad384\",\"r1.be85899b\"],\"importRes\":[{\"added\":0x3ff0000000000000,\"dropped\":0x0000000000000000,\"name\":\"\",\"skipped\":0x0000000000000000,\"stats\":{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"b\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4022000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000}},{\"error\":\"stats-bad-file\"},{\"added\":0x0000000000000000,\"dropped\":0x0000000000000000,\"name\":\"\",\"skipped\":0x0000000000000000,\"stats\":{\"records\":[],\"v\":0x4008000000000000}},{\"added\":0x0000000000000000,\"dropped\":0x4000000000000000,\"name\":\"\",\"skipped\":0x3ff0000000000000,\"stats\":{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000}},{\"error\":\"stats-bad-file\"},{\"added\":0x3ff0000000000000,\"dropped\":0x0000000000000000,\"name\":\"甲\",\"skipped\":0x0000000000000000,\"stats\":{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"z\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\" 甲  \",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4010000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000}}],\"install\":[{\"active\":true,\"aliveRound\":0x4000000000000000,\"hasStart\":true,\"sawStart\":false,\"test\":false},{\"active\":true,\"aliveRound\":0x4014000000000000,\"hasStart\":true,\"sawStart\":false,\"test\":true},{\"active\":false,\"aliveRound\":0x4014000000000000,\"hasStart\":true,\"sawStart\":false,\"test\":true},{\"active\":false,\"aliveRound\":0x4014000000000000,\"hasStart\":true,\"sawStart\":false,\"test\":true}],\"load\":[{\"res\":{\"damaged\":false,\"dropped\":0x0000000000000000,\"newer\":false,\"records\":[],\"v\":0x4008000000000000},\"stored\":null},{\"res\":{\"damaged\":false,\"dropped\":0x0000000000000000,\"newer\":false,\"records\":[],\"v\":0x4008000000000000},\"stored\":{}},{\"res\":{\"damaged\":false,\"dropped\":0x0000000000000000,\"newer\":false,\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000},\"stored\":{\"sp.pref.stats\":\"{\\\"v\\\":3,\\\"records\\\":[{\\\"id\\\":\\\"a\\\",\\\"v\\\":3,\\\"t\\\":3,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]}]}\"}},{\"res\":{\"damaged\":true,\"dropped\":0x0000000000000000,\"newer\":false,\"records\":[],\"v\":0x4008000000000000},\"stored\":{\"sp.pref.stats.damaged\":\"bad\"}},{\"res\":{\"damaged\":false,\"dropped\":0x0000000000000000,\"newer\":false,\"records\":[],\"v\":0x4008000000000000},\"stored\":{\"sp.pref.stats\":\"{\\\"v\\\":3,\\\"records\\\":[]}\"}},{\"res\":{\"damaged\":false,\"dropped\":0x0000000000000000,\"newer\":false,\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000},\"stored\":{\"sp.pref.stats\":\"{\\\"v\\\":3,\\\"records\\\":[{\\\"id\\\":\\\"a\\\",\\\"v\\\":3,\\\"t\\\":3,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]}]}\"}},{\"res\":{\"damaged\":false,\"dropped\":0x4000000000000000,\"newer\":false,\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"b\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4022000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000},\"stored\":{\"sp.pref.stats\":\"{\\\"v\\\":3,\\\"records\\\":[{\\\"id\\\":\\\"b\\\",\\\"v\\\":3,\\\"t\\\":9,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"a\\\",\\\"v\\\":3,\\\"t\\\":3,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]}]}\"}},{\"res\":{\"damaged\":true,\"dropped\":0x0000000000000000,\"newer\":false,\"records\":[],\"v\":0x4008000000000000},\"stored\":{\"sp.pref.stats\":\"bad\"}},{\"res\":{\"damaged\":false,\"dropped\":0x0000000000000000,\"newer\":false,\"records\":[],\"v\":0x4008000000000000},\"stored\":{\"sp.pref.stats\":\"{\\\"v\\\":2,\\\"records\\\":[]}\"}}],\"merge\":[{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"b\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4022000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000},{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000},{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4008000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000},{\"records\":[],\"v\":0x4008000000000000}],\"mig\":[{\"changed\":false,\"dropped\":0x0000000000000000,\"newer\":false,\"stats\":{\"records\":[],\"v\":0x4008000000000000}},{\"changed\":false,\"dropped\":0x0000000000000000,\"newer\":false,\"stats\":{\"records\":[],\"v\":0x4008000000000000}},{\"changed\":true,\"dropped\":0x0000000000000000,\"newer\":false,\"stats\":{\"records\":[],\"v\":0x4008000000000000}},{\"changed\":true,\"dropped\":0x3ff0000000000000,\"newer\":false,\"stats\":{\"records\":[],\"v\":0x4008000000000000}},{\"changed\":true,\"dropped\":0x0000000000000000,\"newer\":false,\"stats\":{\"records\":[],\"v\":0x4008000000000000}},{\"changed\":true,\"dropped\":0x0000000000000000,\"newer\":false,\"stats\":{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4014000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000}},{\"changed\":true,\"dropped\":0x4010000000000000,\"newer\":false,\"stats\":{\"records\":[{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"b\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4022000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":null,\"difficulty\":null,\"durationMs\":null,\"end\":\"settled\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"a\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":null,\"roomMode\":null,\"roundsPassed\":0x0000000000000000,\"seed\":null,\"selfId\":null,\"stageId\":null,\"t\":0x4014000000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null}],\"v\":0x4008000000000000}}],\"modded\":[false,false,false,true,true,false],\"norm\":[null,null,null,null,{\"bossId\":\"b1\",\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenBossId\":\"h1\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":false,\"bandId\":\"band_x\",\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x4008000000000000},{\"active\":false,\"bondId\":\"b2\",\"layers\":0x3ff0000000000000}],\"creditedKills\":0x401c000000000000,\"eliminatedRound\":0x4008000000000000,\"isBot\":true,\"left\":true,\"lineup\":[{\"golden\":true,\"id\":\"op1\",\"items\":[\"i1\",\"i2\",\"i3\",\"i4\"],\"kind\":\"token\",\"standInFor\":\"op9\",\"tier\":0x4008000000000000},{\"diy\":{\"charId\":\"c9\",\"skillIndex\":0x4000000000000000,\"uniEquipId\":\"u1\"},\"golden\":false,\"id\":\"op2\",\"items\":[],\"tier\":0x0000000000000000}],\"lp\":0x4029000000000000,\"name\":\"甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲\",\"playerId\":\"p1\",\"reward\":0x4008000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x3ff0000000000000,\"stats\":{\"gold\":0x4024000000000000,\"kills\":0x4000000000000000,\"longKey\":0x3ff0000000000000},\"title\":{\"id\":\"t1\"},\"trophies\":0x4000000000000000,\"usedBondIds\":[\"b1\",\"b3\"],\"victory\":true}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"seed\":0x4045000000000000,\"selfId\":\"p1\",\"stageId\":\"s1\",\"t\":0x4278bcfe56800000,\"teamLp\":0x4008000000000000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"bossId\":\"b1\",\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenBossId\":\"h1\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"c.917f11e5\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":false,\"bandId\":\"band_x\",\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x4008000000000000},{\"active\":false,\"bondId\":\"b2\",\"layers\":0x3ff0000000000000}],\"creditedKills\":0x401c000000000000,\"eliminatedRound\":0x4008000000000000,\"isBot\":true,\"left\":true,\"lineup\":[{\"golden\":true,\"id\":\"op1\",\"items\":[\"i1\",\"i2\",\"i3\",\"i4\"],\"kind\":\"token\",\"standInFor\":\"op9\",\"tier\":0x4008000000000000},{\"diy\":{\"charId\":\"c9\",\"skillIndex\":0x4000000000000000,\"uniEquipId\":\"u1\"},\"golden\":false,\"id\":\"op2\",\"items\":[],\"tier\":0x0000000000000000}],\"lp\":0x4029000000000000,\"name\":\"甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲\",\"playerId\":\"p1\",\"reward\":0x4008000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x3ff0000000000000,\"stats\":{\"gold\":0x4024000000000000,\"kills\":0x4000000000000000,\"longKey\":0x3ff0000000000000},\"title\":{\"id\":\"t1\"},\"trophies\":0x4000000000000000,\"usedBondIds\":[\"b1\",\"b3\"],\"victory\":true}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"seed\":0x4045000000000000,\"selfId\":\"p1\",\"stageId\":\"s1\",\"t\":0x4278bcfe56800000,\"teamLp\":0x4008000000000000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"bossId\":\"b1\",\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"quit\",\"hiddenBossId\":\"h1\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":null,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":null,\"roundsPassed\":null,\"seed\":0x4045000000000000,\"selfId\":\"p1\",\"stageId\":\"s1\",\"t\":0x4278bcfe56800000,\"teamLp\":0x4008000000000000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":null},{\"bossId\":\"b1\",\"compact\":true,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenBossId\":\"h1\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"seed\":0x4045000000000000,\"selfId\":\"p1\",\"stageId\":\"s1\",\"t\":0x4278bcfe56800000,\"teamLp\":0x4008000000000000,\"test\":true,\"testActions\":0x4028000000000000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"bossId\":\"b1\",\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenBossId\":\"h1\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"seed\":0x4045000000000000,\"selfId\":\"p1\",\"stageId\":\"s1\",\"t\":0x4278bcfe56800000,\"teamLp\":0x4008000000000000,\"test\":true,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"bossId\":\"b1\",\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenBossId\":\"h1\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p0\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p3\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p4\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false},{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p5\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"seed\":0x4045000000000000,\"selfId\":\"p1\",\"stageId\":\"s1\",\"t\":0x4278bcfe56800000,\"teamLp\":0x4008000000000000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"},{\"bossId\":\"b1\",\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"end\":\"settled\",\"hiddenBossId\":\"h1\",\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"r1.abc\",\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[{\"golden\":false,\"id\":\"o0\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o1\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o2\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o3\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o4\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o5\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o6\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o7\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o8\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o9\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o10\",\"items\":[],\"tier\":0x0000000000000000},{\"golden\":false,\"id\":\"o11\",\"items\":[],\"tier\":0x0000000000000000}],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roomMode\":\"coop\",\"roundsPassed\":0x4014000000000000,\"seed\":0x4045000000000000,\"selfId\":\"p1\",\"stageId\":\"s1\",\"t\":0x4278bcfe56800000,\"teamLp\":0x4008000000000000,\"v\":0x4008000000000000,\"victory\":true,\"vs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"}],\"observe\":[{\"active\":true,\"aliveRound\":0x4008000000000000,\"sawStart\":false,\"startedAt\":0x408f400000000000,\"test\":false},{\"active\":true,\"aliveRound\":0x4018000000000000,\"sawStart\":false,\"startedAt\":0x408f400000000000,\"test\":true},{\"active\":true,\"aliveRound\":0x4010000000000000,\"sawStart\":true,\"startedAt\":0x407f400000000000,\"test\":false},{\"active\":true,\"aliveRound\":0x4000000000000000,\"sawStart\":true,\"startedAt\":0x407f400000000000,\"test\":true},{\"active\":false,\"aliveRound\":0x4000000000000000,\"sawStart\":true,\"startedAt\":0x407f400000000000,\"test\":true},{\"active\":false,\"aliveRound\":0x4000000000000000,\"sawStart\":true,\"startedAt\":0x407f400000000000,\"test\":true},{\"active\":false,\"aliveRound\":0x3ff0000000000000,\"sawStart\":true,\"startedAt\":0x407f400000000000,\"test\":false},{\"active\":false,\"aliveRound\":null,\"sawStart\":false,\"startedAt\":0x0000000000000000,\"test\":false},{\"active\":true,\"aliveRound\":0x0000000000000000,\"sawStart\":true,\"startedAt\":0x409f400000000000,\"test\":false}],\"peak\":[null,{\"id\":\"g1\",\"layers\":0x3ff0000000000000},{\"id\":\"g3\",\"layers\":0x4008000000000000},{\"id\":\"g4\",\"layers\":0x4010000000000000},{\"id\":\"g5\",\"layers\":0x4014000000000000}],\"quit\":[{\"bossId\":\"b\",\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":null,\"durationMs\":0x40bf400000000000,\"end\":\"quit\",\"hiddenBossId\":\"hb\",\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"q.78f1171d\",\"lastRound\":0x4000000000000000,\"modeId\":\"mode_multi_9\",\"players\":[{\"alive\":true,\"bandId\":\"band_a\",\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":true,\"lineup\":[],\"lp\":0x4020000000000000,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"quit\",\"roomMode\":\"coop\",\"roundsPassed\":0x4000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":\"st\",\"t\":0x40c1940000000000,\"teamLp\":0x4010000000000000,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":\"b\",\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":null,\"durationMs\":null,\"end\":\"quit\",\"hiddenBossId\":\"hb\",\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"q.78f1171d\",\"lastRound\":0x4000000000000000,\"modeId\":\"mode_multi_9\",\"players\":[{\"alive\":true,\"bandId\":\"band_a\",\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":true,\"lineup\":[],\"lp\":0x4020000000000000,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"quit\",\"roomMode\":\"coop\",\"roundsPassed\":0x4000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":\"st\",\"t\":0x40c1940000000000,\"teamLp\":0x4010000000000000,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":null,\"durationMs\":0x40bf400000000000,\"end\":\"quit\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"id\":\"q.cfd82959\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":false,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":0x4008000000000000,\"isBot\":false,\"left\":true,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"quit\",\"roomMode\":\"coop\",\"roundsPassed\":0x4000000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x40c1940000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},{\"bossId\":null,\"content\":{\"cs\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"plugins\":[]},\"difficulty\":null,\"durationMs\":0x40bf400000000000,\"end\":\"quit\",\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":true,\"id\":\"q.cfd82959\",\"lastRound\":null,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":true,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"quit\",\"roomMode\":\"coop\",\"roundsPassed\":0x4010000000000000,\"seed\":null,\"selfId\":\"p1\",\"stageId\":null,\"t\":0x40c1940000000000,\"teamLp\":null,\"v\":0x4008000000000000,\"victory\":false,\"vs\":null},null,null,null],\"result\":[{\"bossId\":\"b1\",\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"hiddenBossId\":\"h1\",\"hiddenCleared\":false,\"hiddenReached\":true,\"lastRound\":0x401a000000000000,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":false,\"bandId\":\"band_x\",\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"layers\":0x4008000000000000},{\"active\":false,\"bondId\":\"b2\",\"layers\":0x3ff0000000000000}],\"creditedKills\":0x401c000000000000,\"eliminatedRound\":0x4008000000000000,\"isBot\":true,\"left\":true,\"lineup\":[{\"golden\":true,\"id\":\"op1\",\"items\":[\"i1\",\"i2\",\"i3\",\"i4\"],\"kind\":\"token\",\"standInFor\":\"op9\",\"tier\":0x4008000000000000},{\"diy\":{\"charId\":\"c9\",\"skillIndex\":0x4000000000000000,\"uniEquipId\":\"u1\"},\"golden\":false,\"id\":\"op2\",\"items\":[],\"tier\":0x0000000000000000}],\"lp\":0x4029000000000000,\"name\":\"甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲\",\"playerId\":\"p1\",\"reward\":0x4008000000000000,\"roundsPassed\":0x4010000000000000,\"seat\":0x3ff0000000000000,\"stats\":{\"gold\":0x4024000000000000,\"kills\":0x4000000000000000,\"longKey\":0x3ff0000000000000},\"title\":{\"id\":\"t1\"},\"trophies\":0x4000000000000000,\"usedBondIds\":[\"b1\",\"b3\"],\"victory\":true}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roundsPassed\":0x4014000000000000,\"seed\":0x4045000000000000,\"teamLp\":0x4008000000000000,\"victory\":true},null,null,null,{\"bossId\":\"b1\",\"difficulty\":\"NORMALNORMALNORMALNORMAL\",\"durationMs\":0x40fe240000000000,\"hiddenBossId\":\"h1\",\"hiddenCleared\":false,\"hiddenReached\":true,\"modeId\":\"mode_multi_1\",\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"eliminatedRound\":null,\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"name\":\"\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000,\"victory\":false}],\"reason\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"roundsPassed\":0x4014000000000000,\"seed\":0x4045000000000000,\"teamLp\":0x4008000000000000,\"test\":true,\"testActions\":0x4008000000000000,\"victory\":true}],\"roomMode\":[\"coop\",\"solo\",\"coop\",\"solo\",null,null,\"solo\",null],\"rounds\":[0x0000000000000000,0x0000000000000000,0x4010000000000000,0x401c000000000000,0x0000000000000000],\"save\":[{\"ok\":true,\"stored\":{\"sp.pref.stats\":\"{\\\"v\\\":3,\\\"records\\\":[{\\\"id\\\":\\\"s0\\\",\\\"v\\\":3,\\\"t\\\":0,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"s1\\\",\\\"v\\\":3,\\\"t\\\":1,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":1,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"s2\\\",\\\"v\\\":3,\\\"t\\\":2,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":2,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]}]}\"}},{\"ok\":false,\"stored\":{}},{\"ok\":false,\"stored\":null},{\"ok\":true,\"stored\":{\"sp.pref.stats\":\"{\\\"v\\\":3,\\\"records\\\":[{\\\"id\\\":\\\"s0\\\",\\\"v\\\":3,\\\"t\\\":0,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"s1\\\",\\\"v\\\":3,\\\"t\\\":1,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":1,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"s2\\\",\\\"v\\\":3,\\\"t\\\":2,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":2,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"s3\\\",\\\"v\\\":3,\\\"t\\\":3,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":3,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"s4\\\",\\\"v\\\":3,\\\"t\\\":4,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":4,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"s5\\\",\\\"v\\\":3,\\\"t\\\":5,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":5,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"s6\\\",\\\"v\\\":3,\\\"t\\\":6,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":6,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]},{\\\"id\\\":\\\"s7\\\",\\\"v\\\":3,\\\"t\\\":7,\\\"end\\\":\\\"settled\\\",\\\"victory\\\":false,\\\"roundsPassed\\\":0,\\\"lastRound\\\":null,\\\"hiddenReached\\\":false,\\\"hiddenCleared\\\":false,\\\"reason\\\":null,\\\"modeId\\\":null,\\\"difficulty\\\":null,\\\"stageId\\\":null,\\\"bossId\\\":null,\\\"hiddenBossId\\\":null,\\\"seed\\\":null,\\\"durationMs\\\":null,\\\"teamLp\\\":null,\\\"roomMode\\\":null,\\\"selfId\\\":null,\\\"vs\\\":null,\\\"content\\\":null,\\\"players\\\":[{\\\"playerId\\\":\\\"p1\\\",\\\"seat\\\":0,\\\"name\\\":\\\"\\\",\\\"isBot\\\":false,\\\"left\\\":false,\\\"alive\\\":true,\\\"victory\\\":false,\\\"roundsPassed\\\":7,\\\"eliminatedRound\\\":null,\\\"lp\\\":null,\\\"bandId\\\":null,\\\"title\\\":null,\\\"trophies\\\":0,\\\"reward\\\":0,\\\"lineup\\\":[],\\\"bonds\\\":[],\\\"stats\\\":{}}]}]}\"}},{\"ok\":false,\"stored\":{}}],\"self\":[null,null,{\"playerId\":\"p1\"},{\"playerId\":\"p2\"},{\"playerId\":\"p\"},{\"playerId\":\"p\"}],\"trophy\":[{\"count\":0x0000000000000000,\"id\":\"a\"},{\"count\":0x4014000000000000,\"id\":\"c\"},{\"count\":0x4014000000000000,\"id\":\"a\"},null,null,null]}",
+   "spec": {
+    "contents": [
+     null,
+     {},
+     {
+      "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+     },
+     {
+      "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "vanilla": true
+     },
+     {
+      "cs": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     },
+     {
+      "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "plugins": []
+     },
+     {
+      "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "plugins": [
+       "a@1",
+       {
+        "id": "b",
+        "version": "2"
+       },
+       {
+        "id": "c"
+       },
+       {
+        "version": "3"
+       },
+       5,
+       null
+      ]
+     },
+     {
+      "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "plugins": [
+       "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+       "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+      ]
+     },
+     {
+      "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "plugins": [
+       "p0@1",
+       "p1@1",
+       "p2@1",
+       "p3@1",
+       "p4@1",
+       "p5@1",
+       "p6@1",
+       "p7@1",
+       "p8@1",
+       "p9@1",
+       "p10@1",
+       "p11@1",
+       "p12@1",
+       "p13@1",
+       "p14@1",
+       "p15@1",
+       "p16@1",
+       "p17@1",
+       "p18@1",
+       "p19@1",
+       "p20@1",
+       "p21@1",
+       "p22@1",
+       "p23@1",
+       "p24@1",
+       "p25@1",
+       "p26@1",
+       "p27@1",
+       "p28@1",
+       "p29@1",
+       "p30@1",
+       "p31@1",
+       "p32@1",
+       "p33@1",
+       "p34@1",
+       "p35@1",
+       "p36@1",
+       "p37@1",
+       "p38@1",
+       "p39@1"
+      ]
+     }
+    ],
+    "modded": [
+     null,
+     {},
+     {
+      "content": null
+     },
+     {
+      "content": {}
+     },
+     {
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      }
+     },
+     "x"
+    ],
+    "idCases": [
+     [
+      {
+       "seed": 1,
+       "durationMs": 1000,
+       "modeId": "m",
+       "roundsPassed": 3,
+       "victory": true
+      },
+      "p1"
+     ],
+     [
+      {
+       "seed": 1,
+       "durationMs": 1000,
+       "modeId": "m",
+       "roundsPassed": 3,
+       "victory": false,
+       "test": true
+      },
+      "p1"
+     ],
+     [
+      {},
+      null
+     ],
+     [
+      {
+       "seed": 0,
+       "durationMs": 0,
+       "modeId": "",
+       "roundsPassed": 0,
+       "victory": 1
+      },
+      ""
+     ],
+     [
+      {
+       "seed": "s",
+       "durationMs": "10",
+       "modeId": null,
+       "roundsPassed": 2.5
+      },
+      null
+     ],
+     [
+      null,
+      "p2"
+     ]
+    ],
+    "rawCases": [
+     null,
+     {},
+     {
+      "players": []
+     },
+     {
+      "players": [
+       null
+      ]
+     },
+     {
+      "id": "r1.abc",
+      "t": 1700000000000,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 1,
+        "name": "甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲",
+        "isBot": true,
+        "left": true,
+        "alive": false,
+        "victory": true,
+        "roundsPassed": 4,
+        "creditedKills": 7,
+        "eliminatedRound": 3,
+        "lp": 12.5,
+        "bandId": "band_x",
+        "title": {
+         "id": "t1",
+         "text": "x"
+        },
+        "trophies": 2,
+        "reward": 3,
+        "lineup": [
+         {
+          "id": "op1",
+          "golden": true,
+          "tier": 2.6,
+          "items": [
+           "i1",
+           "i2",
+           "i3",
+           "i4",
+           "i5"
+          ],
+          "kind": "token",
+          "standInFor": "op9"
+         },
+         {
+          "id": "op2",
+          "tier": "x",
+          "diy": {
+           "charId": "c9",
+           "skillIndex": 2,
+           "uniEquipId": "u1"
+          }
+         },
+         {
+          "id": "",
+          "tier": 1
+         },
+         null,
+         "x"
+        ],
+        "bonds": [
+         {
+          "bondId": "b1",
+          "layers": 3,
+          "active": true
+         },
+         {
+          "id": "b2",
+          "layers": 1.4
+         },
+         {
+          "bondId": ""
+         },
+         null
+        ],
+        "usedBondIds": [
+         "b1",
+         "b1",
+         "",
+         "b3"
+        ],
+        "stats": {
+         "gold": 10,
+         "kills": 2,
+         "bad": "x",
+         "longKey": 1,
+         "tooLongKeyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": 2
+        }
+       }
+      ]
+     },
+     {
+      "t": 1700000000000,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 1,
+        "name": "甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲",
+        "isBot": true,
+        "left": true,
+        "alive": false,
+        "victory": true,
+        "roundsPassed": 4,
+        "creditedKills": 7,
+        "eliminatedRound": 3,
+        "lp": 12.5,
+        "bandId": "band_x",
+        "title": {
+         "id": "t1",
+         "text": "x"
+        },
+        "trophies": 2,
+        "reward": 3,
+        "lineup": [
+         {
+          "id": "op1",
+          "golden": true,
+          "tier": 2.6,
+          "items": [
+           "i1",
+           "i2",
+           "i3",
+           "i4",
+           "i5"
+          ],
+          "kind": "token",
+          "standInFor": "op9"
+         },
+         {
+          "id": "op2",
+          "tier": "x",
+          "diy": {
+           "charId": "c9",
+           "skillIndex": 2,
+           "uniEquipId": "u1"
+          }
+         },
+         {
+          "id": "",
+          "tier": 1
+         },
+         null,
+         "x"
+        ],
+        "bonds": [
+         {
+          "bondId": "b1",
+          "layers": 3,
+          "active": true
+         },
+         {
+          "id": "b2",
+          "layers": 1.4
+         },
+         {
+          "bondId": ""
+         },
+         null
+        ],
+        "usedBondIds": [
+         "b1",
+         "b1",
+         "",
+         "b3"
+        ],
+        "stats": {
+         "gold": 10,
+         "kills": 2,
+         "bad": "x",
+         "longKey": 1,
+         "tooLongKeyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": 2
+        }
+       }
+      ]
+     },
+     {
+      "id": "r1.abc",
+      "t": 1700000000000,
+      "end": "quit",
+      "victory": true,
+      "roundsPassed": null,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "x",
+      "selfId": "p1",
+      "vs": "bad",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "players": [
+       {
+        "playerId": "p1"
+       }
+      ]
+     },
+     {
+      "id": "r1.abc",
+      "t": 1700000000000,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "players": [
+       {
+        "playerId": "p1"
+       }
+      ],
+      "test": true,
+      "testActions": 12,
+      "compact": true
+     },
+     {
+      "id": "r1.abc",
+      "t": 1700000000000,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "players": [
+       {
+        "playerId": "p1"
+       }
+      ],
+      "test": true,
+      "testActions": 10000000
+     },
+     {
+      "id": "r1.abc",
+      "t": 1700000000000,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "players": [
+       {
+        "playerId": "p0"
+       },
+       {
+        "playerId": "p1"
+       },
+       {
+        "playerId": "p2"
+       },
+       {
+        "playerId": "p3"
+       },
+       {
+        "playerId": "p4"
+       },
+       {
+        "playerId": "p5"
+       },
+       {
+        "playerId": "p6"
+       },
+       {
+        "playerId": "p7"
+       }
+      ]
+     },
+     {
+      "id": "r1.abc",
+      "t": 1700000000000,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      "players": [
+       {
+        "playerId": "p1",
+        "lineup": [
+         {
+          "id": "o0"
+         },
+         {
+          "id": "o1"
+         },
+         {
+          "id": "o2"
+         },
+         {
+          "id": "o3"
+         },
+         {
+          "id": "o4"
+         },
+         {
+          "id": "o5"
+         },
+         {
+          "id": "o6"
+         },
+         {
+          "id": "o7"
+         },
+         {
+          "id": "o8"
+         },
+         {
+          "id": "o9"
+         },
+         {
+          "id": "o10"
+         },
+         {
+          "id": "o11"
+         },
+         {
+          "id": "o12"
+         },
+         {
+          "id": "o13"
+         },
+         {
+          "id": "o14"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "migInputs": [
+     null,
+     {},
+     {
+      "records": []
+     },
+     {
+      "v": 3,
+      "records": [
+       {
+        "id": "x"
+       }
+      ]
+     },
+     {
+      "v": "3",
+      "records": []
+     },
+     {
+      "v": 1,
+      "records": [
+       {
+        "id": "a",
+        "t": 5,
+        "players": [
+         {
+          "playerId": "p1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "v": 0,
+      "records": [
+       {
+        "id": "a",
+        "t": 5,
+        "players": [
+         {
+          "playerId": "p1"
+         }
+        ]
+       },
+       {
+        "id": "a",
+        "t": 5,
+        "players": [
+         {
+          "playerId": "p1"
+         }
+        ]
+       },
+       {
+        "id": "b",
+        "t": 9,
+        "players": [
+         {
+          "playerId": "p2"
+         }
+        ]
+       },
+       null,
+       {
+        "id": "c",
+        "t": 1
+       },
+       {
+        "id": "d",
+        "t": 7,
+        "test": true,
+        "players": [
+         {
+          "playerId": "p3"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "genCount": 35,
+    "bondCases": [
+     {
+      "kind": "empty"
+     },
+     {
+      "gen": [
+       1
+      ]
+     },
+     {
+      "gen": [
+       2,
+       3
+      ]
+     },
+     {
+      "kind": "quit",
+      "gen": [
+       4
+      ]
+     },
+     {
+      "kind": "compact",
+      "gen": [
+       5
+      ]
+     }
+    ],
+    "rowCases": [
+     null,
+     {},
+     {
+      "players": [
+       {
+        "playerId": "p1"
+       }
+      ]
+     },
+     {
+      "selfId": "p2",
+      "players": [
+       {
+        "playerId": "p1"
+       },
+       {
+        "playerId": "p2"
+       }
+      ]
+     },
+     {
+      "players": [
+       {
+        "playerId": "b",
+        "isBot": true
+       },
+       {
+        "playerId": "p"
+       },
+       {
+        "playerId": "q",
+        "isBot": false
+       }
+      ]
+     },
+     {
+      "players": [
+       {
+        "isBot": true
+       },
+       {
+        "playerId": "p"
+       }
+      ]
+     }
+    ],
+    "roundCases": [
+     null,
+     {},
+     {
+      "roundsPassed": 4
+     },
+     {
+      "roundsPassed": 4,
+      "players": [
+       {
+        "playerId": "p1",
+        "roundsPassed": 7
+       }
+      ]
+     },
+     {
+      "selfId": "p1",
+      "roundsPassed": "x",
+      "players": [
+       {
+        "playerId": "p1",
+        "roundsPassed": "x"
+       }
+      ]
+     }
+    ],
+    "countCases": [
+     null,
+     {
+      "end": "settled"
+     },
+     {
+      "end": "quit"
+     },
+     {
+      "test": true,
+      "end": "settled"
+     },
+     {
+      "end": "quit",
+      "selfId": "p1",
+      "players": [
+       {
+        "playerId": "p1",
+        "roundsPassed": 1
+       }
+      ]
+     },
+     {
+      "end": "quit",
+      "selfId": "p1",
+      "players": [
+       {
+        "playerId": "p1",
+        "roundsPassed": 0,
+        "alive": false
+       }
+      ]
+     },
+     {
+      "end": "quit",
+      "selfId": "p1",
+      "players": [
+       {
+        "playerId": "p1",
+        "roundsPassed": 0
+       }
+      ]
+     },
+     {
+      "end": "quit",
+      "selfId": "p1",
+      "players": []
+     }
+    ],
+    "modeCases": [
+     [
+      "mode_multi_1",
+      null
+     ],
+     [
+      "mode_single_2",
+      null
+     ],
+     [
+      "m",
+      "coop"
+     ],
+     [
+      "m",
+      "solo"
+     ],
+     [
+      "m",
+      "x"
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      "x_multi_y",
+      "solo"
+     ],
+     [
+      5,
+      null
+     ]
+    ],
+    "lsSpecs": [
+     null,
+     {
+      "data": {}
+     },
+     {
+      "data": {
+       "sp.pref.stats": "{\"v\":2,\"records\":[{\"id\":\"a\",\"v\":3,\"t\":3,\"end\":\"settled\",\"victory\":false,\"roundsPassed\":0,\"lastRound\":null,\"hiddenReached\":false,\"hiddenCleared\":false,\"reason\":null,\"modeId\":null,\"difficulty\":null,\"stageId\":null,\"bossId\":null,\"hiddenBossId\":null,\"seed\":null,\"durationMs\":null,\"teamLp\":null,\"roomMode\":null,\"selfId\":null,\"vs\":null,\"content\":null,\"players\":[{\"playerId\":\"p1\",\"seat\":0,\"name\":\"\",\"isBot\":false,\"left\":false,\"alive\":true,\"victory\":false,\"roundsPassed\":0,\"eliminatedRound\":null,\"lp\":null,\"bandId\":null,\"title\":null,\"trophies\":0,\"reward\":0,\"lineup\":[],\"bonds\":[],\"stats\":{}}]}]}"
+      }
+     },
+     {
+      "data": {
+       "sp.pref.stats": "bad"
+      }
+     },
+     {
+      "data": {
+       "sp.pref.stats": "{\"v\":3,\"records\":[]}"
+      }
+     },
+     {
+      "data": {
+       "sp.pref.stats": "{\"v\":1,\"records\":[{\"id\":\"a\",\"t\":3,\"players\":[{\"playerId\":\"p1\"}]}]}"
+      }
+     },
+     {
+      "data": {
+       "sp.pref.stats": "{\"v\":2,\"records\":[{\"id\":\"a\",\"v\":3,\"t\":3,\"end\":\"settled\",\"victory\":false,\"roundsPassed\":0,\"lastRound\":null,\"hiddenReached\":false,\"hiddenCleared\":false,\"reason\":null,\"modeId\":null,\"difficulty\":null,\"stageId\":null,\"bossId\":null,\"hiddenBossId\":null,\"seed\":null,\"durationMs\":null,\"teamLp\":null,\"roomMode\":null,\"selfId\":null,\"vs\":null,\"content\":null,\"players\":[{\"playerId\":\"p1\",\"seat\":0,\"name\":\"\",\"isBot\":false,\"left\":false,\"alive\":true,\"victory\":false,\"roundsPassed\":0,\"eliminatedRound\":null,\"lp\":null,\"bandId\":null,\"title\":null,\"trophies\":0,\"reward\":0,\"lineup\":[],\"bonds\":[],\"stats\":{}}]},{\"id\":\"a\",\"v\":3,\"t\":3,\"end\":\"settled\",\"victory\":false,\"roundsPassed\":0,\"lastRound\":null,\"hiddenReached\":false,\"hiddenCleared\":false,\"reason\":null,\"modeId\":null,\"difficulty\":null,\"stageId\":null,\"bossId\":null,\"hiddenBossId\":null,\"seed\":null,\"durationMs\":null,\"teamLp\":null,\"roomMode\":null,\"selfId\":null,\"vs\":null,\"content\":null,\"players\":[{\"playerId\":\"p1\",\"seat\":0,\"name\":\"\",\"isBot\":false,\"left\":false,\"alive\":true,\"victory\":false,\"roundsPassed\":0,\"eliminatedRound\":null,\"lp\":null,\"bandId\":null,\"title\":null,\"trophies\":0,\"reward\":0,\"lineup\":[],\"bonds\":[],\"stats\":{}}]},{\"id\":\"b\",\"v\":3,\"t\":9,\"end\":\"settled\",\"victory\":false,\"roundsPassed\":0,\"lastRound\":null,\"hiddenReached\":false,\"hiddenCleared\":false,\"reason\":null,\"modeId\":null,\"difficulty\":null,\"stageId\":null,\"bossId\":null,\"hiddenBossId\":null,\"seed\":null,\"durationMs\":null,\"teamLp\":null,\"roomMode\":null,\"selfId\":null,\"vs\":null,\"content\":null,\"players\":[{\"playerId\":\"p1\",\"seat\":0,\"name\":\"\",\"isBot\":false,\"left\":false,\"alive\":true,\"victory\":false,\"roundsPassed\":0,\"eliminatedRound\":null,\"lp\":null,\"bandId\":null,\"title\":null,\"trophies\":0,\"reward\":0,\"lineup\":[],\"bonds\":[],\"stats\":{}}]},null]}"
+      }
+     },
+     {
+      "data": {
+       "sp.pref.stats": "bad"
+      },
+      "throwSet": true
+     },
+     {
+      "data": {
+       "sp.pref.stats": "{\"v\":2,\"records\":[]}"
+      },
+      "throwGet": true
+     }
+    ],
+    "saveSpecs": [
+     {
+      "gen": 3,
+      "newer": false,
+      "storage": {
+       "data": {}
+      }
+     },
+     {
+      "gen": 3,
+      "newer": true,
+      "storage": {
+       "data": {}
+      }
+     },
+     {
+      "gen": 2,
+      "newer": false,
+      "storage": null
+     },
+     {
+      "gen": 10,
+      "newer": false,
+      "storage": {
+       "data": {},
+       "throwTimes": 1
+      }
+     },
+     {
+      "gen": 12,
+      "newer": false,
+      "storage": {
+       "data": {},
+       "throwSet": true
+      }
+     }
+    ],
+    "buildCases": [
+     {
+      "res": {
+       "seed": 7,
+       "durationMs": 9000,
+       "modeId": "mode_multi_1",
+       "roundsPassed": 4,
+       "victory": true,
+       "lastRound": 5,
+       "hiddenReached": true,
+       "hiddenCleared": false,
+       "reason": "complete",
+       "difficulty": "HARD",
+       "stageId": "st",
+       "bossId": "boss",
+       "hiddenBossId": "hb",
+       "teamLp": 2,
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "isBot": true,
+         "victory": true,
+         "roundsPassed": 4
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "victory": true,
+         "roundsPassed": 4,
+         "lineup": [
+          {
+           "id": "op1",
+           "tier": 2
+          }
+         ],
+         "stats": {
+          "gold": 5
+         }
+        }
+       ]
+      },
+      "ctx": {
+       "myId": "p1",
+       "roomMode": "coop",
+       "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+       "content": {
+        "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+       },
+       "now": 1700000000000
+      }
+     },
+     {
+      "res": {
+       "seed": 7,
+       "durationMs": 9000,
+       "modeId": "mode_multi_1",
+       "roundsPassed": 4,
+       "victory": true,
+       "lastRound": 5,
+       "hiddenReached": true,
+       "hiddenCleared": false,
+       "reason": "complete",
+       "difficulty": "HARD",
+       "stageId": "st",
+       "bossId": "boss",
+       "hiddenBossId": "hb",
+       "teamLp": 2,
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "isBot": true,
+         "victory": true,
+         "roundsPassed": 4
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "victory": true,
+         "roundsPassed": 4,
+         "lineup": [
+          {
+           "id": "op1",
+           "tier": 2
+          }
+         ],
+         "stats": {
+          "gold": 5
+         }
+        }
+       ]
+      },
+      "ctx": {
+       "myId": "p1",
+       "now": 5
+      }
+     },
+     {
+      "res": {
+       "seed": 7,
+       "durationMs": 9000,
+       "modeId": "mode_multi_1",
+       "roundsPassed": 4,
+       "victory": true,
+       "lastRound": 5,
+       "hiddenReached": true,
+       "hiddenCleared": false,
+       "reason": "complete",
+       "difficulty": "HARD",
+       "stageId": "st",
+       "bossId": "boss",
+       "hiddenBossId": "hb",
+       "teamLp": 2,
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "isBot": true,
+         "victory": true,
+         "roundsPassed": 4
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "victory": true,
+         "roundsPassed": 4,
+         "lineup": [
+          {
+           "id": "op1",
+           "tier": 2
+          }
+         ],
+         "stats": {
+          "gold": 5
+         }
+        }
+       ]
+      },
+      "ctx": {
+       "myId": "nope",
+       "now": 5
+      }
+     },
+     {
+      "res": {
+       "seed": 7,
+       "durationMs": 9000,
+       "modeId": "mode_multi_1",
+       "roundsPassed": 4,
+       "victory": true,
+       "lastRound": 5,
+       "hiddenReached": true,
+       "hiddenCleared": false,
+       "reason": "complete",
+       "difficulty": "HARD",
+       "stageId": "st",
+       "bossId": "boss",
+       "hiddenBossId": "hb",
+       "teamLp": 2,
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "isBot": true,
+         "victory": true,
+         "roundsPassed": 4
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "victory": true,
+         "roundsPassed": 4,
+         "lineup": [
+          {
+           "id": "op1",
+           "tier": 2
+          }
+         ],
+         "stats": {
+          "gold": 5
+         }
+        }
+       ],
+       "test": true
+      },
+      "ctx": {
+       "myId": "p1",
+       "now": 5
+      }
+     },
+     {
+      "res": {
+       "seed": 7,
+       "durationMs": 9000,
+       "modeId": "mode_multi_1",
+       "roundsPassed": 4,
+       "victory": true,
+       "lastRound": 5,
+       "hiddenReached": true,
+       "hiddenCleared": false,
+       "reason": "complete",
+       "difficulty": "HARD",
+       "stageId": "st",
+       "bossId": "boss",
+       "hiddenBossId": "hb",
+       "teamLp": 2,
+       "players": []
+      },
+      "ctx": {
+       "myId": "p1",
+       "now": 5
+      }
+     },
+     {
+      "res": null,
+      "ctx": {
+       "myId": "p1"
+      }
+     }
+    ],
+    "observeCases": [
+     {
+      "live": {
+       "active": false,
+       "test": false,
+       "startedAt": 0,
+       "sawStart": false,
+       "aliveRound": null
+      },
+      "state": {
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 3,
+         "players": [
+          {
+           "playerId": "p1"
+          },
+          {
+           "playerId": "p2"
+          }
+         ]
+        }
+       },
+       "me": {
+        "playerId": "p1"
+       }
+      },
+      "now": 1000
+     },
+     {
+      "live": {
+       "active": false,
+       "test": false,
+       "startedAt": 0,
+       "sawStart": false,
+       "aliveRound": null
+      },
+      "state": {
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 6,
+         "players": [
+          {
+           "playerId": "p1"
+          },
+          {
+           "playerId": "p2"
+          }
+         ],
+         "test": true
+        }
+       },
+       "me": {
+        "playerId": "p1"
+       }
+      },
+      "now": 1000
+     },
+     {
+      "live": {
+       "active": true,
+       "test": false,
+       "startedAt": 500,
+       "sawStart": true,
+       "aliveRound": 2
+      },
+      "state": {
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 4,
+         "players": [
+          {
+           "playerId": "p1"
+          },
+          {
+           "playerId": "p2"
+          }
+         ]
+        }
+       },
+       "me": {
+        "playerId": "p1"
+       }
+      },
+      "now": 2000
+     },
+     {
+      "live": {
+       "active": true,
+       "test": true,
+       "startedAt": 500,
+       "sawStart": true,
+       "aliveRound": 2
+      },
+      "state": {
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 2,
+         "players": [
+          {
+           "playerId": "p1",
+           "alive": false
+          }
+         ]
+        }
+       }
+      },
+      "now": 2000
+     },
+     {
+      "live": {
+       "active": true,
+       "test": true,
+       "startedAt": 500,
+       "sawStart": true,
+       "aliveRound": 2
+      },
+      "state": {
+       "match": {
+        "public": {
+         "phase": "RESULT"
+        }
+       }
+      },
+      "now": 2000
+     },
+     {
+      "live": {
+       "active": true,
+       "test": true,
+       "startedAt": 500,
+       "sawStart": true,
+       "aliveRound": 2
+      },
+      "state": {
+       "match": {
+        "public": {
+         "phase": "LOBBY"
+        }
+       },
+       "room": {
+        "test": false
+       }
+      },
+      "now": 2000
+     },
+     {
+      "live": {
+       "active": true,
+       "test": false,
+       "startedAt": 500,
+       "sawStart": true,
+       "aliveRound": 1
+      },
+      "state": {
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 3,
+         "players": [
+          {
+           "playerId": "p1"
+          },
+          {
+           "playerId": "p2"
+          }
+         ]
+        },
+        "result": {
+         "x": 1
+        }
+       }
+      },
+      "now": 2000
+     },
+     {
+      "live": {
+       "active": false,
+       "test": false,
+       "startedAt": 0,
+       "sawStart": false,
+       "aliveRound": null
+      },
+      "state": {
+       "room": {
+        "test": true
+       }
+      },
+      "now": 2000
+     },
+     {
+      "live": {
+       "active": false,
+       "test": false,
+       "startedAt": 0,
+       "sawStart": false,
+       "aliveRound": null
+      },
+      "state": {
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": "x",
+         "players": [
+          {
+           "playerId": "p1"
+          },
+          {
+           "playerId": "p2"
+          }
+         ]
+        }
+       },
+       "me": {
+        "playerId": "p2"
+       }
+      },
+      "now": 2000
+     }
+    ],
+    "installStates": [
+     {
+      "match": {
+       "public": {
+        "phase": "PREP",
+        "round": 2,
+        "players": [
+         {
+          "playerId": "p1"
+         },
+         {
+          "playerId": "p2"
+         }
+        ]
+       }
+      },
+      "me": {
+       "playerId": "p1"
+      }
+     },
+     {
+      "match": {
+       "public": {
+        "phase": "PREP",
+        "round": 5,
+        "players": [
+         {
+          "playerId": "p1"
+         },
+         {
+          "playerId": "p2"
+         }
+        ],
+        "test": true
+       }
+      },
+      "me": {
+       "playerId": "p1"
+      }
+     },
+     {
+      "match": {
+       "public": {
+        "phase": "RESULT"
+       }
+      }
+     },
+     {
+      "match": {
+       "public": {
+        "phase": "PREP",
+        "round": 6,
+        "players": [
+         {
+          "playerId": "p1"
+         },
+         {
+          "playerId": "p2"
+         }
+        ]
+       }
+      },
+      "me": {
+       "playerId": "p1"
+      }
+     }
+    ],
+    "clearedCases": [
+     [
+      "PREP",
+      3
+     ],
+     [
+      "SETTLE",
+      3
+     ],
+     [
+      "SETTLE",
+      "2"
+     ],
+     [
+      null,
+      5
+     ],
+     [
+      "X",
+      0
+     ]
+    ],
+    "quitCases": [
+     {
+      "state": {
+       "me": {
+        "playerId": "p1"
+       },
+       "room": {
+        "code": "r1",
+        "mode": "coop",
+        "content": {
+         "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        "test": false
+       },
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 3,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "甲",
+           "alive": true,
+           "lp": 8,
+           "bandId": "band_a"
+          },
+          {
+           "playerId": "p2",
+           "seat": 1,
+           "name": "乙"
+          }
+         ],
+         "modeId": "mode_multi_9",
+         "lastRound": 2,
+         "teamLp": 4,
+         "stageId": "st",
+         "bossId": "b",
+         "hiddenBossId": "hb"
+        }
+       }
+      },
+      "live": {
+       "active": true,
+       "test": false,
+       "startedAt": 1000,
+       "sawStart": true,
+       "aliveRound": 2
+      },
+      "now": 9000
+     },
+     {
+      "state": {
+       "me": {
+        "playerId": "p1"
+       },
+       "room": {
+        "code": "r1",
+        "mode": "coop",
+        "content": {
+         "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        "test": false
+       },
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 3,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "甲",
+           "alive": true,
+           "lp": 8,
+           "bandId": "band_a"
+          },
+          {
+           "playerId": "p2",
+           "seat": 1,
+           "name": "乙"
+          }
+         ],
+         "modeId": "mode_multi_9",
+         "lastRound": 2,
+         "teamLp": 4,
+         "stageId": "st",
+         "bossId": "b",
+         "hiddenBossId": "hb"
+        }
+       }
+      },
+      "live": {
+       "active": true,
+       "test": false,
+       "startedAt": 1000,
+       "sawStart": false,
+       "aliveRound": 2
+      },
+      "now": 9000
+     },
+     {
+      "state": {
+       "me": {
+        "playerId": "p1"
+       },
+       "room": {
+        "code": "r1",
+        "mode": "coop",
+        "content": {
+         "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        "test": false
+       },
+       "match": {
+        "public": {
+         "phase": "SETTLE",
+         "round": 4,
+         "players": [
+          {
+           "playerId": "p1",
+           "alive": false
+          }
+         ]
+        }
+       }
+      },
+      "live": {
+       "active": true,
+       "test": false,
+       "startedAt": 1000,
+       "sawStart": true,
+       "aliveRound": 3
+      },
+      "now": 9000
+     },
+     {
+      "state": {
+       "me": {
+        "playerId": "p1"
+       },
+       "room": {
+        "code": "r1",
+        "mode": "coop",
+        "content": {
+         "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        "test": false
+       },
+       "match": {
+        "public": {
+         "phase": "HIDDEN_CORE",
+         "round": 5,
+         "players": [
+          {
+           "playerId": "p1"
+          }
+         ]
+        }
+       }
+      },
+      "live": {
+       "active": true,
+       "test": false,
+       "startedAt": 1000,
+       "sawStart": true,
+       "aliveRound": null
+      },
+      "now": 9000
+     },
+     {
+      "state": {
+       "me": {
+        "playerId": "p1"
+       },
+       "room": {
+        "code": "r1",
+        "mode": "coop",
+        "content": {
+         "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        "test": false
+       },
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 3,
+         "players": [
+          {
+           "playerId": "p1"
+          },
+          {
+           "playerId": "p2"
+          }
+         ],
+         "test": true
+        }
+       }
+      },
+      "live": {
+       "active": true,
+       "test": false,
+       "startedAt": 1,
+       "sawStart": true,
+       "aliveRound": 1
+      },
+      "now": 2
+     },
+     {
+      "state": {
+       "me": {
+        "playerId": "p1"
+       },
+       "room": {
+        "code": "r1",
+        "mode": "coop",
+        "content": {
+         "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+        },
+        "test": false
+       },
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 3,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "甲",
+           "alive": true,
+           "lp": 8,
+           "bandId": "band_a"
+          },
+          {
+           "playerId": "p2",
+           "seat": 1,
+           "name": "乙"
+          }
+         ],
+         "modeId": "mode_multi_9",
+         "lastRound": 2,
+         "teamLp": 4,
+         "stageId": "st",
+         "bossId": "b",
+         "hiddenBossId": "hb"
+        }
+       }
+      },
+      "live": {
+       "active": false,
+       "test": false,
+       "startedAt": 0,
+       "sawStart": false,
+       "aliveRound": null
+      },
+      "now": 1
+     },
+     {
+      "state": {
+       "me": {
+        "playerId": "p2"
+       },
+       "match": {
+        "public": {
+         "phase": "PREP",
+         "round": 3,
+         "players": [
+          {
+           "playerId": "p1"
+          }
+         ]
+        }
+       }
+      },
+      "live": {
+       "active": true,
+       "test": false,
+       "startedAt": 1,
+       "sawStart": true,
+       "aliveRound": 1
+      },
+      "now": 2
+     }
+    ],
+    "resultInputs": [
+     {
+      "id": "r1.abc",
+      "v": 3,
+      "t": 1700000000000,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+       "plugins": []
+      },
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 1,
+        "name": "甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲甲",
+        "isBot": true,
+        "left": true,
+        "alive": false,
+        "victory": true,
+        "roundsPassed": 4,
+        "creditedKills": 7,
+        "eliminatedRound": 3,
+        "lp": 12.5,
+        "bandId": "band_x",
+        "title": {
+         "id": "t1"
+        },
+        "trophies": 2,
+        "reward": 3,
+        "lineup": [
+         {
+          "id": "op1",
+          "golden": true,
+          "tier": 3,
+          "items": [
+           "i1",
+           "i2",
+           "i3",
+           "i4"
+          ],
+          "kind": "token",
+          "standInFor": "op9"
+         },
+         {
+          "id": "op2",
+          "golden": false,
+          "tier": 0,
+          "items": [],
+          "diy": {
+           "charId": "c9",
+           "skillIndex": 2,
+           "uniEquipId": "u1"
+          }
+         }
+        ],
+        "bonds": [
+         {
+          "bondId": "b1",
+          "layers": 3,
+          "active": true
+         },
+         {
+          "bondId": "b2",
+          "layers": 1,
+          "active": false
+         }
+        ],
+        "usedBondIds": [
+         "b1",
+         "b3"
+        ],
+        "stats": {
+         "gold": 10,
+         "kills": 2,
+         "longKey": 1
+        }
+       }
+      ]
+     },
+     {
+      "id": "r1.abc",
+      "v": 3,
+      "t": 1700000000000,
+      "end": "quit",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+       "plugins": []
+      },
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": false,
+        "roundsPassed": null,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": null,
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ]
+     },
+     {
+      "id": "r1.abc",
+      "v": 3,
+      "t": 1700000000000,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": 6.5,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+       "plugins": []
+      },
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": false,
+        "roundsPassed": 0,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": null,
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ],
+      "compact": true
+     },
+     null,
+     {
+      "id": "r1.abc",
+      "v": 3,
+      "t": 1700000000000,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": null,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "modeId": "mode_multi_1",
+      "difficulty": "NORMALNORMALNORMALNORMAL",
+      "stageId": "s1",
+      "bossId": "b1",
+      "hiddenBossId": "h1",
+      "seed": 42,
+      "durationMs": 123456,
+      "teamLp": 3,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+       "plugins": []
+      },
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": false,
+        "roundsPassed": 0,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": null,
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ],
+      "test": true,
+      "testActions": 3
+     }
+    ],
+    "appendCases": [
+     {
+      "stats": {
+       "v": 2,
+       "records": [
+        {
+         "id": "a",
+         "v": 3,
+         "t": 3,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        }
+       ]
+      },
+      "record": {
+       "id": "n",
+       "v": 3,
+       "t": 10,
+       "end": "settled",
+       "victory": false,
+       "roundsPassed": 0,
+       "lastRound": null,
+       "hiddenReached": false,
+       "hiddenCleared": false,
+       "reason": null,
+       "modeId": null,
+       "difficulty": null,
+       "stageId": null,
+       "bossId": null,
+       "hiddenBossId": null,
+       "seed": null,
+       "durationMs": null,
+       "teamLp": null,
+       "roomMode": null,
+       "selfId": null,
+       "vs": null,
+       "content": null,
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "",
+         "isBot": false,
+         "left": false,
+         "alive": true,
+         "victory": false,
+         "roundsPassed": 0,
+         "eliminatedRound": null,
+         "lp": null,
+         "bandId": null,
+         "title": null,
+         "trophies": 0,
+         "reward": 0,
+         "lineup": [],
+         "bonds": [],
+         "stats": {}
+        }
+       ]
+      }
+     },
+     {
+      "stats": {
+       "v": 2,
+       "records": [
+        {
+         "id": "a",
+         "v": 3,
+         "t": 3,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        }
+       ]
+      },
+      "record": {
+       "id": "a",
+       "v": 3,
+       "t": 3,
+       "end": "settled",
+       "victory": false,
+       "roundsPassed": 0,
+       "lastRound": null,
+       "hiddenReached": false,
+       "hiddenCleared": false,
+       "reason": null,
+       "modeId": null,
+       "difficulty": null,
+       "stageId": null,
+       "bossId": null,
+       "hiddenBossId": null,
+       "seed": null,
+       "durationMs": null,
+       "teamLp": null,
+       "roomMode": null,
+       "selfId": null,
+       "vs": null,
+       "content": null,
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "",
+         "isBot": false,
+         "left": false,
+         "alive": true,
+         "victory": false,
+         "roundsPassed": 0,
+         "eliminatedRound": null,
+         "lp": null,
+         "bandId": null,
+         "title": null,
+         "trophies": 0,
+         "reward": 0,
+         "lineup": [],
+         "bonds": [],
+         "stats": {}
+        }
+       ]
+      }
+     },
+     {
+      "stats": {
+       "v": 2,
+       "records": []
+      },
+      "record": {
+       "id": "",
+       "t": 1,
+       "players": [
+        {
+         "playerId": "p1"
+        }
+       ]
+      }
+     },
+     {
+      "stats": {
+       "v": 2,
+       "records": []
+      },
+      "record": {
+       "test": true,
+       "id": "x",
+       "players": [
+        {
+         "playerId": "p1"
+        }
+       ]
+      }
+     },
+     {
+      "stats": {
+       "v": 2,
+       "records": []
+      },
+      "record": null
+     }
+    ],
+    "mergeCases": [
+     {
+      "a": {
+       "records": [
+        {
+         "id": "a",
+         "v": 3,
+         "t": 3,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        }
+       ]
+      },
+      "b": {
+       "records": [
+        {
+         "id": "b",
+         "v": 3,
+         "t": 9,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "a": {
+       "records": [
+        {
+         "id": "a",
+         "v": 3,
+         "t": 3,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        }
+       ]
+      },
+      "b": {
+       "records": [
+        {
+         "id": "a",
+         "v": 3,
+         "t": 99,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "a": null,
+      "b": {
+       "records": [
+        {
+         "id": "a",
+         "v": 3,
+         "t": 3,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        },
+        {
+         "test": true,
+         "id": "t",
+         "players": [
+          {
+           "playerId": "p1"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "a": {
+       "records": []
+      },
+      "b": null
+     }
+    ],
+    "importCases": [
+     {
+      "raw": {
+       "kind": "local-stats",
+       "v": 2,
+       "records": [
+        {
+         "id": "b",
+         "v": 3,
+         "t": 9,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        }
+       ]
+      },
+      "current": {
+       "records": [
+        {
+         "id": "a",
+         "v": 3,
+         "t": 3,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "raw": {
+       "kind": "other",
+       "records": []
+      },
+      "current": {
+       "records": []
+      }
+     },
+     {
+      "raw": {
+       "v": 3,
+       "records": []
+      },
+      "current": {
+       "records": []
+      }
+     },
+     {
+      "raw": {
+       "v": 2,
+       "records": [
+        {
+         "id": "a",
+         "v": 3,
+         "t": 3,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        },
+        {
+         "id": "a",
+         "v": 3,
+         "t": 3,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        },
+        null
+       ]
+      },
+      "current": {
+       "records": [
+        {
+         "id": "a",
+         "v": 3,
+         "t": 3,
+         "end": "settled",
+         "victory": false,
+         "roundsPassed": 0,
+         "lastRound": null,
+         "hiddenReached": false,
+         "hiddenCleared": false,
+         "reason": null,
+         "modeId": null,
+         "difficulty": null,
+         "stageId": null,
+         "bossId": null,
+         "hiddenBossId": null,
+         "seed": null,
+         "durationMs": null,
+         "teamLp": null,
+         "roomMode": null,
+         "selfId": null,
+         "vs": null,
+         "content": null,
+         "players": [
+          {
+           "playerId": "p1",
+           "seat": 0,
+           "name": "",
+           "isBot": false,
+           "left": false,
+           "alive": true,
+           "victory": false,
+           "roundsPassed": 0,
+           "eliminatedRound": null,
+           "lp": null,
+           "bandId": null,
+           "title": null,
+           "trophies": 0,
+           "reward": 0,
+           "lineup": [],
+           "bonds": [],
+           "stats": {}
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "raw": null,
+      "current": null
+     },
+     {
+      "raw": {
+       "v": 1,
+       "records": [
+        {
+         "id": "z",
+         "t": 4,
+         "players": [
+          {
+           "playerId": "p1",
+           "name": " 甲  "
+          }
+         ]
+        }
+       ]
+      },
+      "current": {
+       "records": []
+      }
+     }
+    ],
+    "exportCase": {
+     "gen": 3,
+     "iso": "2026-01-02T03:04:05.000Z"
+    },
+    "bands": {
+     "b1": {
+      "bandId": "b1",
+      "victorCount": 2,
+      "sortId": 2
+     },
+     "b2": {
+      "bandId": "b2",
+      "victorCount": 1,
+      "sortId": 1
+     },
+     "b3": {
+      "bandId": "b3",
+      "victorCount": 3,
+      "sortId": 1
+     },
+     "b4": {
+      "bandId": "b4",
+      "victorCount": 0,
+      "sortId": 0
+     },
+     "b5": {
+      "bandId": "b5",
+      "victorCount": "x",
+      "sortId": 0
+     }
+    },
+    "badgeRecords": [
+     {
+      "id": "1",
+      "v": 3,
+      "t": 1,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 0,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": "m",
+      "difficulty": "NORMAL",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": null,
+      "teamLp": null,
+      "roomMode": null,
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": 0,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b1",
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ]
+     },
+     {
+      "id": "2",
+      "v": 3,
+      "t": 2,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 0,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": "m",
+      "difficulty": "NORMAL",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": null,
+      "teamLp": null,
+      "roomMode": null,
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": 0,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b1",
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ]
+     },
+     {
+      "id": "3",
+      "v": 3,
+      "t": 3,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 0,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": "m",
+      "difficulty": "NORMAL",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": null,
+      "teamLp": null,
+      "roomMode": null,
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": 0,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b2",
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ]
+     },
+     {
+      "id": "4",
+      "v": 3,
+      "t": 4,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 0,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": "m",
+      "difficulty": "TRAINING",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": null,
+      "teamLp": null,
+      "roomMode": null,
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": 0,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b2",
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ]
+     },
+     {
+      "id": "5",
+      "v": 3,
+      "t": 5,
+      "end": "quit",
+      "victory": true,
+      "roundsPassed": null,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": null,
+      "difficulty": null,
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": null,
+      "teamLp": null,
+      "roomMode": null,
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": null,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b2",
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ]
+     },
+     {
+      "id": "6",
+      "v": 3,
+      "t": 6,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 0,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": null,
+      "difficulty": null,
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": null,
+      "teamLp": null,
+      "roomMode": null,
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": 0,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b3",
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ],
+      "test": true
+     },
+     {
+      "id": "7",
+      "v": 3,
+      "t": 7,
+      "end": "settled",
+      "victory": false,
+      "roundsPassed": 0,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": "m",
+      "difficulty": "NORMAL",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": null,
+      "teamLp": null,
+      "roomMode": null,
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": 0,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b3",
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ]
+     }
+    ],
+    "aggRecords": [
+     {
+      "id": "a1",
+      "v": 3,
+      "t": 1,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 5,
+      "lastRound": null,
+      "hiddenReached": true,
+      "hiddenCleared": true,
+      "reason": null,
+      "modeId": "m",
+      "difficulty": "HARD",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": 1000,
+      "teamLp": null,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": null,
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+       "plugins": []
+      },
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": 5,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b1",
+        "title": {
+         "id": "t1"
+        },
+        "trophies": 3,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [
+         {
+          "bondId": "bo1",
+          "layers": 2,
+          "active": true
+         }
+        ],
+        "usedBondIds": [
+         "bo1",
+         "bo2"
+        ],
+        "stats": {
+         "gold": 10,
+         "kills": 2,
+         "leaks": 1
+        }
+       }
+      ]
+     },
+     {
+      "id": "a2",
+      "v": 3,
+      "t": 2,
+      "end": "settled",
+      "victory": false,
+      "roundsPassed": 3,
+      "lastRound": null,
+      "hiddenReached": true,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": "m",
+      "difficulty": "NORMAL",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": 2000,
+      "teamLp": null,
+      "roomMode": "solo",
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": false,
+        "roundsPassed": 3,
+        "creditedKills": 4,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b1",
+        "title": {
+         "id": "t2"
+        },
+        "trophies": 5,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {
+         "gold": 7,
+         "merges": 2
+        }
+       }
+      ]
+     },
+     {
+      "id": "a3",
+      "v": 3,
+      "t": 3,
+      "end": "quit",
+      "victory": false,
+      "roundsPassed": 1,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": "m",
+      "difficulty": "NORMAL",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": null,
+      "teamLp": null,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": false,
+        "victory": false,
+        "roundsPassed": 1,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": "b2",
+        "title": null,
+        "trophies": 9,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [
+         {
+          "bondId": "bo1",
+          "layers": 1,
+          "active": true
+         }
+        ],
+        "stats": {
+         "gold": 99
+        }
+       }
+      ]
+     },
+     {
+      "id": "a4",
+      "v": 3,
+      "t": 4,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 2,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": "m",
+      "difficulty": "HARD",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": 500,
+      "teamLp": null,
+      "roomMode": "coop",
+      "selfId": "p1",
+      "vs": null,
+      "content": {
+       "cs": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+       "plugins": []
+      },
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": 2,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": null,
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {
+         "dmgDealt": 100,
+         "gold": 1,
+         "kills": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": "a5",
+      "v": 3,
+      "t": 5,
+      "end": "settled",
+      "victory": true,
+      "roundsPassed": 0,
+      "lastRound": null,
+      "hiddenReached": false,
+      "hiddenCleared": false,
+      "reason": null,
+      "modeId": "mode_training_1",
+      "difficulty": "TRAINING",
+      "stageId": null,
+      "bossId": null,
+      "hiddenBossId": null,
+      "seed": null,
+      "durationMs": null,
+      "teamLp": null,
+      "roomMode": "solo",
+      "selfId": "p1",
+      "vs": null,
+      "content": null,
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "name": "",
+        "isBot": false,
+        "left": false,
+        "alive": true,
+        "victory": true,
+        "roundsPassed": 1,
+        "eliminatedRound": null,
+        "lp": null,
+        "bandId": null,
+        "title": null,
+        "trophies": 0,
+        "reward": 0,
+        "lineup": [],
+        "bonds": [],
+        "stats": {}
+       }
+      ]
+     },
+     {
+      "id": "t1",
+      "t": 6,
+      "test": true,
+      "end": "settled",
+      "victory": true,
+      "players": [
+       {
+        "playerId": "p1"
+       }
+      ]
+     }
+    ],
+    "trophyCases": [
+     [
+      0,
+      [
+       {
+        "count": 0,
+        "id": "a"
+       },
+       {
+        "count": 0,
+        "id": "b"
+       }
+      ]
+     ],
+     [
+      5,
+      [
+       {
+        "count": 0,
+        "id": "a"
+       },
+       {
+        "count": 10,
+        "id": "b"
+       },
+       {
+        "count": 5,
+        "id": "c"
+       }
+      ]
+     ],
+     [
+      5,
+      [
+       {
+        "count": 5,
+        "id": "a"
+       },
+       {
+        "count": 5,
+        "id": "b"
+       }
+      ]
+     ],
+     [
+      3,
+      [
+       {
+        "count": -1,
+        "id": "a"
+       },
+       {
+        "count": 4,
+        "id": "b"
+       }
+      ]
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      10,
+      []
+     ]
+    ],
+    "bondMemberCases": [
+     [
+      [
+       {
+        "chessId": "c3",
+        "charId": "a",
+        "tier": 2,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 5
+       },
+       {
+        "chessId": "c1",
+        "charId": "a",
+        "tier": 1,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 9
+       },
+       {
+        "chessId": "c2",
+        "charId": "b",
+        "tier": 1,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 3
+       },
+       {
+        "chessId": "c4",
+        "charId": "b",
+        "tier": 1,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 3
+       },
+       {
+        "chessId": "c5",
+        "charId": "c",
+        "tier": 0,
+        "bonds": [
+         "bo2"
+        ]
+       },
+       {
+        "chessId": "c6",
+        "charId": "d",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "isGolden": true
+       },
+       {
+        "chessId": "c7",
+        "charId": "e",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "visible": false
+       },
+       {
+        "chessId": "c8",
+        "charId": "f",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "isHidden": true
+       },
+       {
+        "chessId": "c9",
+        "charId": "g",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "isDiy": true
+       }
+      ],
+      "bo1"
+     ],
+     [
+      [
+       {
+        "chessId": "c3",
+        "charId": "a",
+        "tier": 2,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 5
+       },
+       {
+        "chessId": "c1",
+        "charId": "a",
+        "tier": 1,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 9
+       },
+       {
+        "chessId": "c2",
+        "charId": "b",
+        "tier": 1,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 3
+       },
+       {
+        "chessId": "c4",
+        "charId": "b",
+        "tier": 1,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 3
+       },
+       {
+        "chessId": "c5",
+        "charId": "c",
+        "tier": 0,
+        "bonds": [
+         "bo2"
+        ]
+       },
+       {
+        "chessId": "c6",
+        "charId": "d",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "isGolden": true
+       },
+       {
+        "chessId": "c7",
+        "charId": "e",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "visible": false
+       },
+       {
+        "chessId": "c8",
+        "charId": "f",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "isHidden": true
+       },
+       {
+        "chessId": "c9",
+        "charId": "g",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "isDiy": true
+       }
+      ],
+      "bo2"
+     ],
+     [
+      [
+       {
+        "chessId": "c3",
+        "charId": "a",
+        "tier": 2,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 5
+       },
+       {
+        "chessId": "c1",
+        "charId": "a",
+        "tier": 1,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 9
+       },
+       {
+        "chessId": "c2",
+        "charId": "b",
+        "tier": 1,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 3
+       },
+       {
+        "chessId": "c4",
+        "charId": "b",
+        "tier": 1,
+        "bonds": [
+         "bo1"
+        ],
+        "shopSortId": 3
+       },
+       {
+        "chessId": "c5",
+        "charId": "c",
+        "tier": 0,
+        "bonds": [
+         "bo2"
+        ]
+       },
+       {
+        "chessId": "c6",
+        "charId": "d",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "isGolden": true
+       },
+       {
+        "chessId": "c7",
+        "charId": "e",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "visible": false
+       },
+       {
+        "chessId": "c8",
+        "charId": "f",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "isHidden": true
+       },
+       {
+        "chessId": "c9",
+        "charId": "g",
+        "tier": 0,
+        "bonds": [
+         "bo1"
+        ],
+        "isDiy": true
+       }
+      ],
+      ""
+     ],
+     [
+      null,
+      "bo1"
+     ]
+    ]
+   }
+  }
+ ]
+}

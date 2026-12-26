@@ -1,0 +1,309 @@
+{
+ "checks": [
+  {
+   "name": "rules",
+   "out": "{\"bonds\":[[[],[],[]],[[],[],[]],[[],[],[]],[[\"bondA\"],[\"bondA\"],[\"bondA\"]],[[],[],[]],[[\"bondA\",\"bondB\"],[\"bondA\"],[\"bondA\"]],[[],[],[]],[[],[],[]],[[],[],[]],[[\"bondA\"],[\"bondA\"],[\"bondA\"]],[[],[],[]]],\"compose\":[{\"problems\":[],\"rules\":null},{\"problems\":[],\"rules\":null},{\"problems\":[],\"rules\":{\"shopBias\":\"bondBias\"}},{\"problems\":[],\"rules\":{\"shopBias\":\"bondBias\"}},{\"problems\":[{\"code\":\"PLUGIN_RULE_CONFLICT\",\"message\":\"a and b set shopBias to different options\",\"path\":\"shopBias\"}],\"rules\":null},{\"problems\":[],\"rules\":{\"prepLoadout\":\"prep\"}}],\"declared\":[{\"issues\":[{\"at\":[\"rules\"],\"code\":\"PLUGIN_RULES\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"rules\\\" is not an object\"}],\"problems\":[\"\\\"rules\\\" is not an object\"],\"r\":null},{\"issues\":[],\"problems\":[],\"r\":null},{\"issues\":[],\"problems\":[],\"r\":{\"shopBias\":\"bondBias\"}},{\"issues\":[],\"problems\":[],\"r\":{\"shopBias\":\"official\",\"unequip\":\"allow\"}},{\"issues\":[{\"at\":[\"rules\"],\"code\":\"PLUGIN_RULES\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"rules\\\" belongs to a gameplay plugin, not a cosmetic one\"}],\"problems\":[\"\\\"rules\\\" belongs to a gameplay plugin, not a cosmetic one\"],\"r\":null},{\"issues\":[{\"at\":[\"rules\"],\"code\":\"PLUGIN_RULES\",\"level\":\"problem\",\"params\":{},\"text\":\"unknown rule switch \\\"nope\\\"\"}],\"problems\":[\"unknown rule switch \\\"nope\\\"\"],\"r\":null},{\"issues\":[{\"at\":[\"rules\"],\"code\":\"PLUGIN_RULES\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"shopBias\\\" must be one of official, bondBias\"}],\"problems\":[\"\\\"shopBias\\\" must be one of official, bondBias\"],\"r\":null},{\"issues\":[],\"problems\":[],\"r\":{\"shopBias\":\"bondBias\"}},{\"issues\":[{\"at\":[\"rules\"],\"code\":\"PLUGIN_RULES\",\"level\":\"problem\",\"params\":{},\"text\":\"unknown rule switch \\\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\\"\"}],\"problems\":[\"unknown rule switch \\\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\\"\"],\"r\":null},{\"issues\":[],\"problems\":[],\"r\":null}],\"forge\":[{\"rules\":null,\"skipped\":[]},{\"rules\":null,\"skipped\":[{\"en\":\"behaviour is not a list, so it was not imported.\",\"path\":\"pack.json:behaviour\",\"zh\":\"behaviour 不是列表，没有导入。\"}]},{\"rules\":null,\"skipped\":[{\"en\":\"behaviour is not a list, so it was not imported.\",\"path\":\"pack.json:behaviour\",\"zh\":\"behaviour 不是列表，没有导入。\"}]},{\"rules\":null,\"skipped\":[{\"en\":\"This behaviour entry is not an object, so it was skipped.\",\"path\":\"pack.json:behaviour[0]\",\"zh\":\"这条行为声明不是对象，跳过。\"},{\"en\":\"This behaviour entry is not an object, so it was skipped.\",\"path\":\"pack.json:behaviour[1]\",\"zh\":\"这条行为声明不是对象，跳过。\"}]},{\"rules\":{\"shopBias\":\"official\"},\"skipped\":[]},{\"rules\":{\"shopBias\":\"bondBias\"},\"skipped\":[]},{\"rules\":null,\"skipped\":[{\"en\":\"Switch \\\"shopBias\\\" has no option \\\"bogus\\\", skipped.\",\"path\":\"pack.json:behaviour[0]\",\"zh\":\"开关「shopBias」没有选项「bogus」，跳过。\"}]},{\"rules\":null,\"skipped\":[{\"en\":\"Unknown switch \\\"nope\\\", skipped.\",\"path\":\"pack.json:behaviour[0]\",\"zh\":\"不认识的开关「nope」，跳过。\"}]},{\"rules\":null,\"skipped\":[{\"en\":\"Unknown switch \\\"5\\\", skipped.\",\"path\":\"pack.json:behaviour[0]\",\"zh\":\"不认识的开关「5」，跳过。\"}]},{\"rules\":{\"shopBias\":\"bondBias\"},\"skipped\":[{\"en\":\"Switch \\\"shopBias\\\" is repeated with a different option; the first (\\\"bondBias\\\") is kept.\",\"path\":\"pack.json:behaviour[1]\",\"zh\":\"开关「shopBias」重复且选项不同，保留先写的「bondBias」。\"}]},{\"rules\":{\"shopBias\":\"bondBias\"},\"skipped\":[]},{\"rules\":{\"morphPairing\":\"plus\",\"unequip\":\"official\"},\"skipped\":[]},{\"rules\":null,\"skipped\":[{\"en\":\"Unknown switch \\\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\\", skipped.\",\"path\":\"pack.json:behaviour[0]\",\"zh\":\"不认识的开关「xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx」，跳过。\"}]}],\"gameplay\":[\"content\",\"script\",\"trusted\"],\"morphOpt\":[{},{},{\"morphPairing\":\"plus\"},{}],\"names\":[\"shopBias\",\"prepLoadout\",\"morphPairing\",\"unequip\"],\"official\":{\"accepts\":[true,true,true,true,true,true,true],\"occupies\":[true,true,true],\"replacedIndex\":[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000,0x0000000000000000],\"slotCap\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"slotsUsed\":[0x0000000000000000,0x3ff0000000000000,0x4000000000000000,0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4000000000000000]},\"option\":[[\"official\",\"locked\",\"official\",\"official\",\"\"],[\"official\",\"locked\",\"official\",\"official\",\"\"],[\"bondBias\",\"locked\",\"official\",\"official\",\"\"],[\"official\",\"locked\",\"official\",\"official\",\"\"],[\"official\",\"locked\",\"official\",\"official\",\"\"],[\"official\",\"prep\",\"official\",\"allow\",\"\"],[\"bondBias\",\"locked\",\"plus\",\"official\",\"\"],[\"official\",\"locked\",\"official\",\"official\",\"\"]],\"phrases\":[[],[],[\"商店装备偏向已激活盟约\"],[],[],[\"休整期可调整技能与模组\",\"可以卸下装备\"],[\"商店装备偏向已激活盟约\",\"变形同构体不占格，仅配对最左盟约装备\"],[]],\"plus\":{\"accepts\":[true,true,true,false,false,false,false],\"acceptsReal\":[true,true,true,true,true,true,true],\"occupies\":[true,false,true,false],\"replacedIndex\":[0x0000000000000000,0x0000000000000000,0x3ff0000000000000,0x0000000000000000,0x3ff0000000000000,0x3ff0000000000000],\"slotCap\":[0x3ff0000000000000,0x4000000000000000],\"slotsUsed\":[0x0000000000000000,0x3ff0000000000000,0x4000000000000000,0x0000000000000000,0x3ff0000000000000,0x4000000000000000,0x3ff0000000000000]},\"switches\":{\"morphPairing\":{\"options\":[\"official\",\"plus\"],\"phrase\":{\"plus\":\"变形同构体不占格，仅配对最左盟约装备\"}},\"prepLoadout\":{\"options\":[\"locked\",\"prep\"],\"phrase\":{\"prep\":\"休整期可调整技能与模组\"}},\"shopBias\":{\"options\":[\"official\",\"bondBias\"],\"phrase\":{\"bondBias\":\"商店装备偏向已激活盟约\"}},\"unequip\":{\"options\":[\"official\",\"allow\"],\"phrase\":{\"allow\":\"可以卸下装备\"}}}}",
+   "spec": {
+    "ruleCases": [
+     null,
+     {},
+     {
+      "shopBias": "bondBias"
+     },
+     {
+      "shopBias": "bogus"
+     },
+     {
+      "shopBias": 5
+     },
+     {
+      "prepLoadout": "prep",
+      "unequip": "allow"
+     },
+     {
+      "morphPairing": "plus",
+      "shopBias": "bondBias"
+     },
+     {
+      "prepLoadout": "locked"
+     }
+    ],
+    "names": [
+     "shopBias",
+     "prepLoadout",
+     "morphPairing",
+     "unequip",
+     "nope"
+    ],
+    "declared": [
+     [
+      null,
+      true,
+      "content"
+     ],
+     [
+      {},
+      true,
+      "content"
+     ],
+     [
+      {
+       "shopBias": "bondBias"
+      },
+      true,
+      "content"
+     ],
+     [
+      {
+       "shopBias": "official",
+       "unequip": "allow"
+      },
+      true,
+      "script"
+     ],
+     [
+      {
+       "shopBias": "bondBias"
+      },
+      true,
+      "cosmetic"
+     ],
+     [
+      {
+       "nope": "x"
+      },
+      true,
+      "content"
+     ],
+     [
+      {
+       "shopBias": "bogus"
+      },
+      true,
+      "content"
+     ],
+     [
+      {
+       "shopBias": "bondBias"
+      },
+      true,
+      "trusted"
+     ],
+     [
+      {
+       "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": "y"
+      },
+      true,
+      "content"
+     ],
+     [
+      {
+       "shopBias": "bondBias"
+      },
+      false,
+      "content"
+     ]
+    ],
+    "forge": [
+     null,
+     {},
+     "x",
+     [
+      null,
+      5
+     ],
+     [
+      {
+       "switch": "shopBias"
+      }
+     ],
+     [
+      {
+       "switch": "shopBias",
+       "option": "bondBias"
+      }
+     ],
+     [
+      {
+       "switch": "shopBias",
+       "option": "bogus"
+      }
+     ],
+     [
+      {
+       "switch": "nope"
+      }
+     ],
+     [
+      {
+       "switch": 5
+      }
+     ],
+     [
+      {
+       "switch": "shopBias",
+       "option": "bondBias"
+      },
+      {
+       "switch": "shopBias",
+       "option": "official"
+      }
+     ],
+     [
+      {
+       "switch": "shopBias",
+       "option": "bondBias"
+      },
+      {
+       "switch": "shopBias",
+       "option": "bondBias"
+      }
+     ],
+     [
+      {
+       "switch": "unequip"
+      },
+      {
+       "switch": "morphPairing",
+       "option": "plus"
+      }
+     ],
+     [
+      {
+       "switch": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+     ]
+    ],
+    "entries": [
+     null,
+     [],
+     [
+      {
+       "id": "a",
+       "rules": {
+        "shopBias": "bondBias"
+       }
+      }
+     ],
+     [
+      {
+       "id": "a",
+       "rules": {
+        "shopBias": "bondBias"
+       }
+      },
+      {
+       "id": "b",
+       "rules": {
+        "shopBias": "bondBias"
+       }
+      }
+     ],
+     [
+      {
+       "id": "a",
+       "rules": {
+        "shopBias": "bondBias"
+       }
+      },
+      {
+       "id": "b",
+       "rules": {
+        "shopBias": "official"
+       }
+      }
+     ],
+     [
+      {
+       "id": "a",
+       "rules": null
+      },
+      {
+       "id": "b"
+      },
+      {
+       "id": "c",
+       "rules": {
+        "unequip": "bogus",
+        "prepLoadout": "prep"
+       }
+      }
+     ]
+    ],
+    "itemLists": [
+     null,
+     [],
+     [
+      "a",
+      "b"
+     ],
+     [
+      "m",
+      "a"
+     ],
+     [
+      "a"
+     ],
+     [
+      "m",
+      "a",
+      "b",
+      "c"
+     ],
+     [
+      "a",
+      "a"
+     ],
+     [
+      {
+       "id": "a"
+      },
+      "b"
+     ],
+     [
+      5,
+      null
+     ],
+     [
+      "m",
+      "m",
+      "a"
+     ],
+     [
+      "d",
+      "a"
+     ]
+    ],
+    "policyItems": [
+     [],
+     [
+      "a"
+     ],
+     [
+      "a",
+      "b"
+     ],
+     [
+      "m"
+     ],
+     [
+      "m",
+      "a"
+     ],
+     [
+      "m",
+      "a",
+      "b"
+     ],
+     [
+      {
+       "uid": "u1",
+       "canGiveBond": true
+      },
+      "a"
+     ]
+    ]
+   }
+  }
+ ]
+}

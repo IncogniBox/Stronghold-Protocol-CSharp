@@ -1,0 +1,145 @@
+{
+ "checks": [
+  {
+   "name": "battlemusic",
+   "spec": {
+    "normalizeCases": [
+     null,
+     null,
+     0,
+     "",
+     "x",
+     [],
+     {},
+     {
+      "url": ""
+     },
+     {
+      "url": 5
+     },
+     {
+      "url": null
+     },
+     {
+      "url": "u"
+     },
+     {
+      "id": "i",
+      "url": "u"
+     },
+     {
+      "id": 0,
+      "url": "u"
+     },
+     {
+      "id": "",
+      "name": "n",
+      "url": "u"
+     },
+     {
+      "id": 5,
+      "name": 0,
+      "url": "u"
+     },
+     {
+      "id": null,
+      "name": null,
+      "url": "u"
+     },
+     {
+      "name": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "u"
+     },
+     {
+      "name": "中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中",
+      "url": "u"
+     },
+     {
+      "id": {
+       "a": 1
+      },
+      "url": "u"
+     },
+     {
+      "id": true,
+      "url": "u"
+     }
+    ],
+    "saved": [
+     null,
+     {
+      "id": "i",
+      "name": "n",
+      "url": "u"
+     },
+     {
+      "id": 0,
+      "name": "",
+      "url": ""
+     },
+     {
+      "id": 5,
+      "name": 5,
+      "url": "u"
+     },
+     {
+      "id": false,
+      "name": [],
+      "url": 1
+     }
+    ],
+    "picks": [
+     null,
+     {},
+     {
+      "id": "i",
+      "name": "n",
+      "url": "u"
+     },
+     {
+      "id": 0,
+      "name": "",
+      "url": "u"
+     },
+     {
+      "id": null,
+      "name": null,
+      "url": "u"
+     },
+     {
+      "id": 5,
+      "name": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "u"
+     },
+     {
+      "name": 0,
+      "url": "u"
+     },
+     {
+      "name": [],
+      "url": "u"
+     },
+     {
+      "url": "u"
+     }
+    ],
+    "keys": [
+     "lobby",
+     "prep",
+     "combat",
+     "boss:1",
+     "",
+     null,
+     5,
+     true,
+     null
+    ],
+    "axes": [
+     false,
+     true
+    ]
+   },
+   "out": "{\"keys\":[false,true,true,true,true,false,false,false,false],\"normalize\":[null,null,null,null,null,null,null,null,null,null,{\"id\":\"u\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"i\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"u\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"u\",\"name\":\"n\",\"url\":\"u\"},{\"id\":\"5\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"u\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"u\",\"name\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"url\":\"u\"},{\"id\":\"u\",\"name\":\"中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中\",\"url\":\"u\"},{\"id\":\"[object Object]\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"true\",\"name\":\"\",\"url\":\"u\"}],\"picks\":[null,{\"id\":\"undefined\",\"name\":\"\",\"url\":null},{\"id\":\"i\",\"name\":\"n\",\"url\":\"u\"},{\"id\":\"0\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"null\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"5\",\"name\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"url\":\"u\"},{\"id\":\"undefined\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"undefined\",\"name\":\"\",\"url\":\"u\"},{\"id\":\"undefined\",\"name\":\"\",\"url\":\"u\"}],\"snapshots\":[{\"failed\":false,\"hasTrack\":false,\"id\":\"\",\"name\":\"\",\"playing\":false},{\"failed\":true,\"hasTrack\":false,\"id\":\"\",\"name\":\"\",\"playing\":false},{\"failed\":false,\"hasTrack\":false,\"id\":\"\",\"name\":\"\",\"playing\":true},{\"failed\":true,\"hasTrack\":false,\"id\":\"\",\"name\":\"\",\"playing\":true},{\"failed\":false,\"hasTrack\":true,\"id\":\"i\",\"name\":\"n\",\"playing\":false},{\"failed\":true,\"hasTrack\":true,\"id\":\"i\",\"name\":\"n\",\"playing\":false},{\"failed\":false,\"hasTrack\":true,\"id\":\"i\",\"name\":\"n\",\"playing\":true},{\"failed\":true,\"hasTrack\":true,\"id\":\"i\",\"name\":\"n\",\"playing\":true},{\"failed\":false,\"hasTrack\":false,\"id\":\"\",\"name\":\"\",\"playing\":false},{\"failed\":true,\"hasTrack\":false,\"id\":\"\",\"name\":\"\",\"playing\":false},{\"failed\":false,\"hasTrack\":false,\"id\":\"\",\"name\":\"\",\"playing\":true},{\"failed\":true,\"hasTrack\":false,\"id\":\"\",\"name\":\"\",\"playing\":true},{\"failed\":false,\"hasTrack\":true,\"id\":0x4014000000000000,\"name\":0x4014000000000000,\"playing\":false},{\"failed\":true,\"hasTrack\":true,\"id\":0x4014000000000000,\"name\":0x4014000000000000,\"playing\":false},{\"failed\":false,\"hasTrack\":true,\"id\":0x4014000000000000,\"name\":0x4014000000000000,\"playing\":true},{\"failed\":true,\"hasTrack\":true,\"id\":0x4014000000000000,\"name\":0x4014000000000000,\"playing\":true},{\"failed\":false,\"hasTrack\":true,\"id\":\"\",\"name\":[],\"playing\":false},{\"failed\":true,\"hasTrack\":true,\"id\":\"\",\"name\":[],\"playing\":false},{\"failed\":false,\"hasTrack\":true,\"id\":\"\",\"name\":[],\"playing\":true},{\"failed\":true,\"hasTrack\":true,\"id\":\"\",\"name\":[],\"playing\":true}],\"wants\":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false]}"
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "checks": [
+  {
+   "name": "itemprogress",
+   "spec": {
+    "items": {
+     "i1": {
+      "buffs": [
+       {
+        "key": "sell_char_count_gain_equip_owner_bond"
+       }
+      ],
+      "params": {
+       "count": 3
+      }
+     },
+     "i2": {
+      "buffs": [
+       {
+        "key": "other"
+       }
+      ]
+     },
+     "i3": {
+      "buffs": [
+       {
+        "key": "sell_char_count_gain_equip_owner_original"
+       }
+      ],
+      "params": {
+       "count": 0
+      }
+     },
+     "i4": {
+      "buffs": [
+       {
+        "key": "sell_char_count_gain_equip_owner_bond"
+       }
+      ],
+      "params": {
+       "count": "3"
+      }
+     },
+     "i5": {
+      "buffs": [
+       {
+        "key": "sell_char_count_gain_equip_owner_bond"
+       }
+      ],
+      "params": {
+       "count": 3.9
+      }
+     },
+     "i6": {
+      "buffs": [
+       {
+        "key": "sell_char_count_gain_equip_owner_bond"
+       }
+      ],
+      "params": {}
+     },
+     "i7": {
+      "buffs": [
+       {
+        "key": "sell_char_count_gain_equip_owner_bond"
+       }
+      ],
+      "params": {
+       "count": -2
+      }
+     }
+    },
+    "singles": [
+     {
+      "name": "numeric",
+      "item": {
+       "uid": "u1",
+       "id": "i1"
+      },
+      "counters": {
+       "pack:u1": 5.7
+      }
+     },
+     {
+      "name": "stringCount",
+      "item": {
+       "uid": "u1",
+       "id": "i1"
+      },
+      "counters": {
+       "pack:u1": "5"
+      }
+     },
+     {
+      "name": "negativeCount",
+      "item": {
+       "uid": "u1",
+       "id": "i1"
+      },
+      "counters": {
+       "pack:u1": -3
+      }
+     },
+     {
+      "name": "missingCount",
+      "item": {
+       "uid": "u1",
+       "id": "i1"
+      },
+      "counters": {}
+     },
+     {
+      "name": "noBuff",
+      "item": {
+       "uid": "u2",
+       "id": "i2"
+      },
+      "counters": {
+       "pack:u2": 4
+      }
+     },
+     {
+      "name": "missingItem",
+      "item": {
+       "uid": "u3",
+       "id": "none"
+      },
+      "counters": {
+       "pack:u3": 4
+      }
+     },
+     {
+      "name": "zeroTotal",
+      "item": {
+       "uid": "u4",
+       "id": "i3"
+      },
+      "counters": {
+       "pack:u4": 2
+      }
+     },
+     {
+      "name": "stringTotal",
+      "item": {
+       "uid": "u5",
+       "id": "i4"
+      },
+      "counters": {
+       "pack:u5": 2
+      }
+     },
+     {
+      "name": "fractionalTotal",
+      "item": {
+       "uid": "u6",
+       "id": "i5"
+      },
+      "counters": {
+       "pack:u6": 2
+      }
+     },
+     {
+      "name": "missingTotal",
+      "item": {
+       "uid": "u7",
+       "id": "i6"
+      },
+      "counters": {
+       "pack:u7": 2
+      }
+     },
+     {
+      "name": "negativeTotal",
+      "item": {
+       "uid": "u8",
+       "id": "i7"
+      },
+      "counters": {
+       "pack:u8": 2
+      }
+     },
+     {
+      "name": "uidNumber",
+      "item": {
+       "uid": 9,
+       "id": "i1"
+      },
+      "counters": {
+       "pack:9": 2
+      }
+     }
+    ],
+    "equipped": [
+     {
+      "name": "mixed",
+      "piece": {
+       "items": [
+        {
+         "uid": "u1",
+         "id": "i1"
+        },
+        {
+         "uid": "u2",
+         "id": "i2"
+        },
+        {
+         "uid": "u3",
+         "id": "i3"
+        },
+        {
+         "uid": "u4",
+         "id": "none"
+        }
+       ]
+      },
+      "counters": {
+       "pack:u1": 2,
+       "pack:u2": 5,
+       "pack:u3": "3"
+      }
+     },
+     {
+      "name": "empty",
+      "piece": {
+       "items": []
+      },
+      "counters": {}
+     },
+     {
+      "name": "noItems",
+      "piece": {},
+      "counters": {}
+     },
+     {
+      "name": "stringCounter",
+      "piece": {
+       "items": [
+        {
+         "uid": "u1",
+         "id": "i1"
+        }
+       ]
+      },
+      "counters": {
+       "pack:u1": "3"
+      }
+     }
+    ]
+   },
+   "out": "{\"equipped\":[{\"name\":\"mixed\",\"out\":[{\"current\":0x4000000000000000,\"id\":\"i1\",\"total\":0x4008000000000000,\"uid\":\"u1\"},{\"current\":0x0000000000000000,\"id\":\"i3\",\"total\":0x3ff0000000000000,\"uid\":\"u3\"}]},{\"name\":\"empty\",\"out\":null},{\"name\":\"noItems\",\"out\":null},{\"name\":\"stringCounter\",\"out\":[{\"current\":0x0000000000000000,\"id\":\"i1\",\"total\":0x4008000000000000,\"uid\":\"u1\"}]}],\"singles\":[{\"name\":\"numeric\",\"out\":{\"current\":0x4014000000000000,\"total\":0x4008000000000000}},{\"name\":\"stringCount\",\"out\":{\"current\":0x0000000000000000,\"total\":0x4008000000000000}},{\"name\":\"negativeCount\",\"out\":{\"current\":0x0000000000000000,\"total\":0x4008000000000000}},{\"name\":\"missingCount\",\"out\":{\"current\":0x0000000000000000,\"total\":0x4008000000000000}},{\"name\":\"noBuff\",\"out\":null},{\"name\":\"missingItem\",\"out\":null},{\"name\":\"zeroTotal\",\"out\":{\"current\":0x4000000000000000,\"total\":0x3ff0000000000000}},{\"name\":\"stringTotal\",\"out\":{\"current\":0x4000000000000000,\"total\":0x4020000000000000}},{\"name\":\"fractionalTotal\",\"out\":{\"current\":0x4000000000000000,\"total\":0x4008000000000000}},{\"name\":\"missingTotal\",\"out\":{\"current\":0x4000000000000000,\"total\":0x4020000000000000}},{\"name\":\"negativeTotal\",\"out\":{\"current\":0x4000000000000000,\"total\":0x3ff0000000000000}},{\"name\":\"uidNumber\",\"out\":{\"current\":0x4000000000000000,\"total\":0x4008000000000000}}]}"
+  }
+ ]
+}

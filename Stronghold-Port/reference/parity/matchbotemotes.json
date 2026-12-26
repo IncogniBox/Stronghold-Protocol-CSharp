@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "name": "hasHumans",
+   "want": "[true,false,false,false]"
+  },
+  {
+   "name": "sendEmote",
+   "want": "[true,false,false,false,{\"broadcasts\":[{\"id\":\"autochess_battle_happy\",\"playerId\":\"p1\",\"t\":\"m.emote\"}],\"merges\":null,\"order\":[{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p1\"}],\"settled\":null}]"
+  },
+  {
+   "name": "sendEmote.dead",
+   "want": "[false,{\"broadcasts\":[],\"merges\":null,\"order\":[{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p0\"},{\"alive\":false,\"bot\":true,\"lastEmoteAt\":null,\"playerId\":\"p2\"}],\"settled\":null}]"
+  },
+  {
+   "name": "sendEmote.cooldown",
+   "want": "[false,{\"broadcasts\":[],\"merges\":null,\"order\":[{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408c200000000000,\"playerId\":\"p1\"}],\"settled\":null}]"
+  },
+  {
+   "name": "onHumanEmote",
+   "want": "[true,false,false,false,false,{\"broadcasts\":[{\"id\":\"autochess_battle_noproblem\",\"playerId\":\"p1\",\"t\":\"m.emote\"}],\"merges\":null,\"order\":[{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p1\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408db00000000000,\"playerId\":\"p2\"}],\"settled\":null}]"
+  },
+  {
+   "name": "onPickCard",
+   "want": "[true,false,{\"broadcasts\":[{\"id\":\"autochess_battle_thinking\",\"playerId\":\"p1\",\"t\":\"m.emote\"}],\"merges\":null,\"order\":[{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p1\"}],\"settled\":null}]"
+  },
+  {
+   "name": "onStartUnite",
+   "want": "[true,false,false,{\"broadcasts\":[{\"id\":\"autochess_battle_nice_cooperate\",\"playerId\":\"p1\",\"t\":\"m.emote\"}],\"merges\":null,\"order\":[{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p1\"}],\"settled\":null}]"
+  },
+  {
+   "name": "pickSettleEmote",
+   "want": "[\"autochess_battle_call\",\"autochess_battle_scared\",\"autochess_battle_playingcool\",null]"
+  },
+  {
+   "name": "pickSettleEmote.none",
+   "want": "null"
+  },
+  {
+   "name": "onSettle",
+   "want": "[true,false,{\"broadcasts\":[{\"id\":\"autochess_battle_call\",\"playerId\":\"p0\",\"t\":\"m.emote\"},{\"id\":\"autochess_battle_scared\",\"playerId\":\"p1\",\"t\":\"m.emote\"}],\"merges\":null,\"order\":[{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p1\"},{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p2\"},{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p3\"}],\"settled\":0x4008000000000000}]"
+  },
+  {
+   "name": "onSettle.nextRound",
+   "want": "[false,{\"broadcasts\":[{\"id\":\"autochess_battle_call\",\"playerId\":\"p0\",\"t\":\"m.emote\"},{\"id\":\"autochess_battle_scared\",\"playerId\":\"p1\",\"t\":\"m.emote\"}],\"merges\":null,\"order\":[{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p1\"},{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p2\"},{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p3\"}],\"settled\":0x4010000000000000}]"
+  },
+  {
+   "name": "onMerge",
+   "want": "[false,false,false,true,{\"broadcasts\":[{\"id\":\"autochess_battle_scared\",\"playerId\":\"p1\",\"t\":\"m.emote\"}],\"merges\":[[\"p1\",0x4008000000000000]],\"order\":[{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p1\"}],\"settled\":null}]"
+  },
+  {
+   "name": "onMerge.reset",
+   "want": "{\"broadcasts\":[{\"id\":\"autochess_battle_scared\",\"playerId\":\"p1\",\"t\":\"m.emote\"}],\"merges\":[],\"order\":[{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p1\"}],\"settled\":null}"
+  },
+  {
+   "name": "onGiftTicker",
+   "want": "[true,false,false,false,false,{\"broadcasts\":[{\"id\":\"autochess_battle_thanks\",\"playerId\":\"p2\",\"t\":\"m.emote\"}],\"merges\":null,\"order\":[{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p0\"},{\"alive\":true,\"bot\":false,\"lastEmoteAt\":null,\"playerId\":\"p1\"},{\"alive\":true,\"bot\":true,\"lastEmoteAt\":0x408f400000000000,\"playerId\":\"p2\"}],\"settled\":null}]"
+  }
+ ]
+}

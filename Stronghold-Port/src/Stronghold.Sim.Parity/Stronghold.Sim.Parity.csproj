@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>Stronghold.Sim.Parity</AssemblyName>
+    <RootNamespace>Stronghold.Sim.Parity</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Stronghold.Sim\Stronghold.Sim.csproj" />
+    <!-- zip 的 GBK 名字解码：.NET（Core）不在基础编码表里，对拍主机要显式带上这个提供者 -->
+    <PackageReference Include="System.Text.Encoding.CodePages" Version="8.0.0" />
+  </ItemGroup>
+</Project>

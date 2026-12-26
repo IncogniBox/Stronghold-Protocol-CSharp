@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "name": "enterPreRecon",
+   "want": "{\"adv\":null,\"choices\":{\"bot\":{}},\"continues\":[],\"log\":[[\"deadline\",0x404e000000000000],[\"markPublic\"],[\"flush\",true]],\"phase\":\"PRE_RECON\",\"summary\":false,\"timers\":[]}"
+  },
+  {
+   "name": "fill",
+   "want": "{\"adv\":null,\"choices\":{\"p0\":{\"assist\":\"recon_assist_bond\",\"load\":\"recon_load_bond\"},\"p1\":{\"assist\":\"recon_assist_data\",\"load\":\"recon_load_bond\"}},\"continues\":[],\"log\":[],\"phase\":\"PRE_RECON\",\"summary\":false,\"timers\":[]}"
+  },
+  {
+   "name": "deadline.summary",
+   "want": "{\"adv\":null,\"choices\":null,\"continues\":[],\"log\":[[\"deadline\",0x0000000000000000],[\"applyBans\"],[\"enterBattleCheck\"]],\"phase\":\"PRE_RECON\",\"summary\":false,\"timers\":[]}"
+  },
+  {
+   "name": "deadline.force",
+   "want": "{\"entered\":{\"adv\":null,\"choices\":{\"p0\":{\"assist\":\"recon_assist_data\",\"load\":\"recon_load_bond\"}},\"continues\":[],\"log\":[[\"markPublic\"],[\"flush\",true],[\"deadline\",0x0000000000000000],[\"applyBans\"],[\"enterBattleCheck\"]],\"phase\":\"PRE_RECON\",\"summary\":true,\"timers\":[[\"t1\",0x40cd4c0000000000]]},\"forced\":{\"adv\":null,\"choices\":{\"p0\":{\"assist\":\"recon_assist_data\",\"load\":\"recon_load_bond\"}},\"continues\":[],\"log\":[[\"markPublic\"],[\"flush\",true],[\"deadline\",0x0000000000000000],[\"applyBans\"],[\"enterBattleCheck\"]],\"phase\":\"PRE_RECON\",\"summary\":false,\"timers\":[[\"t1\",0x40cd4c0000000000]]}}"
+  },
+  {
+   "name": "maybeEnd",
+   "want": "{\"after\":{\"adv\":null,\"choices\":{\"p0\":{\"assist\":\"recon_assist_data\",\"load\":\"recon_load_bond\",\"major\":[\"a\"]}},\"continues\":[],\"log\":[[\"markPublic\"],[\"flush\",true]],\"phase\":\"PRE_RECON\",\"summary\":true,\"timers\":[[\"t1\",0x0000000000000000]]},\"scheduled\":{\"adv\":\"t1\",\"choices\":{\"p0\":{\"major\":[\"a\"]}},\"continues\":[],\"log\":[[\"markPublic\"],[\"flush\",true]],\"phase\":\"PRE_RECON\",\"summary\":false,\"timers\":[[\"t1\",0x0000000000000000]]}}"
+  },
+  {
+   "name": "summary",
+   "want": "{\"after\":{\"adv\":null,\"choices\":{\"bot\":{\"assist\":\"recon_assist_equip\",\"load\":\"recon_load_data\"},\"human\":{\"assist\":\"recon_assist_bond\",\"load\":\"recon_load_bond\"}},\"continues\":[\"bot\",\"human\"],\"log\":[[\"markPublic\"],[\"flush\",true],[\"markPublic\"],[\"deadline\",0x0000000000000000],[\"applyBans\"],[\"enterBattleCheck\"]],\"phase\":\"PRE_RECON\",\"summary\":false,\"timers\":[]},\"continue\":{\"ok\":true},\"entered\":{\"adv\":null,\"choices\":{\"bot\":{\"assist\":\"recon_assist_equip\",\"load\":\"recon_load_data\"},\"human\":{\"assist\":\"recon_assist_bond\",\"load\":\"recon_load_bond\"}},\"continues\":[\"bot\"],\"log\":[[\"markPublic\"],[\"flush\",true],[\"markPublic\"],[\"deadline\",0x0000000000000000],[\"applyBans\"],[\"enterBattleCheck\"]],\"phase\":\"PRE_RECON\",\"summary\":true,\"timers\":[]}}"
+  },
+  {
+   "name": "choice",
+   "want": "{\"r1\":{\"ok\":true},\"r2\":{\"ok\":true},\"r3\":{\"error\":\"WRONG_PHASE\"},\"state\":{\"adv\":\"t1\",\"choices\":{\"p0\":{\"assist\":\"recon_assist_data\",\"ban\":null,\"bosses\":{\"boss_1\":true},\"load\":null,\"major\":[\"m1\"],\"minor\":[\"m2\"],\"story\":null}},\"continues\":[],\"log\":[[\"markPublic\"],[\"markPublic\"]],\"phase\":\"PRE_RECON\",\"summary\":true,\"timers\":[[\"t1\",0x0000000000000000]]}}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "enterPreRecon"
+  },
+  {
+   "name": "fill"
+  },
+  {
+   "name": "deadline.summary"
+  },
+  {
+   "name": "deadline.force"
+  },
+  {
+   "name": "maybeEnd"
+  },
+  {
+   "name": "summary"
+  },
+  {
+   "name": "choice"
+  }
+ ]
+}

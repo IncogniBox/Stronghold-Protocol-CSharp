@@ -1,0 +1,253 @@
+{
+ "checks": [
+  {
+   "name": "uimatchstatus",
+   "out": "{\"boss\":[0x4056800000000000,0x405e000000000000,null,null],\"drain\":[0x3ff0000000000000,0x3ff0000000000000,0x0000000000000000,0x4000000000000000,0x3ff0000000000000,0x3ff0000000000000],\"frozen\":[0x408c200000000000,0x408db00000000000,0x408f400000000000,0x408f400000000000,0x408f400000000000],\"intent\":[{\"fields\":{\"on\":true},\"t\":\"g.pause\"},{\"fields\":{\"on\":false},\"t\":\"g.pause\"},{\"fields\":{\"on\":false},\"t\":\"g.pause\"},{\"fields\":{\"on\":false},\"t\":\"g.pause\"}],\"isPaused\":[true,true,false,false,false],\"ot\":[null,null,{\"secs\":0x4014000000000000,\"state\":\"pending\"},{\"secs\":0x4014000000000000,\"state\":\"pending\"},{\"lost\":0x4014000000000000,\"perSec\":0x3ff0000000000000,\"secs\":0x4014000000000000,\"state\":\"drain\"},{\"lost\":0x4014000000000000,\"perSec\":0x3ff0000000000000,\"secs\":0x4014000000000000,\"state\":\"drain\"},null,null,null,null],\"otWarn\":[{\"secs\":0x4049000000000000,\"state\":\"pending\"},{\"lost\":0x0000000000000000,\"perSec\":0x0000000000000000,\"secs\":0x4014000000000000,\"state\":\"drain\"}],\"pause\":[true,false,false,false,true,false,false],\"remain\":[0x4014000000000000,0x0000000000000000,null,null,null,null]}",
+   "spec": {
+    "config": {
+     "modes": {
+      "m1": {
+       "rounds": {
+        "3": {
+         "levelMaxPlayTime": 90
+        },
+        "4": {
+         "levelMaxPlayTime": 0
+        }
+       }
+      }
+     },
+     "bossOvertimeDrainPerSec": 2
+    },
+    "pubs": [
+     {
+      "phase": "FINAL_ASSAULT",
+      "modeId": "m1",
+      "round": 3
+     },
+     {
+      "phase": "HIDDEN_CORE",
+      "modeId": "m1",
+      "round": 4
+     },
+     {
+      "phase": "COMBAT",
+      "modeId": "m1",
+      "round": 3
+     },
+     null
+    ],
+    "drainConfigs": [
+     null,
+     {},
+     {
+      "bossOvertimeDrainPerSec": 0
+     },
+     {
+      "bossOvertimeDrainPerSec": 2
+     },
+     {
+      "bossOvertimeDrainPerSec": -1
+     },
+     {
+      "bossOvertimeDrainPerSec": "1"
+     }
+    ],
+    "otCases": [
+     [
+      {
+       "phase": "FINAL_ASSAULT",
+       "overtimeAt": 100000,
+       "deadline": 90000
+      },
+      50000
+     ],
+     [
+      {
+       "phase": "FINAL_ASSAULT",
+       "overtimeAt": 100000,
+       "deadline": 90000
+      },
+      69000
+     ],
+     [
+      {
+       "phase": "FINAL_ASSAULT",
+       "overtimeAt": 100000,
+       "deadline": 90000
+      },
+      95000
+     ],
+     [
+      {
+       "phase": "FINAL_ASSAULT",
+       "overtimeAt": 100000
+      },
+      95000
+     ],
+     [
+      {
+       "phase": "FINAL_ASSAULT",
+       "overtimeAt": 100000
+      },
+      105500
+     ],
+     [
+      {
+       "phase": "HIDDEN_CORE",
+       "overtimeAt": "100000",
+       "deadline": 0
+      },
+      105000
+     ],
+     [
+      {
+       "phase": "COMBAT",
+       "overtimeAt": 100000
+      },
+      105000
+     ],
+     [
+      {
+       "phase": "FINAL_ASSAULT"
+      },
+      105000
+     ],
+     [
+      {
+       "phase": "FINAL_ASSAULT",
+       "overtimeAt": 0
+      },
+      105000
+     ],
+     [
+      null,
+      105000
+     ]
+    ],
+    "pauseCases": [
+     [
+      {
+       "phase": "COMBAT"
+      },
+      {
+       "solo": true
+      }
+     ],
+     [
+      {
+       "phase": "COMBAT"
+      },
+      {
+       "solo": false
+      }
+     ],
+     [
+      {
+       "phase": "COMBAT"
+      },
+      {
+       "solo": true,
+       "alive": false
+      }
+     ],
+     [
+      {
+       "phase": "COMBAT"
+      },
+      {
+       "solo": true,
+       "done": true
+      }
+     ],
+     [
+      {
+       "phase": "COMBAT",
+       "paused": true
+      },
+      {
+       "solo": true,
+       "done": true
+      }
+     ],
+     [
+      {
+       "phase": "PREP"
+      },
+      {
+       "solo": true
+      }
+     ],
+     [
+      null,
+      {
+       "solo": true
+      }
+     ]
+    ],
+    "frozen": [
+     [
+      {
+       "paused": true,
+       "pausedAt": 900
+      },
+      1000,
+      950
+     ],
+     [
+      {
+       "paused": true
+      },
+      1000,
+      950
+     ],
+     [
+      {
+       "paused": true
+      },
+      1000,
+      null
+     ],
+     [
+      {
+       "paused": false
+      },
+      1000,
+      950
+     ],
+     [
+      null,
+      1000,
+      950
+     ]
+    ],
+    "remains": [
+     [
+      100000,
+      95000
+     ],
+     [
+      95000,
+      100000
+     ],
+     [
+      null,
+      1000
+     ],
+     [
+      0,
+      1000
+     ],
+     [
+      "x",
+      1000
+     ],
+     [
+      1000,
+      "x"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "checks": [
+  {
+   "name": "workshoptouched",
+   "spec": {
+    "cases": [
+     {
+      "name": "empty",
+      "loaded": {}
+     },
+     {
+      "name": "files",
+      "loaded": {
+       "packs": [
+        {
+         "files": {
+          "chess": {},
+          "bonds": {}
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "units-exception",
+      "loaded": {
+       "packs": [
+        {
+         "files": {
+          "units": {}
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "voices",
+      "loaded": {
+       "packs": [
+        {
+         "voices": {
+          "char_1": {}
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "voiceLangs",
+      "loaded": {
+       "packs": [
+        {
+         "voiceLangs": {
+          "char_1": {}
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "bondIcons",
+      "loaded": {
+       "packs": [
+        {
+         "bondIcons": {
+          "b1": "x"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "itemIcons",
+      "loaded": {
+       "packs": [
+        {
+         "itemIcons": {
+          "i1": "x"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "art",
+      "loaded": {
+       "packs": [
+        {
+         "art": {
+          "chars": {}
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "skins",
+      "loaded": {
+       "packs": [
+        {
+         "skins": [
+          {
+           "charId": "c",
+           "skinId": "s"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "forms",
+      "loaded": {
+       "packs": [
+        {
+         "forms": {
+          "f1": {}
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "silentPhases",
+      "loaded": {
+       "packs": [
+        {
+         "fx": {
+          "silentPhases": [
+           "a"
+          ]
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "support",
+      "loaded": {
+       "packs": [
+        {
+         "support": [
+          {
+           "id": "s"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "operators",
+      "loaded": {
+       "packs": [
+        {
+         "operators": {
+          "c1": {}
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "strip-true",
+      "loaded": {
+       "packs": [
+        {
+         "stripDiyOverlaps": true
+        }
+       ]
+      }
+     },
+     {
+      "name": "strip-false",
+      "loaded": {
+       "packs": [
+        {
+         "stripDiyOverlaps": false
+        }
+       ]
+      }
+     },
+     {
+      "name": "union",
+      "loaded": {
+       "packs": [
+        {
+         "files": {
+          "chess": {}
+         },
+         "voices": {
+          "a": 1
+         }
+        },
+        {
+         "files": {
+          "units": {},
+          "bonds": {}
+         },
+         "stripDiyOverlaps": true
+        }
+       ]
+      }
+     },
+     {
+      "name": "empty-values",
+      "loaded": {
+       "packs": [
+        {
+         "voices": {},
+         "bondIcons": {},
+         "skins": [],
+         "support": [],
+         "operators": {}
+        }
+       ]
+      }
+     },
+     {
+      "name": "empty-table",
+      "loaded": {
+       "packs": [
+        {
+         "files": {}
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "out": "[[],[\"chess\",\"bonds\"],[\"backups\"],[\"assets\"],[\"assets\"],[\"assets\"],[\"assets\"],[\"assets\"],[\"assets\"],[\"assets\"],[\"assets\"],[\"support\"],[\"backups\"],[\"backups\"],[],[\"chess\",\"assets\",\"backups\",\"bonds\"],[],[]]"
+  }
+ ]
+}

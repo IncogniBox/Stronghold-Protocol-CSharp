@@ -1,0 +1,41 @@
+{
+ "items": [
+  {
+   "name": "init",
+   "want": "{\"chessSlot\":0x4022000000000000,\"itemSlot\":0x4010000000000000,\"tempEmpty\":true}"
+  },
+  {
+   "name": "stow.item",
+   "want": "{\"due\":0x7ff0000000000000,\"ret\":\"temp\",\"temp\":[null,null,null,null,[0x3ff0000000000000,\"chess_item_1_01_e_a\"]]}"
+  },
+  {
+   "name": "stow.chess",
+   "want": "{\"hand\":[null,null,null,null,null,null,null,null,null,0x4000000000000000],\"ret\":\"hand\"}"
+  },
+  {
+   "name": "overflow.item",
+   "want": "{\"due\":0x0000000000000000,\"empty\":false,\"idx\":0x4014000000000000,\"len\":0x4018000000000000,\"pieces\":[0x4018000000000000],\"ret\":\"temp\",\"temp\":[[0x4014000000000000,\"chess_item_1_01_e_a\"],[0x4010000000000000,\"chess_item_1_01_e_a\"],[0x4008000000000000,\"chess_item_1_01_e_a\"],[0x4000000000000000,\"chess_item_1_01_e_a\"],[0x3ff0000000000000,\"chess_item_1_01_e_a\"],[0x4018000000000000,\"chess_item_1_01_e_a\"]],\"toasts\":0x4000000000000000}"
+  },
+  {
+   "name": "overflow.chess",
+   "want": "{\"due\":0x0000000000000000,\"empty\":false,\"idx\":0x4014000000000000,\"pieces\":[0x403e000000000000],\"ret\":\"temp\",\"temp\":[[0x4014000000000000,\"chess_item_1_01_e_a\"],[0x4010000000000000,\"chess_item_1_01_e_a\"],[0x4008000000000000,\"chess_item_1_01_e_a\"],[0x4000000000000000,\"chess_item_1_01_e_a\"],[0x3ff0000000000000,\"chess_item_1_01_e_a\"],[0x403e000000000000,\"chess_char_1_03_a\"]],\"toasts\":0x4000000000000000}"
+  },
+  {
+   "name": "resolve",
+   "want": "{\"len\":0x4014000000000000,\"pieces\":[],\"temp\":[[0x4014000000000000,\"chess_item_1_01_e_a\"],[0x4010000000000000,\"chess_item_1_01_e_a\"],[0x4008000000000000,\"chess_item_1_01_e_a\"],[0x4000000000000000,\"chess_item_1_01_e_a\"],[0x3ff0000000000000,\"chess_item_1_01_e_a\"]]}"
+  },
+  {
+   "name": "move",
+   "want": "{\"bad\":\"BAD_TILE\",\"ok\":true,\"temp\":[null,null,null,[0x3ff0000000000000,\"chess_item_1_01_e_a\"],[0x4000000000000000,\"chess_item_1_01_e_a\"]]}"
+  },
+  {
+   "name": "ready.row",
+   "want": "{\"ok\":true,\"ready\":true}"
+  },
+  {
+   "name": "ready.hidden",
+   "want": "{\"error\":\"TEMP_NOT_EMPTY\",\"ok\":false,\"ready\":false}"
+  }
+ ],
+ "probes": []
+}

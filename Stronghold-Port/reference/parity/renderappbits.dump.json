@@ -1,0 +1,145 @@
+{
+ "checks": [
+  {
+   "name": "renderappbits",
+   "spec": {
+    "seconds": [
+     {
+      "name": "zero",
+      "in": {
+       "which": "num",
+       "v": 0
+      }
+     },
+     {
+      "name": "negative",
+      "in": {
+       "which": "num",
+       "v": -1
+      }
+     },
+     {
+      "name": "nan",
+      "in": {
+       "which": "nan"
+      }
+     },
+     {
+      "name": "inf",
+      "in": {
+       "which": "inf"
+      }
+     },
+     {
+      "name": "string",
+      "in": {
+       "which": "str",
+       "v": "0.5"
+      }
+     },
+     {
+      "name": "small",
+      "in": {
+       "which": "num",
+       "v": 0.1
+      }
+     },
+     {
+      "name": "quarter",
+      "in": {
+       "which": "num",
+       "v": 0.25
+      }
+     },
+     {
+      "name": "just-over",
+      "in": {
+       "which": "num",
+       "v": 0.3
+      }
+     },
+     {
+      "name": "three-quarters",
+      "in": {
+       "which": "num",
+       "v": 0.75
+      }
+     },
+     {
+      "name": "one",
+      "in": {
+       "which": "num",
+       "v": 1
+      }
+     },
+     {
+      "name": "big",
+      "in": {
+       "which": "num",
+       "v": 2.6
+      }
+     }
+    ],
+    "pieces": [
+     {
+      "name": "up",
+      "piece": {
+       "dir": "up"
+      }
+     },
+     {
+      "name": "down",
+      "piece": {
+       "dir": "Down"
+      }
+     },
+     {
+      "name": "left",
+      "piece": {
+       "dir": "LEFT"
+      }
+     },
+     {
+      "name": "right",
+      "piece": {
+       "dir": "RIGHT"
+      }
+     },
+     {
+      "name": "unknown",
+      "piece": {
+       "dir": "north"
+      }
+     },
+     {
+      "name": "empty",
+      "piece": {
+       "dir": ""
+      }
+     },
+     {
+      "name": "number",
+      "piece": {
+       "dir": 5
+      }
+     },
+     {
+      "name": "no-dir",
+      "piece": {}
+     },
+     {
+      "name": "null-piece",
+      "piece": null
+     },
+     {
+      "name": "padded",
+      "piece": {
+       "dir": " UP"
+      }
+     }
+    ]
+   },
+   "out": "{\"clock\":[{\"calls\":[0x0000000000000000],\"name\":\"zero\"},{\"calls\":[0x0000000000000000],\"name\":\"negative\"},{\"calls\":[0x0000000000000000],\"name\":\"nan\"},{\"calls\":[0x0000000000000000],\"name\":\"inf\"},{\"calls\":[0x0000000000000000],\"name\":\"string\"},{\"calls\":[0x3fb999999999999a],\"name\":\"small\"},{\"calls\":[0x3fd0000000000000],\"name\":\"quarter\"},{\"calls\":[0x3fd0000000000000,0x3fa9999999999998],\"name\":\"just-over\"},{\"calls\":[0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000],\"name\":\"three-quarters\"},{\"calls\":[0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000],\"name\":\"one\"},{\"calls\":[0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000,0x3fd0000000000000,0x3fb99999999999a0],\"name\":\"big\"}],\"pick\":[{\"got\":\"UP\",\"name\":\"up\"},{\"got\":\"DOWN\",\"name\":\"down\"},{\"got\":\"LEFT\",\"name\":\"left\"},{\"got\":\"RIGHT\",\"name\":\"right\"},{\"got\":null,\"name\":\"unknown\"},{\"got\":null,\"name\":\"empty\"},{\"got\":null,\"name\":\"number\"},{\"got\":null,\"name\":\"no-dir\"},{\"got\":null,\"name\":\"null-piece\"},{\"got\":null,\"name\":\"padded\"}]}"
+  }
+ ]
+}

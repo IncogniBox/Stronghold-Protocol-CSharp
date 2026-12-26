@@ -1,0 +1,592 @@
+{
+ "checks": [
+  {
+   "name": "patch",
+   "out": "{\"ops\":[\"set\",\"merge\",\"add\",\"append\",\"remove\"],\"patches\":[{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x4000000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_TYPE\",\"message\":\"set must preserve the field type\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_TYPE\",\"message\":\"set must preserve the field type\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_PATH\",\"message\":\"path does not exist\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x4000000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_TYPE\",\"message\":\"merge must preserve field types\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_TYPE\",\"message\":\"merge requires objects\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x4010000000000000,0x4014000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_TYPE\",\"message\":\"append requires an array of the same element type\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_PATH\",\"message\":\"remove match does not exist\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_TYPE\",\"message\":\"remove requires match (array values only)\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_RECORD_ID\",\"message\":\"add requires a new namespaced record id\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_RECORD_ID\",\"message\":\"add requires a new namespaced record id\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_RECORD_ID\",\"message\":\"add requires a new namespaced record id\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_PATH\",\"message\":\"path does not exist\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{\"mode_x_ab_one\":{\"id\":\"mode_x_ab_one\"}}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_RECORD_ID\",\"message\":\"add requires a new namespaced record id\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_OP\",\"message\":\"unknown patch operation\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_PATH\",\"message\":\"unknown data file\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_PATH\",\"message\":\"path must contain safe keys or array indexes\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_PATH\",\"message\":\"path must contain safe keys or array indexes\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4022000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_PATH\",\"message\":\"array index does not exist\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x401c000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_SETTING\",\"message\":\"unknown setting\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_SETTING\",\"message\":\"unknown setting\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_PATH\",\"message\":\"a record or field path is required\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_PATH\",\"message\":\"a record or field path is required\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_TYPE\",\"message\":\"ops must be an array\",\"path\":\"ops\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_OP\",\"message\":\"unknown patch operation\",\"path\":\"ops[0]\"}]},{\"data\":{\"bands\":{},\"chess\":{\"chess_ab_one\":{\"id\":\"chess_ab_one\",\"n\":0x3ff0000000000000}},\"config\":{\"economy\":{\"rewardOffer\":{\"count\":0x4008000000000000}},\"modes\":{}},\"effects\":{},\"enemies\":{},\"garrisons\":{},\"items\":{},\"other\":{\"a\":0x3ff0000000000000,\"list\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"nested\":{\"s\":\"y\",\"x\":0x3ff0000000000000}},\"stages\":{},\"tokens\":{},\"waves\":{}},\"problems\":[{\"code\":\"PLUGIN_PATCH_TYPE\",\"message\":\"set must preserve the field type\",\"path\":\"ops[1]\"}]}],\"settings\":[[{\"count\":0x0000000000000000,\"flag\":false,\"mode\":\"a\",\"ratio\":0x3ff0000000000000},{\"count\":0x0000000000000000,\"flag\":false,\"mode\":\"a\",\"ratio\":0x3ff0000000000000},{\"count\":0x4010000000000000,\"flag\":true,\"mode\":\"b\",\"ratio\":0x3ff8000000000000},{\"count\":0x0000000000000000,\"flag\":false,\"mode\":\"a\",\"ratio\":0x3ff0000000000000},{\"count\":0x0000000000000000,\"flag\":false,\"mode\":\"a\",\"ratio\":0x3fe0000000000000}],[{},{},{},{},{}],[{\"unknown\":null},{\"unknown\":null},{\"unknown\":null},{\"unknown\":null},{\"unknown\":null}]]}",
+   "spec": {
+    "base": {
+     "config": {
+      "economy": {
+       "rewardOffer": {
+        "count": 3
+       }
+      },
+      "modes": {}
+     },
+     "chess": {
+      "chess_ab_one": {
+       "id": "chess_ab_one",
+       "n": 1
+      }
+     },
+     "enemies": {},
+     "items": {},
+     "bands": {},
+     "garrisons": {},
+     "effects": {},
+     "waves": {},
+     "stages": {},
+     "tokens": {},
+     "other": {
+      "a": 1,
+      "list": [
+       1,
+       2,
+       3
+      ],
+      "nested": {
+       "x": 1,
+       "s": "y"
+      }
+     }
+    },
+    "defs": [
+     {
+      "flag": {
+       "type": "boolean",
+       "default": false
+      },
+      "mode": {
+       "type": "enum",
+       "options": [
+        "a",
+        "b"
+       ],
+       "default": "a"
+      },
+      "count": {
+       "type": "integer",
+       "min": 0,
+       "max": 10,
+       "step": 2,
+       "default": 0
+      },
+      "ratio": {
+       "type": "number",
+       "min": 0.5,
+       "max": 2,
+       "default": 1
+      }
+     },
+     {},
+     {
+      "unknown": {
+       "type": "number"
+      }
+     }
+    ],
+    "inputs": [
+     null,
+     {},
+     {
+      "flag": true,
+      "mode": "b",
+      "count": 4,
+      "ratio": 1.5
+     },
+     {
+      "flag": "yes",
+      "mode": "c",
+      "count": 3,
+      "ratio": 5
+     },
+     {
+      "count": 4.5,
+      "ratio": 0.5,
+      "mode": "a"
+     }
+    ],
+    "patches": [
+     [
+      "set",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "a"
+        ],
+        "value": 2
+       }
+      ],
+      {}
+     ],
+     [
+      "set-wrong-type",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "a"
+        ],
+        "value": "x"
+       }
+      ],
+      {}
+     ],
+     [
+      "set-null",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "a"
+        ],
+        "value": null
+       }
+      ],
+      {}
+     ],
+     [
+      "set-missing",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "zz"
+        ],
+        "value": 2
+       }
+      ],
+      {}
+     ],
+     [
+      "merge",
+      [
+       {
+        "op": "merge",
+        "file": "other",
+        "path": [
+         "nested"
+        ],
+        "value": {
+         "x": 2
+        }
+       }
+      ],
+      {}
+     ],
+     [
+      "merge-wrong",
+      [
+       {
+        "op": "merge",
+        "file": "other",
+        "path": [
+         "nested"
+        ],
+        "value": {
+         "x": "no"
+        }
+       }
+      ],
+      {}
+     ],
+     [
+      "merge-nonobj",
+      [
+       {
+        "op": "merge",
+        "file": "other",
+        "path": [
+         "nested"
+        ],
+        "value": 5
+       }
+      ],
+      {}
+     ],
+     [
+      "append",
+      [
+       {
+        "op": "append",
+        "file": "other",
+        "path": [
+         "list"
+        ],
+        "value": [
+         4,
+         5
+        ]
+       }
+      ],
+      {}
+     ],
+     [
+      "append-bad",
+      [
+       {
+        "op": "append",
+        "file": "other",
+        "path": [
+         "list"
+        ],
+        "value": [
+         "x"
+        ]
+       }
+      ],
+      {}
+     ],
+     [
+      "remove",
+      [
+       {
+        "op": "remove",
+        "file": "other",
+        "path": [
+         "list"
+        ],
+        "match": 2
+       }
+      ],
+      {}
+     ],
+     [
+      "remove-miss",
+      [
+       {
+        "op": "remove",
+        "file": "other",
+        "path": [
+         "list"
+        ],
+        "match": 9
+       }
+      ],
+      {}
+     ],
+     [
+      "remove-no-match",
+      [
+       {
+        "op": "remove",
+        "file": "other",
+        "path": [
+         "list"
+        ]
+       }
+      ],
+      {}
+     ],
+     [
+      "add",
+      [
+       {
+        "op": "add",
+        "file": "enemies",
+        "id": "enemy_ab_z",
+        "value": {
+         "id": "enemy_ab_z"
+        }
+       }
+      ],
+      {
+       "pluginId": "ab"
+      }
+     ],
+     [
+      "add-dup",
+      [
+       {
+        "op": "add",
+        "file": "chess",
+        "id": "chess_ab_one",
+        "value": {
+         "id": "chess_ab_one"
+        }
+       }
+      ],
+      {
+       "pluginId": "ab"
+      }
+     ],
+     [
+      "add-badns",
+      [
+       {
+        "op": "add",
+        "file": "enemies",
+        "id": "enemy_cd_z",
+        "value": {}
+       }
+      ],
+      {
+       "pluginId": "ab"
+      }
+     ],
+     [
+      "add-path",
+      [
+       {
+        "op": "add",
+        "file": "enemies",
+        "id": "enemy_ab_z",
+        "path": [
+         "deep"
+        ],
+        "value": {}
+       }
+      ],
+      {
+       "pluginId": "ab"
+      }
+     ],
+     [
+      "add-config-mode",
+      [
+       {
+        "op": "add",
+        "file": "config",
+        "id": "mode_x_ab_one",
+        "path": [
+         "modes"
+        ],
+        "value": {
+         "id": "mode_x_ab_one"
+        }
+       }
+      ],
+      {
+       "pluginId": "ab"
+      }
+     ],
+     [
+      "add-nonobj",
+      [
+       {
+        "op": "add",
+        "file": "items",
+        "id": "item_ab_z",
+        "value": 5
+       }
+      ],
+      {
+       "pluginId": "ab"
+      }
+     ],
+     [
+      "unknown-op",
+      [
+       {
+        "op": "copy",
+        "file": "other",
+        "path": [
+         "a"
+        ]
+       }
+      ],
+      {}
+     ],
+     [
+      "unknown-file",
+      [
+       {
+        "op": "set",
+        "file": "nope",
+        "path": [
+         "a"
+        ],
+        "value": 1
+       }
+      ],
+      {}
+     ],
+     [
+      "bad-path",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "__proto__"
+        ],
+        "value": 1
+       }
+      ],
+      {}
+     ],
+     [
+      "bad-path-type",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": "a",
+        "value": 1
+       }
+      ],
+      {}
+     ],
+     [
+      "array-index",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "list",
+         1
+        ],
+        "value": 9
+       }
+      ],
+      {}
+     ],
+     [
+      "array-index-bad",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "list",
+         9
+        ],
+        "value": 9
+       }
+      ],
+      {}
+     ],
+     [
+      "setting",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "a"
+        ],
+        "value": {
+         "$setting": "count"
+        }
+       }
+      ],
+      {
+       "settings": {
+        "count": 7
+       }
+      }
+     ],
+     [
+      "setting-unknown",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "a"
+        ],
+        "value": {
+         "$setting": "nope"
+        }
+       }
+      ],
+      {
+       "settings": {
+        "count": 7
+       }
+      }
+     ],
+     [
+      "setting-extra-key",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "a"
+        ],
+        "value": {
+         "$setting": "count",
+         "x": 2
+        }
+       }
+      ],
+      {
+       "settings": {
+        "count": 7
+       }
+      }
+     ],
+     [
+      "delete-record",
+      [
+       {
+        "op": "set",
+        "file": "chess",
+        "path": [],
+        "value": {}
+       }
+      ],
+      {}
+     ],
+     [
+      "new-record",
+      [
+       {
+        "op": "set",
+        "file": "chess",
+        "path": [],
+        "value": {
+         "bad": {
+          "id": "bad"
+         }
+        }
+       }
+      ],
+      {}
+     ],
+     [
+      "ops-not-array",
+      "x",
+      {}
+     ],
+     [
+      "op-not-object",
+      [
+       5
+      ],
+      {}
+     ],
+     [
+      "multi",
+      [
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "a"
+        ],
+        "value": 5
+       },
+       {
+        "op": "set",
+        "file": "other",
+        "path": [
+         "a"
+        ],
+        "value": "x"
+       },
+       {
+        "op": "append",
+        "file": "other",
+        "path": [
+         "list"
+        ],
+        "value": [
+         7
+        ]
+       }
+      ],
+      {}
+     ]
+    ]
+   }
+  }
+ ]
+}

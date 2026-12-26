@@ -1,0 +1,666 @@
+{
+ "checks": [
+  {
+   "name": "banddraft",
+   "spec": {
+    "bands": [
+     [
+      {
+       "bandId": "b",
+       "sortId": 2
+      },
+      {
+       "bandId": "a",
+       "sortId": 1
+      },
+      {
+       "bandId": "c"
+      },
+      {
+       "bandId": "d",
+       "sortId": 1
+      }
+     ],
+     [
+      {
+       "bandId": "single",
+       "sortId": 3,
+       "modeTypeList": [
+        "SINGLE"
+       ]
+      },
+      {
+       "bandId": "multi",
+       "sortId": 1,
+       "modeTypeList": [
+        "MULTI"
+       ]
+      },
+      {
+       "bandId": "both",
+       "sortId": 2,
+       "modeTypeList": [
+        "SINGLE",
+        "MULTI"
+       ]
+      },
+      {
+       "bandId": "none",
+       "sortId": 0
+      }
+     ],
+     [],
+     null
+    ],
+    "modeTypes": [
+     null,
+     "SINGLE",
+     "MULTI"
+    ],
+    "taken": [
+     [],
+     [
+      "a"
+     ],
+     [
+      "band_bldsk"
+     ],
+     [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    ],
+    "order": [
+     {
+      "bandId": "a",
+      "sortId": 1
+     },
+     {
+      "bandId": "d",
+      "sortId": 1
+     },
+     {
+      "bandId": "b",
+      "sortId": 2
+     },
+     {
+      "bandId": "c"
+     }
+    ],
+    "timeout": [
+     {
+      "bands": [],
+      "taken": []
+     },
+     {
+      "bands": [],
+      "taken": [],
+      "defaultId": ""
+     },
+     {
+      "bands": [
+       {
+        "bandId": "band_bldsk",
+        "sortId": 1
+       }
+      ],
+      "taken": []
+     },
+     {
+      "bands": [
+       {
+        "bandId": "band_bldsk",
+        "sortId": 1
+       },
+       {
+        "bandId": "x",
+        "sortId": 2
+       }
+      ],
+      "taken": [
+       "band_bldsk"
+      ]
+     },
+     {
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "band_bldsk",
+        "sortId": 2
+       }
+      ],
+      "taken": []
+     },
+     {
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       }
+      ],
+      "taken": [
+       "a"
+      ]
+     },
+     {
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       }
+      ],
+      "taken": [],
+      "defaultId": "zzz"
+     },
+     {
+      "bands": [
+       {
+        "bandId": "",
+        "sortId": 1
+       },
+       {
+        "bandId": "b"
+       }
+      ],
+      "taken": []
+     }
+    ],
+    "teammate": [
+     {
+      "picks": [
+       [
+        "p1",
+        "a"
+       ],
+       [
+        "p2",
+        "a"
+       ],
+       [
+        "p1",
+        "b"
+       ],
+       [
+        "p3",
+        5
+       ],
+       [
+        "p2",
+        null
+       ]
+      ],
+      "myId": "p1"
+     },
+     {
+      "picks": [
+       [
+        "p1",
+        "a"
+       ],
+       [
+        "p2",
+        "a"
+       ]
+      ],
+      "myId": null
+     },
+     {
+      "picks": [],
+      "myId": "p1"
+     }
+    ],
+    "selection": [
+     {
+      "sel": null,
+      "bands": [],
+      "taken": [],
+      "myPick": null,
+      "myTurn": false
+     },
+     {
+      "sel": "x",
+      "bands": [],
+      "taken": [],
+      "myPick": null,
+      "myTurn": false
+     },
+     {
+      "sel": null,
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [],
+      "myPick": null,
+      "myTurn": false
+     },
+     {
+      "sel": null,
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [],
+      "myPick": "a",
+      "myTurn": false
+     },
+     {
+      "sel": "a",
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [
+       "a"
+      ],
+      "myPick": null,
+      "myTurn": true
+     },
+     {
+      "sel": "a",
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [
+       "a"
+      ],
+      "myPick": null,
+      "myTurn": false
+     },
+     {
+      "sel": "b",
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [],
+      "myPick": null,
+      "myTurn": true
+     },
+     {
+      "sel": null,
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [],
+      "myPick": null,
+      "myTurn": false,
+      "defaultId": ""
+     }
+    ],
+    "auto": [
+     {
+      "sel": null,
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [],
+      "myPick": null
+     },
+     {
+      "sel": "a",
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [],
+      "myPick": null
+     },
+     {
+      "sel": "a",
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [
+       "a"
+      ],
+      "myPick": null
+     },
+     {
+      "sel": "zz",
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [],
+      "myPick": null
+     },
+     {
+      "sel": "a",
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [],
+      "myPick": "b"
+     },
+     {
+      "sel": null,
+      "bands": [],
+      "taken": [],
+      "myPick": null
+     },
+     {
+      "sel": null,
+      "bands": [
+       {
+        "bandId": "a",
+        "sortId": 1
+       },
+       {
+        "bandId": "d",
+        "sortId": 1
+       },
+       {
+        "bandId": "b",
+        "sortId": 2
+       },
+       {
+        "bandId": "c"
+       }
+      ],
+      "taken": [],
+      "myPick": null,
+      "defaultId": ""
+     }
+    ],
+    "clocks": [
+     null,
+     {},
+     {
+      "draft": null
+     },
+     {
+      "draft": "x"
+     },
+     {
+      "draft": {
+       "untimed": true
+      }
+     },
+     {
+      "draft": {
+       "turnDeadline": 5000,
+       "turnSeconds": 30
+      },
+      "deadline": 6000
+     },
+     {
+      "draft": {
+       "turnDeadline": 5000
+      },
+      "deadline": 0
+     },
+     {
+      "draft": {
+       "turnDeadline": "5000"
+      },
+      "deadline": "7000"
+     },
+     {
+      "draft": {
+       "turnDeadline": 0
+      }
+     },
+     {
+      "draft": {
+       "turnDeadline": 5000
+      },
+      "deadline": -1
+     },
+     {
+      "draft": {
+       "turnDeadline": 100,
+       "turnSeconds": -5
+      }
+     },
+     {
+      "draft": {
+       "turnDeadline": 100,
+       "turnSeconds": "30"
+      }
+     }
+    ],
+    "info": [
+     {
+      "myPick": "a",
+      "pickName": "华法琳",
+      "myTurn": false,
+      "waiting": true
+     },
+     {
+      "myPick": "a",
+      "pickName": null,
+      "myTurn": false,
+      "waiting": false
+     },
+     {
+      "myPick": null,
+      "myTurn": true,
+      "secs": 30
+     },
+     {
+      "myPick": null,
+      "myTurn": true,
+      "secs": 10
+     },
+     {
+      "myPick": null,
+      "myTurn": true,
+      "secs": 10.6
+     },
+     {
+      "myPick": null,
+      "myTurn": true,
+      "secs": null
+     },
+     {
+      "myPick": null,
+      "myTurn": false,
+      "turnName": "甲",
+      "secs": 5
+     },
+     {
+      "myPick": null,
+      "myTurn": false,
+      "turnName": null,
+      "secs": null
+     },
+     {
+      "myPick": null,
+      "myTurn": false,
+      "turnName": "乙",
+      "secs": "7"
+     }
+    ],
+    "tips": [
+     {
+      "timed": false
+     },
+     {
+      "timed": true,
+      "turnSeconds": null
+     },
+     {
+      "timed": true,
+      "turnSeconds": 30
+     },
+     {
+      "timed": true,
+      "turnSeconds": 30.4
+     },
+     {
+      "timed": true,
+      "turnSeconds": "30",
+      "autoName": "甲",
+      "selected": true
+     },
+     {
+      "timed": true,
+      "turnSeconds": 30,
+      "autoName": "甲",
+      "selected": false
+     },
+     {
+      "timed": true,
+      "turnSeconds": 30,
+      "autoName": ""
+     }
+    ]
+   },
+   "out": "{\"allowed\":[[{\"bandId\":\"a\",\"sortId\":0x3ff0000000000000},{\"bandId\":\"d\",\"sortId\":0x3ff0000000000000},{\"bandId\":\"b\",\"sortId\":0x4000000000000000},{\"bandId\":\"c\"}],[{\"bandId\":\"a\",\"sortId\":0x3ff0000000000000},{\"bandId\":\"d\",\"sortId\":0x3ff0000000000000},{\"bandId\":\"b\",\"sortId\":0x4000000000000000},{\"bandId\":\"c\"}],[{\"bandId\":\"a\",\"sortId\":0x3ff0000000000000},{\"bandId\":\"d\",\"sortId\":0x3ff0000000000000},{\"bandId\":\"b\",\"sortId\":0x4000000000000000},{\"bandId\":\"c\"}],[{\"bandId\":\"none\",\"sortId\":0x0000000000000000},{\"bandId\":\"multi\",\"modeTypeList\":[\"MULTI\"],\"sortId\":0x3ff0000000000000},{\"bandId\":\"both\",\"modeTypeList\":[\"SINGLE\",\"MULTI\"],\"sortId\":0x4000000000000000},{\"bandId\":\"single\",\"modeTypeList\":[\"SINGLE\"],\"sortId\":0x4008000000000000}],[{\"bandId\":\"none\",\"sortId\":0x0000000000000000},{\"bandId\":\"both\",\"modeTypeList\":[\"SINGLE\",\"MULTI\"],\"sortId\":0x4000000000000000},{\"bandId\":\"single\",\"modeTypeList\":[\"SINGLE\"],\"sortId\":0x4008000000000000}],[{\"bandId\":\"none\",\"sortId\":0x0000000000000000},{\"bandId\":\"multi\",\"modeTypeList\":[\"MULTI\"],\"sortId\":0x3ff0000000000000},{\"bandId\":\"both\",\"modeTypeList\":[\"SINGLE\",\"MULTI\"],\"sortId\":0x4000000000000000}],[],[],[],[],[],[]],\"auto\":[\"a\",\"a\",\"d\",\"a\",null,\"band_bldsk\",\"a\"],\"clock\":[null,null,null,null,null,{\"deadline\":0x40b7700000000000,\"total\":0x403e000000000000},{\"deadline\":0x40b3880000000000,\"total\":null},{\"deadline\":0x40bb580000000000,\"total\":null},null,{\"deadline\":0x40b3880000000000,\"total\":null},{\"deadline\":0x4059000000000000,\"total\":null},{\"deadline\":0x4059000000000000,\"total\":0x403e000000000000}],\"defaultTimeoutBand\":\"band_bldsk\",\"info\":[{\"secs\":null,\"text\":\"已选择「华法琳」，等待其他博士\",\"tone\":\"mint\"},{\"secs\":null,\"text\":\"已选择「」\",\"tone\":\"mint\"},{\"secs\":0x403e000000000000,\"text\":\"轮到你决策\",\"tone\":\"gold\"},{\"secs\":0x4024000000000000,\"text\":\"轮到你决策\",\"tone\":\"warn\"},{\"secs\":0x4026000000000000,\"text\":\"轮到你决策\",\"tone\":\"gold\"},{\"secs\":null,\"text\":\"轮到你决策\",\"tone\":\"gold\"},{\"secs\":0x4014000000000000,\"text\":\"甲 决策中\",\"tone\":\"warn\"},{\"secs\":null,\"text\":\"等待轮到你\",\"tone\":\"dim\"},{\"secs\":null,\"text\":\"乙 决策中\",\"tone\":\"dim\"}],\"selection\":[null,\"x\",\"a\",\"a\",\"d\",\"a\",\"b\",\"a\"],\"teammate\":[[],[[\"a\",[\"p1\",\"p2\"]]],[]],\"timeout\":[\"band_bldsk\",null,\"band_bldsk\",\"x\",\"band_bldsk\",\"band_bldsk\",\"a\",\"band_bldsk\"],\"tip\":[\"联合模拟在选择策略时可以进行一次跳过；本局不限时\",\"联合模拟在选择策略时可以进行一次跳过；每位博士限时决策\",\"联合模拟在选择策略时可以进行一次跳过；每位博士有 30 秒\",\"联合模拟在选择策略时可以进行一次跳过；每位博士有 30 秒\",\"联合模拟在选择策略时可以进行一次跳过；每位博士有 30 秒，超时将自动选择当前选中的「甲」\",\"联合模拟在选择策略时可以进行一次跳过；每位博士有 30 秒，超时将自动选择「甲」\",\"联合模拟在选择策略时可以进行一次跳过；每位博士有 30 秒\"]}"
+  }
+ ]
+}

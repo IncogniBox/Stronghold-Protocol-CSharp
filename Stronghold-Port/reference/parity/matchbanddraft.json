@@ -1,0 +1,601 @@
+{
+ "items": [
+  {
+   "name": "band.0",
+   "want": "{\"outs\":[[\"humans\",[\"p0\",\"b0\",\"p1\",\"b1\"]]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[],\"order\":[\"p0\",\"b0\",\"p1\",\"b1\"],\"picks\":[],\"players\":[],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.1",
+   "want": "{\"outs\":[[\"humans\",[\"p0\",\"p1\",\"b0\",\"b1\"]]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[],\"order\":[\"p0\",\"b0\",\"p1\",\"b1\"],\"picks\":[],\"players\":[],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.2",
+   "want": "{\"outs\":[[\"turn\",\"p0\"]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[],\"order\":[\"p0\",\"p1\"],\"picks\":[],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.3",
+   "want": "{\"outs\":[[\"turn\",\"p0\"],[\"turn\",null]],\"state\":{\"focus\":null,\"idx\":0x4014000000000000,\"log\":[],\"order\":[\"p0\",\"p1\"],\"picks\":[],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.4",
+   "want": "{\"outs\":[[\"turnms\",0x40d86a0000000000],[\"turnms\",0x40e86a0000000000]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[],\"order\":[\"p0\"],\"picks\":[],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"}],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.5",
+   "want": "{\"outs\":[[\"taken\",true],[\"taken\",false],[\"default\",\"band_amiya\"],[\"timeout\",\"band_amiya\"],[\"focus\",{\"ok\":true}],[\"timeout\",\"band_amiya\"],[\"focus\",{\"ok\":true}],[\"timeout\",\"band_amiya\"]],\"state\":{\"focus\":[],\"idx\":0x0000000000000000,\"log\":[],\"order\":[\"p0\",\"p1\"],\"picks\":[[\"p0\",\"band_bldsk\"]],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.6",
+   "want": "{\"outs\":[[\"pick\",{\"error\":\"BAD_TARGET\"}],[\"pick\",{\"error\":\"NOT_YOUR_TURN\"}],[\"pick\",{\"ok\":true}],[\"pick\",{\"error\":\"ALREADY\"}],[\"pick\",{\"error\":\"NOT_YOUR_TURN\"}],[\"pick\",{\"error\":\"NOT_YOUR_TURN\"}]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[[\"markPrivate\",\"p0\"],[\"markPublic\"],[\"startDraftTurn\"]],\"order\":[\"p0\",\"p1\"],\"picks\":[[\"p0\",\"band_amiya\"]],\"players\":[{\"bandId\":\"band_amiya\",\"lp\":0x4039000000000000,\"playerId\":\"p0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.7",
+   "want": "{\"outs\":[[\"pick\",{\"error\":\"NOT_YOUR_TURN\"}]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[],\"order\":[\"p0\",\"p1\"],\"picks\":[[\"p0\",\"band_bldsk\"]],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.8",
+   "want": "{\"outs\":[[\"skip\",{\"detail\":\"no skip in solo\",\"error\":\"WRONG_PHASE\"}]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[],\"order\":[\"p0\",\"p1\"],\"picks\":[],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.9",
+   "want": "{\"outs\":[[\"skip\",{\"detail\":\"no skip left\",\"error\":\"ALREADY\"}]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[],\"order\":[\"p0\",\"p1\"],\"picks\":[],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[[\"p0\",0x0000000000000000]]}}"
+  },
+  {
+   "name": "band.10",
+   "want": "{\"outs\":[[\"skip\",{\"detail\":\"nobody to pass to\",\"error\":\"BAD_TARGET\"}]],\"state\":{\"focus\":null,\"idx\":0x3ff0000000000000,\"log\":[],\"order\":[\"p0\",\"p1\"],\"picks\":[],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[[\"p1\",0x3ff0000000000000]]}}"
+  },
+  {
+   "name": "band.11",
+   "want": "{\"outs\":[[\"skip\",{\"ok\":true}]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[[\"startDraftTurn\"]],\"order\":[\"b0\",\"p1\",\"p0\"],\"picks\":[],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"b0\"},{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[[\"p0\",0x3ff0000000000000]]}}"
+  },
+  {
+   "name": "band.12",
+   "want": "{\"outs\":[[\"apply\",\"p0\",\"band_amiya\"],[\"apply\",\"p1\",\"band_bldsk\"],[\"apply\",\"p1\",\"nope\"]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[[\"markPrivate\",\"p1\"],[\"markPublic\"],[\"startDraftTurn\"]],\"order\":[\"p0\",\"p1\"],\"picks\":[[\"p0\",\"band_bldsk\"],[\"p1\",\"band_amiya\"]],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"},{\"bandId\":\"band_amiya\",\"lp\":0x4039000000000000,\"playerId\":\"p1\"}],\"skipsLeft\":[]}}"
+  },
+  {
+   "name": "band.13",
+   "want": "{\"outs\":[[\"pick\",{\"error\":\"WRONG_PHASE\"}],[\"focus\",{\"error\":\"WRONG_PHASE\"}],[\"skip\",{\"error\":\"WRONG_PHASE\"}]],\"state\":{\"focus\":null,\"idx\":0x0000000000000000,\"log\":[],\"order\":[\"p0\"],\"picks\":[],\"players\":[{\"bandId\":null,\"lp\":0x0000000000000000,\"playerId\":\"p0\"}],\"skipsLeft\":[]}}"
+  }
+ ],
+ "probes": {
+  "cases": [
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [],
+    "bots": [
+     "b0",
+     "b1"
+    ],
+    "draft": {
+     "order": [
+      "p0",
+      "b0",
+      "p1",
+      "b1"
+     ],
+     "idx": 0,
+     "picks": {},
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "humans"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": true,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [],
+    "bots": [
+     "b0",
+     "b1"
+    ],
+    "draft": {
+     "order": [
+      "p0",
+      "b0",
+      "p1",
+      "b1"
+     ],
+     "idx": 0,
+     "picks": {},
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "humans"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 0,
+     "picks": {},
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "turn"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 1,
+     "picks": {},
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "turn",
+      "idx": 0
+     },
+     {
+      "op": "turn",
+      "idx": 5
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 0.5,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0"
+     ],
+     "idx": 0,
+     "picks": {},
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "turnms",
+      "scale": 0.5
+     },
+     {
+      "op": "turnms",
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 0,
+     "picks": {
+      "p0": "band_bldsk"
+     },
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "taken",
+      "bandId": "band_bldsk",
+      "pid": "p1"
+     },
+     {
+      "op": "taken",
+      "bandId": "band_bldsk",
+      "pid": "p0"
+     },
+     {
+      "op": "default",
+      "pid": "p1"
+     },
+     {
+      "op": "timeout",
+      "pid": "p1"
+     },
+     {
+      "op": "focus",
+      "pid": "p1",
+      "bandId": "band_amiya"
+     },
+     {
+      "op": "timeout",
+      "pid": "p1"
+     },
+     {
+      "op": "focus",
+      "pid": "p1",
+      "bandId": null
+     },
+     {
+      "op": "timeout",
+      "pid": "p1"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 0,
+     "picks": {},
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "pick",
+      "pid": "p0",
+      "bandId": "nope"
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "bandId": "band_amiya"
+     },
+     {
+      "op": "pick",
+      "pid": "p0",
+      "bandId": "band_amiya"
+     },
+     {
+      "op": "pick",
+      "pid": "p0",
+      "bandId": "band_bldsk"
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "bandId": "band_amiya"
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "bandId": "band_amiya"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 0,
+     "picks": {
+      "p0": "band_bldsk"
+     },
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "pick",
+      "pid": "p1",
+      "bandId": "band_bldsk"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": true,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 0,
+     "picks": {},
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "skip",
+      "pid": "p0"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 0,
+     "picks": {},
+     "skipsLeft": {
+      "p0": 0
+     }
+    },
+    "ops": [
+     {
+      "op": "skip",
+      "pid": "p0"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 1,
+     "picks": {},
+     "skipsLeft": {
+      "p1": 1
+     }
+    },
+    "ops": [
+     {
+      "op": "skip",
+      "pid": "p1"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": true,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "b0",
+      "isBot": true
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [
+     "b0"
+    ],
+    "draft": {
+     "order": [
+      "p0",
+      "b0",
+      "p1"
+     ],
+     "idx": 0,
+     "picks": {},
+     "skipsLeft": {
+      "p0": 2
+     }
+    },
+    "ops": [
+     {
+      "op": "skip",
+      "pid": "p0"
+     }
+    ]
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     },
+     {
+      "playerId": "p1",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "idx": 0,
+     "picks": {
+      "p0": "band_bldsk"
+     },
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "apply",
+      "pid": "p0",
+      "bandId": "band_amiya",
+      "dedupe": true
+     },
+     {
+      "op": "apply",
+      "pid": "p1",
+      "bandId": "band_bldsk",
+      "dedupe": true
+     },
+     {
+      "op": "apply",
+      "pid": "p1",
+      "bandId": "nope",
+      "dedupe": false
+     }
+    ]
+   },
+   {
+    "phase": "PREP",
+    "aiPicksLast": false,
+    "isSolo": false,
+    "timerScale": 1,
+    "players": [
+     {
+      "playerId": "p0",
+      "isBot": false
+     }
+    ],
+    "bots": [],
+    "draft": {
+     "order": [
+      "p0"
+     ],
+     "idx": 0,
+     "picks": {},
+     "skipsLeft": {}
+    },
+    "ops": [
+     {
+      "op": "pick",
+      "pid": "p0",
+      "bandId": "band_bldsk"
+     },
+     {
+      "op": "focus",
+      "pid": "p0",
+      "bandId": "band_bldsk"
+     },
+     {
+      "op": "skip",
+      "pid": "p0"
+     }
+    ]
+   }
+  ]
+ }
+}

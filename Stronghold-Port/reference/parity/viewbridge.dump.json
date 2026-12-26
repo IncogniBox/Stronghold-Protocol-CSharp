@@ -1,0 +1,243 @@
+{
+ "checks": [
+  {
+   "name": "setpiecedir",
+   "out": "[{\"calls\":[[0x401c000000000000,\"UP\"]],\"ret\":null},{\"calls\":[[0x401c000000000000,\"LEFT\"]],\"ret\":null},{\"calls\":[[0x401c000000000000,\"RIGHT\"]],\"ret\":null},{\"calls\":[],\"ret\":null},{\"calls\":[[0x401c000000000000,\"DOWN\"]],\"ret\":null},{\"calls\":[[\"p:7\",\"UP\"]],\"ret\":null},{\"calls\":[],\"ret\":null},{\"calls\":[],\"ret\":null},{\"calls\":[],\"ret\":null},{\"calls\":[],\"ret\":null},{\"calls\":[],\"ret\":null},{\"calls\":[],\"ret\":null}]",
+   "spec": {
+    "cases": [
+     {
+      "view": "rec",
+      "uid": 7,
+      "dir": "UP"
+     },
+     {
+      "view": "rec",
+      "uid": 7,
+      "dir": "left"
+     },
+     {
+      "view": "rec",
+      "uid": 7,
+      "dir": null
+     },
+     {
+      "view": "throw",
+      "uid": 7,
+      "dir": "UP"
+     },
+     {
+      "view": "wrapped",
+      "uid": 7,
+      "dir": "DOWN"
+     },
+     {
+      "view": "views",
+      "uid": 7,
+      "dir": "up"
+     },
+     {
+      "view": "viewNoDir",
+      "uid": 7,
+      "dir": "UP"
+     },
+     {
+      "view": "viewsUndef",
+      "uid": 7,
+      "dir": "UP"
+     },
+     {
+      "view": "rec",
+      "uid": "7",
+      "dir": "UP"
+     },
+     {
+      "view": "rec",
+      "uid": 7.5,
+      "dir": "UP"
+     },
+     {
+      "view": "rec",
+      "uid": null,
+      "dir": "UP"
+     },
+     {
+      "view": "null",
+      "uid": 7,
+      "dir": "UP"
+     }
+    ]
+   }
+  },
+  {
+   "name": "syncpiecedirs",
+   "out": "[{\"calls\":[[0x3ff0000000000000,\"LEFT\"],[0x4000000000000000,\"RIGHT\"],[0x4014000000000000,\"RIGHT\"],[0x4018000000000000,\"RIGHT\"]]},{\"calls\":[[0x3ff0000000000000,\"LEFT\"],[0x4000000000000000,\"RIGHT\"],[0x4008000000000000,\"UP\"],[0x4014000000000000,\"RIGHT\"],[0x4018000000000000,\"RIGHT\"]]},{\"calls\":[]},{\"calls\":[[0x3ff0000000000000,\"DOWN\"]]},{\"calls\":[]},{\"calls\":[]}]",
+   "spec": {
+    "cases": [
+     {
+      "view": "rec",
+      "priv": "p1",
+      "skip": 3
+     },
+     {
+      "view": "rec",
+      "priv": "p1",
+      "skip": null
+     },
+     {
+      "view": "rec",
+      "priv": "p2",
+      "skip": 3
+     },
+     {
+      "view": "rec",
+      "priv": "p3",
+      "skip": null
+     },
+     {
+      "view": "rec",
+      "priv": null,
+      "skip": 3
+     },
+     {
+      "view": "null",
+      "priv": "p1",
+      "skip": 3
+     }
+    ],
+    "privs": {
+     "p1": {
+      "board": [
+       {
+        "uid": 1,
+        "dir": "LEFT"
+       },
+       {
+        "uid": 2
+       },
+       {
+        "uid": 3,
+        "dir": "UP"
+       },
+       null,
+       "x"
+      ],
+      "hand": [
+       {
+        "uid": 4,
+        "kind": "item"
+       },
+       {
+        "uid": 5
+       }
+      ],
+      "temp": [
+       {
+        "uid": 6,
+        "dir": "UP"
+       },
+       {
+        "uid": "7"
+       }
+      ]
+     },
+     "p2": {
+      "board": "x",
+      "hand": null,
+      "temp": [
+       {
+        "uid": 9,
+        "kind": "item"
+       }
+      ]
+     },
+     "p3": {
+      "board": [
+       {
+        "uid": 1,
+        "dir": "DOWN"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "showrange",
+   "out": "[{\"calls\":[[[[0x4000000000000000,0x4008000000000000],[0x4008000000000000,0x4008000000000000],[0x4000000000000000,0x4000000000000000]],{\"color\":0x416ff38660000000,\"fill\":0x3fd70a3d70a3d70a,\"group\":\"facing\",\"line\":0x3ff0000000000000}]],\"ret\":[[0x4000000000000000,0x4008000000000000],[0x4008000000000000,0x4008000000000000],[0x4000000000000000,0x4000000000000000]]},{\"calls\":[[[],{\"color\":0x416ff38660000000,\"fill\":0x3fd70a3d70a3d70a,\"group\":\"facing\",\"line\":0x3ff0000000000000}]],\"ret\":[]},{\"calls\":[[[[0x3ff0000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],{\"color\":0x416ff38660000000,\"fill\":0x3fd70a3d70a3d70a,\"group\":\"facing\",\"line\":0x3ff0000000000000}]],\"ret\":[[0x3ff0000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]]},{\"calls\":[[[],{\"color\":0x416ff38660000000,\"fill\":0x3fd70a3d70a3d70a,\"group\":\"facing\",\"line\":0x3ff0000000000000}]],\"ret\":[]},{\"calls\":[],\"ret\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]]},{\"calls\":[],\"ret\":[]},{\"calls\":[],\"ret\":[]},{\"calls\":[],\"ret\":[]}]",
+   "spec": {
+    "cases": [
+     {
+      "view": "rec",
+      "grid": "g",
+      "dir": "UP",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "view": "rec",
+      "grid": "g",
+      "dir": null,
+      "row": 2,
+      "col": 3
+     },
+     {
+      "view": "rec",
+      "grid": "g",
+      "dir": "left",
+      "row": 1,
+      "col": 1
+     },
+     {
+      "view": "rec",
+      "grid": null,
+      "dir": "UP",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "view": "throw",
+      "grid": "g",
+      "dir": "DOWN",
+      "row": 0,
+      "col": 0
+     },
+     {
+      "view": "noHL",
+      "grid": "g",
+      "dir": "UP",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "view": "null",
+      "grid": "g",
+      "dir": "UP",
+      "row": 2,
+      "col": 3
+     },
+     {
+      "view": "wrapped",
+      "grid": "g",
+      "dir": "UP",
+      "row": 2,
+      "col": 3
+     }
+    ],
+    "grid": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   }
+  }
+ ]
+}

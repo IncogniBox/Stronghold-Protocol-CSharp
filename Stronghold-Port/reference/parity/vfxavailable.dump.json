@@ -1,0 +1,74 @@
+{
+ "checks": [
+  {
+   "name": "vfxavailable",
+   "spec": {
+    "fixtures": {
+     "nullList": null,
+     "empty": {
+      "groups": {}
+     },
+     "emptyPrefabs": {
+      "groups": {
+       "fx/prefabs": {}
+      }
+     },
+     "fatal": {
+      "groups": {
+       "fx/prefabs": {
+        "a": {
+         "path": "x"
+        }
+       }
+      }
+     },
+     "sourcesEmpty": {
+      "sources": []
+     },
+     "sourcesMixed": {
+      "sources": [
+       {
+        "groups": {}
+       },
+       {
+        "groups": {
+         "fx/prefabs": {
+          "b": {}
+         }
+        }
+       }
+      ]
+     },
+     "sourcesNone": {
+      "sources": [
+       {
+        "groups": {}
+       },
+       {
+        "groups": {
+         "fx/prefabs": {}
+        }
+       }
+      ]
+     },
+     "groupsNull": {
+      "groups": null
+     }
+    },
+    "bodies": {
+     "/data/local-fx.json": {
+      "groups": {
+       "fx/prefabs": {
+        "base": {
+         "path": "b.prefab"
+        }
+       }
+      }
+     }
+    },
+    "fxListUrl": "/data/local-fx.json"
+   },
+   "out": "{\"cleared\":{\"log\":[\"/data/local-fx.json\"],\"sources\":null},\"first\":{\"log\":[\"/data/local-fx.json\"],\"sources\":{\"groups\":{\"fx/prefabs\":{\"base\":{\"path\":\"b.prefab\"}}}}},\"hasEffectsMixed\":false,\"hasEffectsNone\":false,\"listHasEffectsCleared\":false,\"listHasEffectsFirst\":true,\"lists\":[{\"got\":false,\"name\":\"nullList\"},{\"got\":false,\"name\":\"empty\"},{\"got\":false,\"name\":\"emptyPrefabs\"},{\"got\":true,\"name\":\"fatal\"},{\"got\":false,\"name\":\"sourcesEmpty\"},{\"got\":false,\"name\":\"sourcesMixed\"},{\"got\":false,\"name\":\"sourcesNone\"},{\"got\":false,\"name\":\"groupsNull\"}],\"repack\":{\"log\":[\"/data/local-fx.json\"],\"sources\":{\"groups\":{\"fx/prefabs\":{\"base\":{\"path\":\"b.prefab\"}}}}},\"reuse\":true}"
+  }
+ ]
+}

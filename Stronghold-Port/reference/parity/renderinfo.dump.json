@@ -1,0 +1,244 @@
+{
+ "checks": [
+  {
+   "name": "renderinfo",
+   "spec": {
+    "infos": [
+     {
+      "name": "null",
+      "u": null
+     },
+     {
+      "name": "no-id",
+      "u": {
+       "kind": "op"
+      }
+     },
+     {
+      "name": "id-null",
+      "u": {
+       "id": null
+      }
+     },
+     {
+      "name": "id-number",
+      "u": {
+       "id": 3
+      }
+     },
+     {
+      "name": "id-string",
+      "u": {
+       "id": "u3"
+      }
+     },
+     {
+      "name": "minimal",
+      "u": {
+       "id": 1
+      }
+     },
+     {
+      "name": "defaults",
+      "u": {
+       "id": 2,
+       "kind": "",
+       "side": "enemy",
+       "name": null,
+       "tier": 0,
+       "golden": 0,
+       "x": "3",
+       "y": "x",
+       "maxHp": "50"
+      }
+     },
+     {
+      "name": "full",
+      "u": {
+       "id": 7,
+       "uid": "u7",
+       "kind": "op",
+       "side": "ally",
+       "ownerId": "p1",
+       "defId": "d7",
+       "name": "N",
+       "tier": 2,
+       "golden": 1,
+       "spine": "sp",
+       "avatar": "av",
+       "x": 4.5,
+       "y": -2,
+       "facing": -1,
+       "maxHp": 0,
+       "boss": 1,
+       "motion": "FLY",
+       "atkInterval": 1.25,
+       "dir": "DOWN",
+       "form": "f1",
+       "skillIndex": 2,
+       "ammoSkill": true,
+       "moduleId": "m1",
+       "area": "board",
+       "items": [
+        "i1",
+        2,
+        "i2",
+        null
+       ],
+       "itemProgress": [
+        {
+         "uid": "u1",
+         "id": "i1",
+         "current": 2,
+         "total": 8
+        }
+       ],
+       "progress": {
+        "current": 1,
+        "total": 3
+       },
+       "ownerCharId": "owner9",
+       "standInFor": "sif",
+       "skin": "sk1",
+       "diy": {
+        "charId": "c9",
+        "skillIndex": 3,
+        "uniEquipId": "m2"
+       }
+      }
+     },
+     {
+      "name": "types",
+      "u": {
+       "id": 8,
+       "uid": 0,
+       "kind": 5,
+       "side": "other",
+       "ownerId": 0,
+       "defId": 0,
+       "name": 0,
+       "tier": "3",
+       "golden": "",
+       "x": true,
+       "y": false,
+       "facing": "-1",
+       "maxHp": -4,
+       "boss": "",
+       "motion": 0,
+       "atkInterval": -3,
+       "dir": 5,
+       "form": null,
+       "skillIndex": 2.5,
+       "ammoSkill": 1,
+       "moduleId": 7,
+       "area": "",
+       "items": "x",
+       "itemProgress": "x",
+       "progress": [],
+       "ownerCharId": "",
+       "standInFor": "",
+       "skin": "",
+       "diy": {
+        "charId": 1
+       }
+      }
+     },
+     {
+      "name": "diy-bad",
+      "u": {
+       "id": 9,
+       "diy": {
+        "charId": "c1"
+       }
+      }
+     },
+     {
+      "name": "diy-skill-float",
+      "u": {
+       "id": 10,
+       "diy": {
+        "charId": "c1",
+        "skillIndex": 1.5,
+        "uniEquipId": 2
+       }
+      }
+     },
+     {
+      "name": "spine-chain",
+      "u": {
+       "id": 13,
+       "defId": "dd"
+      }
+     },
+     {
+      "name": "nan-numbers",
+      "u": {
+       "id": 14,
+       "x": null,
+       "y": {},
+       "maxHp": [],
+       "facing": -1
+      }
+     }
+    ],
+    "deaths": [
+     {
+      "name": "op",
+      "info": {
+       "kind": "op"
+      },
+      "consumed": false,
+      "reason": null
+     },
+     {
+      "name": "device",
+      "info": {
+       "kind": "device"
+      },
+      "consumed": false,
+      "reason": null
+     },
+     {
+      "name": "null-info",
+      "info": null,
+      "consumed": false,
+      "reason": null
+     },
+     {
+      "name": "consumed",
+      "info": {
+       "kind": "op"
+      },
+      "consumed": true,
+      "reason": null
+     },
+     {
+      "name": "forced",
+      "info": {
+       "kind": "op"
+      },
+      "consumed": false,
+      "reason": "forcedExit"
+     },
+     {
+      "name": "die",
+      "info": {
+       "kind": "op"
+      },
+      "consumed": false,
+      "reason": "die"
+     },
+     {
+      "name": "consumed-device-forced",
+      "info": {
+       "kind": "device"
+      },
+      "consumed": true,
+      "reason": "forcedExit"
+     }
+    ]
+   },
+   "out": "{\"deaths\":[{\"got\":true,\"name\":\"op\"},{\"got\":false,\"name\":\"device\"},{\"got\":true,\"name\":\"null-info\"},{\"got\":false,\"name\":\"consumed\"},{\"got\":false,\"name\":\"forced\"},{\"got\":true,\"name\":\"die\"},{\"got\":false,\"name\":\"consumed-device-forced\"}],\"infos\":[{\"got\":null,\"name\":\"null\"},{\"got\":null,\"name\":\"no-id\"},{\"got\":null,\"name\":\"id-null\"},{\"got\":{\"ammoSkill\":null,\"area\":null,\"atkInterval\":null,\"avatar\":null,\"boss\":false,\"defId\":null,\"dir\":null,\"diy\":null,\"facing\":0x3ff0000000000000,\"form\":null,\"garrisonTags\":null,\"golden\":false,\"id\":0x4008000000000000,\"itemProgress\":null,\"items\":null,\"kind\":\"enemy\",\"maxHp\":0x3ff0000000000000,\"moduleId\":null,\"motion\":null,\"name\":\"\",\"ownerCharId\":null,\"ownerId\":null,\"progress\":null,\"showTag\":null,\"side\":\"enemy\",\"skillIndex\":null,\"skin\":null,\"spine\":null,\"standInFor\":null,\"tier\":0x3ff0000000000000,\"uid\":null,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"name\":\"id-number\"},{\"got\":{\"ammoSkill\":null,\"area\":null,\"atkInterval\":null,\"avatar\":null,\"boss\":false,\"defId\":null,\"dir\":null,\"diy\":null,\"facing\":0x3ff0000000000000,\"form\":null,\"garrisonTags\":null,\"golden\":false,\"id\":\"u3\",\"itemProgress\":null,\"items\":null,\"kind\":\"enemy\",\"maxHp\":0x3ff0000000000000,\"moduleId\":null,\"motion\":null,\"name\":\"\",\"ownerCharId\":null,\"ownerId\":null,\"progress\":null,\"showTag\":null,\"side\":\"enemy\",\"skillIndex\":null,\"skin\":null,\"spine\":null,\"standInFor\":null,\"tier\":0x3ff0000000000000,\"uid\":null,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"name\":\"id-string\"},{\"got\":{\"ammoSkill\":null,\"area\":null,\"atkInterval\":null,\"avatar\":null,\"boss\":false,\"defId\":null,\"dir\":null,\"diy\":null,\"facing\":0x3ff0000000000000,\"form\":null,\"garrisonTags\":null,\"golden\":false,\"id\":0x3ff0000000000000,\"itemProgress\":null,\"items\":null,\"kind\":\"enemy\",\"maxHp\":0x3ff0000000000000,\"moduleId\":null,\"motion\":null,\"name\":\"\",\"ownerCharId\":null,\"ownerId\":null,\"progress\":null,\"showTag\":null,\"side\":\"enemy\",\"skillIndex\":null,\"skin\":null,\"spine\":null,\"standInFor\":null,\"tier\":0x3ff0000000000000,\"uid\":null,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"name\":\"minimal\"},{\"got\":{\"ammoSkill\":null,\"area\":null,\"atkInterval\":null,\"avatar\":null,\"boss\":false,\"defId\":null,\"dir\":null,\"diy\":null,\"facing\":0x3ff0000000000000,\"form\":null,\"garrisonTags\":null,\"golden\":false,\"id\":0x4000000000000000,\"itemProgress\":null,\"items\":null,\"kind\":\"enemy\",\"maxHp\":0x4049000000000000,\"moduleId\":null,\"motion\":null,\"name\":\"\",\"ownerCharId\":null,\"ownerId\":null,\"progress\":null,\"showTag\":null,\"side\":\"enemy\",\"skillIndex\":null,\"skin\":null,\"spine\":null,\"standInFor\":null,\"tier\":0x0000000000000000,\"uid\":null,\"x\":0x4008000000000000,\"y\":0x0000000000000000},\"name\":\"defaults\"},{\"got\":{\"ammoSkill\":true,\"area\":\"board\",\"atkInterval\":0x3ff4000000000000,\"avatar\":\"av\",\"boss\":true,\"defId\":\"d7\",\"dir\":\"DOWN\",\"diy\":{\"charId\":\"c9\",\"skillIndex\":0x4008000000000000,\"uniEquipId\":\"m2\"},\"facing\":0xbff0000000000000,\"form\":\"f1\",\"garrisonTags\":null,\"golden\":true,\"id\":0x401c000000000000,\"itemProgress\":[{\"current\":0x4000000000000000,\"id\":\"i1\",\"total\":0x4020000000000000,\"uid\":\"u1\"}],\"items\":[\"i1\",\"i2\"],\"kind\":\"op\",\"maxHp\":0x3ff0000000000000,\"moduleId\":\"m1\",\"motion\":\"FLY\",\"name\":\"N\",\"ownerCharId\":\"owner9\",\"ownerId\":\"p1\",\"progress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"showTag\":null,\"side\":\"ally\",\"skillIndex\":0x4000000000000000,\"skin\":\"sk1\",\"spine\":\"sp\",\"standInFor\":\"sif\",\"tier\":0x4000000000000000,\"uid\":\"u7\",\"x\":0x4012000000000000,\"y\":0xc000000000000000},\"name\":\"full\"},{\"got\":{\"ammoSkill\":null,\"area\":\"\",\"atkInterval\":null,\"avatar\":0x0000000000000000,\"boss\":false,\"defId\":0x0000000000000000,\"dir\":null,\"diy\":null,\"facing\":0x3ff0000000000000,\"form\":null,\"garrisonTags\":null,\"golden\":false,\"id\":0x4020000000000000,\"itemProgress\":null,\"items\":null,\"kind\":0x4014000000000000,\"maxHp\":0xc010000000000000,\"moduleId\":null,\"motion\":0x0000000000000000,\"name\":0x0000000000000000,\"ownerCharId\":null,\"ownerId\":0x0000000000000000,\"progress\":{},\"showTag\":null,\"side\":\"enemy\",\"skillIndex\":null,\"skin\":null,\"spine\":0x0000000000000000,\"standInFor\":null,\"tier\":\"3\",\"uid\":0x0000000000000000,\"x\":0x3ff0000000000000,\"y\":0x0000000000000000},\"name\":\"types\"},{\"got\":{\"ammoSkill\":null,\"area\":null,\"atkInterval\":null,\"avatar\":null,\"boss\":false,\"defId\":null,\"dir\":null,\"diy\":{\"charId\":\"c1\",\"skillIndex\":null,\"uniEquipId\":null},\"facing\":0x3ff0000000000000,\"form\":null,\"garrisonTags\":null,\"golden\":false,\"id\":0x4022000000000000,\"itemProgress\":null,\"items\":null,\"kind\":\"enemy\",\"maxHp\":0x3ff0000000000000,\"moduleId\":null,\"motion\":null,\"name\":\"\",\"ownerCharId\":null,\"ownerId\":null,\"progress\":null,\"showTag\":null,\"side\":\"enemy\",\"skillIndex\":null,\"skin\":null,\"spine\":null,\"standInFor\":null,\"tier\":0x3ff0000000000000,\"uid\":null,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"name\":\"diy-bad\"},{\"got\":{\"ammoSkill\":null,\"area\":null,\"atkInterval\":null,\"avatar\":null,\"boss\":false,\"defId\":null,\"dir\":null,\"diy\":{\"charId\":\"c1\",\"skillIndex\":null,\"uniEquipId\":null},\"facing\":0x3ff0000000000000,\"form\":null,\"garrisonTags\":null,\"golden\":false,\"id\":0x4024000000000000,\"itemProgress\":null,\"items\":null,\"kind\":\"enemy\",\"maxHp\":0x3ff0000000000000,\"moduleId\":null,\"motion\":null,\"name\":\"\",\"ownerCharId\":null,\"ownerId\":null,\"progress\":null,\"showTag\":null,\"side\":\"enemy\",\"skillIndex\":null,\"skin\":null,\"spine\":null,\"standInFor\":null,\"tier\":0x3ff0000000000000,\"uid\":null,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"name\":\"diy-skill-float\"},{\"got\":{\"ammoSkill\":null,\"area\":null,\"atkInterval\":null,\"avatar\":\"dd\",\"boss\":false,\"defId\":\"dd\",\"dir\":null,\"diy\":null,\"facing\":0x3ff0000000000000,\"form\":null,\"garrisonTags\":null,\"golden\":false,\"id\":0x402a000000000000,\"itemProgress\":null,\"items\":null,\"kind\":\"enemy\",\"maxHp\":0x3ff0000000000000,\"moduleId\":null,\"motion\":null,\"name\":\"\",\"ownerCharId\":null,\"ownerId\":null,\"progress\":null,\"showTag\":null,\"side\":\"enemy\",\"skillIndex\":null,\"skin\":null,\"spine\":\"dd\",\"standInFor\":null,\"tier\":0x3ff0000000000000,\"uid\":null,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"name\":\"spine-chain\"},{\"got\":{\"ammoSkill\":null,\"area\":null,\"atkInterval\":null,\"avatar\":null,\"boss\":false,\"defId\":null,\"dir\":null,\"diy\":null,\"facing\":0xbff0000000000000,\"form\":null,\"garrisonTags\":null,\"golden\":false,\"id\":0x402c000000000000,\"itemProgress\":null,\"items\":null,\"kind\":\"enemy\",\"maxHp\":0x3ff0000000000000,\"moduleId\":null,\"motion\":null,\"name\":\"\",\"ownerCharId\":null,\"ownerId\":null,\"progress\":null,\"showTag\":null,\"side\":\"enemy\",\"skillIndex\":null,\"skin\":null,\"spine\":null,\"standInFor\":null,\"tier\":0x3ff0000000000000,\"uid\":null,\"x\":0x0000000000000000,\"y\":0x0000000000000000},\"name\":\"nan-numbers\"}]}"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "items": [
+  {
+   "name": "base",
+   "want": "{\"dataIsRaw\":true,\"difficulty\":\"HARD\",\"gdSame\":true,\"hasAll\":true,\"hook\":\"onPrepStart\",\"isCoop\":true,\"isSolo\":false,\"logLine\":\"[meta TEST] p0: hello\",\"logType\":\"function\",\"modeId\":\"mode_multi_hard\",\"name\":\"P0\",\"phase\":\"PREP\",\"playerId\":\"p0\",\"rngSame\":true,\"round\":0x401c000000000000,\"seat\":0x0000000000000000,\"sourceSame\":true,\"types\":{\"addFunds\":\"function\",\"addLayers\":\"function\",\"addPendingFunds\":\"function\",\"alive\":\"function\",\"bandId\":\"function\",\"board\":\"function\",\"bond\":\"function\",\"bondActive\":\"function\",\"bondCount\":\"function\",\"bonds\":\"function\",\"chessRecord\":\"function\",\"counter\":\"function\",\"data\":\"object\",\"difficulty\":\"string\",\"funds\":\"function\",\"garrisonsOf\":\"function\",\"gd\":\"object\",\"grantFreeRefresh\":\"function\",\"hand\":\"function\",\"hook\":\"string\",\"incCounter\":\"function\",\"incPieceCounter\":\"function\",\"isCoop\":\"boolean\",\"isSolo\":\"boolean\",\"layers\":\"function\",\"log\":\"function\",\"lp\":\"function\",\"modeId\":\"string\",\"modifyPrice\":\"function\",\"name\":\"string\",\"phase\":\"string\",\"piece\":\"function\",\"pieceAt\":\"function\",\"pieceBonds\":\"function\",\"pieceCounter\":\"function\",\"player\":\"function\",\"playerId\":\"string\",\"rng\":\"object\",\"round\":\"number\",\"roundStats\":\"function\",\"seat\":\"number\",\"setCounter\":\"function\",\"setPrice\":\"function\",\"shopLevel\":\"function\",\"shopSlots\":\"function\",\"source\":\"object\",\"spendFunds\":\"function\",\"stats\":\"function\",\"teamMedicGranted\":\"function\",\"teammates\":\"function\",\"temp\":\"function\",\"ticker\":\"function\",\"toast\":\"function\"}}"
+  },
+  {
+   "name": "reads",
+   "want": "{\"alive\":true,\"bandId\":\"band_bldsk\",\"bondActive\":false,\"bondCount\":0x0000000000000000,\"bondNull\":true,\"bondsKeys\":0x4037000000000000,\"funds\":0x401c000000000000,\"layers\":0x4008000000000000,\"layersMissing\":0x0000000000000000,\"lp\":0x4028000000000000,\"medic\":true,\"shopLevel\":0x4008000000000000}"
+  },
+  {
+   "name": "views",
+   "want": "{\"board\":[{\"col\":0x4010000000000000,\"count\":0x3ff0000000000000,\"dir\":\"RIGHT\",\"golden\":false,\"id\":\"chess_char_1_01_a\",\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"row\":0x4024000000000000,\"tier\":0x3ff0000000000000,\"uid\":0x3ff0000000000000}],\"garrisons\":[{\"bb\":{\"attack_speed\":0x3ff0000000000000,\"divide_num\":0x4014000000000000},\"bbStr\":{\"bond_id\":\"lateranoShip\",\"key\":\"act1autochess_gar_eff_attrByBond\"},\"desc\":\"【拉特兰】每叠加5层，本干员攻击速度+1\",\"effectKey\":\"act1autochess_gar_eff_attrByBond\",\"eventType\":\"IN_BATTLE\",\"garrisonId\":\"garrison_16_a\"}],\"hand\":[{\"count\":0x3ff0000000000000,\"golden\":false,\"id\":\"chess_char_1_03_a\",\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"tier\":0x3ff0000000000000,\"uid\":0x4000000000000000},{\"count\":0x3ff0000000000000,\"golden\":false,\"id\":\"chess_item_1_01_e_a\",\"items\":[],\"kind\":\"item\",\"ownerUid\":null,\"tier\":0x3ff0000000000000,\"uid\":0x4008000000000000},null,null,null,null,null,null,null,{\"count\":0x3ff0000000000000,\"golden\":false,\"id\":\"chess_char_1_02_a\",\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"tier\":0x3ff0000000000000,\"uid\":0x4010000000000000}],\"pieceAt\":{\"col\":0x4010000000000000,\"count\":0x3ff0000000000000,\"dir\":\"RIGHT\",\"golden\":false,\"id\":\"chess_char_1_01_a\",\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"row\":0x4024000000000000,\"tier\":0x3ff0000000000000,\"uid\":0x3ff0000000000000},\"pieceAtBad\":true,\"pieceBoard\":{\"area\":\"board\",\"col\":0x4010000000000000,\"count\":0x3ff0000000000000,\"dir\":\"RIGHT\",\"golden\":false,\"holderUid\":null,\"id\":\"chess_char_1_01_a\",\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"row\":0x4024000000000000,\"tier\":0x3ff0000000000000,\"uid\":0x3ff0000000000000},\"pieceBonds\":[\"lateranoShip\",\"swiftShip\"],\"pieceHand\":{\"area\":\"hand\",\"count\":0x3ff0000000000000,\"golden\":false,\"holderUid\":null,\"id\":\"chess_char_1_03_a\",\"idx\":0x0000000000000000,\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"tier\":0x3ff0000000000000,\"uid\":0x4000000000000000},\"pieceItem\":{\"area\":\"hand\",\"count\":0x3ff0000000000000,\"golden\":false,\"holderUid\":null,\"id\":\"chess_item_1_01_e_a\",\"idx\":0x3ff0000000000000,\"items\":[],\"kind\":\"item\",\"ownerUid\":null,\"tier\":0x3ff0000000000000,\"uid\":0x4008000000000000},\"record\":\"隐现\",\"roundStats\":{\"b\":0x4000000000000000},\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":true,\"id\":\"chess_char_1_01_a\",\"kind\":\"chess\",\"sold\":false},{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"chess_item_1_01_e_a\",\"kind\":\"item\",\"sold\":true},null],\"stats\":{\"a\":0x3ff0000000000000},\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "counters",
+   "want": "{\"get\":0x4010000000000000,\"inc\":0x4014000000000000,\"inc3\":0x4020000000000000,\"pieceGet\":0x3ff0000000000000,\"pieceInc\":0x3ff0000000000000,\"pieceZero\":0x0000000000000000,\"set\":0x4010000000000000,\"zero\":0x0000000000000000}"
+  },
+  {
+   "name": "economy",
+   "want": "{\"add\":0x4010000000000000,\"free\":0x3ff0000000000000,\"freeAfter\":0x4008000000000000,\"funds\":0x401c000000000000,\"fundsAfter\":0x4014000000000000,\"pending\":0x4008000000000000,\"pendingField\":0x4014000000000000,\"spendNo\":false,\"spendYes\":true}"
+  },
+  {
+   "name": "price",
+   "want": "{\"mod\":0x4008000000000000,\"offMod\":0x4014000000000000,\"offPrice\":0x4014000000000000,\"price\":0x4008000000000000,\"price2\":0x4022000000000000,\"set\":0x4022000000000000}"
+  },
+  {
+   "name": "layers",
+   "want": "{\"add\":0x4000000000000000,\"missing\":0x0000000000000000,\"value\":0x4014000000000000}"
+  },
+  {
+   "name": "messaging",
+   "want": "{\"tickers\":[\"t\"],\"toasts\":[[\"p0\",\"info\",\"hi\"],[\"p0\",\"warn\",{\"msgid\":\"x\"}]]}"
+  },
+  {
+   "name": "team",
+   "want": "{\"deadNull\":true,\"id\":\"p1\",\"mate\":\"p1\",\"missing\":true,\"n\":0x3ff0000000000000,\"name\":\"P1\",\"self\":\"p0\"}"
+  },
+  {
+   "name": "writes",
+   "want": "{\"granted\":[\"chess\",\"chess_char_1_03_a\",0x4059000000000000],\"grantedSilent\":[\"chess_char_1_02_a\"],\"hand\":[[\"chess\",\"chess_char_1_03_a\"],[\"item\",\"chess_item_1_01_e_b\"],[\"chess\",\"chess_char_1_02_a\"],[\"chess\",\"chess_char_1_03_a\"],[\"chess\",\"chess_char_1_02_a\"]],\"item\":[\"item\",\"chess_item_1_01_e_b\",true],\"toasts\":[[\"info\",{\"msgid\":\"获得{name}\",\"params\":{\"name\":{\"dn\":\"惊蛰\"}}}]]}"
+  },
+  {
+   "name": "rolls",
+   "want": "{\"chess\":\"chess_char_1_01_a\",\"chessMax\":\"chess_char_3_01_a\",\"item\":\"chess_item_2_06_e_a\",\"poolChess\":{\"golden\":false,\"id\":\"chess_char_3_05_a\",\"kind\":\"chess\"},\"poolEquip\":{\"id\":\"chess_item_1_02_e_a\",\"kind\":\"item\"},\"poolMissing\":null}"
+  },
+  {
+   "name": "writes2",
+   "want": "{\"board\":[],\"bondCount\":0x4000000000000000,\"cap\":0x4024000000000000,\"capMin\":0x4026000000000000,\"destroyed\":true,\"device\":true,\"equipped\":true,\"garrisonCalls\":[[\"p0\",0x3ff0000000000000,\"SERVER_GAIN\",null,\"band_bldsk\"]],\"hand\":[[\"item\",\"chess_item_1_01_e_b\"],[\"chess\",\"chess_char_1_02_a\"],[\"chess\",\"chess_char_1_02_a\"]],\"itemArea\":\"hand\",\"n\":0x4000000000000000,\"offerC\":true,\"offerI\":true,\"offers\":0x4000000000000000,\"promoted\":true,\"slot\":{\"basePrice\":0x4008000000000000,\"frozen\":true,\"id\":\"chess_item_1_02_e_a\",\"kind\":\"item\",\"sold\":false},\"tile\":\"none\",\"transformed\":[\"chess\",\"chess_char_1_02_a\"],\"upgraded\":true}"
+  },
+  {
+   "name": "effects",
+   "want": "{\"b\":\"bounty_x\",\"bountyCalls\":[[\"p0\",{\"coin\":0x4008000000000000,\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"name\":\"B\",\"tier\":0x3ff0000000000000}]],\"e1\":[\"choice\",true,\"E\",\"D\"],\"e2\":[0x401c000000000000],\"effectsLeft\":0x0000000000000000,\"got\":[\"e1\",0x401c000000000000],\"mergedSame\":true,\"missing\":false,\"ob\":{\"ok\":true,\"tag\":\"ob\"},\"offerBCalls\":[[\"p0\",[{\"id\":\"c1\"},{\"id\":\"c2\"}],\"src_item\"]],\"removed\":true,\"setC\":true}"
+  },
+  {
+   "name": "gift",
+   "want": "{\"calls\":[[\"CHAR_GIFT\",[\"Bob\",\"隐现\"],\"p0\"]]}"
+  },
+  {
+   "name": "preview",
+   "want": "{\"bondsType\":true,\"counterAfter\":true,\"dataIsRaw\":true,\"funds\":0x0000000000000000,\"grantNoop\":true,\"guardGd\":true,\"handSame\":true,\"hasAll\":true,\"noopRet\":true,\"noopType\":\"function\",\"notLive\":true,\"rng\":true}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "base"
+  },
+  {
+   "name": "reads"
+  },
+  {
+   "name": "views"
+  },
+  {
+   "name": "counters"
+  },
+  {
+   "name": "economy"
+  },
+  {
+   "name": "price"
+  },
+  {
+   "name": "layers"
+  },
+  {
+   "name": "messaging"
+  },
+  {
+   "name": "team"
+  },
+  {
+   "name": "writes"
+  },
+  {
+   "name": "rolls"
+  },
+  {
+   "name": "writes2"
+  },
+  {
+   "name": "effects"
+  },
+  {
+   "name": "gift"
+  },
+  {
+   "name": "preview"
+  }
+ ]
+}

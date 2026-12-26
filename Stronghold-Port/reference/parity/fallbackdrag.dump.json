@@ -1,0 +1,336 @@
+{
+ "checks": [
+  {
+   "name": "fallbackdrag",
+   "spec": {
+    "targets": [
+     [
+      {
+       "inRoot": false,
+       "drop": "board",
+       "row": 1,
+       "col": 2
+      },
+      {
+       "inRoot": true,
+       "drop": "board",
+       "row": 3,
+       "col": 4
+      }
+     ],
+     [
+      {
+       "inRoot": true,
+       "drop": "hand",
+       "idx": 5
+      }
+     ],
+     [
+      {
+       "inRoot": true,
+       "drop": "temp",
+       "idx": 1
+      },
+      {
+       "inRoot": true,
+       "drop": "hand",
+       "idx": 2
+      }
+     ],
+     [
+      {
+       "inRoot": true,
+       "drop": "board"
+      }
+     ],
+     [
+      {
+       "inRoot": true,
+       "drop": null
+      },
+      {
+       "inRoot": true,
+       "drop": "board",
+       "row": 0,
+       "col": 9
+      }
+     ],
+     []
+    ],
+    "drops": [
+     [
+      true,
+      {
+       "area": "board",
+       "row": 1,
+       "col": 2
+      },
+      7,
+      "ok"
+     ],
+     [
+      true,
+      {
+       "area": "board",
+       "row": 1,
+       "col": 2
+      },
+      7,
+      "no"
+     ],
+     [
+      true,
+      {
+       "area": "board",
+       "row": 1,
+       "col": 2
+      },
+      7,
+      "throw"
+     ],
+     [
+      true,
+      {
+       "area": "board",
+       "row": 1,
+       "col": 2
+      },
+      7,
+      "none"
+     ],
+     [
+      false,
+      {
+       "area": "board",
+       "row": 1,
+       "col": 2
+      },
+      7,
+      "ok"
+     ],
+     [
+      true,
+      null,
+      7,
+      "ok"
+     ]
+    ],
+    "holds": [
+     null,
+     {},
+     {
+      "row": 1,
+      "col": 2
+     },
+     {
+      "row": 1.5,
+      "col": 2
+     },
+     {
+      "row": "1",
+      "col": 2
+     },
+     {
+      "row": null,
+      "col": 1
+     },
+     {
+      "row": 1
+     },
+     {
+      "row": 0,
+      "col": 0
+     }
+    ],
+    "dirs": [
+     "up",
+     "DOWN",
+     "left",
+     "right",
+     "UP ",
+     "x",
+     null,
+     5,
+     ""
+    ],
+    "releases": [
+     [
+      false,
+      null
+     ],
+     [
+      true,
+      {
+       "area": "board",
+       "row": 1,
+       "col": 2
+      }
+     ],
+     [
+      true,
+      {
+       "area": "outside",
+       "clientX": 3,
+       "clientY": 4
+      }
+     ]
+    ],
+    "hits": [
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": 8
+      }
+     },
+     {
+      "destroyed": true,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": 8
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "battle",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": 8
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "pen",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": 8
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": true,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": 8
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": null,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": 8
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": null
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": false,
+       "pieceUid": 8
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": "7"
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": "7.5"
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": ""
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true
+      }
+     },
+     {
+      "destroyed": false,
+      "mode": "prep",
+      "camera": "prep",
+      "hasDrag": false,
+      "clientX": 10,
+      "clientY": 20,
+      "hit": {
+       "inRoot": true,
+       "pieceUid": "x"
+      }
+     }
+    ]
+   },
+   "out": "{\"cancels\":[{\"target\":{\"area\":\"outside\",\"clientX\":0xbff0000000000000,\"clientY\":0xbff0000000000000},\"type\":\"pieceDrop\"},null],\"dirs\":[\"UP\",\"DOWN\",\"LEFT\",\"RIGHT\",null,null,null,null,null],\"drops\":[\"legal\",\"illegal\",null,null,null,null],\"holds\":[null,null,{\"col\":0x4000000000000000,\"row\":0x3ff0000000000000},null,null,null,null,{\"col\":0x0000000000000000,\"row\":0x0000000000000000}],\"pieces\":[0x4020000000000000,null,null,null,null,null,null,null,0x401c000000000000,null,0x0000000000000000,null,null],\"releases\":[{\"type\":\"pieceClick\"},{\"target\":{\"area\":\"board\",\"col\":0x4000000000000000,\"row\":0x3ff0000000000000},\"type\":\"pieceDrop\"},{\"target\":{\"area\":\"outside\",\"clientX\":0x4008000000000000,\"clientY\":0x4010000000000000},\"type\":\"pieceDrop\"}],\"targets\":[{\"area\":\"board\",\"col\":0x4010000000000000,\"row\":0x4008000000000000},{\"area\":\"hand\",\"idx\":0x4014000000000000},{\"area\":\"hand\",\"idx\":0x4000000000000000},{\"area\":\"board\",\"col\":0x7ff8000000000000,\"row\":0x7ff8000000000000},{\"area\":\"board\",\"col\":0x4022000000000000,\"row\":0x0000000000000000},{\"area\":\"outside\",\"clientX\":0x4059000000000000,\"clientY\":0x4069000000000000}]}"
+  }
+ ]
+}

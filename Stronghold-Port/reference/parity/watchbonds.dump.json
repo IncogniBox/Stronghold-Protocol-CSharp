@@ -1,0 +1,198 @@
+{
+ "checks": [
+  {
+   "name": "watchbonds",
+   "out": "{\"board\":[{\"board\":[{\"id\":\"c1\",\"kind\":\"chess\"},{\"diy\":{\"charId\":\"x\"},\"id\":\"c4\",\"kind\":\"chess\",\"standInFor\":\"s\"}],\"hand\":[{\"id\":\"c2\",\"items\":[\"i1\"],\"kind\":\"chess\"}],\"temp\":[{\"id\":\"c3\",\"kind\":\"chess\"}]},{\"board\":[{\"id\":\"c1\",\"kind\":\"chess\"},{\"diy\":{\"charId\":\"x\"},\"id\":\"c4\",\"kind\":\"chess\",\"standInFor\":\"s\"},{\"id\":\"b1unit\",\"kind\":\"chess\"}],\"hand\":[{\"id\":\"c2\",\"items\":[\"i1\"],\"kind\":\"chess\"}],\"temp\":[{\"id\":\"c3\",\"kind\":\"chess\"}]},{\"board\":[{\"id\":\"b1unit\",\"kind\":\"chess\"}],\"hand\":[],\"temp\":[]},null,null],\"bonds\":[[{\"bondId\":\"b1\",\"count\":0x3ff0000000000000,\"layers\":0x4008000000000000}],[{\"bondId\":\"b1\",\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000}],[{\"bondId\":\"b1\",\"layers\":0x4000000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}],[]],\"detail\":[\"p2\",\"p1\",\"p2\",\"p3\",\"p1\"],\"layer\":[\"R\",\"L\",null,null,null,null],\"live\":[[{\"bondId\":\"b1\",\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}],[{\"bondId\":\"b1\",\"count\":0x4000000000000000,\"layers\":0x4010000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}],[{\"bondId\":\"b1\",\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}],[{\"bondId\":\"b1\",\"count\":0x4000000000000000,\"layers\":0x4022000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000},{\"active\":false,\"bondId\":\"b9\",\"count\":0x0000000000000000,\"layers\":0x4000000000000000,\"tier\":0x0000000000000000}],[{\"bondId\":\"b1\",\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}],[{\"active\":false,\"bondId\":\"b1\",\"count\":0x0000000000000000,\"layers\":0x4000000000000000,\"tier\":0x0000000000000000}],[{\"bondId\":\"b1\",\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000},{\"active\":false,\"bondId\":\"b9\",\"count\":0x0000000000000000,\"layers\":0x4000000000000000,\"tier\":0x0000000000000000}],[{\"bondId\":\"b1\",\"count\":0x4000000000000000,\"layers\":0x3ff0000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000},{\"active\":false,\"bondId\":\"b9\",\"count\":0x0000000000000000,\"layers\":0x4008000000000000,\"tier\":0x0000000000000000}],[{\"bondId\":\"b1\",\"count\":0x4000000000000000,\"layers\":0x4004000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}]],\"owner\":[\"p1\",\"p2\",\"p1\",\"p1\",\"p2\",\"p1\",\"p2\",\"p1\",\"p3\",\"p1\"],\"playerBonds\":[[{\"bondId\":\"b1\",\"layers\":0x4010000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}],[{\"bondId\":\"b1\",\"count\":0x3ff0000000000000,\"layers\":0x4008000000000000}]],\"popup\":[{\"bondId\":\"b1\",\"entry\":{\"bondId\":\"b1\",\"layers\":0x4010000000000000},\"name\":\"乙\",\"ownerId\":\"p2\",\"priv\":{\"board\":[{\"id\":\"c1\",\"kind\":\"chess\"},{\"diy\":{\"charId\":\"x\"},\"id\":\"c4\",\"kind\":\"chess\",\"standInFor\":\"s\"}],\"hand\":[{\"id\":\"c2\",\"items\":[\"i1\"],\"kind\":\"chess\"}],\"temp\":[{\"id\":\"c3\",\"kind\":\"chess\"}]},\"self\":false},{\"bondId\":\"b1\",\"entry\":{\"bondId\":\"b1\",\"count\":0x3ff0000000000000,\"layers\":0x4008000000000000},\"name\":null,\"ownerId\":\"p1\",\"priv\":{\"bonds\":[{\"bondId\":\"b1\",\"count\":0x3ff0000000000000,\"layers\":0x4008000000000000}]},\"self\":true},null,{\"bondId\":\"b9\",\"entry\":null,\"name\":\"乙\",\"ownerId\":\"p2\",\"priv\":null,\"self\":false}],\"screen\":[{\"bonds\":[{\"bondId\":\"b1\",\"count\":0x3ff0000000000000,\"layers\":0x4010000000000000}],\"fieldId\":\"u:1\",\"name\":null,\"ownerId\":\"p1\",\"self\":true},{\"bonds\":[{\"bondId\":\"b1\",\"layers\":0x4000000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}],\"fieldId\":\"n:p2\",\"name\":\"乙\",\"ownerId\":\"p2\",\"self\":false},{\"bonds\":[{\"bondId\":\"b1\",\"count\":0x3ff0000000000000,\"layers\":0x4008000000000000}],\"fieldId\":null,\"name\":null,\"ownerId\":\"p1\",\"self\":true}],\"screenField\":[null,\"b:1\",\"n:p1\",null,\"n:p2\",null],\"strip\":[{\"bonds\":[{\"bondId\":\"b1\",\"count\":0x3ff0000000000000,\"layers\":0x4008000000000000}],\"name\":null,\"ownerId\":\"p1\",\"self\":true},{\"bonds\":[{\"bondId\":\"b1\",\"layers\":0x4000000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}],\"name\":\"乙\",\"ownerId\":\"p2\",\"self\":false},{\"bonds\":[{\"bondId\":\"b1\",\"layers\":0x4014000000000000},{\"bondId\":\"b2\",\"layers\":0x0000000000000000}],\"name\":\"乙\",\"ownerId\":\"p2\",\"self\":false}],\"toggle\":[null,{\"from\":\"detail\",\"id\":\"b1\",\"ownerId\":\"p2\"},{\"from\":\"detail\",\"id\":\"b2\",\"ownerId\":\"p1\"}],\"watched\":[\"p2\",null,null,null]}",
+   "spec": {
+    "pub": {
+     "phase": "COMBAT",
+     "modeId": "mode_standard",
+     "players": [
+      {
+       "playerId": "p1",
+       "seat": 0,
+       "name": "甲",
+       "bonds": [
+        {
+         "bondId": "b1",
+         "layers": 1,
+         "count": 2
+        }
+       ]
+      },
+      {
+       "playerId": "p2",
+       "seat": 1,
+       "name": "乙",
+       "bonds": [
+        {
+         "bondId": "b1",
+         "layers": 2
+        },
+        {
+         "bondId": "b2",
+         "layers": 0
+        }
+       ]
+      },
+      {
+       "playerId": "p3",
+       "seat": 2,
+       "name": "丙",
+       "bonds": []
+      },
+      {
+       "playerId": "p4",
+       "seat": 3
+      }
+     ],
+     "fields": [
+      {
+       "fieldId": "n:p1",
+       "kind": "normal",
+       "players": [
+        "p1"
+       ]
+      },
+      {
+       "fieldId": "n:p2",
+       "kind": "normal",
+       "players": [
+        "p2"
+       ]
+      },
+      {
+       "fieldId": "u:1",
+       "kind": "unite",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "sides": {
+        "p1": "L",
+        "p2": "R"
+       }
+      },
+      {
+       "fieldId": "b:1",
+       "kind": "boss",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "sides": {
+        "p1": "L",
+        "p2": "R"
+       }
+      },
+      {
+       "fieldId": "b:2",
+       "kind": "boss",
+       "players": [
+        "p3"
+       ]
+      }
+     ]
+    },
+    "priv": {
+     "bonds": [
+      {
+       "bondId": "b1",
+       "layers": 3,
+       "count": 1
+      }
+     ]
+    },
+    "metaU": {
+     "fieldId": "u:1",
+     "kind": "unite",
+     "players": [
+      "p1",
+      "p2"
+     ],
+     "sides": {
+      "p1": "L",
+      "p2": "R"
+     }
+    },
+    "metaN": {
+     "fieldId": "n:p5",
+     "kind": "normal",
+     "players": [
+      "p1",
+      "p2"
+     ],
+     "sides": {
+      "p1": "L",
+      "p2": "R"
+     }
+    },
+    "bonds": [
+     {
+      "bondId": "b1",
+      "layers": 1,
+      "count": 2
+     },
+     {
+      "bondId": "b2",
+      "layers": 0
+     }
+    ],
+    "units": [
+     {
+      "ownerId": "p2",
+      "kind": "op",
+      "defId": "c1"
+     },
+     {
+      "ownerId": "p2",
+      "kind": "op",
+      "defId": "c2",
+      "area": "hand",
+      "items": [
+       "i1",
+       5
+      ]
+     },
+     {
+      "ownerId": "p2",
+      "kind": "op",
+      "defId": "c3",
+      "area": "temp"
+     },
+     {
+      "ownerId": "p3",
+      "kind": "op",
+      "defId": "d"
+     },
+     {
+      "ownerId": "p2",
+      "kind": "enemy",
+      "defId": "e"
+     },
+     {
+      "ownerId": "p2",
+      "kind": "op",
+      "defId": "c4",
+      "diy": {
+       "charId": "x"
+      },
+      "standInFor": "s"
+     }
+    ],
+    "extra": [
+     {
+      "ownerId": "p2",
+      "kind": "op",
+      "defId": "b1unit"
+     },
+     {
+      "ownerId": "p1",
+      "kind": "op",
+      "defId": "mine"
+     }
+    ]
+   }
+  }
+ ]
+}

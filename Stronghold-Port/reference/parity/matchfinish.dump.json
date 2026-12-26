@@ -1,0 +1,48 @@
+{
+ "items": [
+  {
+   "name": "normal",
+   "want": "{\"deadline\":0x0000000000000000,\"disposed\":false,\"ended\":true,\"fields\":[false,false],\"last\":{\"bossId\":\"boss_1\",\"difficulty\":\"HARD\",\"durationMs\":0x40ed4c0000000000,\"hiddenBossId\":\"boss_2\",\"hiddenCleared\":false,\"hiddenReached\":true,\"modeId\":\"mode_multi_hard\",\"players\":[],\"reason\":\"victory\",\"roundsPassed\":0x402c000000000000,\"seed\":0x40b0920000000000,\"stageId\":\"act1autochess_m01\",\"t\":\"m.result\",\"teamLp\":null,\"victory\":true},\"log\":[[\"offersDispose\"],[\"runnerStop\"],[\"stopClientCombat\"],[\"cancel\",\"pt\"],[\"cancel\",\"tt\"],[\"clearTimeout\",\"tA\"],[\"clearTimeout\",\"tB\"],[\"markPublic\"],[\"flush\",true],[\"sendTo\",\"p9\",\"p9\",\"m.result\"],[\"onEnd\",\"victory\",0x4008000000000000]],\"outcome\":{\"hiddenCleared\":false,\"hiddenReached\":true,\"reason\":\"victory\",\"victory\":true},\"phase\":\"RESULT\",\"runner\":null,\"testOutcome\":null}"
+  },
+  {
+   "name": "defeat",
+   "want": "{\"deadline\":0x0000000000000000,\"disposed\":false,\"ended\":true,\"fields\":[false,false],\"last\":{\"bossId\":\"boss_1\",\"difficulty\":\"HARD\",\"durationMs\":0x40ed4c0000000000,\"hiddenBossId\":\"boss_2\",\"hiddenCleared\":false,\"hiddenReached\":true,\"modeId\":\"mode_multi_hard\",\"players\":[],\"reason\":\"defeat\",\"roundsPassed\":0x4022000000000000,\"seed\":0x40b0920000000000,\"stageId\":\"act1autochess_m01\",\"t\":\"m.result\",\"teamLp\":null,\"victory\":false},\"log\":[[\"offersDispose\"],[\"runnerStop\"],[\"stopClientCombat\"],[\"cancel\",\"pt\"],[\"cancel\",\"tt\"],[\"clearTimeout\",\"tA\"],[\"clearTimeout\",\"tB\"],[\"markPublic\"],[\"flush\",true],[\"onEnd\",\"defeat\",0x4008000000000000]],\"outcome\":{\"hiddenCleared\":false,\"hiddenReached\":true,\"reason\":\"defeat\",\"victory\":false},\"phase\":\"RESULT\",\"runner\":null,\"testOutcome\":null}"
+  },
+  {
+   "name": "hiddenCleared",
+   "want": "{\"deadline\":0x0000000000000000,\"disposed\":false,\"ended\":true,\"fields\":[false,false],\"last\":{\"bossId\":\"boss_1\",\"difficulty\":\"HARD\",\"durationMs\":0x40ed4c0000000000,\"hiddenBossId\":\"boss_2\",\"hiddenCleared\":true,\"hiddenReached\":true,\"modeId\":\"mode_multi_hard\",\"players\":[],\"reason\":\"victory\",\"roundsPassed\":0x402e000000000000,\"seed\":0x40b0920000000000,\"stageId\":\"act1autochess_m01\",\"t\":\"m.result\",\"teamLp\":null,\"victory\":true},\"log\":[[\"offersDispose\"],[\"runnerStop\"],[\"stopClientCombat\"],[\"cancel\",\"pt\"],[\"cancel\",\"tt\"],[\"clearTimeout\",\"tA\"],[\"clearTimeout\",\"tB\"],[\"markPublic\"],[\"flush\",true],[\"onEnd\",\"victory\",0x4008000000000000]],\"outcome\":{\"hiddenCleared\":true,\"hiddenReached\":true,\"reason\":\"victory\",\"victory\":true},\"phase\":\"RESULT\",\"runner\":null,\"testOutcome\":null}"
+  },
+  {
+   "name": "test",
+   "want": "{\"deadline\":0x0000000000000000,\"disposed\":false,\"ended\":true,\"fields\":[false,false],\"last\":{\"bossId\":\"boss_1\",\"difficulty\":\"HARD\",\"durationMs\":0x40ed4c0000000000,\"hiddenBossId\":\"boss_2\",\"hiddenCleared\":false,\"hiddenReached\":true,\"modeId\":\"mode_multi_hard\",\"players\":[],\"reason\":\"test\",\"roundsPassed\":0x402c000000000000,\"seed\":0x40b0920000000000,\"stageId\":\"act1autochess_m01\",\"t\":\"m.result\",\"teamLp\":null,\"test\":true,\"testActions\":0x401c000000000000,\"testReplayable\":false,\"victory\":true},\"log\":[[\"offersDispose\"],[\"runnerStop\"],[\"stopClientCombat\"],[\"cancel\",\"pt\"],[\"cancel\",\"tt\"],[\"clearTimeout\",\"tA\"],[\"clearTimeout\",\"tB\"],[\"markPublic\"],[\"flush\",true],[\"onEnd\",\"test\",0x4008000000000000]],\"outcome\":{\"hiddenCleared\":false,\"hiddenReached\":true,\"reason\":\"test\",\"victory\":true},\"phase\":\"RESULT\",\"runner\":null,\"testOutcome\":null}"
+  },
+  {
+   "name": "testApplying",
+   "want": "{\"deadline\":0x405ec00000000000,\"disposed\":false,\"ended\":false,\"fields\":[true,true],\"last\":null,\"log\":[],\"outcome\":null,\"phase\":\"COMBAT\",\"runner\":null,\"testOutcome\":{\"hiddenCleared\":true,\"reason\":\"eliminated\",\"victory\":false}}"
+  },
+  {
+   "name": "alreadyEnded",
+   "want": "{\"deadline\":0x405ec00000000000,\"disposed\":false,\"ended\":true,\"fields\":[true,true],\"last\":null,\"log\":[],\"outcome\":null,\"phase\":\"COMBAT\",\"runner\":null,\"testOutcome\":null}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "normal"
+  },
+  {
+   "name": "defeat"
+  },
+  {
+   "name": "hiddenCleared"
+  },
+  {
+   "name": "test"
+  },
+  {
+   "name": "testApplying"
+  },
+  {
+   "name": "alreadyEnded"
+  }
+ ]
+}

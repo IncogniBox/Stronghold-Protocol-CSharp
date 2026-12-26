@@ -1,0 +1,82 @@
+{
+ "checks": [
+  {
+   "name": "panelscreenattrs",
+   "spec": {
+    "ownCases": [
+     {
+      "attrs": {
+       "data-mod-screen-active": "true",
+       "data-mod-screen-route": "room"
+      },
+      "withGet": true,
+      "route": "room"
+     },
+     {
+      "attrs": {
+       "data-mod-screen-active": "true",
+       "data-mod-screen-route": "room"
+      },
+      "withGet": true,
+      "route": "game"
+     },
+     {
+      "attrs": {
+       "data-mod-screen-active": "false",
+       "data-mod-screen-route": "room"
+      },
+      "withGet": true,
+      "route": "room"
+     },
+     {
+      "attrs": {},
+      "withGet": true,
+      "route": "room"
+     },
+     {
+      "attrs": {
+       "data-mod-screen-active": "true",
+       "data-mod-screen-route": "room"
+      },
+      "withGet": false,
+      "route": "room"
+     }
+    ],
+    "restoreCases": [
+     {
+      "attrs": {
+       "data-mod-screen-active": "true"
+      },
+      "before": null,
+      "withRemove": true
+     },
+     {
+      "attrs": {
+       "data-mod-screen-active": "true"
+      },
+      "before": null,
+      "withRemove": false
+     },
+     {
+      "attrs": {
+       "data-mod-screen-active": "true"
+      },
+      "before": "old",
+      "withRemove": true
+     },
+     {
+      "attrs": {},
+      "before": "",
+      "withRemove": true
+     },
+     {
+      "attrs": {},
+      "before": "0",
+      "withRemove": true
+     }
+    ]
+   },
+   "out": "{\"mark\":{\"data-mod-screen-active\":\"true\",\"data-mod-screen-route\":\"game\"},\"owns\":[true,false,false,false,false],\"restore\":[{},{\"data-mod-screen-active\":\"\"},{\"data-mod-screen-active\":\"old\"},{\"data-mod-screen-active\":\"\"},{\"data-mod-screen-active\":\"0\"}]}"
+  }
+ ]
+}

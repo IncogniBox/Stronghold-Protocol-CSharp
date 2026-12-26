@@ -1,0 +1,3998 @@
+{
+ "checks": [
+  {
+   "name": "workshopparsers",
+   "spec": {
+    "groups": {
+     "routes": [
+      {
+       "input": [
+        {
+         "path": "/data/r.json",
+         "file": "r.json"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "path": "/data/r.json",
+          "file": "r.json",
+          "cache": "no-cache"
+         }
+        ]
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "/data/r.json",
+         "file": "r.json",
+         "cache": "public"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "path": "/data/r.json",
+          "file": "r.json",
+          "cache": "public"
+         }
+        ]
+       }
+      },
+      {
+       "input": [],
+       "out": {
+        "ok": true,
+        "decl": []
+       }
+      },
+      {
+       "input": "x",
+       "out": {
+        "ok": false,
+        "error": "ROUTES_BAD_SHAPE",
+        "detail": "routes must be an array of { path, file, cache? }"
+       }
+      },
+      {
+       "input": [
+        5
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTES_BAD_SHAPE",
+        "detail": "routes[0] must be an object: { path, file, cache? }"
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "/data/r.json",
+         "file": "r.json",
+         "extra": 1
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTE_UNKNOWN_FIELD",
+        "detail": "routes[0]: \"extra\" is not a route field (path, file, cache)"
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "data/r.json",
+         "file": "r.json"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTE_BAD_PATH",
+        "detail": "routes[0].path must be an absolute HTTP path (e.g. \"/data/resource-manifest.json\")"
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "/",
+         "file": "r.json"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTE_BAD_PATH",
+        "detail": "routes[0].path must be an absolute HTTP path (e.g. \"/data/resource-manifest.json\")"
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "/a/../b",
+         "file": "r.json"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTE_BAD_PATH",
+        "detail": "routes[0].path must be an absolute HTTP path (e.g. \"/data/resource-manifest.json\")"
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "/a\\b",
+         "file": "r.json"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTE_BAD_PATH",
+        "detail": "routes[0].path must be an absolute HTTP path (e.g. \"/data/resource-manifest.json\")"
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "/a",
+         "file": "r.json"
+        },
+        {
+         "path": "/a",
+         "file": "q.json"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTE_DUPLICATE_PATH",
+        "detail": "routes: \"/a\" is declared twice (one path, one file)"
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "/a",
+         "file": "/r.json"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTE_BAD_FILE",
+        "detail": "routes[\"/a\"].file must be a relative path inside the pack (no absolute paths, no \"..\")"
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "/a",
+         "file": "r.js"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTE_BAD_FILE",
+        "detail": "routes[\"/a\"].file must name a .json file — this channel never serves code or markup"
+       }
+      },
+      {
+       "input": [
+        {
+         "path": "/a",
+         "file": "r.json",
+         "cache": "never"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "ROUTE_BAD_CACHE",
+        "detail": "routes[\"/a\"].cache must be one of: no-cache, no-store, public"
+       }
+      }
+     ],
+     "i18n": [
+      {
+       "input": {
+        "en": "i/en.json",
+        "zh-TW": "i/tw.json"
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "en": "i/en.json",
+         "zh-TW": "i/tw.json"
+        }
+       }
+      },
+      {
+       "input": {
+        "EN": "i/en.json"
+       },
+       "out": {
+        "ok": false,
+        "error": "I18N_BAD_LANG",
+        "detail": "i18n: \"EN\" is not a language code in its usual case (en, ja, ko, zh-TW, pt-BR …)"
+       }
+      },
+      {
+       "input": {
+        "zh": "i/zh.json"
+       },
+       "out": {
+        "ok": false,
+        "error": "I18N_SOURCE_LANG",
+        "detail": "i18n: \"zh\" is the source language (the msgids themselves) — it has no language file to add to"
+       }
+      },
+      {
+       "input": {
+        "en": "/i/en.json"
+       },
+       "out": {
+        "ok": false,
+        "error": "I18N_BAD_FILE",
+        "detail": "i18n[\"en\"] must be a relative path inside the pack, ending in .json (e.g. \"i18n/en.json\") — the loader reads those bytes, and they are part of this pack's identity"
+       }
+      },
+      {
+       "input": {
+        "en": "i/en.txt"
+       },
+       "out": {
+        "ok": false,
+        "error": "I18N_BAD_FILE",
+        "detail": "i18n[\"en\"] must be a relative path inside the pack, ending in .json (e.g. \"i18n/en.json\") — the loader reads those bytes, and they are part of this pack's identity"
+       }
+      },
+      {
+       "input": {},
+       "out": {
+        "ok": true,
+        "decl": {}
+       }
+      },
+      {
+       "input": "x",
+       "out": {
+        "ok": false,
+        "error": "I18N_BAD_SHAPE",
+        "detail": "i18n must be an object: { \"<lang code>\": \"<relative path to a .json of msgid → translation>\" }"
+       }
+      },
+      {
+       "input": {
+        "en": "i/en.json",
+        "extra": 5
+       },
+       "out": {
+        "ok": false,
+        "error": "I18N_BAD_LANG",
+        "detail": "i18n: \"extra\" is not a language code in its usual case (en, ja, ko, zh-TW, pt-BR …)"
+       }
+      }
+     ],
+     "notices": [
+      {
+       "input": {
+        "announcement": "notice/a.json"
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "announcement": "notice/a.json"
+        }
+       }
+      },
+      {
+       "input": {
+        "credits": "notice/c.json"
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "credits": "notice/c.json"
+        }
+       }
+      },
+      {
+       "input": {
+        "announcement": "notice/a.json",
+        "credits": "notice/c.json"
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "announcement": "notice/a.json",
+         "credits": "notice/c.json"
+        }
+       }
+      },
+      {
+       "input": {},
+       "out": {
+        "ok": false,
+        "error": "NOTICES_EMPTY",
+        "detail": "notices must declare at least one of: announcement, credits — an empty object says nothing and is refused rather than ignored"
+       }
+      },
+      {
+       "input": {
+        "extra": "x.json"
+       },
+       "out": {
+        "ok": false,
+        "error": "NOTICES_UNKNOWN_FIELD",
+        "detail": "notices: \"extra\" is not a declared field (announcement, credits)"
+       }
+      },
+      {
+       "input": {
+        "announcement": "/a.json"
+       },
+       "out": {
+        "ok": false,
+        "error": "NOTICES_BAD_PATH",
+        "detail": "notices.announcement must be a pack-relative \".json\" path (e.g. \"notice/announcement.json\") — the file is hashed into the pack's identity and served inside the merged notice body"
+       }
+      },
+      {
+       "input": {
+        "announcement": "a.txt"
+       },
+       "out": {
+        "ok": false,
+        "error": "NOTICES_BAD_PATH",
+        "detail": "notices.announcement must be a pack-relative \".json\" path (e.g. \"notice/announcement.json\") — the file is hashed into the pack's identity and served inside the merged notice body"
+       }
+      },
+      {
+       "input": {
+        "announcement": ".json"
+       },
+       "out": {
+        "ok": false,
+        "error": "NOTICES_BAD_PATH",
+        "detail": "notices.announcement must be a pack-relative \".json\" path (e.g. \"notice/announcement.json\") — the file is hashed into the pack's identity and served inside the merged notice body"
+       }
+      },
+      {
+       "input": "x",
+       "out": {
+        "ok": false,
+        "error": "NOTICES_BAD_SHAPE",
+        "detail": "notices must be an object: { announcement?, credits? }"
+       }
+      }
+     ],
+     "deps": [
+      {
+       "input": [
+        {
+         "id": "a"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "id": "a"
+         }
+        ]
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "a",
+         "range": ">=1.0.0"
+        },
+        {
+         "id": "b"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "id": "a",
+          "range": ">=1.0.0"
+         },
+         {
+          "id": "b"
+         }
+        ]
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "a"
+        },
+        {
+         "id": "a"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "id": "a"
+         }
+        ]
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "a",
+         "range": ">=1"
+        },
+        {
+         "id": "a",
+         "range": "<2"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "DEPENDENCIES_CONFLICTING_RANGES",
+        "detail": "dependencies: \"a\" is listed with different ranges (>=1 vs <2) — one entry per dependency"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "../x"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "DEPENDENCIES_BAD_ID",
+        "detail": "dependencies[0].id \"../x\" is not a pack id"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "a",
+         "range": "nope"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "DEPENDENCIES_BAD_RANGE",
+        "detail": "dependencies[0].range: \"nope\" is not a version range (\">=1.0.0\", \"1.x\" …)"
+       }
+      },
+      {
+       "input": "x",
+       "out": {
+        "ok": false,
+        "error": "DEPENDENCIES_BAD_SHAPE",
+        "detail": "dependencies must be a list of { id, range? } entries (a pack id of another workshop pack)"
+       }
+      },
+      {
+       "input": [
+        5
+       ],
+       "out": {
+        "ok": false,
+        "error": "DEPENDENCIES_BAD_ENTRY",
+        "detail": "dependencies[0] must be an object: { id, range? }"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "a",
+         "extra": 1
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "DEPENDENCIES_UNKNOWN_FIELD",
+        "detail": "dependencies[0]: \"extra\" is not a declared field (id, range)"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "b"
+        },
+        {
+         "id": "a"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "id": "a"
+         },
+         {
+          "id": "b"
+         }
+        ]
+       }
+      }
+     ],
+     "conflicts": [
+      {
+       "input": [
+        {
+         "id": "b"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "id": "b"
+         }
+        ]
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "b",
+         "range": "<2.0.0"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "id": "b",
+          "range": "<2.0.0"
+         }
+        ]
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "b"
+        },
+        {
+         "id": "b",
+         "range": "<2"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "CONFLICTS_CONFLICTING_RANGES",
+        "detail": "conflicts: \"b\" is listed with different ranges (* vs <2) — one entry per dependency"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "bad id"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "CONFLICTS_BAD_ID",
+        "detail": "conflicts[0].id \"bad id\" is not a pack id"
+       }
+      }
+     ],
+     "matchKinds": [
+      {
+       "input": [
+        {
+         "id": "duel"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "id": "duel"
+         }
+        ]
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "duel",
+         "seats": {
+          "min": 1,
+          "max": 12
+         },
+         "label": "Duel"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "id": "duel",
+          "seats": {
+           "min": 1,
+           "max": 12
+          },
+          "label": "Duel"
+         }
+        ]
+       }
+      },
+      {
+       "input": [],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_EMPTY",
+        "detail": "matchKinds must declare at least one kind (drop the key instead of sending [])"
+       }
+      },
+      {
+       "input": "x",
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_BAD_SHAPE",
+        "detail": "matchKinds must be an array of { id, seats?: { min, max }, label? }"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "duel",
+         "extra": 1
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_UNKNOWN_FIELD",
+        "detail": "matchKinds[0]: \"extra\" is not a kind field (id, seats, label)"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "Bad"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_BAD_ID",
+        "detail": "matchKinds[0].id: \"Bad\" is not a valid kind id (^[a-z][a-z0-9_-]{0,63}$ — the same shape pack channels use)"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "duel"
+        },
+        {
+         "id": "duel"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_DUPLICATE_ID",
+        "detail": "matchKinds: \"duel\" is declared twice (one id, one kind)"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "duel",
+         "seats": {
+          "min": 0,
+          "max": 5
+         }
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_BAD_SEATS",
+        "detail": "matchKinds[\"duel\"].seats.min must be an integer from 1 to 12, got 0"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "duel",
+         "seats": {
+          "min": 5,
+          "max": 1
+         }
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_BAD_SEATS",
+        "detail": "matchKinds[\"duel\"].seats: min 5 is larger than max 1"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "duel",
+         "seats": {
+          "min": 1.5,
+          "max": 5
+         }
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_BAD_SEATS",
+        "detail": "matchKinds[\"duel\"].seats.min must be an integer from 1 to 12, got 1.5"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "duel",
+         "seats": {
+          "lo": 1
+         }
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_BAD_SEATS",
+        "detail": "matchKinds[\"duel\"].seats: \"lo\" is not a seat bound (min, max)"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "duel",
+         "label": ""
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_BAD_LABEL",
+        "detail": "matchKinds[\"duel\"].label must be a non-empty string of at most 60 characters (author-facing text, not a player-visible string — so it takes no i18n entry)"
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "duel",
+         "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+       ],
+       "out": {
+        "ok": true,
+        "decl": [
+         {
+          "id": "duel",
+          "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+         }
+        ]
+       }
+      },
+      {
+       "input": [
+        {
+         "id": "k0"
+        },
+        {
+         "id": "k1"
+        },
+        {
+         "id": "k2"
+        },
+        {
+         "id": "k3"
+        },
+        {
+         "id": "k4"
+        }
+       ],
+       "out": {
+        "ok": false,
+        "error": "MATCHKINDS_TOO_MANY",
+        "detail": "matchKinds: at most 4 kinds per pack (got 5)"
+       }
+      }
+     ],
+     "forms": [
+      {
+       "input": {
+        "chars": {
+         "my_spine": {
+          "shift": {
+           "roles": {
+            "idle": "Idle"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "chars": {
+          "my_spine": {
+           "shift": {
+            "roles": {
+             "idle": "Idle"
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "my_spine": {
+          "shift": {
+           "change": "Change",
+           "end": null,
+           "roles": {
+            "attack": {
+             "begin": "a",
+             "loop": "b",
+             "end": "c"
+            }
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "chars": {
+          "my_spine": {
+           "shift": {
+            "change": "Change",
+            "roles": {
+             "attack": {
+              "begin": "a",
+              "loop": "b",
+              "end": "c"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      {
+       "input": {},
+       "out": {
+        "ok": true,
+        "decl": {}
+       }
+      },
+      {
+       "input": "x",
+       "out": {
+        "ok": false,
+        "error": "FORMS_BAD_SHAPE",
+        "detail": "forms must be an object: { chars|enemies|tokens: { \"<spine id>\": { \"<form name>\": { roles } } } }"
+       }
+      },
+      {
+       "input": {
+        "nope": {}
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_UNKNOWN_TABLE",
+        "detail": "forms: \"nope\" is not a form table (one of: chars, enemies, tokens — the three tables that carry a spine model)"
+       }
+      },
+      {
+       "input": {
+        "chars": "x"
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_BAD_SHAPE",
+        "detail": "forms.chars must be an object: { \"<spine id>\": { \"<form name>\": { roles } } }"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "bad id": {}
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_BAD_ID",
+        "detail": "forms.chars: \"bad id\" is not a valid spine id (the key is the spine id / defId the view looks the form up by)"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "sp": "x"
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_BAD_SHAPE",
+        "detail": "forms.chars[\"sp\"] must be an object of { \"<form name>\": { change?, end?, leave?, next?, roles } }"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "sp": {
+          "1bad": {
+           "roles": {
+            "idle": "x"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_BAD_KIND",
+        "detail": "forms.chars[\"sp\"].1bad: the form name must be a plain name (letters, digits, \"_\", starting with a letter) — it becomes a key of the form table and the value of an fx \"form\""
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "sp": {
+          "ok": {
+           "roles": {
+            "idle": "x"
+           },
+           "extra": 1
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_SPEC_UNKNOWN_FIELD",
+        "detail": "forms.chars[\"sp\"].ok: \"extra\" is not a field of a form (change, end, leave, next, roles) — the renderer reads change / end / leave / next / roles"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "sp": {
+          "ok": {
+           "change": 5,
+           "roles": {
+            "idle": "x"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_BAD_CLIP",
+        "detail": "forms.chars[\"sp\"].ok.change must be a non-empty clip name string (or null: no such clip)"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "sp": {
+          "ok": {
+           "next": "1bad",
+           "roles": {
+            "idle": "x"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_BAD_NEXT",
+        "detail": "forms.chars[\"sp\"].ok.next must be the name of another form on \"sp\""
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "sp": {
+          "ok": {}
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_MISSING_ROLES",
+        "detail": "forms.chars[\"sp\"].ok has no \"roles\" — every form states its clip set (use \"roles\": {} for a form that draws nothing of its own)"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "sp": {
+          "ok": {
+           "roles": {
+            "nope": "x"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "FORMS_BAD_ROLES",
+        "detail": "forms.chars[\"sp\"].ok.roles.nope is not a role this engine draws (one of: idle, deploy, die, stun, move, attack, skill)"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "char_002_amiya": {
+          "default": {
+           "roles": {
+            "idle": "x"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "chars": {
+          "char_002_amiya": {
+           "default": {
+            "roles": {
+             "idle": "x"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     ],
+     "fx": [
+      {
+       "input": {
+        "silentPhases": [
+         "b",
+         "a"
+        ]
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "silentPhases": [
+          "a",
+          "b"
+         ]
+        }
+       }
+      },
+      {
+       "input": {
+        "silentPhases": []
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "silentPhases": []
+        }
+       }
+      },
+      {
+       "input": {
+        "manifest": "fx/m.json"
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "silentPhases": [],
+         "manifest": "fx/m.json"
+        }
+       }
+      },
+      {
+       "input": {
+        "silentPhases": [
+         "a"
+        ],
+        "manifest": "fx/m.json"
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "silentPhases": [
+          "a"
+         ],
+         "manifest": "fx/m.json"
+        }
+       }
+      },
+      {
+       "input": {},
+       "out": {
+        "ok": false,
+        "error": "FX_BAD_SHAPE",
+        "detail": "fx must declare at least one of: silentPhases, manifest — an empty object says nothing and is refused rather than ignored"
+       }
+      },
+      {
+       "input": "x",
+       "out": {
+        "ok": false,
+        "error": "FX_BAD_SHAPE",
+        "detail": "fx must be an object: { silentPhases: [\"<phase kind>\", …], manifest: \"<path inside assets/>\" }"
+       }
+      },
+      {
+       "input": {
+        "extra": 1
+       },
+       "out": {
+        "ok": false,
+        "error": "FX_UNKNOWN_FIELD",
+        "detail": "fx: \"extra\" is not a declared field (silentPhases, manifest)"
+       }
+      },
+      {
+       "input": {
+        "silentPhases": "x"
+       },
+       "out": {
+        "ok": false,
+        "error": "FX_BAD_SHAPE",
+        "detail": "fx.silentPhases must be an array of phase kinds (e.g. [\"bombed\", \"warning\"])"
+       }
+      },
+      {
+       "input": {
+        "silentPhases": [
+         5
+        ]
+       },
+       "out": {
+        "ok": false,
+        "error": "FX_BAD_SILENT_PHASE",
+        "detail": "fx.silentPhases: 5 must be a non-empty string (the \"kind\" of a 'phase' fx)"
+       }
+      },
+      {
+       "input": {
+        "silentPhases": [
+         "a",
+         "a"
+        ]
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "silentPhases": [
+          "a"
+         ]
+        }
+       }
+      },
+      {
+       "input": {
+        "manifest": 5
+       },
+       "out": {
+        "ok": false,
+        "error": "FX_BAD_MANIFEST",
+        "detail": "fx.manifest must be a non-empty string — the path of the manifest inside the pack's own assets/ folder (e.g. \"fx/manifest.json\")"
+       }
+      },
+      {
+       "input": {
+        "manifest": "/fx/m.json"
+       },
+       "out": {
+        "ok": false,
+        "error": "FX_BAD_MANIFEST",
+        "detail": "fx.manifest \"/fx/m.json\" must be a relative path inside the pack's assets/ folder (no leading \"/\", no \"..\", no URL, no \"\\\")"
+       }
+      },
+      {
+       "input": {
+        "manifest": "fx/m.txt"
+       },
+       "out": {
+        "ok": false,
+        "error": "FX_BAD_MANIFEST",
+        "detail": "fx.manifest \"fx/m.txt\" must name a \".json\" file — it is the file table the client reads"
+       }
+      }
+     ],
+     "art": [
+      {
+       "input": {
+        "chars": {
+         "c1": {
+          "avatar": "a/av.png",
+          "spine": {
+           "front": {
+            "skel": "a/f.skel",
+            "atlas": "a/f.atlas"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "chars": {
+          "c1": {
+           "avatar": "a/av.png",
+           "spine": {
+            "front": {
+             "skel": "a/f.skel",
+             "atlas": "a/f.atlas"
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "enemies": {
+         "e1": {
+          "icon": "i/e.png",
+          "spine": {
+           "skel": "e.skel",
+           "atlas": "e.atlas",
+           "textures": [
+            "t.png"
+           ],
+           "pma": true,
+           "anims": {
+            "a": 1
+           },
+           "events": [
+            "x"
+           ]
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "enemies": {
+          "e1": {
+           "icon": "i/e.png",
+           "spine": {
+            "skel": "e.skel",
+            "atlas": "e.atlas",
+            "textures": [
+             "t.png"
+            ],
+            "pma": true,
+            "anims": {
+             "a": 1
+            },
+            "events": [
+             "x"
+            ]
+           }
+          }
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "tokens": {
+         "t1": {
+          "avatar": "t/a.png",
+          "owner": "o",
+          "spineVariant": "v"
+         }
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "tokens": {
+          "t1": {
+           "avatar": "t/a.png",
+           "owner": "o",
+           "spineVariant": "v"
+          }
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "skills": {
+         "s1": "k/s.png"
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "skills": {
+          "s1": "k/s.png"
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "profSub": {
+         "p1": "p/p.png"
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "profSub": {
+          "p1": "p/p.png"
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "bonds": {
+         "b1": "b/b.png"
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "bonds": {
+          "b1": "b/b.png"
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "bands": {
+         "d1": "d/d.png"
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "bands": {
+          "d1": "d/d.png"
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "sfxUnits": {
+         "u1": {
+          "attack": "a.mp3",
+          "hit": "h.mp3",
+          "skill": "s.mp3",
+          "die": "d.mp3",
+          "born": "b.mp3",
+          "skills": {
+           "0": "sk0.mp3"
+          },
+          "attacks": {
+           "1": "at1.mp3"
+          },
+          "hits": {
+           "2": "hi2.mp3"
+          },
+          "mix": {
+           "p": 1
+          },
+          "attackMix": {
+           "p": 0.5
+          },
+          "hitMix": {
+           "v": 1
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "sfxUnits": {
+          "u1": {
+           "attack": "a.mp3",
+           "hit": "h.mp3",
+           "skill": "s.mp3",
+           "die": "d.mp3",
+           "born": "b.mp3",
+           "skills": {
+            "0": "sk0.mp3"
+           },
+           "attacks": {
+            "1": "at1.mp3"
+           },
+           "hits": {
+            "2": "hi2.mp3"
+           },
+           "mix": {
+            "p": 1
+           },
+           "attackMix": {
+            "p": 0.5
+           },
+           "hitMix": {
+            "v": 1
+           }
+          }
+         }
+        }
+       }
+      },
+      {
+       "input": {},
+       "out": {
+        "ok": true,
+        "decl": {}
+       }
+      },
+      {
+       "input": "x",
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_SHAPE",
+        "detail": "art must be an object: { chars|enemies|tokens: { \"<id>\": { … } } }"
+       }
+      },
+      {
+       "input": {
+        "nope": {}
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_UNKNOWN_TABLE",
+        "detail": "\"nope\" is not an art table (one of: chars, enemies, tokens, skills, profSub, bonds, bands, sfxUnits)"
+       }
+      },
+      {
+       "input": {
+        "chars": "x"
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_SHAPE",
+        "detail": "art.chars must be an object: { \"<id>\": { … } }"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "bad id": {
+          "avatar": "a/av.png",
+          "spine": {
+           "front": {
+            "skel": "a/f.skel",
+            "atlas": "a/f.atlas"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_ID",
+        "detail": "art.chars: \"bad id\" is not a valid id"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "c1": "x"
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_SHAPE",
+        "detail": "art.chars[\"c1\"] must be an object"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "c1": {
+          "avatar": "/abs.png"
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_PATH_UNSAFE",
+        "detail": "art.chars[\"c1\"].avatar: \"/abs.png\" must be a relative path inside assets/"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "c1": {
+          "unknown": "x"
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_UNKNOWN_FIELD",
+        "detail": "art.chars[\"c1\"]: \"unknown\" is not a field of this art entry (avatar, avatarE2, portrait, portraitE2, spine)"
+       }
+      },
+      {
+       "input": {
+        "enemies": {
+         "e1": {
+          "spineAliasOf": ""
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_SHAPE",
+        "detail": "art.enemies[\"e1\"].spineAliasOf must be a non-empty string"
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "c1": {
+          "spine": {
+           "front": {
+            "skel": "f.skel"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_SPINE_INCOMPLETE",
+        "detail": "art.chars[\"c1\"].spine.front needs both \"skel\" and \"atlas\""
+       }
+      },
+      {
+       "input": {
+        "chars": {
+         "c1": {
+          "spine": {
+           "middle": {
+            "skel": "f.skel",
+            "atlas": "f.atlas"
+           }
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_UNKNOWN_FIELD",
+        "detail": "art.chars[\"c1\"].spine: \"middle\" is not a side (front, back)"
+       }
+      },
+      {
+       "input": {
+        "enemies": {
+         "e1": {
+          "spine": {
+           "skel": "e.skel",
+           "atlas": "e.atlas",
+           "textures": []
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_SHAPE",
+        "detail": "art.enemies[\"e1\"].spine.textures must be a non-empty array of paths"
+       }
+      },
+      {
+       "input": {
+        "enemies": {
+         "e1": {
+          "spine": {
+           "skel": "e.skel",
+           "atlas": "e.atlas",
+           "pma": "x"
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_SHAPE",
+        "detail": "art.enemies[\"e1\"].spine.pma must be a boolean"
+       }
+      },
+      {
+       "input": {
+        "enemies": {
+         "e1": {
+          "spine": {
+           "skel": "e.skel",
+           "atlas": "e.atlas",
+           "events": {}
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_SHAPE",
+        "detail": "art.enemies[\"e1\"].spine.events must be a array"
+       }
+      },
+      {
+       "input": {
+        "sfxUnits": {
+         "u1": {
+          "skills": {
+           "S1": "x.mp3"
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_SHAPE",
+        "detail": "art.sfxUnits[\"u1\"].skills: \"S1\" must be a skill index (a non-negative integer)"
+       }
+      },
+      {
+       "input": {
+        "sfxUnits": {
+         "u1": {
+          "skills": {
+           "0": "/x.mp3"
+          }
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_PATH_UNSAFE",
+        "detail": "art.sfxUnits[\"u1\"].skills[\"0\"]: \"/x.mp3\" must be a relative path inside assets/"
+       }
+      },
+      {
+       "input": {
+        "sfxUnits": {
+         "u1": {
+          "skills": {}
+         }
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {}
+       }
+      },
+      {
+       "input": {
+        "sfxUnits": {
+         "u1": {
+          "mix": "x"
+         }
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_SHAPE",
+        "detail": "art.sfxUnits[\"u1\"].mix must be an object (the official sound bank's chance / volume)"
+       }
+      },
+      {
+       "input": {
+        "skills": {
+         "s1": 5
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_PATH_UNSAFE",
+        "detail": "art.skills[\"s1\"]: \"5\" must be a relative path inside assets/"
+       }
+      },
+      {
+       "input": {
+        "skills": {
+         "bad id": "k.png"
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "ART_BAD_ID",
+        "detail": "art.skills: \"bad id\" is not a valid id"
+       }
+      }
+     ],
+     "callBudget": [
+      {
+       "input": {},
+       "out": {
+        "ok": true,
+        "decl": {
+         "max": 8000
+        }
+       }
+      },
+      {
+       "input": {
+        "max": 5
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "max": 5
+        }
+       }
+      },
+      {
+       "input": {
+        "max": 8000
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "max": 8000
+        }
+       }
+      },
+      {
+       "input": {
+        "max": 8001
+       },
+       "out": {
+        "ok": false,
+        "error": "CALL_BUDGET_TOO_HIGH",
+        "detail": "\"callBudget.max\" may only TIGHTEN the budget: 8001 is above the engine default of 8000 calls per match per pack. A budget that can be raised is not a budget — a pack that needs more than the default must not declare \"callBudget\" at all (that keeps it in the module tier, byte for byte as before)"
+       }
+      },
+      {
+       "input": {
+        "max": 0
+       },
+       "out": {
+        "ok": false,
+        "error": "CALL_BUDGET_BAD_MAX",
+        "detail": "\"callBudget.max\" must be an integer of at least 1 (calls this pack may make per match) — got 0. A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts"
+       }
+      },
+      {
+       "input": {
+        "max": 2.5
+       },
+       "out": {
+        "ok": false,
+        "error": "CALL_BUDGET_BAD_MAX",
+        "detail": "\"callBudget.max\" must be an integer of at least 1 (calls this pack may make per match) — got 2.5. A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts"
+       }
+      },
+      {
+       "input": {
+        "max": "5"
+       },
+       "out": {
+        "ok": false,
+        "error": "CALL_BUDGET_BAD_MAX",
+        "detail": "\"callBudget.max\" must be an integer of at least 1 (calls this pack may make per match) — got \"5\". A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts"
+       }
+      },
+      {
+       "input": {
+        "max": null
+       },
+       "out": {
+        "ok": false,
+        "error": "CALL_BUDGET_BAD_MAX",
+        "detail": "\"callBudget.max\" must be an integer of at least 1 (calls this pack may make per match) — got null. A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts"
+       }
+      },
+      {
+       "input": null,
+       "out": {
+        "ok": false,
+        "error": "CALL_BUDGET_BAD_SHAPE",
+        "detail": "\"callBudget\" must be an object with at most one key (max) — got null. Write `\"callBudget\": {}` to take the default, or `\"callBudget\": { \"max\": <n> }` to tighten it; a bare boolean carries no budget and would be read as one"
+       }
+      },
+      {
+       "input": [],
+       "out": {
+        "ok": false,
+        "error": "CALL_BUDGET_BAD_SHAPE",
+        "detail": "\"callBudget\" must be an object with at most one key (max) — got an array. Write `\"callBudget\": {}` to take the default, or `\"callBudget\": { \"max\": <n> }` to tighten it; a bare boolean carries no budget and would be read as one"
+       }
+      },
+      {
+       "input": true,
+       "out": {
+        "ok": false,
+        "error": "CALL_BUDGET_BAD_SHAPE",
+        "detail": "\"callBudget\" must be an object with at most one key (max) — got boolean. Write `\"callBudget\": {}` to take the default, or `\"callBudget\": { \"max\": <n> }` to tighten it; a bare boolean carries no budget and would be read as one"
+       }
+      },
+      {
+       "input": {
+        "max": 5,
+        "extra": 1
+       },
+       "out": {
+        "ok": false,
+        "error": "CALL_BUDGET_UNKNOWN_FIELD",
+        "detail": "\"callBudget.extra\" is not a field of this declaration (max). A key this loader does not know is never read: a declaration that is ignored is worse than a refusal"
+       }
+      }
+     ],
+     "operators": [
+      {
+       "input": {
+        "c1": {
+         "powers": [
+          "b",
+          "a"
+         ],
+         "bonds": [
+          "x"
+         ]
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "c1": {
+          "powers": [
+           "a",
+           "b"
+          ],
+          "bonds": [
+           "x"
+          ]
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "c1": {
+         "bonds": [
+          "x"
+         ]
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "c1": {
+          "powers": [],
+          "bonds": [
+           "x"
+          ]
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "c1": {
+         "powers": "x",
+         "bonds": []
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "OPERATOR_BAD_SHAPE",
+        "detail": "operators[\"c1\"].powers must be an array of ids"
+       }
+      },
+      {
+       "input": {
+        "c1": {
+         "powers": [
+          ""
+         ],
+         "bonds": []
+        }
+       },
+       "out": {
+        "ok": false,
+        "error": "OPERATOR_BAD_SHAPE",
+        "detail": "operators[\"c1\"].powers: \"\" is not a valid id"
+       }
+      },
+      {
+       "input": {
+        "c1": {
+         "powers": [
+          "a",
+          "a"
+         ],
+         "bonds": []
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "c1": {
+          "powers": [
+           "a"
+          ],
+          "bonds": []
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "bad id": {}
+       },
+       "out": {
+        "ok": false,
+        "error": "OPERATOR_BAD_SHAPE",
+        "detail": "operators: \"bad id\" is not a valid operator id"
+       }
+      },
+      {
+       "input": {
+        "c1": "x"
+       },
+       "out": {
+        "ok": false,
+        "error": "OPERATOR_BAD_SHAPE",
+        "detail": "operators[\"c1\"] must be an object: { bonds, powers }"
+       }
+      },
+      {
+       "input": {
+        "c1": {
+         "powers": [],
+         "bonds": [],
+         "extra": 1
+        }
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "c1": {
+          "powers": [],
+          "bonds": []
+         }
+        }
+       }
+      },
+      {
+       "input": {
+        "b": {},
+        "a": {}
+       },
+       "out": {
+        "ok": true,
+        "decl": {
+         "a": {
+          "powers": [],
+          "bonds": []
+         },
+         "b": {
+          "powers": [],
+          "bonds": []
+         }
+        }
+       }
+      }
+     ]
+    }
+   },
+   "outs": {
+    "routes": "[{\"input\":[{\"file\":\"r.json\",\"path\":\"/data/r.json\"}],\"out\":{\"decl\":[{\"cache\":\"no-cache\",\"file\":\"r.json\",\"path\":\"/data/r.json\"}],\"ok\":true}},{\"input\":[{\"cache\":\"public\",\"file\":\"r.json\",\"path\":\"/data/r.json\"}],\"out\":{\"decl\":[{\"cache\":\"public\",\"file\":\"r.json\",\"path\":\"/data/r.json\"}],\"ok\":true}},{\"input\":[],\"out\":{\"decl\":[],\"ok\":true}},{\"input\":\"x\",\"out\":{\"detail\":\"routes must be an array of { path, file, cache? }\",\"error\":\"ROUTES_BAD_SHAPE\",\"ok\":false}},{\"input\":[0x4014000000000000],\"out\":{\"detail\":\"routes[0] must be an object: { path, file, cache? }\",\"error\":\"ROUTES_BAD_SHAPE\",\"ok\":false}},{\"input\":[{\"extra\":0x3ff0000000000000,\"file\":\"r.json\",\"path\":\"/data/r.json\"}],\"out\":{\"detail\":\"routes[0]: \\\"extra\\\" is not a route field (path, file, cache)\",\"error\":\"ROUTE_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":[{\"file\":\"r.json\",\"path\":\"data/r.json\"}],\"out\":{\"detail\":\"routes[0].path must be an absolute HTTP path (e.g. \\\"/data/resource-manifest.json\\\")\",\"error\":\"ROUTE_BAD_PATH\",\"ok\":false}},{\"input\":[{\"file\":\"r.json\",\"path\":\"/\"}],\"out\":{\"detail\":\"routes[0].path must be an absolute HTTP path (e.g. \\\"/data/resource-manifest.json\\\")\",\"error\":\"ROUTE_BAD_PATH\",\"ok\":false}},{\"input\":[{\"file\":\"r.json\",\"path\":\"/a/../b\"}],\"out\":{\"detail\":\"routes[0].path must be an absolute HTTP path (e.g. \\\"/data/resource-manifest.json\\\")\",\"error\":\"ROUTE_BAD_PATH\",\"ok\":false}},{\"input\":[{\"file\":\"r.json\",\"path\":\"/a\\\\b\"}],\"out\":{\"detail\":\"routes[0].path must be an absolute HTTP path (e.g. \\\"/data/resource-manifest.json\\\")\",\"error\":\"ROUTE_BAD_PATH\",\"ok\":false}},{\"input\":[{\"file\":\"r.json\",\"path\":\"/a\"},{\"file\":\"q.json\",\"path\":\"/a\"}],\"out\":{\"detail\":\"routes: \\\"/a\\\" is declared twice (one path, one file)\",\"error\":\"ROUTE_DUPLICATE_PATH\",\"ok\":false}},{\"input\":[{\"file\":\"/r.json\",\"path\":\"/a\"}],\"out\":{\"detail\":\"routes[\\\"/a\\\"].file must be a relative path inside the pack (no absolute paths, no \\\"..\\\")\",\"error\":\"ROUTE_BAD_FILE\",\"ok\":false}},{\"input\":[{\"file\":\"r.js\",\"path\":\"/a\"}],\"out\":{\"detail\":\"routes[\\\"/a\\\"].file must name a .json file — this channel never serves code or markup\",\"error\":\"ROUTE_BAD_FILE\",\"ok\":false}},{\"input\":[{\"cache\":\"never\",\"file\":\"r.json\",\"path\":\"/a\"}],\"out\":{\"detail\":\"routes[\\\"/a\\\"].cache must be one of: no-cache, no-store, public\",\"error\":\"ROUTE_BAD_CACHE\",\"ok\":false}}]",
+    "i18n": "[{\"input\":{\"en\":\"i/en.json\",\"zh-TW\":\"i/tw.json\"},\"out\":{\"decl\":{\"en\":\"i/en.json\",\"zh-TW\":\"i/tw.json\"},\"ok\":true}},{\"input\":{\"EN\":\"i/en.json\"},\"out\":{\"detail\":\"i18n: \\\"EN\\\" is not a language code in its usual case (en, ja, ko, zh-TW, pt-BR …)\",\"error\":\"I18N_BAD_LANG\",\"ok\":false}},{\"input\":{\"zh\":\"i/zh.json\"},\"out\":{\"detail\":\"i18n: \\\"zh\\\" is the source language (the msgids themselves) — it has no language file to add to\",\"error\":\"I18N_SOURCE_LANG\",\"ok\":false}},{\"input\":{\"en\":\"/i/en.json\"},\"out\":{\"detail\":\"i18n[\\\"en\\\"] must be a relative path inside the pack, ending in .json (e.g. \\\"i18n/en.json\\\") — the loader reads those bytes, and they are part of this pack's identity\",\"error\":\"I18N_BAD_FILE\",\"ok\":false}},{\"input\":{\"en\":\"i/en.txt\"},\"out\":{\"detail\":\"i18n[\\\"en\\\"] must be a relative path inside the pack, ending in .json (e.g. \\\"i18n/en.json\\\") — the loader reads those bytes, and they are part of this pack's identity\",\"error\":\"I18N_BAD_FILE\",\"ok\":false}},{\"input\":{},\"out\":{\"decl\":{},\"ok\":true}},{\"input\":\"x\",\"out\":{\"detail\":\"i18n must be an object: { \\\"<lang code>\\\": \\\"<relative path to a .json of msgid → translation>\\\" }\",\"error\":\"I18N_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"en\":\"i/en.json\",\"extra\":0x4014000000000000},\"out\":{\"detail\":\"i18n: \\\"extra\\\" is not a language code in its usual case (en, ja, ko, zh-TW, pt-BR …)\",\"error\":\"I18N_BAD_LANG\",\"ok\":false}}]",
+    "notices": "[{\"input\":{\"announcement\":\"notice/a.json\"},\"out\":{\"decl\":{\"announcement\":\"notice/a.json\"},\"ok\":true}},{\"input\":{\"credits\":\"notice/c.json\"},\"out\":{\"decl\":{\"credits\":\"notice/c.json\"},\"ok\":true}},{\"input\":{\"announcement\":\"notice/a.json\",\"credits\":\"notice/c.json\"},\"out\":{\"decl\":{\"announcement\":\"notice/a.json\",\"credits\":\"notice/c.json\"},\"ok\":true}},{\"input\":{},\"out\":{\"detail\":\"notices must declare at least one of: announcement, credits — an empty object says nothing and is refused rather than ignored\",\"error\":\"NOTICES_EMPTY\",\"ok\":false}},{\"input\":{\"extra\":\"x.json\"},\"out\":{\"detail\":\"notices: \\\"extra\\\" is not a declared field (announcement, credits)\",\"error\":\"NOTICES_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":{\"announcement\":\"/a.json\"},\"out\":{\"detail\":\"notices.announcement must be a pack-relative \\\".json\\\" path (e.g. \\\"notice/announcement.json\\\") — the file is hashed into the pack's identity and served inside the merged notice body\",\"error\":\"NOTICES_BAD_PATH\",\"ok\":false}},{\"input\":{\"announcement\":\"a.txt\"},\"out\":{\"detail\":\"notices.announcement must be a pack-relative \\\".json\\\" path (e.g. \\\"notice/announcement.json\\\") — the file is hashed into the pack's identity and served inside the merged notice body\",\"error\":\"NOTICES_BAD_PATH\",\"ok\":false}},{\"input\":{\"announcement\":\".json\"},\"out\":{\"detail\":\"notices.announcement must be a pack-relative \\\".json\\\" path (e.g. \\\"notice/announcement.json\\\") — the file is hashed into the pack's identity and served inside the merged notice body\",\"error\":\"NOTICES_BAD_PATH\",\"ok\":false}},{\"input\":\"x\",\"out\":{\"detail\":\"notices must be an object: { announcement?, credits? }\",\"error\":\"NOTICES_BAD_SHAPE\",\"ok\":false}}]",
+    "deps": "[{\"input\":[{\"id\":\"a\"}],\"out\":{\"decl\":[{\"id\":\"a\"}],\"ok\":true}},{\"input\":[{\"id\":\"a\",\"range\":\">=1.0.0\"},{\"id\":\"b\"}],\"out\":{\"decl\":[{\"id\":\"a\",\"range\":\">=1.0.0\"},{\"id\":\"b\"}],\"ok\":true}},{\"input\":[{\"id\":\"a\"},{\"id\":\"a\"}],\"out\":{\"decl\":[{\"id\":\"a\"}],\"ok\":true}},{\"input\":[{\"id\":\"a\",\"range\":\">=1\"},{\"id\":\"a\",\"range\":\"<2\"}],\"out\":{\"detail\":\"dependencies: \\\"a\\\" is listed with different ranges (>=1 vs <2) — one entry per dependency\",\"error\":\"DEPENDENCIES_CONFLICTING_RANGES\",\"ok\":false}},{\"input\":[{\"id\":\"../x\"}],\"out\":{\"detail\":\"dependencies[0].id \\\"../x\\\" is not a pack id\",\"error\":\"DEPENDENCIES_BAD_ID\",\"ok\":false}},{\"input\":[{\"id\":\"a\",\"range\":\"nope\"}],\"out\":{\"detail\":\"dependencies[0].range: \\\"nope\\\" is not a version range (\\\">=1.0.0\\\", \\\"1.x\\\" …)\",\"error\":\"DEPENDENCIES_BAD_RANGE\",\"ok\":false}},{\"input\":\"x\",\"out\":{\"detail\":\"dependencies must be a list of { id, range? } entries (a pack id of another workshop pack)\",\"error\":\"DEPENDENCIES_BAD_SHAPE\",\"ok\":false}},{\"input\":[0x4014000000000000],\"out\":{\"detail\":\"dependencies[0] must be an object: { id, range? }\",\"error\":\"DEPENDENCIES_BAD_ENTRY\",\"ok\":false}},{\"input\":[{\"extra\":0x3ff0000000000000,\"id\":\"a\"}],\"out\":{\"detail\":\"dependencies[0]: \\\"extra\\\" is not a declared field (id, range)\",\"error\":\"DEPENDENCIES_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":[{\"id\":\"b\"},{\"id\":\"a\"}],\"out\":{\"decl\":[{\"id\":\"a\"},{\"id\":\"b\"}],\"ok\":true}}]",
+    "conflicts": "[{\"input\":[{\"id\":\"b\"}],\"out\":{\"decl\":[{\"id\":\"b\"}],\"ok\":true}},{\"input\":[{\"id\":\"b\",\"range\":\"<2.0.0\"}],\"out\":{\"decl\":[{\"id\":\"b\",\"range\":\"<2.0.0\"}],\"ok\":true}},{\"input\":[{\"id\":\"b\"},{\"id\":\"b\",\"range\":\"<2\"}],\"out\":{\"detail\":\"conflicts: \\\"b\\\" is listed with different ranges (* vs <2) — one entry per dependency\",\"error\":\"CONFLICTS_CONFLICTING_RANGES\",\"ok\":false}},{\"input\":[{\"id\":\"bad id\"}],\"out\":{\"detail\":\"conflicts[0].id \\\"bad id\\\" is not a pack id\",\"error\":\"CONFLICTS_BAD_ID\",\"ok\":false}}]",
+    "matchKinds": "[{\"input\":[{\"id\":\"duel\"}],\"out\":{\"decl\":[{\"id\":\"duel\"}],\"ok\":true}},{\"input\":[{\"id\":\"duel\",\"label\":\"Duel\",\"seats\":{\"max\":0x4028000000000000,\"min\":0x3ff0000000000000}}],\"out\":{\"decl\":[{\"id\":\"duel\",\"label\":\"Duel\",\"seats\":{\"max\":0x4028000000000000,\"min\":0x3ff0000000000000}}],\"ok\":true}},{\"input\":[],\"out\":{\"detail\":\"matchKinds must declare at least one kind (drop the key instead of sending [])\",\"error\":\"MATCHKINDS_EMPTY\",\"ok\":false}},{\"input\":\"x\",\"out\":{\"detail\":\"matchKinds must be an array of { id, seats?: { min, max }, label? }\",\"error\":\"MATCHKINDS_BAD_SHAPE\",\"ok\":false}},{\"input\":[{\"extra\":0x3ff0000000000000,\"id\":\"duel\"}],\"out\":{\"detail\":\"matchKinds[0]: \\\"extra\\\" is not a kind field (id, seats, label)\",\"error\":\"MATCHKINDS_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":[{\"id\":\"Bad\"}],\"out\":{\"detail\":\"matchKinds[0].id: \\\"Bad\\\" is not a valid kind id (^[a-z][a-z0-9_-]{0,63}$ — the same shape pack channels use)\",\"error\":\"MATCHKINDS_BAD_ID\",\"ok\":false}},{\"input\":[{\"id\":\"duel\"},{\"id\":\"duel\"}],\"out\":{\"detail\":\"matchKinds: \\\"duel\\\" is declared twice (one id, one kind)\",\"error\":\"MATCHKINDS_DUPLICATE_ID\",\"ok\":false}},{\"input\":[{\"id\":\"duel\",\"seats\":{\"max\":0x4014000000000000,\"min\":0x0000000000000000}}],\"out\":{\"detail\":\"matchKinds[\\\"duel\\\"].seats.min must be an integer from 1 to 12, got 0\",\"error\":\"MATCHKINDS_BAD_SEATS\",\"ok\":false}},{\"input\":[{\"id\":\"duel\",\"seats\":{\"max\":0x3ff0000000000000,\"min\":0x4014000000000000}}],\"out\":{\"detail\":\"matchKinds[\\\"duel\\\"].seats: min 5 is larger than max 1\",\"error\":\"MATCHKINDS_BAD_SEATS\",\"ok\":false}},{\"input\":[{\"id\":\"duel\",\"seats\":{\"max\":0x4014000000000000,\"min\":0x3ff8000000000000}}],\"out\":{\"detail\":\"matchKinds[\\\"duel\\\"].seats.min must be an integer from 1 to 12, got 1.5\",\"error\":\"MATCHKINDS_BAD_SEATS\",\"ok\":false}},{\"input\":[{\"id\":\"duel\",\"seats\":{\"lo\":0x3ff0000000000000}}],\"out\":{\"detail\":\"matchKinds[\\\"duel\\\"].seats: \\\"lo\\\" is not a seat bound (min, max)\",\"error\":\"MATCHKINDS_BAD_SEATS\",\"ok\":false}},{\"input\":[{\"id\":\"duel\",\"label\":\"\"}],\"out\":{\"detail\":\"matchKinds[\\\"duel\\\"].label must be a non-empty string of at most 60 characters (author-facing text, not a player-visible string — so it takes no i18n entry)\",\"error\":\"MATCHKINDS_BAD_LABEL\",\"ok\":false}},{\"input\":[{\"id\":\"duel\",\"label\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}],\"out\":{\"decl\":[{\"id\":\"duel\",\"label\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}],\"ok\":true}},{\"input\":[{\"id\":\"k0\"},{\"id\":\"k1\"},{\"id\":\"k2\"},{\"id\":\"k3\"},{\"id\":\"k4\"}],\"out\":{\"detail\":\"matchKinds: at most 4 kinds per pack (got 5)\",\"error\":\"MATCHKINDS_TOO_MANY\",\"ok\":false}}]",
+    "forms": "[{\"input\":{\"chars\":{\"my_spine\":{\"shift\":{\"roles\":{\"idle\":\"Idle\"}}}}},\"out\":{\"decl\":{\"chars\":{\"my_spine\":{\"shift\":{\"roles\":{\"idle\":\"Idle\"}}}}},\"ok\":true}},{\"input\":{\"chars\":{\"my_spine\":{\"shift\":{\"change\":\"Change\",\"end\":null,\"roles\":{\"attack\":{\"begin\":\"a\",\"end\":\"c\",\"loop\":\"b\"}}}}}},\"out\":{\"decl\":{\"chars\":{\"my_spine\":{\"shift\":{\"change\":\"Change\",\"roles\":{\"attack\":{\"begin\":\"a\",\"end\":\"c\",\"loop\":\"b\"}}}}}},\"ok\":true}},{\"input\":{},\"out\":{\"decl\":{},\"ok\":true}},{\"input\":\"x\",\"out\":{\"detail\":\"forms must be an object: { chars|enemies|tokens: { \\\"<spine id>\\\": { \\\"<form name>\\\": { roles } } } }\",\"error\":\"FORMS_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"nope\":{}},\"out\":{\"detail\":\"forms: \\\"nope\\\" is not a form table (one of: chars, enemies, tokens — the three tables that carry a spine model)\",\"error\":\"FORMS_UNKNOWN_TABLE\",\"ok\":false}},{\"input\":{\"chars\":\"x\"},\"out\":{\"detail\":\"forms.chars must be an object: { \\\"<spine id>\\\": { \\\"<form name>\\\": { roles } } }\",\"error\":\"FORMS_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"chars\":{\"bad id\":{}}},\"out\":{\"detail\":\"forms.chars: \\\"bad id\\\" is not a valid spine id (the key is the spine id / defId the view looks the form up by)\",\"error\":\"FORMS_BAD_ID\",\"ok\":false}},{\"input\":{\"chars\":{\"sp\":\"x\"}},\"out\":{\"detail\":\"forms.chars[\\\"sp\\\"] must be an object of { \\\"<form name>\\\": { change?, end?, leave?, next?, roles } }\",\"error\":\"FORMS_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"chars\":{\"sp\":{\"1bad\":{\"roles\":{\"idle\":\"x\"}}}}},\"out\":{\"detail\":\"forms.chars[\\\"sp\\\"].1bad: the form name must be a plain name (letters, digits, \\\"_\\\", starting with a letter) — it becomes a key of the form table and the value of an fx \\\"form\\\"\",\"error\":\"FORMS_BAD_KIND\",\"ok\":false}},{\"input\":{\"chars\":{\"sp\":{\"ok\":{\"extra\":0x3ff0000000000000,\"roles\":{\"idle\":\"x\"}}}}},\"out\":{\"detail\":\"forms.chars[\\\"sp\\\"].ok: \\\"extra\\\" is not a field of a form (change, end, leave, next, roles) — the renderer reads change / end / leave / next / roles\",\"error\":\"FORMS_SPEC_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":{\"chars\":{\"sp\":{\"ok\":{\"change\":0x4014000000000000,\"roles\":{\"idle\":\"x\"}}}}},\"out\":{\"detail\":\"forms.chars[\\\"sp\\\"].ok.change must be a non-empty clip name string (or null: no such clip)\",\"error\":\"FORMS_BAD_CLIP\",\"ok\":false}},{\"input\":{\"chars\":{\"sp\":{\"ok\":{\"next\":\"1bad\",\"roles\":{\"idle\":\"x\"}}}}},\"out\":{\"detail\":\"forms.chars[\\\"sp\\\"].ok.next must be the name of another form on \\\"sp\\\"\",\"error\":\"FORMS_BAD_NEXT\",\"ok\":false}},{\"input\":{\"chars\":{\"sp\":{\"ok\":{}}}},\"out\":{\"detail\":\"forms.chars[\\\"sp\\\"].ok has no \\\"roles\\\" — every form states its clip set (use \\\"roles\\\": {} for a form that draws nothing of its own)\",\"error\":\"FORMS_MISSING_ROLES\",\"ok\":false}},{\"input\":{\"chars\":{\"sp\":{\"ok\":{\"roles\":{\"nope\":\"x\"}}}}},\"out\":{\"detail\":\"forms.chars[\\\"sp\\\"].ok.roles.nope is not a role this engine draws (one of: idle, deploy, die, stun, move, attack, skill)\",\"error\":\"FORMS_BAD_ROLES\",\"ok\":false}},{\"input\":{\"chars\":{\"char_002_amiya\":{\"default\":{\"roles\":{\"idle\":\"x\"}}}}},\"out\":{\"decl\":{\"chars\":{\"char_002_amiya\":{\"default\":{\"roles\":{\"idle\":\"x\"}}}}},\"ok\":true}}]",
+    "fx": "[{\"input\":{\"silentPhases\":[\"b\",\"a\"]},\"out\":{\"decl\":{\"silentPhases\":[\"a\",\"b\"]},\"ok\":true}},{\"input\":{\"silentPhases\":[]},\"out\":{\"decl\":{\"silentPhases\":[]},\"ok\":true}},{\"input\":{\"manifest\":\"fx/m.json\"},\"out\":{\"decl\":{\"manifest\":\"fx/m.json\",\"silentPhases\":[]},\"ok\":true}},{\"input\":{\"manifest\":\"fx/m.json\",\"silentPhases\":[\"a\"]},\"out\":{\"decl\":{\"manifest\":\"fx/m.json\",\"silentPhases\":[\"a\"]},\"ok\":true}},{\"input\":{},\"out\":{\"detail\":\"fx must declare at least one of: silentPhases, manifest — an empty object says nothing and is refused rather than ignored\",\"error\":\"FX_BAD_SHAPE\",\"ok\":false}},{\"input\":\"x\",\"out\":{\"detail\":\"fx must be an object: { silentPhases: [\\\"<phase kind>\\\", …], manifest: \\\"<path inside assets/>\\\" }\",\"error\":\"FX_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"extra\":0x3ff0000000000000},\"out\":{\"detail\":\"fx: \\\"extra\\\" is not a declared field (silentPhases, manifest)\",\"error\":\"FX_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":{\"silentPhases\":\"x\"},\"out\":{\"detail\":\"fx.silentPhases must be an array of phase kinds (e.g. [\\\"bombed\\\", \\\"warning\\\"])\",\"error\":\"FX_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"silentPhases\":[0x4014000000000000]},\"out\":{\"detail\":\"fx.silentPhases: 5 must be a non-empty string (the \\\"kind\\\" of a 'phase' fx)\",\"error\":\"FX_BAD_SILENT_PHASE\",\"ok\":false}},{\"input\":{\"silentPhases\":[\"a\",\"a\"]},\"out\":{\"decl\":{\"silentPhases\":[\"a\"]},\"ok\":true}},{\"input\":{\"manifest\":0x4014000000000000},\"out\":{\"detail\":\"fx.manifest must be a non-empty string — the path of the manifest inside the pack's own assets/ folder (e.g. \\\"fx/manifest.json\\\")\",\"error\":\"FX_BAD_MANIFEST\",\"ok\":false}},{\"input\":{\"manifest\":\"/fx/m.json\"},\"out\":{\"detail\":\"fx.manifest \\\"/fx/m.json\\\" must be a relative path inside the pack's assets/ folder (no leading \\\"/\\\", no \\\"..\\\", no URL, no \\\"\\\\\\\")\",\"error\":\"FX_BAD_MANIFEST\",\"ok\":false}},{\"input\":{\"manifest\":\"fx/m.txt\"},\"out\":{\"detail\":\"fx.manifest \\\"fx/m.txt\\\" must name a \\\".json\\\" file — it is the file table the client reads\",\"error\":\"FX_BAD_MANIFEST\",\"ok\":false}}]",
+    "art": "[{\"input\":{\"chars\":{\"c1\":{\"avatar\":\"a/av.png\",\"spine\":{\"front\":{\"atlas\":\"a/f.atlas\",\"skel\":\"a/f.skel\"}}}}},\"out\":{\"decl\":{\"chars\":{\"c1\":{\"avatar\":\"a/av.png\",\"spine\":{\"front\":{\"atlas\":\"a/f.atlas\",\"skel\":\"a/f.skel\"}}}}},\"ok\":true}},{\"input\":{\"enemies\":{\"e1\":{\"icon\":\"i/e.png\",\"spine\":{\"anims\":{\"a\":0x3ff0000000000000},\"atlas\":\"e.atlas\",\"events\":[\"x\"],\"pma\":true,\"skel\":\"e.skel\",\"textures\":[\"t.png\"]}}}},\"out\":{\"decl\":{\"enemies\":{\"e1\":{\"icon\":\"i/e.png\",\"spine\":{\"anims\":{\"a\":0x3ff0000000000000},\"atlas\":\"e.atlas\",\"events\":[\"x\"],\"pma\":true,\"skel\":\"e.skel\",\"textures\":[\"t.png\"]}}}},\"ok\":true}},{\"input\":{\"tokens\":{\"t1\":{\"avatar\":\"t/a.png\",\"owner\":\"o\",\"spineVariant\":\"v\"}}},\"out\":{\"decl\":{\"tokens\":{\"t1\":{\"avatar\":\"t/a.png\",\"owner\":\"o\",\"spineVariant\":\"v\"}}},\"ok\":true}},{\"input\":{\"skills\":{\"s1\":\"k/s.png\"}},\"out\":{\"decl\":{\"skills\":{\"s1\":\"k/s.png\"}},\"ok\":true}},{\"input\":{\"profSub\":{\"p1\":\"p/p.png\"}},\"out\":{\"decl\":{\"profSub\":{\"p1\":\"p/p.png\"}},\"ok\":true}},{\"input\":{\"bonds\":{\"b1\":\"b/b.png\"}},\"out\":{\"decl\":{\"bonds\":{\"b1\":\"b/b.png\"}},\"ok\":true}},{\"input\":{\"bands\":{\"d1\":\"d/d.png\"}},\"out\":{\"decl\":{\"bands\":{\"d1\":\"d/d.png\"}},\"ok\":true}},{\"input\":{\"sfxUnits\":{\"u1\":{\"attack\":\"a.mp3\",\"attackMix\":{\"p\":0x3fe0000000000000},\"attacks\":{\"1\":\"at1.mp3\"},\"born\":\"b.mp3\",\"die\":\"d.mp3\",\"hit\":\"h.mp3\",\"hitMix\":{\"v\":0x3ff0000000000000},\"hits\":{\"2\":\"hi2.mp3\"},\"mix\":{\"p\":0x3ff0000000000000},\"skill\":\"s.mp3\",\"skills\":{\"0\":\"sk0.mp3\"}}}},\"out\":{\"decl\":{\"sfxUnits\":{\"u1\":{\"attack\":\"a.mp3\",\"attackMix\":{\"p\":0x3fe0000000000000},\"attacks\":{\"1\":\"at1.mp3\"},\"born\":\"b.mp3\",\"die\":\"d.mp3\",\"hit\":\"h.mp3\",\"hitMix\":{\"v\":0x3ff0000000000000},\"hits\":{\"2\":\"hi2.mp3\"},\"mix\":{\"p\":0x3ff0000000000000},\"skill\":\"s.mp3\",\"skills\":{\"0\":\"sk0.mp3\"}}}},\"ok\":true}},{\"input\":{},\"out\":{\"decl\":{},\"ok\":true}},{\"input\":\"x\",\"out\":{\"detail\":\"art must be an object: { chars|enemies|tokens: { \\\"<id>\\\": { … } } }\",\"error\":\"ART_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"nope\":{}},\"out\":{\"detail\":\"\\\"nope\\\" is not an art table (one of: chars, enemies, tokens, skills, profSub, bonds, bands, sfxUnits)\",\"error\":\"ART_UNKNOWN_TABLE\",\"ok\":false}},{\"input\":{\"chars\":\"x\"},\"out\":{\"detail\":\"art.chars must be an object: { \\\"<id>\\\": { … } }\",\"error\":\"ART_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"chars\":{\"bad id\":{\"avatar\":\"a/av.png\",\"spine\":{\"front\":{\"atlas\":\"a/f.atlas\",\"skel\":\"a/f.skel\"}}}}},\"out\":{\"detail\":\"art.chars: \\\"bad id\\\" is not a valid id\",\"error\":\"ART_BAD_ID\",\"ok\":false}},{\"input\":{\"chars\":{\"c1\":\"x\"}},\"out\":{\"detail\":\"art.chars[\\\"c1\\\"] must be an object\",\"error\":\"ART_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"chars\":{\"c1\":{\"avatar\":\"/abs.png\"}}},\"out\":{\"detail\":\"art.chars[\\\"c1\\\"].avatar: \\\"/abs.png\\\" must be a relative path inside assets/\",\"error\":\"ART_PATH_UNSAFE\",\"ok\":false}},{\"input\":{\"chars\":{\"c1\":{\"unknown\":\"x\"}}},\"out\":{\"detail\":\"art.chars[\\\"c1\\\"]: \\\"unknown\\\" is not a field of this art entry (avatar, avatarE2, portrait, portraitE2, spine)\",\"error\":\"ART_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":{\"enemies\":{\"e1\":{\"spineAliasOf\":\"\"}}},\"out\":{\"detail\":\"art.enemies[\\\"e1\\\"].spineAliasOf must be a non-empty string\",\"error\":\"ART_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"chars\":{\"c1\":{\"spine\":{\"front\":{\"skel\":\"f.skel\"}}}}},\"out\":{\"detail\":\"art.chars[\\\"c1\\\"].spine.front needs both \\\"skel\\\" and \\\"atlas\\\"\",\"error\":\"ART_SPINE_INCOMPLETE\",\"ok\":false}},{\"input\":{\"chars\":{\"c1\":{\"spine\":{\"middle\":{\"atlas\":\"f.atlas\",\"skel\":\"f.skel\"}}}}},\"out\":{\"detail\":\"art.chars[\\\"c1\\\"].spine: \\\"middle\\\" is not a side (front, back)\",\"error\":\"ART_UNKNOWN_FIELD\",\"ok\":false}},{\"input\":{\"enemies\":{\"e1\":{\"spine\":{\"atlas\":\"e.atlas\",\"skel\":\"e.skel\",\"textures\":[]}}}},\"out\":{\"detail\":\"art.enemies[\\\"e1\\\"].spine.textures must be a non-empty array of paths\",\"error\":\"ART_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"enemies\":{\"e1\":{\"spine\":{\"atlas\":\"e.atlas\",\"pma\":\"x\",\"skel\":\"e.skel\"}}}},\"out\":{\"detail\":\"art.enemies[\\\"e1\\\"].spine.pma must be a boolean\",\"error\":\"ART_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"enemies\":{\"e1\":{\"spine\":{\"atlas\":\"e.atlas\",\"events\":{},\"skel\":\"e.skel\"}}}},\"out\":{\"detail\":\"art.enemies[\\\"e1\\\"].spine.events must be a array\",\"error\":\"ART_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"sfxUnits\":{\"u1\":{\"skills\":{\"S1\":\"x.mp3\"}}}},\"out\":{\"detail\":\"art.sfxUnits[\\\"u1\\\"].skills: \\\"S1\\\" must be a skill index (a non-negative integer)\",\"error\":\"ART_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"sfxUnits\":{\"u1\":{\"skills\":{\"0\":\"/x.mp3\"}}}},\"out\":{\"detail\":\"art.sfxUnits[\\\"u1\\\"].skills[\\\"0\\\"]: \\\"/x.mp3\\\" must be a relative path inside assets/\",\"error\":\"ART_PATH_UNSAFE\",\"ok\":false}},{\"input\":{\"sfxUnits\":{\"u1\":{\"skills\":{}}}},\"out\":{\"decl\":{},\"ok\":true}},{\"input\":{\"sfxUnits\":{\"u1\":{\"mix\":\"x\"}}},\"out\":{\"detail\":\"art.sfxUnits[\\\"u1\\\"].mix must be an object (the official sound bank's chance / volume)\",\"error\":\"ART_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"skills\":{\"s1\":0x4014000000000000}},\"out\":{\"detail\":\"art.skills[\\\"s1\\\"]: \\\"5\\\" must be a relative path inside assets/\",\"error\":\"ART_PATH_UNSAFE\",\"ok\":false}},{\"input\":{\"skills\":{\"bad id\":\"k.png\"}},\"out\":{\"detail\":\"art.skills: \\\"bad id\\\" is not a valid id\",\"error\":\"ART_BAD_ID\",\"ok\":false}}]",
+    "callBudget": "[{\"input\":{},\"out\":{\"decl\":{\"max\":0x40bf400000000000},\"ok\":true}},{\"input\":{\"max\":0x4014000000000000},\"out\":{\"decl\":{\"max\":0x4014000000000000},\"ok\":true}},{\"input\":{\"max\":0x40bf400000000000},\"out\":{\"decl\":{\"max\":0x40bf400000000000},\"ok\":true}},{\"input\":{\"max\":0x40bf410000000000},\"out\":{\"detail\":\"\\\"callBudget.max\\\" may only TIGHTEN the budget: 8001 is above the engine default of 8000 calls per match per pack. A budget that can be raised is not a budget — a pack that needs more than the default must not declare \\\"callBudget\\\" at all (that keeps it in the module tier, byte for byte as before)\",\"error\":\"CALL_BUDGET_TOO_HIGH\",\"ok\":false}},{\"input\":{\"max\":0x0000000000000000},\"out\":{\"detail\":\"\\\"callBudget.max\\\" must be an integer of at least 1 (calls this pack may make per match) — got 0. A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts\",\"error\":\"CALL_BUDGET_BAD_MAX\",\"ok\":false}},{\"input\":{\"max\":0x4004000000000000},\"out\":{\"detail\":\"\\\"callBudget.max\\\" must be an integer of at least 1 (calls this pack may make per match) — got 2.5. A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts\",\"error\":\"CALL_BUDGET_BAD_MAX\",\"ok\":false}},{\"input\":{\"max\":\"5\"},\"out\":{\"detail\":\"\\\"callBudget.max\\\" must be an integer of at least 1 (calls this pack may make per match) — got \\\"5\\\". A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts\",\"error\":\"CALL_BUDGET_BAD_MAX\",\"ok\":false}},{\"input\":{\"max\":null},\"out\":{\"detail\":\"\\\"callBudget.max\\\" must be an integer of at least 1 (calls this pack may make per match) — got null. A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts\",\"error\":\"CALL_BUDGET_BAD_MAX\",\"ok\":false}},{\"input\":null,\"out\":{\"detail\":\"\\\"callBudget\\\" must be an object with at most one key (max) — got null. Write `\\\"callBudget\\\": {}` to take the default, or `\\\"callBudget\\\": { \\\"max\\\": <n> }` to tighten it; a bare boolean carries no budget and would be read as one\",\"error\":\"CALL_BUDGET_BAD_SHAPE\",\"ok\":false}},{\"input\":[],\"out\":{\"detail\":\"\\\"callBudget\\\" must be an object with at most one key (max) — got an array. Write `\\\"callBudget\\\": {}` to take the default, or `\\\"callBudget\\\": { \\\"max\\\": <n> }` to tighten it; a bare boolean carries no budget and would be read as one\",\"error\":\"CALL_BUDGET_BAD_SHAPE\",\"ok\":false}},{\"input\":true,\"out\":{\"detail\":\"\\\"callBudget\\\" must be an object with at most one key (max) — got boolean. Write `\\\"callBudget\\\": {}` to take the default, or `\\\"callBudget\\\": { \\\"max\\\": <n> }` to tighten it; a bare boolean carries no budget and would be read as one\",\"error\":\"CALL_BUDGET_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"extra\":0x3ff0000000000000,\"max\":0x4014000000000000},\"out\":{\"detail\":\"\\\"callBudget.extra\\\" is not a field of this declaration (max). A key this loader does not know is never read: a declaration that is ignored is worse than a refusal\",\"error\":\"CALL_BUDGET_UNKNOWN_FIELD\",\"ok\":false}}]",
+    "operators": "[{\"input\":{\"c1\":{\"bonds\":[\"x\"],\"powers\":[\"b\",\"a\"]}},\"out\":{\"decl\":{\"c1\":{\"bonds\":[\"x\"],\"powers\":[\"a\",\"b\"]}},\"ok\":true}},{\"input\":{\"c1\":{\"bonds\":[\"x\"]}},\"out\":{\"decl\":{\"c1\":{\"bonds\":[\"x\"],\"powers\":[]}},\"ok\":true}},{\"input\":{\"c1\":{\"bonds\":[],\"powers\":\"x\"}},\"out\":{\"detail\":\"operators[\\\"c1\\\"].powers must be an array of ids\",\"error\":\"OPERATOR_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"c1\":{\"bonds\":[],\"powers\":[\"\"]}},\"out\":{\"detail\":\"operators[\\\"c1\\\"].powers: \\\"\\\" is not a valid id\",\"error\":\"OPERATOR_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"c1\":{\"bonds\":[],\"powers\":[\"a\",\"a\"]}},\"out\":{\"decl\":{\"c1\":{\"bonds\":[],\"powers\":[\"a\"]}},\"ok\":true}},{\"input\":{\"bad id\":{}},\"out\":{\"detail\":\"operators: \\\"bad id\\\" is not a valid operator id\",\"error\":\"OPERATOR_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"c1\":\"x\"},\"out\":{\"detail\":\"operators[\\\"c1\\\"] must be an object: { bonds, powers }\",\"error\":\"OPERATOR_BAD_SHAPE\",\"ok\":false}},{\"input\":{\"c1\":{\"bonds\":[],\"extra\":0x3ff0000000000000,\"powers\":[]}},\"out\":{\"decl\":{\"c1\":{\"bonds\":[],\"powers\":[]}},\"ok\":true}},{\"input\":{\"a\":{},\"b\":{}},\"out\":{\"decl\":{\"a\":{\"bonds\":[],\"powers\":[]},\"b\":{\"bonds\":[],\"powers\":[]}},\"ok\":true}}]"
+   },
+   "expected": {
+    "routes": [
+     {
+      "input": [
+       {
+        "path": "/data/r.json",
+        "file": "r.json"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "path": "/data/r.json",
+         "file": "r.json",
+         "cache": "no-cache"
+        }
+       ]
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "/data/r.json",
+        "file": "r.json",
+        "cache": "public"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "path": "/data/r.json",
+         "file": "r.json",
+         "cache": "public"
+        }
+       ]
+      }
+     },
+     {
+      "input": [],
+      "out": {
+       "ok": true,
+       "decl": []
+      }
+     },
+     {
+      "input": "x",
+      "out": {
+       "ok": false,
+       "error": "ROUTES_BAD_SHAPE",
+       "detail": "routes must be an array of { path, file, cache? }"
+      }
+     },
+     {
+      "input": [
+       5
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTES_BAD_SHAPE",
+       "detail": "routes[0] must be an object: { path, file, cache? }"
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "/data/r.json",
+        "file": "r.json",
+        "extra": 1
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTE_UNKNOWN_FIELD",
+       "detail": "routes[0]: \"extra\" is not a route field (path, file, cache)"
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "data/r.json",
+        "file": "r.json"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTE_BAD_PATH",
+       "detail": "routes[0].path must be an absolute HTTP path (e.g. \"/data/resource-manifest.json\")"
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "/",
+        "file": "r.json"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTE_BAD_PATH",
+       "detail": "routes[0].path must be an absolute HTTP path (e.g. \"/data/resource-manifest.json\")"
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "/a/../b",
+        "file": "r.json"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTE_BAD_PATH",
+       "detail": "routes[0].path must be an absolute HTTP path (e.g. \"/data/resource-manifest.json\")"
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "/a\\b",
+        "file": "r.json"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTE_BAD_PATH",
+       "detail": "routes[0].path must be an absolute HTTP path (e.g. \"/data/resource-manifest.json\")"
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "/a",
+        "file": "r.json"
+       },
+       {
+        "path": "/a",
+        "file": "q.json"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTE_DUPLICATE_PATH",
+       "detail": "routes: \"/a\" is declared twice (one path, one file)"
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "/a",
+        "file": "/r.json"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTE_BAD_FILE",
+       "detail": "routes[\"/a\"].file must be a relative path inside the pack (no absolute paths, no \"..\")"
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "/a",
+        "file": "r.js"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTE_BAD_FILE",
+       "detail": "routes[\"/a\"].file must name a .json file — this channel never serves code or markup"
+      }
+     },
+     {
+      "input": [
+       {
+        "path": "/a",
+        "file": "r.json",
+        "cache": "never"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "ROUTE_BAD_CACHE",
+       "detail": "routes[\"/a\"].cache must be one of: no-cache, no-store, public"
+      }
+     }
+    ],
+    "i18n": [
+     {
+      "input": {
+       "en": "i/en.json",
+       "zh-TW": "i/tw.json"
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "en": "i/en.json",
+        "zh-TW": "i/tw.json"
+       }
+      }
+     },
+     {
+      "input": {
+       "EN": "i/en.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_LANG",
+       "detail": "i18n: \"EN\" is not a language code in its usual case (en, ja, ko, zh-TW, pt-BR …)"
+      }
+     },
+     {
+      "input": {
+       "zh": "i/zh.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "I18N_SOURCE_LANG",
+       "detail": "i18n: \"zh\" is the source language (the msgids themselves) — it has no language file to add to"
+      }
+     },
+     {
+      "input": {
+       "en": "/i/en.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_FILE",
+       "detail": "i18n[\"en\"] must be a relative path inside the pack, ending in .json (e.g. \"i18n/en.json\") — the loader reads those bytes, and they are part of this pack's identity"
+      }
+     },
+     {
+      "input": {
+       "en": "i/en.txt"
+      },
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_FILE",
+       "detail": "i18n[\"en\"] must be a relative path inside the pack, ending in .json (e.g. \"i18n/en.json\") — the loader reads those bytes, and they are part of this pack's identity"
+      }
+     },
+     {
+      "input": {},
+      "out": {
+       "ok": true,
+       "decl": {}
+      }
+     },
+     {
+      "input": "x",
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_SHAPE",
+       "detail": "i18n must be an object: { \"<lang code>\": \"<relative path to a .json of msgid → translation>\" }"
+      }
+     },
+     {
+      "input": {
+       "en": "i/en.json",
+       "extra": 5
+      },
+      "out": {
+       "ok": false,
+       "error": "I18N_BAD_LANG",
+       "detail": "i18n: \"extra\" is not a language code in its usual case (en, ja, ko, zh-TW, pt-BR …)"
+      }
+     }
+    ],
+    "notices": [
+     {
+      "input": {
+       "announcement": "notice/a.json"
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "announcement": "notice/a.json"
+       }
+      }
+     },
+     {
+      "input": {
+       "credits": "notice/c.json"
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "credits": "notice/c.json"
+       }
+      }
+     },
+     {
+      "input": {
+       "announcement": "notice/a.json",
+       "credits": "notice/c.json"
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "announcement": "notice/a.json",
+        "credits": "notice/c.json"
+       }
+      }
+     },
+     {
+      "input": {},
+      "out": {
+       "ok": false,
+       "error": "NOTICES_EMPTY",
+       "detail": "notices must declare at least one of: announcement, credits — an empty object says nothing and is refused rather than ignored"
+      }
+     },
+     {
+      "input": {
+       "extra": "x.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "NOTICES_UNKNOWN_FIELD",
+       "detail": "notices: \"extra\" is not a declared field (announcement, credits)"
+      }
+     },
+     {
+      "input": {
+       "announcement": "/a.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "NOTICES_BAD_PATH",
+       "detail": "notices.announcement must be a pack-relative \".json\" path (e.g. \"notice/announcement.json\") — the file is hashed into the pack's identity and served inside the merged notice body"
+      }
+     },
+     {
+      "input": {
+       "announcement": "a.txt"
+      },
+      "out": {
+       "ok": false,
+       "error": "NOTICES_BAD_PATH",
+       "detail": "notices.announcement must be a pack-relative \".json\" path (e.g. \"notice/announcement.json\") — the file is hashed into the pack's identity and served inside the merged notice body"
+      }
+     },
+     {
+      "input": {
+       "announcement": ".json"
+      },
+      "out": {
+       "ok": false,
+       "error": "NOTICES_BAD_PATH",
+       "detail": "notices.announcement must be a pack-relative \".json\" path (e.g. \"notice/announcement.json\") — the file is hashed into the pack's identity and served inside the merged notice body"
+      }
+     },
+     {
+      "input": "x",
+      "out": {
+       "ok": false,
+       "error": "NOTICES_BAD_SHAPE",
+       "detail": "notices must be an object: { announcement?, credits? }"
+      }
+     }
+    ],
+    "deps": [
+     {
+      "input": [
+       {
+        "id": "a"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "id": "a"
+        }
+       ]
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "a",
+        "range": ">=1.0.0"
+       },
+       {
+        "id": "b"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "id": "a",
+         "range": ">=1.0.0"
+        },
+        {
+         "id": "b"
+        }
+       ]
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "a"
+       },
+       {
+        "id": "a"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "id": "a"
+        }
+       ]
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "a",
+        "range": ">=1"
+       },
+       {
+        "id": "a",
+        "range": "<2"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "DEPENDENCIES_CONFLICTING_RANGES",
+       "detail": "dependencies: \"a\" is listed with different ranges (>=1 vs <2) — one entry per dependency"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "../x"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "DEPENDENCIES_BAD_ID",
+       "detail": "dependencies[0].id \"../x\" is not a pack id"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "a",
+        "range": "nope"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "DEPENDENCIES_BAD_RANGE",
+       "detail": "dependencies[0].range: \"nope\" is not a version range (\">=1.0.0\", \"1.x\" …)"
+      }
+     },
+     {
+      "input": "x",
+      "out": {
+       "ok": false,
+       "error": "DEPENDENCIES_BAD_SHAPE",
+       "detail": "dependencies must be a list of { id, range? } entries (a pack id of another workshop pack)"
+      }
+     },
+     {
+      "input": [
+       5
+      ],
+      "out": {
+       "ok": false,
+       "error": "DEPENDENCIES_BAD_ENTRY",
+       "detail": "dependencies[0] must be an object: { id, range? }"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "a",
+        "extra": 1
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "DEPENDENCIES_UNKNOWN_FIELD",
+       "detail": "dependencies[0]: \"extra\" is not a declared field (id, range)"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "b"
+       },
+       {
+        "id": "a"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "id": "a"
+        },
+        {
+         "id": "b"
+        }
+       ]
+      }
+     }
+    ],
+    "conflicts": [
+     {
+      "input": [
+       {
+        "id": "b"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "id": "b"
+        }
+       ]
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "b",
+        "range": "<2.0.0"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "id": "b",
+         "range": "<2.0.0"
+        }
+       ]
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "b"
+       },
+       {
+        "id": "b",
+        "range": "<2"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "CONFLICTS_CONFLICTING_RANGES",
+       "detail": "conflicts: \"b\" is listed with different ranges (* vs <2) — one entry per dependency"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "bad id"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "CONFLICTS_BAD_ID",
+       "detail": "conflicts[0].id \"bad id\" is not a pack id"
+      }
+     }
+    ],
+    "matchKinds": [
+     {
+      "input": [
+       {
+        "id": "duel"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "id": "duel"
+        }
+       ]
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "duel",
+        "seats": {
+         "min": 1,
+         "max": 12
+        },
+        "label": "Duel"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "id": "duel",
+         "seats": {
+          "min": 1,
+          "max": 12
+         },
+         "label": "Duel"
+        }
+       ]
+      }
+     },
+     {
+      "input": [],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_EMPTY",
+       "detail": "matchKinds must declare at least one kind (drop the key instead of sending [])"
+      }
+     },
+     {
+      "input": "x",
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_BAD_SHAPE",
+       "detail": "matchKinds must be an array of { id, seats?: { min, max }, label? }"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "duel",
+        "extra": 1
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_UNKNOWN_FIELD",
+       "detail": "matchKinds[0]: \"extra\" is not a kind field (id, seats, label)"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "Bad"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_BAD_ID",
+       "detail": "matchKinds[0].id: \"Bad\" is not a valid kind id (^[a-z][a-z0-9_-]{0,63}$ — the same shape pack channels use)"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "duel"
+       },
+       {
+        "id": "duel"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_DUPLICATE_ID",
+       "detail": "matchKinds: \"duel\" is declared twice (one id, one kind)"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "duel",
+        "seats": {
+         "min": 0,
+         "max": 5
+        }
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_BAD_SEATS",
+       "detail": "matchKinds[\"duel\"].seats.min must be an integer from 1 to 12, got 0"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "duel",
+        "seats": {
+         "min": 5,
+         "max": 1
+        }
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_BAD_SEATS",
+       "detail": "matchKinds[\"duel\"].seats: min 5 is larger than max 1"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "duel",
+        "seats": {
+         "min": 1.5,
+         "max": 5
+        }
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_BAD_SEATS",
+       "detail": "matchKinds[\"duel\"].seats.min must be an integer from 1 to 12, got 1.5"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "duel",
+        "seats": {
+         "lo": 1
+        }
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_BAD_SEATS",
+       "detail": "matchKinds[\"duel\"].seats: \"lo\" is not a seat bound (min, max)"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "duel",
+        "label": ""
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_BAD_LABEL",
+       "detail": "matchKinds[\"duel\"].label must be a non-empty string of at most 60 characters (author-facing text, not a player-visible string — so it takes no i18n entry)"
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "duel",
+        "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+       }
+      ],
+      "out": {
+       "ok": true,
+       "decl": [
+        {
+         "id": "duel",
+         "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+       ]
+      }
+     },
+     {
+      "input": [
+       {
+        "id": "k0"
+       },
+       {
+        "id": "k1"
+       },
+       {
+        "id": "k2"
+       },
+       {
+        "id": "k3"
+       },
+       {
+        "id": "k4"
+       }
+      ],
+      "out": {
+       "ok": false,
+       "error": "MATCHKINDS_TOO_MANY",
+       "detail": "matchKinds: at most 4 kinds per pack (got 5)"
+      }
+     }
+    ],
+    "forms": [
+     {
+      "input": {
+       "chars": {
+        "my_spine": {
+         "shift": {
+          "roles": {
+           "idle": "Idle"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "chars": {
+         "my_spine": {
+          "shift": {
+           "roles": {
+            "idle": "Idle"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "my_spine": {
+         "shift": {
+          "change": "Change",
+          "end": null,
+          "roles": {
+           "attack": {
+            "begin": "a",
+            "loop": "b",
+            "end": "c"
+           }
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "chars": {
+         "my_spine": {
+          "shift": {
+           "change": "Change",
+           "roles": {
+            "attack": {
+             "begin": "a",
+             "loop": "b",
+             "end": "c"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "input": {},
+      "out": {
+       "ok": true,
+       "decl": {}
+      }
+     },
+     {
+      "input": "x",
+      "out": {
+       "ok": false,
+       "error": "FORMS_BAD_SHAPE",
+       "detail": "forms must be an object: { chars|enemies|tokens: { \"<spine id>\": { \"<form name>\": { roles } } } }"
+      }
+     },
+     {
+      "input": {
+       "nope": {}
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_UNKNOWN_TABLE",
+       "detail": "forms: \"nope\" is not a form table (one of: chars, enemies, tokens — the three tables that carry a spine model)"
+      }
+     },
+     {
+      "input": {
+       "chars": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_BAD_SHAPE",
+       "detail": "forms.chars must be an object: { \"<spine id>\": { \"<form name>\": { roles } } }"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "bad id": {}
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_BAD_ID",
+       "detail": "forms.chars: \"bad id\" is not a valid spine id (the key is the spine id / defId the view looks the form up by)"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "sp": "x"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_BAD_SHAPE",
+       "detail": "forms.chars[\"sp\"] must be an object of { \"<form name>\": { change?, end?, leave?, next?, roles } }"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "sp": {
+         "1bad": {
+          "roles": {
+           "idle": "x"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_BAD_KIND",
+       "detail": "forms.chars[\"sp\"].1bad: the form name must be a plain name (letters, digits, \"_\", starting with a letter) — it becomes a key of the form table and the value of an fx \"form\""
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "sp": {
+         "ok": {
+          "roles": {
+           "idle": "x"
+          },
+          "extra": 1
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_SPEC_UNKNOWN_FIELD",
+       "detail": "forms.chars[\"sp\"].ok: \"extra\" is not a field of a form (change, end, leave, next, roles) — the renderer reads change / end / leave / next / roles"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "sp": {
+         "ok": {
+          "change": 5,
+          "roles": {
+           "idle": "x"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_BAD_CLIP",
+       "detail": "forms.chars[\"sp\"].ok.change must be a non-empty clip name string (or null: no such clip)"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "sp": {
+         "ok": {
+          "next": "1bad",
+          "roles": {
+           "idle": "x"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_BAD_NEXT",
+       "detail": "forms.chars[\"sp\"].ok.next must be the name of another form on \"sp\""
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "sp": {
+         "ok": {}
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_MISSING_ROLES",
+       "detail": "forms.chars[\"sp\"].ok has no \"roles\" — every form states its clip set (use \"roles\": {} for a form that draws nothing of its own)"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "sp": {
+         "ok": {
+          "roles": {
+           "nope": "x"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "FORMS_BAD_ROLES",
+       "detail": "forms.chars[\"sp\"].ok.roles.nope is not a role this engine draws (one of: idle, deploy, die, stun, move, attack, skill)"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "char_002_amiya": {
+         "default": {
+          "roles": {
+           "idle": "x"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "chars": {
+         "char_002_amiya": {
+          "default": {
+           "roles": {
+            "idle": "x"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    ],
+    "fx": [
+     {
+      "input": {
+       "silentPhases": [
+        "b",
+        "a"
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "silentPhases": [
+         "a",
+         "b"
+        ]
+       }
+      }
+     },
+     {
+      "input": {
+       "silentPhases": []
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "silentPhases": []
+       }
+      }
+     },
+     {
+      "input": {
+       "manifest": "fx/m.json"
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "silentPhases": [],
+        "manifest": "fx/m.json"
+       }
+      }
+     },
+     {
+      "input": {
+       "silentPhases": [
+        "a"
+       ],
+       "manifest": "fx/m.json"
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "silentPhases": [
+         "a"
+        ],
+        "manifest": "fx/m.json"
+       }
+      }
+     },
+     {
+      "input": {},
+      "out": {
+       "ok": false,
+       "error": "FX_BAD_SHAPE",
+       "detail": "fx must declare at least one of: silentPhases, manifest — an empty object says nothing and is refused rather than ignored"
+      }
+     },
+     {
+      "input": "x",
+      "out": {
+       "ok": false,
+       "error": "FX_BAD_SHAPE",
+       "detail": "fx must be an object: { silentPhases: [\"<phase kind>\", …], manifest: \"<path inside assets/>\" }"
+      }
+     },
+     {
+      "input": {
+       "extra": 1
+      },
+      "out": {
+       "ok": false,
+       "error": "FX_UNKNOWN_FIELD",
+       "detail": "fx: \"extra\" is not a declared field (silentPhases, manifest)"
+      }
+     },
+     {
+      "input": {
+       "silentPhases": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "FX_BAD_SHAPE",
+       "detail": "fx.silentPhases must be an array of phase kinds (e.g. [\"bombed\", \"warning\"])"
+      }
+     },
+     {
+      "input": {
+       "silentPhases": [
+        5
+       ]
+      },
+      "out": {
+       "ok": false,
+       "error": "FX_BAD_SILENT_PHASE",
+       "detail": "fx.silentPhases: 5 must be a non-empty string (the \"kind\" of a 'phase' fx)"
+      }
+     },
+     {
+      "input": {
+       "silentPhases": [
+        "a",
+        "a"
+       ]
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "silentPhases": [
+         "a"
+        ]
+       }
+      }
+     },
+     {
+      "input": {
+       "manifest": 5
+      },
+      "out": {
+       "ok": false,
+       "error": "FX_BAD_MANIFEST",
+       "detail": "fx.manifest must be a non-empty string — the path of the manifest inside the pack's own assets/ folder (e.g. \"fx/manifest.json\")"
+      }
+     },
+     {
+      "input": {
+       "manifest": "/fx/m.json"
+      },
+      "out": {
+       "ok": false,
+       "error": "FX_BAD_MANIFEST",
+       "detail": "fx.manifest \"/fx/m.json\" must be a relative path inside the pack's assets/ folder (no leading \"/\", no \"..\", no URL, no \"\\\")"
+      }
+     },
+     {
+      "input": {
+       "manifest": "fx/m.txt"
+      },
+      "out": {
+       "ok": false,
+       "error": "FX_BAD_MANIFEST",
+       "detail": "fx.manifest \"fx/m.txt\" must name a \".json\" file — it is the file table the client reads"
+      }
+     }
+    ],
+    "art": [
+     {
+      "input": {
+       "chars": {
+        "c1": {
+         "avatar": "a/av.png",
+         "spine": {
+          "front": {
+           "skel": "a/f.skel",
+           "atlas": "a/f.atlas"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "chars": {
+         "c1": {
+          "avatar": "a/av.png",
+          "spine": {
+           "front": {
+            "skel": "a/f.skel",
+            "atlas": "a/f.atlas"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "enemies": {
+        "e1": {
+         "icon": "i/e.png",
+         "spine": {
+          "skel": "e.skel",
+          "atlas": "e.atlas",
+          "textures": [
+           "t.png"
+          ],
+          "pma": true,
+          "anims": {
+           "a": 1
+          },
+          "events": [
+           "x"
+          ]
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "enemies": {
+         "e1": {
+          "icon": "i/e.png",
+          "spine": {
+           "skel": "e.skel",
+           "atlas": "e.atlas",
+           "textures": [
+            "t.png"
+           ],
+           "pma": true,
+           "anims": {
+            "a": 1
+           },
+           "events": [
+            "x"
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "tokens": {
+        "t1": {
+         "avatar": "t/a.png",
+         "owner": "o",
+         "spineVariant": "v"
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "tokens": {
+         "t1": {
+          "avatar": "t/a.png",
+          "owner": "o",
+          "spineVariant": "v"
+         }
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "skills": {
+        "s1": "k/s.png"
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "skills": {
+         "s1": "k/s.png"
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "profSub": {
+        "p1": "p/p.png"
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "profSub": {
+         "p1": "p/p.png"
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "bonds": {
+        "b1": "b/b.png"
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "bonds": {
+         "b1": "b/b.png"
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "bands": {
+        "d1": "d/d.png"
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "bands": {
+         "d1": "d/d.png"
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "sfxUnits": {
+        "u1": {
+         "attack": "a.mp3",
+         "hit": "h.mp3",
+         "skill": "s.mp3",
+         "die": "d.mp3",
+         "born": "b.mp3",
+         "skills": {
+          "0": "sk0.mp3"
+         },
+         "attacks": {
+          "1": "at1.mp3"
+         },
+         "hits": {
+          "2": "hi2.mp3"
+         },
+         "mix": {
+          "p": 1
+         },
+         "attackMix": {
+          "p": 0.5
+         },
+         "hitMix": {
+          "v": 1
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "sfxUnits": {
+         "u1": {
+          "attack": "a.mp3",
+          "hit": "h.mp3",
+          "skill": "s.mp3",
+          "die": "d.mp3",
+          "born": "b.mp3",
+          "skills": {
+           "0": "sk0.mp3"
+          },
+          "attacks": {
+           "1": "at1.mp3"
+          },
+          "hits": {
+           "2": "hi2.mp3"
+          },
+          "mix": {
+           "p": 1
+          },
+          "attackMix": {
+           "p": 0.5
+          },
+          "hitMix": {
+           "v": 1
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "input": {},
+      "out": {
+       "ok": true,
+       "decl": {}
+      }
+     },
+     {
+      "input": "x",
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_SHAPE",
+       "detail": "art must be an object: { chars|enemies|tokens: { \"<id>\": { … } } }"
+      }
+     },
+     {
+      "input": {
+       "nope": {}
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_UNKNOWN_TABLE",
+       "detail": "\"nope\" is not an art table (one of: chars, enemies, tokens, skills, profSub, bonds, bands, sfxUnits)"
+      }
+     },
+     {
+      "input": {
+       "chars": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_SHAPE",
+       "detail": "art.chars must be an object: { \"<id>\": { … } }"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "bad id": {
+         "avatar": "a/av.png",
+         "spine": {
+          "front": {
+           "skel": "a/f.skel",
+           "atlas": "a/f.atlas"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_ID",
+       "detail": "art.chars: \"bad id\" is not a valid id"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "c1": "x"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_SHAPE",
+       "detail": "art.chars[\"c1\"] must be an object"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "c1": {
+         "avatar": "/abs.png"
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_PATH_UNSAFE",
+       "detail": "art.chars[\"c1\"].avatar: \"/abs.png\" must be a relative path inside assets/"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "c1": {
+         "unknown": "x"
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_UNKNOWN_FIELD",
+       "detail": "art.chars[\"c1\"]: \"unknown\" is not a field of this art entry (avatar, avatarE2, portrait, portraitE2, spine)"
+      }
+     },
+     {
+      "input": {
+       "enemies": {
+        "e1": {
+         "spineAliasOf": ""
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_SHAPE",
+       "detail": "art.enemies[\"e1\"].spineAliasOf must be a non-empty string"
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "c1": {
+         "spine": {
+          "front": {
+           "skel": "f.skel"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_SPINE_INCOMPLETE",
+       "detail": "art.chars[\"c1\"].spine.front needs both \"skel\" and \"atlas\""
+      }
+     },
+     {
+      "input": {
+       "chars": {
+        "c1": {
+         "spine": {
+          "middle": {
+           "skel": "f.skel",
+           "atlas": "f.atlas"
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_UNKNOWN_FIELD",
+       "detail": "art.chars[\"c1\"].spine: \"middle\" is not a side (front, back)"
+      }
+     },
+     {
+      "input": {
+       "enemies": {
+        "e1": {
+         "spine": {
+          "skel": "e.skel",
+          "atlas": "e.atlas",
+          "textures": []
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_SHAPE",
+       "detail": "art.enemies[\"e1\"].spine.textures must be a non-empty array of paths"
+      }
+     },
+     {
+      "input": {
+       "enemies": {
+        "e1": {
+         "spine": {
+          "skel": "e.skel",
+          "atlas": "e.atlas",
+          "pma": "x"
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_SHAPE",
+       "detail": "art.enemies[\"e1\"].spine.pma must be a boolean"
+      }
+     },
+     {
+      "input": {
+       "enemies": {
+        "e1": {
+         "spine": {
+          "skel": "e.skel",
+          "atlas": "e.atlas",
+          "events": {}
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_SHAPE",
+       "detail": "art.enemies[\"e1\"].spine.events must be a array"
+      }
+     },
+     {
+      "input": {
+       "sfxUnits": {
+        "u1": {
+         "skills": {
+          "S1": "x.mp3"
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_SHAPE",
+       "detail": "art.sfxUnits[\"u1\"].skills: \"S1\" must be a skill index (a non-negative integer)"
+      }
+     },
+     {
+      "input": {
+       "sfxUnits": {
+        "u1": {
+         "skills": {
+          "0": "/x.mp3"
+         }
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_PATH_UNSAFE",
+       "detail": "art.sfxUnits[\"u1\"].skills[\"0\"]: \"/x.mp3\" must be a relative path inside assets/"
+      }
+     },
+     {
+      "input": {
+       "sfxUnits": {
+        "u1": {
+         "skills": {}
+        }
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {}
+      }
+     },
+     {
+      "input": {
+       "sfxUnits": {
+        "u1": {
+         "mix": "x"
+        }
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_SHAPE",
+       "detail": "art.sfxUnits[\"u1\"].mix must be an object (the official sound bank's chance / volume)"
+      }
+     },
+     {
+      "input": {
+       "skills": {
+        "s1": 5
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_PATH_UNSAFE",
+       "detail": "art.skills[\"s1\"]: \"5\" must be a relative path inside assets/"
+      }
+     },
+     {
+      "input": {
+       "skills": {
+        "bad id": "k.png"
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "ART_BAD_ID",
+       "detail": "art.skills: \"bad id\" is not a valid id"
+      }
+     }
+    ],
+    "callBudget": [
+     {
+      "input": {},
+      "out": {
+       "ok": true,
+       "decl": {
+        "max": 8000
+       }
+      }
+     },
+     {
+      "input": {
+       "max": 5
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "max": 5
+       }
+      }
+     },
+     {
+      "input": {
+       "max": 8000
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "max": 8000
+       }
+      }
+     },
+     {
+      "input": {
+       "max": 8001
+      },
+      "out": {
+       "ok": false,
+       "error": "CALL_BUDGET_TOO_HIGH",
+       "detail": "\"callBudget.max\" may only TIGHTEN the budget: 8001 is above the engine default of 8000 calls per match per pack. A budget that can be raised is not a budget — a pack that needs more than the default must not declare \"callBudget\" at all (that keeps it in the module tier, byte for byte as before)"
+      }
+     },
+     {
+      "input": {
+       "max": 0
+      },
+      "out": {
+       "ok": false,
+       "error": "CALL_BUDGET_BAD_MAX",
+       "detail": "\"callBudget.max\" must be an integer of at least 1 (calls this pack may make per match) — got 0. A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts"
+      }
+     },
+     {
+      "input": {
+       "max": 2.5
+      },
+      "out": {
+       "ok": false,
+       "error": "CALL_BUDGET_BAD_MAX",
+       "detail": "\"callBudget.max\" must be an integer of at least 1 (calls this pack may make per match) — got 2.5. A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts"
+      }
+     },
+     {
+      "input": {
+       "max": "5"
+      },
+      "out": {
+       "ok": false,
+       "error": "CALL_BUDGET_BAD_MAX",
+       "detail": "\"callBudget.max\" must be an integer of at least 1 (calls this pack may make per match) — got \"5\". A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts"
+      }
+     },
+     {
+      "input": {
+       "max": null
+      },
+      "out": {
+       "ok": false,
+       "error": "CALL_BUDGET_BAD_MAX",
+       "detail": "\"callBudget.max\" must be an integer of at least 1 (calls this pack may make per match) — got null. A fractional or string value would be a silent disagreement between what the author wrote and what the engine counts"
+      }
+     },
+     {
+      "input": null,
+      "out": {
+       "ok": false,
+       "error": "CALL_BUDGET_BAD_SHAPE",
+       "detail": "\"callBudget\" must be an object with at most one key (max) — got null. Write `\"callBudget\": {}` to take the default, or `\"callBudget\": { \"max\": <n> }` to tighten it; a bare boolean carries no budget and would be read as one"
+      }
+     },
+     {
+      "input": [],
+      "out": {
+       "ok": false,
+       "error": "CALL_BUDGET_BAD_SHAPE",
+       "detail": "\"callBudget\" must be an object with at most one key (max) — got an array. Write `\"callBudget\": {}` to take the default, or `\"callBudget\": { \"max\": <n> }` to tighten it; a bare boolean carries no budget and would be read as one"
+      }
+     },
+     {
+      "input": true,
+      "out": {
+       "ok": false,
+       "error": "CALL_BUDGET_BAD_SHAPE",
+       "detail": "\"callBudget\" must be an object with at most one key (max) — got boolean. Write `\"callBudget\": {}` to take the default, or `\"callBudget\": { \"max\": <n> }` to tighten it; a bare boolean carries no budget and would be read as one"
+      }
+     },
+     {
+      "input": {
+       "max": 5,
+       "extra": 1
+      },
+      "out": {
+       "ok": false,
+       "error": "CALL_BUDGET_UNKNOWN_FIELD",
+       "detail": "\"callBudget.extra\" is not a field of this declaration (max). A key this loader does not know is never read: a declaration that is ignored is worse than a refusal"
+      }
+     }
+    ],
+    "operators": [
+     {
+      "input": {
+       "c1": {
+        "powers": [
+         "b",
+         "a"
+        ],
+        "bonds": [
+         "x"
+        ]
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "c1": {
+         "powers": [
+          "a",
+          "b"
+         ],
+         "bonds": [
+          "x"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "c1": {
+        "bonds": [
+         "x"
+        ]
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "c1": {
+         "powers": [],
+         "bonds": [
+          "x"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "c1": {
+        "powers": "x",
+        "bonds": []
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "OPERATOR_BAD_SHAPE",
+       "detail": "operators[\"c1\"].powers must be an array of ids"
+      }
+     },
+     {
+      "input": {
+       "c1": {
+        "powers": [
+         ""
+        ],
+        "bonds": []
+       }
+      },
+      "out": {
+       "ok": false,
+       "error": "OPERATOR_BAD_SHAPE",
+       "detail": "operators[\"c1\"].powers: \"\" is not a valid id"
+      }
+     },
+     {
+      "input": {
+       "c1": {
+        "powers": [
+         "a",
+         "a"
+        ],
+        "bonds": []
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "c1": {
+         "powers": [
+          "a"
+         ],
+         "bonds": []
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "bad id": {}
+      },
+      "out": {
+       "ok": false,
+       "error": "OPERATOR_BAD_SHAPE",
+       "detail": "operators: \"bad id\" is not a valid operator id"
+      }
+     },
+     {
+      "input": {
+       "c1": "x"
+      },
+      "out": {
+       "ok": false,
+       "error": "OPERATOR_BAD_SHAPE",
+       "detail": "operators[\"c1\"] must be an object: { bonds, powers }"
+      }
+     },
+     {
+      "input": {
+       "c1": {
+        "powers": [],
+        "bonds": [],
+        "extra": 1
+       }
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "c1": {
+         "powers": [],
+         "bonds": []
+        }
+       }
+      }
+     },
+     {
+      "input": {
+       "b": {},
+       "a": {}
+      },
+      "out": {
+       "ok": true,
+       "decl": {
+        "a": {
+         "powers": [],
+         "bonds": []
+        },
+        "b": {
+         "powers": [],
+         "bonds": []
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

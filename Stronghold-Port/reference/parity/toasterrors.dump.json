@@ -1,0 +1,60 @@
+{
+ "checks": [
+  {
+   "name": "toasterrors",
+   "out": "[\"发生未知错误\",\"发生未知错误\",\"无法部署在该位置\",\"XYZ\",\"发生未知错误\",\"发生未知错误\",\"发生未知错误\",\"资金不足\",\"「Acme」和「missing-plugin」的规则开关「商店装备偏向」选项冲突\",\"两个插件把同一个规则开关设成了不同的选项\",\"两个插件把同一个规则开关设成了不同的选项\",\"「ab」和「cd」的规则开关「卸下装备」选项冲突\",\"boom\",\"msg text\",\"m\",\"资金不足\",\"fallback msg\",\"发生未知错误\"]",
+   "spec": {
+    "cases": [
+     null,
+     "",
+     "BAD_TILE",
+     "XYZ",
+     0,
+     false,
+     {},
+     {
+      "code": "NO_FUNDS"
+     },
+     {
+      "code": "PLUGIN_RULE_CONFLICT",
+      "detail": "PLUGIN_RULE_CONFLICT shopBias: acme-pack and missing-plugin set shop.bias"
+     },
+     {
+      "code": "PLUGIN_RULE_CONFLICT",
+      "detail": "PLUGIN_RULE_CONFLICT nope: acme-pack and missing-plugin set x"
+     },
+     {
+      "code": "PLUGIN_RULE_CONFLICT",
+      "detail": "bad detail"
+     },
+     {
+      "code": "PLUGIN_RULE_CONFLICT",
+      "detail": "PLUGIN_RULE_CONFLICT unequip: ab and cd set "
+     },
+     {
+      "message": "boom"
+     },
+     {
+      "msg": "msg text"
+     },
+     {
+      "code": "UNKNOWN",
+      "message": "m"
+     },
+     {
+      "code": "NO_FUNDS",
+      "message": "m"
+     },
+     {
+      "code": 0,
+      "msg": "fallback msg"
+     },
+     {
+      "code": "",
+      "message": ""
+     }
+    ]
+   }
+  }
+ ]
+}

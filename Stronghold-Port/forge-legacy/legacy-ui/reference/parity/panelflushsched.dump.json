@@ -1,0 +1,387 @@
+{
+ "checks": [
+  {
+   "name": "panelflushsched",
+   "spec": {
+    "cases": [
+     {
+      "name": "single",
+      "ops": [
+       [
+        "begin"
+       ],
+       [
+        "end"
+       ]
+      ]
+     },
+     {
+      "name": "reenter",
+      "ops": [
+       [
+        "begin"
+       ],
+       [
+        "begin"
+       ],
+       [
+        "end"
+       ],
+       [
+        "begin"
+       ],
+       [
+        "end"
+       ]
+      ]
+     },
+     {
+      "name": "dirty-rerun",
+      "ops": [
+       [
+        "begin"
+       ],
+       [
+        "begin"
+       ],
+       [
+        "end"
+       ],
+       [
+        "begin"
+       ],
+       [
+        "end"
+       ]
+      ]
+     },
+     {
+      "name": "disposed-before",
+      "ops": [
+       [
+        "dispose"
+       ],
+       [
+        "begin"
+       ]
+      ]
+     },
+     {
+      "name": "disposed-mid",
+      "ops": [
+       [
+        "begin"
+       ],
+       [
+        "dispose"
+       ],
+       [
+        "end"
+       ]
+      ]
+     },
+     {
+      "name": "dispose-with-dirty",
+      "ops": [
+       [
+        "begin"
+       ],
+       [
+        "begin"
+       ],
+       [
+        "dispose"
+       ],
+       [
+        "end"
+       ]
+      ]
+     },
+     {
+      "name": "subscribe-twice",
+      "ops": [
+       [
+        "subscribe"
+       ],
+       [
+        "subscribe"
+       ]
+      ]
+     },
+     {
+      "name": "subscribe-disposed",
+      "ops": [
+       [
+        "dispose"
+       ],
+       [
+        "subscribe"
+       ]
+      ]
+     },
+     {
+      "name": "dom-queue-once",
+      "ops": [
+       [
+        "dom",
+        true,
+        false
+       ],
+       [
+        "dom",
+        true,
+        false
+       ],
+       [
+        "domRan"
+       ],
+       [
+        "dom",
+        true,
+        false
+       ]
+      ]
+     },
+     {
+      "name": "dom-empty-panels",
+      "ops": [
+       [
+        "dom",
+        true,
+        true
+       ]
+      ]
+     },
+     {
+      "name": "dom-no-signal",
+      "ops": [
+       [
+        "dom",
+        false,
+        false
+       ]
+      ]
+     },
+     {
+      "name": "dom-disposed",
+      "ops": [
+       [
+        "dispose"
+       ],
+       [
+        "dom",
+        true,
+        false
+       ]
+      ]
+     },
+     {
+      "name": "state-after-reenter",
+      "ops": [
+       [
+        "begin"
+       ],
+       [
+        "begin"
+       ],
+       [
+        "state"
+       ]
+      ]
+     }
+    ]
+   },
+   "out": "[{\"out\":[\"run\",\"idle\"],\"state\":{\"dirty\":false,\"disposed\":false,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"run\",\"markDirty\",\"again\",\"run\",\"idle\"],\"state\":{\"dirty\":false,\"disposed\":false,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"run\",\"markDirty\",\"again\",\"run\",\"idle\"],\"state\":{\"dirty\":false,\"disposed\":false,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"skip\"],\"state\":{\"dirty\":false,\"disposed\":true,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"run\",\"idle\"],\"state\":{\"dirty\":false,\"disposed\":true,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"run\",\"markDirty\",\"idle\"],\"state\":{\"dirty\":true,\"disposed\":true,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[true,false],\"state\":{\"dirty\":false,\"disposed\":false,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":true}},{\"out\":[false],\"state\":{\"dirty\":false,\"disposed\":true,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"queue\",\"ignore\",\"ran\",\"queue\"],\"state\":{\"dirty\":false,\"disposed\":false,\"domFlushQueued\":true,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"ignore\"],\"state\":{\"dirty\":false,\"disposed\":false,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"ignore\"],\"state\":{\"dirty\":false,\"disposed\":false,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"ignore\"],\"state\":{\"dirty\":false,\"disposed\":true,\"domFlushQueued\":false,\"flushing\":false,\"subscribed\":false}},{\"out\":[\"run\",\"markDirty\",{\"dirty\":true,\"disposed\":false,\"domFlushQueued\":false,\"flushing\":true,\"subscribed\":false}],\"state\":{\"dirty\":true,\"disposed\":false,\"domFlushQueued\":false,\"flushing\":true,\"subscribed\":false}}]"
+  },
+  {
+   "name": "paneldomsignals",
+   "spec": {
+    "nodes": [
+     {
+      "nodeType": 1,
+      "matches": true,
+      "query": false
+     },
+     {
+      "nodeType": 1,
+      "matches": false,
+      "query": true
+     },
+     {
+      "nodeType": 1,
+      "matches": false,
+      "query": false
+     },
+     {
+      "nodeType": 3,
+      "matches": true,
+      "query": true
+     },
+     {
+      "nodeType": 1,
+      "matches": false,
+      "query": false
+     }
+    ],
+    "cases": [
+     [],
+     [
+      {
+       "type": "attributes",
+       "target": 0
+      }
+     ],
+     [
+      {
+       "type": "attributes",
+       "target": 1
+      }
+     ],
+     [
+      {
+       "type": "childList",
+       "added": [
+        2
+       ],
+       "removed": []
+      }
+     ],
+     [
+      {
+       "type": "childList",
+       "added": [
+        1
+       ],
+       "removed": []
+      }
+     ],
+     [
+      {
+       "type": "childList",
+       "added": [
+        3
+       ],
+       "removed": []
+      }
+     ],
+     [
+      {
+       "type": "childList",
+       "added": [
+        2
+       ],
+       "removed": [
+        0
+       ]
+      }
+     ],
+     [
+      {
+       "type": "attributes",
+       "target": 0
+      },
+      {
+       "type": "childList",
+       "added": [
+        2
+       ],
+       "removed": []
+      }
+     ]
+    ]
+   },
+   "out": "{\"records\":[false,true,false,false,true,false,true,true],\"subtree\":[true,true,false,false,false]}"
+  },
+  {
+   "name": "panelwrapsync",
+   "spec": {
+    "cases": [
+     {
+      "panels": [
+       "p/a"
+      ],
+      "links": {
+       "p/a": [
+        {
+         "id": "l1",
+         "component": "hud"
+        }
+       ]
+      },
+      "changed": true
+     },
+     {
+      "panels": [
+       "p/a",
+       "p/b"
+      ],
+      "links": {
+       "p/a": [
+        {
+         "id": "l1",
+         "component": "hud"
+        }
+       ],
+       "p/b": [
+        {
+         "id": "l2",
+         "component": "hud"
+        },
+        {
+         "id": "l3",
+         "component": "shop"
+        }
+       ]
+      },
+      "changed": true
+     },
+     {
+      "panels": [
+       "p/a"
+      ],
+      "links": {
+       "p/a": [
+        {
+         "id": "l1",
+         "component": "hud"
+        }
+       ]
+      },
+      "changed": false
+     },
+     {
+      "panels": [
+       "p/a"
+      ],
+      "links": {},
+      "changed": true
+     },
+     {
+      "panels": [],
+      "links": {},
+      "changed": false
+     },
+     {
+      "panels": [
+       "p/a"
+      ],
+      "links": {
+       "p/a": [
+        {
+         "id": "l1",
+         "component": "hud"
+        },
+        {
+         "id": "l2",
+         "component": "hud"
+        }
+       ]
+      },
+      "changed": true
+     }
+    ]
+   },
+   "out": "[{\"byComponent\":[[\"hud\",[\"l1\"]]],\"links\":0x3ff0000000000000,\"notify\":true},{\"byComponent\":[[\"hud\",[\"l1\",\"l2\"]],[\"shop\",[\"l3\"]]],\"links\":0x4008000000000000,\"notify\":true},{\"byComponent\":[[\"hud\",[\"l1\"]]],\"links\":0x3ff0000000000000,\"notify\":false},{\"byComponent\":[],\"links\":0x0000000000000000,\"notify\":true},{\"byComponent\":[],\"links\":0x0000000000000000,\"notify\":false},{\"byComponent\":[[\"hud\",[\"l1\",\"l2\"]]],\"links\":0x4000000000000000,\"notify\":true}]"
+  }
+ ]
+}

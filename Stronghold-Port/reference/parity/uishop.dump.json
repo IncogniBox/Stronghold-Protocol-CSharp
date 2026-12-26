@@ -1,0 +1,530 @@
+{
+ "checks": [
+  {
+   "name": "uishop",
+   "out": "{\"blocks\":[\"尚未就绪\",\"你已被淘汰\",\"请先完成教鞭选择\",\"临时整备区不为空，请先处理溢出的资源\",null,\"当前无法选择\",\"当前阶段无法进行该操作\",\"已售出\",\"已选择\",\"资金不足\",null,null,null,null,\"调度中心已达最高等级\",null,null,null],\"folds\":[null,\"fold\",\"unfold\",null,null],\"full\":[false,false,false,false,false],\"merges\":[false,true,false,false,true,false,false,false,false,true],\"offers\":[{\"icon\":\"crown\",\"items\":false,\"micro\":\"PROMOTION\",\"more\":null,\"pill\":\"晋升奖励待选择\",\"queued\":0x0000000000000000,\"sub\":\"免费选择 1 名\",\"title\":\"晋升奖励\"},{\"icon\":\"crown\",\"items\":false,\"micro\":\"PROMOTION\",\"more\":null,\"pill\":\"晋升奖励待选择\",\"queued\":0x0000000000000000,\"sub\":\"免费选择 1 名\",\"title\":\"晋升奖励\"},{\"icon\":\"crown\",\"items\":false,\"micro\":\"PROMOTION\",\"more\":null,\"pill\":\"晋升奖励待选择\",\"queued\":0x0000000000000000,\"sub\":\"免费选择 1 名\",\"title\":\"晋升奖励\"},{\"icon\":\"refresh\",\"items\":true,\"micro\":\"SPECIAL\",\"more\":\"之后还有 2 项\",\"pill\":\"定向投放待选择\",\"queued\":0x4000000000000000,\"sub\":\"免费选择 1 件\",\"title\":\"定向投放\"},{\"icon\":\"refresh\",\"items\":false,\"micro\":\"SPECIAL\",\"more\":null,\"pill\":\"特殊招募待选择\",\"queued\":0x0000000000000000,\"sub\":\"免费选择 1 名\",\"title\":\"特殊招募\"},{\"icon\":\"refresh\",\"items\":true,\"micro\":\"SPECIAL\",\"more\":null,\"pill\":\"信标待选择\",\"queued\":0x0000000000000000,\"sub\":\"免费选择 1 件\",\"title\":\"信标\"},{\"icon\":\"crown\",\"items\":false,\"micro\":\"PROMOTION\",\"more\":\"之后还有 3 项\",\"pill\":\"晋升奖励待选择\",\"queued\":0x4008000000000000,\"sub\":\"免费选择 1 名\",\"title\":\"晋升奖励\"},{\"icon\":\"crown\",\"items\":false,\"micro\":\"PROMOTION\",\"more\":null,\"pill\":\"晋升奖励待选择\",\"queued\":0x0000000000000000,\"sub\":\"免费选择 1 名\",\"title\":\"晋升奖励\"}],\"price\":[\"gold\",\"gold\",\"discount\",\"discount\",\"premium\",\"gold\",\"discount\",\"gold\"],\"progress\":[{\"copies\":0x4008000000000000,\"need\":0x4008000000000000},{\"copies\":0x0000000000000000,\"need\":0x4008000000000000},{\"copies\":0x0000000000000000,\"need\":0x4000000000000000},{\"copies\":0x4008000000000000,\"need\":0x4008000000000000},{\"copies\":0x3ff0000000000000,\"need\":0x4008000000000000}],\"prompts\":[{\"cancelText\":\"继续整备\",\"micro\":\"FUNDS LEFT\",\"okText\":\"准备就绪\",\"text\":\"还有 30 资金未使用。休整期结束时，本回合的剩余资金将清零。确定准备就绪吗？\",\"title\":\"剩余资金\"},null,null,null,null,null,{\"cancelText\":\"继续整备\",\"micro\":\"FUNDS LEFT\",\"okText\":\"准备就绪\",\"text\":\"还有 30 资金未使用。休整期结束时，本回合的剩余资金将清零。确定准备就绪吗？\",\"title\":\"剩余资金\"},null],\"target\":[{\"col\":0x3ff0000000000000,\"dir\":\"RIGHT\",\"row\":0x4022000000000000},null,null,null]}",
+   "spec": {
+    "chess": {
+     "c1": {
+      "chessId": "c1",
+      "baseId": "c1",
+      "upgradeNum": 3,
+      "goldenId": "c1_b"
+     },
+     "c2": {
+      "baseId": "c1"
+     },
+     "c1b": {
+      "chessId": "c1_b",
+      "baseId": "c1",
+      "isGolden": true
+     },
+     "c3": {
+      "chessId": "c3",
+      "upgradeNum": 2,
+      "goldenId": "c3_b"
+     }
+    },
+    "item": {
+     "e1": {
+      "itemType": "EQUIP",
+      "mergeable": true,
+      "upgradeNum": 2,
+      "upgradeChessId": "e1g"
+     },
+     "e1g": {
+      "itemType": "EQUIP",
+      "isGolden": true
+     },
+     "e2": {
+      "itemType": "MAGIC"
+     },
+     "e3": {
+      "itemType": "EQUIP"
+     }
+    },
+    "privs": {
+     "p1": {
+      "board": [
+       {
+        "uid": 1,
+        "kind": "chess",
+        "id": "c1",
+        "row": 9,
+        "col": 2
+       },
+       {
+        "uid": 2,
+        "kind": "chess",
+        "id": "c1",
+        "row": 9,
+        "col": 1
+       }
+      ],
+      "hand": [
+       {
+        "uid": 3,
+        "kind": "chess",
+        "id": "c1"
+       },
+       null
+      ],
+      "temp": [],
+      "funds": 30,
+      "shop": {
+       "level": 2,
+       "maxLevel": 6,
+       "refreshPrice": 2,
+       "upgradePrice": 4
+      },
+      "bandId": "b1",
+      "ready": false
+     },
+     "p2": {
+      "hand": [
+       null
+      ],
+      "funds": 0
+     },
+     "p3": {
+      "hand": [
+       {
+        "uid": 3,
+        "kind": "chess",
+        "id": "c1"
+       },
+       {
+        "uid": 4,
+        "kind": "chess",
+        "id": "c1"
+       }
+      ],
+      "funds": "12"
+     },
+     "p4": {
+      "board": [
+       {
+        "uid": 5,
+        "kind": "item",
+        "id": "e1"
+       },
+       {
+        "uid": 6,
+        "kind": "chess",
+        "id": "c1",
+        "row": 9,
+        "col": 3,
+        "items": [
+         {
+          "uid": 7,
+          "kind": "item",
+          "id": "e1"
+         }
+        ]
+       }
+      ],
+      "hand": [],
+      "temp": [],
+      "funds": 5,
+      "shop": {
+       "level": 6,
+       "maxLevel": 6
+      }
+     },
+     "p5": {
+      "alive": false,
+      "hand": [],
+      "funds": 10
+     },
+     "p6": {
+      "hand": [],
+      "funds": 10,
+      "bandId": "band_cannot",
+      "ready": false,
+      "canReady": false,
+      "personalChoice": {
+       "id": "x"
+      }
+     },
+     "p7": {
+      "hand": [],
+      "funds": 10,
+      "bandId": "b1",
+      "canReady": false
+     }
+    },
+    "price": [
+     null,
+     {},
+     {
+      "price": 0
+     },
+     {
+      "price": 2,
+      "basePrice": 3
+     },
+     {
+      "price": 3,
+      "basePrice": 2
+     },
+     {
+      "price": 2,
+      "basePrice": 2
+     },
+     {
+      "price": "2",
+      "basePrice": 3
+     },
+     {
+      "price": "x"
+     }
+    ],
+    "prog": [
+     [
+      "p1",
+      "c1"
+     ],
+     [
+      "p1",
+      "c1b"
+     ],
+     [
+      "p1",
+      "c3"
+     ],
+     [
+      "p1",
+      "c2"
+     ],
+     [
+      "p4",
+      "c1"
+     ]
+    ],
+    "target": [
+     [
+      "p1",
+      "c1"
+     ],
+     [
+      "p1",
+      "c3"
+     ],
+     [
+      "p1",
+      "c1b"
+     ],
+     [
+      "p2",
+      "c1"
+     ]
+    ],
+    "full": [
+     "p1",
+     "p2",
+     "p3",
+     "p4",
+     "p5"
+    ],
+    "merge": [
+     {
+      "priv": "p1",
+      "slot": {
+       "kind": "item",
+       "id": "e1"
+      }
+     },
+     {
+      "priv": "p4",
+      "slot": {
+       "kind": "item",
+       "id": "e1"
+      }
+     },
+     {
+      "priv": "p4",
+      "slot": {
+       "kind": "item",
+       "id": "e3"
+      }
+     },
+     {
+      "priv": "p4",
+      "slot": {
+       "kind": "item",
+       "id": "e2"
+      }
+     },
+     {
+      "priv": "p1",
+      "slot": {
+       "kind": "chess",
+       "id": "c1"
+      }
+     },
+     {
+      "priv": "p1",
+      "slot": {
+       "kind": "chess",
+       "id": "c3"
+      }
+     },
+     {
+      "priv": "p1",
+      "slot": {
+       "kind": "chess",
+       "id": "c1b"
+      }
+     },
+     {
+      "priv": "p1",
+      "slot": {
+       "kind": 5,
+       "id": 7
+      }
+     },
+     {
+      "priv": "p1",
+      "slot": null
+     },
+     {
+      "priv": "p3",
+      "slot": {
+       "kind": "chess",
+       "id": "c1"
+      }
+     }
+    ],
+    "offers": [
+     {
+      "slots": [
+       {
+        "kind": "chess"
+       }
+      ]
+     },
+     {
+      "source": "merge",
+      "slots": []
+     },
+     {
+      "source": null,
+      "slots": []
+     },
+     {
+      "source": "special",
+      "slots": [
+       {
+        "kind": "item"
+       }
+      ],
+      "label": "定向投放",
+      "queued": 2
+     },
+     {
+      "source": "x",
+      "slots": [
+       {
+        "kind": "chess"
+       }
+      ]
+     },
+     {
+      "label": "信标",
+      "slots": [
+       {
+        "kind": "item"
+       }
+      ],
+      "queued": 0
+     },
+     {
+      "queued": 3
+     },
+     null
+    ],
+    "block": [
+     {
+      "kind": "buy",
+      "priv": null
+     },
+     {
+      "kind": "buy",
+      "priv": "p5"
+     },
+     {
+      "kind": "ready",
+      "priv": "p6"
+     },
+     {
+      "kind": "ready",
+      "priv": "p7"
+     },
+     {
+      "kind": "ready",
+      "priv": "p1"
+     },
+     {
+      "kind": "reward",
+      "priv": "p1",
+      "editable": false
+     },
+     {
+      "kind": "buy",
+      "priv": "p1",
+      "editable": false
+     },
+     {
+      "kind": "buy",
+      "priv": "p1",
+      "editable": true,
+      "slot": null
+     },
+     {
+      "kind": "reward",
+      "priv": "p1",
+      "editable": true,
+      "slot": {
+       "sold": true
+      }
+     },
+     {
+      "kind": "buy",
+      "priv": "p1",
+      "editable": true,
+      "slot": {
+       "price": 40
+      }
+     },
+     {
+      "kind": "buy",
+      "priv": "p1",
+      "editable": true,
+      "slot": {
+       "price": 2
+      }
+     },
+     {
+      "kind": "buy",
+      "priv": "p3",
+      "editable": true,
+      "slot": {
+       "price": 2
+      }
+     },
+     {
+      "kind": "refresh",
+      "priv": "p1",
+      "editable": true
+     },
+     {
+      "kind": "refresh",
+      "priv": "p2",
+      "editable": true
+     },
+     {
+      "kind": "levelUp",
+      "priv": "p4",
+      "editable": true
+     },
+     {
+      "kind": "levelUp",
+      "priv": "p1",
+      "editable": true
+     },
+     {
+      "kind": "levelUp",
+      "priv": "p2",
+      "editable": true
+     },
+     {
+      "kind": "other",
+      "priv": "p1",
+      "editable": true
+     }
+    ],
+    "prompt": [
+     {
+      "priv": "p1"
+     },
+     {
+      "priv": "p6"
+     },
+     {
+      "priv": "p2"
+     },
+     {
+      "priv": "p1",
+      "ready": false
+     },
+     {
+      "priv": "p1",
+      "autoplay": true
+     },
+     {
+      "priv": "p1",
+      "keptBands": [
+       "b1"
+      ]
+     },
+     {
+      "priv": "p1",
+      "keptBands": []
+     },
+     {
+      "priv": "p5"
+     }
+    ],
+    "fold": [
+     [
+      null,
+      {
+       "round": 1,
+       "ready": true
+      }
+     ],
+     [
+      {
+       "round": 1,
+       "ready": false
+      },
+      {
+       "round": 1,
+       "ready": true
+      }
+     ],
+     [
+      {
+       "round": 1,
+       "ready": true
+      },
+      {
+       "round": 1,
+       "ready": false
+      }
+     ],
+     [
+      {
+       "round": 1,
+       "ready": true
+      },
+      {
+       "round": 2,
+       "ready": false
+      }
+     ],
+     [
+      {
+       "round": 1,
+       "ready": true
+      },
+      {
+       "round": 1,
+       "ready": true
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "checks": [
+  {
+   "name": "order",
+   "out": "{\"cases\":[{\"auto\":[],\"order\":[]},{\"auto\":[],\"order\":[\"a\"]},{\"auto\":[],\"order\":[\"a\"]},{\"detail\":\"ghost is not a plugin this set may hold\",\"error\":\"PLUGIN_UNKNOWN\"},{\"auto\":[\"chain2\",\"chain3\"],\"order\":[\"chain3\",\"chain2\",\"chain1\"]},{\"auto\":[],\"order\":[\"chain3\",\"chain2\",\"chain1\"]},{\"detail\":\"need requires b >=2.0.0; the installed one is 1.0.0\",\"error\":\"PLUGIN_DEPENDENCY\"},{\"detail\":\"missing requires ghost *, which is not available\",\"error\":\"PLUGIN_DEPENDENCY\"},{\"auto\":[],\"order\":[\"x\"]},{\"auto\":[],\"order\":[\"y\"]},{\"detail\":\"x conflicts with y\",\"error\":\"PLUGIN_CONFLICT\"},{\"auto\":[],\"order\":[\"y\",\"z\"]},{\"auto\":[],\"order\":[\"ord\"]},{\"auto\":[],\"order\":[\"b\",\"c\",\"ord\"]},{\"auto\":[],\"order\":[\"lb\",\"b\"]},{\"auto\":[],\"order\":[\"p2\",\"p3\",\"p1\"]},{\"detail\":\"the load order of cyc1, cyc2 is a cycle\",\"error\":\"PLUGIN_DEPENDENCY\"},{\"auto\":[],\"order\":[\"self\"]},{\"auto\":[],\"order\":[\"nolist\"]}]}",
+   "spec": {
+    "table": {
+     "a": {
+      "id": "a",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "b": {
+      "id": "b",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "c": {
+      "id": "c",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "chain1": {
+      "id": "chain1",
+      "version": "1.0.0",
+      "requires": {
+       "chain2": "^1.0.0"
+      },
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "chain2": {
+      "id": "chain2",
+      "version": "1.0.0",
+      "requires": {
+       "chain3": "*"
+      },
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "chain3": {
+      "id": "chain3",
+      "version": "1.4.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "need": {
+      "id": "need",
+      "version": "1.0.0",
+      "requires": {
+       "b": ">=2.0.0"
+      },
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "missing": {
+      "id": "missing",
+      "version": "1.0.0",
+      "requires": {
+       "ghost": "*"
+      },
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "x": {
+      "id": "x",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {
+       "y": "*"
+      },
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "y": {
+      "id": "y",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "z": {
+      "id": "z",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {
+       "y": ">=2.0.0"
+      },
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "ord": {
+      "id": "ord",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {
+       "b": "*"
+      },
+      "conflicts": {},
+      "loadAfter": [
+       "c"
+      ],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "lb": {
+      "id": "lb",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [
+       "b"
+      ],
+      "priority": 0
+     },
+     "p1": {
+      "id": "p1",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": -1
+     },
+     "p2": {
+      "id": "p2",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 2
+     },
+     "p3": {
+      "id": "p3",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 2
+     },
+     "cyc1": {
+      "id": "cyc1",
+      "version": "1.0.0",
+      "requires": {
+       "cyc2": "*"
+      },
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "cyc2": {
+      "id": "cyc2",
+      "version": "1.0.0",
+      "requires": {
+       "cyc1": "*"
+      },
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "self": {
+      "id": "self",
+      "version": "1.0.0",
+      "requires": {
+       "self": "*"
+      },
+      "optional": {},
+      "conflicts": {},
+      "loadAfter": [],
+      "loadBefore": [],
+      "priority": 0
+     },
+     "nolist": {
+      "id": "nolist",
+      "version": "1.0.0",
+      "requires": {},
+      "optional": null,
+      "conflicts": {},
+      "loadAfter": null,
+      "loadBefore": null,
+      "priority": 0
+     }
+    },
+    "cases": [
+     {
+      "wanted": []
+     },
+     {
+      "wanted": [
+       "a"
+      ]
+     },
+     {
+      "wanted": [
+       "a",
+       "a"
+      ]
+     },
+     {
+      "wanted": [
+       "ghost"
+      ]
+     },
+     {
+      "wanted": [
+       "chain1"
+      ]
+     },
+     {
+      "wanted": [
+       "chain1",
+       "chain2",
+       "chain3"
+      ]
+     },
+     {
+      "wanted": [
+       "need"
+      ]
+     },
+     {
+      "wanted": [
+       "missing"
+      ]
+     },
+     {
+      "wanted": [
+       "x"
+      ]
+     },
+     {
+      "wanted": [
+       "y"
+      ]
+     },
+     {
+      "wanted": [
+       "y",
+       "x"
+      ]
+     },
+     {
+      "wanted": [
+       "z",
+       "y"
+      ]
+     },
+     {
+      "wanted": [
+       "ord"
+      ]
+     },
+     {
+      "wanted": [
+       "ord",
+       "b",
+       "c"
+      ]
+     },
+     {
+      "wanted": [
+       "lb",
+       "b"
+      ]
+     },
+     {
+      "wanted": [
+       "p1",
+       "p2",
+       "p3"
+      ]
+     },
+     {
+      "wanted": [
+       "cyc1"
+      ]
+     },
+     {
+      "wanted": [
+       "self"
+      ]
+     },
+     {
+      "wanted": [
+       "nolist"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "checks": [
+  {
+   "name": "panelreads",
+   "spec": {
+    "states": [
+     null,
+     {},
+     {
+      "me": {
+       "playerId": "p1",
+       "name": "博士"
+      }
+     },
+     {
+      "me": {
+       "playerId": "",
+       "name": ""
+      }
+     },
+     {
+      "me": null
+     },
+     {
+      "me": []
+     },
+     {
+      "me": {
+       "playerId": 5
+      }
+     },
+     {
+      "me": "x"
+     },
+     {
+      "room": {
+       "code": "AB12",
+       "mode": "m",
+       "difficulty": "d",
+       "inMatch": true,
+       "seats": [
+        {
+         "playerId": "p1"
+        },
+        {
+         "playerId": "p2"
+        }
+       ],
+       "spectators": [
+        {
+         "playerId": "p2"
+        }
+       ],
+       "mods": [
+        "a",
+        {
+         "b": 1
+        }
+       ]
+      }
+     },
+     {
+      "room": {
+       "seats": [
+        {
+         "playerId": "p2"
+        }
+       ]
+      }
+     },
+     {
+      "room": []
+     },
+     {
+      "room": {
+       "seats": "x",
+       "mods": "x",
+       "inMatch": 0,
+       "code": 5
+      }
+     },
+     {
+      "me": {
+       "playerId": "p1"
+      },
+      "room": {
+       "seats": [
+        null,
+        {
+         "playerId": "p1"
+        }
+       ],
+       "spectators": []
+      }
+     }
+    ],
+    "voices": [
+     null,
+     {},
+     [],
+     "s",
+     {
+      "voiceLang": "jp",
+      "voiceOverrides": {
+       "char_1_a": "en",
+       "bad": "en",
+       "char_2_b": "xx",
+       "char_3_c": 5
+      }
+     },
+     {
+      "voiceLang": "xx"
+     },
+     {
+      "voiceOverrides": [
+       [
+        "char_1_a",
+        "cn"
+       ]
+      ]
+     }
+    ],
+    "statuses": [
+     null,
+     {},
+     {
+      "status": 5
+     },
+     {
+      "status": "online"
+     },
+     {
+      "status": "online",
+      "attempt": 2,
+      "retryAt": "3",
+      "ping": null
+     },
+     {
+      "status": "x",
+      "lastError": {
+       "code": "E",
+       "text": "T"
+      }
+     },
+     {
+      "status": "x",
+      "lastError": "e"
+     },
+     {
+      "status": "x",
+      "lastError": []
+     },
+     {
+      "status": "x",
+      "attempt": 3,
+      "retryAt": 4,
+      "ping": 5,
+      "lastError": {
+       "code": 1,
+       "text": 2
+      }
+     }
+    ],
+    "welcomes": [
+     null,
+     {},
+     {
+      "transport": null
+     },
+     {
+      "transport": []
+     },
+     {
+      "transport": "x"
+     },
+     {
+      "transport": {}
+     },
+     {
+      "transport": {
+       "maxPayload": -1
+      }
+     },
+     {
+      "transport": {
+       "maxPayload": "7"
+      }
+     },
+     {
+      "transport": {
+       "maxPayload": 65536
+      }
+     },
+     {
+      "transport": {
+       "maxPayload": 1,
+       "deflate": true,
+       "params": "p",
+       "threshold": 2
+      }
+     },
+     {
+      "transport": {
+       "maxPayload": 1,
+       "deflate": "yes",
+       "params": 5,
+       "threshold": "x"
+      }
+     }
+    ],
+    "damages": [
+     null,
+     [],
+     "x",
+     5,
+     {},
+     {
+      "battleId": "b1"
+     },
+     {
+      "battleId": "b1",
+      "fieldId": "f",
+      "kind": "boss",
+      "authoritative": 1,
+      "own": 0,
+      "gt": "12.5",
+      "t0": null,
+      "units": [
+       {
+        "id": 1,
+        "uid": 2,
+        "defId": "d",
+        "ownerId": "o",
+        "kind": "op",
+        "dmg": 10.4,
+        "kills": "2",
+        "heal": null
+       },
+       {
+        "id": 1.5,
+        "uid": null,
+        "defId": 5,
+        "ownerId": null,
+        "kind": []
+       },
+       {},
+       null,
+       [],
+       "x"
+      ],
+      "players": [
+       {
+        "playerId": "p1",
+        "dmg": 5,
+        "bossDmg": "2",
+        "kills": 1,
+        "heal": 0
+       },
+       {
+        "playerId": 5,
+        "dmg": 9
+       },
+       {},
+       null
+      ]
+     }
+    ]
+   },
+   "out": "{\"damage\":[{\"gap\":null,\"rec\":null},{\"gap\":\"bad-shape\",\"rec\":null},{\"gap\":\"bad-shape\",\"rec\":null},{\"gap\":\"bad-shape\",\"rec\":null},{\"gap\":null,\"rec\":{\"authoritative\":false,\"battleId\":null,\"fieldId\":null,\"gt\":0x0000000000000000,\"kind\":null,\"own\":false,\"players\":[],\"t0\":0x0000000000000000,\"units\":[]}},{\"gap\":null,\"rec\":{\"authoritative\":false,\"battleId\":\"b1\",\"fieldId\":null,\"gt\":0x0000000000000000,\"kind\":null,\"own\":false,\"players\":[],\"t0\":0x0000000000000000,\"units\":[]}},{\"gap\":null,\"rec\":{\"authoritative\":true,\"battleId\":\"b1\",\"fieldId\":\"f\",\"gt\":0x4029000000000000,\"kind\":\"boss\",\"own\":false,\"players\":[{\"bossDmg\":0x4000000000000000,\"dmg\":0x4014000000000000,\"heal\":0x0000000000000000,\"kills\":0x3ff0000000000000,\"playerId\":\"p1\"}],\"t0\":0x0000000000000000,\"units\":[{\"defId\":\"d\",\"dmg\":0x4024cccccccccccd,\"heal\":0x0000000000000000,\"id\":0x3ff0000000000000,\"kills\":0x4000000000000000,\"kind\":\"op\",\"ownerId\":\"o\",\"uid\":0x4000000000000000},{\"defId\":null,\"dmg\":0x0000000000000000,\"heal\":0x0000000000000000,\"id\":null,\"kills\":0x0000000000000000,\"kind\":null,\"ownerId\":null,\"uid\":null},{\"defId\":null,\"dmg\":0x0000000000000000,\"heal\":0x0000000000000000,\"id\":null,\"kills\":0x0000000000000000,\"kind\":null,\"ownerId\":null,\"uid\":null},{\"defId\":null,\"dmg\":0x0000000000000000,\"heal\":0x0000000000000000,\"id\":null,\"kills\":0x0000000000000000,\"kind\":null,\"ownerId\":null,\"uid\":null}]}}],\"me\":[{\"name\":null,\"playerId\":null,\"room\":null},{\"name\":null,\"playerId\":null,\"room\":null},{\"name\":\"博士\",\"playerId\":\"p1\",\"room\":null},{\"name\":null,\"playerId\":null,\"room\":null},{\"name\":null,\"playerId\":null,\"room\":null},{\"name\":null,\"playerId\":null,\"room\":null},{\"name\":null,\"playerId\":null,\"room\":null},{\"name\":null,\"playerId\":null,\"room\":null},{\"name\":null,\"playerId\":null,\"room\":{\"code\":\"AB12\",\"difficulty\":\"d\",\"inMatch\":true,\"mode\":\"m\",\"mods\":[\"a\",{\"b\":0x3ff0000000000000}],\"mySeat\":null,\"spectating\":false}},{\"name\":null,\"playerId\":null,\"room\":{\"code\":null,\"difficulty\":null,\"inMatch\":false,\"mode\":null,\"mods\":null,\"mySeat\":null,\"spectating\":false}},{\"name\":null,\"playerId\":null,\"room\":{\"code\":null,\"difficulty\":null,\"inMatch\":false,\"mode\":null,\"mods\":null,\"mySeat\":null,\"spectating\":false}},{\"name\":null,\"playerId\":null,\"room\":{\"code\":null,\"difficulty\":null,\"inMatch\":false,\"mode\":null,\"mods\":null,\"mySeat\":null,\"spectating\":false}},{\"name\":null,\"playerId\":\"p1\",\"room\":{\"code\":null,\"difficulty\":null,\"inMatch\":false,\"mode\":null,\"mods\":null,\"mySeat\":0x3ff0000000000000,\"spectating\":false}}],\"status\":[null,null,null,{\"attempt\":0x0000000000000000,\"lastError\":null,\"ping\":null,\"retryAt\":0x0000000000000000,\"status\":\"online\"},{\"attempt\":0x4000000000000000,\"lastError\":null,\"ping\":null,\"retryAt\":0x0000000000000000,\"status\":\"online\"},{\"attempt\":0x0000000000000000,\"lastError\":{\"code\":\"E\",\"text\":\"T\"},\"ping\":null,\"retryAt\":0x0000000000000000,\"status\":\"x\"},{\"attempt\":0x0000000000000000,\"lastError\":null,\"ping\":null,\"retryAt\":0x0000000000000000,\"status\":\"x\"},{\"attempt\":0x0000000000000000,\"lastError\":{\"code\":null,\"text\":null},\"ping\":null,\"retryAt\":0x0000000000000000,\"status\":\"x\"},{\"attempt\":0x4008000000000000,\"lastError\":{\"code\":null,\"text\":null},\"ping\":0x4014000000000000,\"retryAt\":0x4010000000000000,\"status\":\"x\"}],\"transport\":[{\"gap\":null,\"rec\":null},{\"gap\":\"absent\",\"rec\":null},{\"gap\":\"absent\",\"rec\":null},{\"gap\":\"absent\",\"rec\":null},{\"gap\":\"absent\",\"rec\":null},{\"gap\":\"bad-max\",\"rec\":null},{\"gap\":\"bad-max\",\"rec\":null},{\"gap\":\"bad-max\",\"rec\":null},{\"gap\":null,\"rec\":{\"deflate\":null,\"maxPayload\":0x40f0000000000000,\"params\":null,\"threshold\":null}},{\"gap\":null,\"rec\":{\"deflate\":true,\"maxPayload\":0x3ff0000000000000,\"params\":\"p\",\"threshold\":0x4000000000000000}},{\"gap\":null,\"rec\":{\"deflate\":null,\"maxPayload\":0x3ff0000000000000,\"params\":null,\"threshold\":null}}],\"voice\":[null,{\"byChar\":{},\"global\":null},{\"byChar\":{},\"global\":null},null,{\"byChar\":{\"char_1_a\":\"en\"},\"global\":\"jp\"},{\"byChar\":{},\"global\":null},{\"byChar\":{},\"global\":null}]}"
+  }
+ ]
+}

@@ -1,0 +1,672 @@
+{
+ "checks": [
+  {
+   "name": "equipreplace",
+   "out": "{\"intent\":[{\"fields\":{\"itemUid\":0x4000000000000000,\"replaceUid\":0x4026000000000000,\"targetUid\":0x3ff0000000000000},\"t\":\"g.equip\"},{\"fields\":{\"itemUid\":0x4000000000000000,\"targetUid\":0x3ff0000000000000},\"t\":\"g.equip\"},{\"fields\":{\"itemUid\":0x4000000000000000,\"targetUid\":0x3ff0000000000000},\"t\":\"g.equip\"},{\"fields\":{\"itemUid\":0x4000000000000000,\"targetUid\":0x3ff0000000000000},\"t\":\"g.equip\"},{\"fields\":{\"itemUid\":null,\"replaceUid\":0x4014000000000000,\"targetUid\":null},\"t\":\"g.equip\"},{\"fields\":{\"itemUid\":null,\"replaceUid\":0x4014000000000000,\"targetUid\":null},\"t\":\"g.equip\"},{\"fields\":{\"itemUid\":\"i9\",\"replaceUid\":0x0000000000000000,\"targetUid\":\"c9\"},\"t\":\"g.equip\"}],\"req\":[null,null,null,null,null,null,{\"capacity\":0x4000000000000000,\"golden\":false,\"item\":{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4000000000000000},\"options\":[{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4026000000000000},{\"id\":\"i2\",\"name\":\"模组甲\",\"uid\":0x4028000000000000}],\"targetId\":\"c1\",\"targetName\":\"陈\",\"targetRec\":null,\"targetUid\":0x3ff0000000000000},null,{\"capacity\":0x4000000000000000,\"golden\":false,\"item\":{\"id\":\"i3\",\"name\":\"盟约模组\",\"uid\":0x4010000000000000},\"options\":[{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4026000000000000},{\"id\":\"i2\",\"name\":\"模组甲\",\"uid\":0x4028000000000000}],\"targetId\":\"c1\",\"targetName\":\"陈\",\"targetRec\":null,\"targetUid\":0x3ff0000000000000},null,null,null,null,{\"capacity\":0x4000000000000000,\"golden\":false,\"item\":{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4000000000000000},\"options\":[{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4059400000000000},{\"id\":\"i2\",\"name\":\"模组甲\",\"uid\":0x4059800000000000}],\"targetId\":\"c4\",\"targetName\":\"无名之形\",\"targetRec\":null,\"targetUid\":0x4024000000000000},{\"capacity\":0x4000000000000000,\"golden\":false,\"item\":{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4000000000000000},\"options\":[{\"id\":\"i3\",\"name\":\"盟约模组\",\"uid\":0x405e400000000000},{\"id\":\"i2\",\"name\":\"模组甲\",\"uid\":0x405e800000000000}],\"targetId\":\"c1\",\"targetName\":\"陈\",\"targetRec\":null,\"targetUid\":0x4028000000000000},{\"capacity\":0x4000000000000000,\"golden\":false,\"item\":{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4000000000000000},\"options\":[{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4026000000000000},{\"id\":\"i2\",\"name\":\"模组甲\",\"uid\":0x4028000000000000}],\"targetId\":\"c1\",\"targetName\":\"陈\",\"targetRec\":null,\"targetUid\":0x3ff0000000000000},null,null,null,null,{\"capacity\":0x4000000000000000,\"golden\":false,\"item\":{\"id\":\"i4\",\"name\":\"装备\",\"uid\":0x4026000000000000},\"options\":[{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4061a00000000000},{\"id\":\"i2\",\"name\":\"模组甲\",\"uid\":0x4061c00000000000}],\"targetId\":\"c1\",\"targetName\":\"陈\",\"targetRec\":null,\"targetUid\":0x402c000000000000},{\"capacity\":0x4000000000000000,\"golden\":false,\"item\":{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4030000000000000},\"options\":[{\"id\":\"i1\",\"name\":\"护甲\",\"uid\":0x4062e00000000000},{\"id\":\"i2\",\"name\":\"模组甲\",\"uid\":0x4063000000000000}],\"targetId\":\"c1\",\"targetName\":\"陈\",\"targetRec\":null,\"targetUid\":0x402e000000000000},null,null]}",
+   "spec": {
+    "items": {
+     "i1": {
+      "name": "护甲"
+     },
+     "i2": {
+      "name": "模组甲",
+      "canGiveBond": false
+     },
+     "i3": {
+      "name": "盟约模组",
+      "canGiveBond": true
+     },
+     "i4": {
+      "canGiveBond": false
+     }
+    },
+    "chess": {
+     "c1": {
+      "name": "陈"
+     },
+     "c2": {
+      "name": "补位",
+      "standInFor": "c1"
+     },
+     "c3": {
+      "name": "自选",
+      "diyFor": "x"
+     },
+     "c4": {
+      "name": "无名之形"
+     }
+    },
+    "pieces": [
+     [
+      1,
+      {
+       "piece": {
+        "uid": 1,
+        "id": "c1",
+        "kind": "chess",
+        "items": [
+         {
+          "uid": 11,
+          "id": "i1"
+         },
+         {
+          "uid": 12,
+          "id": "i2"
+         }
+        ]
+       }
+      }
+     ],
+     [
+      2,
+      {
+       "piece": {
+        "uid": 2,
+        "id": "i1",
+        "kind": "item"
+       }
+      }
+     ],
+     [
+      3,
+      {
+       "piece": {
+        "uid": 3,
+        "id": "c2",
+        "kind": "chess",
+        "golden": true,
+        "items": [
+         {
+          "uid": 21,
+          "id": "i1"
+         }
+        ]
+       }
+      }
+     ],
+     [
+      4,
+      {
+       "piece": {
+        "uid": 4,
+        "id": "i3",
+        "kind": "item"
+       }
+      }
+     ],
+     [
+      5,
+      {
+       "piece": {
+        "uid": 5,
+        "id": "c1",
+        "kind": "chess",
+        "items": [
+         {
+          "uid": 31,
+          "id": "i3"
+         },
+         {
+          "uid": 32,
+          "id": "i3"
+         }
+        ]
+       }
+      }
+     ],
+     [
+      6,
+      {
+       "piece": {
+        "uid": 6,
+        "id": "i2",
+        "kind": "item"
+       }
+      }
+     ],
+     [
+      7,
+      {
+       "piece": {
+        "uid": 7,
+        "id": "c1",
+        "kind": "chess",
+        "items": [
+         {
+          "uid": 41,
+          "id": "i1"
+         },
+         {
+          "uid": "x",
+          "id": "i2"
+         }
+        ]
+       }
+      }
+     ],
+     [
+      8,
+      {
+       "piece": {
+        "uid": 8,
+        "id": "c3",
+        "kind": "chess",
+        "items": []
+       }
+      }
+     ],
+     [
+      9,
+      {
+       "piece": {
+        "uid": 9,
+        "id": "c1",
+        "kind": "chess"
+       }
+      }
+     ],
+     [
+      10,
+      {
+       "piece": {
+        "uid": 10,
+        "id": "c4",
+        "kind": "chess",
+        "items": [
+         {
+          "uid": 101,
+          "id": "i1"
+         },
+         {
+          "uid": 102,
+          "id": "i2"
+         }
+        ]
+       }
+      }
+     ],
+     [
+      11,
+      {
+       "piece": {
+        "uid": 11,
+        "id": "i4",
+        "kind": "item"
+       }
+      }
+     ],
+     [
+      12,
+      {
+       "piece": {
+        "uid": 12,
+        "id": "c1",
+        "kind": "chess",
+        "items": [
+         {
+          "uid": 121,
+          "id": "i3"
+         },
+         {
+          "uid": 122,
+          "id": "i2"
+         }
+        ]
+       }
+      }
+     ],
+     [
+      13,
+      {
+       "piece": {
+        "uid": 13,
+        "id": "i1",
+        "kind": "item"
+       }
+      }
+     ],
+     [
+      14,
+      {
+       "piece": {
+        "uid": 14,
+        "id": "c1",
+        "kind": "chess",
+        "items": [
+         {
+          "uid": 141,
+          "id": "i1"
+         },
+         {
+          "uid": 142,
+          "id": "i2"
+         }
+        ]
+       }
+      }
+     ],
+     [
+      15,
+      {
+       "piece": {
+        "uid": 15,
+        "id": "c1",
+        "kind": "chess",
+        "items": [
+         {
+          "uid": 151,
+          "id": "i1"
+         },
+         {
+          "uid": 152,
+          "id": "i2"
+         }
+        ]
+       }
+      }
+     ],
+     [
+      16,
+      {
+       "piece": {
+        "uid": 16,
+        "id": "i1",
+        "kind": "item"
+       }
+      }
+     ]
+    ],
+    "reqs": [
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": null
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.drop",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": null
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 99
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 1,
+        "targetUid": 2
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 3,
+        "targetUid": 1
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 4,
+        "targetUid": 1
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 3
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 7
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 8
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 9
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 10
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 12
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": "plus",
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": "plus",
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 4,
+        "targetUid": 1
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": "plus",
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 3,
+        "targetUid": 1
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": "plus",
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 6,
+        "targetUid": 12
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": "plus",
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 4,
+        "targetUid": 12
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": "plus",
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 11,
+        "targetUid": 14
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": "plus",
+       "noPieces": false
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 16,
+        "targetUid": 15
+       }
+      }
+     },
+     {
+      "ctx": null,
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      }
+     },
+     {
+      "ctx": {
+       "morphMode": null,
+       "noPieces": true
+      },
+      "intent": {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      }
+     }
+    ],
+    "intents": [
+     [
+      {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      },
+      11
+     ],
+     [
+      {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      },
+      11.5
+     ],
+     [
+      {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      },
+      null
+     ],
+     [
+      {
+       "t": "g.equip",
+       "confirmReplace": true,
+       "fields": {
+        "itemUid": 2,
+        "targetUid": 1
+       }
+      },
+      "11"
+     ],
+     [
+      null,
+      5
+     ],
+     [
+      {
+       "t": "g.equip"
+      },
+      5
+     ],
+     [
+      {
+       "t": "g.equip",
+       "fields": {
+        "itemUid": "i9",
+        "targetUid": "c9"
+       }
+      },
+      0
+     ]
+    ]
+   }
+  }
+ ]
+}

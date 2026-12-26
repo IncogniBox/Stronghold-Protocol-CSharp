@@ -1,0 +1,144 @@
+{
+ "checks": [
+  {
+   "name": "portraitchain",
+   "out": "[null,\"/p/A.png\",\"/p/A2.png\",\"/p/A2.png\",\"/p/B.png\",\"/p/B.png\",\"/p/A_2.png\",\"/p/A.png\",\"/hook/P.png\",\"/p/A.png\",\"/p/A.png\",\"/a/A.png\",\"/a/A2.png\",null,\"/a/Z.png\",null,\"/p/A2.png\",\"/a/A.png\",true,false,\"mod://p/A\",\"mod://a/A\",\"/p/A.png\",\"/p/A2.png\",\"/p/B.png\",\"/p/A.png\",\"mod://portrait/charA\",false,\"/p/A.png\",true,true,true,true,{\"charA\":{\"skinId\":\"s1\"},\"charB\":{\"avatar\":\"av\"}},\"/s/A1.png\",\"/p/A.png\",\"/s/A1.png\",\"/p/A.png\",\"/p/A.png\",\"/s/a2.png\",\"s1\",null,\"s2\",{\"charB\":{\"avatar\":\"av\"},\"charZ\":{\"skinId\":\"s1\"}},{\"charB\":{\"avatar\":\"av\"},\"charZ\":{\"skinId\":\"s1\"}},{\"adopt\":{\"charA\":{\"skinId\":\"s1\"}},\"push\":null},{\"adopt\":null,\"push\":null},{\"adopt\":null,\"push\":{\"charA\":{\"skinId\":\"s1\"}}},{\"adopt\":null,\"push\":{\"charA\":{\"skinId\":\"s1\"}}},{\"adopt\":null,\"push\":null},{\"anims\":{},\"atlas\":\"/m/f1.atlas\",\"skel\":\"/m/f1.skel\"},{\"anims\":{},\"atlas\":\"/m/b1.atlas\",\"skel\":\"/m/b1.skel\"},null,null,true,{\"charB\":{\"skinId\":\"s1\"}},{\"charA\":{\"skinId\":\"s1\"}},{\"charA\":{\"skinId\":\"s1\"}},null,null,false,\"data:img\",null,null]",
+   "spec": {
+    "m": {
+     "chars": {
+      "charA": {
+       "portrait": "/p/A.png",
+       "portraitE2": "/p/A2.png",
+       "avatar": "/a/A.png",
+       "avatarE2": "/a/A2.png"
+      },
+      "charB": {
+       "portrait": "/p/B.png",
+       "avatar": "/a/B.png"
+      },
+      "charA_2": {
+       "portrait": "/p/A_2.png"
+      },
+      "charZ": {
+       "avatar": "/a/Z.png"
+      }
+     },
+     "skins": {
+      "charA": [
+       {
+        "id": "s1",
+        "art": {
+         "portrait": "/s/A1.png",
+         "avatar": "/s/a1.png",
+         "spine": {
+          "front": {
+           "skel": "/m/f1.skel",
+           "atlas": "/m/f1.atlas",
+           "anims": {}
+          },
+          "back": {
+           "skel": "/m/b1.skel",
+           "atlas": "/m/b1.atlas",
+           "anims": {}
+          }
+         }
+        }
+       },
+       {
+        "id": "s2",
+        "art": {
+         "avatar": "/s/a2.png",
+         "spine": {
+          "front": {
+           "skel": "bad",
+           "atlas": "/m/x.atlas",
+           "anims": {}
+          }
+         }
+        }
+       }
+      ],
+      "charB": [
+       {
+        "id": "s1",
+        "art": {
+         "portrait": "/s/B1.png"
+        }
+       }
+      ]
+     }
+    },
+    "chess": {
+     "base": {
+      "charId": "charA",
+      "assets": {
+       "portrait": "/p/A.png",
+       "avatar": "/a/A.png"
+      }
+     },
+     "golden": {
+      "charId": "charA",
+      "assets": {
+       "portrait": "/p/A.png",
+       "avatar": "/a/A.png"
+      },
+      "isGolden": true
+     },
+     "suffixB2": {
+      "charId": "charB",
+      "assets": {
+       "portrait": "charB_2",
+       "avatar": "charB_2"
+      }
+     },
+     "suffixB1": {
+      "charId": "charB",
+      "assets": {
+       "portrait": "charB_1",
+       "avatar": "charB_1"
+      }
+     },
+     "exact2": {
+      "charId": "charA",
+      "assets": {
+       "portrait": "charA_2",
+       "avatar": "charA_2"
+      }
+     },
+     "unknown": {
+      "charId": "charA",
+      "assets": {
+       "portrait": "charX",
+       "avatar": "charX"
+      }
+     },
+     "boom": {
+      "charId": "charA",
+      "assets": {
+       "portrait": "boom",
+       "avatar": "boom"
+      }
+     },
+     "prov": {
+      "charId": "charA",
+      "assets": {
+       "portrait": "charA",
+       "avatar": "charA"
+      }
+     },
+     "noAssets": {
+      "charId": "charA"
+     },
+     "noChar": {
+      "assets": {
+       "portrait": "/p/A.png"
+      }
+     },
+     "charZ": {
+      "charId": "charZ"
+     }
+    }
+   }
+  }
+ ]
+}

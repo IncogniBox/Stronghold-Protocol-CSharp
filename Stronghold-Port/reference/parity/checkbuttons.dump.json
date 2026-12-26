@@ -1,0 +1,52 @@
+{
+ "checks": [
+  {
+   "name": "checkbuttons",
+   "out": "[{\"left\":{\"back\":false,\"label\":\"本局信息\",\"sprite\":\"btn_check_player_normal\",\"tip\":\"本局信息（策略 / 禁用盟约 / 干员）\"},\"right\":{\"grey\":true,\"label\":\"敌方情报\",\"sprite\":\"btn_check_enemy_unfold\",\"tip\":\"休整期可以查看即将迎击的敌方单位\"}},{\"left\":{\"back\":false,\"label\":\"本局信息\",\"sprite\":\"btn_check_player_unfold\",\"tip\":\"本局信息（策略 / 禁用盟约 / 干员）\"},\"right\":{\"grey\":true,\"label\":\"敌方情报\",\"sprite\":\"btn_check_enemy_unfold\",\"tip\":\"休整期可以查看即将迎击的敌方单位\"}},{\"left\":{\"back\":false,\"label\":\"本局信息\",\"sprite\":\"btn_check_player_normal\",\"tip\":\"本局信息（策略 / 禁用盟约 / 干员）\"},\"right\":{\"grey\":false,\"label\":\"敌方情报\",\"sprite\":\"btn_check_enemy\",\"tip\":\"查看即将迎击的敌方单位\"}},{\"left\":{\"back\":false,\"label\":\"本局信息\",\"sprite\":\"btn_check_player_unfold\",\"tip\":\"本局信息（策略 / 禁用盟约 / 干员）\"},\"right\":{\"grey\":false,\"label\":\"敌方情报\",\"sprite\":\"btn_check_enemy\",\"tip\":\"查看即将迎击的敌方单位\"}},{\"left\":{\"back\":true,\"label\":\"返回\",\"sprite\":\"btn_check_player_back\",\"tip\":\"返回战场\"},\"right\":{\"grey\":true,\"label\":\"返回\",\"sprite\":\"btn_check_enemy_unfold\",\"tip\":\"返回\"}},{\"left\":{\"back\":true,\"label\":\"返回\",\"sprite\":\"btn_check_player_back\",\"tip\":\"返回战场\"},\"right\":{\"grey\":true,\"label\":\"返回\",\"sprite\":\"btn_check_enemy_unfold\",\"tip\":\"返回\"}},{\"left\":{\"back\":true,\"label\":\"返回\",\"sprite\":\"btn_check_player_back\",\"tip\":\"返回战场\"},\"right\":{\"grey\":true,\"label\":\"返回\",\"sprite\":\"btn_check_enemy_unfold\",\"tip\":\"返回\"}},{\"left\":{\"back\":true,\"label\":\"返回\",\"sprite\":\"btn_check_player_back\",\"tip\":\"返回战场\"},\"right\":{\"grey\":true,\"label\":\"返回\",\"sprite\":\"btn_check_enemy_unfold\",\"tip\":\"返回\"}}]",
+   "spec": {
+    "states": [
+     {
+      "pen": false,
+      "penAvail": false,
+      "infoOpen": false
+     },
+     {
+      "pen": false,
+      "penAvail": false,
+      "infoOpen": true
+     },
+     {
+      "pen": false,
+      "penAvail": true,
+      "infoOpen": false
+     },
+     {
+      "pen": false,
+      "penAvail": true,
+      "infoOpen": true
+     },
+     {
+      "pen": true,
+      "penAvail": false,
+      "infoOpen": false
+     },
+     {
+      "pen": true,
+      "penAvail": false,
+      "infoOpen": true
+     },
+     {
+      "pen": true,
+      "penAvail": true,
+      "infoOpen": false
+     },
+     {
+      "pen": true,
+      "penAvail": true,
+      "infoOpen": true
+     }
+    ]
+   }
+  }
+ ]
+}

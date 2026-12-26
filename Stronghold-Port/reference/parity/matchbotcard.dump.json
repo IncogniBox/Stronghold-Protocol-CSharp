@@ -1,0 +1,45 @@
+{
+ "items": [
+  {
+   "name": "killChance",
+   "want": "{\"fly\":0x3fe42f82fa529933,\"ground\":0x3fe4c3667abdb5b8,\"missing\":0x3fe0000000000000,\"noCard\":0x3fe0000000000000}"
+  },
+  {
+   "name": "bountyScores",
+   "want": "{\"fly\":0x3fdee4fa0fac2910,\"kill\":0x401e74cf7a4472ab,\"long\":0x40415349962b48ea,\"noCount\":0xbff573b0b895d3a1,\"perfect\":0xbff272348ff524c4,\"zero\":0xbff573b0b895d3a1}"
+  },
+  {
+   "name": "tactic",
+   "want": "{\"allybuff_select_1\":0x4024000000000000,\"allybuff_select_19\":0x4008000000000000,\"allybuff_select_2_2\":0x4030000000000000,\"allybuff_select_2_4\":0x4011eb851eb851ec,\"allybuff_select_3\":0x4014000000000000,\"allybuff_select_4\":0x4020000000000000,\"allybuff_select_5\":0x4022000000000000,\"allybuff_select_6\":0x4030000000000000,\"allybuff_select_7_1\":0x402e000000000000,\"allybuff_select_7_5\":0x4016000000000000,\"no_such_effect\":0x4020000000000000}"
+  },
+  {
+   "name": "tacticTeam",
+   "want": "{\"addlayer\":0x4033000000000000,\"one\":0x402a000000000000}"
+  },
+  {
+   "name": "canUse",
+   "want": "{\"consumeNo\":false,\"consumeYes\":true,\"magicNo\":false,\"magicYes\":true,\"missing\":false,\"normal\":true}"
+  },
+  {
+   "name": "pick",
+   "want": "{\"bountyBest\":0x0000000000000000,\"empty\":null,\"itemBest\":0x3ff0000000000000,\"nullFirst\":0x4008000000000000,\"onlyNull\":0x4010000000000000,\"outOfRange\":0x4008000000000000}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "killChance"
+  },
+  {
+   "name": "bountyScores"
+  },
+  {
+   "name": "tactic"
+  },
+  {
+   "name": "canUse"
+  },
+  {
+   "name": "pick"
+  }
+ ]
+}

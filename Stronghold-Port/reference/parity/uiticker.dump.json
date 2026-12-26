@@ -1,0 +1,740 @@
+{
+ "checks": [
+  {
+   "name": "uiticker",
+   "out": "{\"enqueue\":[{\"cur\":null,\"queue\":[{\"id\":0x3ff0000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L1\",\"type\":\"CHAR_DAMAGE\"}]},{\"cur\":null,\"queue\":[{\"id\":0x4000000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":0x3ff0000000000000,\"text\":\"L2\",\"type\":\"BOSS_HIT\"},{\"id\":0x3ff0000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L1\",\"type\":\"CHAR_DAMAGE\"},{\"id\":0x4008000000000000,\"playerId\":null,\"priority\":0x4000000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"GOLDEN_CHAR\"}]},{\"cur\":{\"id\":0x4024000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":0x4000000000000000,\"text\":\"L10\",\"type\":\"BOSS_HIT\"},\"queue\":[{\"id\":0x3ff0000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L1\",\"type\":\"CHAR_DAMAGE\"}]},{\"cur\":null,\"queue\":[{\"id\":0x4024000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":0x4000000000000000,\"text\":\"L10\",\"type\":\"BOSS_HIT\"},{\"id\":0x3ff0000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L1\",\"type\":\"CHAR_DAMAGE\"}]},{\"cur\":null,\"queue\":[{\"id\":0x3ff0000000000000,\"playerId\":null,\"priority\":0x3ff0000000000000,\"round\":0x3ff0000000000000,\"text\":\"L1\",\"type\":\"A\"},{\"id\":0x4000000000000000,\"playerId\":null,\"priority\":0x4000000000000000,\"round\":0x3ff0000000000000,\"text\":\"L2\",\"type\":\"B\"},{\"id\":0x4008000000000000,\"playerId\":null,\"priority\":0x4008000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"C\"},{\"id\":0x4010000000000000,\"playerId\":null,\"priority\":0x4010000000000000,\"round\":0x3ff0000000000000,\"text\":\"L4\",\"type\":\"D\"}]},{\"cur\":null,\"queue\":[{\"id\":0x3ff0000000000000,\"playerId\":null,\"priority\":0x4014000000000000,\"round\":0x3ff0000000000000,\"text\":\"L1\",\"type\":\"A\"},{\"id\":0x4000000000000000,\"playerId\":null,\"priority\":0x4014000000000000,\"round\":0x3ff0000000000000,\"text\":\"L2\",\"type\":\"B\"},{\"id\":0x4008000000000000,\"playerId\":null,\"priority\":0x4014000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"C\"}]},{\"cur\":null,\"queue\":[{\"id\":0x3ff0000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L1\",\"type\":\"CHAR_DAMAGE\"},{\"id\":0x4000000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L2\",\"type\":\"CHAR_DAMAGE\"}]},{\"cur\":null,\"queue\":[{\"id\":0x4000000000000000,\"playerId\":null,\"priority\":0x4008000000000000,\"round\":0x3ff0000000000000,\"text\":\"L2\",\"type\":\"B\"},{\"id\":0x4008000000000000,\"playerId\":null,\"priority\":0x4000000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"C\"},{\"id\":0x3ff0000000000000,\"playerId\":null,\"priority\":0x3ff0000000000000,\"round\":0x3ff0000000000000,\"text\":\"L1\",\"type\":\"A\"},{\"id\":0x4010000000000000,\"playerId\":null,\"priority\":0x3ff0000000000000,\"round\":0x3ff0000000000000,\"text\":\"L4\",\"type\":\"D\"}]}],\"enqueue2\":[{\"cur\":null,\"queue\":[{\"id\":0x4008000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"BOSS_HIT\"},{\"id\":0x4000000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L2\",\"type\":\"CHAR_DAMAGE\"}]}],\"live\":[true,true,false,true,true,false,true,true],\"next\":[{\"line\":{\"id\":0x3ff0000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":0x4008000000000000,\"text\":\"L1\",\"type\":\"BOSS_HIT\"},\"queue\":[{\"id\":0x4000000000000000,\"playerId\":\"p2\",\"priority\":0x403e000000000000,\"round\":0x4010000000000000,\"text\":\"L2\",\"type\":\"BOSS_HIT\"},{\"id\":0x4008000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"CHAR_DAMAGE\"}]},{\"line\":{\"id\":0x4008000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"CHAR_DAMAGE\"},\"queue\":[]},{\"line\":null,\"queue\":[]},{\"line\":null,\"queue\":[{\"id\":0x4010000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L4\",\"type\":\"CHAR_DAMAGE\"}]},{\"line\":{\"id\":0x3ff0000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":null,\"text\":\"L1\",\"type\":\"BOSS_HIT\"},\"queue\":[{\"id\":0x4000000000000000,\"playerId\":\"p2\",\"priority\":0x403e000000000000,\"round\":0x4010000000000000,\"text\":\"L2\",\"type\":\"BOSS_HIT\"}]}],\"prune\":[{\"dropCur\":false,\"queue\":[{\"id\":0x3ff0000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":0x4008000000000000,\"text\":\"L1\",\"type\":\"BOSS_HIT\"},{\"id\":0x4008000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"CHAR_DAMAGE\"}]},{\"dropCur\":false,\"queue\":[{\"id\":0x3ff0000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":0x4008000000000000,\"text\":\"L1\",\"type\":\"BOSS_HIT\"},{\"id\":0x4008000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"CHAR_DAMAGE\"}]},{\"dropCur\":true,\"queue\":[{\"id\":0x3ff0000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":0x4008000000000000,\"text\":\"L1\",\"type\":\"BOSS_HIT\"},{\"id\":0x4008000000000000,\"playerId\":null,\"priority\":0x4034000000000000,\"round\":0x3ff0000000000000,\"text\":\"L3\",\"type\":\"CHAR_DAMAGE\"}]},{\"dropCur\":false,\"queue\":[{\"id\":0x3ff0000000000000,\"playerId\":\"p1\",\"priority\":0x403e000000000000,\"round\":null,\"text\":\"L1\",\"type\":\"BOSS_HIT\"},{\"id\":0x4000000000000000,\"playerId\":\"p2\",\"priority\":0x403e000000000000,\"round\":0x4010000000000000,\"text\":\"L2\",\"type\":\"BOSS_HIT\"}]},{\"dropCur\":false,\"queue\":[]}],\"super\":[true,false,false,false,false,true,false,false]}",
+   "spec": {
+    "liveCases": [
+     [
+      null,
+      3
+     ],
+     [
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      },
+      3
+     ],
+     [
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      },
+      4
+     ],
+     [
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": null,
+       "playerId": "p1",
+       "priority": 30
+      },
+      4
+     ],
+     [
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      },
+      null
+     ],
+     [
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": "3",
+       "playerId": "p1",
+       "priority": 30
+      },
+      3
+     ],
+     [
+      {
+       "id": 2,
+       "text": "L2",
+       "type": "CHAR_DAMAGE",
+       "round": 1,
+       "playerId": null,
+       "priority": 20
+      },
+      9
+     ],
+     [
+      {
+       "id": 3,
+       "text": "L3",
+       "type": "SHOP_LEVEL",
+       "round": null,
+       "playerId": null,
+       "priority": 11
+      },
+      null
+     ]
+    ],
+    "superCases": [
+     [
+      {
+       "id": 2,
+       "text": "L2",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      },
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      }
+     ],
+     [
+      {
+       "id": 2,
+       "text": "L2",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      },
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p2",
+       "priority": 30
+      }
+     ],
+     [
+      {
+       "id": 2,
+       "text": "L2",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      },
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": 4,
+       "playerId": "p1",
+       "priority": 30
+      }
+     ],
+     [
+      {
+       "id": 2,
+       "text": "L2",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": null,
+       "priority": 30
+      },
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": null,
+       "priority": 30
+      }
+     ],
+     [
+      {
+       "id": 2,
+       "text": "L2",
+       "type": "CHAR_DAMAGE",
+       "round": 1,
+       "playerId": null,
+       "priority": 20
+      },
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "CHAR_DAMAGE",
+       "round": 1,
+       "playerId": null,
+       "priority": 20
+      }
+     ],
+     [
+      {
+       "id": 2,
+       "text": "L2",
+       "type": "BOSS_HIT",
+       "round": null,
+       "playerId": "p1",
+       "priority": 30
+      },
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": null,
+       "playerId": "p1",
+       "priority": 30
+      }
+     ],
+     [
+      null,
+      {
+       "id": 1,
+       "text": "L1",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      }
+     ],
+     [
+      {
+       "id": 2,
+       "text": "L2",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      },
+      null
+     ]
+    ],
+    "enqCases": [
+     [
+      [],
+      null,
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ]
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      null,
+      [
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "BOSS_HIT",
+        "round": 1,
+        "playerId": "p1",
+        "priority": 30
+       },
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "GOLDEN_CHAR",
+        "round": 1,
+        "playerId": null,
+        "priority": 2
+       }
+      ]
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      {
+       "id": 9,
+       "text": "L9",
+       "type": "BOSS_HIT",
+       "round": 2,
+       "playerId": "p1",
+       "priority": 30
+      },
+      [
+       {
+        "id": 10,
+        "text": "L10",
+        "type": "BOSS_HIT",
+        "round": 2,
+        "playerId": "p1",
+        "priority": 30
+       }
+      ]
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       },
+       {
+        "id": 9,
+        "text": "L9",
+        "type": "BOSS_HIT",
+        "round": 2,
+        "playerId": "p1",
+        "priority": 30
+       }
+      ],
+      null,
+      [
+       {
+        "id": 10,
+        "text": "L10",
+        "type": "BOSS_HIT",
+        "round": 2,
+        "playerId": "p1",
+        "priority": 30
+       }
+      ]
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "A",
+        "round": 1,
+        "playerId": null,
+        "priority": 1
+       },
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "B",
+        "round": 1,
+        "playerId": null,
+        "priority": 2
+       },
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "C",
+        "round": 1,
+        "playerId": null,
+        "priority": 3
+       },
+       {
+        "id": 4,
+        "text": "L4",
+        "type": "D",
+        "round": 1,
+        "playerId": null,
+        "priority": 4
+       }
+      ],
+      null,
+      [
+       {
+        "id": 5,
+        "text": "L5",
+        "type": "E",
+        "round": 1,
+        "playerId": null,
+        "priority": 0
+       }
+      ]
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "A",
+        "round": 1,
+        "playerId": null,
+        "priority": 5
+       },
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "B",
+        "round": 1,
+        "playerId": null,
+        "priority": 5
+       }
+      ],
+      null,
+      [
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "C",
+        "round": 1,
+        "playerId": null,
+        "priority": 5
+       }
+      ]
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      null,
+      [
+       null,
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       },
+       null
+      ]
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "A",
+        "round": 1,
+        "playerId": null,
+        "priority": 1
+       }
+      ],
+      null,
+      [
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "B",
+        "round": 1,
+        "playerId": null,
+        "priority": 3
+       },
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "C",
+        "round": 1,
+        "playerId": null,
+        "priority": 2
+       },
+       {
+        "id": 4,
+        "text": "L4",
+        "type": "D",
+        "round": 1,
+        "playerId": null,
+        "priority": 1
+       }
+      ]
+     ]
+    ],
+    "enqMaxCases": [
+     {
+      "q": [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       },
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      "c": null,
+      "f": [
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "BOSS_HIT",
+        "round": 1,
+        "playerId": "p1",
+        "priority": 30
+       }
+      ],
+      "max": 2
+     }
+    ],
+    "pruneCases": [
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "BOSS_HIT",
+        "round": 3,
+        "playerId": "p1",
+        "priority": 30
+       },
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "BOSS_HIT",
+        "round": 4,
+        "playerId": "p2",
+        "priority": 30
+       },
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      null,
+      3
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "BOSS_HIT",
+        "round": 3,
+        "playerId": "p1",
+        "priority": 30
+       },
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "BOSS_HIT",
+        "round": 4,
+        "playerId": "p2",
+        "priority": 30
+       },
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      {
+       "id": 9,
+       "text": "L9",
+       "type": "BOSS_HIT",
+       "round": 3,
+       "playerId": "p1",
+       "priority": 30
+      },
+      3
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "BOSS_HIT",
+        "round": 3,
+        "playerId": "p1",
+        "priority": 30
+       },
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "BOSS_HIT",
+        "round": 4,
+        "playerId": "p2",
+        "priority": 30
+       },
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      {
+       "id": 9,
+       "text": "L9",
+       "type": "BOSS_HIT",
+       "round": 4,
+       "playerId": "p1",
+       "priority": 30
+      },
+      3
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "BOSS_HIT",
+        "round": null,
+        "playerId": "p1",
+        "priority": 30
+       },
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "BOSS_HIT",
+        "round": 4,
+        "playerId": "p2",
+        "priority": 30
+       }
+      ],
+      {
+       "id": 9,
+       "text": "L9",
+       "type": "CHAR_DAMAGE",
+       "round": 1,
+       "playerId": null,
+       "priority": 20
+      },
+      null
+     ],
+     [
+      [],
+      null,
+      5
+     ]
+    ],
+    "nextCases": [
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "BOSS_HIT",
+        "round": 3,
+        "playerId": "p1",
+        "priority": 30
+       },
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "BOSS_HIT",
+        "round": 4,
+        "playerId": "p2",
+        "priority": 30
+       },
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      3
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "BOSS_HIT",
+        "round": 4,
+        "playerId": "p1",
+        "priority": 30
+       },
+       {
+        "id": 3,
+        "text": "L3",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      3
+     ],
+     [
+      [],
+      3
+     ],
+     [
+      [
+       null,
+       {
+        "id": 4,
+        "text": "L4",
+        "type": "CHAR_DAMAGE",
+        "round": 1,
+        "playerId": null,
+        "priority": 20
+       }
+      ],
+      3
+     ],
+     [
+      [
+       {
+        "id": 1,
+        "text": "L1",
+        "type": "BOSS_HIT",
+        "round": null,
+        "playerId": "p1",
+        "priority": 30
+       },
+       {
+        "id": 2,
+        "text": "L2",
+        "type": "BOSS_HIT",
+        "round": 4,
+        "playerId": "p2",
+        "priority": 30
+       }
+      ],
+      4
+     ]
+    ]
+   }
+  }
+ ]
+}

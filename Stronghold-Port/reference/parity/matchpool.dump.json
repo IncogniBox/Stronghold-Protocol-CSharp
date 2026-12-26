@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "name": "bans.1",
+   "want": "{\"banned\":[\"c3\",\"c7\"],\"drawn\":[\"b3\",\"b4\"],\"staticOff\":[\"bStatic\"]}"
+  },
+  {
+   "name": "bans.42",
+   "want": "{\"banned\":[\"c3\",\"c7\"],\"drawn\":[\"b3\",\"b4\"],\"staticOff\":[\"bStatic\"]}"
+  },
+  {
+   "name": "bans.7",
+   "want": "{\"banned\":[\"c2\",\"c7\"],\"drawn\":[\"b2\",\"b4\"],\"staticOff\":[\"bStatic\"]}"
+  },
+  {
+   "name": "item.bias",
+   "want": "\"i4\""
+  },
+  {
+   "name": "item.biasEmpty",
+   "want": "\"i4\""
+  },
+  {
+   "name": "item.biasStock",
+   "want": "\"i4\""
+  },
+  {
+   "name": "item.roll.1",
+   "want": "[\"i4\",\"i4\"]"
+  },
+  {
+   "name": "item.roll.42",
+   "want": "[\"i4\",\"i4\"]"
+  },
+  {
+   "name": "item.roll.7",
+   "want": "[\"i1\",\"i1\"]"
+  },
+  {
+   "name": "pool.banned",
+   "want": "[\"c8\"]"
+  },
+  {
+   "name": "pool.cap",
+   "want": "[0x4018000000000000,0x4010000000000000,0x3ff0000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "pool.give",
+   "want": "[0x4026000000000000,0x3ff0000000000000,0x0000000000000000,0x4018000000000000,0x3ff0000000000000]"
+  },
+  {
+   "name": "pool.has",
+   "want": "[true,true,false,false]"
+  },
+  {
+   "name": "pool.left0",
+   "want": "[0x4018000000000000,0x4010000000000000,0x3ff0000000000000]"
+  },
+  {
+   "name": "pool.left1",
+   "want": "[0x4010000000000000,0x0000000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "pool.roll.1",
+   "want": "[\"c4\",\"c3\"]"
+  },
+  {
+   "name": "pool.roll.42",
+   "want": "[\"c4\",\"c3\"]"
+  },
+  {
+   "name": "pool.roll.7",
+   "want": "[\"c1\",\"c1\"]"
+  },
+  {
+   "name": "pool.roll.empty",
+   "want": "\"c6\""
+  },
+  {
+   "name": "pool.roll.extra",
+   "want": "\"x1\""
+  },
+  {
+   "name": "pool.roll.filter",
+   "want": "\"c8\""
+  },
+  {
+   "name": "pool.roll.ignore",
+   "want": "\"c1\""
+  },
+  {
+   "name": "pool.roll.tier",
+   "want": "\"c7\""
+  },
+  {
+   "name": "pool.snapshot",
+   "want": "{\"c1\":0x4018000000000000,\"c2\":0x0000000000000000,\"c3\":0x4008000000000000,\"c4\":0x4000000000000000,\"c5\":0x3ff0000000000000,\"c6\":0x4000000000000000,\"c7\":0x4000000000000000}"
+  },
+  {
+   "name": "pool.take",
+   "want": "[0x4000000000000000,0x4010000000000000,0x3ff0000000000000,0x0000000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "pool.takeOverdraw",
+   "want": "[0x4022000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "pool.tierShares",
+   "want": "{\"1\":0x3fd8000000000000,\"2\":0x3fc0000000000000,\"3\":0x3fd4000000000000,\"4\":0x3fc0000000000000,\"5\":0x3fb0000000000000}"
+  },
+  {
+   "name": "pool.tierShares3",
+   "want": "{\"1\":0x3fdd89d89d89d89e,\"2\":0x3fc3b13b13b13b14,\"3\":0x3fd89d89d89d89d9}"
+  },
+  {
+   "name": "pool.totalLeft",
+   "want": "0x4030000000000000"
+  },
+  {
+   "name": "stock.canGain",
+   "want": "[false,false,true,true]"
+  },
+  {
+   "name": "stock.cap",
+   "want": "[0x4008000000000000,0x4000000000000000,0x4014000000000000,null]"
+  },
+  {
+   "name": "stock.debt",
+   "want": "[0x4008000000000000,0x4014000000000000]"
+  },
+  {
+   "name": "stock.debt2",
+   "want": "[0x0000000000000000,0x4010000000000000]"
+  },
+  {
+   "name": "stock.held",
+   "want": "[0x4008000000000000,0x4008000000000000,0x0000000000000000,0x3ff0000000000000]"
+  },
+  {
+   "name": "stock.left",
+   "want": "[0x0000000000000000,0x0000000000000000,0x4014000000000000,0x7ff0000000000000]"
+  },
+  {
+   "name": "stock.need",
+   "want": "[0x3ff0000000000000,0x4000000000000000]"
+  },
+  {
+   "name": "stock.owe",
+   "want": "[0x4000000000000000,0x3ff0000000000000,0x4014000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "stock.pick.1",
+   "want": "\"i3\""
+  },
+  {
+   "name": "stock.pick.7",
+   "want": "\"i3\""
+  },
+  {
+   "name": "stock.pickEmpty",
+   "want": "null"
+  },
+  {
+   "name": "stock.pickWeight",
+   "want": "null"
+  },
+  {
+   "name": "stock.rawLeft",
+   "want": "[0x0000000000000000,0xbff0000000000000,0x4014000000000000,0x7ff0000000000000]"
+  },
+  {
+   "name": "stock.repay",
+   "want": "[0x4008000000000000,0x0000000000000000,0x3ff0000000000000]"
+  }
+ ]
+}

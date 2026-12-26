@@ -1,0 +1,643 @@
+{
+ "checks": [
+  {
+   "name": "uicamera",
+   "out": "{\"bands\":[\"b1\",null,null,null],\"boardTiles\":[[0x4022000000000000,0x4000000000000000],[0x4030000000000000,0x4000000000000000],[0x4030000000000000,0x4032000000000000],[0x4033000000000000,0x4024000000000000],[0x4024000000000000,0x4034000000000000]],\"cameras\":[{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"side\":\"L\"}},{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"side\":\"L\"}},{\"kind\":\"bossPrep\",\"opts\":{\"side\":\"L\"}},{\"kind\":\"bossPrep\",\"opts\":{\"side\":\"R\"}},{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"side\":\"L\"}},{\"kind\":\"bossPrep\",\"opts\":{\"side\":\"R\"}},{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"side\":\"L\"}},{\"kind\":\"bossPrep\",\"opts\":{\"side\":\"L\"}},{\"kind\":\"bossPrep\",\"opts\":{\"side\":\"R\"}},{\"kind\":\"bossPrep\",\"opts\":{\"side\":\"R\"}},{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"side\":\"L\"}}],\"deployFolds\":[false,false,false,true,true,false,false],\"fields\":[\"normal\",\"bossL\",\"bossR\",\"bossL\",\"bossL\"],\"foldCameras\":[{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"shop\":false,\"side\":\"L\"}},null,{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"shop\":false,\"side\":\"L\"}},{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"shop\":false,\"side\":\"L\"}},null,null,null],\"forCameras\":[{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"shop\":true,\"side\":\"L\"}},{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"shop\":false,\"side\":\"L\"}},{\"kind\":\"bossPrep\",\"opts\":{\"shop\":false,\"side\":\"R\"}}],\"prepDeploy\":[{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"shop\":false,\"side\":\"L\"}},{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"shop\":\"partial\",\"side\":\"L\"}},null,null,{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"shop\":false,\"side\":\"L\"}},null,{\"kind\":\"prep\",\"opts\":{\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"shop\":false,\"side\":\"L\"}},null],\"team\":[[\"p1\",\"p2\"],[\"p1\",\"p2\"],[\"p1\",\"p2\"],[\"p1\",\"p2\"],[],[],[]],\"tiles\":[[0x4022000000000000,0x4000000000000000],[0x4000000000000000,0x4000000000000000],[0x4000000000000000,0x4032000000000000],[0x4014000000000000,0x4024000000000000],[0xc010000000000000,0x4034000000000000]],\"zoomRemember\":[true,true,false,false,false,false],\"zoomSteps\":[{\"release\":false,\"zoomed\":true},{\"release\":true,\"zoomed\":false},{\"release\":false,\"zoomed\":true},{\"release\":false,\"zoomed\":false}]}",
+   "spec": {
+    "pubs": {
+     "normal": {
+      "round": 3,
+      "phase": "PREP",
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "alive": true
+       },
+       {
+        "playerId": "p2",
+        "seat": 1,
+        "alive": true
+       },
+       {
+        "playerId": "p3",
+        "seat": 2,
+        "alive": true
+       }
+      ]
+     },
+     "bossPairs": {
+      "round": 5,
+      "bossRound": 5,
+      "phase": "PREP",
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "alive": true
+       },
+       {
+        "playerId": "p2",
+        "seat": 1,
+        "alive": true
+       },
+       {
+        "playerId": "p3",
+        "seat": 2,
+        "alive": true
+       },
+       {
+        "playerId": "p4",
+        "seat": 3,
+        "alive": true
+       }
+      ],
+      "bossPairs": [
+       [
+        "p1",
+        "p2"
+       ],
+       [
+        "p3",
+        "p4"
+       ]
+      ]
+     },
+     "oldServer": {
+      "round": 5,
+      "bossRound": 5,
+      "phase": "PREP",
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "alive": true
+       },
+       {
+        "playerId": "p2",
+        "seat": 1,
+        "alive": true
+       },
+       {
+        "playerId": "p3",
+        "seat": 2,
+        "alive": true
+       }
+      ]
+     },
+     "eliminated": {
+      "round": 5,
+      "bossRound": 5,
+      "phase": "PREP",
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "alive": true
+       },
+       {
+        "playerId": "p2",
+        "seat": 1,
+        "alive": false
+       }
+      ]
+     },
+     "fight": {
+      "round": 5,
+      "bossRound": 5,
+      "phase": "FINAL_ASSAULT",
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "alive": true
+       },
+       {
+        "playerId": "p2",
+        "seat": 1,
+        "alive": true
+       }
+      ],
+      "fields": [
+       {
+        "kind": "boss",
+        "players": [
+         "p1",
+         "p2"
+        ]
+       },
+       {
+        "kind": "hidden",
+        "players": [
+         "p1"
+        ]
+       }
+      ]
+     },
+     "hiddenRound": {
+      "round": 6,
+      "hiddenRound": 6,
+      "phase": "ROUND_START",
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "alive": true
+       },
+       {
+        "playerId": "p2",
+        "seat": 1,
+        "alive": true
+       },
+       {
+        "playerId": "p3",
+        "seat": 2,
+        "alive": true
+       }
+      ],
+      "bossPairs": [
+       [
+        "p1",
+        "p2"
+       ]
+      ]
+     },
+     "multi": {
+      "round": 5,
+      "bossRound": 5,
+      "phase": "PREP",
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "alive": true
+       },
+       {
+        "playerId": "p2",
+        "seat": 1,
+        "alive": true
+       },
+       {
+        "playerId": "p3",
+        "seat": 2,
+        "alive": true
+       },
+       {
+        "playerId": "p4",
+        "seat": 3,
+        "alive": true
+       }
+      ],
+      "bossPairs": [
+       [
+        "p3",
+        "p4"
+       ],
+       [
+        "p1",
+        "p2"
+       ]
+      ]
+     },
+     "pairNull": {
+      "round": 5,
+      "bossRound": 5,
+      "phase": "PREP",
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "alive": true
+       },
+       {
+        "playerId": "p2",
+        "seat": 1,
+        "alive": true
+       }
+      ],
+      "bossPairs": null
+     },
+     "band": {
+      "round": 2,
+      "phase": "PREP",
+      "players": [
+       {
+        "playerId": "p1",
+        "seat": 0,
+        "alive": true,
+        "bandId": "b1"
+       },
+       {
+        "playerId": "p2",
+        "seat": 1,
+        "alive": true,
+        "bandId": ""
+       }
+      ]
+     }
+    },
+    "camCases": [
+     {
+      "pub": "normal",
+      "my": "p1"
+     },
+     {
+      "pub": "normal",
+      "my": "p2"
+     },
+     {
+      "pub": "bossPairs",
+      "my": "p1"
+     },
+     {
+      "pub": "bossPairs",
+      "my": "p2"
+     },
+     {
+      "pub": "bossPairs",
+      "my": null
+     },
+     {
+      "pub": "oldServer",
+      "my": "p2"
+     },
+     {
+      "pub": "eliminated",
+      "my": "p2"
+     },
+     {
+      "pub": "multi",
+      "my": "p1"
+     },
+     {
+      "pub": "multi",
+      "my": "p4"
+     },
+     {
+      "pub": "hiddenRound",
+      "my": "p2"
+     },
+     {
+      "pub": "pairNull",
+      "my": "p1"
+     }
+    ],
+    "teamCases": [
+     [
+      "fight",
+      "p1"
+     ],
+     [
+      "fight",
+      "p2"
+     ],
+     [
+      "hiddenRound",
+      "p2"
+     ],
+     [
+      "bossPairs",
+      "p2"
+     ],
+     [
+      "normal",
+      "p1"
+     ],
+     [
+      "eliminated",
+      "p2"
+     ],
+     [
+      "bossPairs",
+      "zz"
+     ]
+    ],
+    "forCases": [
+     {
+      "pub": "normal",
+      "my": "p1",
+      "folded": false
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "folded": true
+     },
+     {
+      "pub": "bossPairs",
+      "my": "p2",
+      "folded": true
+     }
+    ],
+    "foldCases": [
+     {
+      "pub": "normal",
+      "my": "p1",
+      "ownPrep": true,
+      "folded": true
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "ownPrep": true,
+      "folded": false,
+      "current": {
+       "kind": "prep",
+       "opts": {
+        "shop": true
+       }
+      }
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "ownPrep": true,
+      "folded": true,
+      "current": {
+       "kind": "prep",
+       "opts": {
+        "shop": true
+       }
+      }
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "ownPrep": true,
+      "folded": true,
+      "current": {
+       "kind": "prep"
+      }
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "ownPrep": false,
+      "folded": true
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "ownPrep": true,
+      "folded": true,
+      "pen": true
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "ownPrep": true,
+      "folded": true,
+      "busy": true
+     }
+    ],
+    "deployFoldCases": [
+     [
+      null
+     ],
+     [
+      {}
+     ],
+     [
+      {
+       "ownPrep": true
+      }
+     ],
+     [
+      {
+       "ownPrep": true,
+       "editable": true,
+       "drag": true
+      }
+     ],
+     [
+      {
+       "ownPrep": true,
+       "editable": true,
+       "facing": true
+      }
+     ],
+     [
+      {
+       "ownPrep": true,
+       "editable": true,
+       "pen": true,
+       "drag": true
+      }
+     ],
+     [
+      {
+       "ownPrep": true,
+       "editable": true,
+       "drag": true,
+       "enabled": false
+      }
+     ]
+    ],
+    "zoomSteps": [
+     [
+      true,
+      true
+     ],
+     [
+      true,
+      false
+     ],
+     [
+      false,
+      true
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "zoomRemember": [
+     [
+      {
+       "zoomed": true
+      },
+      {
+       "next": null,
+       "pen": true
+      }
+     ],
+     [
+      {
+       "release": true
+      },
+      {
+       "next": null,
+       "pen": true
+      }
+     ],
+     [
+      {
+       "release": true
+      },
+      {
+       "next": null,
+       "pen": false
+      }
+     ],
+     [
+      {
+       "release": true
+      },
+      {
+       "next": {
+        "kind": "prep"
+       },
+       "pen": true
+      }
+     ],
+     [
+      {
+       "release": true
+      },
+      null
+     ],
+     [
+      null,
+      null
+     ]
+    ],
+    "pdCases": [
+     {
+      "pub": "normal",
+      "my": "p1",
+      "deployFold": true,
+      "folded": false,
+      "ownPrep": true
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "deployFold": true,
+      "folded": false,
+      "ownPrep": true,
+      "partial": true
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "deployFold": true,
+      "folded": true,
+      "ownPrep": true,
+      "current": {
+       "kind": "prep",
+       "opts": {
+        "shop": false
+       }
+      }
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "deployFold": true,
+      "folded": false,
+      "ownPrep": true,
+      "partial": true,
+      "current": {
+       "kind": "prep",
+       "opts": {
+        "shop": "partial"
+       }
+      }
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "deployFold": false,
+      "folded": true,
+      "ownPrep": true
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "deployFold": false,
+      "folded": true,
+      "ownPrep": true,
+      "busy": true
+     },
+     {
+      "pub": "normal",
+      "my": "p1",
+      "deployFold": false,
+      "folded": true,
+      "ownPrep": true,
+      "busy": true,
+      "releaseDeploy": true
+     },
+     null
+    ],
+    "fieldCases": [
+     [
+      "normal",
+      "p1"
+     ],
+     [
+      "bossPairs",
+      "p1"
+     ],
+     [
+      "bossPairs",
+      "p2"
+     ],
+     [
+      "multi",
+      "p3"
+     ],
+     [
+      "hiddenRound",
+      "p1"
+     ]
+    ],
+    "tileCases": [
+     [
+      "normal",
+      9,
+      2
+     ],
+     [
+      "bossL",
+      9,
+      2
+     ],
+     [
+      "bossR",
+      9,
+      2
+     ],
+     [
+      "bossR",
+      12,
+      10
+     ],
+     [
+      "bossL",
+      3,
+      20
+     ]
+    ],
+    "bandCases": [
+     [
+      "band",
+      "p1"
+     ],
+     [
+      "band",
+      "p2"
+     ],
+     [
+      "band",
+      "zz"
+     ],
+     [
+      "normal",
+      "p1"
+     ]
+    ]
+   }
+  }
+ ]
+}

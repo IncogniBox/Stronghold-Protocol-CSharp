@@ -1,0 +1,540 @@
+{
+ "checks": [
+  {
+   "name": "panelmoduleissues",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-decls",
+      "pack": {},
+      "packDir": "/w/p"
+     },
+     {
+      "name": "no-dir",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "js/a.js"
+         }
+        ]
+       }
+      },
+      "packDir": ""
+     },
+     {
+      "name": "panel-ok",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "js/a.js"
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "panel-missing",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "js/nope.js"
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "panel-not-js",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "js/a.css"
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "panel-absolute",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "/js/a.js"
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "panel-dotdot",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "../a.js"
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "panel-hidden",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "js/.a.js"
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "panel-empty-module",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": 5
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "panel-style-missing",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "js/a.js",
+          "styles": [
+           "css/nope.css"
+          ]
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "panel-style-ok",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "js/a.js",
+          "styles": [
+           "css/a.css"
+          ]
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "panel-style-second-missing",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "js/a.js",
+          "styles": [
+           "css/a.css",
+           "css/nope.css",
+           "css/more.css"
+          ]
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "screen-missing",
+      "pack": {
+       "client": {
+        "screens": [
+         {
+          "id": "s",
+          "module": "js/nope.js"
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "screen-style-missing",
+      "pack": {
+       "client": {
+        "screens": [
+         {
+          "id": "s",
+          "module": "js/a.js",
+          "styles": [
+           "css/nope.css"
+          ]
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     },
+     {
+      "name": "two-panels-second-bad",
+      "pack": {
+       "client": {
+        "panels": [
+         {
+          "id": "a",
+          "module": "js/a.js"
+         },
+         {
+          "id": "b",
+          "module": "js/nope.js"
+         }
+        ]
+       }
+      },
+      "packDir": "/w/p"
+     }
+    ],
+    "dir": "/w/p",
+    "files": {
+     "/w/p/js/a.js": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/js/b.js": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/css/a.css": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/hook.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/policy.json": {
+      "isFile": true,
+      "text": "{ \"version\": 1 }"
+     },
+     "/w/p/policy-array.json": {
+      "isFile": true,
+      "text": "[1,2]"
+     },
+     "/w/p/policy-string.json": {
+      "isFile": true,
+      "text": "\"x\""
+     },
+     "/w/p/bad.json": {
+      "isFile": true,
+      "text": "{ nope"
+     }
+    }
+   },
+   "out": "[[],[],[],[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"id\":\"a\",\"reason\":\"client.panels[\\\"a\\\"].module \\\"js/nope.js\\\" is declared in pack.json but is not a readable file inside the pack\"}],[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"id\":\"a\",\"reason\":\"client.panels[\\\"a\\\"].module \\\"js/a.css\\\" is not a pack-relative .js file inside the pack (this channel serves code, and only the pack's own)\"}],[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"id\":\"a\",\"reason\":\"client.panels[\\\"a\\\"].module \\\"/js/a.js\\\" is not a pack-relative .js file inside the pack (this channel serves code, and only the pack's own)\"}],[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"id\":\"a\",\"reason\":\"client.panels[\\\"a\\\"].module \\\"../a.js\\\" is not a pack-relative .js file inside the pack (this channel serves code, and only the pack's own)\"}],[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"id\":\"a\",\"reason\":\"client.panels[\\\"a\\\"].module \\\"js/.a.js\\\" is not a pack-relative .js file inside the pack (this channel serves code, and only the pack's own)\"}],[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"id\":\"a\",\"reason\":\"client.panels[\\\"a\\\"].module \\\"\\\" is not a pack-relative .js file inside the pack (this channel serves code, and only the pack's own)\"}],[{\"code\":\"CLIENT_BAD_PANEL_STYLE\",\"id\":\"a\",\"reason\":\"client.panels[\\\"a\\\"].styles \\\"css/nope.css\\\" is declared in pack.json but is not a readable file inside the pack\"}],[],[{\"code\":\"CLIENT_BAD_PANEL_STYLE\",\"id\":\"a\",\"reason\":\"client.panels[\\\"a\\\"].styles \\\"css/nope.css\\\" is declared in pack.json but is not a readable file inside the pack\"}],[{\"code\":\"CLIENT_BAD_SCREEN_MODULE\",\"id\":\"s\",\"reason\":\"client.screens[\\\"s\\\"].module \\\"js/nope.js\\\" is declared in pack.json but is not a readable file inside the pack\"}],[{\"code\":\"CLIENT_BAD_SCREEN_STYLE\",\"id\":\"s\",\"reason\":\"client.screens[\\\"s\\\"].styles \\\"css/nope.css\\\" is declared in pack.json but is not a readable file inside the pack\"}],[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"id\":\"b\",\"reason\":\"client.panels[\\\"b\\\"].module \\\"js/nope.js\\\" is declared in pack.json but is not a readable file inside the pack\"}]]"
+  },
+  {
+   "name": "predispatchissues",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-decl",
+      "pack": {}
+     },
+     {
+      "name": "no-dir",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "hook.mjs",
+         "policy": "policy.json"
+        }
+       }
+      },
+      "dir": ""
+     },
+     {
+      "name": "outside",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "../hook.mjs",
+         "policy": "policy.json"
+        }
+       }
+      }
+     },
+     {
+      "name": "module-missing",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "nope.mjs",
+         "policy": "policy.json"
+        }
+       }
+      }
+     },
+     {
+      "name": "policy-missing",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "hook.mjs",
+         "policy": "nope.json"
+        }
+       }
+      }
+     },
+     {
+      "name": "policy-bad-json",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "hook.mjs",
+         "policy": "bad.json"
+        }
+       }
+      }
+     },
+     {
+      "name": "policy-array",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "hook.mjs",
+         "policy": "policy-array.json"
+        }
+       }
+      }
+     },
+     {
+      "name": "policy-string",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "hook.mjs",
+         "policy": "policy-string.json"
+        }
+       }
+      }
+     },
+     {
+      "name": "unknown-type",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "hook.mjs",
+         "policy": "policy.json",
+         "intercepts": [
+          "room.join",
+          "nope.type"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "name": "non-string-type",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "hook.mjs",
+         "policy": "policy.json",
+         "intercepts": [
+          5
+         ]
+        }
+       }
+      }
+     },
+     {
+      "name": "ok",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "hook.mjs",
+         "policy": "policy.json",
+         "intercepts": [
+          "room.join",
+          "g.move"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "name": "ok-no-intercepts",
+      "pack": {
+       "server": {
+        "preDispatch": {
+         "module": "hook.mjs",
+         "policy": "policy.json"
+        }
+       }
+      }
+     }
+    ],
+    "dir": "/w/p",
+    "files": {
+     "/w/p/js/a.js": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/js/b.js": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/css/a.css": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/hook.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/p/policy.json": {
+      "isFile": true,
+      "text": "{ \"version\": 1 }"
+     },
+     "/w/p/policy-array.json": {
+      "isFile": true,
+      "text": "[1,2]"
+     },
+     "/w/p/policy-string.json": {
+      "isFile": true,
+      "text": "\"x\""
+     },
+     "/w/p/bad.json": {
+      "isFile": true,
+      "text": "{ nope"
+     }
+    },
+    "c2s": {
+     "room.join": 1,
+     "room.appearance": 1,
+     "g.move": 1
+    }
+   },
+   "out": "[[],[],[{\"code\":\"PREDISPATCH_BAD_PATH\",\"reason\":\"server.preDispatch paths must resolve inside the pack (module \\\"../hook.mjs\\\", policy \\\"policy.json\\\")\"}],[{\"code\":\"PREDISPATCH_BAD_MODULE\",\"reason\":\"server.preDispatch.module \\\"nope.mjs\\\" is not a readable file inside the pack\"}],[{\"code\":\"PREDISPATCH_BAD_POLICY\",\"reason\":\"server.preDispatch.policy \\\"nope.json\\\" is not a readable file inside the pack\"}],[{\"code\":\"PREDISPATCH_BAD_POLICY\",\"reason\":\"server.preDispatch.policy \\\"bad.json\\\" is not readable JSON: parse failed\"}],[{\"code\":\"PREDISPATCH_BAD_POLICY\",\"reason\":\"server.preDispatch.policy \\\"policy-array.json\\\" must be a JSON object (the hook's own data)\"}],[{\"code\":\"PREDISPATCH_BAD_POLICY\",\"reason\":\"server.preDispatch.policy \\\"policy-string.json\\\" must be a JSON object (the hook's own data)\"}],[{\"code\":\"PREDISPATCH_UNKNOWN_TYPE\",\"reason\":\"server.preDispatch.intercepts: \\\"nope.type\\\" — not a message type of the protocol this server runs (shared/protocol.js C2S)\"}],[{\"code\":\"PREDISPATCH_UNKNOWN_TYPE\",\"reason\":\"server.preDispatch.intercepts: \\\"5\\\" — not a message type of the protocol this server runs (shared/protocol.js C2S)\"}],[],[]]"
+  },
+  {
+   "name": "hookpolicy",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-export",
+      "kind": "none"
+     },
+     {
+      "name": "undefined",
+      "kind": "undefined"
+     },
+     {
+      "name": "null",
+      "kind": "null"
+     },
+     {
+      "name": "true",
+      "kind": "true"
+     },
+     {
+      "name": "false",
+      "kind": "false"
+     },
+     {
+      "name": "empty-string",
+      "kind": "string",
+      "value": "   "
+     },
+     {
+      "name": "trimmed-string",
+      "kind": "string",
+      "value": "  nope  "
+     },
+     {
+      "name": "ok-true",
+      "kind": "object",
+      "value": {
+       "ok": true
+      }
+     },
+     {
+      "name": "ok-false-detail",
+      "kind": "object",
+      "value": {
+       "ok": false,
+       "detail": "bad"
+      }
+     },
+     {
+      "name": "ok-false-reason",
+      "kind": "object",
+      "value": {
+       "ok": false,
+       "detail": "   ",
+       "reason": "why"
+      }
+     },
+     {
+      "name": "ok-false-bare",
+      "kind": "object",
+      "value": {
+       "ok": false
+      }
+     },
+     {
+      "name": "ok-nonboolean",
+      "kind": "object",
+      "value": {
+       "ok": "yes"
+      }
+     },
+     {
+      "name": "array",
+      "kind": "array"
+     },
+     {
+      "name": "number",
+      "kind": "number"
+     },
+     {
+      "name": "throws",
+      "kind": "throw",
+      "msg": "kaput"
+     }
+    ]
+   },
+   "out": "[null,null,null,null,\"validatePolicy returned false\",\"validatePolicy returned an empty string\",\"nope\",null,\"bad\",\"why\",\"validatePolicy refused the policy (ok: false)\",\"validatePolicy returned an unrecognised verdict ({\\\"ok\\\":\\\"yes\\\"}) — return true / a rejection string / { ok: false, detail }\",\"validatePolicy returned an unrecognised verdict ([]) — return true / a rejection string / { ok: false, detail }\",\"validatePolicy returned an unrecognised verdict (5) — return true / a rejection string / { ok: false, detail }\",\"validatePolicy threw: kaput\"]"
+  }
+ ]
+}

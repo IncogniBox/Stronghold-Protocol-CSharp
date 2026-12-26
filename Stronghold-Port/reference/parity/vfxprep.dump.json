@@ -1,0 +1,160 @@
+{
+ "checks": [
+  {
+   "name": "vxprep",
+   "out": "{\"BOARD_GROUP\":\"map/autochess\",\"calls\":[[\"map/autochess\",\"c\"],[\"map/autochess\",\"c\"],[\"map/autochess\",\"noext\"],[\"map/autochess\",\".hidden\"],[\"map/autochess\",\"empty\"],[\"map/autochess\",\"nonstr\"],[\"map/autochess\",\"nil\"],[\"map/autochess\",\"zz\"]],\"promos\":[[[0x4024000000000000,[{\"area\":\"board\",\"piece\":{\"id\":\"c1\",\"kind\":\"chess\"},\"uid\":0x3ff0000000000000}]],[0x4026000000000000,[{\"area\":\"board\",\"piece\":{\"id\":\"o1\",\"kind\":\"chess\"},\"uid\":0x4008000000000000}]]],[],[],[],[]],\"urls\":[\"local/map/autochess/c.png\",\"local/map/autochess/c.png\",\"local/map/autochess/noext.png\",\".png\",\"local/map/autochess/.hidden.png\",\"empty.png\",\"nonstr.png\",\"nil.png\",\"x/y/zz.pcx\"],\"urlsNull\":[\"a/b/c.png\",\"c.jpg\",\"noext\"]}",
+   "spec": {
+    "prev": [
+     {
+      "uid": 1,
+      "area": "board",
+      "piece": {
+       "kind": "chess",
+       "id": "c1"
+      }
+     },
+     {
+      "uid": 2,
+      "area": "hand",
+      "piece": {
+       "kind": "chess",
+       "id": "c2"
+      }
+     },
+     {
+      "uid": 3,
+      "area": "board",
+      "piece": {
+       "kind": "chess",
+       "id": "o1"
+      }
+     },
+     {
+      "uid": 4,
+      "area": "hand",
+      "piece": {
+       "kind": "item",
+       "id": "x"
+      }
+     },
+     {
+      "uid": 5,
+      "area": "hand",
+      "piece": {
+       "kind": "chess",
+       "id": "elite"
+      }
+     }
+    ],
+    "next": [
+     {
+      "uid": 10,
+      "area": "board",
+      "piece": {
+       "kind": "chess",
+       "id": "elite"
+      }
+     },
+     {
+      "uid": 11,
+      "area": "hand",
+      "piece": {
+       "kind": "chess",
+       "id": "e2"
+      }
+     },
+     {
+      "uid": 2,
+      "area": "hand",
+      "piece": {
+       "kind": "chess",
+       "id": "c2"
+      }
+     }
+    ],
+    "prev2": [
+     {
+      "uid": 1,
+      "area": "hand",
+      "piece": {
+       "kind": "chess",
+       "id": "c1"
+      }
+     },
+     {
+      "uid": 2,
+      "area": "hand",
+      "piece": {
+       "kind": "chess",
+       "id": "c2"
+      }
+     }
+    ],
+    "next2": [
+     {
+      "uid": 7,
+      "area": "hand",
+      "piece": {
+       "kind": "chess",
+       "id": "c9",
+       "golden": true
+      }
+     }
+    ],
+    "prev3": [
+     {
+      "uid": 1,
+      "area": "hand",
+      "piece": {
+       "kind": "chess",
+       "id": "zz"
+      }
+     }
+    ],
+    "next3": [
+     {
+      "uid": 8,
+      "area": "hand",
+      "piece": {
+       "kind": "chess",
+       "id": "elite"
+      }
+     }
+    ],
+    "paths": [
+     "a/b/c.png",
+     "c.jpg",
+     "noext",
+     ".png",
+     "dir/.hidden.png",
+     "empty.png",
+     "nonstr.png",
+     "nil.png",
+     "x/y/zz.pcx"
+    ],
+    "chess": {
+     "c1": {
+      "baseId": "b1"
+     },
+     "c2": {
+      "baseId": "b1"
+     },
+     "elite": {
+      "baseId": "b1",
+      "isGolden": true
+     },
+     "o1": {
+      "baseId": "b2"
+     },
+     "o2": {
+      "baseId": "b2"
+     },
+     "e2": {
+      "baseId": "b2",
+      "isGolden": true
+     }
+    }
+   }
+  }
+ ]
+}

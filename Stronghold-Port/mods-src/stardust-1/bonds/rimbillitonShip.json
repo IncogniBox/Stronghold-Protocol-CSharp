@@ -1,0 +1,157 @@
+{
+  "id": "rimbillitonShip",
+  "iconFile": "rimbillitonShip.png",
+  "members": {
+    "mode": "explicit",
+    "ids": [
+      "chess_x_stardust_4183mortis_a",
+      "chess_x_stardust_340shwaz_a",
+      "chess_x_stardust_1015aglna2_a",
+      "chess_x_stardust_4235thumpy_a",
+      "chess_x_stardust_4117ray_a",
+      "chess_x_stardust_230savage_a",
+      "chess_x_stardust_449glider_a",
+      "chess_char_1_13_a",
+      "chess_char_5_26_a",
+      "chess_x_stardust_1021kroos2_a"
+    ]
+  },
+  "bond": {
+    "bondId": "rimbillitonShip",
+    "name": "雷姆必拓",
+    "identifier": 27,
+    "isCore": true,
+    "bondType": "SEASON",
+    "bondOrder": 2,
+    "powerIdList": [],
+    "iconId": "icon_rimbillitonShip",
+    "activeCount": 3,
+    "thresholds": [
+      3,
+      6
+    ],
+    "maxCount": null,
+    "thresholdTemplate": "count_threshold_upward",
+    "countMode": "BOARD",
+    "countsHand": false,
+    "countsGoldenOnly": false,
+    "activeType": "BATTLE",
+    "isActiveInDeck": false,
+    "noStack": false,
+    "weight": 10,
+    "maxInactiveBondCount": -1,
+    "layerMilestones": [],
+    "phaseType": "PEOPLE_COUNT",
+    "phaseCounts": [
+      3,
+      6
+    ],
+    "desc": "【雷姆必拓】干员生命值提升（受层数影响）\n最后上场的1名【雷姆必拓】干员获得“开拓心”（“开拓心”效果：受到的伤害降低（受层数影响））\n<在场6名不同【雷姆必拓】干员>【雷姆必拓】干员每5秒获得1层护盾（至多叠加2层），【雷姆必拓】干员持有护盾时使下次攻击对目标额外造成1次等同于自身生命上限150%的物理伤害（每5秒至多触发1次）；护盾被消耗时对自身周围八格范围内的敌人造成1次等同于自身生命上限100%的法术伤害并眩晕2秒",
+    "descRaw": "【雷姆必拓】干员<@ba.vup>生命值</>提升<@autochess.gray>（受层数影响）</>\n最后上场的<@ba.vup>1</>名【雷姆必拓】干员获得<@ba.vup>“开拓心”</>（“开拓心”效果：受到的伤害<@ba.vup>降低</><@autochess.gray>（受层数影响）</>）\n<在场<@autochess.dgreen>6</>名不同【雷姆必拓】干员>【雷姆必拓】干员每<@autochess.dgreen>5</>秒获得<@ba.vup>1</>层护盾（至多叠加<@ba.vup>2</>层），【雷姆必拓】干员持有护盾时使下次攻击对目标额外造成<@ba.vup>1</>次等同于自身生命上限<@ba.vup>150%</>的物理伤害（每<@autochess.dgreen>5</>秒至多触发<@ba.vup>1</>次）；护盾被消耗时对自身周围<@ba.vup>八</>格范围内的敌人造成<@ba.vup>1</>次等同于自身生命上限<@ba.vup>100%</>的法术伤害并眩晕<@autochess.dgreen>2</>秒",
+    "effectId": "bondeffect_rimbilliton",
+    "effectName": "雷姆必拓",
+    "effectDesc": "【雷姆必拓】干员生命值+{0:0.0%}（受层数影响）\n最后上场的1名【雷姆必拓】干员获得“开拓心”（受到的伤害-{1:0.0%}（受层数影响））\n<在场6名不同【雷姆必拓】干员>每5秒获得1层护盾（至多2层），持有护盾时下次攻击额外造成等同于自身生命上限150%的物理伤害（每5秒至多触发1次）；护盾被消耗时对周围八格敌人造成等同于自身生命上限100%的法术伤害并眩晕2秒",
+    "effectDescRaw": "【雷姆必拓】干员生命值<@ba.vup>+{0:0.0%}</><@ba.acrem>（受层数影响）</>\n最后上场的<@autochess.dgreen>1</>名【雷姆必拓】干员获得<@ba.vup>“开拓心”</><@autochess.gray>（受到的伤害-{1:0.0%}（受层数影响））</>\n<在场<@autochess.dgreen>6</>名不同【雷姆必拓】干员>每<@autochess.dgreen>5</>秒获得<@autochess.dgreen>1</>层护盾（至多<@autochess.dgreen>2</>层），持有护盾时下次攻击额外造成等同于自身生命上限<@ba.vup>150%</>的物理伤害（每<@autochess.dgreen>5</>秒至多触发<@autochess.dgreen>1</>次）；护盾被消耗时对周围<@autochess.dgreen>八</>格敌人造成等同于自身生命上限<@ba.vup>100%</>的法术伤害并眩晕<@autochess.dgreen>2</>秒",
+    "effectDescParams": [
+      {
+        "index": 0,
+        "format": "0.#%",
+        "base": "hp_base",
+        "perStack": "hp_per_stack"
+      },
+      {
+        "index": 1,
+        "format": "0.#%",
+        "base": "dr_base",
+        "perStack": "dr_per_stack"
+      }
+    ],
+    "bb": {
+      "hp_base": 0.25,
+      "hp_per_stack": 0.01,
+      "dr_base": 0.05,
+      "dr_per_stack": 0.001,
+      "shield_every": 5,
+      "shield_max": 2,
+      "shield_hit_scale": 1.5,
+      "shield_burst_scale": 1,
+      "shield_stun": 2
+    },
+    "bbStr": {
+      "key": "stardust_bond_eff_rimbilliton"
+    },
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "bb": {
+          "hp_base": 0.25,
+          "hp_per_stack": 0.01,
+          "dr_base": 0.05,
+          "dr_per_stack": 0.001,
+          "shield_every": 5,
+          "shield_max": 2,
+          "shield_hit_scale": 1.5,
+          "shield_burst_scale": 1,
+          "shield_stun": 2
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_rimbilliton"
+        }
+      }
+    ],
+    "baseParams": [],
+    "perStackParams": [],
+    "members": [],
+    "visibleMembers": [],
+    "spec": {
+      "source": "新增盟约文档 1",
+      "tiers": [
+        {
+          "need": "3 distinct",
+          "effect": "雷姆必拓 members maxHP x(1 + 0.25 + 0.01*L); the last deployed member gets 开拓心: damage taken x(1 - (0.05 + 0.001*L))"
+        },
+        {
+          "need": "6 distinct",
+          "effect": "Additionally shields and shield-consumption burst (deferred to a later batch)"
+        }
+      ]
+    }
+  },
+  "effect": {
+    "effectId": "bondeffect_rimbilliton",
+    "effectType": "BOND",
+    "name": "雷姆必拓",
+    "desc": "【雷姆必拓】干员生命值提升（受层数影响）\n最后上场的1名【雷姆必拓】干员获得“开拓心”（“开拓心”效果：受到的伤害降低（受层数影响））\n<在场6名不同【雷姆必拓】干员>【雷姆必拓】干员每5秒获得1层护盾（至多叠加2层），【雷姆必拓】干员持有护盾时使下次攻击对目标额外造成1次等同于自身生命上限150%的物理伤害（每5秒至多触发1次）；护盾被消耗时对自身周围八格范围内的敌人造成1次等同于自身生命上限100%的法术伤害并眩晕2秒",
+    "descRaw": "【雷姆必拓】干员<@ba.vup>生命值</>提升<@autochess.gray>（受层数影响）</>\n最后上场的<@ba.vup>1</>名【雷姆必拓】干员获得<@ba.vup>“开拓心”</>（“开拓心”效果：受到的伤害<@ba.vup>降低</><@autochess.gray>（受层数影响）</>）\n<在场<@autochess.dgreen>6</>名不同【雷姆必拓】干员>【雷姆必拓】干员每<@autochess.dgreen>5</>秒获得<@ba.vup>1</>层护盾（至多叠加<@ba.vup>2</>层），【雷姆必拓】干员持有护盾时使下次攻击对目标额外造成<@ba.vup>1</>次等同于自身生命上限<@ba.vup>150%</>的物理伤害（每<@autochess.dgreen>5</>秒至多触发<@ba.vup>1</>次）；护盾被消耗时对自身周围<@ba.vup>八</>格范围内的敌人造成<@ba.vup>1</>次等同于自身生命上限<@ba.vup>100%</>的法术伤害并眩晕<@autochess.dgreen>2</>秒",
+    "phaseType": "PEOPLE_COUNT",
+    "phaseCounts": [
+      3,
+      6
+    ],
+    "counterType": "NONE",
+    "continuedRound": -1,
+    "decoIconId": null,
+    "enemyPrice": 0,
+    "buffs": [
+      {
+        "key": "env_gbuff_new",
+        "countType": "NONE",
+        "bb": {
+          "hp_base": 0.25,
+          "hp_per_stack": 0.01,
+          "dr_base": 0.05,
+          "dr_per_stack": 0.001
+        },
+        "bbStr": {
+          "key": "stardust_bond_eff_rimbilliton"
+        }
+      }
+    ],
+    "params": {
+      "hp_base": 0.25,
+      "hp_per_stack": 0.01,
+      "dr_base": 0.05,
+      "dr_per_stack": 0.001
+    }
+  }
+}

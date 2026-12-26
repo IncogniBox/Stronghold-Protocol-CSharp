@@ -1,0 +1,146 @@
+{
+ "checks": [
+  {
+   "name": "panelwraps",
+   "spec": {
+    "shouldCases": [
+     {
+      "wraps": 0,
+      "linked": false
+     },
+     {
+      "wraps": 1,
+      "linked": false
+     },
+     {
+      "wraps": 2,
+      "linked": true
+     }
+    ],
+    "decideCases": [
+     {
+      "importFailed": false,
+      "error": "",
+      "wrap": true,
+      "mount": true,
+      "def": false
+     },
+     {
+      "importFailed": false,
+      "error": "",
+      "wrap": true,
+      "mount": false,
+      "def": true
+     },
+     {
+      "importFailed": false,
+      "error": "",
+      "wrap": true,
+      "mount": false,
+      "def": false
+     },
+     {
+      "importFailed": false,
+      "error": "",
+      "wrap": false,
+      "mount": true,
+      "def": true
+     },
+     {
+      "importFailed": true,
+      "error": "boom",
+      "wrap": true,
+      "mount": true,
+      "def": false
+     }
+    ],
+    "chainCases": [
+     {
+      "panels": [
+       {
+        "key": "p/a"
+       }
+      ],
+      "links": {
+       "p/a": [
+        [
+         "game.bondStrip",
+         "a"
+        ]
+       ]
+      }
+     },
+     {
+      "panels": [
+       {
+        "key": "p/a"
+       },
+       {
+        "key": "p/b"
+       }
+      ],
+      "links": {
+       "p/a": [
+        [
+         "game.bondStrip",
+         "a1"
+        ],
+        [
+         "sweep.bonds",
+         "a2"
+        ]
+       ],
+       "p/b": [
+        [
+         "game.bondStrip",
+         "b1"
+        ]
+       ]
+      }
+     },
+     {
+      "panels": [
+       {
+        "key": "p/a"
+       },
+       {
+        "key": "p/b"
+       },
+       {
+        "key": "p/c"
+       }
+      ],
+      "links": {
+       "p/b": [
+        [
+         "game.hud.topBar",
+         "b"
+        ]
+       ]
+      }
+     },
+     {
+      "panels": [
+       {
+        "key": "p/a"
+       }
+      ],
+      "links": {}
+     },
+     {
+      "panels": [],
+      "links": {
+       "p/a": [
+        [
+         "game.bondStrip",
+         "a"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "out": "{\"chains\":[{\"byComponent\":{\"game.bondStrip\":[\"a\"]},\"links\":0x3ff0000000000000},{\"byComponent\":{\"game.bondStrip\":[\"a1\",\"b1\"],\"sweep.bonds\":[\"a2\"]},\"links\":0x4008000000000000},{\"byComponent\":{\"game.hud.topBar\":[\"b\"]},\"links\":0x3ff0000000000000},{\"byComponent\":{},\"links\":0x0000000000000000},{\"byComponent\":{},\"links\":0x0000000000000000}],\"decide\":[{\"action\":\"Register\",\"code\":null,\"detail\":null,\"mountExport\":true},{\"action\":\"Register\",\"code\":null,\"detail\":null,\"mountExport\":true},{\"action\":\"Register\",\"code\":null,\"detail\":null,\"mountExport\":false},{\"action\":\"RefuseNoExport\",\"code\":\"CLIENT_WRAP_NO_EXPORT\",\"detail\":\"panel \\\"p/a\\\" declares wraps but /w/a.js exports no wrap(ctx) — a rewrite that cannot be used drops the whole panel (its slot is not mounted either)\",\"mountExport\":false},{\"action\":\"RefuseImport\",\"code\":\"CLIENT_PANEL_IMPORT_FAILED\",\"detail\":\"panel \\\"p/a\\\" failed to import /w/a.js: boom\",\"mountExport\":false}],\"should\":[false,true,false]}"
+  }
+ ]
+}

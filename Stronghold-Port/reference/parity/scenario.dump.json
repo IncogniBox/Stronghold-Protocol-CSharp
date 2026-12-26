@@ -1,0 +1,4251 @@
+{
+ "checks": [
+  {
+   "name": "scenario",
+   "spec": {
+    "constants": {
+     "SCENARIO_VERSION": 1,
+     "SCENARIO_BYTES": 524288,
+     "LAST_SCENARIO": "sp.studio.console.v1",
+     "SPEEDS": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      8
+     ]
+    },
+    "EMPTY_PLAYER": {
+     "units": [],
+     "bonds": {},
+     "bandId": null,
+     "choices": [],
+     "deviceOverrides": {},
+     "handUnits": 0
+    },
+    "NEW_SCENARIO": {
+     "v": 1,
+     "name": "",
+     "stageId": "act1autochess_m01",
+     "kind": "normal",
+     "modeId": "mode_single_normal",
+     "round": 1,
+     "seed": 1,
+     "seconds": 240,
+     "waveId": null,
+     "bossId": null,
+     "enemyMode": "official",
+     "enemies": [],
+     "bounties": [],
+     "players": [
+      {
+       "units": [],
+       "bonds": {},
+       "bandId": null,
+       "choices": [],
+       "deviceOverrides": {},
+       "handUnits": 0
+      }
+     ],
+     "flags": {}
+    },
+    "clones": [
+     {
+      "v": null,
+      "out": {
+       "ok": true,
+       "value": null
+      }
+     },
+     {
+      "v": 1,
+      "out": {
+       "ok": true,
+       "value": 1
+      }
+     },
+     {
+      "v": "x",
+      "out": {
+       "ok": true,
+       "value": "x"
+      }
+     },
+     {
+      "v": [],
+      "out": {
+       "ok": true,
+       "value": []
+      }
+     },
+     {
+      "v": {},
+      "out": {
+       "ok": true,
+       "value": {}
+      }
+     },
+     {
+      "v": {
+       "a": 1,
+       "b": [
+        1,
+        2,
+        {
+         "c": "d"
+        }
+       ],
+       "e": {
+        "f": null
+       }
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "a": 1,
+        "b": [
+         1,
+         2,
+         {
+          "c": "d"
+         }
+        ],
+        "e": {
+         "f": null
+        }
+       }
+      }
+     }
+    ],
+    "devices": [
+     {
+      "name": "null-stage",
+      "stage": null,
+      "scenario": {
+       "kind": "normal",
+       "players": [
+        {}
+       ]
+      },
+      "side": 1,
+      "out": {
+       "ok": true,
+       "value": []
+      }
+     },
+     {
+      "name": "no-devices",
+      "stage": {},
+      "scenario": {
+       "kind": "normal",
+       "players": [
+        {},
+        {}
+       ]
+      },
+      "side": 1,
+      "out": {
+       "ok": true,
+       "value": []
+      }
+     },
+     {
+      "name": "normal",
+      "stage": {
+       "devices": [
+        {
+         "alias": "a",
+         "pos": [
+          7,
+          11
+         ]
+        },
+        {
+         "alias": "b",
+         "pos": [
+          7,
+          10
+         ]
+        },
+        {
+         "alias": "",
+         "pos": [
+          8,
+          11
+         ]
+        },
+        {
+         "pos": [
+          8,
+          11
+         ]
+        },
+        {
+         "alias": "c",
+         "pos": [
+          6,
+          11
+         ]
+        },
+        {
+         "alias": "d",
+         "pos": [
+          13,
+          11
+         ]
+        },
+        {
+         "alias": "e",
+         "pos": [
+          12,
+          2
+         ]
+        }
+       ]
+      },
+      "scenario": {
+       "kind": "normal",
+       "players": [
+        {},
+        {}
+       ]
+      },
+      "side": 1,
+      "out": {
+       "ok": true,
+       "value": [
+        {
+         "alias": "a",
+         "pos": [
+          7,
+          11
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "normal-side2",
+      "stage": {
+       "devices": [
+        {
+         "alias": "a",
+         "pos": [
+          7,
+          11
+         ]
+        },
+        {
+         "alias": "b",
+         "pos": [
+          7,
+          10
+         ]
+        },
+        {
+         "alias": "c",
+         "pos": [
+          8,
+          3
+         ]
+        }
+       ]
+      },
+      "scenario": {
+       "kind": "normal",
+       "players": [
+        {},
+        {}
+       ]
+      },
+      "side": 2,
+      "out": {
+       "ok": true,
+       "value": [
+        {
+         "alias": "b",
+         "pos": [
+          7,
+          10
+         ]
+        },
+        {
+         "alias": "c",
+         "pos": [
+          8,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "boss-solo",
+      "stage": {
+       "devices": [
+        {
+         "alias": "a",
+         "pos": [
+          5,
+          11
+         ]
+        },
+        {
+         "alias": "b",
+         "pos": [
+          5,
+          3
+         ]
+        },
+        {
+         "alias": "c",
+         "pos": [
+          6,
+          11
+         ]
+        }
+       ]
+      },
+      "scenario": {
+       "kind": "boss",
+       "players": [
+        {}
+       ]
+      },
+      "side": 2,
+      "out": {
+       "ok": true,
+       "value": [
+        {
+         "alias": "a",
+         "pos": [
+          5,
+          11
+         ]
+        },
+        {
+         "alias": "b",
+         "pos": [
+          5,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "hidden-two",
+      "stage": {
+       "devices": [
+        {
+         "alias": "a",
+         "pos": [
+          5,
+          11
+         ]
+        },
+        {
+         "alias": "b",
+         "pos": [
+          5,
+          10
+         ]
+        },
+        {
+         "alias": "c",
+         "pos": [
+          4,
+          10
+         ]
+        }
+       ]
+      },
+      "scenario": {
+       "kind": "hidden",
+       "players": [
+        {},
+        {}
+       ]
+      },
+      "side": 2,
+      "out": {
+       "ok": true,
+       "value": [
+        {
+         "alias": "b",
+         "pos": [
+          5,
+          10
+         ]
+        },
+        {
+         "alias": "c",
+         "pos": [
+          4,
+          10
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "boss-side1-two",
+      "stage": {
+       "devices": [
+        {
+         "alias": "a",
+         "pos": [
+          5,
+          11
+         ]
+        },
+        {
+         "alias": "b",
+         "pos": [
+          5,
+          10
+         ]
+        }
+       ]
+      },
+      "scenario": {
+       "kind": "boss",
+       "players": [
+        {},
+        {}
+       ]
+      },
+      "side": 1,
+      "out": {
+       "ok": true,
+       "value": [
+        {
+         "alias": "a",
+         "pos": [
+          5,
+          11
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "helpers": [
+     {
+      "fn": "object",
+      "args": null,
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "object",
+       "message": "p: object"
+      }
+     },
+     {
+      "fn": "object",
+      "args": "x",
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "object",
+       "message": "p: object"
+      }
+     },
+     {
+      "fn": "object",
+      "args": [],
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "object",
+       "message": "p: object"
+      }
+     },
+     {
+      "fn": "object",
+      "args": {},
+      "out": {
+       "ok": true,
+       "value": {}
+      }
+     },
+     {
+      "fn": "object",
+      "args": {
+       "constructor": 1
+      },
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "key",
+       "message": "p: key"
+      }
+     },
+     {
+      "fn": "keys",
+      "args": [
+       {
+        "a": 1
+       },
+       [
+        "a"
+       ]
+      ],
+      "out": {
+       "ok": true
+      }
+     },
+     {
+      "fn": "keys",
+      "args": [
+       {
+        "a": 1,
+        "b": 2
+       },
+       [
+        "a"
+       ]
+      ],
+      "out": {
+       "ok": false,
+       "path": "p.b",
+       "reason": "unsupported",
+       "message": "p.b: unsupported"
+      }
+     },
+     {
+      "fn": "keys",
+      "args": [
+       null,
+       []
+      ],
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "object",
+       "message": "p: object"
+      }
+     },
+     {
+      "fn": "number",
+      "args": [
+       1,
+       0,
+       2
+      ],
+      "out": {
+       "ok": true,
+       "value": 1
+      }
+     },
+     {
+      "fn": "number",
+      "args": [
+       3,
+       0,
+       2
+      ],
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "number",
+       "message": "p: number"
+      }
+     },
+     {
+      "fn": "number",
+      "args": [
+       1.5,
+       0,
+       2
+      ],
+      "out": {
+       "ok": true,
+       "value": 1.5
+      }
+     },
+     {
+      "fn": "number",
+      "args": [
+       "1",
+       0,
+       2
+      ],
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "number",
+       "message": "p: number"
+      }
+     },
+     {
+      "fn": "array",
+      "args": [
+       [
+        1,
+        2
+       ],
+       2
+      ],
+      "out": {
+       "ok": true,
+       "value": [
+        1,
+        2
+       ]
+      }
+     },
+     {
+      "fn": "array",
+      "args": [
+       [
+        1,
+        2,
+        3
+       ],
+       2
+      ],
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "array",
+       "message": "p: array"
+      }
+     },
+     {
+      "fn": "array",
+      "args": [
+       "x",
+       2
+      ],
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "array",
+       "message": "p: array"
+      }
+     },
+     {
+      "fn": "oneOf",
+      "args": [
+       "a",
+       [
+        "a",
+        "b"
+       ]
+      ],
+      "out": {
+       "ok": true,
+       "value": "a"
+      }
+     },
+     {
+      "fn": "oneOf",
+      "args": [
+       "c",
+       [
+        "a"
+       ]
+      ],
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "value",
+       "message": "p: value"
+      }
+     },
+     {
+      "fn": "identifier",
+      "args": "abc_-9",
+      "out": {
+       "ok": true,
+       "value": "abc_-9"
+      }
+     },
+     {
+      "fn": "identifier",
+      "args": "",
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "id",
+       "message": "p: id"
+      }
+     },
+     {
+      "fn": "identifier",
+      "args": "a b",
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "id",
+       "message": "p: id"
+      }
+     },
+     {
+      "fn": "identifier",
+      "args": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "id",
+       "message": "p: id"
+      }
+     },
+     {
+      "fn": "bool",
+      "args": true,
+      "out": {
+       "ok": true,
+       "value": true
+      }
+     },
+     {
+      "fn": "bool",
+      "args": 0,
+      "out": {
+       "ok": false,
+       "path": "p",
+       "reason": "boolean",
+       "message": "p: boolean"
+      }
+     }
+    ],
+    "shapes": [
+     {
+      "name": "ok",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "not-object",
+      "s": "x",
+      "out": {
+       "ok": false,
+       "path": "scenario",
+       "reason": "object",
+       "message": "scenario: object"
+      }
+     },
+     {
+      "name": "extra-key",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {},
+       "extra": 1
+      },
+      "out": {
+       "ok": false,
+       "path": "scenario.extra",
+       "reason": "unsupported",
+       "message": "scenario.extra: unsupported"
+      }
+     },
+     {
+      "name": "bad-version",
+      "s": {
+       "v": 2,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "v",
+       "reason": "version",
+       "message": "v: version"
+      }
+     },
+     {
+      "name": "name-long",
+      "s": {
+       "v": 1,
+       "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "name",
+       "reason": "size",
+       "message": "name: size"
+      }
+     },
+     {
+      "name": "name-not-string",
+      "s": {
+       "v": 1,
+       "name": 5,
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "name",
+       "reason": "size",
+       "message": "name: size"
+      }
+     },
+     {
+      "name": "bad-stageId",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "bad id",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "stageId",
+       "reason": "id",
+       "message": "stageId: id"
+      }
+     },
+     {
+      "name": "bad-modeId",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "modeId",
+       "reason": "id",
+       "message": "modeId: id"
+      }
+     },
+     {
+      "name": "bad-kind",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "x",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "kind",
+       "reason": "value",
+       "message": "kind: value"
+      }
+     },
+     {
+      "name": "bad-enemyMode",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "x",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "enemyMode",
+       "reason": "value",
+       "message": "enemyMode: value"
+      }
+     },
+     {
+      "name": "round",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 16,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "round",
+       "reason": "number",
+       "message": "round: number"
+      }
+     },
+     {
+      "name": "seed",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 4294967296,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "seed",
+       "reason": "number",
+       "message": "seed: number"
+      }
+     },
+     {
+      "name": "seconds",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 1201,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "seconds",
+       "reason": "number",
+       "message": "seconds: number"
+      }
+     },
+     {
+      "name": "waveId",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": "bad id",
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "waveId",
+       "reason": "id",
+       "message": "waveId: id"
+      }
+     },
+     {
+      "name": "waveId-null",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "bossId",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": 5,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "bossId",
+       "reason": "id",
+       "message": "bossId: id"
+      }
+     },
+     {
+      "name": "players-too-many",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        },
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players",
+       "reason": "array",
+       "message": "players: array"
+      }
+     },
+     {
+      "name": "players-unite-two",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "unite",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        },
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "unite",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         },
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "players-empty",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players",
+       "reason": "empty",
+       "message": "players: empty"
+      }
+     },
+     {
+      "name": "player-extra",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0,
+         "extra": 1
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].extra",
+       "reason": "unsupported",
+       "message": "players[0].extra: unsupported"
+      }
+     },
+     {
+      "name": "handUnits",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 16
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].handUnits",
+       "reason": "number",
+       "message": "players[0].handUnits: number"
+      }
+     },
+     {
+      "name": "facts",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0,
+         "facts": {
+          "shopLevel": 6,
+          "funds": 9999,
+          "handChess": 0,
+          "extraBands": [
+           "a",
+           "b"
+          ],
+          "roundStats": {
+           "refreshes": 1,
+           "buys": 2,
+           "sells": 3,
+           "spent": 4,
+           "gainedChess": 5,
+           "arts": 6
+          }
+         }
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0,
+          "facts": {
+           "shopLevel": 6,
+           "funds": 9999,
+           "handChess": 0,
+           "extraBands": [
+            "a",
+            "b"
+           ],
+           "roundStats": {
+            "refreshes": 1,
+            "buys": 2,
+            "sells": 3,
+            "spent": 4,
+            "gainedChess": 5,
+            "arts": 6
+           }
+          }
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "facts-shopLevel",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0,
+         "facts": {
+          "shopLevel": 7
+         }
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "facts.shopLevel",
+       "reason": "number",
+       "message": "facts.shopLevel: number"
+      }
+     },
+     {
+      "name": "facts-funds",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0,
+         "facts": {
+          "funds": -1
+         }
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "facts.funds",
+       "reason": "number",
+       "message": "facts.funds: number"
+      }
+     },
+     {
+      "name": "facts-handChess",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 2,
+         "facts": {
+          "handChess": 3
+         }
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "facts.handChess",
+       "reason": "number",
+       "message": "facts.handChess: number"
+      }
+     },
+     {
+      "name": "facts-extraBands",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0,
+         "facts": {
+          "extraBands": [
+           "a",
+           "a",
+           "a",
+           "a",
+           "a"
+          ]
+         }
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "facts.extraBands",
+       "reason": "array",
+       "message": "facts.extraBands: array"
+      }
+     },
+     {
+      "name": "facts-roundStats",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0,
+         "facts": {
+          "roundStats": {
+           "refreshes": -1
+          }
+         }
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "facts.roundStats.refreshes",
+       "reason": "number",
+       "message": "facts.roundStats.refreshes: number"
+      }
+     },
+     {
+      "name": "facts-extra",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0,
+         "facts": {
+          "x": 1
+         }
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].facts.x",
+       "reason": "unsupported",
+       "message": "players[0].facts.x: unsupported"
+      }
+     },
+     {
+      "name": "bandId",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": "bad id",
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].bandId",
+       "reason": "id",
+       "message": "players[0].bandId: id"
+      }
+     },
+     {
+      "name": "bonds",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {
+          "b1": {
+           "tier": 1,
+           "layers": 2
+          }
+         },
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {
+           "b1": {
+            "tier": 1,
+            "layers": 2
+           }
+          },
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "bonds-too-many",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {
+          "b0": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b1": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b2": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b3": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b4": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b5": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b6": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b7": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b8": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b9": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b10": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b11": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b12": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b13": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b14": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b15": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b16": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b17": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b18": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b19": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b20": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b21": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b22": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b23": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b24": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b25": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b26": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b27": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b28": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b29": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b30": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b31": {
+           "tier": 0,
+           "layers": 0
+          },
+          "b32": {
+           "tier": 0,
+           "layers": 0
+          }
+         },
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0]",
+       "reason": "size",
+       "message": "players[0]: size"
+      }
+     },
+     {
+      "name": "bonds-bad-id",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {
+          "bad id": {
+           "tier": 0,
+           "layers": 0
+          }
+         },
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].bonds",
+       "reason": "id",
+       "message": "players[0].bonds: id"
+      }
+     },
+     {
+      "name": "bonds-bad-tier",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {
+          "b": {
+           "tier": 11,
+           "layers": 0
+          }
+         },
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].bonds.b.tier",
+       "reason": "number",
+       "message": "players[0].bonds.b.tier: number"
+      }
+     },
+     {
+      "name": "bonds-extra",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {
+          "b": {
+           "tier": 0,
+           "layers": 0,
+           "x": 1
+          }
+         },
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].bonds.b.x",
+       "reason": "unsupported",
+       "message": "players[0].bonds.b.x: unsupported"
+      }
+     },
+     {
+      "name": "overrides",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {
+          "a": true,
+          "b": false
+         },
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {
+           "a": true,
+           "b": false
+          },
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "overrides-not-bool",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {
+          "a": 1
+         },
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].deviceOverrides.a",
+       "reason": "boolean",
+       "message": "players[0].deviceOverrides.a: boolean"
+      }
+     },
+     {
+      "name": "overrides-long",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": true
+         },
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].deviceOverrides",
+       "reason": "size",
+       "message": "players[0].deviceOverrides: size"
+      }
+     },
+     {
+      "name": "choices",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [
+          "c1",
+          "c2"
+         ],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [
+           "c1",
+           "c2"
+          ],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "choices-too-many",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c",
+          "c"
+         ],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].choices",
+       "reason": "array",
+       "message": "players[0].choices: array"
+      }
+     },
+     {
+      "name": "choices-bad",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [
+          "bad id"
+         ],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].choices",
+       "reason": "id",
+       "message": "players[0].choices: id"
+      }
+     },
+     {
+      "name": "unit-chess",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c1",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": [
+            "i1"
+           ],
+           "skillIndex": 0,
+           "moduleId": "m",
+           "potential": 1,
+           "cultivate": 0,
+           "standIn": true,
+           "diy": {
+            "charId": "c",
+            "skillIndex": 1,
+            "uniEquipId": "e"
+           },
+           "carryState": {
+            "hpPct": 0.5,
+            "sp": 10,
+            "down": false
+           }
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [
+           {
+            "uid": 1,
+            "kind": "chess",
+            "chessId": "c1",
+            "row": 9,
+            "col": 2,
+            "dir": "UP",
+            "items": [
+             "i1"
+            ],
+            "skillIndex": 0,
+            "moduleId": "m",
+            "potential": 1,
+            "cultivate": 0,
+            "standIn": true,
+            "diy": {
+             "charId": "c",
+             "skillIndex": 1,
+             "uniEquipId": "e"
+            },
+            "carryState": {
+             "hpPct": 0.5,
+             "sp": 10,
+             "down": false
+            }
+           }
+          ],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "unit-token",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 2,
+           "kind": "token",
+           "tokenId": "t1",
+           "ownerUid": 1,
+           "row": 10,
+           "col": 3,
+           "dir": "LEFT"
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [
+           {
+            "uid": 2,
+            "kind": "token",
+            "tokenId": "t1",
+            "ownerUid": 1,
+            "row": 10,
+            "col": 3,
+            "dir": "LEFT"
+           }
+          ],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "unit-extra",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": [],
+           "x": 1
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "players[0].unit.x",
+       "reason": "unsupported",
+       "message": "players[0].unit.x: unsupported"
+      }
+     },
+     {
+      "name": "unit-uid",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 0,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": []
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "uid",
+       "reason": "number",
+       "message": "uid: number"
+      }
+     },
+     {
+      "name": "unit-dup",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": []
+          },
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "d",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": []
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "uid",
+       "reason": "duplicate",
+       "message": "uid: duplicate"
+      }
+     },
+     {
+      "name": "unit-kind",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "x",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": []
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.kind",
+       "reason": "value",
+       "message": "unit.kind: value"
+      }
+     },
+     {
+      "name": "unit-row",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 13,
+           "col": 2,
+           "dir": "UP",
+           "items": []
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.row",
+       "reason": "number",
+       "message": "unit.row: number"
+      }
+     },
+     {
+      "name": "unit-dir",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "X",
+           "items": []
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.dir",
+       "reason": "value",
+       "message": "unit.dir: value"
+      }
+     },
+     {
+      "name": "unit-token-missing",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "token",
+           "row": 9,
+           "col": 2,
+           "dir": "UP"
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.tokenId",
+       "reason": "id",
+       "message": "unit.tokenId: id"
+      }
+     },
+     {
+      "name": "unit-token-chess",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "token",
+           "tokenId": "t",
+           "ownerUid": 1,
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "chessId": "c"
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.chessId",
+       "reason": "unsupported",
+       "message": "unit.chessId: unsupported"
+      }
+     },
+     {
+      "name": "unit-chess-token",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "tokenId": "t",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": []
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit",
+       "reason": "unsupported",
+       "message": "unit: unsupported"
+      }
+     },
+     {
+      "name": "unit-items",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": [
+            "a",
+            "b",
+            "c"
+           ]
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.items",
+       "reason": "array",
+       "message": "unit.items: array"
+      }
+     },
+     {
+      "name": "unit-skillIndex",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": [],
+           "skillIndex": 10
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.skillIndex",
+       "reason": "number",
+       "message": "unit.skillIndex: number"
+      }
+     },
+     {
+      "name": "unit-standIn",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": [],
+           "standIn": false
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.standIn",
+       "reason": "value",
+       "message": "unit.standIn: value"
+      }
+     },
+     {
+      "name": "unit-diy",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": [],
+           "diy": {
+            "charId": "c",
+            "extra": 1
+           }
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.diy.extra",
+       "reason": "unsupported",
+       "message": "unit.diy.extra: unsupported"
+      }
+     },
+     {
+      "name": "unit-diy-skill",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": [],
+           "diy": {
+            "charId": "c",
+            "skillIndex": 10
+           }
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.diy.skillIndex",
+       "reason": "number",
+       "message": "unit.diy.skillIndex: number"
+      }
+     },
+     {
+      "name": "unit-carry",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": [],
+           "carryState": {
+            "hpPct": 2
+           }
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.carryState.hpPct",
+       "reason": "number",
+       "message": "unit.carryState.hpPct: number"
+      }
+     },
+     {
+      "name": "unit-carry-extra",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [
+          {
+           "uid": 1,
+           "kind": "chess",
+           "chessId": "c",
+           "row": 9,
+           "col": 2,
+           "dir": "UP",
+           "items": [],
+           "carryState": {
+            "x": 1
+           }
+          }
+         ],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "unit.carryState.x",
+       "reason": "unsupported",
+       "message": "unit.carryState.x: unsupported"
+      }
+     },
+     {
+      "name": "enemies",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [
+        {
+         "enemyKey": "e",
+         "count": 2,
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0
+        }
+       ],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [
+         {
+          "enemyKey": "e",
+          "count": 2,
+          "routeIndex": 0,
+          "time": 0,
+          "interval": 0
+         }
+        ],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "enemies-extra",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [
+        {
+         "enemyKey": "e",
+         "count": 1,
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0,
+         "x": 1
+        }
+       ],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "enemy.x",
+       "reason": "unsupported",
+       "message": "enemy.x: unsupported"
+      }
+     },
+     {
+      "name": "enemies-count",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [
+        {
+         "enemyKey": "e",
+         "count": 101,
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0
+        }
+       ],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "enemy.count",
+       "reason": "number",
+       "message": "enemy.count: number"
+      }
+     },
+     {
+      "name": "enemies-total",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [
+        {
+         "enemyKey": "e",
+         "count": 100,
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0
+        },
+        {
+         "enemyKey": "e",
+         "count": 100,
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0
+        },
+        {
+         "enemyKey": "e",
+         "count": 100,
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0
+        },
+        {
+         "enemyKey": "e",
+         "count": 100,
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0
+        },
+        {
+         "enemyKey": "e",
+         "count": 100,
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0
+        },
+        {
+         "enemyKey": "e",
+         "count": 100,
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0
+        }
+       ],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "enemies",
+       "reason": "size",
+       "message": "enemies: size"
+      }
+     },
+     {
+      "name": "bounties",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [
+        "b1"
+       ],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [
+         "b1"
+        ],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "bounties-bad",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [
+        "bad id"
+       ],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": false,
+       "path": "bounties",
+       "reason": "id",
+       "message": "bounties: id"
+      }
+     },
+     {
+      "name": "flags",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {
+        "dpInit": 1,
+        "dpPerSec": 2,
+        "dpMax": 3,
+        "layerGainsEnabled": true,
+        "startOpCooldown": 120
+       }
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {
+         "dpInit": 1,
+         "dpPerSec": 2,
+         "dpMax": 3,
+         "layerGainsEnabled": true,
+         "startOpCooldown": 120
+        }
+       }
+      }
+     },
+     {
+      "name": "flags-bad",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {
+        "dpInit": 100
+       }
+      },
+      "out": {
+       "ok": false,
+       "path": "flags.dpInit",
+       "reason": "number",
+       "message": "flags.dpInit: number"
+      }
+     },
+     {
+      "name": "flags-bool",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {
+        "layerGainsEnabled": 1
+       }
+      },
+      "out": {
+       "ok": false,
+       "path": "flags.layerGainsEnabled",
+       "reason": "boolean",
+       "message": "flags.layerGainsEnabled: boolean"
+      }
+     },
+     {
+      "name": "flags-extra",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {
+        "x": 1
+       }
+      },
+      "out": {
+       "ok": false,
+       "path": "flags.x",
+       "reason": "unsupported",
+       "message": "flags.x: unsupported"
+      }
+     },
+     {
+      "name": "enemyMode-custom",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "normal",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "custom",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "custom",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "name": "boss-kind",
+      "s": {
+       "v": 1,
+       "name": "",
+       "stageId": "act1autochess_m01",
+       "kind": "boss",
+       "modeId": "mode_single_normal",
+       "round": 1,
+       "seed": 1,
+       "seconds": 240,
+       "waveId": null,
+       "bossId": null,
+       "enemyMode": "official",
+       "enemies": [],
+       "bounties": [],
+       "players": [
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        },
+        {
+         "units": [],
+         "bonds": {},
+         "bandId": null,
+         "choices": [],
+         "deviceOverrides": {},
+         "handUnits": 0
+        }
+       ],
+       "flags": {}
+      },
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "boss",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         },
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     }
+    ],
+    "parse": [
+     {
+      "text": "",
+      "out": {
+       "ok": false,
+       "path": "scenario",
+       "reason": "json",
+       "message": "scenario: json"
+      }
+     },
+     {
+      "text": "null",
+      "out": {
+       "ok": false,
+       "path": "scenario",
+       "reason": "object",
+       "message": "scenario: object"
+      }
+     },
+     {
+      "text": "{}",
+      "out": {
+       "ok": false,
+       "path": "v",
+       "reason": "version",
+       "message": "v: version"
+      }
+     },
+     {
+      "text": "{\"v\":1}",
+      "out": {
+       "ok": false,
+       "path": "name",
+       "reason": "size",
+       "message": "name: size"
+      }
+     },
+     {
+      "text": "[]",
+      "out": {
+       "ok": false,
+       "path": "scenario",
+       "reason": "object",
+       "message": "scenario: object"
+      }
+     },
+     {
+      "text": "x",
+      "out": {
+       "ok": false,
+       "path": "scenario",
+       "reason": "json",
+       "message": "scenario: json"
+      }
+     },
+     {
+      "text": "{\"v\":1,\"name\":\"\",\"stageId\":\"act1autochess_m01\",\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"round\":1,\"seed\":1,\"seconds\":240,\"waveId\":null,\"bossId\":null,\"enemyMode\":\"official\",\"enemies\":[],\"bounties\":[],\"players\":[{\"units\":[],\"bonds\":{},\"bandId\":null,\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0}],\"flags\":{}}",
+      "out": {
+       "ok": true,
+       "value": {
+        "v": 1,
+        "name": "",
+        "stageId": "act1autochess_m01",
+        "kind": "normal",
+        "modeId": "mode_single_normal",
+        "round": 1,
+        "seed": 1,
+        "seconds": 240,
+        "waveId": null,
+        "bossId": null,
+        "enemyMode": "official",
+        "enemies": [],
+        "bounties": [],
+        "players": [
+         {
+          "units": [],
+          "bonds": {},
+          "bandId": null,
+          "choices": [],
+          "deviceOverrides": {},
+          "handUnits": 0
+         }
+        ],
+        "flags": {}
+       }
+      }
+     },
+     {
+      "text": "{\"v\":1,\"name\":\"\",\"stageId\":\"act1autochess_m01\",\"ki",
+      "out": {
+       "ok": false,
+       "path": "scenario",
+       "reason": "json",
+       "message": "scenario: json"
+      }
+     },
+     {
+      "text": "{\"v\":1,\"name\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}",
+      "out": {
+       "ok": false,
+       "path": "name",
+       "reason": "size",
+       "message": "name: size"
+      }
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"LAST_SCENARIO\":\"sp.studio.console.v1\",\"SCENARIO_BYTES\":0x4120000000000000,\"SCENARIO_VERSION\":0x3ff0000000000000,\"SPEEDS\":[0x3fd0000000000000,0x3fe0000000000000,0x3ff0000000000000,0x4000000000000000,0x4010000000000000,0x4020000000000000]}",
+    "EMPTY_PLAYER": "{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}",
+    "NEW_SCENARIO": "{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}",
+    "clones": "[{\"out\":{\"ok\":true,\"value\":null},\"v\":null},{\"out\":{\"ok\":true,\"value\":0x3ff0000000000000},\"v\":0x3ff0000000000000},{\"out\":{\"ok\":true,\"value\":\"x\"},\"v\":\"x\"},{\"out\":{\"ok\":true,\"value\":[]},\"v\":[]},{\"out\":{\"ok\":true,\"value\":{}},\"v\":{}},{\"out\":{\"ok\":true,\"value\":{\"a\":0x3ff0000000000000,\"b\":[0x3ff0000000000000,0x4000000000000000,{\"c\":\"d\"}],\"e\":{\"f\":null}}},\"v\":{\"a\":0x3ff0000000000000,\"b\":[0x3ff0000000000000,0x4000000000000000,{\"c\":\"d\"}],\"e\":{\"f\":null}}}]",
+    "devices": "[{\"name\":\"null-stage\",\"out\":{\"ok\":true,\"value\":[]},\"scenario\":{\"kind\":\"normal\",\"players\":[{}]},\"side\":0x3ff0000000000000,\"stage\":null},{\"name\":\"no-devices\",\"out\":{\"ok\":true,\"value\":[]},\"scenario\":{\"kind\":\"normal\",\"players\":[{},{}]},\"side\":0x3ff0000000000000,\"stage\":{}},{\"name\":\"normal\",\"out\":{\"ok\":true,\"value\":[{\"alias\":\"a\",\"pos\":[0x401c000000000000,0x4026000000000000]}]},\"scenario\":{\"kind\":\"normal\",\"players\":[{},{}]},\"side\":0x3ff0000000000000,\"stage\":{\"devices\":[{\"alias\":\"a\",\"pos\":[0x401c000000000000,0x4026000000000000]},{\"alias\":\"b\",\"pos\":[0x401c000000000000,0x4024000000000000]},{\"alias\":\"\",\"pos\":[0x4020000000000000,0x4026000000000000]},{\"pos\":[0x4020000000000000,0x4026000000000000]},{\"alias\":\"c\",\"pos\":[0x4018000000000000,0x4026000000000000]},{\"alias\":\"d\",\"pos\":[0x402a000000000000,0x4026000000000000]},{\"alias\":\"e\",\"pos\":[0x4028000000000000,0x4000000000000000]}]}},{\"name\":\"normal-side2\",\"out\":{\"ok\":true,\"value\":[{\"alias\":\"b\",\"pos\":[0x401c000000000000,0x4024000000000000]},{\"alias\":\"c\",\"pos\":[0x4020000000000000,0x4008000000000000]}]},\"scenario\":{\"kind\":\"normal\",\"players\":[{},{}]},\"side\":0x4000000000000000,\"stage\":{\"devices\":[{\"alias\":\"a\",\"pos\":[0x401c000000000000,0x4026000000000000]},{\"alias\":\"b\",\"pos\":[0x401c000000000000,0x4024000000000000]},{\"alias\":\"c\",\"pos\":[0x4020000000000000,0x4008000000000000]}]}},{\"name\":\"boss-solo\",\"out\":{\"ok\":true,\"value\":[{\"alias\":\"a\",\"pos\":[0x4014000000000000,0x4026000000000000]},{\"alias\":\"b\",\"pos\":[0x4014000000000000,0x4008000000000000]}]},\"scenario\":{\"kind\":\"boss\",\"players\":[{}]},\"side\":0x4000000000000000,\"stage\":{\"devices\":[{\"alias\":\"a\",\"pos\":[0x4014000000000000,0x4026000000000000]},{\"alias\":\"b\",\"pos\":[0x4014000000000000,0x4008000000000000]},{\"alias\":\"c\",\"pos\":[0x4018000000000000,0x4026000000000000]}]}},{\"name\":\"hidden-two\",\"out\":{\"ok\":true,\"value\":[{\"alias\":\"b\",\"pos\":[0x4014000000000000,0x4024000000000000]},{\"alias\":\"c\",\"pos\":[0x4010000000000000,0x4024000000000000]}]},\"scenario\":{\"kind\":\"hidden\",\"players\":[{},{}]},\"side\":0x4000000000000000,\"stage\":{\"devices\":[{\"alias\":\"a\",\"pos\":[0x4014000000000000,0x4026000000000000]},{\"alias\":\"b\",\"pos\":[0x4014000000000000,0x4024000000000000]},{\"alias\":\"c\",\"pos\":[0x4010000000000000,0x4024000000000000]}]}},{\"name\":\"boss-side1-two\",\"out\":{\"ok\":true,\"value\":[{\"alias\":\"a\",\"pos\":[0x4014000000000000,0x4026000000000000]}]},\"scenario\":{\"kind\":\"boss\",\"players\":[{},{}]},\"side\":0x3ff0000000000000,\"stage\":{\"devices\":[{\"alias\":\"a\",\"pos\":[0x4014000000000000,0x4026000000000000]},{\"alias\":\"b\",\"pos\":[0x4014000000000000,0x4024000000000000]}]}}]",
+    "helpers": "[{\"args\":null,\"fn\":\"object\",\"out\":{\"message\":\"p: object\",\"ok\":false,\"path\":\"p\",\"reason\":\"object\"}},{\"args\":\"x\",\"fn\":\"object\",\"out\":{\"message\":\"p: object\",\"ok\":false,\"path\":\"p\",\"reason\":\"object\"}},{\"args\":[],\"fn\":\"object\",\"out\":{\"message\":\"p: object\",\"ok\":false,\"path\":\"p\",\"reason\":\"object\"}},{\"args\":{},\"fn\":\"object\",\"out\":{\"ok\":true,\"value\":{}}},{\"args\":{\"constructor\":0x3ff0000000000000},\"fn\":\"object\",\"out\":{\"message\":\"p: key\",\"ok\":false,\"path\":\"p\",\"reason\":\"key\"}},{\"args\":[{\"a\":0x3ff0000000000000},[\"a\"]],\"fn\":\"keys\",\"out\":{\"ok\":true,\"value\":null}},{\"args\":[{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000},[\"a\"]],\"fn\":\"keys\",\"out\":{\"message\":\"p.b: unsupported\",\"ok\":false,\"path\":\"p.b\",\"reason\":\"unsupported\"}},{\"args\":[null,[]],\"fn\":\"keys\",\"out\":{\"message\":\"p: object\",\"ok\":false,\"path\":\"p\",\"reason\":\"object\"}},{\"args\":[0x3ff0000000000000,0x0000000000000000,0x4000000000000000],\"fn\":\"number\",\"out\":{\"ok\":true,\"value\":0x3ff0000000000000}},{\"args\":[0x4008000000000000,0x0000000000000000,0x4000000000000000],\"fn\":\"number\",\"out\":{\"message\":\"p: number\",\"ok\":false,\"path\":\"p\",\"reason\":\"number\"}},{\"args\":[0x3ff8000000000000,0x0000000000000000,0x4000000000000000],\"fn\":\"number\",\"out\":{\"ok\":true,\"value\":0x3ff8000000000000}},{\"args\":[\"1\",0x0000000000000000,0x4000000000000000],\"fn\":\"number\",\"out\":{\"message\":\"p: number\",\"ok\":false,\"path\":\"p\",\"reason\":\"number\"}},{\"args\":[[0x3ff0000000000000,0x4000000000000000],0x4000000000000000],\"fn\":\"array\",\"out\":{\"ok\":true,\"value\":[0x3ff0000000000000,0x4000000000000000]}},{\"args\":[[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],0x4000000000000000],\"fn\":\"array\",\"out\":{\"message\":\"p: array\",\"ok\":false,\"path\":\"p\",\"reason\":\"array\"}},{\"args\":[\"x\",0x4000000000000000],\"fn\":\"array\",\"out\":{\"message\":\"p: array\",\"ok\":false,\"path\":\"p\",\"reason\":\"array\"}},{\"args\":[\"a\",[\"a\",\"b\"]],\"fn\":\"oneOf\",\"out\":{\"ok\":true,\"value\":\"a\"}},{\"args\":[\"c\",[\"a\"]],\"fn\":\"oneOf\",\"out\":{\"message\":\"p: value\",\"ok\":false,\"path\":\"p\",\"reason\":\"value\"}},{\"args\":\"abc_-9\",\"fn\":\"identifier\",\"out\":{\"ok\":true,\"value\":\"abc_-9\"}},{\"args\":\"\",\"fn\":\"identifier\",\"out\":{\"message\":\"p: id\",\"ok\":false,\"path\":\"p\",\"reason\":\"id\"}},{\"args\":\"a b\",\"fn\":\"identifier\",\"out\":{\"message\":\"p: id\",\"ok\":false,\"path\":\"p\",\"reason\":\"id\"}},{\"args\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"fn\":\"identifier\",\"out\":{\"message\":\"p: id\",\"ok\":false,\"path\":\"p\",\"reason\":\"id\"}},{\"args\":true,\"fn\":\"bool\",\"out\":{\"ok\":true,\"value\":true}},{\"args\":0x0000000000000000,\"fn\":\"bool\",\"out\":{\"message\":\"p: boolean\",\"ok\":false,\"path\":\"p\",\"reason\":\"boolean\"}}]",
+    "shapes": "[{\"name\":\"ok\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"not-object\",\"out\":{\"message\":\"scenario: object\",\"ok\":false,\"path\":\"scenario\",\"reason\":\"object\"},\"s\":\"x\"},{\"name\":\"extra-key\",\"out\":{\"message\":\"scenario.extra: unsupported\",\"ok\":false,\"path\":\"scenario.extra\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"extra\":0x3ff0000000000000,\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bad-version\",\"out\":{\"message\":\"v: version\",\"ok\":false,\"path\":\"v\",\"reason\":\"version\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x4000000000000000,\"waveId\":null}},{\"name\":\"name-long\",\"out\":{\"message\":\"name: size\",\"ok\":false,\"path\":\"name\",\"reason\":\"size\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"name-not-string\",\"out\":{\"message\":\"name: size\",\"ok\":false,\"path\":\"name\",\"reason\":\"size\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":0x4014000000000000,\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bad-stageId\",\"out\":{\"message\":\"stageId: id\",\"ok\":false,\"path\":\"stageId\",\"reason\":\"id\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"bad id\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bad-modeId\",\"out\":{\"message\":\"modeId: id\",\"ok\":false,\"path\":\"modeId\",\"reason\":\"id\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bad-kind\",\"out\":{\"message\":\"kind: value\",\"ok\":false,\"path\":\"kind\",\"reason\":\"value\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"x\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bad-enemyMode\",\"out\":{\"message\":\"enemyMode: value\",\"ok\":false,\"path\":\"enemyMode\",\"reason\":\"value\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"x\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"round\",\"out\":{\"message\":\"round: number\",\"ok\":false,\"path\":\"round\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x4030000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"seed\",\"out\":{\"message\":\"seed: number\",\"ok\":false,\"path\":\"seed\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x41f0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"seconds\",\"out\":{\"message\":\"seconds: number\",\"ok\":false,\"path\":\"seconds\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x4092c40000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"waveId\",\"out\":{\"message\":\"waveId: id\",\"ok\":false,\"path\":\"waveId\",\"reason\":\"id\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":\"bad id\"}},{\"name\":\"waveId-null\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bossId\",\"out\":{\"message\":\"bossId: id\",\"ok\":false,\"path\":\"bossId\",\"reason\":\"id\"},\"s\":{\"bossId\":0x4014000000000000,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"players-too-many\",\"out\":{\"message\":\"players: array\",\"ok\":false,\"path\":\"players\",\"reason\":\"array\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]},{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"players-unite-two\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"unite\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]},{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"unite\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]},{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"players-empty\",\"out\":{\"message\":\"players: empty\",\"ok\":false,\"path\":\"players\",\"reason\":\"empty\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"player-extra\",\"out\":{\"message\":\"players[0].extra: unsupported\",\"ok\":false,\"path\":\"players[0].extra\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"extra\":0x3ff0000000000000,\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"handUnits\",\"out\":{\"message\":\"players[0].handUnits: number\",\"ok\":false,\"path\":\"players[0].handUnits\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x4030000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"facts\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"facts\":{\"extraBands\":[\"a\",\"b\"],\"funds\":0x40c3878000000000,\"handChess\":0x0000000000000000,\"roundStats\":{\"arts\":0x4018000000000000,\"buys\":0x4000000000000000,\"gainedChess\":0x4014000000000000,\"refreshes\":0x3ff0000000000000,\"sells\":0x4008000000000000,\"spent\":0x4010000000000000},\"shopLevel\":0x4018000000000000},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"facts\":{\"extraBands\":[\"a\",\"b\"],\"funds\":0x40c3878000000000,\"handChess\":0x0000000000000000,\"roundStats\":{\"arts\":0x4018000000000000,\"buys\":0x4000000000000000,\"gainedChess\":0x4014000000000000,\"refreshes\":0x3ff0000000000000,\"sells\":0x4008000000000000,\"spent\":0x4010000000000000},\"shopLevel\":0x4018000000000000},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"facts-shopLevel\",\"out\":{\"message\":\"facts.shopLevel: number\",\"ok\":false,\"path\":\"facts.shopLevel\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"facts\":{\"shopLevel\":0x401c000000000000},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"facts-funds\",\"out\":{\"message\":\"facts.funds: number\",\"ok\":false,\"path\":\"facts.funds\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"facts\":{\"funds\":0xbff0000000000000},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"facts-handChess\",\"out\":{\"message\":\"facts.handChess: number\",\"ok\":false,\"path\":\"facts.handChess\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"facts\":{\"handChess\":0x4008000000000000},\"handUnits\":0x4000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"facts-extraBands\",\"out\":{\"message\":\"facts.extraBands: array\",\"ok\":false,\"path\":\"facts.extraBands\",\"reason\":\"array\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"facts\":{\"extraBands\":[\"a\",\"a\",\"a\",\"a\",\"a\"]},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"facts-roundStats\",\"out\":{\"message\":\"facts.roundStats.refreshes: number\",\"ok\":false,\"path\":\"facts.roundStats.refreshes\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"facts\":{\"roundStats\":{\"refreshes\":0xbff0000000000000}},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"facts-extra\",\"out\":{\"message\":\"players[0].facts.x: unsupported\",\"ok\":false,\"path\":\"players[0].facts.x\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"facts\":{\"x\":0x3ff0000000000000},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bandId\",\"out\":{\"message\":\"players[0].bandId: id\",\"ok\":false,\"path\":\"players[0].bandId\",\"reason\":\"id\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":\"bad id\",\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bonds\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{\"b1\":{\"layers\":0x4000000000000000,\"tier\":0x3ff0000000000000}},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{\"b1\":{\"layers\":0x4000000000000000,\"tier\":0x3ff0000000000000}},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bonds-too-many\",\"out\":{\"message\":\"players[0]: size\",\"ok\":false,\"path\":\"players[0]\",\"reason\":\"size\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{\"b0\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b1\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b10\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b11\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b12\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b13\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b14\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b15\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b16\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b17\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b18\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b19\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b2\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b20\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b21\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b22\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b23\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b24\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b25\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b26\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b27\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b28\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b29\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b3\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b30\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b31\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b32\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b4\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b5\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b6\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b7\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b8\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000},\"b9\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000}},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bonds-bad-id\",\"out\":{\"message\":\"players[0].bonds: id\",\"ok\":false,\"path\":\"players[0].bonds\",\"reason\":\"id\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{\"bad id\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000}},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bonds-bad-tier\",\"out\":{\"message\":\"players[0].bonds.b.tier: number\",\"ok\":false,\"path\":\"players[0].bonds.b.tier\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{\"b\":{\"layers\":0x0000000000000000,\"tier\":0x4026000000000000}},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bonds-extra\",\"out\":{\"message\":\"players[0].bonds.b.x: unsupported\",\"ok\":false,\"path\":\"players[0].bonds.b.x\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{\"b\":{\"layers\":0x0000000000000000,\"tier\":0x0000000000000000,\"x\":0x3ff0000000000000}},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"overrides\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{\"a\":true,\"b\":false},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{\"a\":true,\"b\":false},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"overrides-not-bool\",\"out\":{\"message\":\"players[0].deviceOverrides.a: boolean\",\"ok\":false,\"path\":\"players[0].deviceOverrides.a\",\"reason\":\"boolean\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{\"a\":0x3ff0000000000000},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"overrides-long\",\"out\":{\"message\":\"players[0].deviceOverrides: size\",\"ok\":false,\"path\":\"players[0].deviceOverrides\",\"reason\":\"size\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\":true},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"choices\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[\"c1\",\"c2\"],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[\"c1\",\"c2\"],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"choices-too-many\",\"out\":{\"message\":\"players[0].choices: array\",\"ok\":false,\"path\":\"players[0].choices\",\"reason\":\"array\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\",\"c\"],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"choices-bad\",\"out\":{\"message\":\"players[0].choices: id\",\"ok\":false,\"path\":\"players[0].choices\",\"reason\":\"id\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[\"bad id\"],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-chess\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"carryState\":{\"down\":false,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000},\"chessId\":\"c1\",\"col\":0x4000000000000000,\"cultivate\":0x0000000000000000,\"dir\":\"UP\",\"diy\":{\"charId\":\"c\",\"skillIndex\":0x3ff0000000000000,\"uniEquipId\":\"e\"},\"items\":[\"i1\"],\"kind\":\"chess\",\"moduleId\":\"m\",\"potential\":0x3ff0000000000000,\"row\":0x4022000000000000,\"skillIndex\":0x0000000000000000,\"standIn\":true,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"carryState\":{\"down\":false,\"hpPct\":0x3fe0000000000000,\"sp\":0x4024000000000000},\"chessId\":\"c1\",\"col\":0x4000000000000000,\"cultivate\":0x0000000000000000,\"dir\":\"UP\",\"diy\":{\"charId\":\"c\",\"skillIndex\":0x3ff0000000000000,\"uniEquipId\":\"e\"},\"items\":[\"i1\"],\"kind\":\"chess\",\"moduleId\":\"m\",\"potential\":0x3ff0000000000000,\"row\":0x4022000000000000,\"skillIndex\":0x0000000000000000,\"standIn\":true,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-token\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"col\":0x4008000000000000,\"dir\":\"LEFT\",\"kind\":\"token\",\"ownerUid\":0x3ff0000000000000,\"row\":0x4024000000000000,\"tokenId\":\"t1\",\"uid\":0x4000000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"col\":0x4008000000000000,\"dir\":\"LEFT\",\"kind\":\"token\",\"ownerUid\":0x3ff0000000000000,\"row\":0x4024000000000000,\"tokenId\":\"t1\",\"uid\":0x4000000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-extra\",\"out\":{\"message\":\"players[0].unit.x: unsupported\",\"ok\":false,\"path\":\"players[0].unit.x\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000,\"x\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-uid\",\"out\":{\"message\":\"uid: number\",\"ok\":false,\"path\":\"uid\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x0000000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-dup\",\"out\":{\"message\":\"uid: duplicate\",\"ok\":false,\"path\":\"uid\",\"reason\":\"duplicate\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000},{\"chessId\":\"d\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-kind\",\"out\":{\"message\":\"unit.kind: value\",\"ok\":false,\"path\":\"unit.kind\",\"reason\":\"value\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"x\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-row\",\"out\":{\"message\":\"unit.row: number\",\"ok\":false,\"path\":\"unit.row\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x402a000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-dir\",\"out\":{\"message\":\"unit.dir: value\",\"ok\":false,\"path\":\"unit.dir\",\"reason\":\"value\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"X\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-token-missing\",\"out\":{\"message\":\"unit.tokenId: id\",\"ok\":false,\"path\":\"unit.tokenId\",\"reason\":\"id\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"col\":0x4000000000000000,\"dir\":\"UP\",\"kind\":\"token\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-token-chess\",\"out\":{\"message\":\"unit.chessId: unsupported\",\"ok\":false,\"path\":\"unit.chessId\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"kind\":\"token\",\"ownerUid\":0x3ff0000000000000,\"row\":0x4022000000000000,\"tokenId\":\"t\",\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-chess-token\",\"out\":{\"message\":\"unit: unsupported\",\"ok\":false,\"path\":\"unit\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"tokenId\":\"t\",\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-items\",\"out\":{\"message\":\"unit.items: array\",\"ok\":false,\"path\":\"unit.items\",\"reason\":\"array\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[\"a\",\"b\",\"c\"],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-skillIndex\",\"out\":{\"message\":\"unit.skillIndex: number\",\"ok\":false,\"path\":\"unit.skillIndex\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"skillIndex\":0x4024000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-standIn\",\"out\":{\"message\":\"unit.standIn: value\",\"ok\":false,\"path\":\"unit.standIn\",\"reason\":\"value\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"standIn\":false,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-diy\",\"out\":{\"message\":\"unit.diy.extra: unsupported\",\"ok\":false,\"path\":\"unit.diy.extra\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"diy\":{\"charId\":\"c\",\"extra\":0x3ff0000000000000},\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-diy-skill\",\"out\":{\"message\":\"unit.diy.skillIndex: number\",\"ok\":false,\"path\":\"unit.diy.skillIndex\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"diy\":{\"charId\":\"c\",\"skillIndex\":0x4024000000000000},\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-carry\",\"out\":{\"message\":\"unit.carryState.hpPct: number\",\"ok\":false,\"path\":\"unit.carryState.hpPct\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"carryState\":{\"hpPct\":0x4000000000000000},\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"unit-carry-extra\",\"out\":{\"message\":\"unit.carryState.x: unsupported\",\"ok\":false,\"path\":\"unit.carryState.x\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[{\"carryState\":{\"x\":0x3ff0000000000000},\"chessId\":\"c\",\"col\":0x4000000000000000,\"dir\":\"UP\",\"items\":[],\"kind\":\"chess\",\"row\":0x4022000000000000,\"uid\":0x3ff0000000000000}]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"enemies\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[{\"count\":0x4000000000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000}],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[{\"count\":0x4000000000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000}],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"enemies-extra\",\"out\":{\"message\":\"enemy.x: unsupported\",\"ok\":false,\"path\":\"enemy.x\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[{\"count\":0x3ff0000000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000,\"x\":0x3ff0000000000000}],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"enemies-count\",\"out\":{\"message\":\"enemy.count: number\",\"ok\":false,\"path\":\"enemy.count\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[{\"count\":0x4059400000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000}],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"enemies-total\",\"out\":{\"message\":\"enemies: size\",\"ok\":false,\"path\":\"enemies\",\"reason\":\"size\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[{\"count\":0x4059000000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000},{\"count\":0x4059000000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000},{\"count\":0x4059000000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000},{\"count\":0x4059000000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000},{\"count\":0x4059000000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000},{\"count\":0x4059000000000000,\"enemyKey\":\"e\",\"interval\":0x0000000000000000,\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000}],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bounties\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[\"b1\"],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[\"b1\"],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"bounties-bad\",\"out\":{\"message\":\"bounties: id\",\"ok\":false,\"path\":\"bounties\",\"reason\":\"id\"},\"s\":{\"bossId\":null,\"bounties\":[\"bad id\"],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"flags\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{\"dpInit\":0x3ff0000000000000,\"dpMax\":0x4008000000000000,\"dpPerSec\":0x4000000000000000,\"layerGainsEnabled\":true,\"startOpCooldown\":0x405e000000000000},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{\"dpInit\":0x3ff0000000000000,\"dpMax\":0x4008000000000000,\"dpPerSec\":0x4000000000000000,\"layerGainsEnabled\":true,\"startOpCooldown\":0x405e000000000000},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"flags-bad\",\"out\":{\"message\":\"flags.dpInit: number\",\"ok\":false,\"path\":\"flags.dpInit\",\"reason\":\"number\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{\"dpInit\":0x4059000000000000},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"flags-bool\",\"out\":{\"message\":\"flags.layerGainsEnabled: boolean\",\"ok\":false,\"path\":\"flags.layerGainsEnabled\",\"reason\":\"boolean\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{\"layerGainsEnabled\":0x3ff0000000000000},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"flags-extra\",\"out\":{\"message\":\"flags.x: unsupported\",\"ok\":false,\"path\":\"flags.x\",\"reason\":\"unsupported\"},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{\"x\":0x3ff0000000000000},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"enemyMode-custom\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"custom\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"custom\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},{\"name\":\"boss-kind\",\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"boss\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]},{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"s\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"boss\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]},{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}}]",
+    "parse": "[{\"out\":{\"message\":\"scenario: json\",\"ok\":false,\"path\":\"scenario\",\"reason\":\"json\"},\"text\":\"\"},{\"out\":{\"message\":\"scenario: object\",\"ok\":false,\"path\":\"scenario\",\"reason\":\"object\"},\"text\":\"null\"},{\"out\":{\"message\":\"v: version\",\"ok\":false,\"path\":\"v\",\"reason\":\"version\"},\"text\":\"{}\"},{\"out\":{\"message\":\"name: size\",\"ok\":false,\"path\":\"name\",\"reason\":\"size\"},\"text\":\"{\\\"v\\\":1}\"},{\"out\":{\"message\":\"scenario: object\",\"ok\":false,\"path\":\"scenario\",\"reason\":\"object\"},\"text\":\"[]\"},{\"out\":{\"message\":\"scenario: json\",\"ok\":false,\"path\":\"scenario\",\"reason\":\"json\"},\"text\":\"x\"},{\"out\":{\"ok\":true,\"value\":{\"bossId\":null,\"bounties\":[],\"enemies\":[],\"enemyMode\":\"official\",\"flags\":{},\"kind\":\"normal\",\"modeId\":\"mode_single_normal\",\"name\":\"\",\"players\":[{\"bandId\":null,\"bonds\":{},\"choices\":[],\"deviceOverrides\":{},\"handUnits\":0x0000000000000000,\"units\":[]}],\"round\":0x3ff0000000000000,\"seconds\":0x406e000000000000,\"seed\":0x3ff0000000000000,\"stageId\":\"act1autochess_m01\",\"v\":0x3ff0000000000000,\"waveId\":null}},\"text\":\"{\\\"v\\\":1,\\\"name\\\":\\\"\\\",\\\"stageId\\\":\\\"act1autochess_m01\\\",\\\"kind\\\":\\\"normal\\\",\\\"modeId\\\":\\\"mode_single_normal\\\",\\\"round\\\":1,\\\"seed\\\":1,\\\"seconds\\\":240,\\\"waveId\\\":null,\\\"bossId\\\":null,\\\"enemyMode\\\":\\\"official\\\",\\\"enemies\\\":[],\\\"bounties\\\":[],\\\"players\\\":[{\\\"units\\\":[],\\\"bonds\\\":{},\\\"bandId\\\":null,\\\"choices\\\":[],\\\"deviceOverrides\\\":{},\\\"handUnits\\\":0}],\\\"flags\\\":{}}\"},{\"out\":{\"message\":\"scenario: json\",\"ok\":false,\"path\":\"scenario\",\"reason\":\"json\"},\"text\":\"{\\\"v\\\":1,\\\"name\\\":\\\"\\\",\\\"stageId\\\":\\\"act1autochess_m01\\\",\\\"ki\"},{\"out\":{\"message\":\"name: size\",\"ok\":false,\"path\":\"name\",\"reason\":\"size\"},\"text\":\"{\\\"v\\\":1,\\\"name\\\":\\\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\\"}\"}]"
+   }
+  }
+ ]
+}

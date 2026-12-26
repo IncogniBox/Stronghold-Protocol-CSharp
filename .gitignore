@@ -1,0 +1,19 @@
+# 依赖与缓存
+node_modules/
+.cache/
+# 构建产物
+artifacts/
+bin/
+obj/
+# 运行时状态（账号库 / 头像审核区 / 本地配置）
+state/
+# 游戏美术与音频素材（版权归原权利人，不入库）
+app/public/assets/
+Stronghold-Port/unity/Port/Assets/StreamingAssets/stronghold-data/
+Stronghold-Port/unity/Port/Assets/StreamingAssets/stronghold-assets/
+Stronghold-Port/unity/Port/Library/
+Stronghold-Port/unity/Port/Temp/
+Stronghold-Port/unity/Port/Logs/
+# 本地日志与截图
+*.log
+port-*.png

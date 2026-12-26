@@ -1,0 +1,282 @@
+{
+ "items": [
+  {
+   "name": "case.0",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:enemyeffect_3_2\",\"onChoicePick\",\"choice\"],[\"bounty\",\"p1\",\"enemyeffect_3_2\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:enemyeffect_3_2\"]],\"players\":[{\"bounties\":[\"enemyeffect_3_2\"],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.1",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:chess_item_1_01_e_a\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:chess_item_1_01_e_a\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[{\"id\":\"chess_item_1_01_e_a\",\"kind\":\"item\"}],\"layers\":{},\"log\":[[\"item\",\"chess_item_1_01_e_a\",\"choice\"],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.2",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_1\",\"onChoicePick\",\"choice\"],[\"rollItem\",{\"pool\":\"pool_equip_shop_1\"}],[\"rollItem\",{\"pool\":\"pool_equip_shop_1\"}],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_1\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[{\"id\":\"chess_item_2_01_e_a\",\"kind\":\"item\"},{\"id\":\"chess_item_2_02_e_a\",\"kind\":\"item\"}],\"layers\":{},\"log\":[[\"item\",\"chess_item_2_01_e_a\",\"choice\"],[\"item\",\"chess_item_2_02_e_a\",\"choice\"],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.3",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_1\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_1\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.4",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_2_1\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_2_1\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{\"egirShip\":0x4020000000000000,\"raidShip\":0x4020000000000000,\"steadShip\":0x4020000000000000},\"log\":[[\"layers\",\"raidShip\",0x4020000000000000,\"choice\",false],[\"layers\",\"steadShip\",0x4020000000000000,\"choice\",false],[\"layers\",\"egirShip\",0x4020000000000000,\"choice\",false],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.5",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_3\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_3\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4018000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"funds\",0x3ff0000000000000],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.6",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_4\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_4\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x4008000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"dirty\"],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.7",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_5\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_5\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[{\"battle\":false,\"counter\":0x3ff0000000000000,\"data\":{\"effectId\":\"allybuff_select_5\",\"tacticKind\":\"ally\"},\"desc\":\"\",\"iconId\":\"icon_player_buff\",\"iconKind\":\"choice\",\"id\":\"allybuff_select_5#1\",\"key\":\"effect:builtin_next_buy_golden_item\",\"name\":\"精锐装备\",\"params\":{\"count\":0x3ff0000000000000}}],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"dirty\"],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.8",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_6\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_6\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[{\"battle\":false,\"counter\":0x3ff0000000000000,\"data\":{\"effectId\":\"allybuff_select_6\",\"tacticKind\":\"ally\"},\"desc\":\"\",\"iconId\":\"icon_player_buff\",\"iconKind\":\"choice\",\"id\":\"allybuff_select_6#1\",\"key\":\"effect:builtin_next_buy_elite\",\"name\":\"精锐干员\",\"params\":{\"count\":0x3ff0000000000000}}],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"dirty\"],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.9",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_7_1\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_7_1\"],[\"runKey\",\"p2\",\"choice:allybuff_select_7_1\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p2\",\"onChoicePick\",\"p1\",true,\"choice:allybuff_select_7_1\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[{\"id\":\"chess_char_3_03_a\",\"kind\":\"chess\"}],\"layers\":{},\"log\":[[\"chess\",\"chess_char_3_03_a\",\"choice\"],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[{\"id\":\"chess_char_1_03_a\",\"kind\":\"chess\"}],\"layers\":{},\"log\":[[\"chess\",\"chess_char_1_03_a\",\"choice\"],[\"recompute\"]],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.10",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:aceffect_band_43\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:aceffect_band_43\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{\"trap_1104_aclasert#1\":true,\"trap_1104_aclasert#2\":true,\"trap_1104_aclasert#3\":true,\"trap_1104_aclasert#4\":true},\"effects\":[{\"battle\":true,\"counter\":null,\"data\":{\"effectId\":\"aceffect_band_43\",\"tacticKind\":\"ally\"},\"desc\":\"\",\"iconId\":\"aceffect_band_43\",\"iconKind\":\"choice\",\"id\":\"aceffect_band_43#1\",\"key\":\"choice:aceffect_band_43\",\"name\":\"装置\",\"params\":{\"trap_1104_aclasert#1\":0x3ff0000000000000,\"trap_1104_aclasert#2\":0x3ff0000000000000,\"trap_1104_aclasert#3\":0x3ff0000000000000,\"trap_1104_aclasert#4\":0x3ff0000000000000}}],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"invalidate\"],[\"dirty\"],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.11",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_11\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_11\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[{\"battle\":true,\"counter\":null,\"data\":{\"effectId\":\"allybuff_select_11\",\"tacticKind\":\"ally\"},\"desc\":\"\",\"iconId\":\"icon_team_buff\",\"iconKind\":\"choice\",\"id\":\"allybuff_select_11#1\",\"key\":\"choice:allybuff_select_11\",\"name\":\"全激活\",\"params\":{\"key\":\"act1autochess_debuff_3\",\"value\":0x4049000000000000}}],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"dirty\"],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.12",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:choice_no_effect\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:choice_no_effect\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[{\"battle\":true,\"counter\":null,\"data\":{\"effectId\":\"choice_no_effect\",\"tacticKind\":\"ally\"},\"desc\":\"\",\"iconId\":\"choice_no_effect\",\"iconKind\":\"choice\",\"id\":\"choice_no_effect#1\",\"key\":\"choice:choice_no_effect\",\"name\":\"缺效果\",\"params\":{}}],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"dirty\"],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.13",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:allybuff_select_3\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:allybuff_select_3\"],[\"runKey\",\"p2\",\"choice:allybuff_select_3\",\"onChoicePick\",\"choice\"],[\"dispatch\",\"p2\",\"onChoicePick\",\"p1\",true,\"choice:allybuff_select_3\"]],\"players\":[{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4018000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"funds\",0x3ff0000000000000],[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4018000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"funds\",0x3ff0000000000000],[\"recompute\"]],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  },
+  {
+   "name": "case.14",
+   "want": "{\"host\":[[\"runKey\",\"p1\",\"choice:effect_none\",\"onChoicePick\",\"choice\"],[\"bounty\",\"p1\",\"effect_none\"],[\"dispatch\",\"p1\",\"onChoicePick\",\"p1\",false,\"choice:effect_none\"]],\"players\":[{\"bounties\":[\"effect_none\"],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[[\"recompute\"]],\"playerId\":\"p1\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p2\"},{\"bounties\":[],\"deviceOverrides\":{},\"effects\":[],\"freeRefreshes\":0x3ff0000000000000,\"funds\":0x4014000000000000,\"hand\":[],\"layers\":{},\"log\":[],\"playerId\":\"p3\"}]}"
+  }
+ ],
+ "probes": {
+  "cards": [
+   {
+    "kind": "bounty",
+    "id": "enemyeffect_3_2",
+    "name": "法术大师A2·悬赏",
+    "desc": "为自身下场作战添加1只法术大师A2，将其击倒者获得2资金",
+    "tier": 2,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "bounty",
+    "coin": 2,
+    "payout": "kill",
+    "rounds": 1,
+    "enemyKey": "enemy_1041_lazerd_2",
+    "count": 1
+   },
+   {
+    "kind": "item",
+    "id": "chess_item_1_01_e_a",
+    "name": "装备",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "supply",
+    "price": 0
+   },
+   {
+    "kind": "tactic",
+    "id": "allybuff_select_1",
+    "name": "列装",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "allybuff_select_2_1",
+    "name": "盟誓",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "allybuff_select_3",
+    "name": "资金",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "allybuff_select_4",
+    "name": "刷新",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "allybuff_select_5",
+    "name": "精锐装备",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "allybuff_select_6",
+    "name": "精锐干员",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "allybuff_select_7_1",
+    "name": "驰援",
+    "desc": "",
+    "tier": null,
+    "team": true,
+    "tacticKind": "buff",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "aceffect_band_43",
+    "name": "装置",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "allybuff_select_11",
+    "name": "全激活",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "choice_no_effect",
+    "name": "缺效果",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "tactic",
+    "id": "allybuff_select_3",
+    "name": "队伍资金",
+    "desc": "",
+    "tier": null,
+    "team": true,
+    "tacticKind": "ally",
+    "family": "tactic"
+   },
+   {
+    "kind": "bounty",
+    "id": "effect_none",
+    "name": "未知悬赏",
+    "desc": "",
+    "tier": null,
+    "team": false,
+    "tacticKind": "ally",
+    "family": "bounty"
+   }
+  ],
+  "cases": [
+   {
+    "card": 0,
+    "runKey": false
+   },
+   {
+    "card": 1,
+    "runKey": false
+   },
+   {
+    "card": 2,
+    "runKey": false
+   },
+   {
+    "card": 2,
+    "runKey": true
+   },
+   {
+    "card": 3,
+    "runKey": false
+   },
+   {
+    "card": 4,
+    "runKey": false
+   },
+   {
+    "card": 5,
+    "runKey": false
+   },
+   {
+    "card": 6,
+    "runKey": false
+   },
+   {
+    "card": 7,
+    "runKey": false
+   },
+   {
+    "card": 8,
+    "runKey": false
+   },
+   {
+    "card": 9,
+    "runKey": false
+   },
+   {
+    "card": 10,
+    "runKey": false
+   },
+   {
+    "card": 11,
+    "runKey": false
+   },
+   {
+    "card": 12,
+    "runKey": false,
+    "team": true
+   },
+   {
+    "card": 13,
+    "runKey": false
+   }
+  ],
+  "rollIds": [
+   "chess_item_2_01_e_a",
+   "chess_item_2_02_e_a",
+   "chess_item_2_04_e_a"
+  ]
+ }
+}

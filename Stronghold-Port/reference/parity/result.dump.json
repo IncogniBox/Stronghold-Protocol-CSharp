@@ -1,0 +1,224 @@
+{
+ "checks": [
+  {
+   "name": "bonds",
+   "out": "[[],[],[{\"active\":false,\"bondId\":\"a\",\"layers\":0x4008000000000000},{\"active\":true,\"bondId\":\"b\",\"layers\":0x3ff0000000000000},{\"active\":true,\"bondId\":\"c\",\"layers\":0x0000000000000000}],[{\"active\":true,\"bondId\":\"b\",\"layers\":0x4000000000000000}],[{\"active\":true,\"bondId\":\"b\",\"layers\":0x4000000000000000},{\"active\":true,\"bondId\":\"a\",\"hideLayers\":true,\"layers\":0x4014000000000000}],[{\"active\":false,\"bondId\":\"b8\",\"layers\":0x4020000000000000},{\"active\":false,\"bondId\":\"b7\",\"layers\":0x401c000000000000},{\"active\":false,\"bondId\":\"b6\",\"layers\":0x4018000000000000},{\"active\":false,\"bondId\":\"b5\",\"layers\":0x4014000000000000},{\"active\":false,\"bondId\":\"b4\",\"layers\":0x4010000000000000},{\"active\":false,\"bondId\":\"b3\",\"layers\":0x4008000000000000}],[{\"active\":false,\"bondId\":\"a\",\"layers\":0x4000000000000000},{\"active\":false,\"bondId\":\"b\",\"layers\":0x4000000000000000}]]",
+   "spec": {
+    "cases": [
+     {
+      "bonds": null,
+      "recs": {}
+     },
+     {
+      "bonds": [],
+      "recs": {}
+     },
+     {
+      "bonds": [
+       {
+        "bondId": "a",
+        "layers": 3,
+        "active": false
+       },
+       {
+        "bondId": "b",
+        "layers": 1,
+        "active": true
+       },
+       {
+        "bondId": "c",
+        "active": true,
+        "layers": 0
+       },
+       {
+        "bondId": 5
+       },
+       null,
+       "x"
+      ],
+      "recs": {}
+     },
+     {
+      "bonds": [
+       {
+        "bondId": "a",
+        "layers": 5,
+        "active": false
+       },
+       {
+        "bondId": "b",
+        "layers": 2,
+        "active": true
+       }
+      ],
+      "recs": {
+       "a": {
+        "noStack": true
+       }
+      }
+     },
+     {
+      "bonds": [
+       {
+        "bondId": "a",
+        "layers": 5,
+        "active": true
+       },
+       {
+        "bondId": "b",
+        "layers": 2,
+        "active": true
+       }
+      ],
+      "recs": {
+       "a": {
+        "noStack": true
+       }
+      }
+     },
+     {
+      "bonds": [
+       {
+        "bondId": "b1",
+        "layers": 1,
+        "active": false
+       },
+       {
+        "bondId": "b2",
+        "layers": 2,
+        "active": false
+       },
+       {
+        "bondId": "b3",
+        "layers": 3,
+        "active": false
+       },
+       {
+        "bondId": "b4",
+        "layers": 4,
+        "active": false
+       },
+       {
+        "bondId": "b5",
+        "layers": 5,
+        "active": false
+       },
+       {
+        "bondId": "b6",
+        "layers": 6,
+        "active": false
+       },
+       {
+        "bondId": "b7",
+        "layers": 7,
+        "active": false
+       },
+       {
+        "bondId": "b8",
+        "layers": 8,
+        "active": false
+       }
+      ],
+      "recs": {}
+     },
+     {
+      "bonds": [
+       {
+        "bondId": "a",
+        "layers": 2,
+        "active": false
+       },
+       {
+        "bondId": "b",
+        "layers": 2,
+        "active": false
+       }
+      ],
+      "recs": {}
+     }
+    ]
+   }
+  },
+  {
+   "name": "statrows",
+   "out": "[[],[[\"dmgDealt\",\"造成伤害\"],[\"bossDamage\",\"领袖伤害\"]],[[\"dmgDealt\",\"造成伤害\"],[\"kills\",\"击倒敌人\"],[\"bossDamage\",\"领袖伤害\"],[\"activatedLayers\",\"盟约层数\"],[\"merges\",\"晋升次数\"],[\"itemsEquipped\",\"配发装备\"],[\"gold\",\"消耗资金\"]],[[\"dmgDealt\",\"造成伤害\"],[\"kills\",\"击倒敌人\"],[\"bossDamage\",\"领袖伤害\"],[\"activatedLayers\",\"盟约层数\"],[\"merges\",\"晋升次数\"],[\"itemsEquipped\",\"配发装备\"],[\"gold\",\"消耗资金\"]]]",
+   "spec": {
+    "cases": [
+     {},
+     {
+      "dmgDealt": 1,
+      "kills": "2",
+      "bossDamage": 3
+     },
+     {
+      "dmgDealt": 1,
+      "kills": 2,
+      "bossDamage": 3,
+      "activatedLayers": 0,
+      "merges": 0,
+      "itemsEquipped": 0,
+      "gold": 0,
+      "perfectRounds": 9
+     },
+     {
+      "dmgDealt": 1,
+      "kills": 2,
+      "bossDamage": 3,
+      "activatedLayers": 4,
+      "merges": 5,
+      "itemsEquipped": 6,
+      "gold": 7,
+      "perfectRounds": 8,
+      "refreshes": 9
+     }
+    ],
+    "rows": [
+     [
+      "dmgDealt",
+      "造成伤害"
+     ],
+     [
+      "kills",
+      "击倒敌人"
+     ],
+     [
+      "bossDamage",
+      "领袖伤害"
+     ],
+     [
+      "activatedLayers",
+      "盟约层数"
+     ],
+     [
+      "merges",
+      "晋升次数"
+     ],
+     [
+      "itemsEquipped",
+      "配发装备"
+     ],
+     [
+      "gold",
+      "消耗资金"
+     ],
+     [
+      "perfectRounds",
+      "完美作战"
+     ],
+     [
+      "refreshes",
+      "刷新次数"
+     ],
+     [
+      "leaks",
+      "未击倒"
+     ],
+     [
+      "lpLost",
+      "损失生命"
+     ]
+    ]
+   }
+  }
+ ]
+}

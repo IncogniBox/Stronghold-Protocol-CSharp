@@ -1,0 +1,131 @@
+{
+ "checks": [
+  {
+   "name": "panelmounts",
+   "spec": {
+    "ensureCases": [
+     {
+      "exists": false,
+      "createNull": false
+     },
+     {
+      "exists": false,
+      "createNull": true
+     },
+     {
+      "exists": true,
+      "createNull": false
+     }
+    ],
+    "unmountCases": [
+     {
+      "unmount": "ok",
+      "withRemove": true,
+      "hasParent": false
+     },
+     {
+      "unmount": "throw",
+      "withRemove": true,
+      "hasParent": false
+     },
+     {
+      "unmount": "none",
+      "withRemove": false,
+      "hasParent": true
+     },
+     {
+      "unmount": "none",
+      "withRemove": false,
+      "hasParent": false
+     },
+     {
+      "unmount": "none",
+      "hasHost": false
+     }
+    ],
+    "decideCases": [
+     {
+      "had": false
+     },
+     {
+      "had": true,
+      "connected": "true",
+      "elConnected": "true",
+      "parent": "same",
+      "repeatable": false,
+      "entryKey": "k",
+      "key": "k"
+     },
+     {
+      "had": true,
+      "connected": "false",
+      "elConnected": "true",
+      "parent": "same",
+      "repeatable": false,
+      "entryKey": "k",
+      "key": "k"
+     },
+     {
+      "had": true,
+      "connected": "absent",
+      "elConnected": "true",
+      "parent": "same",
+      "repeatable": false,
+      "entryKey": "k",
+      "key": "k"
+     },
+     {
+      "had": true,
+      "connected": "absent",
+      "elConnected": "true",
+      "parent": "other",
+      "repeatable": false,
+      "entryKey": "k",
+      "key": "k"
+     },
+     {
+      "had": true,
+      "connected": "true",
+      "elConnected": "absent",
+      "parent": "same",
+      "repeatable": false,
+      "entryKey": "k",
+      "key": "k"
+     },
+     {
+      "had": true,
+      "connected": "true",
+      "elConnected": "absent",
+      "parent": "same",
+      "repeatable": true,
+      "entryKey": "k",
+      "key": "other"
+     },
+     {
+      "had": true,
+      "connected": "true",
+      "elConnected": "absent",
+      "parent": "same",
+      "repeatable": false,
+      "entryKey": "k",
+      "key": "other"
+     },
+     {
+      "had": true,
+      "hostNull": true
+     },
+     {
+      "had": true,
+      "connected": "absent",
+      "elConnected": "true",
+      "parent": "same",
+      "repeatable": false,
+      "entryKey": 5,
+      "key": 5
+     }
+    ]
+   },
+   "out": "{\"decide\":[\"Mount\",\"Keep\",\"Unmount\",\"Keep\",\"Unmount\",\"Keep\",\"Keep\",\"Unmount\",\"Unmount\",\"Keep\"],\"ensure\":[{\"created\":0x3ff0000000000000,\"el\":{\"attrs\":{\"data-mod-panel\":\"p/a\"},\"className\":\"mod-panel\",\"tag\":\"div\"},\"hosts\":[\"p/a\"],\"reused\":false},{\"created\":0x3ff0000000000000,\"el\":null,\"hosts\":[],\"reused\":false},{\"created\":0x0000000000000000,\"el\":{\"attrs\":{},\"className\":null,\"tag\":\"old\"},\"hosts\":[\"p/a\"],\"reused\":true}],\"unmount\":[{\"called\":true,\"hosts\":[],\"logged\":[],\"mounted\":[],\"removed\":true},{\"called\":false,\"hosts\":[],\"logged\":[[\"p/a\",\"boom\"]],\"mounted\":[],\"removed\":true},{\"called\":false,\"hosts\":[],\"logged\":[],\"mounted\":[],\"removed\":\"child\"},{\"called\":false,\"hosts\":[],\"logged\":[],\"mounted\":[],\"removed\":false},{\"called\":false,\"hosts\":[],\"logged\":[],\"mounted\":[],\"removed\":false}]}"
+  }
+ ]
+}

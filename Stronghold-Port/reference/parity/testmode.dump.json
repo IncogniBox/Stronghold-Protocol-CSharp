@@ -1,0 +1,1304 @@
+{
+ "checks": [
+  {
+   "name": "testmode",
+   "spec": {
+    "constants": {
+     "TEST_FUNDS_MAX": 99999,
+     "TEST_LP_MAX": 999,
+     "TEST_TEAM_LP_MAX": 9999,
+     "TEST_LAYERS_MAX": 999,
+     "TEST_SHOP_SLOTS_MAX": 12,
+     "TEST_ROUND_MAX": 99,
+     "TEST_RATE_COUNT": 8,
+     "TEST_RATE_WINDOW_MS": 10000,
+     "TEST_LOG_CAP": 200,
+     "TEST_PUBLIC_LOG": 12,
+     "TEST_COMMANDS": [
+      "funds",
+      "chess",
+      "item",
+      "token",
+      "lp",
+      "hp",
+      "teamLp",
+      "round",
+      "phase",
+      "shop",
+      "timers",
+      "bond",
+      "strategy",
+      "level",
+      "bounty",
+      "choice",
+      "spawnEnemy"
+     ],
+     "TEST_PHASES": [
+      "advance",
+      "battleCheck",
+      "prep",
+      "sp",
+      "combat"
+     ]
+    },
+    "isCmd": [
+     {
+      "v": null,
+      "out": false
+     },
+     {
+      "v": "",
+      "out": false
+     },
+     {
+      "v": "funds",
+      "out": true
+     },
+     {
+      "v": "nope",
+      "out": false
+     },
+     {
+      "v": 5,
+      "out": false
+     },
+     {
+      "v": "FUNDS",
+      "out": false
+     }
+    ],
+    "guard": [
+     {
+      "msg": null,
+      "out": null
+     },
+     {
+      "msg": "x",
+      "out": "x"
+     },
+     {
+      "msg": {},
+      "out": {}
+     },
+     {
+      "msg": {
+       "t": "g.ping"
+      },
+      "out": {
+       "t": "g.ping"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test"
+      },
+      "out": {
+       "t": "g.test"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {
+        "amount": 5
+       }
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {
+        "amount": 5
+       }
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "nope",
+       "args": {}
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "nope",
+       "args": {}
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": 5
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "invalid",
+       "oversize": "BAD_MSG"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "invalid",
+       "oversize": "BAD_MSG"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "oversize": "BAD_TARGET"
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "oversize": "BAD_TARGET"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "nope",
+       "oversize": "BAD_MSG"
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "invalid",
+       "oversize": "BAD_MSG"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {
+        "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+       }
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "oversize": "BAD_TARGET"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {
+        "a": {
+         "b": {
+          "c": {
+           "d": {
+            "e": {
+             "f": 1
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "oversize": "BAD_MSG"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ]
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "oversize": "BAD_MSG"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 4,
+        "e": 5,
+        "f": 6,
+        "g": 7,
+        "h": 8,
+        "i": 9
+       }
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "oversize": "BAD_MSG"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {},
+       "extra": 1
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "oversize": "BAD_MSG"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {},
+       "rid": 1
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {},
+       "rid": 1
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {},
+       "rid": 1,
+       "oversize": "x"
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {},
+       "rid": 1,
+       "oversize": "x"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": null
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": null
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 4,
+        "e": 5,
+        "f": 6,
+        "g": 7,
+        "h": 8
+       }
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 4,
+        "e": 5,
+        "f": 6,
+        "g": 7,
+        "h": 8
+       }
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": {
+        "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": 1
+       }
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "oversize": "BAD_TARGET"
+      }
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": [
+        1,
+        2,
+        3
+       ]
+      },
+      "out": {
+       "t": "g.test",
+       "cmd": "funds",
+       "args": [
+        1,
+        2,
+        3
+       ]
+      }
+     }
+    ],
+    "parse": [
+     {
+      "cmd": "nope",
+      "args": null,
+      "hasArgs": false,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": null,
+      "hasArgs": false,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": {},
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": {
+       "amount": 0
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "amount": 0
+       }
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": {
+       "amount": 99999
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "amount": 99999
+       }
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": {
+       "amount": 100000
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": {
+       "amount": -1
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": {
+       "amount": 1.5
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": {
+       "amount": "5"
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": {
+       "other": 1
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": "x",
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": null,
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "funds",
+      "args": {
+       "amount": 1,
+       "x": 2
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "chess",
+      "args": {
+       "id": "c1"
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "c1"
+       }
+      }
+     },
+     {
+      "cmd": "chess",
+      "args": {
+       "id": ""
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "chess",
+      "args": {
+       "id": "__proto__"
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "chess",
+      "args": {
+       "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "chess",
+      "args": {
+       "id": "中文"
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "chess",
+      "args": {
+       "id": 5
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "chess",
+      "args": {},
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "item",
+      "args": {
+       "id": "i_1"
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "i_1"
+       }
+      }
+     },
+     {
+      "cmd": "bounty",
+      "args": {
+       "enemyKey": "e_1"
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "enemyKey": "e_1"
+       }
+      }
+     },
+     {
+      "cmd": "bounty",
+      "args": {
+       "id": "e_1"
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "token",
+      "args": {
+       "id": "t",
+       "ownerUid": 1
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "t",
+        "ownerUid": 1
+       }
+      }
+     },
+     {
+      "cmd": "token",
+      "args": {
+       "id": "t",
+       "ownerUid": 0
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "token",
+      "args": {
+       "id": "t"
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "token",
+      "args": {
+       "id": "t",
+       "ownerUid": 2147483648
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "t",
+        "ownerUid": 2147483648
+       }
+      }
+     },
+     {
+      "cmd": "token",
+      "args": {
+       "id": "t",
+       "ownerUid": 2147483647
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "t",
+        "ownerUid": 2147483647
+       }
+      }
+     },
+     {
+      "cmd": "lp",
+      "args": {
+       "value": 0
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "value": 0
+       }
+      }
+     },
+     {
+      "cmd": "lp",
+      "args": {
+       "value": 999
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "value": 999
+       }
+      }
+     },
+     {
+      "cmd": "lp",
+      "args": {
+       "value": 1000
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "hp",
+      "args": {
+       "value": 1000000000
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "value": 1000000000
+       }
+      }
+     },
+     {
+      "cmd": "hp",
+      "args": {
+       "value": 1000000001
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "teamLp",
+      "args": {
+       "value": 9999
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "value": 9999
+       }
+      }
+     },
+     {
+      "cmd": "teamLp",
+      "args": {
+       "value": 10000
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "round",
+      "args": {
+       "round": 1
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "round": 1
+       }
+      }
+     },
+     {
+      "cmd": "round",
+      "args": {
+       "round": 99
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "round": 99
+       }
+      }
+     },
+     {
+      "cmd": "round",
+      "args": {
+       "round": 100
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "round",
+      "args": {
+       "round": 0
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "phase",
+      "args": {
+       "name": "advance"
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "name": "advance"
+       }
+      }
+     },
+     {
+      "cmd": "phase",
+      "args": {
+       "name": "nope"
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "phase",
+      "args": {
+       "name": 1
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "c"
+        }
+       ]
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "slots": [
+         {
+          "kind": "chess",
+          "id": "c"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": [
+        {
+         "kind": "item",
+         "id": "i"
+        }
+       ]
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "slots": [
+         {
+          "kind": "item",
+          "id": "i"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": []
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        },
+        {
+         "kind": "chess",
+         "id": "c"
+        }
+       ]
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": [
+        {
+         "kind": "x",
+         "id": "c"
+        }
+       ]
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": [
+        {
+         "kind": "chess",
+         "id": ""
+        }
+       ]
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": [
+        {
+         "kind": "chess",
+         "id": "c",
+         "extra": 1
+        }
+       ]
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": [
+        {
+         "kind": "chess"
+        }
+       ]
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": [
+        "x"
+       ]
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "shop",
+      "args": {
+       "slots": "x"
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "timers",
+      "args": {
+       "on": true
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "on": true
+       }
+      }
+     },
+     {
+      "cmd": "timers",
+      "args": {
+       "on": false
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "on": false
+       }
+      }
+     },
+     {
+      "cmd": "timers",
+      "args": {
+       "on": 1
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "timers",
+      "args": {},
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "bond",
+      "args": {
+       "id": "b",
+       "layers": 0
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "b",
+        "layers": 0
+       }
+      }
+     },
+     {
+      "cmd": "bond",
+      "args": {
+       "id": "b",
+       "layers": 999
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "b",
+        "layers": 999
+       }
+      }
+     },
+     {
+      "cmd": "bond",
+      "args": {
+       "id": "b",
+       "layers": 1000
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "bond",
+      "args": {
+       "id": "b",
+       "layers": 1,
+       "count": 99
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "b",
+        "layers": 1,
+        "count": 99
+       }
+      }
+     },
+     {
+      "cmd": "bond",
+      "args": {
+       "id": "b",
+       "layers": 1,
+       "count": 100
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "bond",
+      "args": {
+       "id": "b"
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "strategy",
+      "args": {
+       "id": "s"
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "s"
+       }
+      }
+     },
+     {
+      "cmd": "strategy",
+      "args": {
+       "id": "s",
+       "resetLp": true
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "id": "s",
+        "resetLp": true
+       }
+      }
+     },
+     {
+      "cmd": "strategy",
+      "args": {
+       "id": "s",
+       "resetLp": 1
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "strategy",
+      "args": {},
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "level",
+      "args": null,
+      "hasArgs": false,
+      "out": {
+       "args": {}
+      }
+     },
+     {
+      "cmd": "level",
+      "args": {},
+      "hasArgs": true,
+      "out": {
+       "args": {}
+      }
+     },
+     {
+      "cmd": "level",
+      "args": {
+       "x": 1
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     },
+     {
+      "cmd": "choice",
+      "args": {
+       "idx": 0
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "idx": 0
+       }
+      }
+     },
+     {
+      "cmd": "choice",
+      "args": {
+       "idx": 5
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "idx": 5
+       }
+      }
+     },
+     {
+      "cmd": "choice",
+      "args": {
+       "idx": 6
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "choice",
+      "args": {
+       "idx": 1,
+       "choiceId": "c"
+      },
+      "hasArgs": true,
+      "out": {
+       "args": {
+        "idx": 1,
+        "choiceId": "c"
+       }
+      }
+     },
+     {
+      "cmd": "choice",
+      "args": {
+       "idx": 1,
+       "choiceId": ""
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "choice",
+      "args": {
+       "idx": -1
+      },
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_TARGET"
+      }
+     },
+     {
+      "cmd": "choice",
+      "args": "x",
+      "hasArgs": true,
+      "out": {
+       "error": "BAD_MSG"
+      }
+     }
+    ]
+   },
+   "outs": {
+    "constants": "{\"TEST_COMMANDS\":[\"funds\",\"chess\",\"item\",\"token\",\"lp\",\"hp\",\"teamLp\",\"round\",\"phase\",\"shop\",\"timers\",\"bond\",\"strategy\",\"level\",\"bounty\",\"choice\",\"spawnEnemy\"],\"TEST_FUNDS_MAX\":0x40f869f000000000,\"TEST_LAYERS_MAX\":0x408f380000000000,\"TEST_LOG_CAP\":0x4069000000000000,\"TEST_LP_MAX\":0x408f380000000000,\"TEST_PHASES\":[\"advance\",\"battleCheck\",\"prep\",\"sp\",\"combat\"],\"TEST_PUBLIC_LOG\":0x4028000000000000,\"TEST_RATE_COUNT\":0x4020000000000000,\"TEST_RATE_WINDOW_MS\":0x40c3880000000000,\"TEST_ROUND_MAX\":0x4058c00000000000,\"TEST_SHOP_SLOTS_MAX\":0x4028000000000000,\"TEST_TEAM_LP_MAX\":0x40c3878000000000}",
+    "isCmd": "[{\"out\":false,\"v\":null},{\"out\":false,\"v\":\"\"},{\"out\":true,\"v\":\"funds\"},{\"out\":false,\"v\":\"nope\"},{\"out\":false,\"v\":0x4014000000000000},{\"out\":false,\"v\":\"FUNDS\"}]",
+    "guard": "[{\"msg\":null,\"out\":null},{\"msg\":\"x\",\"out\":\"x\"},{\"msg\":{},\"out\":{}},{\"msg\":{\"t\":\"g.ping\"},\"out\":{\"t\":\"g.ping\"}},{\"msg\":{\"t\":\"g.test\"},\"out\":{\"t\":\"g.test\"}},{\"msg\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":{\"args\":{\"amount\":0x4014000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"}},{\"msg\":{\"args\":{},\"cmd\":\"nope\",\"t\":\"g.test\"},\"out\":{\"args\":{},\"cmd\":\"nope\",\"t\":\"g.test\"}},{\"msg\":{\"cmd\":0x4014000000000000,\"t\":\"g.test\"},\"out\":{\"cmd\":\"invalid\",\"oversize\":\"BAD_MSG\",\"t\":\"g.test\"}},{\"msg\":{\"cmd\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"t\":\"g.test\"},\"out\":{\"cmd\":\"invalid\",\"oversize\":\"BAD_MSG\",\"t\":\"g.test\"}},{\"msg\":{\"cmd\":\"funds\",\"oversize\":\"BAD_TARGET\",\"t\":\"g.test\"},\"out\":{\"cmd\":\"funds\",\"oversize\":\"BAD_TARGET\",\"t\":\"g.test\"}},{\"msg\":{\"cmd\":\"nope\",\"oversize\":\"BAD_MSG\",\"t\":\"g.test\"},\"out\":{\"cmd\":\"invalid\",\"oversize\":\"BAD_MSG\",\"t\":\"g.test\"}},{\"msg\":{\"args\":{\"s\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"},\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":{\"cmd\":\"funds\",\"oversize\":\"BAD_TARGET\",\"t\":\"g.test\"}},{\"msg\":{\"args\":{\"a\":{\"b\":{\"c\":{\"d\":{\"e\":{\"f\":0x3ff0000000000000}}}}}},\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":{\"cmd\":\"funds\",\"oversize\":\"BAD_MSG\",\"t\":\"g.test\"}},{\"msg\":{\"args\":[0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000,0x3ff0000000000000],\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":{\"cmd\":\"funds\",\"oversize\":\"BAD_MSG\",\"t\":\"g.test\"}},{\"msg\":{\"args\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000,\"c\":0x4008000000000000,\"d\":0x4010000000000000,\"e\":0x4014000000000000,\"f\":0x4018000000000000,\"g\":0x401c000000000000,\"h\":0x4020000000000000,\"i\":0x4022000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":{\"cmd\":\"funds\",\"oversize\":\"BAD_MSG\",\"t\":\"g.test\"}},{\"msg\":{\"args\":{},\"cmd\":\"funds\",\"extra\":0x3ff0000000000000,\"t\":\"g.test\"},\"out\":{\"cmd\":\"funds\",\"oversize\":\"BAD_MSG\",\"t\":\"g.test\"}},{\"msg\":{\"args\":{},\"cmd\":\"funds\",\"rid\":0x3ff0000000000000,\"t\":\"g.test\"},\"out\":{\"args\":{},\"cmd\":\"funds\",\"rid\":0x3ff0000000000000,\"t\":\"g.test\"}},{\"msg\":{\"args\":{},\"cmd\":\"funds\",\"oversize\":\"x\",\"rid\":0x3ff0000000000000,\"t\":\"g.test\"},\"out\":{\"args\":{},\"cmd\":\"funds\",\"oversize\":\"x\",\"rid\":0x3ff0000000000000,\"t\":\"g.test\"}},{\"msg\":{\"cmd\":null,\"t\":\"g.test\"},\"out\":{\"cmd\":null,\"t\":\"g.test\"}},{\"msg\":{\"args\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000,\"c\":0x4008000000000000,\"d\":0x4010000000000000,\"e\":0x4014000000000000,\"f\":0x4018000000000000,\"g\":0x401c000000000000,\"h\":0x4020000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":{\"args\":{\"a\":0x3ff0000000000000,\"b\":0x4000000000000000,\"c\":0x4008000000000000,\"d\":0x4010000000000000,\"e\":0x4014000000000000,\"f\":0x4018000000000000,\"g\":0x401c000000000000,\"h\":0x4020000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"}},{\"msg\":{\"args\":{\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\":0x3ff0000000000000},\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":{\"cmd\":\"funds\",\"oversize\":\"BAD_TARGET\",\"t\":\"g.test\"}},{\"msg\":{\"args\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":{\"args\":[0x3ff0000000000000,0x4000000000000000,0x4008000000000000],\"cmd\":\"funds\",\"t\":\"g.test\"}}]",
+    "parse": "[{\"args\":null,\"cmd\":\"nope\",\"hasArgs\":false,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":null,\"cmd\":\"funds\",\"hasArgs\":false,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{},\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"amount\":0x0000000000000000},\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"args\":{\"amount\":0x0000000000000000}}},{\"args\":{\"amount\":0x40f869f000000000},\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"args\":{\"amount\":0x40f869f000000000}}},{\"args\":{\"amount\":0x40f86a0000000000},\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"amount\":0xbff0000000000000},\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"amount\":0x3ff8000000000000},\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"amount\":\"5\"},\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"other\":0x3ff0000000000000},\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":\"x\",\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":null,\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":{\"amount\":0x3ff0000000000000,\"x\":0x4000000000000000},\"cmd\":\"funds\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":{\"id\":\"c1\"},\"cmd\":\"chess\",\"hasArgs\":true,\"out\":{\"args\":{\"id\":\"c1\"}}},{\"args\":{\"id\":\"\"},\"cmd\":\"chess\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":\"__proto__\"},\"cmd\":\"chess\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},\"cmd\":\"chess\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":\"中文\"},\"cmd\":\"chess\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":0x4014000000000000},\"cmd\":\"chess\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{},\"cmd\":\"chess\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":\"i_1\"},\"cmd\":\"item\",\"hasArgs\":true,\"out\":{\"args\":{\"id\":\"i_1\"}}},{\"args\":{\"enemyKey\":\"e_1\"},\"cmd\":\"bounty\",\"hasArgs\":true,\"out\":{\"args\":{\"enemyKey\":\"e_1\"}}},{\"args\":{\"id\":\"e_1\"},\"cmd\":\"bounty\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":{\"id\":\"t\",\"ownerUid\":0x3ff0000000000000},\"cmd\":\"token\",\"hasArgs\":true,\"out\":{\"args\":{\"id\":\"t\",\"ownerUid\":0x3ff0000000000000}}},{\"args\":{\"id\":\"t\",\"ownerUid\":0x0000000000000000},\"cmd\":\"token\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":\"t\"},\"cmd\":\"token\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":\"t\",\"ownerUid\":0x41e0000000000000},\"cmd\":\"token\",\"hasArgs\":true,\"out\":{\"args\":{\"id\":\"t\",\"ownerUid\":0x41e0000000000000}}},{\"args\":{\"id\":\"t\",\"ownerUid\":0x41dfffffffc00000},\"cmd\":\"token\",\"hasArgs\":true,\"out\":{\"args\":{\"id\":\"t\",\"ownerUid\":0x41dfffffffc00000}}},{\"args\":{\"value\":0x0000000000000000},\"cmd\":\"lp\",\"hasArgs\":true,\"out\":{\"args\":{\"value\":0x0000000000000000}}},{\"args\":{\"value\":0x408f380000000000},\"cmd\":\"lp\",\"hasArgs\":true,\"out\":{\"args\":{\"value\":0x408f380000000000}}},{\"args\":{\"value\":0x408f400000000000},\"cmd\":\"lp\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"value\":0x41cdcd6500000000},\"cmd\":\"hp\",\"hasArgs\":true,\"out\":{\"args\":{\"value\":0x41cdcd6500000000}}},{\"args\":{\"value\":0x41cdcd6500800000},\"cmd\":\"hp\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"value\":0x40c3878000000000},\"cmd\":\"teamLp\",\"hasArgs\":true,\"out\":{\"args\":{\"value\":0x40c3878000000000}}},{\"args\":{\"value\":0x40c3880000000000},\"cmd\":\"teamLp\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"round\":0x3ff0000000000000},\"cmd\":\"round\",\"hasArgs\":true,\"out\":{\"args\":{\"round\":0x3ff0000000000000}}},{\"args\":{\"round\":0x4058c00000000000},\"cmd\":\"round\",\"hasArgs\":true,\"out\":{\"args\":{\"round\":0x4058c00000000000}}},{\"args\":{\"round\":0x4059000000000000},\"cmd\":\"round\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"round\":0x0000000000000000},\"cmd\":\"round\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"name\":\"advance\"},\"cmd\":\"phase\",\"hasArgs\":true,\"out\":{\"args\":{\"name\":\"advance\"}}},{\"args\":{\"name\":\"nope\"},\"cmd\":\"phase\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"name\":0x3ff0000000000000},\"cmd\":\"phase\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"slots\":[{\"id\":\"c\",\"kind\":\"chess\"}]},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"args\":{\"slots\":[{\"id\":\"c\",\"kind\":\"chess\"}]}}},{\"args\":{\"slots\":[{\"id\":\"i\",\"kind\":\"item\"}]},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"args\":{\"slots\":[{\"id\":\"i\",\"kind\":\"item\"}]}}},{\"args\":{\"slots\":[]},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"slots\":[{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"},{\"id\":\"c\",\"kind\":\"chess\"}]},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"slots\":[{\"id\":\"c\",\"kind\":\"x\"}]},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"slots\":[{\"id\":\"\",\"kind\":\"chess\"}]},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"slots\":[{\"extra\":0x3ff0000000000000,\"id\":\"c\",\"kind\":\"chess\"}]},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":{\"slots\":[{\"kind\":\"chess\"}]},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":{\"slots\":[\"x\"]},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":{\"slots\":\"x\"},\"cmd\":\"shop\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"on\":true},\"cmd\":\"timers\",\"hasArgs\":true,\"out\":{\"args\":{\"on\":true}}},{\"args\":{\"on\":false},\"cmd\":\"timers\",\"hasArgs\":true,\"out\":{\"args\":{\"on\":false}}},{\"args\":{\"on\":0x3ff0000000000000},\"cmd\":\"timers\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{},\"cmd\":\"timers\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":\"b\",\"layers\":0x0000000000000000},\"cmd\":\"bond\",\"hasArgs\":true,\"out\":{\"args\":{\"id\":\"b\",\"layers\":0x0000000000000000}}},{\"args\":{\"id\":\"b\",\"layers\":0x408f380000000000},\"cmd\":\"bond\",\"hasArgs\":true,\"out\":{\"args\":{\"id\":\"b\",\"layers\":0x408f380000000000}}},{\"args\":{\"id\":\"b\",\"layers\":0x408f400000000000},\"cmd\":\"bond\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"count\":0x4058c00000000000,\"id\":\"b\",\"layers\":0x3ff0000000000000},\"cmd\":\"bond\",\"hasArgs\":true,\"out\":{\"args\":{\"count\":0x4058c00000000000,\"id\":\"b\",\"layers\":0x3ff0000000000000}}},{\"args\":{\"count\":0x4059000000000000,\"id\":\"b\",\"layers\":0x3ff0000000000000},\"cmd\":\"bond\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":\"b\"},\"cmd\":\"bond\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"id\":\"s\"},\"cmd\":\"strategy\",\"hasArgs\":true,\"out\":{\"args\":{\"id\":\"s\"}}},{\"args\":{\"id\":\"s\",\"resetLp\":true},\"cmd\":\"strategy\",\"hasArgs\":true,\"out\":{\"args\":{\"id\":\"s\",\"resetLp\":true}}},{\"args\":{\"id\":\"s\",\"resetLp\":0x3ff0000000000000},\"cmd\":\"strategy\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{},\"cmd\":\"strategy\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":null,\"cmd\":\"level\",\"hasArgs\":false,\"out\":{\"args\":{}}},{\"args\":{},\"cmd\":\"level\",\"hasArgs\":true,\"out\":{\"args\":{}}},{\"args\":{\"x\":0x3ff0000000000000},\"cmd\":\"level\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}},{\"args\":{\"idx\":0x0000000000000000},\"cmd\":\"choice\",\"hasArgs\":true,\"out\":{\"args\":{\"idx\":0x0000000000000000}}},{\"args\":{\"idx\":0x4014000000000000},\"cmd\":\"choice\",\"hasArgs\":true,\"out\":{\"args\":{\"idx\":0x4014000000000000}}},{\"args\":{\"idx\":0x4018000000000000},\"cmd\":\"choice\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"choiceId\":\"c\",\"idx\":0x3ff0000000000000},\"cmd\":\"choice\",\"hasArgs\":true,\"out\":{\"args\":{\"choiceId\":\"c\",\"idx\":0x3ff0000000000000}}},{\"args\":{\"choiceId\":\"\",\"idx\":0x3ff0000000000000},\"cmd\":\"choice\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":{\"idx\":0xbff0000000000000},\"cmd\":\"choice\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_TARGET\"}},{\"args\":\"x\",\"cmd\":\"choice\",\"hasArgs\":true,\"out\":{\"error\":\"BAD_MSG\"}}]"
+   }
+  }
+ ]
+}

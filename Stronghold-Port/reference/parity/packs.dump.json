@@ -1,0 +1,613 @@
+{
+ "checks": [
+  {
+   "name": "packs",
+   "out": "{\"builds\":[{\"app\":\"0.4.2\",\"packs\":[],\"version\":0x3ff0000000000000},{\"app\":\"0.4.2\",\"packs\":[],\"version\":0x3ff0000000000000},{\"app\":\"0.4.2\",\"packs\":[{\"app\":\"*\",\"compatible\":false,\"englishName\":\"A\",\"files\":{},\"id\":\"my.pack\",\"name\":\"A\",\"type\":\"assets\",\"version\":\"2.0.0\"},{\"authors\":[\"a\",\"b\"],\"base\":\"en\",\"compatible\":true,\"complete\":true,\"credits\":\"c\",\"englishName\":\"Japanese\",\"fallback\":[\"en\"],\"files\":{\"data\":\"/p/2\",\"ui\":\"/p/1\"},\"id\":\"ja-pack\",\"lang\":\"ja\",\"license\":\"MIT\",\"machineTranslated\":true,\"name\":\"日本語\",\"numberUnits\":[\"万\",\"亿\"],\"strings\":0x0000000000000000,\"type\":\"lang\"},{\"app\":\">=0.2.0\",\"base\":null,\"compatible\":true,\"englishName\":\"Japanese\",\"fallback\":[\"en\"],\"files\":{\"ui\":\"/packs/ja-pack/ui.json\"},\"id\":\"ja-pack\",\"lang\":\"ja\",\"name\":\"日本語\",\"strings\":0x4028000000000000,\"type\":\"lang\",\"version\":\"1.0.0\"}],\"version\":0x3ff0000000000000},{\"app\":\"9.9.9\",\"packs\":[{\"app\":\">=0.2.0\",\"base\":null,\"compatible\":true,\"englishName\":\"Japanese\",\"fallback\":[\"en\"],\"files\":{\"ui\":\"/packs/ja-pack/ui.json\"},\"id\":\"ja-pack\",\"lang\":\"ja\",\"name\":\"日本語\",\"strings\":0x4028000000000000,\"type\":\"lang\",\"version\":\"1.0.0\"}],\"version\":0x3ff0000000000000}],\"entries\":[{\"app\":\">=0.2.0\",\"base\":null,\"compatible\":true,\"englishName\":\"Japanese\",\"fallback\":[\"en\"],\"files\":{\"ui\":\"/packs/ja-pack/ui.json\"},\"id\":\"ja-pack\",\"lang\":\"ja\",\"name\":\"日本語\",\"strings\":0x4028000000000000,\"type\":\"lang\",\"version\":\"1.0.0\"},{\"app\":\">=0.2.0\",\"compatible\":true,\"englishName\":\"Japanese\",\"fallback\":[\"en\"],\"files\":{\"data\":\"/p/2\",\"ui\":\"/p/1\"},\"id\":\"ja-pack\",\"lang\":\"ja\",\"name\":\"日本語\",\"strings\":0x0000000000000000,\"type\":\"lang\",\"version\":\"1.0.0\"},{\"authors\":[\"a\",\"b\"],\"base\":\"en\",\"compatible\":true,\"complete\":true,\"credits\":\"c\",\"englishName\":\"Japanese\",\"fallback\":[\"en\"],\"files\":{\"data\":\"/p/2\",\"ui\":\"/p/1\"},\"id\":\"ja-pack\",\"lang\":\"ja\",\"license\":\"MIT\",\"machineTranslated\":true,\"name\":\"日本語\",\"numberUnits\":[\"万\",\"亿\"],\"strings\":0x0000000000000000,\"type\":\"lang\"},{\"app\":\">=0.2.0\",\"base\":\"\",\"compatible\":true,\"englishName\":\"Japanese\",\"fallback\":[\"en\"],\"files\":{},\"id\":\"ja-pack\",\"lang\":\"ja\",\"name\":\"日本語\",\"strings\":0x0000000000000000,\"type\":\"lang\",\"version\":\"1.0.0\"},{\"app\":\"*\",\"compatible\":false,\"englishName\":\"A\",\"files\":{},\"id\":\"my.pack\",\"name\":\"A\",\"type\":\"assets\",\"version\":\"2.0.0\"},{\"authors\":[\"z\"],\"compatible\":false,\"englishName\":\"A\",\"files\":{\"data\":\"/x\"},\"id\":\"my.pack\",\"name\":\"A\",\"type\":\"assets\"}],\"metas\":[{\"app\":\">=0.2.0\",\"authors\":[\"a\",\"b\"],\"base\":\"en\",\"code\":\"ja\",\"compatible\":false,\"complete\":true,\"data\":true,\"dataOverlayUrl\":\"/do\",\"dataUrl\":\"/d\",\"englishName\":\"Japanese\",\"fallback\":[\"fr\"],\"lang\":\"ja\",\"machineTranslated\":true,\"name\":\"日本語\",\"numberUnits\":[\"万\",\"亿\"],\"packId\":\"ja\",\"strings\":0x4028000000000000,\"ui\":\"/u\",\"uiOverlay\":\"/uo\",\"version\":\"1.2.3\"},{\"app\":\"\",\"authors\":[],\"code\":\"fr\",\"compatible\":true,\"complete\":false,\"data\":true,\"dataOverlayUrl\":\"/do\",\"englishName\":\"F\",\"fallback\":[],\"lang\":\"fr\",\"machineTranslated\":false,\"name\":\"F\",\"numberUnits\":null,\"packId\":\"fr\",\"version\":\"\"},{\"app\":\"\",\"authors\":[],\"code\":\"de\",\"compatible\":true,\"complete\":false,\"data\":false,\"englishName\":\"D\",\"fallback\":[],\"lang\":\"de\",\"machineTranslated\":false,\"name\":\"D\",\"numberUnits\":null,\"packId\":\"de\",\"version\":\"\"}],\"reads\":[[],[],[],[{\"englishName\":\"J\",\"files\":{\"data\":\"/packs/ja/data.json\",\"ui\":\"/packs/ja/ui.json\"},\"id\":\"ja\",\"lang\":\"ja\",\"name\":\"N\",\"type\":\"lang\"}],[{\"englishName\":\"J\",\"files\":{\"data\":\"/packs/ja/data.json\",\"ui\":\"/packs/ja/ui.json\"},\"id\":\"ja\",\"lang\":\"ja\",\"name\":\"N\",\"type\":\"lang\"}],[],[],[],[],[],[],[{\"englishName\":\"J\",\"files\":{\"ui\":\"/\"},\"id\":\"ja\",\"lang\":\"ja\",\"name\":\"N\",\"type\":\"lang\"}],[],[],[{\"englishName\":\"J\",\"files\":{\"data\":\"/packs/ja/data.json\",\"ui\":\"/packs/ja/ui.json\"},\"id\":\"ja\",\"lang\":\"xx\",\"name\":\"N\",\"type\":\"lang\"}],[],[]]}",
+   "spec": {
+    "entries": [
+     [
+      {
+       "id": "ja-pack",
+       "type": "lang",
+       "name": "日本語",
+       "englishName": "Japanese",
+       "compatible": true,
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "version": "1.0.0",
+       "app": ">=0.2.0",
+       "lang": "ja",
+       "base": null,
+       "fallback": [
+        "en"
+       ],
+       "complete": false,
+       "machineTranslated": false,
+       "numberUnits": null
+      },
+      {
+       "files": {
+        "ui": "/packs/ja-pack/ui.json"
+       },
+       "strings": 12
+      }
+     ],
+     [
+      {
+       "id": "ja-pack",
+       "type": "lang",
+       "name": "日本語",
+       "englishName": "Japanese",
+       "compatible": true,
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "version": "1.0.0",
+       "app": ">=0.2.0",
+       "lang": "ja",
+       "fallback": [
+        "en"
+       ],
+       "complete": false,
+       "machineTranslated": false,
+       "numberUnits": null
+      },
+      {
+       "files": {
+        "ui": "/p/1",
+        "data": "/p/2"
+       }
+      }
+     ],
+     [
+      {
+       "id": "ja-pack",
+       "type": "lang",
+       "name": "日本語",
+       "englishName": "Japanese",
+       "compatible": true,
+       "authors": [
+        "a",
+        "b"
+       ],
+       "credits": "c",
+       "license": "MIT",
+       "version": "",
+       "app": "",
+       "lang": "ja",
+       "base": "en",
+       "fallback": [
+        "en"
+       ],
+       "complete": true,
+       "machineTranslated": true,
+       "numberUnits": [
+        "万",
+        "亿"
+       ]
+      },
+      {
+       "files": {
+        "ui": "/p/1",
+        "data": "/p/2"
+       },
+       "strings": 0
+      }
+     ],
+     [
+      {
+       "id": "ja-pack",
+       "type": "lang",
+       "name": "日本語",
+       "englishName": "Japanese",
+       "compatible": true,
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "version": "1.0.0",
+       "app": ">=0.2.0",
+       "lang": "ja",
+       "base": "",
+       "fallback": [
+        "en"
+       ],
+       "complete": false,
+       "machineTranslated": false,
+       "numberUnits": null
+      },
+      {
+       "files": {}
+      }
+     ],
+     [
+      {
+       "id": "my.pack",
+       "type": "assets",
+       "name": "A",
+       "englishName": "A",
+       "compatible": false,
+       "authors": [],
+       "credits": "",
+       "license": "",
+       "version": "2.0.0",
+       "app": "*"
+      },
+      {
+       "files": {}
+      }
+     ],
+     [
+      {
+       "id": "my.pack",
+       "type": "assets",
+       "name": "A",
+       "englishName": "A",
+       "compatible": false,
+       "authors": [
+        "z"
+       ],
+       "credits": "",
+       "license": "",
+       "version": "",
+       "app": ""
+      },
+      {
+       "files": {
+        "data": "/x"
+       },
+       "strings": 5
+      }
+     ]
+    ],
+    "builds": [
+     [
+      [],
+      null
+     ],
+     [
+      [],
+      {}
+     ],
+     [
+      [
+       {
+        "id": "ja-pack",
+        "type": "lang",
+        "name": "日本語",
+        "englishName": "Japanese",
+        "compatible": true,
+        "authors": [
+         "a",
+         "b"
+        ],
+        "credits": "c",
+        "license": "MIT",
+        "lang": "ja",
+        "base": "en",
+        "fallback": [
+         "en"
+        ],
+        "complete": true,
+        "machineTranslated": true,
+        "numberUnits": [
+         "万",
+         "亿"
+        ],
+        "strings": 0,
+        "files": {
+         "ui": "/p/1",
+         "data": "/p/2"
+        }
+       },
+       {
+        "id": "my.pack",
+        "type": "assets",
+        "name": "A",
+        "englishName": "A",
+        "version": "2.0.0",
+        "app": "*",
+        "compatible": false,
+        "files": {}
+       },
+       {
+        "id": "ja-pack",
+        "type": "lang",
+        "name": "日本語",
+        "englishName": "Japanese",
+        "version": "1.0.0",
+        "app": ">=0.2.0",
+        "compatible": true,
+        "lang": "ja",
+        "base": null,
+        "fallback": [
+         "en"
+        ],
+        "strings": 12,
+        "files": {
+         "ui": "/packs/ja-pack/ui.json"
+        }
+       }
+      ],
+      {}
+     ],
+     [
+      [
+       {
+        "id": "ja-pack",
+        "type": "lang",
+        "name": "日本語",
+        "englishName": "Japanese",
+        "version": "1.0.0",
+        "app": ">=0.2.0",
+        "compatible": true,
+        "lang": "ja",
+        "base": null,
+        "fallback": [
+         "en"
+        ],
+        "strings": 12,
+        "files": {
+         "ui": "/packs/ja-pack/ui.json"
+        }
+       }
+      ],
+      {
+       "app": "9.9.9"
+      }
+     ]
+    ],
+    "reads": [
+     [
+      null,
+      null
+     ],
+     [
+      {},
+      null
+     ],
+     [
+      {
+       "packs": "x"
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "ui": "/packs/ja/ui.json",
+          "data": "/packs/ja/data.json"
+         }
+        },
+        {
+         "id": "art",
+         "type": "assets",
+         "name": "A",
+         "englishName": "A",
+         "files": {
+          "img": "/packs/art/a.png"
+         }
+        },
+        {
+         "id": "BAD ID",
+         "type": "lang",
+         "lang": "ja"
+        },
+        {
+         "id": "x1",
+         "type": "nope"
+        },
+        5,
+        null
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "ui": "/packs/ja/ui.json",
+          "data": "/packs/ja/data.json"
+         }
+        },
+        {
+         "id": "art",
+         "type": "assets",
+         "name": "A",
+         "englishName": "A",
+         "files": {
+          "img": "/packs/art/a.png"
+         }
+        }
+       ]
+      },
+      "lang"
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "ui": "/packs/ja/ui.json",
+          "data": "/packs/ja/data.json"
+         }
+        },
+        {
+         "id": "art",
+         "type": "assets",
+         "name": "A",
+         "englishName": "A",
+         "files": {
+          "img": "/packs/art/a.png"
+         }
+        }
+       ]
+      },
+      "assets"
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "ui": "/packs/ja/ui.json",
+          "data": "/packs/ja/data.json"
+         }
+        }
+       ]
+      },
+      "data"
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "ui": "//host/x"
+         }
+        }
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "ui": "/a b"
+         }
+        }
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "ui": "/a\\b"
+         }
+        }
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "ui": "/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+         }
+        }
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "ui": "/"
+         }
+        }
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "ja",
+         "files": {
+          "data": "/d"
+         }
+        }
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "zh",
+         "files": {
+          "ui": "/packs/ja/ui.json",
+          "data": "/packs/ja/data.json"
+         }
+        }
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "ja",
+         "type": "lang",
+         "name": "N",
+         "englishName": "J",
+         "lang": "xx",
+         "files": {
+          "ui": "/packs/ja/ui.json",
+          "data": "/packs/ja/data.json"
+         }
+        }
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "art",
+         "type": "assets",
+         "name": "A",
+         "englishName": "A",
+         "files": {
+          "img": "//h",
+          "ok": "/ok"
+         }
+        }
+       ]
+      },
+      null
+     ],
+     [
+      {
+       "packs": [
+        {
+         "id": "art",
+         "type": "assets",
+         "name": "A",
+         "englishName": "A",
+         "files": "x"
+        }
+       ]
+      },
+      null
+     ]
+    ],
+    "metas": [
+     {
+      "id": "ja",
+      "type": "lang",
+      "name": "日本語",
+      "englishName": "Japanese",
+      "lang": "ja",
+      "version": "1.2.3",
+      "app": ">=0.2.0",
+      "compatible": false,
+      "authors": [
+       "a",
+       "",
+       "b"
+      ],
+      "strings": 12,
+      "base": "en",
+      "fallback": [
+       "fr",
+       "ja"
+      ],
+      "complete": true,
+      "machineTranslated": true,
+      "numberUnits": [
+       "万",
+       "亿"
+      ],
+      "files": {
+       "ui": "/u",
+       "data": "/d",
+       "uiOverlay": "/uo",
+       "dataOverlay": "/do"
+      }
+     },
+     {
+      "id": "fr",
+      "type": "lang",
+      "name": "F",
+      "englishName": "F",
+      "lang": "fr",
+      "authors": "x",
+      "files": {
+       "dataOverlay": "/do"
+      }
+     },
+     {
+      "id": "de",
+      "type": "lang",
+      "name": "D",
+      "englishName": "D",
+      "lang": "de",
+      "strings": "x",
+      "compatible": true
+     }
+    ]
+   }
+  }
+ ]
+}

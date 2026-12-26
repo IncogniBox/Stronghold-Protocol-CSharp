@@ -1,0 +1,108 @@
+{
+ "items": [
+  {
+   "name": "entries.drained",
+   "want": "null"
+  },
+  {
+   "name": "entries.high",
+   "want": "[\"chess_char_5_diy1_a\"]"
+  },
+  {
+   "name": "entries.low",
+   "want": "null"
+  },
+  {
+   "name": "entries.stock",
+   "want": "[\"chess_char_5_diy1_a\"]"
+  },
+  {
+   "name": "pick.base",
+   "want": "{\"charId\":\"char_601_cguard\",\"skillIndex\":0x4000000000000000,\"uniEquipId\":null}"
+  },
+  {
+   "name": "pick.golden",
+   "want": "{\"charId\":\"char_601_cguard\",\"skillIndex\":0x4000000000000000,\"uniEquipId\":null}"
+  },
+  {
+   "name": "pick.other",
+   "want": "null"
+  },
+  {
+   "name": "placeable",
+   "want": "[]"
+  },
+  {
+   "name": "set.bad",
+   "want": "false"
+  },
+  {
+   "name": "set.badLog",
+   "want": "[[\"warn\",\"[match R1] 自选 picks of p1 ignored: bad 自选 picks\"]]"
+  },
+  {
+   "name": "set.bot",
+   "want": "false"
+  },
+  {
+   "name": "set.diy",
+   "want": "{\"chess_char_5_diy1_a\":{\"charId\":\"char_601_cguard\",\"skillIndex\":0x4000000000000000,\"uniEquipId\":null}}"
+  },
+  {
+   "name": "set.empty",
+   "want": "true"
+  },
+  {
+   "name": "set.emptyDiy",
+   "want": "{}"
+  },
+  {
+   "name": "set.ok",
+   "want": "true"
+  },
+  {
+   "name": "set.records",
+   "want": "[\"chess_char_5_diy1_a\",\"chess_char_5_diy1_b\"]"
+  },
+  {
+   "name": "stock.all",
+   "want": "{\"banned\":[],\"snap\":{\"chess_char_5_diy1_a\":0x4020000000000000}}"
+  },
+  {
+   "name": "stock.banned",
+   "want": "{\"banned\":[\"chess_char_5_diy1_a\"],\"snap\":{}}"
+  },
+  {
+   "name": "stock.caps",
+   "want": "[0x4020000000000000,0x4020000000000000]"
+  },
+  {
+   "name": "stock.has",
+   "want": "[true,false]"
+  },
+  {
+   "name": "stock.poolOf",
+   "want": "true"
+  },
+  {
+   "name": "stock.take",
+   "want": "[0x4000000000000000,0x4018000000000000,0x4000000000000000,0x4020000000000000]"
+  },
+  {
+   "name": "view.base",
+   "want": "{\"charId\":\"char_601_cguard\",\"diyFor\":\"chess_char_5_diy1_a\",\"id\":\"chess_char_5_diy1_a\",\"isDiy\":true,\"name\":\"预备干员-近卫\",\"position\":\"MELEE\",\"tier\":0x4014000000000000}"
+  },
+  {
+   "name": "view.golden",
+   "want": "{\"charId\":\"char_601_cguard\",\"diyFor\":\"chess_char_5_diy1_a\",\"id\":\"chess_char_5_diy1_b\",\"isDiy\":true,\"name\":\"预备干员-近卫\",\"position\":\"MELEE\",\"tier\":0x4014000000000000}"
+  },
+  {
+   "name": "view.other",
+   "want": "null"
+  },
+  {
+   "name": "view.token",
+   "want": "{\"deployLimit\":0x3ff0000000000000,\"name\":\"Mon3tr\"}"
+  }
+ ]
+}

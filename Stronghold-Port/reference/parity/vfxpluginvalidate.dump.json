@@ -1,0 +1,9084 @@
+{
+ "checks": [
+  {
+   "name": "vfxvalidate.bounded",
+   "out": "{\"cases\":[{\"label\":\"ok\",\"out\":null},{\"label\":\"big-number\",\"out\":\"effect number outside ±10000\"},{\"label\":\"neg-big-number\",\"out\":\"effect number outside ±10000\"},{\"label\":\"long-string\",\"out\":\"effect string too long\"},{\"label\":\"proto-key\",\"out\":\"unsafe effect key\"},{\"label\":\"prototype-key\",\"out\":\"unsafe effect key\"},{\"label\":\"constructor-key\",\"out\":\"unsafe effect key\"},{\"label\":\"deep\",\"out\":\"effect JSON complexity limit\"}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "ok",
+      "value": {
+       "a": [
+        1,
+        "x",
+        {
+         "b": true
+        }
+       ]
+      },
+      "out": null
+     },
+     {
+      "label": "big-number",
+      "value": {
+       "a": 10001
+      },
+      "out": "effect number outside ±10000"
+     },
+     {
+      "label": "neg-big-number",
+      "value": {
+       "a": -10000.5
+      },
+      "out": "effect number outside ±10000"
+     },
+     {
+      "label": "long-string",
+      "value": {
+       "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "out": "effect string too long"
+     },
+     {
+      "label": "proto-key",
+      "value": {
+       "__proto__": 1
+      },
+      "out": "unsafe effect key"
+     },
+     {
+      "label": "prototype-key",
+      "value": {
+       "prototype": 1
+      },
+      "out": "unsafe effect key"
+     },
+     {
+      "label": "constructor-key",
+      "value": {
+       "constructor": 1
+      },
+      "out": "unsafe effect key"
+     },
+     {
+      "label": "deep",
+      "value": {
+       "a": {
+        "a": {
+         "a": {
+          "a": {
+           "a": {
+            "a": {
+             "a": {
+              "a": {
+               "a": {
+                "a": {
+                 "a": {
+                  "a": {
+                   "a": {
+                    "a": {
+                     "a": {
+                      "a": {
+                       "a": {
+                        "a": {
+                         "a": {
+                          "a": {
+                           "a": {
+                            "a": {
+                             "a": {
+                              "a": {
+                               "a": 1
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "out": "effect JSON complexity limit"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vfxvalidate.prefab",
+   "out": "{\"cases\":[{\"label\":\"valid\",\"out\":null},{\"label\":\"format\",\"out\":\"fx-prefab version 1 required\"},{\"label\":\"version\",\"out\":\"fx-prefab version 1 required\"},{\"label\":\"key\",\"out\":\"fx-prefab version 1 required\"},{\"label\":\"no-nodes\",\"out\":\"prefab node/root limit\"},{\"label\":\"root\",\"out\":\"prefab node/root limit\"},{\"label\":\"refs\",\"out\":\"refs are unsupported in plugin prefabs\"},{\"label\":\"meshes\",\"out\":\"meshes are unsupported in plugin prefabs\"},{\"label\":\"clips\",\"out\":\"clips are unsupported in plugin prefabs\"},{\"label\":\"undeclared-texture\",\"out\":\"undeclared prefab texture\"},{\"label\":\"too-many-materials\",\"out\":\"material limit\"},{\"label\":\"material-shader\",\"out\":\"only built-in additive/alpha particle materials\"},{\"label\":\"material-texture\",\"out\":\"invalid material texture\"},{\"label\":\"material-st\",\"out\":\"invalid material texture\"},{\"label\":\"pass-count\",\"out\":\"material pass limit\"},{\"label\":\"pass-blend\",\"out\":\"invalid material pass\"},{\"label\":\"pass-ztest\",\"out\":\"invalid material pass\"},{\"label\":\"pass-colormask\",\"out\":\"invalid material pass\"},{\"label\":\"keywords\",\"out\":\"invalid material keywords\"},{\"label\":\"colors\",\"out\":\"invalid material colors\"},{\"label\":\"node-field\",\"out\":\"unsupported prefab node field\"},{\"label\":\"node-parent\",\"out\":\"invalid child reference\"},{\"label\":\"node-children\",\"out\":\"invalid child reference\"},{\"label\":\"node-active\",\"out\":\"invalid node active flag\"},{\"label\":\"node-pos\",\"out\":\"invalid pos\"},{\"label\":\"behaviour-count\",\"out\":\"unsupported behaviour\"},{\"label\":\"behaviour-class\",\"out\":\"unsupported behaviour\"},{\"label\":\"behaviour-fields\",\"out\":\"unsupported behaviour\"},{\"label\":\"behaviour-delay\",\"out\":\"invalid ParticleEffect fields\"},{\"label\":\"mesh-filter\",\"out\":\"only builtin Quad meshes\"},{\"label\":\"renderer-material\",\"out\":\"invalid renderer/material reference\"},{\"label\":\"render-mode\",\"out\":\"unsupported particle render mode\"},{\"label\":\"sorting-order\",\"out\":\"invalid renderer fields\"},{\"label\":\"ps-module\",\"out\":\"unsupported particle module\"},{\"label\":\"ps-prewarm\",\"out\":\"particle duration 0–30; no prewarm\"},{\"label\":\"ps-length\",\"out\":\"particle duration 0–30; no prewarm\"},{\"label\":\"ps-capacity\",\"out\":\"particle capacity 1–256\"},{\"label\":\"ps-lifetime\",\"out\":\"bounded scalar startLifetime required\"},{\"label\":\"ps-color\",\"out\":\"RGBA color required\"},{\"label\":\"ps-rate\",\"out\":\"invalid emission\"},{\"label\":\"ps-bursts\",\"out\":\"invalid emission\"},{\"label\":\"burst-count\",\"out\":\"invalid burst\"},{\"label\":\"burst-cycle\",\"out\":\"invalid burst\"},{\"label\":\"ps-speed-type\",\"out\":\"bounded scalar startSpeed required\"},{\"label\":\"ps-particles-cap\",\"out\":\"particle capacity 1–256\"},{\"label\":\"systems-cap\",\"out\":\"particle systems/particles/emitters exceed cap\"}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "valid",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": null
+     },
+     {
+      "label": "format",
+      "d": {
+       "format": "other",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "fx-prefab version 1 required"
+     },
+     {
+      "label": "version",
+      "d": {
+       "format": "fx-prefab",
+       "version": 2,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "fx-prefab version 1 required"
+     },
+     {
+      "label": "key",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "Run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "fx-prefab version 1 required"
+     },
+     {
+      "label": "no-nodes",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "prefab node/root limit"
+     },
+     {
+      "label": "root",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 1,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "prefab node/root limit"
+     },
+     {
+      "label": "refs",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ],
+       "refs": [
+        1
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "refs are unsupported in plugin prefabs"
+     },
+     {
+      "label": "meshes",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ],
+       "meshes": [
+        {}
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "meshes are unsupported in plugin prefabs"
+     },
+     {
+      "label": "clips",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ],
+       "clips": [
+        {}
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "clips are unsupported in plugin prefabs"
+     },
+     {
+      "label": "undeclared-texture",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "nope"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "undeclared prefab texture"
+     },
+     {
+      "label": "too-many-materials",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "material limit"
+     },
+     {
+      "label": "material-shader",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Other",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "only built-in additive/alpha particle materials"
+     },
+     {
+      "label": "material-texture",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "nope",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid material texture"
+     },
+     {
+      "label": "material-st",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid material texture"
+     },
+     {
+      "label": "pass-count",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {},
+          {},
+          {}
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "material pass limit"
+     },
+     {
+      "label": "pass-blend",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "One"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid material pass"
+     },
+     {
+      "label": "pass-ztest",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "Sometimes",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid material pass"
+     },
+     {
+      "label": "pass-colormask",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 16
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid material pass"
+     },
+     {
+      "label": "keywords",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid material keywords"
+     },
+     {
+      "label": "colors",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid material colors"
+     },
+     {
+      "label": "node-field",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ],
+         "light": true
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "unsupported prefab node field"
+     },
+     {
+      "label": "node-parent",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 5,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid child reference"
+     },
+     {
+      "label": "node-children",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          0
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid child reference"
+     },
+     {
+      "label": "node-active",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": 2,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid node active flag"
+     },
+     {
+      "label": "node-pos",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid pos"
+     },
+     {
+      "label": "behaviour-count",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          },
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "unsupported behaviour"
+     },
+     {
+      "label": "behaviour-class",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "EmptyEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "unsupported behaviour"
+     },
+     {
+      "label": "behaviour-fields",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1,
+            "_extra": 1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "unsupported behaviour"
+     },
+     {
+      "label": "behaviour-delay",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1,
+            "_delayToPlay": 31
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid ParticleEffect fields"
+     },
+     {
+      "label": "mesh-filter",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Cube"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "only builtin Quad meshes"
+     },
+     {
+      "label": "renderer-material",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           2
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid renderer/material reference"
+     },
+     {
+      "label": "render-mode",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "mesh",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "unsupported particle render mode"
+     },
+     {
+      "label": "sorting-order",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 101
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid renderer fields"
+     },
+     {
+      "label": "ps-module",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          },
+          "extra": 1
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "unsupported particle module"
+     },
+     {
+      "label": "ps-prewarm",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": true,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "particle duration 0–30; no prewarm"
+     },
+     {
+      "label": "ps-length",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 31,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "particle duration 0–30; no prewarm"
+     },
+     {
+      "label": "ps-capacity",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 0
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "particle capacity 1–256"
+     },
+     {
+      "label": "ps-lifetime",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 31,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "bounded scalar startLifetime required"
+     },
+     {
+      "label": "ps-color",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            2
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "RGBA color required"
+     },
+     {
+      "label": "ps-rate",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 300,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid emission"
+     },
+     {
+      "label": "ps-bursts",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            },
+            {
+             "countCurve": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid emission"
+     },
+     {
+      "label": "burst-count",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 300,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid burst"
+     },
+     {
+      "label": "burst-cycle",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 0
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "invalid burst"
+     },
+     {
+      "label": "ps-speed-type",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": "1",
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "bounded scalar startSpeed required"
+     },
+     {
+      "label": "ps-particles-cap",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "children": [
+          1
+         ],
+         "active": true,
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          0,
+          1
+         ],
+         "scale": [
+          1,
+          1,
+          1
+         ],
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 999
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         },
+         "particleSystemRenderer": {
+          "m_Enabled": true,
+          "renderMode": "billboard",
+          "renderAlignment": "view",
+          "materials": [
+           0
+          ],
+          "m_SortingOrder": 0,
+          "m_SortingLayer": 0
+         },
+         "behaviours": [
+          {
+           "class": "ParticleEffect",
+           "enabled": true,
+           "fields": {
+            "_isLoop": false,
+            "_maxLifetime": -1
+           }
+          }
+         ]
+        },
+        {
+         "id": 1,
+         "name": "quad",
+         "parent": 0,
+         "active": true,
+         "meshFilter": {
+          "builtin": "Quad"
+         },
+         "meshRenderer": {
+          "m_Enabled": true,
+          "materials": [
+           1
+          ],
+          "m_SortingOrder": 1
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "particle capacity 1–256"
+     },
+     {
+      "label": "systems-cap",
+      "d": {
+       "format": "fx-prefab",
+       "version": 1,
+       "key": "run",
+       "root": 0,
+       "nodes": [
+        {
+         "id": 0,
+         "name": "root",
+         "parent": null,
+         "active": true
+        },
+        {
+         "id": 1,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 2,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 3,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 4,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 5,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 6,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 7,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 8,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 9,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 10,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 11,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 12,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 13,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 14,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 15,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 16,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        },
+        {
+         "id": 17,
+         "parent": 0,
+         "active": true,
+         "particleSystem": {
+          "lengthInSec": 1.5,
+          "looping": true,
+          "prewarm": false,
+          "startDelay": 0,
+          "playOnAwake": true,
+          "simulationSpeed": 1,
+          "moveWithTransform": 0,
+          "scalingMode": 1,
+          "InitialModule": {
+           "startLifetime": 0.5,
+           "startSpeed": 1,
+           "startSize": 0.2,
+           "startColor": [
+            1,
+            1,
+            1,
+            1
+           ],
+           "maxNumParticles": 16
+          },
+          "EmissionModule": {
+           "rateOverTime": 8,
+           "m_Bursts": [
+            {
+             "time": 0,
+             "countCurve": 2,
+             "cycleCount": 1
+            }
+           ]
+          }
+         }
+        }
+       ],
+       "materials": [
+        {
+         "name": "m",
+         "shader": "Torappu/Particles/Additive",
+         "textures": {
+          "_MainTex": {
+           "tex": "flat",
+           "st": [
+            1,
+            1,
+            0,
+            0
+           ]
+          }
+         },
+         "passes": [
+          {
+           "blend": [
+            "SrcAlpha",
+            "OneMinusSrcAlpha",
+            "One",
+            "OneMinusSrcAlpha"
+           ],
+           "blendOp": "Add",
+           "zTest": "LessEqual",
+           "zWrite": false,
+           "cull": "Off",
+           "colorMask": 15
+          }
+         ],
+         "keywords": [
+          "_A"
+         ],
+         "floats": {
+          "_W": 1
+         },
+         "colors": {
+          "_Color": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "name": "m2",
+         "shader": "Torappu/Particles/Alpha Blended",
+         "textures": {
+          "_MainTex": {
+           "tex": "alt"
+          }
+         }
+        }
+       ],
+       "textures": [
+        "flat",
+        "alt"
+       ]
+      },
+      "textures": {
+       "flat": true,
+       "alt": true
+      },
+      "out": "particle systems/particles/emitters exceed cap"
+     }
+    ]
+   }
+  }
+ ]
+}

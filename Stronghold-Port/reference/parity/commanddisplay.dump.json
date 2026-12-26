@@ -1,0 +1,1367 @@
+{
+ "checks": [
+  {
+   "name": "commanddisplay",
+   "spec": {
+    "effects": {
+     "e_cmd": {
+      "name": "指令甲",
+      "desc": "指令说明",
+      "descRaw": "指令原始"
+     },
+     "e_cmd2": {
+      "name": "指令乙",
+      "desc": "第二条说明"
+     },
+     "e_cmd3": {
+      "descRaw": "第三条原始"
+     },
+     "e_bondA": {
+      "name": "效果A",
+      "desc": "盟约A说明",
+      "effectType": "BOND"
+     },
+     "e_bondB": {
+      "name": "效果B",
+      "descRaw": "盟约B原始",
+      "effectType": "BOND"
+     },
+     "e_notbond": {
+      "name": "非盟约",
+      "effectType": "OTHER"
+     },
+     "e_ret": {
+      "name": "保留被动",
+      "descRaw": "保留原始"
+     }
+    },
+    "cases": [
+     {
+      "name": "basic",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "noProgressBuff",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd2",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "commandTypeEmpty",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd3",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "bandsArray",
+      "opts": {
+       "bands": [
+        {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        },
+        {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        }
+       ],
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "retainedSame",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_cmd",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "retainedMissing",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_none",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "noCommand",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_xxx",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "noSkills",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "nullIds",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": null,
+       "commandEffectId": "e_cmd",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "noBonds",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": null,
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "noOverrides",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": null
+      }
+     },
+     {
+      "name": "progressNull",
+      "opts": {
+       "bands": {
+        "bandA": {
+         "bandId": "bandA",
+         "effectId": "e_ret",
+         "effectName": "起始策略",
+         "name": "起始A",
+         "iconId": "ia",
+         "skills": [
+          {
+           "effectId": "e_cmd",
+           "type": "ACTIVE",
+           "descRaw": "主动描述",
+           "desc": "主动短描述",
+           "buffs": [
+            {
+             "key": "refresh_shop_count_gain_coin_bond_char_chess"
+            }
+           ]
+          },
+          {
+           "effectId": "e_cmd2",
+           "type": "NONE",
+           "desc": "第二条",
+           "buffs": []
+          },
+          {
+           "effectId": "e_cmd3",
+           "type": "",
+           "buffs": [
+            {
+             "key": "other"
+            }
+           ]
+          }
+         ],
+         "buffs": [
+          {
+           "key": "gain_band_skill_from_pool_in_prep"
+          }
+         ]
+        },
+        "bandB": {
+         "bandId": "bandB",
+         "iconId": "ib",
+         "name": "起始B",
+         "skills": [
+          {
+           "effectId": "e_other",
+           "type": "PASSIVE",
+           "descRaw": "别的"
+          }
+         ],
+         "buffs": []
+        }
+       },
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd",
+       "progress": null,
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     },
+     {
+      "name": "bandsPrimitive",
+      "opts": {
+       "bands": 5,
+       "originalBandId": "bandA",
+       "commandEffectId": "e_cmd",
+       "progress": {
+        "progress": {
+         "current": 2,
+         "total": 5
+        },
+        "roundProgress": {
+         "current": 1,
+         "total": 3
+        }
+       },
+       "commandType": "ACTIVE",
+       "bonds": {
+        "b1": {
+         "bondId": "sargon",
+         "effectId": "base1",
+         "name": "盟约一"
+        },
+        "b2": {
+         "effectId": "base2"
+        },
+        "b3": {
+         "bondId": "kjerag",
+         "effectId": "base1",
+         "name": ""
+        },
+        "b4": {
+         "bondId": "laterano",
+         "effectId": "base4",
+         "name": "盟约四"
+        }
+       },
+       "bondStates": {
+        "sargon": {
+         "layers": 3.7
+        },
+        "b2": {
+         "layers": -1
+        },
+        "kjerag": {
+         "layers": "2"
+        }
+       },
+       "effectOverrides": {
+        "base1": "e_bondA",
+        "base2": "e_bondB",
+        "base3": "e_notbond",
+        "base4": "",
+        "base5": 5
+       }
+      }
+     }
+    ],
+    "texts": [
+     "{@tag}A{@unlock}B",
+     "plain",
+     "",
+     null,
+     5,
+     "{@tag}"
+    ]
+   },
+   "out": "{\"cases\":[{\"name\":\"basic\",\"out\":[{\"command\":true,\"commandType\":\"ACTIVE\",\"desc\":\"主动描述\",\"descRef\":{\"bandId\":\"bandA\",\"effectId\":\"e_cmd\",\"kind\":\"bandSkill\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_cmd\",\"name\":\"指令甲\",\"progress\":{\"current\":0x4000000000000000,\"total\":0x4014000000000000},\"roundProgress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"viewKey\":\"command:e_cmd\"},{\"command\":false,\"desc\":\"盟约A说明\",\"descRef\":{\"bondId\":\"sargon\",\"effectId\":\"e_bondA\",\"kind\":\"bondEffect\",\"layers\":0x4008000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondA\",\"layers\":0x4008000000000000,\"name\":\"盟约一\",\"viewKey\":\"bond:sargon:e_bondA\"},{\"command\":false,\"desc\":\"盟约B原始\",\"descRef\":{\"bondId\":\"b2\",\"effectId\":\"e_bondB\",\"kind\":\"bondEffect\",\"layers\":0x0000000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondB\",\"layers\":0x0000000000000000,\"name\":\"效果B\",\"viewKey\":\"bond:b2:e_bondB\"},{\"command\":false,\"desc\":\"保留原始\",\"descRef\":{\"effectId\":\"e_ret\",\"kind\":\"effect\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_ret\",\"name\":\"保留被动\",\"viewKey\":\"retained:bandA:e_ret\"}]},{\"name\":\"noProgressBuff\",\"out\":[{\"command\":true,\"commandType\":\"ACTIVE\",\"desc\":\"第二条\",\"descRef\":{\"bandId\":\"bandA\",\"effectId\":\"e_cmd2\",\"kind\":\"bandSkill\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_cmd2\",\"name\":\"指令乙\",\"progress\":{\"current\":0x4000000000000000,\"total\":0x4014000000000000},\"roundProgress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"viewKey\":\"command:e_cmd2\"},{\"command\":false,\"desc\":\"盟约A说明\",\"descRef\":{\"bondId\":\"sargon\",\"effectId\":\"e_bondA\",\"kind\":\"bondEffect\",\"layers\":0x4008000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondA\",\"layers\":0x4008000000000000,\"name\":\"盟约一\",\"viewKey\":\"bond:sargon:e_bondA\"},{\"command\":false,\"desc\":\"盟约B原始\",\"descRef\":{\"bondId\":\"b2\",\"effectId\":\"e_bondB\",\"kind\":\"bondEffect\",\"layers\":0x0000000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondB\",\"layers\":0x0000000000000000,\"name\":\"效果B\",\"viewKey\":\"bond:b2:e_bondB\"},{\"command\":false,\"desc\":\"保留原始\",\"descRef\":{\"effectId\":\"e_ret\",\"kind\":\"effect\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_ret\",\"name\":\"保留被动\",\"viewKey\":\"retained:bandA:e_ret\"}]},{\"name\":\"commandTypeEmpty\",\"out\":[{\"command\":true,\"commandType\":null,\"desc\":\"第三条原始\",\"descRef\":{\"bandId\":\"bandA\",\"effectId\":\"e_cmd3\",\"kind\":\"bandSkill\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_cmd3\",\"name\":\"起始策略\",\"progress\":{\"current\":0x4000000000000000,\"total\":0x4014000000000000},\"roundProgress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"viewKey\":\"command:e_cmd3\"},{\"command\":false,\"desc\":\"盟约A说明\",\"descRef\":{\"bondId\":\"sargon\",\"effectId\":\"e_bondA\",\"kind\":\"bondEffect\",\"layers\":0x4008000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondA\",\"layers\":0x4008000000000000,\"name\":\"盟约一\",\"viewKey\":\"bond:sargon:e_bondA\"},{\"command\":false,\"desc\":\"盟约B原始\",\"descRef\":{\"bondId\":\"b2\",\"effectId\":\"e_bondB\",\"kind\":\"bondEffect\",\"layers\":0x0000000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondB\",\"layers\":0x0000000000000000,\"name\":\"效果B\",\"viewKey\":\"bond:b2:e_bondB\"},{\"command\":false,\"desc\":\"保留原始\",\"descRef\":{\"effectId\":\"e_ret\",\"kind\":\"effect\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_ret\",\"name\":\"保留被动\",\"viewKey\":\"retained:bandA:e_ret\"}]},{\"name\":\"bandsArray\",\"out\":[{\"command\":true,\"commandType\":\"ACTIVE\",\"desc\":\"主动描述\",\"descRef\":{\"bandId\":\"bandA\",\"effectId\":\"e_cmd\",\"kind\":\"bandSkill\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_cmd\",\"name\":\"指令甲\",\"progress\":{\"current\":0x4000000000000000,\"total\":0x4014000000000000},\"roundProgress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"viewKey\":\"command:e_cmd\"},{\"command\":false,\"desc\":\"盟约A说明\",\"descRef\":{\"bondId\":\"sargon\",\"effectId\":\"e_bondA\",\"kind\":\"bondEffect\",\"layers\":0x4008000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondA\",\"layers\":0x4008000000000000,\"name\":\"盟约一\",\"viewKey\":\"bond:sargon:e_bondA\"},{\"command\":false,\"desc\":\"盟约B原始\",\"descRef\":{\"bondId\":\"b2\",\"effectId\":\"e_bondB\",\"kind\":\"bondEffect\",\"layers\":0x0000000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondB\",\"layers\":0x0000000000000000,\"name\":\"效果B\",\"viewKey\":\"bond:b2:e_bondB\"},{\"command\":false,\"desc\":\"保留原始\",\"descRef\":{\"effectId\":\"e_ret\",\"kind\":\"effect\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_ret\",\"name\":\"保留被动\",\"viewKey\":\"retained:bandA:e_ret\"}]},{\"name\":\"retainedSame\",\"out\":[{\"command\":true,\"commandType\":\"ACTIVE\",\"desc\":\"主动描述\",\"descRef\":{\"bandId\":\"bandA\",\"effectId\":\"e_cmd\",\"kind\":\"bandSkill\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_cmd\",\"name\":\"指令甲\",\"progress\":{\"current\":0x4000000000000000,\"total\":0x4014000000000000},\"roundProgress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"viewKey\":\"command:e_cmd\"},{\"command\":false,\"desc\":\"盟约A说明\",\"descRef\":{\"bondId\":\"sargon\",\"effectId\":\"e_bondA\",\"kind\":\"bondEffect\",\"layers\":0x4008000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondA\",\"layers\":0x4008000000000000,\"name\":\"盟约一\",\"viewKey\":\"bond:sargon:e_bondA\"},{\"command\":false,\"desc\":\"盟约B原始\",\"descRef\":{\"bondId\":\"b2\",\"effectId\":\"e_bondB\",\"kind\":\"bondEffect\",\"layers\":0x0000000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondB\",\"layers\":0x0000000000000000,\"name\":\"效果B\",\"viewKey\":\"bond:b2:e_bondB\"}]},{\"name\":\"retainedMissing\",\"out\":[{\"command\":true,\"commandType\":\"ACTIVE\",\"desc\":\"主动描述\",\"descRef\":{\"bandId\":\"bandA\",\"effectId\":\"e_cmd\",\"kind\":\"bandSkill\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_cmd\",\"name\":\"指令甲\",\"progress\":{\"current\":0x4000000000000000,\"total\":0x4014000000000000},\"roundProgress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"viewKey\":\"command:e_cmd\"},{\"command\":false,\"desc\":\"盟约A说明\",\"descRef\":{\"bondId\":\"sargon\",\"effectId\":\"e_bondA\",\"kind\":\"bondEffect\",\"layers\":0x4008000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondA\",\"layers\":0x4008000000000000,\"name\":\"盟约一\",\"viewKey\":\"bond:sargon:e_bondA\"},{\"command\":false,\"desc\":\"盟约B原始\",\"descRef\":{\"bondId\":\"b2\",\"effectId\":\"e_bondB\",\"kind\":\"bondEffect\",\"layers\":0x0000000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondB\",\"layers\":0x0000000000000000,\"name\":\"效果B\",\"viewKey\":\"bond:b2:e_bondB\"}]},{\"name\":\"noCommand\",\"out\":null},{\"name\":\"noSkills\",\"out\":null},{\"name\":\"nullIds\",\"out\":null},{\"name\":\"noBonds\",\"out\":[{\"command\":true,\"commandType\":\"ACTIVE\",\"desc\":\"主动描述\",\"descRef\":{\"bandId\":\"bandA\",\"effectId\":\"e_cmd\",\"kind\":\"bandSkill\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_cmd\",\"name\":\"指令甲\",\"progress\":{\"current\":0x4000000000000000,\"total\":0x4014000000000000},\"roundProgress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"viewKey\":\"command:e_cmd\"},{\"command\":false,\"desc\":\"保留原始\",\"descRef\":{\"effectId\":\"e_ret\",\"kind\":\"effect\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_ret\",\"name\":\"保留被动\",\"viewKey\":\"retained:bandA:e_ret\"}]},{\"name\":\"noOverrides\",\"out\":[{\"command\":true,\"commandType\":\"ACTIVE\",\"desc\":\"主动描述\",\"descRef\":{\"bandId\":\"bandA\",\"effectId\":\"e_cmd\",\"kind\":\"bandSkill\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_cmd\",\"name\":\"指令甲\",\"progress\":{\"current\":0x4000000000000000,\"total\":0x4014000000000000},\"roundProgress\":{\"current\":0x3ff0000000000000,\"total\":0x4008000000000000},\"viewKey\":\"command:e_cmd\"},{\"command\":false,\"desc\":\"保留原始\",\"descRef\":{\"effectId\":\"e_ret\",\"kind\":\"effect\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_ret\",\"name\":\"保留被动\",\"viewKey\":\"retained:bandA:e_ret\"}]},{\"name\":\"progressNull\",\"out\":[{\"command\":true,\"commandType\":\"ACTIVE\",\"desc\":\"主动描述\",\"descRef\":{\"bandId\":\"bandA\",\"effectId\":\"e_cmd\",\"kind\":\"bandSkill\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_cmd\",\"name\":\"指令甲\",\"viewKey\":\"command:e_cmd\"},{\"command\":false,\"desc\":\"盟约A说明\",\"descRef\":{\"bondId\":\"sargon\",\"effectId\":\"e_bondA\",\"kind\":\"bondEffect\",\"layers\":0x4008000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondA\",\"layers\":0x4008000000000000,\"name\":\"盟约一\",\"viewKey\":\"bond:sargon:e_bondA\"},{\"command\":false,\"desc\":\"盟约B原始\",\"descRef\":{\"bondId\":\"b2\",\"effectId\":\"e_bondB\",\"kind\":\"bondEffect\",\"layers\":0x0000000000000000},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_bondB\",\"layers\":0x0000000000000000,\"name\":\"效果B\",\"viewKey\":\"bond:b2:e_bondB\"},{\"command\":false,\"desc\":\"保留原始\",\"descRef\":{\"effectId\":\"e_ret\",\"kind\":\"effect\"},\"iconId\":\"ia\",\"iconKind\":\"band\",\"id\":\"e_ret\",\"name\":\"保留被动\",\"viewKey\":\"retained:bandA:e_ret\"}]},{\"name\":\"bandsPrimitive\",\"out\":null}],\"texts\":[{\"desc\":\"{@tag}A{@unlock}B\",\"out\":\"AB\"},{\"desc\":\"plain\",\"out\":\"plain\"},{\"desc\":\"\",\"out\":\"\"},{\"desc\":null,\"out\":\"\"},{\"desc\":0x4014000000000000,\"out\":\"\"},{\"desc\":\"{@tag}\",\"out\":\"\"}]}"
+  }
+ ]
+}

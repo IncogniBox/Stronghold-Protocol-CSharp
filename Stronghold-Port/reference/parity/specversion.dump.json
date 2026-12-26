@@ -1,0 +1,17 @@
+{
+ "items": [
+  {
+   "name": "unknown",
+   "want": "{\"error\":\"Battle version nope does not match loaded data\",\"ok\":false}"
+  },
+  {
+   "name": "mismatch",
+   "want": "{\"error\":\"Battle version act1autochess does not match loaded data\",\"ok\":false}"
+  },
+  {
+   "name": "match",
+   "want": "{\"ok\":true,\"stageId\":\"act1autochess_escaped_multi\"}"
+  }
+ ],
+ "probes": []
+}

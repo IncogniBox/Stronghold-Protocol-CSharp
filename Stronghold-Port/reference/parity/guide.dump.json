@@ -1,0 +1,420 @@
+{
+ "checks": [
+  {
+   "name": "guide",
+   "spec": {
+    "missing": [
+     "autochess_home_4",
+     "autochess_shop_6"
+    ],
+    "stageCases": [
+     {
+      "page": null,
+      "failed": []
+     },
+     {
+      "page": {
+       "urls": []
+      },
+      "failed": []
+     },
+     {
+      "page": {
+       "urls": [
+        "a",
+        "b"
+       ]
+      },
+      "failed": []
+     },
+     {
+      "page": {
+       "urls": [
+        "a",
+        "b"
+       ]
+      },
+      "failed": [
+       "a"
+      ]
+     },
+     {
+      "page": {
+       "urls": [
+        "a",
+        "b"
+       ]
+      },
+      "failed": [
+       "a",
+       "b"
+      ]
+     },
+     {
+      "page": {},
+      "failed": []
+     },
+     {
+      "page": {
+       "urls": [
+        "a",
+        null
+       ]
+      },
+      "failed": []
+     }
+    ],
+    "preloadCases": [
+     {
+      "pages": null,
+      "i": 0,
+      "failed": []
+     },
+     {
+      "pages": [],
+      "i": 0,
+      "failed": []
+     },
+     {
+      "pages": [
+       {
+        "urls": [
+         "x"
+        ]
+       }
+      ],
+      "i": 0,
+      "failed": []
+     },
+     {
+      "pages": [
+       {
+        "urls": [
+         "a"
+        ]
+       },
+       {
+        "urls": [
+         "b"
+        ]
+       },
+       {
+        "urls": [
+         "c"
+        ]
+       }
+      ],
+      "i": 0,
+      "failed": []
+     },
+     {
+      "pages": [
+       {
+        "urls": [
+         "a"
+        ]
+       },
+       {
+        "urls": [
+         "b"
+        ]
+       },
+       {
+        "urls": [
+         "c"
+        ]
+       }
+      ],
+      "i": 2,
+      "failed": []
+     },
+     {
+      "pages": [
+       {
+        "urls": [
+         "a"
+        ]
+       },
+       {
+        "urls": [
+         "b"
+        ]
+       },
+       {
+        "urls": [
+         "c"
+        ]
+       }
+      ],
+      "i": -1,
+      "failed": []
+     },
+     {
+      "pages": [
+       {
+        "urls": [
+         "a"
+        ]
+       },
+       {
+        "urls": [
+         "b"
+        ]
+       },
+       {
+        "urls": [
+         "c"
+        ]
+       }
+      ],
+      "i": 1.5,
+      "failed": []
+     },
+     {
+      "pages": [
+       {
+        "urls": [
+         "a"
+        ]
+       },
+       {
+        "urls": [
+         "b"
+        ]
+       },
+       {
+        "urls": [
+         "c"
+        ]
+       }
+      ],
+      "i": null,
+      "failed": []
+     },
+     {
+      "pages": [
+       {
+        "urls": [
+         "a"
+        ]
+       },
+       {
+        "urls": [
+         "b"
+        ]
+       },
+       {
+        "urls": [
+         "c"
+        ]
+       }
+      ],
+      "i": 99,
+      "failed": [
+       "a"
+      ]
+     },
+     {
+      "pages": [
+       {
+        "urls": [
+         "a"
+        ]
+       },
+       {
+        "urls": [
+         "b",
+         "c"
+        ]
+       }
+      ],
+      "i": 0,
+      "failed": [
+       "b"
+      ]
+     },
+     {
+      "pages": [
+       {
+        "urls": []
+       },
+       {
+        "urls": [
+         "b"
+        ]
+       }
+      ],
+      "i": 0,
+      "failed": []
+     }
+    ],
+    "openCases": [
+     0,
+     -3,
+     5,
+     2.9,
+     "5",
+     null,
+     true
+    ],
+    "indexCases": [
+     [
+      0,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      -1,
+      5
+     ],
+     [
+      2.5,
+      5
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      "3",
+      5
+     ],
+     [
+      null,
+      5
+     ]
+    ],
+    "keyCases": [
+     [
+      "Escape",
+      {},
+      5,
+      2
+     ],
+     [
+      "ArrowRight",
+      {},
+      5,
+      2
+     ],
+     [
+      "d",
+      {},
+      5,
+      2
+     ],
+     [
+      "D",
+      {},
+      5,
+      2
+     ],
+     [
+      "PageDown",
+      {},
+      5,
+      2
+     ],
+     [
+      "ArrowLeft",
+      {},
+      5,
+      0
+     ],
+     [
+      "a",
+      {},
+      5,
+      0
+     ],
+     [
+      "PageUp",
+      {},
+      5,
+      0
+     ],
+     [
+      "Home",
+      {},
+      5,
+      3
+     ],
+     [
+      "End",
+      {},
+      5,
+      3
+     ],
+     [
+      "ArrowRight",
+      {},
+      0,
+      0
+     ],
+     [
+      "Home",
+      {},
+      0,
+      0
+     ],
+     [
+      "x",
+      {},
+      5,
+      2
+     ],
+     [
+      " ",
+      {},
+      5,
+      2
+     ],
+     [
+      "Shift",
+      {},
+      5,
+      2
+     ],
+     [
+      "",
+      {},
+      5,
+      2
+     ],
+     [
+      "Escape",
+      {
+       "ctrl": true
+      },
+      5,
+      2
+     ],
+     [
+      "ArrowRight",
+      {
+       "meta": true
+      },
+      5,
+      2
+     ],
+     [
+      "a",
+      {
+       "alt": true
+      },
+      5,
+      2
+     ]
+    ]
+   },
+   "out": "{\"chapters\":[{\"id\":\"home\",\"micro\":\"BASICS\",\"name\":\"基础规则\",\"pages\":[[\"autochess_home_1\",\"卫戍协议已运行\"],[\"autochess_home_2\",\"攻防战\"],[\"autochess_home_3\",\"休整期 · 区域\"],[\"autochess_home_4\",\"休整期 · 资金与调度\"],[\"autochess_home_5\",\"机变阶段\"],[\"autochess_home_6\",\"限时战斗\"],[\"autochess_home_7\",\"作战期\"],[\"autochess_home_8\",\"协同战斗\"],[\"autochess_home_9\",\"盟约\"]]},{\"id\":\"shop\",\"micro\":\"HANDBOOK\",\"name\":\"调度手册\",\"pages\":[[\"autochess_shop_1\",\"调度手册\"],[\"autochess_shop_2\",\"干员晋级\"],[\"autochess_shop_3\",\"加成情况\"],[\"autochess_shop_4\",\"卫戍能力\"],[\"autochess_shop_5\",\"盟约\"],[\"autochess_shop_6\",\"助战及自选编队\"]]},{\"id\":\"handbook\",\"micro\":\"ADVANCED\",\"name\":\"进阶图鉴\",\"pages\":[[\"autochess_handbook_1\",\"敌人类型\"],[\"autochess_handbook_2\",\"盟约激活与叠加\"],[\"autochess_handbook_3\",\"追加盟约\"],[\"autochess_handbook_4\",\"策略与轮选\"]]}],\"index\":[0x0000000000000000,0x4010000000000000,0x4010000000000000,0x0000000000000000,0x4004000000000000,0x0000000000000000,0x4008000000000000,0x0000000000000000],\"keys\":[{\"action\":\"close\",\"handled\":true,\"page\":null},{\"action\":\"go\",\"handled\":true,\"page\":0x4008000000000000},{\"action\":\"go\",\"handled\":true,\"page\":0x4008000000000000},{\"action\":\"go\",\"handled\":true,\"page\":0x4008000000000000},{\"action\":\"go\",\"handled\":true,\"page\":0x4008000000000000},{\"action\":\"go\",\"handled\":true,\"page\":0x4010000000000000},{\"action\":\"go\",\"handled\":true,\"page\":0x4010000000000000},{\"action\":\"go\",\"handled\":true,\"page\":0x4010000000000000},{\"action\":\"go\",\"handled\":true,\"page\":0x0000000000000000},{\"action\":\"go\",\"handled\":true,\"page\":0x4010000000000000},{\"action\":\"go\",\"handled\":true,\"page\":null},{\"action\":\"go\",\"handled\":true,\"page\":null},{\"action\":null,\"handled\":true,\"page\":null},{\"action\":null,\"handled\":true,\"page\":null},{\"action\":null,\"handled\":false,\"page\":null},{\"action\":null,\"handled\":false,\"page\":null},{\"action\":null,\"handled\":false,\"page\":null},{\"action\":null,\"handled\":false,\"page\":null},{\"action\":null,\"handled\":false,\"page\":null}],\"open\":[0x0000000000000000,0x0000000000000000,0x4014000000000000,0x4000000000000000,0x4014000000000000,0x0000000000000000,0x3ff0000000000000],\"pages\":[{\"chapter\":0x0000000000000000,\"key\":\"autochess_home_1\",\"title\":\"卫戍协议已运行\",\"url\":\"local/guide/autochess_home_1.png\",\"urls\":[\"local/guide/autochess_home_1.png\",\"mirror/guide/autochess_home_1.png\"]},{\"chapter\":0x0000000000000000,\"key\":\"autochess_home_2\",\"title\":\"攻防战\",\"url\":\"local/guide/autochess_home_2.png\",\"urls\":[\"local/guide/autochess_home_2.png\",\"mirror/guide/autochess_home_2.png\"]},{\"chapter\":0x0000000000000000,\"key\":\"autochess_home_3\",\"title\":\"休整期 · 区域\",\"url\":\"local/guide/autochess_home_3.png\",\"urls\":[\"local/guide/autochess_home_3.png\",\"mirror/guide/autochess_home_3.png\"]},{\"chapter\":0x0000000000000000,\"key\":\"autochess_home_5\",\"title\":\"机变阶段\",\"url\":\"local/guide/autochess_home_5.png\",\"urls\":[\"local/guide/autochess_home_5.png\",\"mirror/guide/autochess_home_5.png\"]},{\"chapter\":0x0000000000000000,\"key\":\"autochess_home_6\",\"title\":\"限时战斗\",\"url\":\"local/guide/autochess_home_6.png\",\"urls\":[\"local/guide/autochess_home_6.png\",\"mirror/guide/autochess_home_6.png\"]},{\"chapter\":0x0000000000000000,\"key\":\"autochess_home_7\",\"title\":\"作战期\",\"url\":\"local/guide/autochess_home_7.png\",\"urls\":[\"local/guide/autochess_home_7.png\",\"mirror/guide/autochess_home_7.png\"]},{\"chapter\":0x0000000000000000,\"key\":\"autochess_home_8\",\"title\":\"协同战斗\",\"url\":\"local/guide/autochess_home_8.png\",\"urls\":[\"local/guide/autochess_home_8.png\",\"mirror/guide/autochess_home_8.png\"]},{\"chapter\":0x0000000000000000,\"key\":\"autochess_home_9\",\"title\":\"盟约\",\"url\":\"local/guide/autochess_home_9.png\",\"urls\":[\"local/guide/autochess_home_9.png\",\"mirror/guide/autochess_home_9.png\"]},{\"chapter\":0x3ff0000000000000,\"key\":\"autochess_shop_1\",\"title\":\"调度手册\",\"url\":\"local/guide/autochess_shop_1.png\",\"urls\":[\"local/guide/autochess_shop_1.png\",\"mirror/guide/autochess_shop_1.png\"]},{\"chapter\":0x3ff0000000000000,\"key\":\"autochess_shop_2\",\"title\":\"干员晋级\",\"url\":\"local/guide/autochess_shop_2.png\",\"urls\":[\"local/guide/autochess_shop_2.png\",\"mirror/guide/autochess_shop_2.png\"]},{\"chapter\":0x3ff0000000000000,\"key\":\"autochess_shop_3\",\"title\":\"加成情况\",\"url\":\"local/guide/autochess_shop_3.png\",\"urls\":[\"local/guide/autochess_shop_3.png\",\"mirror/guide/autochess_shop_3.png\"]},{\"chapter\":0x3ff0000000000000,\"key\":\"autochess_shop_4\",\"title\":\"卫戍能力\",\"url\":\"local/guide/autochess_shop_4.png\",\"urls\":[\"local/guide/autochess_shop_4.png\",\"mirror/guide/autochess_shop_4.png\"]},{\"chapter\":0x3ff0000000000000,\"key\":\"autochess_shop_5\",\"title\":\"盟约\",\"url\":\"local/guide/autochess_shop_5.png\",\"urls\":[\"local/guide/autochess_shop_5.png\",\"mirror/guide/autochess_shop_5.png\"]},{\"chapter\":0x4000000000000000,\"key\":\"autochess_handbook_1\",\"title\":\"敌人类型\",\"url\":\"local/guide/autochess_handbook_1.png\",\"urls\":[\"local/guide/autochess_handbook_1.png\",\"mirror/guide/autochess_handbook_1.png\"]},{\"chapter\":0x4000000000000000,\"key\":\"autochess_handbook_2\",\"title\":\"盟约激活与叠加\",\"url\":\"local/guide/autochess_handbook_2.png\",\"urls\":[\"local/guide/autochess_handbook_2.png\",\"mirror/guide/autochess_handbook_2.png\"]},{\"chapter\":0x4000000000000000,\"key\":\"autochess_handbook_3\",\"title\":\"追加盟约\",\"url\":\"local/guide/autochess_handbook_3.png\",\"urls\":[\"local/guide/autochess_handbook_3.png\",\"mirror/guide/autochess_handbook_3.png\"]},{\"chapter\":0x4000000000000000,\"key\":\"autochess_handbook_4\",\"title\":\"策略与轮选\",\"url\":\"local/guide/autochess_handbook_4.png\",\"urls\":[\"local/guide/autochess_handbook_4.png\",\"mirror/guide/autochess_handbook_4.png\"]}],\"preload\":[null,null,null,\"b\",\"a\",\"a\",null,\"b\",\"b\",\"c\",\"b\"],\"stages\":[{\"kind\":\"tips\"},{\"kind\":\"tips\"},{\"kind\":\"image\",\"src\":\"a\"},{\"kind\":\"image\",\"src\":\"b\"},{\"kind\":\"tips\"},{\"kind\":\"tips\"},{\"kind\":\"image\",\"src\":\"a\"}]}"
+  }
+ ]
+}

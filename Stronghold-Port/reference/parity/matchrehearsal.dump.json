@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "name": "gates",
+   "want": "{\"botHost\":{\"delegated\":0x0000000000000000,\"job\":false,\"sent\":0x0000000000000000,\"tasks\":0x0000000000000000},\"cs\":{\"delegated\":0x0000000000000000,\"job\":false,\"sent\":0x0000000000000000,\"tasks\":0x0000000000000000},\"disposed\":{\"delegated\":0x0000000000000000,\"job\":false,\"sent\":0x0000000000000000,\"tasks\":0x0000000000000000},\"ended\":{\"delegated\":0x0000000000000000,\"job\":false,\"sent\":0x0000000000000000,\"tasks\":0x0000000000000000},\"hostLeft\":{\"delegated\":0x0000000000000000,\"job\":false,\"sent\":0x0000000000000000,\"tasks\":0x0000000000000000},\"hostOffline\":{\"delegated\":0x0000000000000000,\"job\":false,\"sent\":0x0000000000000000,\"tasks\":0x0000000000000000},\"inputsOne\":false,\"noHost\":{\"delegated\":0x0000000000000000,\"job\":false,\"sent\":0x0000000000000000,\"tasks\":0x0000000000000000},\"notBot\":false,\"off\":{\"delegated\":0x0000000000000000,\"job\":false,\"sent\":0x0000000000000000,\"tasks\":0x0000000000000000},\"sendFail\":{\"delegated\":0x0000000000000000,\"job\":false,\"sent\":0x0000000000000000,\"tasks\":0x0000000000000000},\"tasks\":0x0000000000000000}"
+  },
+  {
+   "name": "success",
+   "want": "{\"frames\":[{\"cap\":0x4097700000000000,\"pid\":\"host1\",\"playerId\":\"bot1\",\"specs\":0x4008000000000000,\"t\":\"b.rehearsal\",\"taskId\":\"M1.7.0.1\"}],\"job\":{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"inputs\":0x4008000000000000,\"pending\":true,\"plans\":0x4008000000000000},\"seq\":0x3ff0000000000000,\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x0000000000000000},\"tasks\":[{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"executor\":\"host1\",\"id\":\"M1.7.0.1\",\"inputs\":0x4008000000000000,\"pending\":true,\"plans\":0x4008000000000000,\"timer\":true}],\"timers\":[{\"cancelled\":false,\"ms\":0x40a7700000000000}]}"
+  },
+  {
+   "name": "accept",
+   "want": "{\"frames\":[\"b.rehearsal\"],\"job\":{\"best\":0x3ff0000000000000,\"cap\":0x4097700000000000,\"done\":true,\"inputs\":0x4008000000000000,\"pending\":false,\"plans\":0x4008000000000000},\"settled\":0x3ff0000000000000,\"stats\":{\"answered\":0x3ff0000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x0000000000000000},\"tasks\":[]}"
+  },
+  {
+   "name": "invalid",
+   "want": "{\"error\":{\"frames\":[\"b.rehearsal\",\"b.rehearsalCancel\"],\"job\":{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"inputs\":0x4008000000000000,\"pending\":false,\"plans\":0x4008000000000000},\"settled\":0x3ff0000000000000,\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x3ff0000000000000},\"tasks\":[]},\"fraction\":{\"frames\":[\"b.rehearsal\",\"b.rehearsalCancel\"],\"job\":{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"inputs\":0x4008000000000000,\"pending\":false,\"plans\":0x4008000000000000},\"settled\":0x3ff0000000000000,\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x3ff0000000000000},\"tasks\":[]},\"negative\":{\"frames\":[\"b.rehearsal\",\"b.rehearsalCancel\"],\"job\":{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"inputs\":0x4008000000000000,\"pending\":false,\"plans\":0x4008000000000000},\"settled\":0x3ff0000000000000,\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x3ff0000000000000},\"tasks\":[]},\"outOfRange\":{\"frames\":[\"b.rehearsal\",\"b.rehearsalCancel\"],\"job\":{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"inputs\":0x4008000000000000,\"pending\":false,\"plans\":0x4008000000000000},\"settled\":0x3ff0000000000000,\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x3ff0000000000000},\"tasks\":[]},\"unknown\":{\"frames\":[\"b.rehearsal\"],\"job\":{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"inputs\":0x4008000000000000,\"pending\":true,\"plans\":0x4008000000000000},\"settled\":0x0000000000000000,\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x0000000000000000},\"tasks\":[{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"executor\":\"host1\",\"id\":\"M1.7.0.1\",\"inputs\":0x4008000000000000,\"pending\":true,\"plans\":0x4008000000000000,\"timer\":true}]},\"wrongExecutor\":{\"frames\":[\"b.rehearsal\"],\"job\":{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"inputs\":0x4008000000000000,\"pending\":true,\"plans\":0x4008000000000000},\"settled\":0x0000000000000000,\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x0000000000000000},\"tasks\":[{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"executor\":\"host1\",\"id\":\"M1.7.0.1\",\"inputs\":0x4008000000000000,\"pending\":true,\"plans\":0x4008000000000000,\"timer\":true}]}}"
+  },
+  {
+   "name": "timeout",
+   "want": "{\"frames\":[\"b.rehearsal\",\"b.rehearsalCancel\"],\"job\":{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"inputs\":0x4008000000000000,\"pending\":false,\"plans\":0x4008000000000000},\"settled\":0x3ff0000000000000,\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x3ff0000000000000},\"tasks\":[]}"
+  },
+  {
+   "name": "hostChanged",
+   "want": "{\"changed\":{\"hostId\":\"other\",\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x3ff0000000000000},\"tasks\":[]},\"same\":{\"stats\":{\"answered\":0x0000000000000000,\"delegated\":0x3ff0000000000000,\"takeovers\":0x0000000000000000},\"tasks\":[{\"best\":0x0000000000000000,\"cap\":0x4097700000000000,\"done\":false,\"executor\":\"host1\",\"id\":\"M1.7.0.1\",\"inputs\":0x4008000000000000,\"pending\":true,\"plans\":0x4008000000000000,\"timer\":true}]}}"
+  },
+  {
+   "name": "cancel",
+   "want": "{\"dead\":{\"frames\":[],\"tasks\":0x0000000000000000},\"live\":{\"frames\":[\"b.rehearsal\",\"b.rehearsalCancel\"],\"tasks\":[]}}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "gates"
+  },
+  {
+   "name": "success"
+  },
+  {
+   "name": "accept"
+  },
+  {
+   "name": "invalid"
+  },
+  {
+   "name": "timeout"
+  },
+  {
+   "name": "hostChanged"
+  },
+  {
+   "name": "cancel"
+  }
+ ]
+}

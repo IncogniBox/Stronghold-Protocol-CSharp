@@ -1,0 +1,42 @@
+{
+ "items": [
+  {
+   "name": "finish.victory",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[\"p0\",\"p1\"],\"log\":[[\"stopClientCombat\"],[\"collectSimErrors\",\"b1\",true],[\"charDamage\",\"p0\",0x4008000000000000],[\"dispatch\",\"p0\",\"onBattleResult\",true,true,0x0000000000000000],[\"markPublic\"],[\"finish\",true,null,\"victory\"]],\"overtimeAt\":0x0000000000000000,\"ps\":{\"bounties\":0x3ff0000000000000,\"creditedKills\":0x4000000000000000,\"dirtied\":0x4000000000000000,\"dmgDealt\":0x402b000000000000,\"fundsGained\":0x4022000000000000,\"kills\":0x4008000000000000,\"pendingFunds\":0x4022000000000000},\"runner\":\"null\",\"timers\":[[\"t1500\",0x4097700000000000]]}"
+  },
+  {
+   "name": "finish.hiddenWin",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[\"p0\"],\"log\":[[\"stopClientCombat\"],[\"collectSimErrors\",\"f1\",true],[\"charDamage\",\"p0\",0x4008000000000000],[\"dispatch\",\"p0\",\"onBattleResult\",true,true,0x0000000000000000],[\"markPublic\"],[\"finish\",true,true,\"victory\"]],\"overtimeAt\":0x0000000000000000,\"ps\":{\"bounties\":0x0000000000000000,\"creditedKills\":0x4000000000000000,\"dirtied\":0x3ff0000000000000,\"dmgDealt\":0x402b000000000000,\"fundsGained\":0x4010000000000000,\"kills\":0x4008000000000000,\"pendingFunds\":0x4010000000000000},\"runner\":\"null\",\"timers\":[[\"t1500\",0x4097700000000000]]}"
+  },
+  {
+   "name": "finish.hiddenLose",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[\"p0\"],\"log\":[[\"stopClientCombat\"],[\"collectSimErrors\",\"f1\",true],[\"charDamage\",\"p0\",0x4008000000000000],[\"dispatch\",\"p0\",\"onBattleResult\",true,true,0x0000000000000000],[\"markPublic\"],[\"finish\",true,false,\"victory\"]],\"overtimeAt\":0x0000000000000000,\"ps\":{\"bounties\":0x0000000000000000,\"creditedKills\":0x4000000000000000,\"dirtied\":0x3ff0000000000000,\"dmgDealt\":0x402b000000000000,\"fundsGained\":0x4010000000000000,\"kills\":0x4008000000000000,\"pendingFunds\":0x4010000000000000},\"runner\":\"null\",\"timers\":[[\"t1500\",0x4097700000000000]]}"
+  },
+  {
+   "name": "finish.wrongPhase",
+   "want": "{\"log\":[],\"timers\":0x0000000000000000}"
+  },
+  {
+   "name": "finish.synthetic",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[\"p0\"],\"log\":[[\"stopClientCombat\"],[\"collectSimErrors\",\"f1\",true],[\"charDamage\",\"p0\",0x4008000000000000],[\"dispatch\",\"p0\",\"onBattleResult\",true,true,0x0000000000000000],[\"markPublic\"],[\"finish\",true,null,\"victory\"]],\"overtimeAt\":0x0000000000000000,\"ps\":{\"bounties\":0x3ff0000000000000,\"creditedKills\":0x4000000000000000,\"dirtied\":0x4000000000000000,\"dmgDealt\":0x402b000000000000,\"fundsGained\":0x4010000000000000,\"kills\":0x4008000000000000,\"pendingFunds\":0x4010000000000000},\"runner\":\"null\",\"timers\":[[\"t1500\",0x4097700000000000]]}"
+  },
+  {
+   "name": "finish.leaked",
+   "want": "{\"deadline\":0x0000000000000000,\"lastResults\":[\"p0\"],\"log\":[[\"stopClientCombat\"],[\"collectSimErrors\",\"f1\",true],[\"charDamage\",\"p0\",0x4008000000000000],[\"dispatch\",\"p0\",\"onBattleResult\",true,true,0x0000000000000000],[\"markPublic\"],[\"finish\",true,null,\"victory\"]],\"overtimeAt\":0x0000000000000000,\"ps\":{\"bounties\":0x3ff0000000000000,\"creditedKills\":0x4000000000000000,\"dirtied\":0x4000000000000000,\"dmgDealt\":0x402b000000000000,\"fundsGained\":0x4010000000000000,\"kills\":0x4008000000000000,\"pendingFunds\":0x4010000000000000},\"runner\":\"null\",\"timers\":[[\"t1500\",0x4097700000000000]]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "finish.victory"
+  },
+  {
+   "name": "finish.hidden"
+  },
+  {
+   "name": "finish.wrongPhase"
+  },
+  {
+   "name": "finish.perfect"
+  }
+ ]
+}

@@ -1,0 +1,772 @@
+{
+ "checks": [
+  {
+   "name": "vxffx.trace",
+   "out": "[{\"flights\":[],\"flys\":[],\"kills\":0x0000000000000000,\"op\":\"frame\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x0000000000000000,\"op\":\"skill\",\"plays\":[],\"ret\":false,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x0000000000000000,\"op\":\"sync\",\"plays\":[{\"id\":\"a1\",\"key\":\"ap\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}},{\"id\":\"a1\",\"key\":\"idlea\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"skip\":null,\"track\":null}}],\"ret\":null,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000},{\"flights\":[{\"kind\":\"ranged\",\"src\":\"a1\",\"tgt\":\"e1\"}],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"attack\",\"plays\":[{\"id\":\"a1\",\"key\":\"dis\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}}],\"ret\":{\"skipBody\":false},\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"damage\",\"plays\":[],\"ret\":false,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"damage\",\"plays\":[{\"id\":\"e1\",\"key\":\"g1\",\"o\":{\"flipFrom\":\"a1\",\"follow\":null,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}},{\"id\":\"e1\",\"key\":\"g2\",\"o\":{\"flipFrom\":\"a1\",\"follow\":null,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}},{\"id\":\"e1\",\"key\":\"hit_a\",\"o\":{\"flipFrom\":\"a1\",\"follow\":null,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}},{\"id\":\"e1\",\"key\":\"hit_b\",\"o\":{\"flipFrom\":\"a1\",\"follow\":null,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}}],\"ret\":true,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"damage\",\"plays\":[],\"ret\":false,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"frame\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"sync\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"simFx\",\"plays\":[{\"id\":\"a1\",\"key\":\"start_fx\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"skip\":null,\"track\":null}},{\"id\":\"a1\",\"key\":\"start2\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"skip\":null,\"track\":null}}],\"ret\":true,\"spawns\":[{\"groundZ\":0xbfe6666666666666,\"important\":true,\"k\":\"m2\",\"loop\":true,\"pos\":[0xc024000000000000,0xc022000000000000,0xbfe6666666666666],\"track\":{\"anchor\":[0xc024000000000000,0xc022000000000000,0xbfe6666666666666],\"jit\":false,\"mirror\":false,\"pitch\":0x0000000000000000,\"yaw\":0x0000000000000000}},{\"groundZ\":0xbfe6666666666666,\"important\":true,\"k\":\"m2\",\"loop\":true,\"pos\":[0xc024000000000000,0xc022000000000000,0xbfe6666666666666],\"track\":{\"anchor\":[0xc024000000000000,0xc022000000000000,0xbfe6666666666666],\"jit\":false,\"mirror\":true,\"pitch\":0x0000000000000000,\"yaw\":0x3ca1a62633145c07}}],\"stops\":0x0000000000000000,\"time\":0x0000000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"advance\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"sync\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"simFx\",\"plays\":[{\"id\":\"e1\",\"key\":\"trace_fx\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"skip\":null,\"track\":null}}],\"ret\":true,\"spawns\":[],\"stops\":0x0000000000000000,\"time\":0x3fe0000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"advance\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x3ff0000000000000,\"time\":0x3ff8000000000000,\"timers\":0x3ff0000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"sync\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x3ff0000000000000,\"time\":0x3ff8000000000000,\"timers\":0x3ff0000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"simFx\",\"plays\":[{\"id\":\"e1\",\"key\":\"latch_fx\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"skip\":null,\"track\":null}},{\"id\":\"e1\",\"key\":\"dh1\",\"o\":{\"flipFrom\":\"a1\",\"follow\":null,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}},{\"id\":\"e1\",\"key\":\"dh2\",\"o\":{\"flipFrom\":\"a1\",\"follow\":null,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}},{\"id\":\"e1\",\"key\":\"att_hit\",\"o\":{\"flipFrom\":\"a1\",\"follow\":null,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}}],\"ret\":true,\"spawns\":[],\"stops\":0x3ff0000000000000,\"time\":0x3ff8000000000000,\"timers\":0x3ff0000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"advance\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4000000000000000,\"time\":0x4012000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"sync\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4000000000000000,\"time\":0x4012000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"skill\",\"plays\":[],\"ret\":false,\"spawns\":[],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"sync\",\"plays\":[{\"id\":\"a1\",\"key\":\"ap\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}},{\"id\":\"a1\",\"key\":\"idlea\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"skip\":null,\"track\":null}}],\"ret\":null,\"spawns\":[],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"skill\",\"plays\":[],\"ret\":false,\"spawns\":[],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x3ff0000000000000,\"op\":\"sync\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x0000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x4000000000000000,\"op\":\"simFx\",\"plays\":[{\"id\":\"a1\",\"key\":\"dis\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":null,\"loop\":null,\"skip\":null,\"track\":null}},{\"id\":\"a1\",\"key\":\"start_fx\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"skip\":null,\"track\":null}},{\"id\":\"a1\",\"key\":\"start2\",\"o\":{\"flipFrom\":null,\"follow\":true,\"fxOwner\":null,\"important\":true,\"loop\":true,\"skip\":null,\"track\":null}}],\"ret\":true,\"spawns\":[{\"groundZ\":0xbfe6666666666666,\"important\":true,\"k\":\"m2\",\"loop\":true,\"pos\":[0xc024000000000000,0xc022000000000000,0xbfe6666666666666],\"track\":{\"anchor\":[0xc024000000000000,0xc022000000000000,0xbfe6666666666666],\"jit\":false,\"mirror\":false,\"pitch\":0x0000000000000000,\"yaw\":0x0000000000000000}}],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x4000000000000000,\"op\":\"simFx\",\"plays\":[],\"ret\":true,\"spawns\":[],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x4000000000000000,\"op\":\"simFx\",\"plays\":[],\"ret\":true,\"spawns\":[],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x4000000000000000,\"op\":\"frame\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x4000000000000000,\"op\":\"sync\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x4000000000000000,\"op\":\"castStart\",\"plays\":[],\"ret\":false,\"spawns\":[],\"stops\":0x4018000000000000,\"time\":0x4012000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x4000000000000000,\"op\":\"release\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x401c000000000000,\"time\":0x4012000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x4000000000000000,\"op\":\"keys\",\"plays\":[],\"ret\":[\"idlea\",\"idlec\",\"ogidle\",\"ap\",\"dis\",\"g1\",\"g2\",\"hit_a\",\"hit_b\",\"g3\",\"og1\",\"pe1\",\"body_pe\",\"cast_a\",\"cast_b\",\"pe2\",\"m2\",\"dh1\",\"dh2\",\"att_hit\",\"att_pe\",\"start_fx\",\"start2\",\"trace_fx\",\"latch_fx\"],\"spawns\":[],\"stops\":0x401c000000000000,\"time\":0x4012000000000000,\"timers\":0x4000000000000000},{\"flights\":[],\"flys\":[],\"kills\":0x4000000000000000,\"op\":\"clear\",\"plays\":[],\"ret\":null,\"spawns\":[],\"stops\":0x401c000000000000,\"time\":0x4012000000000000,\"timers\":0x4000000000000000}]",
+   "spec": {
+    "idx": {
+     "prefabs": {
+      "idleA": {
+       "follow": 1
+      },
+      "idleB": {
+       "follow": 2
+      },
+      "idleC": {},
+      "idleBad": {
+       "follow": "1"
+      }
+     },
+     "projectiles": {
+      "p1": {
+       "main": "Main_FX",
+       "onHit": [
+        "hit_a",
+        null,
+        "Hit_B"
+       ],
+       "behaviours": [
+        {
+         "class": "SequenceEffectBehaviour",
+         "fields": {
+          "_effectGroups": [
+           {
+            "effectsWhenHit": [
+             "g1",
+             "g2"
+            ]
+           },
+           {
+            "effectsWhenHit": []
+           },
+           {
+            "effectsWhenHit": [
+             "g3",
+             null
+            ]
+           }
+          ],
+          "_enableOverloadEffect": true,
+          "_overloadGroups": [
+           {
+            "effectsWhenHit": [
+             "og1"
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "class": "AttachToTarget",
+         "fields": {
+          "_delayAfterReached": true,
+          "_delayTime": 0.5
+         }
+        }
+       ],
+       "effects": [
+        "pe1"
+       ]
+      },
+      "p2": {
+       "main": "m2",
+       "movement": true,
+       "effects": [
+        "pe2"
+       ],
+       "behaviours": [
+        {
+         "class": "AdvancedMovement",
+         "fields": {
+          "_useDynamicSpeed": true,
+          "_speed": 2,
+          "_deltaSpeedPerSec": 3,
+          "_finalSpeed": 6,
+          "_awayFromSourceAsDirection": true
+         }
+        },
+        {
+         "class": "HoveringInPlaceMovement",
+         "fields": {
+          "_radius": 1.5,
+          "_speed": 0.4
+         }
+        },
+        {
+         "class": "XMovementSwitchController",
+         "fields": {
+          "_randomOffsetMax": [
+           0.75,
+           0.2
+          ],
+          "_traceTargetBuff": {
+           "overrideEffectKey": "Trace_FX"
+          }
+         }
+        }
+       ]
+      },
+      "p2_attach": {
+       "onHit": [
+        "att_hit"
+       ],
+       "behaviours": [
+        {
+         "class": "AttachToTarget",
+         "fields": {
+          "_delayAfterReached": false
+         }
+        },
+        {
+         "class": "SequenceEffectBehaviour",
+         "fields": {
+          "_effectGroups": [
+           {
+            "effectsWhenHit": [
+             "dh1",
+             "dh2"
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "class": "Other",
+         "fields": {
+          "_actionController": {
+           "_extraBuffsInTheEnd": [
+            {
+             "overrideEffectKey": "Latch_FX"
+            }
+           ]
+          }
+         }
+        }
+       ],
+       "effects": [
+        "att_pe"
+       ]
+      },
+      "body": {
+       "main": "Body",
+       "effects": [
+        "body_pe"
+       ]
+      },
+      "p3_attach": {
+       "onHit": [
+        "x"
+       ]
+      }
+     },
+     "units": {
+      "u1": {
+       "modes": [
+        {
+         "name": "S2",
+         "attack": {
+          "class": "MultiFunnelsNormalAttack",
+          "projectileKey": "Body",
+          "abilities": [
+           {
+            "node": "a1",
+            "mount": "SPECIAL_1",
+            "projectileKey": "p1",
+            "emitters": [
+             {
+              "class": "FunnelEffectEmitter",
+              "idleEffect": [
+               "IdleA"
+              ],
+              "useIdleBackEffect": true,
+              "idleBackEffect": [
+               "idleC"
+              ],
+              "useOverloadEffect": true,
+              "overloadIdleEffect": [
+               "OgIdle"
+              ],
+              "appearEffect": [
+               "Ap"
+              ],
+              "disappearEffect": [
+               "Dis"
+              ]
+             }
+            ]
+           },
+           {
+            "node": "a2",
+            "mount": "SPECIAL_2",
+            "projectileKey": "nope"
+           }
+          ]
+         }
+        },
+        {
+         "name": "S3",
+         "attack": {
+          "class": "NormalAttack",
+          "abilities": []
+         }
+        }
+       ],
+       "abilities": [
+        {
+         "name": "shot",
+         "class": "MultiFunnelNormalAttack",
+         "node": "g1",
+         "modes": [],
+         "mount": "SPECIAL_0",
+         "projectileKey": "P3",
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "mount": "SPECIAL_1",
+           "projectileKey": "p2"
+          }
+         ],
+         "uses": [
+          {
+           "list": "cast",
+           "keys": [
+            "Cast_A",
+            null
+           ],
+           "startEvent": "ON_CAST_START"
+          },
+          {
+           "list": "cast",
+           "keys": [
+            "cast_b"
+           ],
+           "oneshot": false
+          },
+          {
+           "list": "other",
+           "keys": [
+            "skip"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "idle",
+         "kind": "general",
+         "when": "passive",
+         "class": "PassiveBuffAbility",
+         "node": "IdleNode",
+         "modes": [
+          "S2"
+         ],
+         "uses": [
+          {
+           "on": "owner",
+           "role": "loop",
+           "keys": [
+            "idleA",
+            "idleBad",
+            "idleA"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "dis",
+         "kind": "general",
+         "when": "passive",
+         "class": "Whitw2Skill3FunnelRangedAttack",
+         "node": "dn",
+         "modes": [
+          "S3"
+         ],
+         "projectiles": [
+          "p2",
+          "p2_attach",
+          "p3_attach",
+          "missing"
+         ],
+         "uses": [
+          {
+           "on": "owner",
+           "role": "loop",
+           "keys": [
+            "start_fx"
+           ],
+           "life": {
+            "type": "LIMITED",
+            "time": 2.5
+           }
+          },
+          {
+           "on": "owner",
+           "role": "start",
+           "keys": [
+            "start2"
+           ]
+          },
+          {
+           "on": "enemy",
+           "role": "loop",
+           "keys": [
+            "skip2"
+           ]
+          }
+         ]
+        }
+       ],
+       "skills": {
+        "s1": {
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "mount": "SPECIAL_2",
+           "projectileKey": "p1"
+          }
+         ]
+        },
+        "s2": {
+         "abilities": [
+          {
+           "class": "NormalAttack",
+           "projectileKey": "p1"
+          }
+         ]
+        },
+        "s3": {
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "mount": "HEAD",
+           "projectileKey": "missing"
+          }
+         ]
+        }
+       }
+      },
+      "u2": {
+       "modes": [],
+       "abilities": [
+        {
+         "name": "shot2",
+         "class": "MultiFunnelNormalAttack",
+         "abilities": [
+          {
+           "class": "MultiFunnelNormalAttack",
+           "projectileKey": "body"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "lib": [
+     "IdleA",
+     "idleC",
+     "OgIdle",
+     "Ap",
+     "Dis",
+     "idleA",
+     "idleBad",
+     "idleb",
+     "start_fx",
+     "start2",
+     "Cast_A",
+     "cast_b",
+     "Trace_FX",
+     "Latch_FX",
+     "m2",
+     "p1",
+     "p2",
+     "dh1",
+     "dh2",
+     "hit_a",
+     "g1",
+     "g2",
+     "og1",
+     "Main_FX",
+     "body_pe",
+     "pe1"
+    ],
+    "libSet": [
+     "IdleA",
+     "idleC",
+     "OgIdle",
+     "Ap",
+     "Dis",
+     "idleA",
+     "idleBad",
+     "idleb",
+     "start_fx",
+     "start2",
+     "Cast_A",
+     "cast_b",
+     "Trace_FX",
+     "Latch_FX",
+     "m2",
+     "p1",
+     "p2",
+     "dh1",
+     "dh2",
+     "hit_a",
+     "g1",
+     "g2",
+     "og1",
+     "Main_FX",
+     "body_pe",
+     "pe1"
+    ],
+    "defs": {
+     "dh1": {
+      "desc": {
+       "nodes": [
+        {
+         "behaviours": [
+          {
+           "class": "FunnelHitEffect",
+           "fields": {
+            "_randomRange": [
+             0.5,
+             -0.25,
+             2
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      }
+     },
+     "dh2": {
+      "desc": {
+       "nodes": [
+        {
+         "behaviours": [
+          {
+           "class": "FunnelHitEffect",
+           "fields": {
+            "_randomRange": [
+             0,
+             0.3
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      }
+     },
+     "m2": {
+      "flipIfLeft": true
+     },
+     "hit_a": {
+      "flipIfLeft": false
+     }
+    },
+    "recs": {
+     "u1": {
+      "dmgType": "arts",
+      "bb": {
+       "attack@cnt": 2,
+       "attack@times": 1.5,
+       "attack@cnt2": 0
+      },
+      "skills": [
+       {
+        "index": 0,
+        "skillId": "s1",
+        "skillType": "MANUAL",
+        "duration": 5
+       }
+      ]
+     }
+    },
+    "views": {
+     "a1": {
+      "id": "a1",
+      "key": "u1",
+      "info": {
+       "id": "a1",
+       "kind": "operator",
+       "side": "ally",
+       "recKey": "u1",
+       "skillIndex": 0
+      },
+      "x": 0,
+      "y": 0,
+      "dir": "RIGHT",
+      "visFacing": 1,
+      "alive": true,
+      "mode": {
+       "name": "S2"
+      }
+     },
+     "e1": {
+      "id": "e1",
+      "isEnemy": true,
+      "alive": true,
+      "x": 2,
+      "y": 0
+     },
+     "e2": {
+      "id": "e2",
+      "isEnemy": true,
+      "alive": true,
+      "x": 3,
+      "y": 1
+     }
+    },
+    "skillOn": {},
+    "skillIds": {
+     "a1": "s1"
+    },
+    "skillsFrame": 0,
+    "flightTimes": {
+     "ranged": 0.4,
+     "melee": 0.2
+    },
+    "ops": [
+     {
+      "op": "frame"
+     },
+     {
+      "op": "skill",
+      "v": "a1",
+      "on": true
+     },
+     {
+      "op": "sync",
+      "views": [
+       "a1"
+      ]
+     },
+     {
+      "op": "attack",
+      "src": "a1",
+      "tgt": "e1",
+      "kind": "ranged",
+      "time": 0
+     },
+     {
+      "op": "damage",
+      "v": "e1",
+      "time": 0,
+      "type": "arts"
+     },
+     {
+      "op": "damage",
+      "v": "e1",
+      "time": 0,
+      "type": "arts"
+     },
+     {
+      "op": "damage",
+      "v": "e1",
+      "time": 0.5,
+      "type": "arts"
+     },
+     {
+      "op": "frame"
+     },
+     {
+      "op": "sync",
+      "views": [
+       "a1"
+      ],
+      "over": {
+       "a1": {
+        "mode": {
+         "name": "S3"
+        }
+       }
+      }
+     },
+     {
+      "op": "simFx",
+      "kind": "drones",
+      "x": 0,
+      "y": 0,
+      "extra": {
+       "id": "a1",
+       "n": 2
+      }
+     },
+     {
+      "op": "advance",
+      "dt": 0.5
+     },
+     {
+      "op": "sync",
+      "views": [
+       "a1"
+      ],
+      "over": {
+       "a1": {
+        "mode": {
+         "name": "S3"
+        }
+       }
+      }
+     },
+     {
+      "op": "simFx",
+      "kind": "droneLock",
+      "x": 2,
+      "y": 0,
+      "extra": {
+       "src": "a1",
+       "id": "e1"
+      }
+     },
+     {
+      "op": "advance",
+      "dt": 1
+     },
+     {
+      "op": "sync",
+      "views": [
+       "a1"
+      ],
+      "over": {
+       "a1": {
+        "mode": {
+         "name": "S3"
+        }
+       }
+      }
+     },
+     {
+      "op": "simFx",
+      "kind": "drone",
+      "x": 2,
+      "y": 0,
+      "extra": {
+       "id": "a1"
+      }
+     },
+     {
+      "op": "advance",
+      "dt": 3
+     },
+     {
+      "op": "sync",
+      "views": [
+       "a1"
+      ],
+      "over": {
+       "a1": {
+        "mode": {
+         "name": "S3"
+        }
+       }
+      }
+     },
+     {
+      "op": "skill",
+      "v": "a1",
+      "on": false
+     },
+     {
+      "op": "sync",
+      "views": [
+       "a1"
+      ],
+      "over": {
+       "a1": {
+        "mode": {
+         "name": "S2"
+        }
+       }
+      }
+     },
+     {
+      "op": "skill",
+      "v": "a1",
+      "on": true
+     },
+     {
+      "op": "sync",
+      "views": [
+       "a1"
+      ],
+      "over": {
+       "a1": {
+        "mode": {
+         "name": "S2"
+        }
+       }
+      }
+     },
+     {
+      "op": "simFx",
+      "kind": "drones",
+      "x": 0,
+      "y": 0,
+      "extra": {
+       "id": "a1",
+       "n": 1
+      }
+     },
+     {
+      "op": "simFx",
+      "kind": "drone",
+      "x": 2.1,
+      "y": 0,
+      "extra": {
+       "id": "a1"
+      }
+     },
+     {
+      "op": "simFx",
+      "kind": "overload",
+      "x": 0,
+      "y": 0,
+      "extra": {
+       "id": "a1"
+      }
+     },
+     {
+      "op": "frame"
+     },
+     {
+      "op": "sync",
+      "views": [
+       "a1"
+      ],
+      "over": {
+       "a1": {
+        "mode": {
+         "name": "S2"
+        }
+       }
+      }
+     },
+     {
+      "op": "castStart",
+      "src": "a1",
+      "tgt": "e1",
+      "kind": "ranged",
+      "info": {
+       "skip": 1,
+       "left": 2
+      }
+     },
+     {
+      "op": "release",
+      "v": "a1"
+     },
+     {
+      "op": "keys",
+      "views": [
+       "a1"
+      ]
+     },
+     {
+      "op": "clear"
+     }
+    ]
+   }
+  }
+ ]
+}

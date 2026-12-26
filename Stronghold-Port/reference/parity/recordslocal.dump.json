@@ -1,0 +1,278 @@
+{
+ "checks": [
+  {
+   "name": "recordslocal",
+   "spec": {
+    "recordLists": [
+     [],
+     [
+      null
+     ],
+     [
+      {}
+     ],
+     [
+      {
+       "end": "settled",
+       "t": 5
+      },
+      {
+       "end": "settled",
+       "t": 9
+      }
+     ],
+     [
+      {
+       "end": "settled",
+       "t": 3
+      },
+      {
+       "end": "quit",
+       "t": 9
+      }
+     ],
+     [
+      {
+       "t": 7
+      }
+     ],
+     [
+      4,
+      "x"
+     ],
+     "x",
+     null
+    ],
+    "locals": [
+     null,
+     {},
+     {
+      "players": []
+     },
+     {
+      "players": null
+     },
+     {
+      "players": [
+       {
+        "playerId": "a",
+        "seat": 0,
+        "name": "A",
+        "stats": {
+         "dmgDealt": 100
+        }
+       },
+       {
+        "playerId": "b",
+        "seat": 1,
+        "isBot": true,
+        "stats": {
+         "dmgDealt": 50
+        }
+       }
+      ],
+      "selfId": "a",
+      "t": 123,
+      "victory": true,
+      "roundsPassed": 5
+     },
+     {
+      "players": [
+       {
+        "playerId": "a",
+        "seat": "2",
+        "name": "",
+        "stats": {
+         "dmgDealt": "30"
+        }
+       },
+       {
+        "playerId": "b",
+        "seat": 1,
+        "stats": {}
+       }
+      ],
+      "t": 0,
+      "victory": false
+     },
+     {
+      "players": [
+       {
+        "playerId": 5,
+        "seat": 0,
+        "roundsPassed": 2
+       },
+       {
+        "playerId": "x",
+        "seat": 3,
+        "roundsPassed": 0
+       }
+      ],
+      "selfId": 5,
+      "t": "7",
+      "roundsPassed": "4"
+     },
+     {
+      "players": [
+       {
+        "seat": 0,
+        "stats": {
+         "dmgDealt": 0
+        }
+       },
+       {
+        "seat": 1,
+        "stats": {
+         "dmgDealt": -5
+        }
+       }
+      ],
+      "t": 1
+     }
+    ],
+    "fmtValues": [
+     0,
+     5,
+     1234.5,
+     -1234.6,
+     "9",
+     "",
+     null,
+     "abc",
+     999999
+    ],
+    "statPlayers": [
+     {
+      "damageSharePct": 12.34
+     },
+     {
+      "damageSharePct": null,
+      "stats": {
+       "damageSharePct": "7"
+      }
+     },
+     {
+      "stats": {
+       "buys": 3
+      }
+     },
+     {
+      "purchases": [
+       {
+        "count": "2"
+       },
+       {
+        "count": 1
+       }
+      ]
+     },
+     {
+      "stats": {
+       "buys": null
+      },
+      "purchases": [
+       {
+        "count": "2"
+       }
+      ]
+     },
+     {
+      "stats": {}
+     },
+     {},
+     {
+      "stats": {
+       "dmgDealt": 1234.5,
+       "gold": "999"
+      }
+     }
+    ],
+    "blocks": [
+     {
+      "name": "N",
+      "bonds": [
+       {
+        "bondId": "b",
+        "name": "",
+        "layers": 2
+       },
+       {
+        "bondId": "c",
+        "layers": 0,
+        "active": true
+       },
+       {
+        "bondId": "d",
+        "layers": "3"
+       },
+       {
+        "bondId": "e",
+        "layers": 0
+       }
+      ]
+     },
+     {
+      "name": "M",
+      "purchases": null
+     },
+     {
+      "name": "M",
+      "purchases": []
+     },
+     {
+      "name": "M",
+      "purchases": [
+       {
+        "kind": "item",
+        "id": "i1",
+        "name": "",
+        "count": 2,
+        "spent": 0
+       },
+       {
+        "kind": "chess",
+        "id": "c1",
+        "name": "C1",
+        "count": 1,
+        "spent": "9"
+       }
+      ]
+     },
+     {
+      "name": "M",
+      "isBot": true,
+      "stats": {
+       "dmgDealt": 0,
+       "buys": 1
+      }
+     }
+    ],
+    "own": [
+     true,
+     false
+    ],
+    "metas": [
+     {
+      "victory": true,
+      "roundsPassed": 5,
+      "code": "ABC",
+      "finishedAt": 1700000000000
+     },
+     {
+      "victory": false,
+      "roundsPassed": 0
+     },
+     {
+      "roundsPassed": "2",
+      "code": "",
+      "finishedAt": 0
+     },
+     {
+      "finishedAt": "123"
+     }
+    ]
+   },
+   "out": "{\"blocks\":[[{\"bonds\":[{\"bondId\":\"b\",\"layers\":0x4000000000000000,\"name\":\"b\"},{\"bondId\":\"c\",\"layers\":0x0000000000000000,\"name\":\"c\"},{\"bondId\":\"d\",\"layers\":\"3\",\"name\":\"d\"}],\"hasStats\":false,\"isBot\":false,\"name\":\"N\",\"own\":true,\"purchases\":null},{\"bonds\":[{\"bondId\":\"b\",\"layers\":0x4000000000000000,\"name\":\"b\"},{\"bondId\":\"c\",\"layers\":0x0000000000000000,\"name\":\"c\"},{\"bondId\":\"d\",\"layers\":\"3\",\"name\":\"d\"}],\"hasStats\":false,\"isBot\":false,\"name\":\"N\",\"own\":false,\"purchases\":null}],[{\"bonds\":[],\"hasStats\":false,\"isBot\":false,\"name\":\"M\",\"own\":true,\"purchases\":null},{\"bonds\":[],\"hasStats\":false,\"isBot\":false,\"name\":\"M\",\"own\":false,\"purchases\":null}],[{\"bonds\":[],\"hasStats\":false,\"isBot\":false,\"name\":\"M\",\"own\":true,\"purchases\":[]},{\"bonds\":[],\"hasStats\":false,\"isBot\":false,\"name\":\"M\",\"own\":false,\"purchases\":[]}],[{\"bonds\":[],\"hasStats\":false,\"isBot\":false,\"name\":\"M\",\"own\":true,\"purchases\":[{\"count\":0x4000000000000000,\"key\":\"item:i1\",\"kindLabel\":\"装备\",\"name\":\"i1\",\"spent\":0x0000000000000000},{\"count\":0x3ff0000000000000,\"key\":\"chess:c1\",\"kindLabel\":\"干员\",\"name\":\"C1\",\"spent\":\"9\"}]},{\"bonds\":[],\"hasStats\":false,\"isBot\":false,\"name\":\"M\",\"own\":false,\"purchases\":[{\"count\":0x4000000000000000,\"key\":\"item:i1\",\"kindLabel\":\"装备\",\"name\":\"i1\",\"spent\":0x0000000000000000},{\"count\":0x3ff0000000000000,\"key\":\"chess:c1\",\"kindLabel\":\"干员\",\"name\":\"C1\",\"spent\":\"9\"}]}],[{\"bonds\":[],\"hasStats\":true,\"isBot\":true,\"name\":\"M\",\"own\":true,\"purchases\":null},{\"bonds\":[],\"hasStats\":true,\"isBot\":true,\"name\":\"M\",\"own\":false,\"purchases\":null}]],\"fmt\":[\"0\",\"5\",\"1,235\",\"-1,235\",\"9\",\"0\",\"0\",\"0\",\"999,999\"],\"labels\":[\"造成伤害\",\"输出占比\",\"领袖伤害\",\"盟约层数\",\"买卡次数\",\"刷新次数\",\"晋升次数\",\"配发装备\",\"消耗资金\"],\"last\":[null,null,null,{\"end\":\"settled\",\"t\":0x4022000000000000},{\"end\":\"settled\",\"t\":0x4008000000000000},null,null,null,null],\"locals\":[null,null,null,null,{\"code\":null,\"finishedAt\":0x405ec00000000000,\"ownSeat\":0x0000000000000000,\"players\":[{\"bonds\":[],\"damageSharePct\":0x4050accccccccccd,\"isBot\":false,\"name\":\"A\",\"purchases\":null,\"roundsPassed\":0x4014000000000000,\"seat\":0x0000000000000000,\"stats\":{\"dmgDealt\":0x4059000000000000},\"victory\":true},{\"bonds\":[],\"damageSharePct\":0x4040a66666666666,\"isBot\":true,\"name\":\"博士\",\"purchases\":null,\"roundsPassed\":0x4014000000000000,\"seat\":0x3ff0000000000000,\"stats\":{\"dmgDealt\":0x4049000000000000},\"victory\":true}],\"roundsPassed\":0x4014000000000000,\"source\":\"local\",\"victory\":true},{\"code\":null,\"finishedAt\":null,\"ownSeat\":null,\"players\":[{\"bonds\":[],\"damageSharePct\":0x4059000000000000,\"isBot\":false,\"name\":\"博士\",\"purchases\":null,\"roundsPassed\":0x0000000000000000,\"seat\":0x4000000000000000,\"stats\":{\"dmgDealt\":\"30\"},\"victory\":false},{\"bonds\":[],\"damageSharePct\":0x0000000000000000,\"isBot\":false,\"name\":\"博士\",\"purchases\":null,\"roundsPassed\":0x0000000000000000,\"seat\":0x3ff0000000000000,\"stats\":{},\"victory\":false}],\"roundsPassed\":0x0000000000000000,\"source\":\"local\",\"victory\":false},{\"code\":null,\"finishedAt\":0x401c000000000000,\"ownSeat\":0x0000000000000000,\"players\":[{\"bonds\":[],\"damageSharePct\":0x0000000000000000,\"isBot\":false,\"name\":\"博士\",\"purchases\":null,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"victory\":false},{\"bonds\":[],\"damageSharePct\":0x0000000000000000,\"isBot\":false,\"name\":\"博士\",\"purchases\":null,\"roundsPassed\":0x4010000000000000,\"seat\":0x4008000000000000,\"stats\":{},\"victory\":false}],\"roundsPassed\":0x4010000000000000,\"source\":\"local\",\"victory\":false},{\"code\":null,\"finishedAt\":0x3ff0000000000000,\"ownSeat\":0x0000000000000000,\"players\":[{\"bonds\":[],\"damageSharePct\":0x0000000000000000,\"isBot\":false,\"name\":\"博士\",\"purchases\":null,\"roundsPassed\":0x0000000000000000,\"seat\":0x0000000000000000,\"stats\":{\"dmgDealt\":0x0000000000000000},\"victory\":false},{\"bonds\":[],\"damageSharePct\":0x0000000000000000,\"isBot\":false,\"name\":\"博士\",\"purchases\":null,\"roundsPassed\":0x0000000000000000,\"seat\":0x3ff0000000000000,\"stats\":{\"dmgDealt\":0xc014000000000000},\"victory\":false}],\"roundsPassed\":0x0000000000000000,\"source\":\"local\",\"victory\":false}],\"metas\":[[\"模拟完成\",\"通过回合 5\",\"ABC\",true],[\"模拟失败\",\"通过回合 0\",false],[\"模拟失败\",\"通过回合 2\",false],[\"模拟失败\",\"通过回合 0\",false]],\"stats\":[[\"0\",\"12%\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"7%\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0%\",\"0\",\"0\",\"3\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0%\",\"0\",\"0\",\"3\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0%\",\"0\",\"0\",\"2\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0%\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0%\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"1,235\",\"0%\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"999\"]]}"
+  }
+ ]
+}

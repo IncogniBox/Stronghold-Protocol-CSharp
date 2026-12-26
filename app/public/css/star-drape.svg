@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="silk" x2=".3" y2="1"><stop stop-color="#eff4ff"/><stop offset=".38" stop-color="#749bda"/><stop offset="1" stop-color="#132454"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#fffcdf"/><stop offset=".42" stop-color="#ffe490" stop-opacity=".45"/><stop offset="1" stop-color="#779aff" stop-opacity="0"/></radialGradient>
+ <g id="sun"><circle r="29" fill="url(#light)"/><path fill="#fff8ce" d="M0-29Q1-1 21 0Q1 1 0 29Q-1 1-21 0Q-1-1 0-29"/></g>
+</defs>
+<path d="M43 203C118 120 171 253 289 192C323 175 350 177 389 189C319 170 271 259 157 216Q92 180 43 203" fill="url(#silk)" stroke="#fce1a0" stroke-width="1.6"/>
+<path d="M46 206C110 159 133 229 234 219Q289 214 332 190M276 204C298 190 354 231 379 203Q389 188 372 191Q363 194 371 199" fill="none" stroke="#fff3c0" stroke-width="1.6"/>
+<path d="M93 35V119M70 68V94M757 52V89M792 62V146M815 135V204M573 205V232" stroke="#ffe8aa" stroke-width="1.2"/>
+<use href="#sun" x="93" y="119"/><use href="#sun" x="292" y="193"/><use href="#sun" x="792" y="122"/>
+<g transform="translate(757 91) scale(.44)"><use href="#sun"/></g>
+<g transform="translate(815 203) scale(.53)"><use href="#sun"/></g>
+<g transform="translate(573 225) scale(.42)"><use href="#sun"/></g>
+<g transform="translate(70 94) scale(.42)"><use href="#sun"/></g>
+<path d="M715 167C781 203 748 105 809 115C848 123 827 166 813 151Q808 143 817 141" fill="none" stroke="#b4d9f4" stroke-width="2"/>
+</svg>

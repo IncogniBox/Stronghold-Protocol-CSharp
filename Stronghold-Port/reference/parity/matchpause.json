@@ -1,0 +1,479 @@
+{
+ "items": [
+  {
+   "name": "scenario.pause-resume",
+   "want": "{\"final\":{\"bossClock\":null,\"bossStartAt\":0x409f400000000000,\"deadline\":0x40c7700000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":0x4008000000000000,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x40a0900000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x40a0680000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x409f400000000000,\"timers\":[0x4008000000000000]},\"log\":[[\"later\",0x3ff0000000000000,0x40a7700000000000],[\"later\",0x4000000000000000,0x40af400000000000],[\"cancel\",0x3ff0000000000000],[\"cancel\",0x4000000000000000],[\"public\"],[\"pause\",true,{\"ok\":true}],[\"state\",{\"bossClock\":null,\"bossStartAt\":0x0000000000000000,\"deadline\":0x40c3880000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x405e000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":true,\"rearmRelease\":true,\"startAt\":0x4059000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":true,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]}],[\"now\",0x0000000000000000],[\"now\",0x0000000000000000],[\"pause\",true,{\"ok\":true}],[\"state\",{\"bossClock\":null,\"bossStartAt\":0x0000000000000000,\"deadline\":0x40c3880000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x405e000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":true,\"rearmRelease\":true,\"startAt\":0x4059000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":true,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]}],[\"armDeadline\",0x0000000000000000],[\"later\",0x4008000000000000,0x4049000000000000],[\"public\"],[\"pause\",false,{\"ok\":true}],[\"state\",{\"bossClock\":null,\"bossStartAt\":0x409f400000000000,\"deadline\":0x40c7700000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":0x4008000000000000,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x40a0900000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x40a0680000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x409f400000000000,\"timers\":[0x4008000000000000]}],[\"now\",0x409f400000000000],[\"state\",{\"bossClock\":null,\"bossStartAt\":0x409f400000000000,\"deadline\":0x40c7700000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":0x4008000000000000,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x40a0900000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x40a0680000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x409f400000000000,\"timers\":[0x4008000000000000]}]]}"
+  },
+  {
+   "name": "scenario.co-op",
+   "want": "{\"final\":{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]},\"log\":[[\"pause\",true,{\"detail\":\"co-op battles never pause\",\"error\":\"WRONG_PHASE\"}],[\"state\",{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]}],[\"pause\",false,{\"detail\":\"co-op battles never pause\",\"error\":\"WRONG_PHASE\"}],[\"state\",{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]}]]}"
+  },
+  {
+   "name": "scenario.wrong-phase",
+   "want": "{\"final\":{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]},\"log\":[[\"pause\",true,{\"detail\":\"no battle running\",\"error\":\"WRONG_PHASE\"}],[\"state\",{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]}]]}"
+  },
+  {
+   "name": "scenario.no-battle",
+   "want": "{\"final\":{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":false,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000},{\"cc\":true,\"deadlineTimer\":null,\"done\":true,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]},\"log\":[[\"pause\",true,{\"detail\":\"no battle running\",\"error\":\"WRONG_PHASE\"}],[\"state\",{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":false,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000},{\"cc\":true,\"deadlineTimer\":null,\"done\":true,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]}]]}"
+  },
+  {
+   "name": "scenario.final-ending",
+   "want": "{\"final\":{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]},\"log\":[[\"pause\",true,{\"detail\":\"no battle running\",\"error\":\"WRONG_PHASE\"}],[\"state\",{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]}]]}"
+  },
+  {
+   "name": "scenario.clear",
+   "want": "{\"final\":{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x40b3880000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x4097700000000000,\"timers\":[]},\"log\":[[\"public\"],[\"pause\",true,{\"ok\":true}],[\"public\"],[\"clear\"],[\"state\",{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x40b3880000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x4097700000000000,\"timers\":[]}],[\"clear\"],[\"state\",{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x40b3880000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x4097700000000000,\"timers\":[]}]]}"
+  },
+  {
+   "name": "scenario.boss-clock",
+   "want": "{\"final\":{\"bossClock\":0x4010000000000000,\"bossStartAt\":0x4092c00000000000,\"deadline\":0x4097700000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":0x4008000000000000,\"lastProgressAt\":0x408c700000000000,\"live\":true,\"mode\":\"server\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x408c200000000000}],\"overtimeAt\":0x4099000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x4085e00000000000,\"timers\":[0x4008000000000000,0x4010000000000000]},\"log\":[[\"later\",0x3ff0000000000000,0x406f400000000000],[\"later\",0x4000000000000000,0x408f400000000000],[\"cancel\",0x4000000000000000],[\"cancel\",0x3ff0000000000000],[\"public\"],[\"pause\",true,{\"ok\":true}],[\"state\",{\"bossClock\":null,\"bossStartAt\":0x407f400000000000,\"deadline\":0x4089000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x406a400000000000,\"live\":true,\"mode\":\"server\",\"rearmDeadline\":false,\"rearmRelease\":true,\"startAt\":0x4069000000000000}],\"overtimeAt\":0x408c200000000000,\"paused\":true,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[]}],[\"armRelease\",0x0000000000000000],[\"later\",0x4008000000000000,0x404e000000000000],[\"later\",0x4010000000000000,0x406f400000000000],[\"public\"],[\"pause\",false,{\"ok\":true}],[\"state\",{\"bossClock\":0x4010000000000000,\"bossStartAt\":0x4092c00000000000,\"deadline\":0x4097700000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":0x4008000000000000,\"lastProgressAt\":0x408c700000000000,\"live\":true,\"mode\":\"server\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x408c200000000000}],\"overtimeAt\":0x4099000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x4085e00000000000,\"timers\":[0x4008000000000000,0x4010000000000000]}]]}"
+  },
+  {
+   "name": "scenario.gates",
+   "want": "{\"final\":{\"bossClock\":null,\"bossStartAt\":0x40ab580000000000,\"deadline\":0x4097700000000000,\"fields\":[{\"cc\":false,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x4034000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x4024000000000000},{\"cc\":true,\"deadlineTimer\":null,\"done\":true,\"doneTimer\":null,\"lastProgressAt\":0x4044000000000000,\"live\":true,\"mode\":\"server\",\"rearmDeadline\":false,\"rearmRelease\":true,\"startAt\":0x403e000000000000},{\"cc\":true,\"deadlineTimer\":0x4010000000000000,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x4081800000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x4081300000000000}],\"overtimeAt\":0x40a3880000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x407f400000000000,\"timers\":[0x4010000000000000]},\"log\":[[\"later\",0x3ff0000000000000,0x4079000000000000],[\"later\",0x4000000000000000,0x4089000000000000],[\"later\",0x4008000000000000,0x408c200000000000],[\"cancel\",0x4000000000000000],[\"cancel\",0x4008000000000000],[\"public\"],[\"pause\",true,{\"ok\":true}],[\"state\",{\"bossClock\":null,\"bossStartAt\":0x40a7700000000000,\"deadline\":0x408f400000000000,\"fields\":[{\"cc\":false,\"deadlineTimer\":0x3ff0000000000000,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x4034000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x4024000000000000},{\"cc\":true,\"deadlineTimer\":null,\"done\":true,\"doneTimer\":null,\"lastProgressAt\":0x4044000000000000,\"live\":true,\"mode\":\"server\",\"rearmDeadline\":false,\"rearmRelease\":true,\"startAt\":0x403e000000000000},{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x404e000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":true,\"rearmRelease\":false,\"startAt\":0x4049000000000000}],\"overtimeAt\":0x409f400000000000,\"paused\":true,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x0000000000000000,\"timers\":[0x3ff0000000000000]}],[\"armDeadline\",0x4000000000000000],[\"later\",0x4010000000000000,0x4049000000000000],[\"public\"],[\"pause\",false,{\"ok\":true}],[\"state\",{\"bossClock\":null,\"bossStartAt\":0x40ab580000000000,\"deadline\":0x4097700000000000,\"fields\":[{\"cc\":false,\"deadlineTimer\":0x3ff0000000000000,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x4034000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x4024000000000000},{\"cc\":true,\"deadlineTimer\":null,\"done\":true,\"doneTimer\":null,\"lastProgressAt\":0x4044000000000000,\"live\":true,\"mode\":\"server\",\"rearmDeadline\":false,\"rearmRelease\":true,\"startAt\":0x403e000000000000},{\"cc\":true,\"deadlineTimer\":0x4010000000000000,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x4081800000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x4081300000000000}],\"overtimeAt\":0x40a3880000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x407f400000000000,\"timers\":[0x3ff0000000000000,0x4010000000000000]}],[\"fire\",0x3ff0000000000000],[\"deadlineFire\",0x0000000000000000],[\"state\",{\"bossClock\":null,\"bossStartAt\":0x40ab580000000000,\"deadline\":0x4097700000000000,\"fields\":[{\"cc\":false,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x4034000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x4024000000000000},{\"cc\":true,\"deadlineTimer\":null,\"done\":true,\"doneTimer\":null,\"lastProgressAt\":0x4044000000000000,\"live\":true,\"mode\":\"server\",\"rearmDeadline\":false,\"rearmRelease\":true,\"startAt\":0x403e000000000000},{\"cc\":true,\"deadlineTimer\":0x4010000000000000,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x4081800000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x4081300000000000}],\"overtimeAt\":0x40a3880000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x407f400000000000,\"timers\":[0x4010000000000000]}]]}"
+  },
+  {
+   "name": "scenario.clock-now",
+   "want": "{\"final\":{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":null,\"lastProgressAt\":0x0000000000000000,\"live\":true,\"mode\":\"client\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x0000000000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x408f380000000000,\"timers\":[]},\"log\":[[\"now\",0x4045000000000000],[\"public\"],[\"pause\",true,{\"ok\":true}],[\"now\",0x4045000000000000],[\"public\"],[\"clear\"],[\"now\",0x4090440000000000]]}"
+  },
+  {
+   "name": "scenario.rearm-flags",
+   "want": "{\"final\":{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":0x3ff0000000000000,\"lastProgressAt\":0x4066800000000000,\"live\":true,\"mode\":\"server\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x4065400000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x4059000000000000,\"timers\":[0x3ff0000000000000]},\"log\":[[\"public\"],[\"pause\",true,{\"ok\":true}],[\"armRelease\",0x0000000000000000],[\"later\",0x3ff0000000000000,0x404e000000000000],[\"public\"],[\"pause\",false,{\"ok\":true}],[\"state\",{\"bossClock\":null,\"bossStartAt\":null,\"deadline\":0x0000000000000000,\"fields\":[{\"cc\":true,\"deadlineTimer\":null,\"done\":false,\"doneTimer\":0x3ff0000000000000,\"lastProgressAt\":0x4066800000000000,\"live\":true,\"mode\":\"server\",\"rearmDeadline\":false,\"rearmRelease\":false,\"startAt\":0x4065400000000000}],\"overtimeAt\":0x0000000000000000,\"paused\":false,\"pausedAt\":0x0000000000000000,\"pausedMs\":0x4059000000000000,\"timers\":[0x3ff0000000000000]}]]}"
+  }
+ ],
+ "probes": {
+  "scenarios": [
+   {
+    "name": "pause-resume",
+    "isSolo": true,
+    "phase": "COMBAT",
+    "finalEnding": false,
+    "deadline": 10000,
+    "overtimeAt": 0,
+    "bossStartAt": 0,
+    "bossClockOn": false,
+    "fields": [
+     {
+      "live": true,
+      "mode": "client",
+      "startAt": 100,
+      "lastProgressAt": 120
+     }
+    ],
+    "ops": [
+     {
+      "op": "fieldTimer",
+      "idx": 0,
+      "which": "deadline",
+      "ms": 3000
+     },
+     {
+      "op": "fieldTimer",
+      "idx": 0,
+      "which": "done",
+      "ms": 4000
+     },
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "now"
+     },
+     {
+      "op": "tick",
+      "ms": 2000
+     },
+     {
+      "op": "now"
+     },
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "pause",
+      "on": false
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "now"
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "co-op",
+    "isSolo": false,
+    "phase": "COMBAT",
+    "finalEnding": false,
+    "deadline": 0,
+    "overtimeAt": 0,
+    "bossStartAt": null,
+    "bossClockOn": false,
+    "fields": [
+     {
+      "live": true
+     }
+    ],
+    "ops": [
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "pause",
+      "on": false
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "wrong-phase",
+    "isSolo": true,
+    "phase": "PREP",
+    "finalEnding": false,
+    "deadline": 0,
+    "overtimeAt": 0,
+    "bossStartAt": null,
+    "bossClockOn": false,
+    "fields": [
+     {
+      "live": true
+     }
+    ],
+    "ops": [
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "no-battle",
+    "isSolo": true,
+    "phase": "COMBAT",
+    "finalEnding": false,
+    "deadline": 0,
+    "overtimeAt": 0,
+    "bossStartAt": null,
+    "bossClockOn": false,
+    "fields": [
+     {
+      "live": false
+     },
+     {
+      "live": true,
+      "done": true
+     }
+    ],
+    "ops": [
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "final-ending",
+    "isSolo": true,
+    "phase": "COMBAT",
+    "finalEnding": true,
+    "deadline": 0,
+    "overtimeAt": 0,
+    "bossStartAt": null,
+    "bossClockOn": false,
+    "fields": [
+     {
+      "live": true
+     }
+    ],
+    "ops": [
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "clear",
+    "isSolo": true,
+    "phase": "COMBAT",
+    "finalEnding": false,
+    "deadline": 5000,
+    "overtimeAt": 0,
+    "bossStartAt": null,
+    "bossClockOn": false,
+    "fields": [
+     {
+      "live": true
+     }
+    ],
+    "ops": [
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "tick",
+      "ms": 1500
+     },
+     {
+      "op": "clear"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "clear"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "boss-clock",
+    "isSolo": true,
+    "phase": "FINAL_ASSAULT",
+    "finalEnding": false,
+    "deadline": 800,
+    "overtimeAt": 900,
+    "bossStartAt": 500,
+    "bossClockOn": true,
+    "fields": [
+     {
+      "live": true,
+      "mode": "server",
+      "startAt": 200,
+      "lastProgressAt": 210
+     }
+    ],
+    "ops": [
+     {
+      "op": "bossClock",
+      "ms": 250
+     },
+     {
+      "op": "fieldTimer",
+      "idx": 0,
+      "which": "done",
+      "ms": 1000
+     },
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "tick",
+      "ms": 700
+     },
+     {
+      "op": "pause",
+      "on": false
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "fire"
+     }
+    ]
+   },
+   {
+    "name": "gates",
+    "isSolo": true,
+    "phase": "COMBAT",
+    "finalEnding": false,
+    "deadline": 1000,
+    "overtimeAt": 2000,
+    "bossStartAt": 3000,
+    "bossClockOn": false,
+    "fields": [
+     {
+      "cc": false,
+      "live": true,
+      "mode": "client",
+      "startAt": 10,
+      "lastProgressAt": 20
+     },
+     {
+      "live": true,
+      "done": true,
+      "mode": "server",
+      "startAt": 30,
+      "lastProgressAt": 40
+     },
+     {
+      "live": true,
+      "mode": "client",
+      "startAt": 50,
+      "lastProgressAt": 60
+     }
+    ],
+    "ops": [
+     {
+      "op": "fieldTimer",
+      "idx": 0,
+      "which": "deadline",
+      "ms": 400
+     },
+     {
+      "op": "fieldTimer",
+      "idx": 1,
+      "which": "done",
+      "ms": 800
+     },
+     {
+      "op": "fieldTimer",
+      "idx": 2,
+      "which": "deadline",
+      "ms": 900
+     },
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "tick",
+      "ms": 500
+     },
+     {
+      "op": "pause",
+      "on": false
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "state"
+     }
+    ]
+   },
+   {
+    "name": "clock-now",
+    "isSolo": true,
+    "phase": "COMBAT",
+    "finalEnding": false,
+    "deadline": 0,
+    "overtimeAt": 0,
+    "bossStartAt": null,
+    "bossClockOn": false,
+    "fields": [
+     {
+      "live": true
+     }
+    ],
+    "ops": [
+     {
+      "op": "tick",
+      "ms": 42
+     },
+     {
+      "op": "now"
+     },
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "tick",
+      "ms": 999
+     },
+     {
+      "op": "now"
+     },
+     {
+      "op": "clear"
+     },
+     {
+      "op": "now"
+     }
+    ]
+   },
+   {
+    "name": "rearm-flags",
+    "isSolo": true,
+    "phase": "COMBAT",
+    "finalEnding": false,
+    "deadline": 0,
+    "overtimeAt": 0,
+    "bossStartAt": null,
+    "bossClockOn": false,
+    "fields": [
+     {
+      "live": true,
+      "mode": "server",
+      "startAt": 70,
+      "lastProgressAt": 80
+     }
+    ],
+    "ops": [
+     {
+      "op": "pause",
+      "on": true
+     },
+     {
+      "op": "field",
+      "idx": 0,
+      "key": "rearmDeadline",
+      "value": true
+     },
+     {
+      "op": "field",
+      "idx": 0,
+      "key": "rearmRelease",
+      "value": true
+     },
+     {
+      "op": "tick",
+      "ms": 100
+     },
+     {
+      "op": "pause",
+      "on": false
+     },
+     {
+      "op": "state"
+     }
+    ]
+   }
+  ]
+ }
+}

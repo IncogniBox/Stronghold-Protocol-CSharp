@@ -1,0 +1,169 @@
+{
+ "items": [
+  {
+   "name": "poolHp.0",
+   "want": "0x415b774000000000"
+  },
+  {
+   "name": "budget.dmg",
+   "want": "0x409f400000000000"
+  },
+  {
+   "name": "budget.lp",
+   "want": "0x4034000000000000"
+  },
+  {
+   "name": "budget.zero",
+   "want": "[0x0000000000000000,0x4024000000000000]"
+  },
+  {
+   "name": "credit.0",
+   "want": "{\"f\":{\"bossAcked\":0x4062c00000000000,\"bossBy\":{\"p0\":0x4059000000000000,\"p1\":0x4049000000000000},\"bossReported\":{\"by\":{\"p0\":0x4059000000000000,\"p1\":0x4049000000000000},\"cum\":0x4062c00000000000,\"ops\":null},\"leaksBy\":null,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000},\"log\":[],\"pool\":{\"byPlayer\":[[\"p0\",0x4059000000000000],[\"p1\",0x4049000000000000]],\"hp\":0x408a900000000000}}"
+  },
+  {
+   "name": "credit.1",
+   "want": "{\"f\":{\"bossAcked\":0x4069000000000000,\"bossBy\":{\"p0\":0x4062c00000000000,\"p1\":0x4049000000000000},\"bossReported\":{\"by\":{\"p0\":0x4069000000000000,\"p1\":0x4049000000000000},\"cum\":0x406f400000000000,\"ops\":null},\"leaksBy\":null,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000},\"pool\":{\"byPlayer\":[[\"p0\",0x4062c00000000000],[\"p1\",0x4049000000000000]],\"hp\":0x4089000000000000}}"
+  },
+  {
+   "name": "credit.2",
+   "want": "{\"f\":{\"bossAcked\":0x4062c00000000000,\"bossBy\":{\"p0\":0x4062c00000000000},\"bossReported\":{\"by\":null,\"cum\":0x4062c00000000000,\"ops\":null},\"leaksBy\":null,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000},\"log\":[],\"pool\":{\"byPlayer\":[[\"p0\",0x4062c00000000000]],\"hp\":0x408a900000000000}}"
+  },
+  {
+   "name": "credit.3",
+   "want": "{\"f\":{\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"leaksBy\":null,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000},\"log\":[],\"pool\":{\"byPlayer\":[],\"hp\":0x408f400000000000}}"
+  },
+  {
+   "name": "credit.4",
+   "want": "{\"f\":{\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"leaksBy\":null,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000},\"log\":[],\"pool\":null}"
+  },
+  {
+   "name": "credit.5",
+   "want": "{\"f\":{\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"leaksBy\":null,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000},\"log\":[],\"pool\":{\"byPlayer\":[],\"hp\":0x408f400000000000}}"
+  },
+  {
+   "name": "credit.6",
+   "want": "{\"f\":{\"bossAcked\":0x407f400000000000,\"bossBy\":{},\"bossReported\":{\"by\":{\"p0\":0x4059000000000000},\"cum\":0x4062c00000000000,\"ops\":null},\"leaksBy\":null,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000},\"log\":[],\"pool\":{\"byPlayer\":[],\"hp\":0x408f400000000000}}"
+  },
+  {
+   "name": "lp.0",
+   "want": "{\"f\":{\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"leaksBy\":null,\"lpAcked\":0x4024000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x4044000000000000},\"log\":[]}"
+  },
+  {
+   "name": "lp.1",
+   "want": "{\"f\":{\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"leaksBy\":null,\"lpAcked\":0x402e000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x4044000000000000},\"log\":[]}"
+  },
+  {
+   "name": "lp.2",
+   "want": "{\"f\":{\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"leaksBy\":null,\"lpAcked\":0x0000000000000000,\"lpCum\":0x4014000000000000,\"lpReported\":0x0000000000000000},\"log\":[]}"
+  },
+  {
+   "name": "lp.3",
+   "want": "[]"
+  },
+  {
+   "name": "leaksBy.0",
+   "want": "{\"p0\":0x4000000000000000,\"p1\":0x4008000000000000}"
+  },
+  {
+   "name": "leaksBy.1",
+   "want": "null"
+  },
+  {
+   "name": "agree",
+   "want": "[true,true,true,true,true,true,true]"
+  },
+  {
+   "name": "leak.0",
+   "want": "{\"log\":[[\"markPublic\"],[\"markPublic\"]],\"teamLp\":0x4058400000000000}"
+  },
+  {
+   "name": "leak.1",
+   "want": "{\"log\":[],\"teamLp\":null}"
+  },
+  {
+   "name": "lpLoss.0",
+   "want": "{\"log\":[[\"markPublic\"],[\"markPublic\"]],\"teamLp\":0x0000000000000000}"
+  },
+  {
+   "name": "lpLoss.1",
+   "want": "{\"log\":[],\"teamLp\":0x4046800000000000,\"timer\":\"t1\",\"timers\":[{\"delay\":0x408f400000000000,\"id\":\"t1\"}]}"
+  },
+  {
+   "name": "public.arm",
+   "want": "{\"log\":[],\"timer\":\"t1\",\"timers\":[{\"delay\":0x408c200000000000,\"id\":\"t1\"}]}"
+  },
+  {
+   "name": "public.fire",
+   "want": "{\"at\":0x4069000000000000,\"log\":[[\"markPublic\"]],\"timer\":null}"
+  },
+  {
+   "name": "overtime.0",
+   "want": "{\"applied\":0x407c200000000000,\"log\":[[\"markPublic\"],[\"markPublic\"]],\"teamLp\":0x0000000000000000}"
+  },
+  {
+   "name": "sync.0",
+   "want": "[{\"dirty\":0x3ff0000000000000,\"lp\":0x4010000000000000},{\"dirty\":0x3ff0000000000000,\"lp\":0x4020000000000000},{\"dirty\":0x3ff0000000000000,\"lp\":0x402a000000000000}]"
+  },
+  {
+   "name": "sync.1",
+   "want": "[{\"dirty\":0x3ff0000000000000,\"lp\":0x4022000000000000},{\"dirty\":0x3ff0000000000000,\"lp\":0x4020000000000000},{\"dirty\":0x3ff0000000000000,\"lp\":0x4020000000000000}]"
+  },
+  {
+   "name": "sync.2",
+   "want": "{\"dirty\":0x0000000000000000,\"lp\":0x4008000000000000}"
+  },
+  {
+   "name": "sync.3",
+   "want": "{\"dirty\":0x0000000000000000,\"lp\":0x4008000000000000,\"teamLp\":null}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "official",
+   "bossId": "boss_1",
+   "alive": 4
+  },
+  {
+   "name": "budget",
+   "poolMax": 1000,
+   "elapsed": 10
+  },
+  {
+   "name": "credit",
+   "poolMax": 1000
+  },
+  {
+   "name": "creditLp"
+  },
+  {
+   "name": "agree",
+   "res": {
+    "perPlayer": {
+     "p0": {
+      "leaked": [
+       {
+        "lpr": 1
+       },
+       {
+        "lpr": 2
+       }
+      ]
+     },
+     "p1": {
+      "leaked": []
+     }
+    }
+   }
+  },
+  {
+   "name": "bossPublic"
+  },
+  {
+   "name": "overtime",
+   "scale": 2
+  },
+  {
+   "name": "sync"
+  }
+ ]
+}

@@ -1,0 +1,480 @@
+{
+ "checks": [
+  {
+   "name": "choiceoverlay",
+   "out": "{\"armed\":[0x0000000000000000,0x3ff0000000000000,null,null,0x0000000000000000],\"busy\":[true,false,true,false,false,false,false],\"marks\":[[[\"p1\",\"done\"],[\"p2\",\"turn\"]],[],[[\"p1\",\"turn\"]],[],[[\"p9\",\"done\"]]],\"pickable\":[true,false,true,false,false,false,false,false,false],\"resolve\":[{\"coin\":null,\"desc\":\"道具富文本\",\"icon\":null,\"kind\":\"item\",\"name\":\"道具一\",\"team\":false,\"tier\":0x4008000000000000},{\"coin\":null,\"desc\":\"富文本一\",\"icon\":null,\"kind\":\"item\",\"name\":\"效果一\",\"team\":true,\"tier\":null},{\"coin\":0x4028000000000000,\"desc\":\"效果二说明\",\"icon\":\"/e/b.png\",\"kind\":\"bounty\",\"name\":\"效果二\",\"team\":false,\"tier\":0x4010000000000000},{\"coin\":null,\"desc\":\"地形说明\",\"icon\":null,\"kind\":\"bounty\",\"name\":\"地形\",\"team\":true,\"tier\":null},{\"coin\":null,\"desc\":\"\",\"icon\":null,\"kind\":\"bounty\",\"name\":\"机变\",\"team\":false,\"tier\":null},{\"coin\":0x4028000000000000,\"desc\":\"效果二说明\",\"icon\":\"/e/b.png\",\"kind\":\"bounty\",\"name\":\"效果二\",\"team\":false,\"tier\":0x4010000000000000},{\"coin\":0x401c000000000000,\"desc\":\"道具富文本\",\"icon\":null,\"kind\":\"item\",\"name\":\"道具一\",\"team\":false,\"tier\":0x4022000000000000},{\"coin\":null,\"desc\":\"\",\"icon\":null,\"kind\":\"tactic\",\"name\":\"机变\",\"team\":false,\"tier\":null}],\"tap\":[{\"armed\":0x3ff0000000000000,\"pick\":null},{\"armed\":null,\"pick\":0x3ff0000000000000},{\"armed\":0x3ff0000000000000,\"pick\":null},{\"armed\":null,\"pick\":null},{\"armed\":null,\"pick\":null},{\"armed\":null,\"pick\":null}],\"text\":[\"富文本一\",\"富文本一\",\"明文\",\"明文\",\"明文\",\"\",\"\"]}",
+   "spec": {
+    "tables": {
+     "effects": {
+      "e1": {
+       "name": "效果一",
+       "descRaw": "富文本一",
+       "desc": "效果一说明",
+       "tier": 2,
+       "decoIconId": "icon_team_buff"
+      },
+      "e2": {
+       "name": "效果二",
+       "desc": "效果二说明",
+       "params": {
+        "enemy_id": "enemy_x"
+       },
+       "enemyPrice": 30
+      },
+      "e3": {
+       "name": "地形",
+       "descRaw": "地形说明"
+      }
+     },
+     "items": {
+      "i1": {
+       "name": "道具一",
+       "descRaw": "道具富文本",
+       "desc": "道具说明",
+       "tier": 3
+      }
+     },
+     "choices": {
+      "cards": {
+       "bounty": [
+        {
+         "effectId": "e2",
+         "name": "悬赏名",
+         "desc": "悬赏说明",
+         "tier": 4,
+         "coin": 12,
+         "enemyKey": "enemy_b"
+        }
+       ],
+       "tactic": [
+        {
+         "effectId": "e3",
+         "name": "战术名",
+         "kind": "terrain",
+         "team": true
+        }
+       ]
+      },
+      "families": {
+       "bounty": {
+        "name": "悬赏决策",
+        "desc": "挑一张"
+       }
+      }
+     },
+     "assets": {
+      "items": {
+       "i1": {
+        "icon": "/i/i1.png"
+       }
+      },
+      "enemies": {
+       "enemy_b": {
+        "icon": "/e/b.png"
+       }
+      },
+      "buffIcon": {
+       "icon_team_buff": "/b/team.png",
+       "icon_player_buff": "/b/player.png",
+       "icon_stage_buff": "/b/stage.png"
+      }
+     }
+    },
+    "raw": {
+     "effects": {
+      "e1": {
+       "descRaw": "富文本一"
+      },
+      "e3": {
+       "descRaw": "地形说明"
+      }
+     },
+     "items": {
+      "i1": {
+       "descRaw": "道具富文本"
+      }
+     }
+    },
+    "sps": [
+     {
+      "family": "bounty",
+      "untimed": false,
+      "cards": [
+       {
+        "idx": 0,
+        "id": "c1"
+       },
+       {
+        "idx": 1,
+        "id": "c2"
+       },
+       {
+        "idx": 2,
+        "id": "c3",
+        "soldOut": true
+       },
+       {
+        "idx": 3,
+        "id": "c4",
+        "takenBy": "p2"
+       }
+      ],
+      "order": [
+       "p1",
+       "p2",
+       "p3"
+      ],
+      "turnPid": "p2",
+      "pickOf": [
+       [
+        "p1",
+        1
+       ]
+      ]
+     },
+     {
+      "family": "tactic",
+      "cards": [
+       {
+        "idx": 0,
+        "id": "c1"
+       }
+      ],
+      "order": [
+       "p1"
+      ],
+      "turnPid": "p1",
+      "pickOf": []
+     },
+     {
+      "family": null,
+      "cards": [],
+      "order": [],
+      "turnPid": null,
+      "pickOf": []
+     },
+     {
+      "family": "supply",
+      "cards": [
+       {
+        "idx": 0,
+        "id": "c1"
+       }
+      ],
+      "order": [
+       "p9"
+      ],
+      "turnPid": "p3",
+      "pickOf": [
+       [
+        "p9",
+        0
+       ]
+      ]
+     }
+    ],
+    "texts": [
+     [
+      {
+       "descRaw": "富文本一",
+       "desc": "x"
+      },
+      "富文本一",
+      "富文本一"
+     ],
+     [
+      {
+       "descRaw": "富文本一",
+       "desc": "x"
+      },
+      "本地一",
+      "别的"
+     ],
+     [
+      {
+       "desc": "明文"
+      },
+      "富文本",
+      "富文本"
+     ],
+     [
+      {
+       "desc": "明文"
+      },
+      "富文本",
+      "另一个"
+     ],
+     [
+      {
+       "desc": "明文"
+      },
+      "",
+      "富文本"
+     ],
+     [
+      {},
+      "",
+      ""
+     ],
+     [
+      {},
+      null,
+      null
+     ]
+    ],
+    "resolves": [
+     [
+      {
+       "id": "i1"
+      },
+      "bounty"
+     ],
+     [
+      {
+       "id": "e1",
+       "kind": "item"
+      },
+      "tactic"
+     ],
+     [
+      {
+       "id": "e2"
+      },
+      "shop"
+     ],
+     [
+      {
+       "id": "e3"
+      },
+      "bounty"
+     ],
+     [
+      {
+       "id": "nope"
+      },
+      "bounty"
+     ],
+     [
+      {
+       "effectId": "e2"
+      },
+      null
+     ],
+     [
+      {
+       "id": "i1",
+       "coin": 7,
+       "team": false,
+       "tier": 9
+      },
+      "tactic"
+     ],
+     [
+      {},
+      "supply"
+     ]
+    ],
+    "busy": [
+     [
+      0,
+      0,
+      0,
+      null
+     ],
+     [
+      0,
+      0,
+      1,
+      null
+     ],
+     [
+      2,
+      0,
+      2,
+      null
+     ],
+     [
+      3,
+      0,
+      3,
+      null
+     ],
+     [
+      0,
+      3,
+      0,
+      "p1"
+     ],
+     [
+      1,
+      1,
+      0,
+      "p1"
+     ],
+     [
+      null,
+      0,
+      0,
+      null
+     ]
+    ],
+    "pickable": [
+     [
+      0,
+      0,
+      "p2",
+      false,
+      null
+     ],
+     [
+      0,
+      0,
+      "p1",
+      false,
+      null
+     ],
+     [
+      1,
+      0,
+      "p1",
+      false,
+      null
+     ],
+     [
+      1,
+      0,
+      "p9",
+      false,
+      null
+     ],
+     [
+      2,
+      0,
+      "p1",
+      false,
+      null
+     ],
+     [
+      0,
+      2,
+      "p2",
+      false,
+      null
+     ],
+     [
+      0,
+      3,
+      "p2",
+      false,
+      null
+     ],
+     [
+      0,
+      0,
+      "p2",
+      false,
+      0
+     ],
+     [
+      0,
+      0,
+      "p1",
+      true,
+      null
+     ]
+    ],
+    "taps": [
+     [
+      null,
+      1,
+      true
+     ],
+     [
+      1,
+      1,
+      true
+     ],
+     [
+      2,
+      1,
+      true
+     ],
+     [
+      null,
+      1,
+      false
+     ],
+     [
+      null,
+      1.5,
+      true
+     ],
+     [
+      null,
+      "1",
+      true
+     ]
+    ],
+    "armed": [
+     [
+      0,
+      0,
+      "p2",
+      false,
+      null
+     ],
+     [
+      1,
+      0,
+      "p2",
+      false,
+      null
+     ],
+     [
+      2,
+      0,
+      "p2",
+      false,
+      null
+     ],
+     [
+      null,
+      0,
+      "p2",
+      false,
+      null
+     ],
+     [
+      0,
+      1,
+      "p1",
+      false,
+      null
+     ]
+    ],
+    "marks": [
+     [
+      0,
+      false
+     ],
+     [
+      0,
+      true
+     ],
+     [
+      1,
+      false
+     ],
+     [
+      2,
+      false
+     ],
+     [
+      3,
+      false
+     ]
+    ]
+   }
+  }
+ ]
+}

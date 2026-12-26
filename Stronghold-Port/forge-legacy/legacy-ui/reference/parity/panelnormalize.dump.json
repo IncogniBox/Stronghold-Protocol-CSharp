@@ -1,0 +1,412 @@
+{
+ "checks": [
+  {
+   "name": "panelnormalize",
+   "spec": {
+    "cases": [
+     null,
+     [],
+     "x",
+     5,
+     true,
+     {},
+     {
+      "id": "",
+      "pack": "p"
+     },
+     {
+      "id": "a b",
+      "pack": "p"
+     },
+     {
+      "id": "a\tb",
+      "pack": "p"
+     },
+     {
+      "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pack": "p"
+     },
+     {
+      "id": 5,
+      "pack": "p"
+     },
+     {
+      "id": "ok",
+      "pack": ""
+     },
+     {
+      "id": "ok"
+     },
+     {
+      "id": "a",
+      "pack": 5,
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "kind": "widget"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "kind": null
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "kind": "screen",
+      "route": "stats"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "url": "/workshop-panels/p/a.js"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "nope",
+      "url": "/workshop-panels/p/a.js"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": 5,
+      "url": "/workshop-panels/p/a.js"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/x.js"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.txt"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": 5
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js?v=1"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "order": 1.5
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "order": "2"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "order": null
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "gate": ""
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "gate": false
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "gate": 0
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "requires": "x"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "requires": {
+       "a": 1
+      }
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "styles": [
+       {
+        "url": "/x.css",
+        "path": "a"
+       }
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "styles": [
+       {
+        "url": "/workshop-panels/p/a.css",
+        "path": ""
+       }
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "styles": [
+       "x"
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "styles": [
+       {
+        "url": "/workshop-panels/p/a.css",
+        "path": "css/a.css"
+       }
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": "x"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": []
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": [
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       }
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": [
+       {}
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": [
+       "x"
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": [
+       null
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": [
+       {
+        "component": "nope",
+        "mode": "wrap"
+       }
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": [
+       {
+        "component": "game.bondStrip",
+        "mode": "nope"
+       }
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": [
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "game.bondStrip",
+        "mode": "replace"
+       }
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "wraps": [
+       {
+        "component": "game.bondStrip",
+        "mode": "wrap"
+       },
+       {
+        "component": "sweep.bonds",
+        "mode": "replace"
+       }
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js"
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "screen.game.shopCard",
+      "url": "/workshop-panels/p/a.js?x=1",
+      "order": 3,
+      "gate": "session.preloadRequired",
+      "requires": [
+       "serviceWorker",
+       "x"
+      ],
+      "data": [
+       "chess",
+       5
+      ],
+      "messages": [
+       "chat"
+      ]
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "slot": "root.overlays",
+      "url": "/workshop-panels/p/a.js",
+      "gate": null,
+      "order": 0
+     },
+     {
+      "id": "a",
+      "pack": "p",
+      "kind": "screen",
+      "route": "room",
+      "url": "/workshop-panels/p/a.js",
+      "order": 2
+     }
+    ]
+   },
+   "out": "[{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL\",\"detail\":\"panel declaration is not an object: null\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL\",\"detail\":\"panel declaration is not an object: []\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL\",\"detail\":\"panel declaration is not an object: \\\"x\\\"\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL\",\"detail\":\"panel declaration is not an object: 5\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL\",\"detail\":\"panel declaration is not an object: true\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel id undefined is not a usable id\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel id \\\"\\\" is not a usable id\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel id \\\"a b\\\" is not a usable id\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel id \\\"a\\\\tb\\\" is not a usable id\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel id \\\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\\\" is not a usable id\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel id 5 is not a usable id\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel \\\"ok\\\" has no pack id\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel \\\"ok\\\" has no pack id\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ID\",\"detail\":\"panel \\\"a\\\" has no pack id\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_DECL_KIND\",\"detail\":\"declaration \\\"p/a\\\" has unknown kind \\\"widget\\\"\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_DECL_KIND\",\"detail\":\"declaration \\\"p/a\\\" has unknown kind null\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_SCREEN_ROUTE\",\"detail\":\"screen \\\"p/a\\\" declares route \\\"stats\\\" — not one of title, lobby, room, game\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_SLOT\",\"detail\":\"panel \\\"p/a\\\" declares slot undefined — not one of root.overlays, root.guide, screen.game.aside, screen.result.footer, screen.game.shopCard, screen.game.bondStrip, screen.game.hud, screen.game.overlay, screen.loadout.detail, screen.loadout.card, screen.diy.card, screen.room.aside, screen.lobby.aside, screen.room.chat, screen.title.entry, screen.stats.profile\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_SLOT\",\"detail\":\"panel \\\"p/a\\\" declares slot \\\"nope\\\" — not one of root.overlays, root.guide, screen.game.aside, screen.result.footer, screen.game.shopCard, screen.game.bondStrip, screen.game.hud, screen.game.overlay, screen.loadout.detail, screen.loadout.card, screen.diy.card, screen.room.aside, screen.lobby.aside, screen.room.chat, screen.title.entry, screen.stats.profile\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_SLOT\",\"detail\":\"panel \\\"p/a\\\" declares slot 5 — not one of root.overlays, root.guide, screen.game.aside, screen.result.footer, screen.game.shopCard, screen.game.bondStrip, screen.game.hud, screen.game.overlay, screen.loadout.detail, screen.loadout.card, screen.diy.card, screen.room.aside, screen.lobby.aside, screen.room.chat, screen.title.entry, screen.stats.profile\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"detail\":\"panel \\\"p/a\\\" declares \\\"/x.js\\\" — only /workshop-panels/<pack>/<module>.js is importable\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"detail\":\"panel \\\"p/a\\\" declares \\\"/workshop-panels/p/a.txt\\\" — only /workshop-panels/<pack>/<module>.js is importable\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"detail\":\"panel \\\"p/a\\\" declares 5 — only /workshop-panels/<pack>/<module>.js is importable\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_MODULE\",\"detail\":\"panel \\\"p/a\\\" declares undefined — only /workshop-panels/<pack>/<module>.js is importable\"}]},{\"rec\":{\"data\":[],\"gate\":null,\"id\":\"a\",\"key\":\"p/a\",\"messages\":[],\"order\":0x0000000000000000,\"pack\":\"p\",\"requires\":[],\"slot\":\"root.overlays\",\"styles\":[],\"url\":\"/workshop-panels/p/a.js?v=1\",\"wraps\":[]},\"refusals\":[]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ORDER\",\"detail\":\"panel \\\"p/a\\\" declares order 1.5 — an integer or nothing\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ORDER\",\"detail\":\"panel \\\"p/a\\\" declares order \\\"2\\\" — an integer or nothing\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_ORDER\",\"detail\":\"panel \\\"p/a\\\" declares order null — an integer or nothing\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_GATE\",\"detail\":\"panel \\\"p/a\\\" declares gate \\\"\\\" — a store path or nothing\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_GATE\",\"detail\":\"panel \\\"p/a\\\" declares gate false — a store path or nothing\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_GATE\",\"detail\":\"panel \\\"p/a\\\" declares gate 0 — a store path or nothing\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_UNKNOWN_REQUIRE\",\"detail\":\"panel \\\"p/a\\\" declares requires \\\"x\\\" — a list or nothing\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_UNKNOWN_REQUIRE\",\"detail\":\"panel \\\"p/a\\\" declares requires {\\\"a\\\":1} — a list or nothing\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_STYLE\",\"detail\":\"panel \\\"p/a\\\" declares stylesheet \\\"/x.css\\\" — only /workshop-panels/<pack>/<file>.css is injectable\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_STYLE\",\"detail\":\"panel \\\"p/a\\\" declares stylesheet \\\"/workshop-panels/p/a.css\\\" — only /workshop-panels/<pack>/<file>.css is injectable\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_BAD_PANEL_STYLE\",\"detail\":\"panel \\\"p/a\\\" declares stylesheet \\\"\\\" — only /workshop-panels/<pack>/<file>.css is injectable\"}]},{\"rec\":{\"data\":[],\"gate\":null,\"id\":\"a\",\"key\":\"p/a\",\"messages\":[],\"order\":0x0000000000000000,\"pack\":\"p\",\"requires\":[],\"slot\":\"root.overlays\",\"styles\":[{\"path\":\"css/a.css\",\"url\":\"/workshop-panels/p/a.css\"}],\"url\":\"/workshop-panels/p/a.js\",\"wraps\":[]},\"refusals\":[]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_WRAP_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" declares wraps \\\"x\\\" — a non-empty array of { component, mode }\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_WRAP_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" declares wraps [] — a non-empty array of { component, mode }\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_WRAP_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" declares 11 wraps — at most 10 components per panel (one link per component)\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_WRAP_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" declares the wrap {} — every entry is { component, mode } and component names an engine component\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_WRAP_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" declares the wrap \\\"x\\\" — every entry is { component, mode } and component names an engine component\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_WRAP_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" declares the wrap null — every entry is { component, mode } and component names an engine component\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_WRAP_UNKNOWN_COMPONENT\",\"detail\":\"panel \\\"p/a\\\" wraps \\\"nope\\\", which is not an engine component this build renders — one of game.bondStrip, game.hud.topBar, game.shopCard, loadout.detail, lobby.modPicker, lobby.modManager, room.modManager, briefing.bonds, briefing.banned, sweep.bonds\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_WRAP_BAD_MODE\",\"detail\":\"panel \\\"p/a\\\" wraps \\\"game.bondStrip\\\" with mode \\\"nope\\\" — \\\"wrap\\\" (compose with the engine's own component) or \\\"replace\\\" (supply the whole subtree)\"}]},{\"rec\":null,\"refusals\":[{\"code\":\"CLIENT_WRAP_BAD_SHAPE\",\"detail\":\"panel \\\"p/a\\\" wraps \\\"game.bondStrip\\\" twice — one component, one link (two links would be two wrappers nobody can tell apart)\"}]},{\"rec\":{\"data\":[],\"gate\":null,\"id\":\"a\",\"key\":\"p/a\",\"messages\":[],\"order\":0x0000000000000000,\"pack\":\"p\",\"requires\":[],\"slot\":\"root.overlays\",\"styles\":[],\"url\":\"/workshop-panels/p/a.js\",\"wraps\":[{\"component\":\"game.bondStrip\",\"mode\":\"wrap\"},{\"component\":\"sweep.bonds\",\"mode\":\"replace\"}]},\"refusals\":[]},{\"rec\":{\"data\":[],\"gate\":null,\"id\":\"a\",\"key\":\"p/a\",\"messages\":[],\"order\":0x0000000000000000,\"pack\":\"p\",\"requires\":[],\"slot\":\"root.overlays\",\"styles\":[],\"url\":\"/workshop-panels/p/a.js\",\"wraps\":[]},\"refusals\":[]},{\"rec\":{\"data\":[\"chess\",\"5\"],\"gate\":\"session.preloadRequired\",\"id\":\"a\",\"key\":\"p/a\",\"messages\":[\"chat\"],\"order\":0x4008000000000000,\"pack\":\"p\",\"requires\":[\"serviceWorker\",\"x\"],\"slot\":\"screen.game.shopCard\",\"styles\":[],\"url\":\"/workshop-panels/p/a.js?x=1\",\"wraps\":[]},\"refusals\":[]},{\"rec\":{\"data\":[],\"gate\":null,\"id\":\"a\",\"key\":\"p/a\",\"messages\":[],\"order\":0x0000000000000000,\"pack\":\"p\",\"requires\":[],\"slot\":\"root.overlays\",\"styles\":[],\"url\":\"/workshop-panels/p/a.js\",\"wraps\":[]},\"refusals\":[]},{\"rec\":{\"data\":[],\"gate\":null,\"id\":\"a\",\"key\":\"p/a\",\"kind\":\"screen\",\"messages\":[],\"order\":0x4000000000000000,\"pack\":\"p\",\"requires\":[],\"screenRoute\":\"room\",\"slot\":\"root.overlays\",\"styles\":[],\"url\":\"/workshop-panels/p/a.js\",\"wraps\":[]},\"refusals\":[]}]"
+  }
+ ]
+}

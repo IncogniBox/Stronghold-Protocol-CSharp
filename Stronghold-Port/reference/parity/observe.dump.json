@@ -1,0 +1,2438 @@
+{
+ "checks": [
+  {
+   "name": "observe",
+   "out": "{\"fieldOf\":[\"n:p1\",\"n:p2\",null],\"isClient\":[true,false,false,false],\"layerCam\":[{\"half\":true,\"rect\":{\"a\":0x3ff0000000000000},\"side\":\"L\"},{\"rect\":{\"a\":0x3ff0000000000000},\"side\":\"L\"},{\"half\":true,\"rect\":null,\"side\":\"R\"},{\"half\":true,\"rect\":null,\"side\":\"L\"}],\"layers\":[[{\"key\":\"L\",\"label\":\"你自己\",\"self\":true,\"watch\":false},{\"key\":\"ALL\",\"label\":\"全景\",\"self\":false,\"watch\":false},{\"key\":\"R\",\"label\":\"队友\",\"self\":false,\"watch\":true}],[{\"key\":\"L\",\"label\":\"你自己\",\"self\":true,\"watch\":false},{\"key\":\"ALL\",\"label\":\"全景\",\"self\":false,\"watch\":false},{\"key\":\"R\",\"label\":\"队友\",\"self\":false,\"watch\":true}],[],[],[],[],[{\"key\":\"L\",\"label\":\"你自己\",\"self\":true,\"watch\":false},{\"key\":\"ALL\",\"label\":\"全景\",\"self\":false,\"watch\":false},{\"key\":\"R\",\"label\":\"队友\",\"self\":false,\"watch\":true}],[]],\"lone\":[\"L\",null,\"L\",null],\"nameOf\":[\"甲\",\"队友\",\"队友\"],\"progress\":[{\"done\":true,\"isBot\":false,\"killed\":0x4000000000000000,\"name\":\"队友\",\"playerId\":\"p2\",\"resolved\":0x4010000000000000,\"total\":0x4020000000000000},{\"done\":false,\"isBot\":true,\"killed\":null,\"name\":\"队友\",\"playerId\":\"p4\",\"resolved\":null,\"total\":null}],\"resumed\":[{\"fieldId\":\"n:p2\",\"seen\":\"b1\"},{\"fieldId\":null,\"seen\":null},{\"fieldId\":null,\"seen\":\"b1\"},{\"fieldId\":null,\"seen\":\"b1\"},{\"fieldId\":null,\"seen\":\"b1\"},{\"fieldId\":null,\"seen\":\"b1\"},{\"fieldId\":null,\"seen\":\"b1\"},{\"fieldId\":null,\"seen\":null},{\"fieldId\":null,\"seen\":\"b1\"}],\"scout\":[null,\"n:p2\",null,null,null,null,null],\"sides\":[{\"a\":\"R\",\"b\":\"L\"},{\"a\":\"L\",\"b\":\"R\"},{\"a\":\"L\",\"b\":\"R\",\"c\":\"L\"},{},{}],\"spectate\":[[{\"desc\":\"\",\"iconId\":\"x\",\"iconKind\":\"band\",\"id\":\"x\",\"name\":\"x\"},{\"counter\":0x4008000000000000,\"desc\":\"\",\"iconId\":\"y\",\"iconKind\":\"choice\",\"id\":\"y\",\"name\":\"y\"}],[],null,null,null,null,[{\"counter\":0x0000000000000000,\"desc\":\"\",\"iconId\":\"x\",\"iconKind\":\"item\",\"id\":\"x\",\"name\":\"x\"}]],\"target\":[{\"reason\":\"无效的目标\"},{\"reason\":null},{\"back\":true},{\"reason\":\"该队友已被淘汰，无法查看\"},{\"reason\":\"该队友已被淘汰，无法查看\"},{\"fieldId\":\"n:p2\"},{\"fieldId\":\"n:p2\"},{\"fieldId\":\"n:p2\"},{\"reason\":null},{\"reason\":\"该队友当前没有战场\"},{\"fieldId\":\"n:p2\"},{\"fieldId\":\"n:p4\"}]}",
+   "spec": {
+    "pub": {
+     "phase": "COMBAT",
+     "combatMode": "client",
+     "players": [
+      {
+       "playerId": "p1",
+       "seat": 0,
+       "name": "甲",
+       "alive": true
+      },
+      {
+       "playerId": "p2",
+       "seat": 1,
+       "name": "",
+       "alive": true
+      },
+      {
+       "playerId": "p3",
+       "seat": 2,
+       "name": "丙",
+       "alive": false,
+       "status": "left"
+      },
+      {
+       "playerId": "p4",
+       "seat": 3,
+       "alive": true,
+       "isBot": true
+      }
+     ],
+     "fields": [
+      {
+       "fieldId": "n:p1",
+       "kind": "normal",
+       "players": [
+        "p1"
+       ],
+       "live": true,
+       "progress": {
+        "killed": 3,
+        "total": 9
+       }
+      },
+      {
+       "fieldId": "n:p2",
+       "kind": "normal",
+       "players": [
+        "p2"
+       ],
+       "live": false,
+       "progress": {
+        "killed": 2,
+        "resolved": 4,
+        "total": 8,
+        "done": true
+       }
+      },
+      {
+       "fieldId": "u:1",
+       "kind": "unite",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "sides": {
+        "p1": "L",
+        "p2": "R"
+       }
+      },
+      {
+       "fieldId": "b:1",
+       "kind": "boss",
+       "players": [
+        "p1"
+       ]
+      },
+      {
+       "fieldId": "n:p4",
+       "kind": "normal",
+       "players": [
+        "p4"
+       ],
+       "live": true
+      }
+     ]
+    },
+    "pubPrep": {
+     "phase": "PREP",
+     "combatMode": "client",
+     "players": [
+      {
+       "playerId": "p1",
+       "seat": 0,
+       "name": "甲",
+       "alive": true
+      },
+      {
+       "playerId": "p2",
+       "seat": 1,
+       "name": "",
+       "alive": true
+      },
+      {
+       "playerId": "p3",
+       "seat": 2,
+       "name": "丙",
+       "alive": false,
+       "status": "left"
+      },
+      {
+       "playerId": "p4",
+       "seat": 3,
+       "alive": true,
+       "isBot": true
+      }
+     ],
+     "fields": [
+      {
+       "fieldId": "n:p1",
+       "kind": "normal",
+       "players": [
+        "p1"
+       ],
+       "live": true,
+       "progress": {
+        "killed": 3,
+        "total": 9
+       }
+      },
+      {
+       "fieldId": "n:p2",
+       "kind": "normal",
+       "players": [
+        "p2"
+       ],
+       "live": false,
+       "progress": {
+        "killed": 2,
+        "resolved": 4,
+        "total": 8,
+        "done": true
+       }
+      },
+      {
+       "fieldId": "u:1",
+       "kind": "unite",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "sides": {
+        "p1": "L",
+        "p2": "R"
+       }
+      },
+      {
+       "fieldId": "b:1",
+       "kind": "boss",
+       "players": [
+        "p1"
+       ]
+      },
+      {
+       "fieldId": "n:p4",
+       "kind": "normal",
+       "players": [
+        "p4"
+       ],
+       "live": true
+      }
+     ]
+    },
+    "targets": [
+     [
+      null,
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      false
+     ],
+     [
+      {
+       "playerId": "p1"
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      false
+     ],
+     [
+      {
+       "playerId": "p1"
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      true,
+      false
+     ],
+     [
+      {
+       "playerId": "p3",
+       "alive": false
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      false
+     ],
+     [
+      {
+       "playerId": "p4",
+       "status": "left"
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      false
+     ],
+     [
+      {
+       "playerId": "p2"
+      },
+      {
+       "phase": "PREP",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      false
+     ],
+     [
+      {
+       "playerId": "p2"
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      false
+     ],
+     [
+      {
+       "playerId": "p2"
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      true
+     ],
+     [
+      {
+       "playerId": "p1"
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      false
+     ],
+     [
+      {
+       "playerId": "p9"
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      false
+     ],
+     [
+      {
+       "playerId": "p2"
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p9",
+      false,
+      false
+     ],
+     [
+      {
+       "playerId": "p4"
+      },
+      {
+       "phase": "COMBAT",
+       "combatMode": "client",
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true
+        },
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "",
+         "alive": true
+        },
+        {
+         "playerId": "p3",
+         "seat": 2,
+         "name": "丙",
+         "alive": false,
+         "status": "left"
+        },
+        {
+         "playerId": "p4",
+         "seat": 3,
+         "alive": true,
+         "isBot": true
+        }
+       ],
+       "fields": [
+        {
+         "fieldId": "n:p1",
+         "kind": "normal",
+         "players": [
+          "p1"
+         ],
+         "live": true,
+         "progress": {
+          "killed": 3,
+          "total": 9
+         }
+        },
+        {
+         "fieldId": "n:p2",
+         "kind": "normal",
+         "players": [
+          "p2"
+         ],
+         "live": false,
+         "progress": {
+          "killed": 2,
+          "resolved": 4,
+          "total": 8,
+          "done": true
+         }
+        },
+        {
+         "fieldId": "u:1",
+         "kind": "unite",
+         "players": [
+          "p1",
+          "p2"
+         ],
+         "sides": {
+          "p1": "L",
+          "p2": "R"
+         }
+        },
+        {
+         "fieldId": "b:1",
+         "kind": "boss",
+         "players": [
+          "p1"
+         ]
+        },
+        {
+         "fieldId": "n:p4",
+         "kind": "normal",
+         "players": [
+          "p4"
+         ],
+         "live": true
+        }
+       ]
+      },
+      "p1",
+      false,
+      true
+     ]
+    ],
+    "resumed": [
+     [
+      {
+       "battleId": "b1",
+       "watch": true,
+       "kind": "normal",
+       "fieldId": "n:p2"
+      },
+      {
+       "pub": {
+        "phase": "COMBAT",
+        "combatMode": "client",
+        "players": [
+         {
+          "playerId": "p1",
+          "seat": 0,
+          "name": "甲",
+          "alive": true
+         },
+         {
+          "playerId": "p2",
+          "seat": 1,
+          "name": "",
+          "alive": true
+         },
+         {
+          "playerId": "p3",
+          "seat": 2,
+          "name": "丙",
+          "alive": false,
+          "status": "left"
+         },
+         {
+          "playerId": "p4",
+          "seat": 3,
+          "alive": true,
+          "isBot": true
+         }
+        ],
+        "fields": [
+         {
+          "fieldId": "n:p1",
+          "kind": "normal",
+          "players": [
+           "p1"
+          ],
+          "live": true,
+          "progress": {
+           "killed": 3,
+           "total": 9
+          }
+         },
+         {
+          "fieldId": "n:p2",
+          "kind": "normal",
+          "players": [
+           "p2"
+          ],
+          "live": false,
+          "progress": {
+           "killed": 2,
+           "resolved": 4,
+           "total": 8,
+           "done": true
+          }
+         },
+         {
+          "fieldId": "u:1",
+          "kind": "unite",
+          "players": [
+           "p1",
+           "p2"
+          ],
+          "sides": {
+           "p1": "L",
+           "p2": "R"
+          }
+         },
+         {
+          "fieldId": "b:1",
+          "kind": "boss",
+          "players": [
+           "p1"
+          ]
+         },
+         {
+          "fieldId": "n:p4",
+          "kind": "normal",
+          "players": [
+           "p4"
+          ],
+          "live": true
+         }
+        ]
+       },
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "battleId": "b1",
+       "loading": true
+      },
+      {
+       "pub": {
+        "phase": "COMBAT",
+        "combatMode": "client",
+        "players": [
+         {
+          "playerId": "p1",
+          "seat": 0,
+          "name": "甲",
+          "alive": true
+         },
+         {
+          "playerId": "p2",
+          "seat": 1,
+          "name": "",
+          "alive": true
+         },
+         {
+          "playerId": "p3",
+          "seat": 2,
+          "name": "丙",
+          "alive": false,
+          "status": "left"
+         },
+         {
+          "playerId": "p4",
+          "seat": 3,
+          "alive": true,
+          "isBot": true
+         }
+        ],
+        "fields": [
+         {
+          "fieldId": "n:p1",
+          "kind": "normal",
+          "players": [
+           "p1"
+          ],
+          "live": true,
+          "progress": {
+           "killed": 3,
+           "total": 9
+          }
+         },
+         {
+          "fieldId": "n:p2",
+          "kind": "normal",
+          "players": [
+           "p2"
+          ],
+          "live": false,
+          "progress": {
+           "killed": 2,
+           "resolved": 4,
+           "total": 8,
+           "done": true
+          }
+         },
+         {
+          "fieldId": "u:1",
+          "kind": "unite",
+          "players": [
+           "p1",
+           "p2"
+          ],
+          "sides": {
+           "p1": "L",
+           "p2": "R"
+          }
+         },
+         {
+          "fieldId": "b:1",
+          "kind": "boss",
+          "players": [
+           "p1"
+          ]
+         },
+         {
+          "fieldId": "n:p4",
+          "kind": "normal",
+          "players": [
+           "p4"
+          ],
+          "live": true
+         }
+        ]
+       },
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "battleId": "b1",
+       "loading": true
+      },
+      {
+       "pub": {
+        "phase": "COMBAT",
+        "combatMode": "client",
+        "players": [
+         {
+          "playerId": "p1",
+          "seat": 0,
+          "name": "甲",
+          "alive": true
+         },
+         {
+          "playerId": "p2",
+          "seat": 1,
+          "name": "",
+          "alive": true
+         },
+         {
+          "playerId": "p3",
+          "seat": 2,
+          "name": "丙",
+          "alive": false,
+          "status": "left"
+         },
+         {
+          "playerId": "p4",
+          "seat": 3,
+          "alive": true,
+          "isBot": true
+         }
+        ],
+        "fields": [
+         {
+          "fieldId": "n:p1",
+          "kind": "normal",
+          "players": [
+           "p1"
+          ],
+          "live": true,
+          "progress": {
+           "killed": 3,
+           "total": 9
+          }
+         },
+         {
+          "fieldId": "n:p2",
+          "kind": "normal",
+          "players": [
+           "p2"
+          ],
+          "live": false,
+          "progress": {
+           "killed": 2,
+           "resolved": 4,
+           "total": 8,
+           "done": true
+          }
+         },
+         {
+          "fieldId": "u:1",
+          "kind": "unite",
+          "players": [
+           "p1",
+           "p2"
+          ],
+          "sides": {
+           "p1": "L",
+           "p2": "R"
+          }
+         },
+         {
+          "fieldId": "b:1",
+          "kind": "boss",
+          "players": [
+           "p1"
+          ]
+         },
+         {
+          "fieldId": "n:p4",
+          "kind": "normal",
+          "players": [
+           "p4"
+          ],
+          "live": true
+         }
+        ]
+       },
+       "myId": "p1",
+       "watching": "n:p2"
+      }
+     ],
+     [
+      {
+       "battleId": "b1",
+       "watch": true,
+       "kind": "normal",
+       "fieldId": "n:p1"
+      },
+      {
+       "pub": {
+        "phase": "COMBAT",
+        "combatMode": "client",
+        "players": [
+         {
+          "playerId": "p1",
+          "seat": 0,
+          "name": "甲",
+          "alive": true
+         },
+         {
+          "playerId": "p2",
+          "seat": 1,
+          "name": "",
+          "alive": true
+         },
+         {
+          "playerId": "p3",
+          "seat": 2,
+          "name": "丙",
+          "alive": false,
+          "status": "left"
+         },
+         {
+          "playerId": "p4",
+          "seat": 3,
+          "alive": true,
+          "isBot": true
+         }
+        ],
+        "fields": [
+         {
+          "fieldId": "n:p1",
+          "kind": "normal",
+          "players": [
+           "p1"
+          ],
+          "live": true,
+          "progress": {
+           "killed": 3,
+           "total": 9
+          }
+         },
+         {
+          "fieldId": "n:p2",
+          "kind": "normal",
+          "players": [
+           "p2"
+          ],
+          "live": false,
+          "progress": {
+           "killed": 2,
+           "resolved": 4,
+           "total": 8,
+           "done": true
+          }
+         },
+         {
+          "fieldId": "u:1",
+          "kind": "unite",
+          "players": [
+           "p1",
+           "p2"
+          ],
+          "sides": {
+           "p1": "L",
+           "p2": "R"
+          }
+         },
+         {
+          "fieldId": "b:1",
+          "kind": "boss",
+          "players": [
+           "p1"
+          ]
+         },
+         {
+          "fieldId": "n:p4",
+          "kind": "normal",
+          "players": [
+           "p4"
+          ],
+          "live": true
+         }
+        ]
+       },
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "battleId": "b1",
+       "watch": true,
+       "kind": "boss",
+       "fieldId": "b:1"
+      },
+      {
+       "pub": {
+        "phase": "COMBAT",
+        "combatMode": "client",
+        "players": [
+         {
+          "playerId": "p1",
+          "seat": 0,
+          "name": "甲",
+          "alive": true
+         },
+         {
+          "playerId": "p2",
+          "seat": 1,
+          "name": "",
+          "alive": true
+         },
+         {
+          "playerId": "p3",
+          "seat": 2,
+          "name": "丙",
+          "alive": false,
+          "status": "left"
+         },
+         {
+          "playerId": "p4",
+          "seat": 3,
+          "alive": true,
+          "isBot": true
+         }
+        ],
+        "fields": [
+         {
+          "fieldId": "n:p1",
+          "kind": "normal",
+          "players": [
+           "p1"
+          ],
+          "live": true,
+          "progress": {
+           "killed": 3,
+           "total": 9
+          }
+         },
+         {
+          "fieldId": "n:p2",
+          "kind": "normal",
+          "players": [
+           "p2"
+          ],
+          "live": false,
+          "progress": {
+           "killed": 2,
+           "resolved": 4,
+           "total": 8,
+           "done": true
+          }
+         },
+         {
+          "fieldId": "u:1",
+          "kind": "unite",
+          "players": [
+           "p1",
+           "p2"
+          ],
+          "sides": {
+           "p1": "L",
+           "p2": "R"
+          }
+         },
+         {
+          "fieldId": "b:1",
+          "kind": "boss",
+          "players": [
+           "p1"
+          ]
+         },
+         {
+          "fieldId": "n:p4",
+          "kind": "normal",
+          "players": [
+           "p4"
+          ],
+          "live": true
+         }
+        ]
+       },
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "battleId": "b1",
+       "watch": true,
+       "kind": "normal",
+       "fieldId": "n:p2"
+      },
+      {
+       "pub": {
+        "phase": "COMBAT",
+        "combatMode": "client",
+        "players": [
+         {
+          "playerId": "p1",
+          "seat": 0,
+          "name": "甲",
+          "alive": true
+         },
+         {
+          "playerId": "p2",
+          "seat": 1,
+          "name": "",
+          "alive": true
+         },
+         {
+          "playerId": "p3",
+          "seat": 2,
+          "name": "丙",
+          "alive": false,
+          "status": "left"
+         },
+         {
+          "playerId": "p4",
+          "seat": 3,
+          "alive": true,
+          "isBot": true
+         }
+        ],
+        "fields": [
+         {
+          "fieldId": "n:p1",
+          "kind": "normal",
+          "players": [
+           "p1"
+          ],
+          "live": true,
+          "progress": {
+           "killed": 3,
+           "total": 9
+          }
+         },
+         {
+          "fieldId": "n:p2",
+          "kind": "normal",
+          "players": [
+           "p2"
+          ],
+          "live": false,
+          "progress": {
+           "killed": 2,
+           "resolved": 4,
+           "total": 8,
+           "done": true
+          }
+         },
+         {
+          "fieldId": "u:1",
+          "kind": "unite",
+          "players": [
+           "p1",
+           "p2"
+          ],
+          "sides": {
+           "p1": "L",
+           "p2": "R"
+          }
+         },
+         {
+          "fieldId": "b:1",
+          "kind": "boss",
+          "players": [
+           "p1"
+          ]
+         },
+         {
+          "fieldId": "n:p4",
+          "kind": "normal",
+          "players": [
+           "p4"
+          ],
+          "live": true
+         }
+        ]
+       },
+       "myId": "p1",
+       "alive": false
+      }
+     ],
+     [
+      {
+       "battleId": "b1",
+       "watch": true,
+       "kind": "normal",
+       "fieldId": "n:p2"
+      },
+      {
+       "pub": {
+        "phase": "UNITE",
+        "combatMode": "client",
+        "players": [
+         {
+          "playerId": "p1",
+          "seat": 0,
+          "name": "甲",
+          "alive": true
+         },
+         {
+          "playerId": "p2",
+          "seat": 1,
+          "name": "",
+          "alive": true
+         },
+         {
+          "playerId": "p3",
+          "seat": 2,
+          "name": "丙",
+          "alive": false,
+          "status": "left"
+         },
+         {
+          "playerId": "p4",
+          "seat": 3,
+          "alive": true,
+          "isBot": true
+         }
+        ],
+        "fields": [
+         {
+          "fieldId": "n:p1",
+          "kind": "normal",
+          "players": [
+           "p1"
+          ],
+          "live": true,
+          "progress": {
+           "killed": 3,
+           "total": 9
+          }
+         },
+         {
+          "fieldId": "n:p2",
+          "kind": "normal",
+          "players": [
+           "p2"
+          ],
+          "live": false,
+          "progress": {
+           "killed": 2,
+           "resolved": 4,
+           "total": 8,
+           "done": true
+          }
+         },
+         {
+          "fieldId": "u:1",
+          "kind": "unite",
+          "players": [
+           "p1",
+           "p2"
+          ],
+          "sides": {
+           "p1": "L",
+           "p2": "R"
+          }
+         },
+         {
+          "fieldId": "b:1",
+          "kind": "boss",
+          "players": [
+           "p1"
+          ]
+         },
+         {
+          "fieldId": "n:p4",
+          "kind": "normal",
+          "players": [
+           "p4"
+          ],
+          "live": true
+         }
+        ]
+       },
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "battleId": "b1",
+       "watch": true,
+       "kind": "normal",
+       "fieldId": "n:p2"
+      },
+      {}
+     ],
+     [
+      {
+       "battleId": "b1",
+       "watch": true,
+       "kind": "normal",
+       "fieldId": "n:p2"
+      },
+      {
+       "pub": {
+        "phase": "COMBAT",
+        "combatMode": "client",
+        "players": [
+         {
+          "playerId": "p1",
+          "seat": 0,
+          "name": "甲",
+          "alive": true
+         },
+         {
+          "playerId": "p2",
+          "seat": 1,
+          "name": "",
+          "alive": true
+         },
+         {
+          "playerId": "p3",
+          "seat": 2,
+          "name": "丙",
+          "alive": false,
+          "status": "left"
+         },
+         {
+          "playerId": "p4",
+          "seat": 3,
+          "alive": true,
+          "isBot": true
+         }
+        ],
+        "fields": [
+         {
+          "fieldId": "n:p1",
+          "kind": "normal",
+          "players": [
+           "p1"
+          ],
+          "live": true,
+          "progress": {
+           "killed": 3,
+           "total": 9
+          }
+         },
+         {
+          "fieldId": "n:p2",
+          "kind": "normal",
+          "players": [
+           "p2"
+          ],
+          "live": false,
+          "progress": {
+           "killed": 2,
+           "resolved": 4,
+           "total": 8,
+           "done": true
+          }
+         },
+         {
+          "fieldId": "u:1",
+          "kind": "unite",
+          "players": [
+           "p1",
+           "p2"
+          ],
+          "sides": {
+           "p1": "L",
+           "p2": "R"
+          }
+         },
+         {
+          "fieldId": "b:1",
+          "kind": "boss",
+          "players": [
+           "p1"
+          ]
+         },
+         {
+          "fieldId": "n:p4",
+          "kind": "normal",
+          "players": [
+           "p4"
+          ],
+          "live": true
+         }
+        ]
+       },
+       "myId": "p1",
+       "seen": "b1"
+      }
+     ]
+    ],
+    "scouts": [
+     [
+      {
+       "field": {
+        "fieldId": "n:p2",
+        "prep": true
+       },
+       "watching": null,
+       "alive": true,
+       "spectator": false,
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "field": {
+        "fieldId": "n:p2",
+        "prep": true
+       },
+       "watching": null,
+       "alive": false,
+       "spectator": false,
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "field": {
+        "fieldId": "n:p2",
+        "prep": true
+       },
+       "watching": "n:p3",
+       "alive": false,
+       "spectator": true,
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "field": {
+        "fieldId": "n:p1",
+        "prep": true
+       },
+       "watching": null,
+       "alive": false,
+       "spectator": true,
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "field": {
+        "fieldId": "u:1",
+        "prep": true
+       },
+       "watching": null,
+       "alive": false,
+       "spectator": true,
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "field": {
+        "fieldId": "n:p2"
+       },
+       "watching": null,
+       "alive": false,
+       "spectator": true,
+       "myId": "p1"
+      }
+     ],
+     [
+      {
+       "field": null,
+       "watching": null,
+       "alive": false,
+       "spectator": true,
+       "myId": "p1"
+      }
+     ]
+    ],
+    "sides": [
+     {
+      "kind": "unite",
+      "players": [
+       "a",
+       "b"
+      ],
+      "sides": {
+       "a": "R",
+       "b": "L"
+      }
+     },
+     {
+      "kind": "unite",
+      "players": [
+       "a",
+       "b"
+      ]
+     },
+     {
+      "kind": "unite",
+      "players": [
+       "a",
+       "b",
+       "c"
+      ]
+     },
+     null,
+     {}
+    ],
+    "layerFields": [
+     {
+      "field": {
+       "kind": "unite",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "sides": {
+        "p1": "L",
+        "p2": "R"
+       }
+      },
+      "layout": false
+     },
+     {
+      "field": {
+       "kind": "boss",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "sides": {
+        "p1": "L",
+        "p2": "R"
+       }
+      },
+      "layout": false
+     },
+     {
+      "field": {
+       "kind": "boss",
+       "players": [
+        "p1"
+       ]
+      },
+      "layout": false
+     },
+     {
+      "field": {
+       "kind": "normal",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "prep": false,
+       "sides": {
+        "p1": "L",
+        "p2": "R"
+       }
+      },
+      "layout": true
+     },
+     {
+      "field": {
+       "kind": "normal",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "prep": true,
+       "sides": {
+        "p1": "L",
+        "p2": "R"
+       }
+      },
+      "layout": true
+     },
+     {
+      "field": {
+       "kind": "normal",
+       "players": [
+        "p1",
+        "p2"
+       ]
+      },
+      "layout": false
+     },
+     {
+      "field": {
+       "kind": "hidden",
+       "players": [
+        "p1",
+        "p2"
+       ],
+       "sides": {
+        "p1": "L",
+        "p2": "R"
+       }
+      },
+      "layout": false
+     },
+     {
+      "field": null,
+      "layout": false
+     }
+    ],
+    "lone": [
+     {
+      "kind": "unite",
+      "sides": {
+       "a": "L"
+      }
+     },
+     {
+      "kind": "unite",
+      "sides": {
+       "a": "L",
+       "b": "R"
+      }
+     },
+     {
+      "kind": "unite",
+      "players": [
+       "a"
+      ]
+     },
+     {
+      "kind": "boss",
+      "sides": {
+       "a": "L"
+      }
+     }
+    ],
+    "specs": [
+     [
+      {
+       "players": [
+        {
+         "playerId": "p1",
+         "playerEffects": [
+          {
+           "id": "x",
+           "source": "band"
+          },
+          {
+           "id": "y",
+           "counter": 3
+          }
+         ]
+        }
+       ]
+      },
+      [
+       "p1"
+      ]
+     ],
+     [
+      {
+       "players": [
+        {
+         "playerId": "p1",
+         "playerEffects": []
+        }
+       ]
+      },
+      [
+       "p1"
+      ]
+     ],
+     [
+      {
+       "players": []
+      },
+      [
+       "p1"
+      ]
+     ],
+     [
+      {
+       "players": [
+        {
+         "playerId": "p1"
+        }
+       ]
+      },
+      [
+       "p1"
+      ]
+     ],
+     [
+      null,
+      [
+       "p1"
+      ]
+     ],
+     [
+      {
+       "players": [
+        {
+         "playerId": "p1",
+         "playerEffects": [
+          {
+           "id": "x"
+          }
+         ]
+        }
+       ]
+      },
+      [
+       "p1",
+       "p2"
+      ]
+     ],
+     [
+      {
+       "players": [
+        {
+         "playerId": "p1",
+         "playerEffects": [
+          {
+           "id": "x",
+           "source": "item",
+           "counter": 0
+          },
+          5,
+          {
+           "id": ""
+          }
+         ]
+        }
+       ]
+      },
+      [
+       "p1"
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

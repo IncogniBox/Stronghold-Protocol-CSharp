@@ -1,0 +1,1784 @@
+{
+ "checks": [
+  {
+   "name": "kitimports",
+   "spec": {
+    "tables": {
+     "prefixes": {
+      "kit": [
+       "@kit/",
+       "@sim/",
+       "@ops/"
+      ],
+      "battle": [
+       "@battle/",
+       "@sim/"
+      ],
+      "room": [
+       "@sim/"
+      ]
+     },
+     "relativeText": "也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js",
+     "files": {
+      "kit": [
+       [
+        "@kit/tier1.js",
+        "server/sim/content/kits/shared/tier1.js"
+       ],
+       [
+        "@kit/tier2.js",
+        "server/sim/content/kits/shared/tier2.js"
+       ],
+       [
+        "@kit/tier3.js",
+        "server/sim/content/kits/shared/tier3.js"
+       ],
+       [
+        "@kit/tier4.js",
+        "server/sim/content/kits/shared/tier4.js"
+       ],
+       [
+        "@kit/tier5.js",
+        "server/sim/content/kits/shared/tier5.js"
+       ],
+       [
+        "@kit/tier6.js",
+        "server/sim/content/kits/shared/tier6.js"
+       ],
+       [
+        "@kit/summoner.js",
+        "server/sim/content/kits/shared/summoner.js"
+       ],
+       [
+        "@sim/constants.js",
+        "server/sim/constants.js"
+       ],
+       [
+        "@sim/dir.js",
+        "server/sim/dir.js"
+       ],
+       [
+        "@sim/targeting.js",
+        "server/sim/targeting.js"
+       ],
+       [
+        "@sim/detmath.js",
+        "server/sim/detmath.js"
+       ],
+       [
+        "@sim/body.js",
+        "server/sim/body.js"
+       ],
+       [
+        "@sim/professions.js",
+        "server/sim/professions.js"
+       ],
+       [
+        "@ops/op-shwaz.js",
+        "server/sim/content/kits/ops/op-shwaz.js"
+       ],
+       [
+        "@ops/op-ray.js",
+        "server/sim/content/kits/ops/op-ray.js"
+       ],
+       [
+        "@ops/op-aglna2.js",
+        "server/sim/content/kits/ops/op-aglna2.js"
+       ],
+       [
+        "@ops/op-thumpy.js",
+        "server/sim/content/kits/ops/op-thumpy.js"
+       ],
+       [
+        "@ops/op-aphris.js",
+        "server/sim/content/kits/ops/op-aphris.js"
+       ],
+       [
+        "@ops/op-nasti.js",
+        "server/sim/content/kits/ops/op-nasti.js"
+       ],
+       [
+        "@ops/op-jesca2.js",
+        "server/sim/content/kits/ops/op-jesca2.js"
+       ],
+       [
+        "@ops/op-heyak.js",
+        "server/sim/content/kits/ops/op-heyak.js"
+       ],
+       [
+        "@ops/op-chen2.js",
+        "server/sim/content/kits/ops/op-chen2.js"
+       ],
+       [
+        "@ops/op-lin.js",
+        "server/sim/content/kits/ops/op-lin.js"
+       ],
+       [
+        "@battle/index.js",
+        "server/sim/content/support/index.js"
+       ],
+       [
+        "@battle/mod.js",
+        "server/sim/content/support/mod.js"
+       ]
+      ],
+      "battle": [
+       [
+        "@sim/constants.js",
+        "server/sim/constants.js"
+       ],
+       [
+        "@sim/dir.js",
+        "server/sim/dir.js"
+       ],
+       [
+        "@sim/targeting.js",
+        "server/sim/targeting.js"
+       ],
+       [
+        "@sim/detmath.js",
+        "server/sim/detmath.js"
+       ],
+       [
+        "@sim/body.js",
+        "server/sim/body.js"
+       ],
+       [
+        "@sim/professions.js",
+        "server/sim/professions.js"
+       ],
+       [
+        "@battle/index.js",
+        "server/sim/content/support/index.js"
+       ],
+       [
+        "@battle/mod.js",
+        "server/sim/content/support/mod.js"
+       ]
+      ],
+      "room": [
+       [
+        "@sim/constants.js",
+        "server/sim/constants.js"
+       ],
+       [
+        "@sim/dir.js",
+        "server/sim/dir.js"
+       ],
+       [
+        "@sim/targeting.js",
+        "server/sim/targeting.js"
+       ],
+       [
+        "@sim/detmath.js",
+        "server/sim/detmath.js"
+       ],
+       [
+        "@sim/body.js",
+        "server/sim/body.js"
+       ],
+       [
+        "@sim/professions.js",
+        "server/sim/professions.js"
+       ]
+      ]
+     },
+     "allowed": {
+      "kit": [
+       "@kit/tier1.js",
+       "@kit/tier2.js",
+       "@kit/tier3.js",
+       "@kit/tier4.js",
+       "@kit/tier5.js",
+       "@kit/tier6.js",
+       "@kit/summoner.js",
+       "@sim/constants.js",
+       "@sim/dir.js",
+       "@sim/targeting.js",
+       "@sim/detmath.js",
+       "@sim/body.js",
+       "@sim/professions.js",
+       "@ops/op-shwaz.js",
+       "@ops/op-ray.js",
+       "@ops/op-aglna2.js",
+       "@ops/op-thumpy.js",
+       "@ops/op-aphris.js",
+       "@ops/op-nasti.js",
+       "@ops/op-jesca2.js",
+       "@ops/op-heyak.js",
+       "@ops/op-chen2.js",
+       "@ops/op-lin.js",
+       "@battle/index.js",
+       "@battle/mod.js"
+      ],
+      "battle": [
+       "@sim/constants.js",
+       "@sim/dir.js",
+       "@sim/targeting.js",
+       "@sim/detmath.js",
+       "@sim/body.js",
+       "@sim/professions.js",
+       "@battle/index.js",
+       "@battle/mod.js"
+      ],
+      "room": [
+       "@sim/constants.js",
+       "@sim/dir.js",
+       "@sim/targeting.js",
+       "@sim/detmath.js",
+       "@sim/body.js",
+       "@sim/professions.js"
+      ]
+     },
+     "allowedText": {
+      "kit": "@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js",
+      "battle": "@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js",
+      "room": "@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js"
+     },
+     "targets": {
+      "kit": [
+       [
+        "@kit/tier1.js",
+        "server/sim/content/kits/shared/tier1.js"
+       ],
+       [
+        "@kit/tier2.js",
+        "server/sim/content/kits/shared/tier2.js"
+       ],
+       [
+        "@kit/tier3.js",
+        "server/sim/content/kits/shared/tier3.js"
+       ],
+       [
+        "@kit/tier4.js",
+        "server/sim/content/kits/shared/tier4.js"
+       ],
+       [
+        "@kit/tier5.js",
+        "server/sim/content/kits/shared/tier5.js"
+       ],
+       [
+        "@kit/tier6.js",
+        "server/sim/content/kits/shared/tier6.js"
+       ],
+       [
+        "@kit/summoner.js",
+        "server/sim/content/kits/shared/summoner.js"
+       ],
+       [
+        "@sim/constants.js",
+        "server/sim/constants.js"
+       ],
+       [
+        "@sim/dir.js",
+        "server/sim/dir.js"
+       ],
+       [
+        "@sim/targeting.js",
+        "server/sim/targeting.js"
+       ],
+       [
+        "@sim/detmath.js",
+        "server/sim/detmath.js"
+       ],
+       [
+        "@sim/body.js",
+        "server/sim/body.js"
+       ],
+       [
+        "@sim/professions.js",
+        "server/sim/professions.js"
+       ],
+       [
+        "@ops/op-shwaz.js",
+        "server/sim/content/kits/ops/op-shwaz.js"
+       ],
+       [
+        "@ops/op-ray.js",
+        "server/sim/content/kits/ops/op-ray.js"
+       ],
+       [
+        "@ops/op-aglna2.js",
+        "server/sim/content/kits/ops/op-aglna2.js"
+       ],
+       [
+        "@ops/op-thumpy.js",
+        "server/sim/content/kits/ops/op-thumpy.js"
+       ],
+       [
+        "@ops/op-aphris.js",
+        "server/sim/content/kits/ops/op-aphris.js"
+       ],
+       [
+        "@ops/op-nasti.js",
+        "server/sim/content/kits/ops/op-nasti.js"
+       ],
+       [
+        "@ops/op-jesca2.js",
+        "server/sim/content/kits/ops/op-jesca2.js"
+       ],
+       [
+        "@ops/op-heyak.js",
+        "server/sim/content/kits/ops/op-heyak.js"
+       ],
+       [
+        "@ops/op-chen2.js",
+        "server/sim/content/kits/ops/op-chen2.js"
+       ],
+       [
+        "@ops/op-lin.js",
+        "server/sim/content/kits/ops/op-lin.js"
+       ],
+       [
+        "@battle/index.js",
+        "server/sim/content/support/index.js"
+       ],
+       [
+        "@battle/mod.js",
+        "server/sim/content/support/mod.js"
+       ]
+      ],
+      "battle": [
+       [
+        "@sim/constants.js",
+        "server/sim/constants.js"
+       ],
+       [
+        "@sim/dir.js",
+        "server/sim/dir.js"
+       ],
+       [
+        "@sim/targeting.js",
+        "server/sim/targeting.js"
+       ],
+       [
+        "@sim/detmath.js",
+        "server/sim/detmath.js"
+       ],
+       [
+        "@sim/body.js",
+        "server/sim/body.js"
+       ],
+       [
+        "@sim/professions.js",
+        "server/sim/professions.js"
+       ],
+       [
+        "@battle/index.js",
+        "server/sim/content/support/index.js"
+       ],
+       [
+        "@battle/mod.js",
+        "server/sim/content/support/mod.js"
+       ]
+      ],
+      "room": [
+       [
+        "@sim/constants.js",
+        "server/sim/constants.js"
+       ],
+       [
+        "@sim/dir.js",
+        "server/sim/dir.js"
+       ],
+       [
+        "@sim/targeting.js",
+        "server/sim/targeting.js"
+       ],
+       [
+        "@sim/detmath.js",
+        "server/sim/detmath.js"
+       ],
+       [
+        "@sim/body.js",
+        "server/sim/body.js"
+       ],
+       [
+        "@sim/professions.js",
+        "server/sim/professions.js"
+       ]
+      ]
+     },
+     "map": {
+      "@kit/": "/sim/content/kits/shared/",
+      "@sim/": "/sim/",
+      "@ops/": "/sim/content/kits/ops/",
+      "@battle/": "/sim/content/support/"
+     }
+    },
+    "relative": [
+     {
+      "s": null,
+      "out": false,
+      "path": ""
+     },
+     {
+      "s": "",
+      "out": false,
+      "path": ""
+     },
+     {
+      "s": "./",
+      "out": false,
+      "path": ""
+     },
+     {
+      "s": "./x.js",
+      "out": true,
+      "path": "x.js"
+     },
+     {
+      "s": "./lib/util.js",
+      "out": true,
+      "path": "lib/util.js"
+     },
+     {
+      "s": "./lib/deep/x.js",
+      "out": true,
+      "path": "lib/deep/x.js"
+     },
+     {
+      "s": "./.js",
+      "out": true,
+      "path": ".js"
+     },
+     {
+      "s": "./x",
+      "out": false,
+      "path": "x"
+     },
+     {
+      "s": "./x.mjs",
+      "out": false,
+      "path": "x.mjs"
+     },
+     {
+      "s": "./x.cjs",
+      "out": false,
+      "path": "x.cjs"
+     },
+     {
+      "s": "./x.css",
+      "out": false,
+      "path": "x.css"
+     },
+     {
+      "s": "./x.json",
+      "out": false,
+      "path": "x.json"
+     },
+     {
+      "s": "./lib//x.js",
+      "out": false,
+      "path": "lib//x.js"
+     },
+     {
+      "s": "./lib/./x.js",
+      "out": true,
+      "path": "lib/./x.js"
+     },
+     {
+      "s": "./lib/../x.js",
+      "out": false,
+      "path": "lib/../x.js"
+     },
+     {
+      "s": "./..x.js",
+      "out": true,
+      "path": "..x.js"
+     },
+     {
+      "s": "./lib/..",
+      "out": false,
+      "path": "lib/.."
+     },
+     {
+      "s": "../x.js",
+      "out": false,
+      "path": "/x.js"
+     },
+     {
+      "s": ".hidden.js",
+      "out": false,
+      "path": "idden.js"
+     },
+     {
+      "s": "x.js",
+      "out": false,
+      "path": "js"
+     },
+     {
+      "s": "/abs/x.js",
+      "out": false,
+      "path": "bs/x.js"
+     },
+     {
+      "s": "./lib/%2e%2e/x.js",
+      "out": false,
+      "path": "lib/%2e%2e/x.js"
+     },
+     {
+      "s": "./lib\\x.js",
+      "out": false,
+      "path": "lib\\x.js"
+     },
+     {
+      "s": "./lib/x.js?x=1",
+      "out": false,
+      "path": "lib/x.js?x=1"
+     },
+     {
+      "s": "./lib/x.js#f",
+      "out": false,
+      "path": "lib/x.js#f"
+     },
+     {
+      "s": "./lib/x.js\u0000",
+      "out": false,
+      "path": "lib/x.js\u0000"
+     },
+     {
+      "s": "./lib/x.js ",
+      "out": false,
+      "path": "lib/x.js "
+     }
+    ],
+    "declarations": [
+     {
+      "src": "",
+      "decls": [],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "import { a } from '@kit/tier1.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 19,
+        "quote": "'",
+        "declaration": "import { a } from '@kit/tier1.js'",
+        "declStart": 0
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "// hello\nimport { a } from '@kit/tier1.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 28,
+        "quote": "'",
+        "declaration": "import { a } from '@kit/tier1.js'",
+        "declStart": 9
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "/*x*/ import { a } from '@kit/tier1.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 22,
+        "quote": "'",
+        "declaration": "import { a } from '@kit/tier1.js'",
+        "declStart": 3
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "/* 长一点的块注释 */\nimport { a } from '@kit/tier1.js';\nimport { b } from '@kit/tier2.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 30,
+        "quote": "'",
+        "declaration": "import { a } from '@kit/tier1.js'",
+        "declStart": 11
+       },
+       {
+        "specifier": "@kit/tier2.js",
+        "specStart": 65,
+        "quote": "'",
+        "declaration": "import { b } from '@kit/tier2.js'",
+        "declStart": 46
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "import {\n  a,\n  b as c,\n} from '@kit/tier1.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 32,
+        "quote": "'",
+        "declaration": "import {\n  a,\n  b as c,\n} from '@kit/tier1.js'",
+        "declStart": 0
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "const u = 'https://x/y.js'; import a from './lib/util.js';",
+      "decls": [
+       {
+        "specifier": "./lib/util.js",
+        "specStart": 43,
+        "quote": "'",
+        "declaration": "import a from './lib/util.js'",
+        "declStart": 28
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "const u = \"it's fine\"; import a from './lib/util.js';",
+      "decls": [
+       {
+        "specifier": "./lib/util.js",
+        "specStart": 38,
+        "quote": "'",
+        "declaration": "import a from './lib/util.js'",
+        "declStart": 23
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "const u = `a ${ x } b`; import a from \"./lib/util.js\";",
+      "decls": [
+       {
+        "specifier": "./lib/util.js",
+        "specStart": 39,
+        "quote": "\"",
+        "declaration": "import a from \"./lib/util.js\"",
+        "declStart": 24
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "import\t{ a }\tfrom\t'@kit/tier1.js';",
+      "decls": [],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "import './side.js';\nimport x from '@kit/tier1.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 35,
+        "quote": "'",
+        "declaration": "import './side.js';\nimport x from '@kit/tier1.js'",
+        "declStart": 0
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "export * from './lib/util.js';",
+      "decls": [
+       {
+        "specifier": "./lib/util.js",
+        "specStart": 15,
+        "quote": "'",
+        "declaration": "export * from './lib/util.js'",
+        "declStart": 0
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "export { a as b } from '@kit/tier1.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 24,
+        "quote": "'",
+        "declaration": "export { a as b } from '@kit/tier1.js'",
+        "declStart": 0
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "const x = \"import y from 'z'\";",
+      "decls": [],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "obj.import('x'); myimport('y'); import('z'); require('r'); obj.require('q'); myrequire('p');",
+      "decls": [],
+      "dynamic": [
+       32
+      ],
+      "require": [
+       45
+      ]
+     },
+     {
+      "src": "/* unterminated\nimport a from '@kit/tier1.js';",
+      "decls": [],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "const s = 'unterminated\nimport a from '@kit/tier1.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 39,
+        "quote": "'",
+        "declaration": "import a from '@kit/tier1.js'",
+        "declStart": 24
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "import a from '@kit/tier1.js'\r\nimport b from '@kit/tier2.js'\r\n",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 15,
+        "quote": "'",
+        "declaration": "import a from '@kit/tier1.js'",
+        "declStart": 0
+       },
+       {
+        "specifier": "@kit/tier2.js",
+        "specStart": 46,
+        "quote": "'",
+        "declaration": "import b from '@kit/tier2.js'",
+        "declStart": 31
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "a; } import b from '@kit/tier2.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier2.js",
+        "specStart": 20,
+        "quote": "'",
+        "declaration": "import b from '@kit/tier2.js'",
+        "declStart": 5
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "const t = `a \\` b ${ c }`; import a from '@kit/tier1.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 42,
+        "quote": "'",
+        "declaration": "import a from '@kit/tier1.js'",
+        "declStart": 27
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "import a from '@kit/tier1.js'; import b from '@kit/tier1.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 15,
+        "quote": "'",
+        "declaration": "import a from '@kit/tier1.js'",
+        "declStart": 0
+       },
+       {
+        "specifier": "@kit/tier1.js",
+        "specStart": 46,
+        "quote": "'",
+        "declaration": "import b from '@kit/tier1.js'",
+        "declStart": 31
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "// import a from '@kit/tier1.js';\nimport b from '@kit/tier2.js';",
+      "decls": [
+       {
+        "specifier": "@kit/tier2.js",
+        "specStart": 49,
+        "quote": "'",
+        "declaration": "import b from '@kit/tier2.js'",
+        "declStart": 34
+       }
+      ],
+      "dynamic": [],
+      "require": []
+     },
+     {
+      "src": "export{a}from'@kit/tier1.js';\nexport{b}from\"@kit/tier3.js\";",
+      "decls": [],
+      "dynamic": [],
+      "require": []
+     }
+    ],
+    "issues": [
+     {
+      "mode": "kit",
+      "src": "import { a } from '@kit/tier1.js';",
+      "out": []
+     },
+     {
+      "mode": "kit",
+      "src": "import { a } from '@sim/dir.js';",
+      "out": []
+     },
+     {
+      "mode": "kit",
+      "src": "import { a } from '@ops/op-shwaz.js';",
+      "out": []
+     },
+     {
+      "mode": "kit",
+      "src": "import { a } from '@ops/op-siege.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@ops/op-siege.js\" 不在白名单里：模块名 \"op-siege.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "kit",
+      "src": "import { a } from './lib/util.js';",
+      "out": []
+     },
+     {
+      "mode": "kit",
+      "src": "import { a } from '../lib/util.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"../lib/util.js\" 不在白名单里：相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "kit",
+      "src": "import { a } from './lib/%2e%2e/x.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"./lib/%2e%2e/x.js\" 不在白名单里：包相对路径不得含 \"%\"：百分号编码（如 %2e%2e）会在解析后变成 \"..\"，一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "kit",
+      "src": "import { a } from 'lodash';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"lodash\" 不在白名单里：裸模块名 \"lodash\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "kit",
+      "src": "import { a } from '@battle/mod.js';",
+      "out": []
+     },
+     {
+      "mode": "kit",
+      "src": "import { a } from '@battle/index.js';",
+      "out": []
+     },
+     {
+      "mode": "kit",
+      "src": "const m = import('x');",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+       }
+      ]
+     },
+     {
+      "mode": "kit",
+      "src": "const r = require('x');",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+       }
+      ]
+     },
+     {
+      "mode": "kit",
+      "src": "const m = import('x'); const r = require('x'); import a from 'lodash';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+       },
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+       },
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"lodash\" 不在白名单里：裸模块名 \"lodash\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "kit",
+      "src": "/*x*/ import { a } from '@kit/tier1.js';",
+      "out": []
+     },
+     {
+      "mode": "kit",
+      "src": "import\t{ a }\tfrom\t'@kit/tier1.js';",
+      "out": []
+     },
+     {
+      "mode": "kit",
+      "src": "import './lib/util.js';",
+      "out": []
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from '@kit/tier1.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@kit/tier1.js\" 不在白名单里：模块名 \"tier1.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from '@sim/dir.js';",
+      "out": []
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from '@ops/op-shwaz.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@ops/op-shwaz.js\" 不在白名单里：模块名 \"op-shwaz.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from '@ops/op-siege.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@ops/op-siege.js\" 不在白名单里：模块名 \"op-siege.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from './lib/util.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"./lib/util.js\" 不在白名单里：包相对路径 \"./lib/util.js\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from '../lib/util.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"../lib/util.js\" 不在白名单里：相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from './lib/%2e%2e/x.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"./lib/%2e%2e/x.js\" 不在白名单里：包相对路径 \"./lib/%2e%2e/x.js\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from 'lodash';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"lodash\" 不在白名单里：裸模块名 \"lodash\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from '@battle/mod.js';",
+      "out": []
+     },
+     {
+      "mode": "battle",
+      "src": "import { a } from '@battle/index.js';",
+      "out": []
+     },
+     {
+      "mode": "battle",
+      "src": "const m = import('x');",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "const r = require('x');",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "const m = import('x'); const r = require('x'); import a from 'lodash';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js"
+       },
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js"
+       },
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"lodash\" 不在白名单里：裸模块名 \"lodash\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "/*x*/ import { a } from '@kit/tier1.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@kit/tier1.js\" 不在白名单里：模块名 \"tier1.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "battle",
+      "src": "import\t{ a }\tfrom\t'@kit/tier1.js';",
+      "out": []
+     },
+     {
+      "mode": "battle",
+      "src": "import './lib/util.js';",
+      "out": []
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from '@kit/tier1.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@kit/tier1.js\" 不在白名单里：模块名 \"tier1.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from '@sim/dir.js';",
+      "out": []
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from '@ops/op-shwaz.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@ops/op-shwaz.js\" 不在白名单里：模块名 \"op-shwaz.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from '@ops/op-siege.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@ops/op-siege.js\" 不在白名单里：模块名 \"op-siege.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from './lib/util.js';",
+      "out": []
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from '../lib/util.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"../lib/util.js\" 不在白名单里：相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from './lib/%2e%2e/x.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"./lib/%2e%2e/x.js\" 不在白名单里：包相对路径不得含 \"%\"：百分号编码（如 %2e%2e）会在解析后变成 \"..\"，一律拒绝；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from 'lodash';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"lodash\" 不在白名单里：裸模块名 \"lodash\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from '@battle/mod.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@battle/mod.js\" 不在白名单里：模块名 \"mod.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "import { a } from '@battle/index.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@battle/index.js\" 不在白名单里：模块名 \"index.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "const m = import('x');",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "const r = require('x');",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "const m = import('x'); const r = require('x'); import a from 'lodash';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js"
+       },
+       {
+        "code": "KIT_IMPORT",
+        "reason": "禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js"
+       },
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"lodash\" 不在白名单里：裸模块名 \"lodash\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "/*x*/ import { a } from '@kit/tier1.js';",
+      "out": [
+       {
+        "code": "KIT_IMPORT",
+        "reason": "import \"@kit/tier1.js\" 不在白名单里：模块名 \"tier1.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+       }
+      ]
+     },
+     {
+      "mode": "room",
+      "src": "import\t{ a }\tfrom\t'@kit/tier1.js';",
+      "out": []
+     },
+     {
+      "mode": "room",
+      "src": "import './lib/util.js';",
+      "out": []
+     }
+    ],
+    "reasons": [
+     {
+      "spec": null,
+      "allowRelative": true,
+      "out": "裸模块名 \"\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "",
+      "allowRelative": true,
+      "out": "裸模块名 \"\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@kit/tier1.js",
+      "allowRelative": true,
+      "out": "模块名 \"tier1.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@kit/op-siege.js",
+      "allowRelative": true,
+      "out": "模块名 \"op-siege.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@ops/op-siege.js",
+      "allowRelative": true,
+      "out": "模块名 \"op-siege.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@sim/extra.js",
+      "allowRelative": true,
+      "out": "模块名 \"extra.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@battle/x.js",
+      "allowRelative": true,
+      "out": "模块名 \"x.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@foo/x.js",
+      "allowRelative": true,
+      "out": "未知前缀 \"@foo/\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@foo",
+      "allowRelative": true,
+      "out": "未知前缀 \"@foo\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@",
+      "allowRelative": true,
+      "out": "未知前缀 \"@\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@@",
+      "allowRelative": true,
+      "out": "未知前缀 \"@@\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "lodash",
+      "allowRelative": true,
+      "out": "裸模块名 \"lodash\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "x/y",
+      "allowRelative": true,
+      "out": "裸模块名 \"x/y\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "/abs/x.js",
+      "allowRelative": true,
+      "out": "绝对路径无法同时在服务端与浏览器成立；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": ".hidden",
+      "allowRelative": true,
+      "out": "相对路径无法同时在服务端与浏览器成立（只有 \"./…\" 这种向下的包相对形式可以，见 §28.18）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": ".",
+      "allowRelative": true,
+      "out": "相对路径无法同时在服务端与浏览器成立（只有 \"./…\" 这种向下的包相对形式可以，见 §28.18）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "..",
+      "allowRelative": true,
+      "out": "相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "../x.js",
+      "allowRelative": true,
+      "out": "相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/util.js",
+      "allowRelative": true,
+      "out": "不是可用的包相对路径：必须以 \"./\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/../x.js",
+      "allowRelative": true,
+      "out": "相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./../x.js",
+      "allowRelative": true,
+      "out": "相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./..x.js",
+      "allowRelative": true,
+      "out": "不是可用的包相对路径：必须以 \"./\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/%2e%2e/x.js",
+      "allowRelative": true,
+      "out": "包相对路径不得含 \"%\"：百分号编码（如 %2e%2e）会在解析后变成 \"..\"，一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib\\x.js",
+      "allowRelative": true,
+      "out": "包相对路径不得用反斜杠（工程路径一律 \"/\"）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/x.js?x=1",
+      "allowRelative": true,
+      "out": "包相对路径不得带查询串或片段（\"?\" / \"#\"）：它们不是文件名的一部分；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/x.js#f",
+      "allowRelative": true,
+      "out": "包相对路径不得带查询串或片段（\"?\" / \"#\"）：它们不是文件名的一部分；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/x.mjs",
+      "allowRelative": true,
+      "out": "包相对 import 只支持 .js（浏览器把那一段 URL 当 ES 模块取）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/x.cjs",
+      "allowRelative": true,
+      "out": "包相对 import 只支持 .js（浏览器把那一段 URL 当 ES 模块取）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/x.css",
+      "allowRelative": true,
+      "out": "包相对 import 只支持 .js（浏览器把那一段 URL 当 ES 模块取）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/x.json",
+      "allowRelative": true,
+      "out": "包相对 import 只支持 .js（浏览器把那一段 URL 当 ES 模块取）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/x",
+      "allowRelative": true,
+      "out": "包相对路径必须以 \".js\" 结尾（写全扩展名）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib//x.js",
+      "allowRelative": true,
+      "out": "不是可用的包相对路径：必须以 \"./\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./",
+      "allowRelative": true,
+      "out": "包相对路径必须以 \".js\" 结尾（写全扩展名）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./.js",
+      "allowRelative": true,
+      "out": "不是可用的包相对路径：必须以 \"./\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/x.js",
+      "allowRelative": true,
+      "out": "不是可用的包相对路径：必须以 \"./\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": null,
+      "allowRelative": false,
+      "out": "裸模块名 \"\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "",
+      "allowRelative": false,
+      "out": "裸模块名 \"\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@kit/tier1.js",
+      "allowRelative": false,
+      "out": "模块名 \"tier1.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@kit/op-siege.js",
+      "allowRelative": false,
+      "out": "模块名 \"op-siege.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@ops/op-siege.js",
+      "allowRelative": false,
+      "out": "模块名 \"op-siege.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@sim/extra.js",
+      "allowRelative": false,
+      "out": "模块名 \"extra.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@battle/x.js",
+      "allowRelative": false,
+      "out": "模块名 \"x.js\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@foo/x.js",
+      "allowRelative": false,
+      "out": "未知前缀 \"@foo/\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@foo",
+      "allowRelative": false,
+      "out": "未知前缀 \"@foo\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@",
+      "allowRelative": false,
+      "out": "未知前缀 \"@\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "@@",
+      "allowRelative": false,
+      "out": "未知前缀 \"@@\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "lodash",
+      "allowRelative": false,
+      "out": "裸模块名 \"lodash\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "x/y",
+      "allowRelative": false,
+      "out": "裸模块名 \"x/y\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "/abs/x.js",
+      "allowRelative": false,
+      "out": "绝对路径无法同时在服务端与浏览器成立；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": ".hidden",
+      "allowRelative": false,
+      "out": "相对路径无法同时在服务端与浏览器成立（只有 \"./…\" 这种向下的包相对形式可以，见 §28.18）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": ".",
+      "allowRelative": false,
+      "out": "相对路径无法同时在服务端与浏览器成立（只有 \"./…\" 这种向下的包相对形式可以，见 §28.18）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "..",
+      "allowRelative": false,
+      "out": "相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "../x.js",
+      "allowRelative": false,
+      "out": "相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./lib/util.js",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/util.js\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/../x.js",
+      "allowRelative": false,
+      "out": "相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./../x.js",
+      "allowRelative": false,
+      "out": "相对路径（含 \"..\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \"..\"、不得带 %、必须 .js"
+     },
+     {
+      "spec": "./..x.js",
+      "allowRelative": false,
+      "out": "包相对路径 \"./..x.js\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/%2e%2e/x.js",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/%2e%2e/x.js\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib\\x.js",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib\\\\x.js\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/x.js?x=1",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/x.js?x=1\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/x.js#f",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/x.js#f\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/x.mjs",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/x.mjs\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/x.cjs",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/x.cjs\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/x.css",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/x.css\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/x.json",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/x.json\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/x",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/x\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib//x.js",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib//x.js\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./",
+      "allowRelative": false,
+      "out": "包相对路径 \"./\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./.js",
+      "allowRelative": false,
+      "out": "包相对路径 \"./.js\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     },
+     {
+      "spec": "./lib/x.js",
+      "allowRelative": false,
+      "out": "包相对路径 \"./lib/x.js\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js"
+     }
+    ],
+    "targets": [
+     {
+      "s": "@kit/tier1.js",
+      "out": "server/sim/content/kits/shared/tier1.js"
+     },
+     {
+      "s": "@sim/body.js",
+      "out": "server/sim/body.js"
+     },
+     {
+      "s": "@battle/mod.js",
+      "out": "server/sim/content/support/mod.js"
+     },
+     {
+      "s": "@ops/op-lin.js",
+      "out": "server/sim/content/kits/ops/op-lin.js"
+     },
+     {
+      "s": "@ops/op-siege.js",
+      "out": null
+     },
+     {
+      "s": "lodash",
+      "out": null
+     },
+     {
+      "s": "",
+      "out": null
+     },
+     {
+      "s": null,
+      "out": null
+     }
+    ],
+    "browserUrl": [
+     {
+      "f": "server/sim/constants.js",
+      "out": "/sim/constants.js"
+     },
+     {
+      "f": "server/sim/content/kits/shared/tier1.js",
+      "out": "/sim/content/kits/shared/tier1.js"
+     },
+     {
+      "f": "server/sim/content/support/mod.js",
+      "out": "/sim/content/support/mod.js"
+     },
+     {
+      "f": "server/x/y.js",
+      "out": "/server/x/y.js"
+     },
+     {
+      "f": "sim/a.js",
+      "out": "/sim/a.js"
+     },
+     {
+      "f": "",
+      "out": "/"
+     },
+     {
+      "f": "server/sim/",
+      "out": "/sim/"
+     }
+    ],
+    "rewrites": [
+     {
+      "src": "import { a } from '@kit/tier1.js';",
+      "urlMode": "plain",
+      "relMode": "none",
+      "out": "import { a } from 'file:///repo/server/sim/content/kits/shared/tier1.js';"
+     },
+     {
+      "src": "import { a } from '@kit/tier1.js';\nexport * from './lib/util.js';",
+      "urlMode": "plain",
+      "relMode": "plain",
+      "out": "import { a } from 'file:///repo/server/sim/content/kits/shared/tier1.js';\nexport * from 'file:///pack/kits/lib/util.js';"
+     },
+     {
+      "src": "/*x*/ import { a } from '@kit/tier1.js';",
+      "urlMode": "plain",
+      "relMode": "none",
+      "out": "/*x*/ import { a } frofile:///repo/server/sim/content/kits/shared/tier1.js.js';"
+     },
+     {
+      "src": "// c\nimport { a } from '@kit/tier1.js';",
+      "urlMode": "plain",
+      "relMode": "none",
+      "out": "// c\nimport { a } from 'file:///repo/server/sim/content/kits/shared/tier1.js';"
+     },
+     {
+      "src": "import { a } from 'lodash';",
+      "urlMode": "plain",
+      "relMode": "none",
+      "out": "import { a } from 'lodash';"
+     },
+     {
+      "src": "import { a } from './lib/util.js';",
+      "urlMode": "plain",
+      "relMode": "plain",
+      "out": "import { a } from 'file:///pack/kits/lib/util.js';"
+     },
+     {
+      "src": "import { a } from './lib/util.js';",
+      "urlMode": "plain",
+      "relMode": "nullUtil",
+      "out": "import { a } from './lib/util.js';"
+     },
+     {
+      "src": "import { a } from './lib/util.js';",
+      "urlMode": "plain",
+      "relMode": "none",
+      "out": "import { a } from './lib/util.js';"
+     },
+     {
+      "src": "import { a } from '@kit/tier1.js'; import { b } from '@kit/tier2.js';",
+      "urlMode": "emptyTier1",
+      "relMode": "none",
+      "out": "import { a } from '@kit/tier1.js'; import { b } from 'file:///repo/server/sim/content/kits/shared/tier2.js';"
+     },
+     {
+      "src": "import\t{ a }\tfrom\t'@kit/tier1.js';",
+      "urlMode": "plain",
+      "relMode": "none",
+      "out": "import\t{ a }\tfrom\t'@kit/tier1.js';"
+     },
+     {
+      "src": "import './side.js'; import a from '@kit/tier1.js';",
+      "urlMode": "plain",
+      "relMode": "none",
+      "out": "import './side.js'; import a from 'file:///repo/server/sim/content/kits/shared/tier1.js';"
+     },
+     {
+      "src": "const x = \"import y from 'z'\"; import a from '@sim/dir.js';",
+      "urlMode": "plain",
+      "relMode": "plain",
+      "out": "const x = \"import y from 'z'\"; import a from 'file:///repo/server/sim/dir.js';"
+     },
+     {
+      "src": "import a from '@ops/op-siege.js'; import b from '@ops/op-lin.js';",
+      "urlMode": "plain",
+      "relMode": "none",
+      "out": "import a from '@ops/op-siege.js'; import b from 'file:///repo/server/sim/content/kits/ops/op-lin.js';"
+     },
+     {
+      "src": "import A from '@battle/mod.js';\nexport { B } from '@battle/index.js';",
+      "urlMode": "plain",
+      "relMode": "none",
+      "out": "import A from 'file:///repo/server/sim/content/support/mod.js';\nexport { B } from 'file:///repo/server/sim/content/support/index.js';"
+     },
+     {
+      "src": "import a from './lib/x.js'; import b from '../lib/y.js';",
+      "urlMode": "plain",
+      "relMode": "plain",
+      "out": "import a from 'file:///pack/kits/lib/x.js'; import b from '../lib/y.js';"
+     }
+    ]
+   },
+   "outs": {
+    "tables": "{\"allowed\":{\"battle\":[\"@sim/constants.js\",\"@sim/dir.js\",\"@sim/targeting.js\",\"@sim/detmath.js\",\"@sim/body.js\",\"@sim/professions.js\",\"@battle/index.js\",\"@battle/mod.js\"],\"kit\":[\"@kit/tier1.js\",\"@kit/tier2.js\",\"@kit/tier3.js\",\"@kit/tier4.js\",\"@kit/tier5.js\",\"@kit/tier6.js\",\"@kit/summoner.js\",\"@sim/constants.js\",\"@sim/dir.js\",\"@sim/targeting.js\",\"@sim/detmath.js\",\"@sim/body.js\",\"@sim/professions.js\",\"@ops/op-shwaz.js\",\"@ops/op-ray.js\",\"@ops/op-aglna2.js\",\"@ops/op-thumpy.js\",\"@ops/op-aphris.js\",\"@ops/op-nasti.js\",\"@ops/op-jesca2.js\",\"@ops/op-heyak.js\",\"@ops/op-chen2.js\",\"@ops/op-lin.js\",\"@battle/index.js\",\"@battle/mod.js\"],\"room\":[\"@sim/constants.js\",\"@sim/dir.js\",\"@sim/targeting.js\",\"@sim/detmath.js\",\"@sim/body.js\",\"@sim/professions.js\"]},\"allowedText\":{\"battle\":\"@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js\",\"kit\":\"@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"room\":\"@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js\"},\"files\":{\"battle\":[[\"@sim/constants.js\",\"server/sim/constants.js\"],[\"@sim/dir.js\",\"server/sim/dir.js\"],[\"@sim/targeting.js\",\"server/sim/targeting.js\"],[\"@sim/detmath.js\",\"server/sim/detmath.js\"],[\"@sim/body.js\",\"server/sim/body.js\"],[\"@sim/professions.js\",\"server/sim/professions.js\"],[\"@battle/index.js\",\"server/sim/content/support/index.js\"],[\"@battle/mod.js\",\"server/sim/content/support/mod.js\"]],\"kit\":[[\"@kit/tier1.js\",\"server/sim/content/kits/shared/tier1.js\"],[\"@kit/tier2.js\",\"server/sim/content/kits/shared/tier2.js\"],[\"@kit/tier3.js\",\"server/sim/content/kits/shared/tier3.js\"],[\"@kit/tier4.js\",\"server/sim/content/kits/shared/tier4.js\"],[\"@kit/tier5.js\",\"server/sim/content/kits/shared/tier5.js\"],[\"@kit/tier6.js\",\"server/sim/content/kits/shared/tier6.js\"],[\"@kit/summoner.js\",\"server/sim/content/kits/shared/summoner.js\"],[\"@sim/constants.js\",\"server/sim/constants.js\"],[\"@sim/dir.js\",\"server/sim/dir.js\"],[\"@sim/targeting.js\",\"server/sim/targeting.js\"],[\"@sim/detmath.js\",\"server/sim/detmath.js\"],[\"@sim/body.js\",\"server/sim/body.js\"],[\"@sim/professions.js\",\"server/sim/professions.js\"],[\"@ops/op-shwaz.js\",\"server/sim/content/kits/ops/op-shwaz.js\"],[\"@ops/op-ray.js\",\"server/sim/content/kits/ops/op-ray.js\"],[\"@ops/op-aglna2.js\",\"server/sim/content/kits/ops/op-aglna2.js\"],[\"@ops/op-thumpy.js\",\"server/sim/content/kits/ops/op-thumpy.js\"],[\"@ops/op-aphris.js\",\"server/sim/content/kits/ops/op-aphris.js\"],[\"@ops/op-nasti.js\",\"server/sim/content/kits/ops/op-nasti.js\"],[\"@ops/op-jesca2.js\",\"server/sim/content/kits/ops/op-jesca2.js\"],[\"@ops/op-heyak.js\",\"server/sim/content/kits/ops/op-heyak.js\"],[\"@ops/op-chen2.js\",\"server/sim/content/kits/ops/op-chen2.js\"],[\"@ops/op-lin.js\",\"server/sim/content/kits/ops/op-lin.js\"],[\"@battle/index.js\",\"server/sim/content/support/index.js\"],[\"@battle/mod.js\",\"server/sim/content/support/mod.js\"]],\"room\":[[\"@sim/constants.js\",\"server/sim/constants.js\"],[\"@sim/dir.js\",\"server/sim/dir.js\"],[\"@sim/targeting.js\",\"server/sim/targeting.js\"],[\"@sim/detmath.js\",\"server/sim/detmath.js\"],[\"@sim/body.js\",\"server/sim/body.js\"],[\"@sim/professions.js\",\"server/sim/professions.js\"]]},\"map\":{\"@battle/\":\"/sim/content/support/\",\"@kit/\":\"/sim/content/kits/shared/\",\"@ops/\":\"/sim/content/kits/ops/\",\"@sim/\":\"/sim/\"},\"prefixes\":{\"battle\":[\"@battle/\",\"@sim/\"],\"kit\":[\"@kit/\",\"@sim/\",\"@ops/\"],\"room\":[\"@sim/\"]},\"relativeText\":\"也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"targets\":{\"battle\":[[\"@sim/constants.js\",\"server/sim/constants.js\"],[\"@sim/dir.js\",\"server/sim/dir.js\"],[\"@sim/targeting.js\",\"server/sim/targeting.js\"],[\"@sim/detmath.js\",\"server/sim/detmath.js\"],[\"@sim/body.js\",\"server/sim/body.js\"],[\"@sim/professions.js\",\"server/sim/professions.js\"],[\"@battle/index.js\",\"server/sim/content/support/index.js\"],[\"@battle/mod.js\",\"server/sim/content/support/mod.js\"]],\"kit\":[[\"@kit/tier1.js\",\"server/sim/content/kits/shared/tier1.js\"],[\"@kit/tier2.js\",\"server/sim/content/kits/shared/tier2.js\"],[\"@kit/tier3.js\",\"server/sim/content/kits/shared/tier3.js\"],[\"@kit/tier4.js\",\"server/sim/content/kits/shared/tier4.js\"],[\"@kit/tier5.js\",\"server/sim/content/kits/shared/tier5.js\"],[\"@kit/tier6.js\",\"server/sim/content/kits/shared/tier6.js\"],[\"@kit/summoner.js\",\"server/sim/content/kits/shared/summoner.js\"],[\"@sim/constants.js\",\"server/sim/constants.js\"],[\"@sim/dir.js\",\"server/sim/dir.js\"],[\"@sim/targeting.js\",\"server/sim/targeting.js\"],[\"@sim/detmath.js\",\"server/sim/detmath.js\"],[\"@sim/body.js\",\"server/sim/body.js\"],[\"@sim/professions.js\",\"server/sim/professions.js\"],[\"@ops/op-shwaz.js\",\"server/sim/content/kits/ops/op-shwaz.js\"],[\"@ops/op-ray.js\",\"server/sim/content/kits/ops/op-ray.js\"],[\"@ops/op-aglna2.js\",\"server/sim/content/kits/ops/op-aglna2.js\"],[\"@ops/op-thumpy.js\",\"server/sim/content/kits/ops/op-thumpy.js\"],[\"@ops/op-aphris.js\",\"server/sim/content/kits/ops/op-aphris.js\"],[\"@ops/op-nasti.js\",\"server/sim/content/kits/ops/op-nasti.js\"],[\"@ops/op-jesca2.js\",\"server/sim/content/kits/ops/op-jesca2.js\"],[\"@ops/op-heyak.js\",\"server/sim/content/kits/ops/op-heyak.js\"],[\"@ops/op-chen2.js\",\"server/sim/content/kits/ops/op-chen2.js\"],[\"@ops/op-lin.js\",\"server/sim/content/kits/ops/op-lin.js\"],[\"@battle/index.js\",\"server/sim/content/support/index.js\"],[\"@battle/mod.js\",\"server/sim/content/support/mod.js\"]],\"room\":[[\"@sim/constants.js\",\"server/sim/constants.js\"],[\"@sim/dir.js\",\"server/sim/dir.js\"],[\"@sim/targeting.js\",\"server/sim/targeting.js\"],[\"@sim/detmath.js\",\"server/sim/detmath.js\"],[\"@sim/body.js\",\"server/sim/body.js\"],[\"@sim/professions.js\",\"server/sim/professions.js\"]]}}",
+    "relative": "[{\"out\":false,\"path\":\"\",\"s\":null},{\"out\":false,\"path\":\"\",\"s\":\"\"},{\"out\":false,\"path\":\"\",\"s\":\"./\"},{\"out\":true,\"path\":\"x.js\",\"s\":\"./x.js\"},{\"out\":true,\"path\":\"lib/util.js\",\"s\":\"./lib/util.js\"},{\"out\":true,\"path\":\"lib/deep/x.js\",\"s\":\"./lib/deep/x.js\"},{\"out\":true,\"path\":\".js\",\"s\":\"./.js\"},{\"out\":false,\"path\":\"x\",\"s\":\"./x\"},{\"out\":false,\"path\":\"x.mjs\",\"s\":\"./x.mjs\"},{\"out\":false,\"path\":\"x.cjs\",\"s\":\"./x.cjs\"},{\"out\":false,\"path\":\"x.css\",\"s\":\"./x.css\"},{\"out\":false,\"path\":\"x.json\",\"s\":\"./x.json\"},{\"out\":false,\"path\":\"lib//x.js\",\"s\":\"./lib//x.js\"},{\"out\":true,\"path\":\"lib/./x.js\",\"s\":\"./lib/./x.js\"},{\"out\":false,\"path\":\"lib/../x.js\",\"s\":\"./lib/../x.js\"},{\"out\":true,\"path\":\"..x.js\",\"s\":\"./..x.js\"},{\"out\":false,\"path\":\"lib/..\",\"s\":\"./lib/..\"},{\"out\":false,\"path\":\"/x.js\",\"s\":\"../x.js\"},{\"out\":false,\"path\":\"idden.js\",\"s\":\".hidden.js\"},{\"out\":false,\"path\":\"js\",\"s\":\"x.js\"},{\"out\":false,\"path\":\"bs/x.js\",\"s\":\"/abs/x.js\"},{\"out\":false,\"path\":\"lib/%2e%2e/x.js\",\"s\":\"./lib/%2e%2e/x.js\"},{\"out\":false,\"path\":\"lib\\\\x.js\",\"s\":\"./lib\\\\x.js\"},{\"out\":false,\"path\":\"lib/x.js?x=1\",\"s\":\"./lib/x.js?x=1\"},{\"out\":false,\"path\":\"lib/x.js#f\",\"s\":\"./lib/x.js#f\"},{\"out\":false,\"path\":\"lib/x.js\\u0000\",\"s\":\"./lib/x.js\\u0000\"},{\"out\":false,\"path\":\"lib/x.js \",\"s\":\"./lib/x.js \"}]",
+    "declarations": "[{\"decls\":[],\"dynamic\":[],\"require\":[],\"src\":\"\"},{\"decls\":[{\"declStart\":0x0000000000000000,\"declaration\":\"import { a } from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x4033000000000000,\"specifier\":\"@kit/tier1.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"import { a } from '@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x4022000000000000,\"declaration\":\"import { a } from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x403c000000000000,\"specifier\":\"@kit/tier1.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"// hello\\nimport { a } from '@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x4008000000000000,\"declaration\":\"import { a } from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x4036000000000000,\"specifier\":\"@kit/tier1.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"/*x*/ import { a } from '@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x4026000000000000,\"declaration\":\"import { a } from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x403e000000000000,\"specifier\":\"@kit/tier1.js\"},{\"declStart\":0x4047000000000000,\"declaration\":\"import { b } from '@kit/tier2.js'\",\"quote\":\"'\",\"specStart\":0x4050400000000000,\"specifier\":\"@kit/tier2.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"/* 长一点的块注释 */\\nimport { a } from '@kit/tier1.js';\\nimport { b } from '@kit/tier2.js';\"},{\"decls\":[{\"declStart\":0x0000000000000000,\"declaration\":\"import {\\n  a,\\n  b as c,\\n} from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x4040000000000000,\"specifier\":\"@kit/tier1.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"import {\\n  a,\\n  b as c,\\n} from '@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x403c000000000000,\"declaration\":\"import a from './lib/util.js'\",\"quote\":\"'\",\"specStart\":0x4045800000000000,\"specifier\":\"./lib/util.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"const u = 'https://x/y.js'; import a from './lib/util.js';\"},{\"decls\":[{\"declStart\":0x4037000000000000,\"declaration\":\"import a from './lib/util.js'\",\"quote\":\"'\",\"specStart\":0x4043000000000000,\"specifier\":\"./lib/util.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"const u = \\\"it's fine\\\"; import a from './lib/util.js';\"},{\"decls\":[{\"declStart\":0x4038000000000000,\"declaration\":\"import a from \\\"./lib/util.js\\\"\",\"quote\":\"\\\"\",\"specStart\":0x4043800000000000,\"specifier\":\"./lib/util.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"const u = `a ${ x } b`; import a from \\\"./lib/util.js\\\";\"},{\"decls\":[],\"dynamic\":[],\"require\":[],\"src\":\"import\\t{ a }\\tfrom\\t'@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x0000000000000000,\"declaration\":\"import './side.js';\\nimport x from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x4041800000000000,\"specifier\":\"@kit/tier1.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"import './side.js';\\nimport x from '@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x0000000000000000,\"declaration\":\"export * from './lib/util.js'\",\"quote\":\"'\",\"specStart\":0x402e000000000000,\"specifier\":\"./lib/util.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"export * from './lib/util.js';\"},{\"decls\":[{\"declStart\":0x0000000000000000,\"declaration\":\"export { a as b } from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x4038000000000000,\"specifier\":\"@kit/tier1.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"export { a as b } from '@kit/tier1.js';\"},{\"decls\":[],\"dynamic\":[],\"require\":[],\"src\":\"const x = \\\"import y from 'z'\\\";\"},{\"decls\":[],\"dynamic\":[0x4040000000000000],\"require\":[0x4046800000000000],\"src\":\"obj.import('x'); myimport('y'); import('z'); require('r'); obj.require('q'); myrequire('p');\"},{\"decls\":[],\"dynamic\":[],\"require\":[],\"src\":\"/* unterminated\\nimport a from '@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x4038000000000000,\"declaration\":\"import a from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x4043800000000000,\"specifier\":\"@kit/tier1.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"const s = 'unterminated\\nimport a from '@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x0000000000000000,\"declaration\":\"import a from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x402e000000000000,\"specifier\":\"@kit/tier1.js\"},{\"declStart\":0x403f000000000000,\"declaration\":\"import b from '@kit/tier2.js'\",\"quote\":\"'\",\"specStart\":0x4047000000000000,\"specifier\":\"@kit/tier2.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"import a from '@kit/tier1.js'\\r\\nimport b from '@kit/tier2.js'\\r\\n\"},{\"decls\":[{\"declStart\":0x4014000000000000,\"declaration\":\"import b from '@kit/tier2.js'\",\"quote\":\"'\",\"specStart\":0x4034000000000000,\"specifier\":\"@kit/tier2.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"a; } import b from '@kit/tier2.js';\"},{\"decls\":[{\"declStart\":0x403b000000000000,\"declaration\":\"import a from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x4045000000000000,\"specifier\":\"@kit/tier1.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"const t = `a \\\\` b ${ c }`; import a from '@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x0000000000000000,\"declaration\":\"import a from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x402e000000000000,\"specifier\":\"@kit/tier1.js\"},{\"declStart\":0x403f000000000000,\"declaration\":\"import b from '@kit/tier1.js'\",\"quote\":\"'\",\"specStart\":0x4047000000000000,\"specifier\":\"@kit/tier1.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"import a from '@kit/tier1.js'; import b from '@kit/tier1.js';\"},{\"decls\":[{\"declStart\":0x4041000000000000,\"declaration\":\"import b from '@kit/tier2.js'\",\"quote\":\"'\",\"specStart\":0x4048800000000000,\"specifier\":\"@kit/tier2.js\"}],\"dynamic\":[],\"require\":[],\"src\":\"// import a from '@kit/tier1.js';\\nimport b from '@kit/tier2.js';\"},{\"decls\":[],\"dynamic\":[],\"require\":[],\"src\":\"export{a}from'@kit/tier1.js';\\nexport{b}from\\\"@kit/tier3.js\\\";\"}]",
+    "issues": "[{\"mode\":\"kit\",\"out\":[],\"src\":\"import { a } from '@kit/tier1.js';\"},{\"mode\":\"kit\",\"out\":[],\"src\":\"import { a } from '@sim/dir.js';\"},{\"mode\":\"kit\",\"out\":[],\"src\":\"import { a } from '@ops/op-shwaz.js';\"},{\"mode\":\"kit\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@ops/op-siege.js\\\" 不在白名单里：模块名 \\\"op-siege.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '@ops/op-siege.js';\"},{\"mode\":\"kit\",\"out\":[],\"src\":\"import { a } from './lib/util.js';\"},{\"mode\":\"kit\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"../lib/util.js\\\" 不在白名单里：相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '../lib/util.js';\"},{\"mode\":\"kit\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"./lib/%2e%2e/x.js\\\" 不在白名单里：包相对路径不得含 \\\"%\\\"：百分号编码（如 %2e%2e）会在解析后变成 \\\"..\\\"，一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from './lib/%2e%2e/x.js';\"},{\"mode\":\"kit\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"lodash\\\" 不在白名单里：裸模块名 \\\"lodash\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from 'lodash';\"},{\"mode\":\"kit\",\"out\":[],\"src\":\"import { a } from '@battle/mod.js';\"},{\"mode\":\"kit\",\"out\":[],\"src\":\"import { a } from '@battle/index.js';\"},{\"mode\":\"kit\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\"}],\"src\":\"const m = import('x');\"},{\"mode\":\"kit\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\"}],\"src\":\"const r = require('x');\"},{\"mode\":\"kit\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\"},{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\"},{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"lodash\\\" 不在白名单里：裸模块名 \\\"lodash\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"const m = import('x'); const r = require('x'); import a from 'lodash';\"},{\"mode\":\"kit\",\"out\":[],\"src\":\"/*x*/ import { a } from '@kit/tier1.js';\"},{\"mode\":\"kit\",\"out\":[],\"src\":\"import\\t{ a }\\tfrom\\t'@kit/tier1.js';\"},{\"mode\":\"kit\",\"out\":[],\"src\":\"import './lib/util.js';\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@kit/tier1.js\\\" 不在白名单里：模块名 \\\"tier1.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '@kit/tier1.js';\"},{\"mode\":\"battle\",\"out\":[],\"src\":\"import { a } from '@sim/dir.js';\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@ops/op-shwaz.js\\\" 不在白名单里：模块名 \\\"op-shwaz.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '@ops/op-shwaz.js';\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@ops/op-siege.js\\\" 不在白名单里：模块名 \\\"op-siege.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '@ops/op-siege.js';\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"./lib/util.js\\\" 不在白名单里：包相对路径 \\\"./lib/util.js\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js\"}],\"src\":\"import { a } from './lib/util.js';\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"../lib/util.js\\\" 不在白名单里：相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '../lib/util.js';\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"./lib/%2e%2e/x.js\\\" 不在白名单里：包相对路径 \\\"./lib/%2e%2e/x.js\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js\"}],\"src\":\"import { a } from './lib/%2e%2e/x.js';\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"lodash\\\" 不在白名单里：裸模块名 \\\"lodash\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from 'lodash';\"},{\"mode\":\"battle\",\"out\":[],\"src\":\"import { a } from '@battle/mod.js';\"},{\"mode\":\"battle\",\"out\":[],\"src\":\"import { a } from '@battle/index.js';\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js\"}],\"src\":\"const m = import('x');\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js\"}],\"src\":\"const r = require('x');\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js\"},{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js\"},{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"lodash\\\" 不在白名单里：裸模块名 \\\"lodash\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"const m = import('x'); const r = require('x'); import a from 'lodash';\"},{\"mode\":\"battle\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@kit/tier1.js\\\" 不在白名单里：模块名 \\\"tier1.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"/*x*/ import { a } from '@kit/tier1.js';\"},{\"mode\":\"battle\",\"out\":[],\"src\":\"import\\t{ a }\\tfrom\\t'@kit/tier1.js';\"},{\"mode\":\"battle\",\"out\":[],\"src\":\"import './lib/util.js';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@kit/tier1.js\\\" 不在白名单里：模块名 \\\"tier1.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '@kit/tier1.js';\"},{\"mode\":\"room\",\"out\":[],\"src\":\"import { a } from '@sim/dir.js';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@ops/op-shwaz.js\\\" 不在白名单里：模块名 \\\"op-shwaz.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '@ops/op-shwaz.js';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@ops/op-siege.js\\\" 不在白名单里：模块名 \\\"op-siege.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '@ops/op-siege.js';\"},{\"mode\":\"room\",\"out\":[],\"src\":\"import { a } from './lib/util.js';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"../lib/util.js\\\" 不在白名单里：相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '../lib/util.js';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"./lib/%2e%2e/x.js\\\" 不在白名单里：包相对路径不得含 \\\"%\\\"：百分号编码（如 %2e%2e）会在解析后变成 \\\"..\\\"，一律拒绝；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from './lib/%2e%2e/x.js';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"lodash\\\" 不在白名单里：裸模块名 \\\"lodash\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from 'lodash';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@battle/mod.js\\\" 不在白名单里：模块名 \\\"mod.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '@battle/mod.js';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@battle/index.js\\\" 不在白名单里：模块名 \\\"index.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"import { a } from '@battle/index.js';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js\"}],\"src\":\"const m = import('x');\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js\"}],\"src\":\"const r = require('x');\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止动态 import()：它无法被双端静态解析（服务端按真实路径、浏览器按 URL），只允许写在文件顶部的静态 import；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js\"},{\"code\":\"KIT_IMPORT\",\"reason\":\"禁止 require()：kit 两端都按 ES 模块加载（服务端 import()、浏览器 import），CommonJS 在两端都不存在；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js\"},{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"lodash\\\" 不在白名单里：裸模块名 \\\"lodash\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"const m = import('x'); const r = require('x'); import a from 'lodash';\"},{\"mode\":\"room\",\"out\":[{\"code\":\"KIT_IMPORT\",\"reason\":\"import \\\"@kit/tier1.js\\\" 不在白名单里：模块名 \\\"tier1.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"src\":\"/*x*/ import { a } from '@kit/tier1.js';\"},{\"mode\":\"room\",\"out\":[],\"src\":\"import\\t{ a }\\tfrom\\t'@kit/tier1.js';\"},{\"mode\":\"room\",\"out\":[],\"src\":\"import './lib/util.js';\"}]",
+    "reasons": "[{\"allowRelative\":true,\"out\":\"裸模块名 \\\"\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":null},{\"allowRelative\":true,\"out\":\"裸模块名 \\\"\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"\"},{\"allowRelative\":true,\"out\":\"模块名 \\\"tier1.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@kit/tier1.js\"},{\"allowRelative\":true,\"out\":\"模块名 \\\"op-siege.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@kit/op-siege.js\"},{\"allowRelative\":true,\"out\":\"模块名 \\\"op-siege.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@ops/op-siege.js\"},{\"allowRelative\":true,\"out\":\"模块名 \\\"extra.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@sim/extra.js\"},{\"allowRelative\":true,\"out\":\"模块名 \\\"x.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@battle/x.js\"},{\"allowRelative\":true,\"out\":\"未知前缀 \\\"@foo/\\\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@foo/x.js\"},{\"allowRelative\":true,\"out\":\"未知前缀 \\\"@foo\\\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@foo\"},{\"allowRelative\":true,\"out\":\"未知前缀 \\\"@\\\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@\"},{\"allowRelative\":true,\"out\":\"未知前缀 \\\"@@\\\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@@\"},{\"allowRelative\":true,\"out\":\"裸模块名 \\\"lodash\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"lodash\"},{\"allowRelative\":true,\"out\":\"裸模块名 \\\"x/y\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"x/y\"},{\"allowRelative\":true,\"out\":\"绝对路径无法同时在服务端与浏览器成立；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"/abs/x.js\"},{\"allowRelative\":true,\"out\":\"相对路径无法同时在服务端与浏览器成立（只有 \\\"./…\\\" 这种向下的包相对形式可以，见 §28.18）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\".hidden\"},{\"allowRelative\":true,\"out\":\"相对路径无法同时在服务端与浏览器成立（只有 \\\"./…\\\" 这种向下的包相对形式可以，见 §28.18）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\".\"},{\"allowRelative\":true,\"out\":\"相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"..\"},{\"allowRelative\":true,\"out\":\"相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"../x.js\"},{\"allowRelative\":true,\"out\":\"不是可用的包相对路径：必须以 \\\"./\\\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/util.js\"},{\"allowRelative\":true,\"out\":\"相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/../x.js\"},{\"allowRelative\":true,\"out\":\"相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./../x.js\"},{\"allowRelative\":true,\"out\":\"不是可用的包相对路径：必须以 \\\"./\\\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./..x.js\"},{\"allowRelative\":true,\"out\":\"包相对路径不得含 \\\"%\\\"：百分号编码（如 %2e%2e）会在解析后变成 \\\"..\\\"，一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/%2e%2e/x.js\"},{\"allowRelative\":true,\"out\":\"包相对路径不得用反斜杠（工程路径一律 \\\"/\\\"）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib\\\\x.js\"},{\"allowRelative\":true,\"out\":\"包相对路径不得带查询串或片段（\\\"?\\\" / \\\"#\\\"）：它们不是文件名的一部分；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/x.js?x=1\"},{\"allowRelative\":true,\"out\":\"包相对路径不得带查询串或片段（\\\"?\\\" / \\\"#\\\"）：它们不是文件名的一部分；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/x.js#f\"},{\"allowRelative\":true,\"out\":\"包相对 import 只支持 .js（浏览器把那一段 URL 当 ES 模块取）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/x.mjs\"},{\"allowRelative\":true,\"out\":\"包相对 import 只支持 .js（浏览器把那一段 URL 当 ES 模块取）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/x.cjs\"},{\"allowRelative\":true,\"out\":\"包相对 import 只支持 .js（浏览器把那一段 URL 当 ES 模块取）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/x.css\"},{\"allowRelative\":true,\"out\":\"包相对 import 只支持 .js（浏览器把那一段 URL 当 ES 模块取）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/x.json\"},{\"allowRelative\":true,\"out\":\"包相对路径必须以 \\\".js\\\" 结尾（写全扩展名）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/x\"},{\"allowRelative\":true,\"out\":\"不是可用的包相对路径：必须以 \\\"./\\\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib//x.js\"},{\"allowRelative\":true,\"out\":\"包相对路径必须以 \\\".js\\\" 结尾（写全扩展名）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./\"},{\"allowRelative\":true,\"out\":\"不是可用的包相对路径：必须以 \\\"./\\\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./.js\"},{\"allowRelative\":true,\"out\":\"不是可用的包相对路径：必须以 \\\"./\\\" 开头、没有空段、逐段可拼成 kits/ 下的一个 .js；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/x.js\"},{\"allowRelative\":false,\"out\":\"裸模块名 \\\"\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":null},{\"allowRelative\":false,\"out\":\"裸模块名 \\\"\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"\"},{\"allowRelative\":false,\"out\":\"模块名 \\\"tier1.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@kit/tier1.js\"},{\"allowRelative\":false,\"out\":\"模块名 \\\"op-siege.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@kit/op-siege.js\"},{\"allowRelative\":false,\"out\":\"模块名 \\\"op-siege.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@ops/op-siege.js\"},{\"allowRelative\":false,\"out\":\"模块名 \\\"extra.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@sim/extra.js\"},{\"allowRelative\":false,\"out\":\"模块名 \\\"x.js\\\" 未开放（前缀合法，但这个文件不在白名单里）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@battle/x.js\"},{\"allowRelative\":false,\"out\":\"未知前缀 \\\"@foo/\\\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@foo/x.js\"},{\"allowRelative\":false,\"out\":\"未知前缀 \\\"@foo\\\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@foo\"},{\"allowRelative\":false,\"out\":\"未知前缀 \\\"@\\\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@\"},{\"allowRelative\":false,\"out\":\"未知前缀 \\\"@@\\\"；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"@@\"},{\"allowRelative\":false,\"out\":\"裸模块名 \\\"lodash\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"lodash\"},{\"allowRelative\":false,\"out\":\"裸模块名 \\\"x/y\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"x/y\"},{\"allowRelative\":false,\"out\":\"绝对路径无法同时在服务端与浏览器成立；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"/abs/x.js\"},{\"allowRelative\":false,\"out\":\"相对路径无法同时在服务端与浏览器成立（只有 \\\"./…\\\" 这种向下的包相对形式可以，见 §28.18）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\".hidden\"},{\"allowRelative\":false,\"out\":\"相对路径无法同时在服务端与浏览器成立（只有 \\\"./…\\\" 这种向下的包相对形式可以，见 §28.18）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\".\"},{\"allowRelative\":false,\"out\":\"相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"..\"},{\"allowRelative\":false,\"out\":\"相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"../x.js\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/util.js\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/util.js\"},{\"allowRelative\":false,\"out\":\"相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./lib/../x.js\"},{\"allowRelative\":false,\"out\":\"相对路径（含 \\\"..\\\"）无法同时在服务端与浏览器成立，且路径穿越一律拒绝；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\",\"spec\":\"./../x.js\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./..x.js\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./..x.js\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/%2e%2e/x.js\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/%2e%2e/x.js\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib\\\\\\\\x.js\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib\\\\x.js\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/x.js?x=1\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/x.js?x=1\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/x.js#f\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/x.js#f\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/x.mjs\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/x.mjs\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/x.cjs\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/x.cjs\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/x.css\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/x.css\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/x.json\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/x.json\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/x\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/x\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib//x.js\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib//x.js\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./.js\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./.js\"},{\"allowRelative\":false,\"out\":\"包相对路径 \\\"./lib/x.js\\\" 在**战斗逻辑模块**里不成立：服务端把这类模块当 data: URL 加载，而 data: 没有目录，相对路径无从解析；战斗内容层的辅助函数请走 @battle/（与官方 content/bonds/*.js 用的同一份）与 @sim/；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js\",\"spec\":\"./lib/x.js\"}]",
+    "targets": "[{\"out\":\"server/sim/content/kits/shared/tier1.js\",\"s\":\"@kit/tier1.js\"},{\"out\":\"server/sim/body.js\",\"s\":\"@sim/body.js\"},{\"out\":\"server/sim/content/support/mod.js\",\"s\":\"@battle/mod.js\"},{\"out\":\"server/sim/content/kits/ops/op-lin.js\",\"s\":\"@ops/op-lin.js\"},{\"out\":null,\"s\":\"@ops/op-siege.js\"},{\"out\":null,\"s\":\"lodash\"},{\"out\":null,\"s\":\"\"},{\"out\":null,\"s\":null}]",
+    "browserUrl": "[{\"f\":\"server/sim/constants.js\",\"out\":\"/sim/constants.js\"},{\"f\":\"server/sim/content/kits/shared/tier1.js\",\"out\":\"/sim/content/kits/shared/tier1.js\"},{\"f\":\"server/sim/content/support/mod.js\",\"out\":\"/sim/content/support/mod.js\"},{\"f\":\"server/x/y.js\",\"out\":\"/server/x/y.js\"},{\"f\":\"sim/a.js\",\"out\":\"/sim/a.js\"},{\"f\":\"\",\"out\":\"/\"},{\"f\":\"server/sim/\",\"out\":\"/sim/\"}]",
+    "rewrites": "[{\"out\":\"import { a } from 'file:///repo/server/sim/content/kits/shared/tier1.js';\",\"relMode\":\"none\",\"src\":\"import { a } from '@kit/tier1.js';\",\"urlMode\":\"plain\"},{\"out\":\"import { a } from 'file:///repo/server/sim/content/kits/shared/tier1.js';\\nexport * from 'file:///pack/kits/lib/util.js';\",\"relMode\":\"plain\",\"src\":\"import { a } from '@kit/tier1.js';\\nexport * from './lib/util.js';\",\"urlMode\":\"plain\"},{\"out\":\"/*x*/ import { a } frofile:///repo/server/sim/content/kits/shared/tier1.js.js';\",\"relMode\":\"none\",\"src\":\"/*x*/ import { a } from '@kit/tier1.js';\",\"urlMode\":\"plain\"},{\"out\":\"// c\\nimport { a } from 'file:///repo/server/sim/content/kits/shared/tier1.js';\",\"relMode\":\"none\",\"src\":\"// c\\nimport { a } from '@kit/tier1.js';\",\"urlMode\":\"plain\"},{\"out\":\"import { a } from 'lodash';\",\"relMode\":\"none\",\"src\":\"import { a } from 'lodash';\",\"urlMode\":\"plain\"},{\"out\":\"import { a } from 'file:///pack/kits/lib/util.js';\",\"relMode\":\"plain\",\"src\":\"import { a } from './lib/util.js';\",\"urlMode\":\"plain\"},{\"out\":\"import { a } from './lib/util.js';\",\"relMode\":\"nullUtil\",\"src\":\"import { a } from './lib/util.js';\",\"urlMode\":\"plain\"},{\"out\":\"import { a } from './lib/util.js';\",\"relMode\":\"none\",\"src\":\"import { a } from './lib/util.js';\",\"urlMode\":\"plain\"},{\"out\":\"import { a } from '@kit/tier1.js'; import { b } from 'file:///repo/server/sim/content/kits/shared/tier2.js';\",\"relMode\":\"none\",\"src\":\"import { a } from '@kit/tier1.js'; import { b } from '@kit/tier2.js';\",\"urlMode\":\"emptyTier1\"},{\"out\":\"import\\t{ a }\\tfrom\\t'@kit/tier1.js';\",\"relMode\":\"none\",\"src\":\"import\\t{ a }\\tfrom\\t'@kit/tier1.js';\",\"urlMode\":\"plain\"},{\"out\":\"import './side.js'; import a from 'file:///repo/server/sim/content/kits/shared/tier1.js';\",\"relMode\":\"none\",\"src\":\"import './side.js'; import a from '@kit/tier1.js';\",\"urlMode\":\"plain\"},{\"out\":\"const x = \\\"import y from 'z'\\\"; import a from 'file:///repo/server/sim/dir.js';\",\"relMode\":\"plain\",\"src\":\"const x = \\\"import y from 'z'\\\"; import a from '@sim/dir.js';\",\"urlMode\":\"plain\"},{\"out\":\"import a from '@ops/op-siege.js'; import b from 'file:///repo/server/sim/content/kits/ops/op-lin.js';\",\"relMode\":\"none\",\"src\":\"import a from '@ops/op-siege.js'; import b from '@ops/op-lin.js';\",\"urlMode\":\"plain\"},{\"out\":\"import A from 'file:///repo/server/sim/content/support/mod.js';\\nexport { B } from 'file:///repo/server/sim/content/support/index.js';\",\"relMode\":\"none\",\"src\":\"import A from '@battle/mod.js';\\nexport { B } from '@battle/index.js';\",\"urlMode\":\"plain\"},{\"out\":\"import a from 'file:///pack/kits/lib/x.js'; import b from '../lib/y.js';\",\"relMode\":\"plain\",\"src\":\"import a from './lib/x.js'; import b from '../lib/y.js';\",\"urlMode\":\"plain\"}]"
+   }
+  }
+ ]
+}

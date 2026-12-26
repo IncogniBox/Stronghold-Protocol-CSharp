@@ -1,0 +1,163 @@
+{
+ "checks": [
+  {
+   "name": "garrisonupgrades",
+   "spec": {
+    "keys": [
+     {
+      "g": {
+       "effectKey": "SERVER_ADD_BOND_UPGRADE_LAYER"
+      },
+      "baseId": "b1"
+     },
+     {
+      "g": {
+       "effectKey": "SERVER_GAIN_FREE_REFRESH_UPGRADE_COUNT"
+      },
+      "baseId": "char_x"
+     },
+     {
+      "g": {
+       "effectKey": "OTHER"
+      },
+      "baseId": "b1"
+     },
+     {
+      "g": {},
+      "baseId": "b1"
+     },
+     {
+      "g": null,
+      "baseId": "b1"
+     },
+     {
+      "g": {
+       "effectKey": "SERVER_ADD_BOND_UPGRADE_LAYER"
+      },
+      "baseId": null
+     },
+     {
+      "g": {
+       "effectKey": "SERVER_ADD_BOND_UPGRADE_LAYER"
+      },
+      "baseId": ""
+     }
+    ],
+    "gifts": [
+     {
+      "bb": {
+       "count": 2,
+       "delta_count": 1,
+       "n": 3
+      },
+      "fired": 0
+     },
+     {
+      "bb": {
+       "count": 2,
+       "delta_count": 1,
+       "n": 3
+      },
+      "fired": 2
+     },
+     {
+      "bb": {
+       "count": 2,
+       "delta_count": 1,
+       "n": 3
+      },
+      "fired": 3
+     },
+     {
+      "bb": {
+       "count": 2,
+       "delta_count": 1,
+       "n": 3
+      },
+      "fired": 9
+     },
+     {
+      "bb": {
+       "count": "2",
+       "delta_count": "1",
+       "n": "3"
+      },
+      "fired": "4"
+     },
+     {
+      "bb": {
+       "count": 2,
+       "delta_count": 1,
+       "n": 0
+      },
+      "fired": 2.9
+     },
+     {
+      "bb": {
+       "count": 2,
+       "delta_count": 1,
+       "n": 3,
+       "max_count": 5
+      },
+      "fired": 30
+     },
+     {
+      "bb": {
+       "count": 2,
+       "delta_count": 1,
+       "n": 3,
+       "max_count": "5"
+      },
+      "fired": 30
+     },
+     {
+      "bb": {
+       "count": 2,
+       "delta_count": 1,
+       "n": 3,
+       "max_count": -1
+      },
+      "fired": 2
+     },
+     {
+      "bb": {
+       "count": -3,
+       "delta_count": 4,
+       "n": 1
+      },
+      "fired": 1
+     },
+     {
+      "bb": {},
+      "fired": 1
+     },
+     {
+      "bb": {
+       "count": 1,
+       "delta_count": 1,
+       "n": 2
+      },
+      "fired": -4
+     },
+     {
+      "bb": {
+       "count": 1,
+       "delta_count": 1,
+       "n": 2
+      },
+      "fired": 2.5
+     },
+     {
+      "bb": {
+       "count": 1,
+       "delta_count": 1,
+       "n": 2
+      },
+      "fired": "x"
+     }
+    ]
+   },
+   "out": "{\"gifts\":[{\"bb\":{\"count\":0x4000000000000000,\"delta_count\":0x3ff0000000000000,\"n\":0x4008000000000000},\"fired\":0x0000000000000000,\"out\":0x4000000000000000},{\"bb\":{\"count\":0x4000000000000000,\"delta_count\":0x3ff0000000000000,\"n\":0x4008000000000000},\"fired\":0x4000000000000000,\"out\":0x4000000000000000},{\"bb\":{\"count\":0x4000000000000000,\"delta_count\":0x3ff0000000000000,\"n\":0x4008000000000000},\"fired\":0x4008000000000000,\"out\":0x4008000000000000},{\"bb\":{\"count\":0x4000000000000000,\"delta_count\":0x3ff0000000000000,\"n\":0x4008000000000000},\"fired\":0x4022000000000000,\"out\":0x4014000000000000},{\"bb\":{\"count\":\"2\",\"delta_count\":\"1\",\"n\":\"3\"},\"fired\":\"4\",\"out\":0x4008000000000000},{\"bb\":{\"count\":0x4000000000000000,\"delta_count\":0x3ff0000000000000,\"n\":0x0000000000000000},\"fired\":0x4007333333333333,\"out\":0x4010000000000000},{\"bb\":{\"count\":0x4000000000000000,\"delta_count\":0x3ff0000000000000,\"max_count\":0x4014000000000000,\"n\":0x4008000000000000},\"fired\":0x403e000000000000,\"out\":0x401c000000000000},{\"bb\":{\"count\":0x4000000000000000,\"delta_count\":0x3ff0000000000000,\"max_count\":\"5\",\"n\":0x4008000000000000},\"fired\":0x403e000000000000,\"out\":0x401c000000000000},{\"bb\":{\"count\":0x4000000000000000,\"delta_count\":0x3ff0000000000000,\"max_count\":0xbff0000000000000,\"n\":0x4008000000000000},\"fired\":0x4000000000000000,\"out\":0x3ff0000000000000},{\"bb\":{\"count\":0xc008000000000000,\"delta_count\":0x4010000000000000,\"n\":0x3ff0000000000000},\"fired\":0x3ff0000000000000,\"out\":0x3ff0000000000000},{\"bb\":{},\"fired\":0x3ff0000000000000,\"out\":0x0000000000000000},{\"bb\":{\"count\":0x3ff0000000000000,\"delta_count\":0x3ff0000000000000,\"n\":0x4000000000000000},\"fired\":0xc010000000000000,\"out\":0x3ff0000000000000},{\"bb\":{\"count\":0x3ff0000000000000,\"delta_count\":0x3ff0000000000000,\"n\":0x4000000000000000},\"fired\":0x4004000000000000,\"out\":0x4000000000000000},{\"bb\":{\"count\":0x3ff0000000000000,\"delta_count\":0x3ff0000000000000,\"n\":0x4000000000000000},\"fired\":\"x\",\"out\":0x3ff0000000000000}],\"keys\":[{\"baseId\":\"b1\",\"g\":{\"effectKey\":\"SERVER_ADD_BOND_UPGRADE_LAYER\"},\"out\":\"garrison:upgrade:b1:SERVER_ADD_BOND_UPGRADE_LAYER\"},{\"baseId\":\"char_x\",\"g\":{\"effectKey\":\"SERVER_GAIN_FREE_REFRESH_UPGRADE_COUNT\"},\"out\":\"garrison:upgrade:char_x:SERVER_GAIN_FREE_REFRESH_UPGRADE_COUNT\"},{\"baseId\":\"b1\",\"g\":{\"effectKey\":\"OTHER\"},\"out\":null},{\"baseId\":\"b1\",\"g\":{},\"out\":null},{\"baseId\":\"b1\",\"g\":null,\"out\":null},{\"baseId\":null,\"g\":{\"effectKey\":\"SERVER_ADD_BOND_UPGRADE_LAYER\"},\"out\":\"garrison:upgrade:null:SERVER_ADD_BOND_UPGRADE_LAYER\"},{\"baseId\":\"\",\"g\":{\"effectKey\":\"SERVER_ADD_BOND_UPGRADE_LAYER\"},\"out\":\"garrison:upgrade::SERVER_ADD_BOND_UPGRADE_LAYER\"}]}"
+  }
+ ]
+}

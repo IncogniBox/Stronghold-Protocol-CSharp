@@ -1,0 +1,5089 @@
+{
+ "checks": [
+  {
+   "name": "protocolc2s",
+   "spec": {
+    "C2S": [
+     {
+      "type": "hello",
+      "fields": [
+       "name",
+       "token",
+       "version",
+       "noReplace",
+       "claimAt",
+       "delta"
+      ],
+      "optional": [
+       "token",
+       "version",
+       "noReplace",
+       "claimAt",
+       "delta"
+      ]
+     },
+     {
+      "type": "ping",
+      "fields": [
+       "c"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.create",
+      "fields": [
+       "mode",
+       "difficulty",
+       "test",
+       "dev",
+       "version",
+       "soloUnlimited",
+       "modeId",
+       "plugins"
+      ],
+      "optional": [
+       "test",
+       "dev",
+       "difficulty",
+       "version",
+       "soloUnlimited",
+       "modeId",
+       "plugins"
+      ]
+     },
+     {
+      "type": "room.join",
+      "fields": [
+       "testAck",
+       "code"
+      ],
+      "optional": [
+       "testAck"
+      ]
+     },
+     {
+      "type": "p2p.enable",
+      "fields": [
+       "enabled"
+      ],
+      "optional": []
+     },
+     {
+      "type": "p2p.signal",
+      "fields": [
+       "epoch",
+       "to",
+       "description",
+       "candidate"
+      ],
+      "optional": [
+       "description",
+       "candidate"
+      ]
+     },
+     {
+      "type": "p2p.ready",
+      "fields": [
+       "epoch",
+       "ready",
+       "seq"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.leave",
+      "fields": [],
+      "optional": []
+     },
+     {
+      "type": "room.ready",
+      "fields": [
+       "ready"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.setDifficulty",
+      "fields": [
+       "difficulty"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.setAiPicksLast",
+      "fields": [
+       "on"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.setSoloUnlimited",
+      "fields": [
+       "on"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.setAiTakeover",
+      "fields": [
+       "on"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.aiRequest",
+      "fields": [
+       "botId"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.aiVote",
+      "fields": [
+       "voteId",
+       "approve"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.addBot",
+      "fields": [],
+      "optional": []
+     },
+     {
+      "type": "room.removeBot",
+      "fields": [
+       "seat"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.kick",
+      "fields": [
+       "seat",
+       "playerId"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.start",
+      "fields": [],
+      "optional": []
+     },
+     {
+      "type": "room.rerollSetup",
+      "fields": [
+       "setupRevision"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.cancelReroll",
+      "fields": [
+       "voteId"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.proposeVersion",
+      "fields": [
+       "version"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.versionVote",
+      "fields": [
+       "voteId",
+       "agree"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.cancelVersionVote",
+      "fields": [
+       "voteId"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.loadout",
+      "fields": [
+       "entries",
+       "ops"
+      ],
+      "optional": [
+       "ops"
+      ]
+     },
+     {
+      "type": "room.skins",
+      "fields": [
+       "skins"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.card",
+      "fields": [
+       "charId"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.ownership",
+      "fields": [
+       "notOwned"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.diy",
+      "fields": [
+       "picks"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.spectate",
+      "fields": [
+       "testAck",
+       "code"
+      ],
+      "optional": [
+       "testAck"
+      ]
+     },
+     {
+      "type": "room.removeSpectator",
+      "fields": [
+       "playerId"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.setPlugins",
+      "fields": [
+       "plugins"
+      ],
+      "optional": []
+     },
+     {
+      "type": "plugins.preview",
+      "fields": [
+       "version",
+       "plugins"
+      ],
+      "optional": [
+       "version",
+       "plugins"
+      ]
+     },
+     {
+      "type": "room.setMode",
+      "fields": [
+       "modeId"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.consent",
+      "fields": [
+       "cs",
+       "accept"
+      ],
+      "optional": []
+     },
+     {
+      "type": "room.contentReady",
+      "fields": [
+       "cs",
+       "ok"
+      ],
+      "optional": [
+       "ok"
+      ]
+     },
+     {
+      "type": "g.bondGroup",
+      "fields": [
+       "idx",
+       "setupRevision"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.infoReady",
+      "fields": [
+       "setupRevision"
+      ],
+      "optional": [
+       "setupRevision"
+      ]
+     },
+     {
+      "type": "g.rerollVote",
+      "fields": [
+       "voteId",
+       "agree"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.band",
+      "fields": [
+       "bandId"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.diyBring",
+      "fields": [
+       "slots"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.command",
+      "fields": [
+       "effectId",
+       "target"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.commandChoice",
+      "fields": [
+       "choiceId",
+       "idx"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.bandSkip",
+      "fields": [],
+      "optional": []
+     },
+     {
+      "type": "g.bandFocus",
+      "fields": [
+       "bandId"
+      ],
+      "optional": [
+       "bandId"
+      ]
+     },
+     {
+      "type": "g.buy",
+      "fields": [
+       "slot"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.refresh",
+      "fields": [],
+      "optional": []
+     },
+     {
+      "type": "g.freeze",
+      "fields": [],
+      "optional": []
+     },
+     {
+      "type": "g.levelUp",
+      "fields": [],
+      "optional": []
+     },
+     {
+      "type": "g.sell",
+      "fields": [
+       "uid"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.move",
+      "fields": [
+       "uid",
+       "to",
+       "dir"
+      ],
+      "optional": [
+       "dir"
+      ]
+     },
+     {
+      "type": "g.equip",
+      "fields": [
+       "itemUid",
+       "targetUid",
+       "replaceUid"
+      ],
+      "optional": [
+       "replaceUid"
+      ]
+     },
+     {
+      "type": "g.art",
+      "fields": [
+       "itemUid",
+       "row",
+       "col",
+       "dir"
+      ],
+      "optional": [
+       "dir"
+      ]
+     },
+     {
+      "type": "g.destroy",
+      "fields": [
+       "uid"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.unequip",
+      "fields": [
+       "itemUid"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.reward",
+      "fields": [
+       "idx"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.choice",
+      "fields": [
+       "idx",
+       "choiceId"
+      ],
+      "optional": [
+       "choiceId"
+      ]
+     },
+     {
+      "type": "g.offer",
+      "fields": [
+       "offerId",
+       "pluginId",
+       "seq",
+       "cardId",
+       "idx"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.offerRefresh",
+      "fields": [
+       "offerId",
+       "pluginId",
+       "seq",
+       "cardId",
+       "idx"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.ready",
+      "fields": [
+       "ready"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.emote",
+      "fields": [
+       "id"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.watch",
+      "fields": [
+       "fieldId",
+       "playerId"
+      ],
+      "optional": [
+       "playerId"
+      ]
+     },
+     {
+      "type": "g.peek",
+      "fields": [
+       "open"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.autoplay",
+      "fields": [
+       "on"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.pause",
+      "fields": [
+       "on"
+      ],
+      "optional": []
+     },
+     {
+      "type": "g.unitStats",
+      "fields": [
+       "seq"
+      ],
+      "optional": [
+       "seq"
+      ]
+     },
+     {
+      "type": "g.leave",
+      "fields": [],
+      "optional": []
+     },
+     {
+      "type": "g.test",
+      "fields": [
+       "cmd",
+       "args"
+      ],
+      "optional": [
+       "args"
+      ]
+     },
+     {
+      "type": "b.progress",
+      "fields": [
+       "battleId",
+       "gt",
+       "killed",
+       "total",
+       "resolved",
+       "leaks",
+       "bossDmg",
+       "by",
+       "done",
+       "left",
+       "leaksBy",
+       "ops"
+      ],
+      "optional": [
+       "resolved",
+       "leaks",
+       "bossDmg",
+       "by",
+       "done",
+       "left",
+       "leaksBy",
+       "ops"
+      ]
+     },
+     {
+      "type": "b.result",
+      "fields": [
+       "battleId",
+       "result",
+       "cs"
+      ],
+      "optional": [
+       "cs"
+      ]
+     },
+     {
+      "type": "b.rehearsalResult",
+      "fields": [
+       "taskId",
+       "choice",
+       "error"
+      ],
+      "optional": [
+       "choice",
+       "error"
+      ]
+     },
+     {
+      "type": "state.resync",
+      "fields": [],
+      "optional": []
+     }
+    ],
+    "S2C": [
+     "welcome",
+     "ok",
+     "error",
+     "pong",
+     "p2p.config",
+     "p2p.signal",
+     "p2p.frame",
+     "room.state",
+     "room.closed",
+     "m.public",
+     "m.private",
+     "m.field",
+     "m.toast",
+     "m.ticker",
+     "m.emote",
+     "m.result",
+     "m.layer",
+     "m.unitStats",
+     "m.peek",
+     "b.start",
+     "b.pool",
+     "b.end",
+     "b.rehearsal",
+     "b.rehearsalCancel",
+     "b.snap",
+     "b.ev"
+    ],
+    "EV": {
+     "SPAWN": "spawn",
+     "ATK": "atk",
+     "DMG": "dmg",
+     "HEAL": "heal",
+     "SKILL": "skill",
+     "ENGAGE": "engage",
+     "DIE": "die",
+     "LEAK": "leak",
+     "STATUS": "status",
+     "FX": "fx",
+     "LAYER": "layer",
+     "BOUNTY": "bounty",
+     "DEPLOY": "deploy",
+     "CAST": "cast",
+     "RATE": "rate",
+     "RESOURCE": "resource"
+    },
+    "constants": {
+     "NAME_MAX_LEN": 12,
+     "ROOM_CODE_LEN": 4,
+     "MAX_ROOM_MODS": 64,
+     "MIN_SEATS": 2,
+     "SEAT_CAP": 20,
+     "GEO": {
+      "ROWS": 19,
+      "COLS": 21,
+      "HAND_SIZE": 10,
+      "TEMP_SIZE": 5
+     },
+     "BENCH_SIZE_MAX": 24
+    },
+    "cases": [
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "hello"
+      },
+      "out": "bad field name"
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "hello",
+       "name": "A",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "ping",
+       "c": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "ping"
+      },
+      "out": "bad field c"
+     },
+     {
+      "msg": {
+       "t": "ping",
+       "c": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "ping",
+       "c": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "ping",
+       "c": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "ping",
+       "c": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "ping",
+       "c": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "difficulty": "NORMAL"
+      },
+      "out": "bad field mode"
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.create",
+       "mode": "solo",
+       "difficulty": "NORMAL",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.join",
+       "code": "ABCD"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.join",
+       "code": "ABCD"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.join"
+      },
+      "out": "bad field code"
+     },
+     {
+      "msg": {
+       "t": "room.join",
+       "code": "ABCD",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.join",
+       "code": "ABCD",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.join",
+       "code": "ABCD",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.join",
+       "code": "ABCD",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.join",
+       "code": "ABCD",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.leave"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.leave",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.leave",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.leave",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.leave",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.leave",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.ready",
+       "ready": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.ready"
+      },
+      "out": "bad field ready"
+     },
+     {
+      "msg": {
+       "t": "room.ready",
+       "ready": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.ready",
+       "ready": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.ready",
+       "ready": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.ready",
+       "ready": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.ready",
+       "ready": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setDifficulty",
+       "difficulty": "HARD"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setDifficulty"
+      },
+      "out": "bad field difficulty"
+     },
+     {
+      "msg": {
+       "t": "room.setDifficulty",
+       "difficulty": "HARD",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setDifficulty",
+       "difficulty": "HARD",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setDifficulty",
+       "difficulty": "HARD",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setDifficulty",
+       "difficulty": "HARD",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setDifficulty",
+       "difficulty": "HARD",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setAiPicksLast",
+       "on": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setAiPicksLast"
+      },
+      "out": "bad field on"
+     },
+     {
+      "msg": {
+       "t": "room.setAiPicksLast",
+       "on": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setAiPicksLast",
+       "on": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setAiPicksLast",
+       "on": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setAiPicksLast",
+       "on": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setAiPicksLast",
+       "on": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setSoloUnlimited",
+       "on": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setSoloUnlimited"
+      },
+      "out": "bad field on"
+     },
+     {
+      "msg": {
+       "t": "room.setSoloUnlimited",
+       "on": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setSoloUnlimited",
+       "on": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setSoloUnlimited",
+       "on": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setSoloUnlimited",
+       "on": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setSoloUnlimited",
+       "on": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setAiTakeover",
+       "on": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setAiTakeover"
+      },
+      "out": "bad field on"
+     },
+     {
+      "msg": {
+       "t": "room.setAiTakeover",
+       "on": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setAiTakeover",
+       "on": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setAiTakeover",
+       "on": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setAiTakeover",
+       "on": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setAiTakeover",
+       "on": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.aiRequest",
+       "botId": "b"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.aiRequest"
+      },
+      "out": "bad field botId"
+     },
+     {
+      "msg": {
+       "t": "room.aiRequest",
+       "botId": "b",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.aiRequest",
+       "botId": "b",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.aiRequest",
+       "botId": "b",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.aiRequest",
+       "botId": "b",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.aiRequest",
+       "botId": "b",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.aiVote",
+       "voteId": "v",
+       "approve": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.aiVote",
+       "approve": true
+      },
+      "out": "bad field voteId"
+     },
+     {
+      "msg": {
+       "t": "room.aiVote",
+       "voteId": "v"
+      },
+      "out": "bad field approve"
+     },
+     {
+      "msg": {
+       "t": "room.aiVote",
+       "voteId": "v",
+       "approve": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.aiVote",
+       "voteId": "v",
+       "approve": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.aiVote",
+       "voteId": "v",
+       "approve": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.aiVote",
+       "voteId": "v",
+       "approve": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.aiVote",
+       "voteId": "v",
+       "approve": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.enable",
+       "enabled": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.enable"
+      },
+      "out": "bad field enabled"
+     },
+     {
+      "msg": {
+       "t": "p2p.enable",
+       "enabled": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.enable",
+       "enabled": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "p2p.enable",
+       "enabled": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "p2p.enable",
+       "enabled": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "p2p.enable",
+       "enabled": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "epoch": "e",
+       "to": "p",
+       "candidate": {
+        "candidate": "c",
+        "sdpMid": null,
+        "sdpMLineIndex": null
+       }
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "to": "p",
+       "candidate": {
+        "candidate": "c",
+        "sdpMid": null,
+        "sdpMLineIndex": null
+       }
+      },
+      "out": "bad field epoch"
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "epoch": "e",
+       "candidate": {
+        "candidate": "c",
+        "sdpMid": null,
+        "sdpMLineIndex": null
+       }
+      },
+      "out": "bad field to"
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "epoch": "e",
+       "to": "p",
+       "candidate": {
+        "candidate": "c",
+        "sdpMid": null,
+        "sdpMLineIndex": null
+       }
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "epoch": "e",
+       "to": "p"
+      },
+      "out": "exactly one signal required"
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "epoch": "e",
+       "to": "p",
+       "candidate": {
+        "candidate": "c",
+        "sdpMid": null,
+        "sdpMLineIndex": null
+       },
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "epoch": "e",
+       "to": "p",
+       "candidate": {
+        "candidate": "c",
+        "sdpMid": null,
+        "sdpMLineIndex": null
+       },
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "epoch": "e",
+       "to": "p",
+       "candidate": {
+        "candidate": "c",
+        "sdpMid": null,
+        "sdpMLineIndex": null
+       },
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "epoch": "e",
+       "to": "p",
+       "candidate": {
+        "candidate": "c",
+        "sdpMid": null,
+        "sdpMLineIndex": null
+       },
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "p2p.signal",
+       "epoch": "e",
+       "to": "p",
+       "candidate": {
+        "candidate": "c",
+        "sdpMid": null,
+        "sdpMLineIndex": null
+       },
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.ready",
+       "epoch": "e",
+       "ready": true,
+       "seq": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.ready",
+       "ready": true,
+       "seq": 1
+      },
+      "out": "bad field epoch"
+     },
+     {
+      "msg": {
+       "t": "p2p.ready",
+       "epoch": "e",
+       "seq": 1
+      },
+      "out": "bad field ready"
+     },
+     {
+      "msg": {
+       "t": "p2p.ready",
+       "epoch": "e",
+       "ready": true
+      },
+      "out": "bad field seq"
+     },
+     {
+      "msg": {
+       "t": "p2p.ready",
+       "epoch": "e",
+       "ready": true,
+       "seq": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "p2p.ready",
+       "epoch": "e",
+       "ready": true,
+       "seq": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "p2p.ready",
+       "epoch": "e",
+       "ready": true,
+       "seq": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "p2p.ready",
+       "epoch": "e",
+       "ready": true,
+       "seq": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "p2p.ready",
+       "epoch": "e",
+       "ready": true,
+       "seq": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.proposeVersion",
+       "version": "act2autochess"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.proposeVersion"
+      },
+      "out": "bad field version"
+     },
+     {
+      "msg": {
+       "t": "room.proposeVersion",
+       "version": "act2autochess",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.proposeVersion",
+       "version": "act2autochess",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.proposeVersion",
+       "version": "act2autochess",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.proposeVersion",
+       "version": "act2autochess",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.proposeVersion",
+       "version": "act2autochess",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.versionVote",
+       "voteId": 1,
+       "agree": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.versionVote",
+       "agree": true
+      },
+      "out": "bad field voteId"
+     },
+     {
+      "msg": {
+       "t": "room.versionVote",
+       "voteId": 1
+      },
+      "out": "bad field agree"
+     },
+     {
+      "msg": {
+       "t": "room.versionVote",
+       "voteId": 1,
+       "agree": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.versionVote",
+       "voteId": 1,
+       "agree": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.versionVote",
+       "voteId": 1,
+       "agree": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.versionVote",
+       "voteId": 1,
+       "agree": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.versionVote",
+       "voteId": 1,
+       "agree": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.cancelVersionVote",
+       "voteId": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.cancelVersionVote"
+      },
+      "out": "bad field voteId"
+     },
+     {
+      "msg": {
+       "t": "room.cancelVersionVote",
+       "voteId": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.cancelVersionVote",
+       "voteId": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.cancelVersionVote",
+       "voteId": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.cancelVersionVote",
+       "voteId": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.cancelVersionVote",
+       "voteId": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.addBot"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.addBot",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.addBot",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.addBot",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.addBot",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.addBot",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.removeBot",
+       "seat": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.removeBot"
+      },
+      "out": "bad field seat"
+     },
+     {
+      "msg": {
+       "t": "room.removeBot",
+       "seat": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.removeBot",
+       "seat": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.removeBot",
+       "seat": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.removeBot",
+       "seat": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.removeBot",
+       "seat": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.kick",
+       "seat": 1,
+       "playerId": "p"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.kick",
+       "playerId": "p"
+      },
+      "out": "bad field seat"
+     },
+     {
+      "msg": {
+       "t": "room.kick",
+       "seat": 1
+      },
+      "out": "bad field playerId"
+     },
+     {
+      "msg": {
+       "t": "room.kick",
+       "seat": 1,
+       "playerId": "p",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.kick",
+       "seat": 1,
+       "playerId": "p",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.kick",
+       "seat": 1,
+       "playerId": "p",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.kick",
+       "seat": 1,
+       "playerId": "p",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.kick",
+       "seat": 1,
+       "playerId": "p",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.start"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.start",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.start",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.start",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.start",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.start",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.rerollSetup",
+       "setupRevision": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.rerollSetup"
+      },
+      "out": "bad field setupRevision"
+     },
+     {
+      "msg": {
+       "t": "room.rerollSetup",
+       "setupRevision": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.rerollSetup",
+       "setupRevision": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.rerollSetup",
+       "setupRevision": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.rerollSetup",
+       "setupRevision": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.rerollSetup",
+       "setupRevision": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.cancelReroll",
+       "voteId": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.cancelReroll"
+      },
+      "out": "bad field voteId"
+     },
+     {
+      "msg": {
+       "t": "room.cancelReroll",
+       "voteId": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.cancelReroll",
+       "voteId": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.cancelReroll",
+       "voteId": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.cancelReroll",
+       "voteId": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.cancelReroll",
+       "voteId": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.loadout",
+       "entries": {}
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.loadout"
+      },
+      "out": "bad field entries"
+     },
+     {
+      "msg": {
+       "t": "room.loadout",
+       "entries": {}
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.loadout",
+       "entries": {},
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.loadout",
+       "entries": {},
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.loadout",
+       "entries": {},
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.loadout",
+       "entries": {},
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.loadout",
+       "entries": {},
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.skins",
+       "skins": {
+        "char_1_a": "s"
+       }
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.skins"
+      },
+      "out": "bad field skins"
+     },
+     {
+      "msg": {
+       "t": "room.skins",
+       "skins": {
+        "char_1_a": "s"
+       },
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.skins",
+       "skins": {
+        "char_1_a": "s"
+       },
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.skins",
+       "skins": {
+        "char_1_a": "s"
+       },
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.skins",
+       "skins": {
+        "char_1_a": "s"
+       },
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.skins",
+       "skins": {
+        "char_1_a": "s"
+       },
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.ownership",
+       "notOwned": []
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.ownership"
+      },
+      "out": "bad field notOwned"
+     },
+     {
+      "msg": {
+       "t": "room.ownership",
+       "notOwned": [],
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.ownership",
+       "notOwned": [],
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.ownership",
+       "notOwned": [],
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.ownership",
+       "notOwned": [],
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.ownership",
+       "notOwned": [],
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.diy",
+       "picks": {}
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.diy"
+      },
+      "out": "bad field picks"
+     },
+     {
+      "msg": {
+       "t": "room.diy",
+       "picks": {},
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.diy",
+       "picks": {},
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.diy",
+       "picks": {},
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.diy",
+       "picks": {},
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.diy",
+       "picks": {},
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.card",
+       "charId": "char_1_a"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.card"
+      },
+      "out": "bad field charId"
+     },
+     {
+      "msg": {
+       "t": "room.card",
+       "charId": "char_1_a",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.card",
+       "charId": "char_1_a",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.card",
+       "charId": "char_1_a",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.card",
+       "charId": "char_1_a",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.card",
+       "charId": "char_1_a",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.spectate",
+       "code": "ABCD"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.spectate",
+       "code": "ABCD"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.spectate"
+      },
+      "out": "bad field code"
+     },
+     {
+      "msg": {
+       "t": "room.spectate",
+       "code": "ABCD",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.spectate",
+       "code": "ABCD",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.spectate",
+       "code": "ABCD",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.spectate",
+       "code": "ABCD",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.spectate",
+       "code": "ABCD",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.removeSpectator",
+       "playerId": "p"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.removeSpectator"
+      },
+      "out": "bad field playerId"
+     },
+     {
+      "msg": {
+       "t": "room.removeSpectator",
+       "playerId": "p",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.removeSpectator",
+       "playerId": "p",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.removeSpectator",
+       "playerId": "p",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.removeSpectator",
+       "playerId": "p",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.removeSpectator",
+       "playerId": "p",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setPlugins",
+       "plugins": [
+        {
+         "id": "abc",
+         "settings": {
+          "a": 1
+         }
+        }
+       ]
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setPlugins"
+      },
+      "out": "bad field plugins"
+     },
+     {
+      "msg": {
+       "t": "room.setPlugins",
+       "plugins": [
+        {
+         "id": "abc",
+         "settings": {
+          "a": 1
+         }
+        }
+       ],
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setPlugins",
+       "plugins": [
+        {
+         "id": "abc",
+         "settings": {
+          "a": 1
+         }
+        }
+       ],
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setPlugins",
+       "plugins": [
+        {
+         "id": "abc",
+         "settings": {
+          "a": 1
+         }
+        }
+       ],
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setPlugins",
+       "plugins": [
+        {
+         "id": "abc",
+         "settings": {
+          "a": 1
+         }
+        }
+       ],
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setPlugins",
+       "plugins": [
+        {
+         "id": "abc",
+         "settings": {
+          "a": 1
+         }
+        }
+       ],
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setMode",
+       "modeId": "m"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setMode"
+      },
+      "out": "bad field modeId"
+     },
+     {
+      "msg": {
+       "t": "room.setMode",
+       "modeId": "m",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.setMode",
+       "modeId": "m",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setMode",
+       "modeId": "m",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setMode",
+       "modeId": "m",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.setMode",
+       "modeId": "m",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.consent",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "accept": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.consent",
+       "accept": true
+      },
+      "out": "bad field cs"
+     },
+     {
+      "msg": {
+       "t": "room.consent",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "out": "bad field accept"
+     },
+     {
+      "msg": {
+       "t": "room.consent",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "accept": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.consent",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "accept": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.consent",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "accept": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.consent",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "accept": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.consent",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "accept": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.contentReady",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.contentReady"
+      },
+      "out": "bad field cs"
+     },
+     {
+      "msg": {
+       "t": "room.contentReady",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.contentReady",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "room.contentReady",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.contentReady",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.contentReady",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "room.contentReady",
+       "cs": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.infoReady"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.infoReady"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.infoReady",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.infoReady",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.infoReady",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.infoReady",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.infoReady",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bondGroup",
+       "idx": 0,
+       "setupRevision": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bondGroup",
+       "setupRevision": 1
+      },
+      "out": "bad field idx"
+     },
+     {
+      "msg": {
+       "t": "g.bondGroup",
+       "idx": 0
+      },
+      "out": "bad field setupRevision"
+     },
+     {
+      "msg": {
+       "t": "g.bondGroup",
+       "idx": 0,
+       "setupRevision": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bondGroup",
+       "idx": 0,
+       "setupRevision": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.bondGroup",
+       "idx": 0,
+       "setupRevision": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.bondGroup",
+       "idx": 0,
+       "setupRevision": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.bondGroup",
+       "idx": 0,
+       "setupRevision": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.diyBring",
+       "slots": []
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.diyBring"
+      },
+      "out": "bad field slots"
+     },
+     {
+      "msg": {
+       "t": "g.diyBring",
+       "slots": [],
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.diyBring",
+       "slots": [],
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.diyBring",
+       "slots": [],
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.diyBring",
+       "slots": [],
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.diyBring",
+       "slots": [],
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.rerollVote",
+       "voteId": 1,
+       "agree": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.rerollVote",
+       "agree": true
+      },
+      "out": "bad field voteId"
+     },
+     {
+      "msg": {
+       "t": "g.rerollVote",
+       "voteId": 1
+      },
+      "out": "bad field agree"
+     },
+     {
+      "msg": {
+       "t": "g.rerollVote",
+       "voteId": 1,
+       "agree": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.rerollVote",
+       "voteId": 1,
+       "agree": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.rerollVote",
+       "voteId": 1,
+       "agree": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.rerollVote",
+       "voteId": 1,
+       "agree": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.rerollVote",
+       "voteId": 1,
+       "agree": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.band",
+       "bandId": "b"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.band"
+      },
+      "out": "bad field bandId"
+     },
+     {
+      "msg": {
+       "t": "g.band",
+       "bandId": "b",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.band",
+       "bandId": "b",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.band",
+       "bandId": "b",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.band",
+       "bandId": "b",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.band",
+       "bandId": "b",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bandSkip"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bandSkip",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bandSkip",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.bandSkip",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.bandSkip",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.bandSkip",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bandFocus"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bandFocus"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bandFocus",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.bandFocus",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.bandFocus",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.bandFocus",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.bandFocus",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.buy",
+       "slot": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.buy"
+      },
+      "out": "bad field slot"
+     },
+     {
+      "msg": {
+       "t": "g.buy",
+       "slot": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.buy",
+       "slot": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.buy",
+       "slot": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.buy",
+       "slot": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.buy",
+       "slot": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.refresh"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.refresh",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.refresh",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.refresh",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.refresh",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.refresh",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.freeze"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.freeze",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.freeze",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.freeze",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.freeze",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.freeze",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.levelUp"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.levelUp",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.levelUp",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.levelUp",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.levelUp",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.levelUp",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.sell",
+       "uid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.sell"
+      },
+      "out": "bad field uid"
+     },
+     {
+      "msg": {
+       "t": "g.sell",
+       "uid": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.sell",
+       "uid": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.sell",
+       "uid": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.sell",
+       "uid": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.sell",
+       "uid": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.move",
+       "uid": 1,
+       "to": {
+        "area": "board",
+        "row": 0,
+        "col": 0
+       }
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.move",
+       "to": {
+        "area": "board",
+        "row": 0,
+        "col": 0
+       }
+      },
+      "out": "bad field uid"
+     },
+     {
+      "msg": {
+       "t": "g.move",
+       "uid": 1
+      },
+      "out": "bad field to"
+     },
+     {
+      "msg": {
+       "t": "g.move",
+       "uid": 1,
+       "to": {
+        "area": "board",
+        "row": 0,
+        "col": 0
+       }
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.move",
+       "uid": 1,
+       "to": {
+        "area": "board",
+        "row": 0,
+        "col": 0
+       },
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.move",
+       "uid": 1,
+       "to": {
+        "area": "board",
+        "row": 0,
+        "col": 0
+       },
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.move",
+       "uid": 1,
+       "to": {
+        "area": "board",
+        "row": 0,
+        "col": 0
+       },
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.move",
+       "uid": 1,
+       "to": {
+        "area": "board",
+        "row": 0,
+        "col": 0
+       },
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.move",
+       "uid": 1,
+       "to": {
+        "area": "board",
+        "row": 0,
+        "col": 0
+       },
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.equip",
+       "itemUid": 1,
+       "targetUid": 2
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.equip",
+       "targetUid": 2
+      },
+      "out": "bad field itemUid"
+     },
+     {
+      "msg": {
+       "t": "g.equip",
+       "itemUid": 1
+      },
+      "out": "bad field targetUid"
+     },
+     {
+      "msg": {
+       "t": "g.equip",
+       "itemUid": 1,
+       "targetUid": 2
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.equip",
+       "itemUid": 1,
+       "targetUid": 2,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.equip",
+       "itemUid": 1,
+       "targetUid": 2,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.equip",
+       "itemUid": 1,
+       "targetUid": 2,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.equip",
+       "itemUid": 1,
+       "targetUid": 2,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.equip",
+       "itemUid": 1,
+       "targetUid": 2,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "itemUid": 1,
+       "row": 0,
+       "col": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "row": 0,
+       "col": 0
+      },
+      "out": "bad field itemUid"
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "itemUid": 1,
+       "col": 0
+      },
+      "out": "bad field row"
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "itemUid": 1,
+       "row": 0
+      },
+      "out": "bad field col"
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "itemUid": 1,
+       "row": 0,
+       "col": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "itemUid": 1,
+       "row": 0,
+       "col": 0,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "itemUid": 1,
+       "row": 0,
+       "col": 0,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "itemUid": 1,
+       "row": 0,
+       "col": 0,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "itemUid": 1,
+       "row": 0,
+       "col": 0,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.art",
+       "itemUid": 1,
+       "row": 0,
+       "col": 0,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.destroy",
+       "uid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.destroy"
+      },
+      "out": "bad field uid"
+     },
+     {
+      "msg": {
+       "t": "g.destroy",
+       "uid": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.destroy",
+       "uid": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.destroy",
+       "uid": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.destroy",
+       "uid": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.destroy",
+       "uid": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.unequip",
+       "itemUid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.unequip"
+      },
+      "out": "bad field itemUid"
+     },
+     {
+      "msg": {
+       "t": "g.unequip",
+       "itemUid": 1,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.unequip",
+       "itemUid": 1,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.unequip",
+       "itemUid": 1,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.unequip",
+       "itemUid": 1,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.unequip",
+       "itemUid": 1,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.reward",
+       "idx": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.reward"
+      },
+      "out": "bad field idx"
+     },
+     {
+      "msg": {
+       "t": "g.reward",
+       "idx": 0,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.reward",
+       "idx": 0,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.reward",
+       "idx": 0,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.reward",
+       "idx": 0,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.reward",
+       "idx": 0,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.choice",
+       "idx": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.choice"
+      },
+      "out": "bad field idx"
+     },
+     {
+      "msg": {
+       "t": "g.choice",
+       "idx": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.choice",
+       "idx": 0,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.choice",
+       "idx": 0,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.choice",
+       "idx": 0,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.choice",
+       "idx": 0,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.choice",
+       "idx": 0,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0
+      },
+      "out": "bad field offerId"
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "seq": 0,
+       "idx": 0
+      },
+      "out": "bad field pluginId"
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "pluginId": "p",
+       "idx": 0
+      },
+      "out": "bad field seq"
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0
+      },
+      "out": "bad field idx"
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.offer",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0
+      },
+      "out": "bad field offerId"
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "seq": 0,
+       "idx": 0
+      },
+      "out": "bad field pluginId"
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "pluginId": "p",
+       "idx": 0
+      },
+      "out": "bad field seq"
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0
+      },
+      "out": "bad field idx"
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.offerRefresh",
+       "offerId": "o",
+       "pluginId": "p",
+       "seq": 0,
+       "idx": 0,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.ready",
+       "ready": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.ready"
+      },
+      "out": "bad field ready"
+     },
+     {
+      "msg": {
+       "t": "g.ready",
+       "ready": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.ready",
+       "ready": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.ready",
+       "ready": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.ready",
+       "ready": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.ready",
+       "ready": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.emote",
+       "id": "autochess_battle_happy"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.emote"
+      },
+      "out": "bad field id"
+     },
+     {
+      "msg": {
+       "t": "g.emote",
+       "id": "autochess_battle_happy",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.emote",
+       "id": "autochess_battle_happy",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.emote",
+       "id": "autochess_battle_happy",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.emote",
+       "id": "autochess_battle_happy",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.emote",
+       "id": "autochess_battle_happy",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.watch",
+       "fieldId": "f"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.watch"
+      },
+      "out": "bad field fieldId"
+     },
+     {
+      "msg": {
+       "t": "g.watch",
+       "fieldId": "f"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.watch",
+       "fieldId": "f",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.watch",
+       "fieldId": "f",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.watch",
+       "fieldId": "f",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.watch",
+       "fieldId": "f",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.watch",
+       "fieldId": "f",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.autoplay",
+       "on": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.autoplay"
+      },
+      "out": "bad field on"
+     },
+     {
+      "msg": {
+       "t": "g.autoplay",
+       "on": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.autoplay",
+       "on": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.autoplay",
+       "on": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.autoplay",
+       "on": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.autoplay",
+       "on": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.pause",
+       "on": true
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.pause"
+      },
+      "out": "bad field on"
+     },
+     {
+      "msg": {
+       "t": "g.pause",
+       "on": true,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.pause",
+       "on": true,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.pause",
+       "on": true,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.pause",
+       "on": true,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.pause",
+       "on": true,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.unitStats"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.unitStats"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.unitStats",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.unitStats",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.unitStats",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.unitStats",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.unitStats",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.leave"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.leave",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.leave",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.leave",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.leave",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.leave",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.test"
+      },
+      "out": "bad field cmd"
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "g.test",
+       "cmd": "funds",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": "bad field battleId"
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "killed": 0,
+       "total": 0
+      },
+      "out": "bad field gt"
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "total": 0
+      },
+      "out": "bad field killed"
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0
+      },
+      "out": "bad field total"
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0,
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0,
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0,
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0,
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "b.progress",
+       "battleId": "b",
+       "gt": 0,
+       "killed": 0,
+       "total": 0,
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.result",
+       "battleId": "b",
+       "result": {
+        "reason": "cleared",
+        "time": 1,
+        "perPlayer": {
+         "p1": {
+          "killed": 0,
+          "total": 0,
+          "perfect": false,
+          "leaked": [],
+          "layerGains": {},
+          "unitsEnd": []
+         }
+        }
+       }
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.result",
+       "result": {
+        "reason": "cleared",
+        "time": 1,
+        "perPlayer": {
+         "p1": {
+          "killed": 0,
+          "total": 0,
+          "perfect": false,
+          "leaked": [],
+          "layerGains": {},
+          "unitsEnd": []
+         }
+        }
+       }
+      },
+      "out": "bad field battleId"
+     },
+     {
+      "msg": {
+       "t": "b.result",
+       "battleId": "b"
+      },
+      "out": "bad field result"
+     },
+     {
+      "msg": {
+       "t": "b.result",
+       "battleId": "b",
+       "result": {
+        "reason": "cleared",
+        "time": 1,
+        "perPlayer": {
+         "p1": {
+          "killed": 0,
+          "total": 0,
+          "perfect": false,
+          "leaked": [],
+          "layerGains": {},
+          "unitsEnd": []
+         }
+        }
+       }
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.result",
+       "battleId": "b",
+       "result": {
+        "reason": "cleared",
+        "time": 1,
+        "perPlayer": {
+         "p1": {
+          "killed": 0,
+          "total": 0,
+          "perfect": false,
+          "leaked": [],
+          "layerGains": {},
+          "unitsEnd": []
+         }
+        }
+       },
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.result",
+       "battleId": "b",
+       "result": {
+        "reason": "cleared",
+        "time": 1,
+        "perPlayer": {
+         "p1": {
+          "killed": 0,
+          "total": 0,
+          "perfect": false,
+          "leaked": [],
+          "layerGains": {},
+          "unitsEnd": []
+         }
+        }
+       },
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "b.result",
+       "battleId": "b",
+       "result": {
+        "reason": "cleared",
+        "time": 1,
+        "perPlayer": {
+         "p1": {
+          "killed": 0,
+          "total": 0,
+          "perfect": false,
+          "leaked": [],
+          "layerGains": {},
+          "unitsEnd": []
+         }
+        }
+       },
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "b.result",
+       "battleId": "b",
+       "result": {
+        "reason": "cleared",
+        "time": 1,
+        "perPlayer": {
+         "p1": {
+          "killed": 0,
+          "total": 0,
+          "perfect": false,
+          "leaked": [],
+          "layerGains": {},
+          "unitsEnd": []
+         }
+        }
+       },
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "b.result",
+       "battleId": "b",
+       "result": {
+        "reason": "cleared",
+        "time": 1,
+        "perPlayer": {
+         "p1": {
+          "killed": 0,
+          "total": 0,
+          "perfect": false,
+          "leaked": [],
+          "layerGains": {},
+          "unitsEnd": []
+         }
+        }
+       },
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.rehearsalResult",
+       "taskId": "t"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.rehearsalResult"
+      },
+      "out": "bad field taskId"
+     },
+     {
+      "msg": {
+       "t": "b.rehearsalResult",
+       "taskId": "t"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.rehearsalResult",
+       "taskId": "t"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.rehearsalResult",
+       "taskId": "t",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "b.rehearsalResult",
+       "taskId": "t",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "b.rehearsalResult",
+       "taskId": "t",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "b.rehearsalResult",
+       "taskId": "t",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "b.rehearsalResult",
+       "taskId": "t",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "state.resync"
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "state.resync",
+       "rid": 1
+      },
+      "out": null
+     },
+     {
+      "msg": {
+       "t": "state.resync",
+       "rid": -1
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "state.resync",
+       "rid": 2147483649
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "state.resync",
+       "rid": 1.5
+      },
+      "out": "bad rid"
+     },
+     {
+      "msg": {
+       "t": "state.resync",
+       "zz": 1
+      },
+      "out": null
+     },
+     {
+      "msg": null,
+      "out": "not an object"
+     },
+     {
+      "msg": "x",
+      "out": "not an object"
+     },
+     {
+      "msg": [],
+      "out": "not an object"
+     },
+     {
+      "msg": {},
+      "out": "unknown type undefined"
+     },
+     {
+      "msg": {
+       "t": "nope"
+      },
+      "out": "unknown type nope"
+     },
+     {
+      "msg": {
+       "t": 5
+      },
+      "out": "unknown type 5"
+     },
+     {
+      "msg": {
+       "t": "ping",
+       "c": "x"
+      },
+      "out": "bad field c"
+     }
+    ]
+   },
+   "outs": {
+    "C2S": "[{\"fields\":[\"name\",\"token\",\"version\",\"noReplace\",\"claimAt\",\"delta\"],\"optional\":[\"token\",\"version\",\"noReplace\",\"claimAt\",\"delta\"],\"type\":\"hello\"},{\"fields\":[\"c\"],\"optional\":[],\"type\":\"ping\"},{\"fields\":[\"mode\",\"difficulty\",\"test\",\"dev\",\"version\",\"soloUnlimited\",\"modeId\",\"plugins\"],\"optional\":[\"test\",\"dev\",\"difficulty\",\"version\",\"soloUnlimited\",\"modeId\",\"plugins\"],\"type\":\"room.create\"},{\"fields\":[\"testAck\",\"code\"],\"optional\":[\"testAck\"],\"type\":\"room.join\"},{\"fields\":[\"enabled\"],\"optional\":[],\"type\":\"p2p.enable\"},{\"fields\":[\"epoch\",\"to\",\"description\",\"candidate\"],\"optional\":[\"description\",\"candidate\"],\"type\":\"p2p.signal\"},{\"fields\":[\"epoch\",\"ready\",\"seq\"],\"optional\":[],\"type\":\"p2p.ready\"},{\"fields\":[],\"optional\":[],\"type\":\"room.leave\"},{\"fields\":[\"ready\"],\"optional\":[],\"type\":\"room.ready\"},{\"fields\":[\"difficulty\"],\"optional\":[],\"type\":\"room.setDifficulty\"},{\"fields\":[\"on\"],\"optional\":[],\"type\":\"room.setAiPicksLast\"},{\"fields\":[\"on\"],\"optional\":[],\"type\":\"room.setSoloUnlimited\"},{\"fields\":[\"on\"],\"optional\":[],\"type\":\"room.setAiTakeover\"},{\"fields\":[\"botId\"],\"optional\":[],\"type\":\"room.aiRequest\"},{\"fields\":[\"voteId\",\"approve\"],\"optional\":[],\"type\":\"room.aiVote\"},{\"fields\":[],\"optional\":[],\"type\":\"room.addBot\"},{\"fields\":[\"seat\"],\"optional\":[],\"type\":\"room.removeBot\"},{\"fields\":[\"seat\",\"playerId\"],\"optional\":[],\"type\":\"room.kick\"},{\"fields\":[],\"optional\":[],\"type\":\"room.start\"},{\"fields\":[\"setupRevision\"],\"optional\":[],\"type\":\"room.rerollSetup\"},{\"fields\":[\"voteId\"],\"optional\":[],\"type\":\"room.cancelReroll\"},{\"fields\":[\"version\"],\"optional\":[],\"type\":\"room.proposeVersion\"},{\"fields\":[\"voteId\",\"agree\"],\"optional\":[],\"type\":\"room.versionVote\"},{\"fields\":[\"voteId\"],\"optional\":[],\"type\":\"room.cancelVersionVote\"},{\"fields\":[\"entries\",\"ops\"],\"optional\":[\"ops\"],\"type\":\"room.loadout\"},{\"fields\":[\"skins\"],\"optional\":[],\"type\":\"room.skins\"},{\"fields\":[\"charId\"],\"optional\":[],\"type\":\"room.card\"},{\"fields\":[\"notOwned\"],\"optional\":[],\"type\":\"room.ownership\"},{\"fields\":[\"picks\"],\"optional\":[],\"type\":\"room.diy\"},{\"fields\":[\"testAck\",\"code\"],\"optional\":[\"testAck\"],\"type\":\"room.spectate\"},{\"fields\":[\"playerId\"],\"optional\":[],\"type\":\"room.removeSpectator\"},{\"fields\":[\"plugins\"],\"optional\":[],\"type\":\"room.setPlugins\"},{\"fields\":[\"version\",\"plugins\"],\"optional\":[\"version\",\"plugins\"],\"type\":\"plugins.preview\"},{\"fields\":[\"modeId\"],\"optional\":[],\"type\":\"room.setMode\"},{\"fields\":[\"cs\",\"accept\"],\"optional\":[],\"type\":\"room.consent\"},{\"fields\":[\"cs\",\"ok\"],\"optional\":[\"ok\"],\"type\":\"room.contentReady\"},{\"fields\":[\"idx\",\"setupRevision\"],\"optional\":[],\"type\":\"g.bondGroup\"},{\"fields\":[\"setupRevision\"],\"optional\":[\"setupRevision\"],\"type\":\"g.infoReady\"},{\"fields\":[\"voteId\",\"agree\"],\"optional\":[],\"type\":\"g.rerollVote\"},{\"fields\":[\"bandId\"],\"optional\":[],\"type\":\"g.band\"},{\"fields\":[\"slots\"],\"optional\":[],\"type\":\"g.diyBring\"},{\"fields\":[\"effectId\",\"target\"],\"optional\":[],\"type\":\"g.command\"},{\"fields\":[\"choiceId\",\"idx\"],\"optional\":[],\"type\":\"g.commandChoice\"},{\"fields\":[],\"optional\":[],\"type\":\"g.bandSkip\"},{\"fields\":[\"bandId\"],\"optional\":[\"bandId\"],\"type\":\"g.bandFocus\"},{\"fields\":[\"slot\"],\"optional\":[],\"type\":\"g.buy\"},{\"fields\":[],\"optional\":[],\"type\":\"g.refresh\"},{\"fields\":[],\"optional\":[],\"type\":\"g.freeze\"},{\"fields\":[],\"optional\":[],\"type\":\"g.levelUp\"},{\"fields\":[\"uid\"],\"optional\":[],\"type\":\"g.sell\"},{\"fields\":[\"uid\",\"to\",\"dir\"],\"optional\":[\"dir\"],\"type\":\"g.move\"},{\"fields\":[\"itemUid\",\"targetUid\",\"replaceUid\"],\"optional\":[\"replaceUid\"],\"type\":\"g.equip\"},{\"fields\":[\"itemUid\",\"row\",\"col\",\"dir\"],\"optional\":[\"dir\"],\"type\":\"g.art\"},{\"fields\":[\"uid\"],\"optional\":[],\"type\":\"g.destroy\"},{\"fields\":[\"itemUid\"],\"optional\":[],\"type\":\"g.unequip\"},{\"fields\":[\"idx\"],\"optional\":[],\"type\":\"g.reward\"},{\"fields\":[\"idx\",\"choiceId\"],\"optional\":[\"choiceId\"],\"type\":\"g.choice\"},{\"fields\":[\"offerId\",\"pluginId\",\"seq\",\"cardId\",\"idx\"],\"optional\":[],\"type\":\"g.offer\"},{\"fields\":[\"offerId\",\"pluginId\",\"seq\",\"cardId\",\"idx\"],\"optional\":[],\"type\":\"g.offerRefresh\"},{\"fields\":[\"ready\"],\"optional\":[],\"type\":\"g.ready\"},{\"fields\":[\"id\"],\"optional\":[],\"type\":\"g.emote\"},{\"fields\":[\"fieldId\",\"playerId\"],\"optional\":[\"playerId\"],\"type\":\"g.watch\"},{\"fields\":[\"open\"],\"optional\":[],\"type\":\"g.peek\"},{\"fields\":[\"on\"],\"optional\":[],\"type\":\"g.autoplay\"},{\"fields\":[\"on\"],\"optional\":[],\"type\":\"g.pause\"},{\"fields\":[\"seq\"],\"optional\":[\"seq\"],\"type\":\"g.unitStats\"},{\"fields\":[],\"optional\":[],\"type\":\"g.leave\"},{\"fields\":[\"cmd\",\"args\"],\"optional\":[\"args\"],\"type\":\"g.test\"},{\"fields\":[\"battleId\",\"gt\",\"killed\",\"total\",\"resolved\",\"leaks\",\"bossDmg\",\"by\",\"done\",\"left\",\"leaksBy\",\"ops\"],\"optional\":[\"resolved\",\"leaks\",\"bossDmg\",\"by\",\"done\",\"left\",\"leaksBy\",\"ops\"],\"type\":\"b.progress\"},{\"fields\":[\"battleId\",\"result\",\"cs\"],\"optional\":[\"cs\"],\"type\":\"b.result\"},{\"fields\":[\"taskId\",\"choice\",\"error\"],\"optional\":[\"choice\",\"error\"],\"type\":\"b.rehearsalResult\"},{\"fields\":[],\"optional\":[],\"type\":\"state.resync\"}]",
+    "S2C": "[\"welcome\",\"ok\",\"error\",\"pong\",\"p2p.config\",\"p2p.signal\",\"p2p.frame\",\"room.state\",\"room.closed\",\"m.public\",\"m.private\",\"m.field\",\"m.toast\",\"m.ticker\",\"m.emote\",\"m.result\",\"m.layer\",\"m.unitStats\",\"m.peek\",\"b.start\",\"b.pool\",\"b.end\",\"b.rehearsal\",\"b.rehearsalCancel\",\"b.snap\",\"b.ev\"]",
+    "EV": "{\"ATK\":\"atk\",\"BOUNTY\":\"bounty\",\"CAST\":\"cast\",\"DEPLOY\":\"deploy\",\"DIE\":\"die\",\"DMG\":\"dmg\",\"ENGAGE\":\"engage\",\"FX\":\"fx\",\"HEAL\":\"heal\",\"LAYER\":\"layer\",\"LEAK\":\"leak\",\"RATE\":\"rate\",\"RESOURCE\":\"resource\",\"SKILL\":\"skill\",\"SPAWN\":\"spawn\",\"STATUS\":\"status\"}",
+    "cases": "[{\"msg\":{\"name\":\"A\",\"t\":\"hello\"},\"out\":null},{\"msg\":{\"t\":\"hello\"},\"out\":\"bad field name\"},{\"msg\":{\"name\":\"A\",\"t\":\"hello\"},\"out\":null},{\"msg\":{\"name\":\"A\",\"t\":\"hello\"},\"out\":null},{\"msg\":{\"name\":\"A\",\"t\":\"hello\"},\"out\":null},{\"msg\":{\"name\":\"A\",\"t\":\"hello\"},\"out\":null},{\"msg\":{\"name\":\"A\",\"t\":\"hello\"},\"out\":null},{\"msg\":{\"name\":\"A\",\"rid\":0x3ff0000000000000,\"t\":\"hello\"},\"out\":null},{\"msg\":{\"name\":\"A\",\"rid\":0xbff0000000000000,\"t\":\"hello\"},\"out\":\"bad rid\"},{\"msg\":{\"name\":\"A\",\"rid\":0x41e0000000200000,\"t\":\"hello\"},\"out\":\"bad rid\"},{\"msg\":{\"name\":\"A\",\"rid\":0x3ff8000000000000,\"t\":\"hello\"},\"out\":\"bad rid\"},{\"msg\":{\"name\":\"A\",\"t\":\"hello\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"c\":0x3ff0000000000000,\"t\":\"ping\"},\"out\":null},{\"msg\":{\"t\":\"ping\"},\"out\":\"bad field c\"},{\"msg\":{\"c\":0x3ff0000000000000,\"rid\":0x3ff0000000000000,\"t\":\"ping\"},\"out\":null},{\"msg\":{\"c\":0x3ff0000000000000,\"rid\":0xbff0000000000000,\"t\":\"ping\"},\"out\":\"bad rid\"},{\"msg\":{\"c\":0x3ff0000000000000,\"rid\":0x41e0000000200000,\"t\":\"ping\"},\"out\":\"bad rid\"},{\"msg\":{\"c\":0x3ff0000000000000,\"rid\":0x3ff8000000000000,\"t\":\"ping\"},\"out\":\"bad rid\"},{\"msg\":{\"c\":0x3ff0000000000000,\"t\":\"ping\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"t\":\"room.create\"},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"t\":\"room.create\"},\"out\":\"bad field mode\"},{\"msg\":{\"mode\":\"solo\",\"t\":\"room.create\"},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"t\":\"room.create\"},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"t\":\"room.create\"},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"t\":\"room.create\"},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"t\":\"room.create\"},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"t\":\"room.create\"},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"t\":\"room.create\"},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"rid\":0x3ff0000000000000,\"t\":\"room.create\"},\"out\":null},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"rid\":0xbff0000000000000,\"t\":\"room.create\"},\"out\":\"bad rid\"},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"rid\":0x41e0000000200000,\"t\":\"room.create\"},\"out\":\"bad rid\"},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"rid\":0x3ff8000000000000,\"t\":\"room.create\"},\"out\":\"bad rid\"},{\"msg\":{\"difficulty\":\"NORMAL\",\"mode\":\"solo\",\"t\":\"room.create\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"code\":\"ABCD\",\"t\":\"room.join\"},\"out\":null},{\"msg\":{\"code\":\"ABCD\",\"t\":\"room.join\"},\"out\":null},{\"msg\":{\"t\":\"room.join\"},\"out\":\"bad field code\"},{\"msg\":{\"code\":\"ABCD\",\"rid\":0x3ff0000000000000,\"t\":\"room.join\"},\"out\":null},{\"msg\":{\"code\":\"ABCD\",\"rid\":0xbff0000000000000,\"t\":\"room.join\"},\"out\":\"bad rid\"},{\"msg\":{\"code\":\"ABCD\",\"rid\":0x41e0000000200000,\"t\":\"room.join\"},\"out\":\"bad rid\"},{\"msg\":{\"code\":\"ABCD\",\"rid\":0x3ff8000000000000,\"t\":\"room.join\"},\"out\":\"bad rid\"},{\"msg\":{\"code\":\"ABCD\",\"t\":\"room.join\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"room.leave\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"room.leave\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"room.leave\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"room.leave\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"room.leave\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"room.leave\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"ready\":true,\"t\":\"room.ready\"},\"out\":null},{\"msg\":{\"t\":\"room.ready\"},\"out\":\"bad field ready\"},{\"msg\":{\"ready\":true,\"rid\":0x3ff0000000000000,\"t\":\"room.ready\"},\"out\":null},{\"msg\":{\"ready\":true,\"rid\":0xbff0000000000000,\"t\":\"room.ready\"},\"out\":\"bad rid\"},{\"msg\":{\"ready\":true,\"rid\":0x41e0000000200000,\"t\":\"room.ready\"},\"out\":\"bad rid\"},{\"msg\":{\"ready\":true,\"rid\":0x3ff8000000000000,\"t\":\"room.ready\"},\"out\":\"bad rid\"},{\"msg\":{\"ready\":true,\"t\":\"room.ready\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"difficulty\":\"HARD\",\"t\":\"room.setDifficulty\"},\"out\":null},{\"msg\":{\"t\":\"room.setDifficulty\"},\"out\":\"bad field difficulty\"},{\"msg\":{\"difficulty\":\"HARD\",\"rid\":0x3ff0000000000000,\"t\":\"room.setDifficulty\"},\"out\":null},{\"msg\":{\"difficulty\":\"HARD\",\"rid\":0xbff0000000000000,\"t\":\"room.setDifficulty\"},\"out\":\"bad rid\"},{\"msg\":{\"difficulty\":\"HARD\",\"rid\":0x41e0000000200000,\"t\":\"room.setDifficulty\"},\"out\":\"bad rid\"},{\"msg\":{\"difficulty\":\"HARD\",\"rid\":0x3ff8000000000000,\"t\":\"room.setDifficulty\"},\"out\":\"bad rid\"},{\"msg\":{\"difficulty\":\"HARD\",\"t\":\"room.setDifficulty\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"on\":true,\"t\":\"room.setAiPicksLast\"},\"out\":null},{\"msg\":{\"t\":\"room.setAiPicksLast\"},\"out\":\"bad field on\"},{\"msg\":{\"on\":true,\"rid\":0x3ff0000000000000,\"t\":\"room.setAiPicksLast\"},\"out\":null},{\"msg\":{\"on\":true,\"rid\":0xbff0000000000000,\"t\":\"room.setAiPicksLast\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x41e0000000200000,\"t\":\"room.setAiPicksLast\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x3ff8000000000000,\"t\":\"room.setAiPicksLast\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"t\":\"room.setAiPicksLast\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"on\":true,\"t\":\"room.setSoloUnlimited\"},\"out\":null},{\"msg\":{\"t\":\"room.setSoloUnlimited\"},\"out\":\"bad field on\"},{\"msg\":{\"on\":true,\"rid\":0x3ff0000000000000,\"t\":\"room.setSoloUnlimited\"},\"out\":null},{\"msg\":{\"on\":true,\"rid\":0xbff0000000000000,\"t\":\"room.setSoloUnlimited\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x41e0000000200000,\"t\":\"room.setSoloUnlimited\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x3ff8000000000000,\"t\":\"room.setSoloUnlimited\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"t\":\"room.setSoloUnlimited\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"on\":true,\"t\":\"room.setAiTakeover\"},\"out\":null},{\"msg\":{\"t\":\"room.setAiTakeover\"},\"out\":\"bad field on\"},{\"msg\":{\"on\":true,\"rid\":0x3ff0000000000000,\"t\":\"room.setAiTakeover\"},\"out\":null},{\"msg\":{\"on\":true,\"rid\":0xbff0000000000000,\"t\":\"room.setAiTakeover\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x41e0000000200000,\"t\":\"room.setAiTakeover\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x3ff8000000000000,\"t\":\"room.setAiTakeover\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"t\":\"room.setAiTakeover\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"botId\":\"b\",\"t\":\"room.aiRequest\"},\"out\":null},{\"msg\":{\"t\":\"room.aiRequest\"},\"out\":\"bad field botId\"},{\"msg\":{\"botId\":\"b\",\"rid\":0x3ff0000000000000,\"t\":\"room.aiRequest\"},\"out\":null},{\"msg\":{\"botId\":\"b\",\"rid\":0xbff0000000000000,\"t\":\"room.aiRequest\"},\"out\":\"bad rid\"},{\"msg\":{\"botId\":\"b\",\"rid\":0x41e0000000200000,\"t\":\"room.aiRequest\"},\"out\":\"bad rid\"},{\"msg\":{\"botId\":\"b\",\"rid\":0x3ff8000000000000,\"t\":\"room.aiRequest\"},\"out\":\"bad rid\"},{\"msg\":{\"botId\":\"b\",\"t\":\"room.aiRequest\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"approve\":true,\"t\":\"room.aiVote\",\"voteId\":\"v\"},\"out\":null},{\"msg\":{\"approve\":true,\"t\":\"room.aiVote\"},\"out\":\"bad field voteId\"},{\"msg\":{\"t\":\"room.aiVote\",\"voteId\":\"v\"},\"out\":\"bad field approve\"},{\"msg\":{\"approve\":true,\"rid\":0x3ff0000000000000,\"t\":\"room.aiVote\",\"voteId\":\"v\"},\"out\":null},{\"msg\":{\"approve\":true,\"rid\":0xbff0000000000000,\"t\":\"room.aiVote\",\"voteId\":\"v\"},\"out\":\"bad rid\"},{\"msg\":{\"approve\":true,\"rid\":0x41e0000000200000,\"t\":\"room.aiVote\",\"voteId\":\"v\"},\"out\":\"bad rid\"},{\"msg\":{\"approve\":true,\"rid\":0x3ff8000000000000,\"t\":\"room.aiVote\",\"voteId\":\"v\"},\"out\":\"bad rid\"},{\"msg\":{\"approve\":true,\"t\":\"room.aiVote\",\"voteId\":\"v\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"enabled\":true,\"t\":\"p2p.enable\"},\"out\":null},{\"msg\":{\"t\":\"p2p.enable\"},\"out\":\"bad field enabled\"},{\"msg\":{\"enabled\":true,\"rid\":0x3ff0000000000000,\"t\":\"p2p.enable\"},\"out\":null},{\"msg\":{\"enabled\":true,\"rid\":0xbff0000000000000,\"t\":\"p2p.enable\"},\"out\":\"bad rid\"},{\"msg\":{\"enabled\":true,\"rid\":0x41e0000000200000,\"t\":\"p2p.enable\"},\"out\":\"bad rid\"},{\"msg\":{\"enabled\":true,\"rid\":0x3ff8000000000000,\"t\":\"p2p.enable\"},\"out\":\"bad rid\"},{\"msg\":{\"enabled\":true,\"t\":\"p2p.enable\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"candidate\":{\"candidate\":\"c\",\"sdpMLineIndex\":null,\"sdpMid\":null},\"epoch\":\"e\",\"t\":\"p2p.signal\",\"to\":\"p\"},\"out\":null},{\"msg\":{\"candidate\":{\"candidate\":\"c\",\"sdpMLineIndex\":null,\"sdpMid\":null},\"t\":\"p2p.signal\",\"to\":\"p\"},\"out\":\"bad field epoch\"},{\"msg\":{\"candidate\":{\"candidate\":\"c\",\"sdpMLineIndex\":null,\"sdpMid\":null},\"epoch\":\"e\",\"t\":\"p2p.signal\"},\"out\":\"bad field to\"},{\"msg\":{\"candidate\":{\"candidate\":\"c\",\"sdpMLineIndex\":null,\"sdpMid\":null},\"epoch\":\"e\",\"t\":\"p2p.signal\",\"to\":\"p\"},\"out\":null},{\"msg\":{\"epoch\":\"e\",\"t\":\"p2p.signal\",\"to\":\"p\"},\"out\":\"exactly one signal required\"},{\"msg\":{\"candidate\":{\"candidate\":\"c\",\"sdpMLineIndex\":null,\"sdpMid\":null},\"epoch\":\"e\",\"rid\":0x3ff0000000000000,\"t\":\"p2p.signal\",\"to\":\"p\"},\"out\":null},{\"msg\":{\"candidate\":{\"candidate\":\"c\",\"sdpMLineIndex\":null,\"sdpMid\":null},\"epoch\":\"e\",\"rid\":0xbff0000000000000,\"t\":\"p2p.signal\",\"to\":\"p\"},\"out\":\"bad rid\"},{\"msg\":{\"candidate\":{\"candidate\":\"c\",\"sdpMLineIndex\":null,\"sdpMid\":null},\"epoch\":\"e\",\"rid\":0x41e0000000200000,\"t\":\"p2p.signal\",\"to\":\"p\"},\"out\":\"bad rid\"},{\"msg\":{\"candidate\":{\"candidate\":\"c\",\"sdpMLineIndex\":null,\"sdpMid\":null},\"epoch\":\"e\",\"rid\":0x3ff8000000000000,\"t\":\"p2p.signal\",\"to\":\"p\"},\"out\":\"bad rid\"},{\"msg\":{\"candidate\":{\"candidate\":\"c\",\"sdpMLineIndex\":null,\"sdpMid\":null},\"epoch\":\"e\",\"t\":\"p2p.signal\",\"to\":\"p\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"epoch\":\"e\",\"ready\":true,\"seq\":0x3ff0000000000000,\"t\":\"p2p.ready\"},\"out\":null},{\"msg\":{\"ready\":true,\"seq\":0x3ff0000000000000,\"t\":\"p2p.ready\"},\"out\":\"bad field epoch\"},{\"msg\":{\"epoch\":\"e\",\"seq\":0x3ff0000000000000,\"t\":\"p2p.ready\"},\"out\":\"bad field ready\"},{\"msg\":{\"epoch\":\"e\",\"ready\":true,\"t\":\"p2p.ready\"},\"out\":\"bad field seq\"},{\"msg\":{\"epoch\":\"e\",\"ready\":true,\"rid\":0x3ff0000000000000,\"seq\":0x3ff0000000000000,\"t\":\"p2p.ready\"},\"out\":null},{\"msg\":{\"epoch\":\"e\",\"ready\":true,\"rid\":0xbff0000000000000,\"seq\":0x3ff0000000000000,\"t\":\"p2p.ready\"},\"out\":\"bad rid\"},{\"msg\":{\"epoch\":\"e\",\"ready\":true,\"rid\":0x41e0000000200000,\"seq\":0x3ff0000000000000,\"t\":\"p2p.ready\"},\"out\":\"bad rid\"},{\"msg\":{\"epoch\":\"e\",\"ready\":true,\"rid\":0x3ff8000000000000,\"seq\":0x3ff0000000000000,\"t\":\"p2p.ready\"},\"out\":\"bad rid\"},{\"msg\":{\"epoch\":\"e\",\"ready\":true,\"seq\":0x3ff0000000000000,\"t\":\"p2p.ready\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"room.proposeVersion\",\"version\":\"act2autochess\"},\"out\":null},{\"msg\":{\"t\":\"room.proposeVersion\"},\"out\":\"bad field version\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"room.proposeVersion\",\"version\":\"act2autochess\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"room.proposeVersion\",\"version\":\"act2autochess\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"room.proposeVersion\",\"version\":\"act2autochess\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"room.proposeVersion\",\"version\":\"act2autochess\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"room.proposeVersion\",\"version\":\"act2autochess\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"agree\":true,\"t\":\"room.versionVote\",\"voteId\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"agree\":true,\"t\":\"room.versionVote\"},\"out\":\"bad field voteId\"},{\"msg\":{\"t\":\"room.versionVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad field agree\"},{\"msg\":{\"agree\":true,\"rid\":0x3ff0000000000000,\"t\":\"room.versionVote\",\"voteId\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"agree\":true,\"rid\":0xbff0000000000000,\"t\":\"room.versionVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"agree\":true,\"rid\":0x41e0000000200000,\"t\":\"room.versionVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"agree\":true,\"rid\":0x3ff8000000000000,\"t\":\"room.versionVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"agree\":true,\"t\":\"room.versionVote\",\"voteId\":0x3ff0000000000000,\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"room.cancelVersionVote\",\"voteId\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"room.cancelVersionVote\"},\"out\":\"bad field voteId\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"room.cancelVersionVote\",\"voteId\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"room.cancelVersionVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"room.cancelVersionVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"room.cancelVersionVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"room.cancelVersionVote\",\"voteId\":0x3ff0000000000000,\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"room.addBot\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"room.addBot\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"room.addBot\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"room.addBot\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"room.addBot\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"room.addBot\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"seat\":0x3ff0000000000000,\"t\":\"room.removeBot\"},\"out\":null},{\"msg\":{\"t\":\"room.removeBot\"},\"out\":\"bad field seat\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"seat\":0x3ff0000000000000,\"t\":\"room.removeBot\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"seat\":0x3ff0000000000000,\"t\":\"room.removeBot\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"seat\":0x3ff0000000000000,\"t\":\"room.removeBot\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"seat\":0x3ff0000000000000,\"t\":\"room.removeBot\"},\"out\":\"bad rid\"},{\"msg\":{\"seat\":0x3ff0000000000000,\"t\":\"room.removeBot\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"playerId\":\"p\",\"seat\":0x3ff0000000000000,\"t\":\"room.kick\"},\"out\":null},{\"msg\":{\"playerId\":\"p\",\"t\":\"room.kick\"},\"out\":\"bad field seat\"},{\"msg\":{\"seat\":0x3ff0000000000000,\"t\":\"room.kick\"},\"out\":\"bad field playerId\"},{\"msg\":{\"playerId\":\"p\",\"rid\":0x3ff0000000000000,\"seat\":0x3ff0000000000000,\"t\":\"room.kick\"},\"out\":null},{\"msg\":{\"playerId\":\"p\",\"rid\":0xbff0000000000000,\"seat\":0x3ff0000000000000,\"t\":\"room.kick\"},\"out\":\"bad rid\"},{\"msg\":{\"playerId\":\"p\",\"rid\":0x41e0000000200000,\"seat\":0x3ff0000000000000,\"t\":\"room.kick\"},\"out\":\"bad rid\"},{\"msg\":{\"playerId\":\"p\",\"rid\":0x3ff8000000000000,\"seat\":0x3ff0000000000000,\"t\":\"room.kick\"},\"out\":\"bad rid\"},{\"msg\":{\"playerId\":\"p\",\"seat\":0x3ff0000000000000,\"t\":\"room.kick\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"room.start\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"room.start\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"room.start\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"room.start\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"room.start\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"room.start\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"setupRevision\":0x3ff0000000000000,\"t\":\"room.rerollSetup\"},\"out\":null},{\"msg\":{\"t\":\"room.rerollSetup\"},\"out\":\"bad field setupRevision\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"setupRevision\":0x3ff0000000000000,\"t\":\"room.rerollSetup\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"setupRevision\":0x3ff0000000000000,\"t\":\"room.rerollSetup\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"setupRevision\":0x3ff0000000000000,\"t\":\"room.rerollSetup\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"setupRevision\":0x3ff0000000000000,\"t\":\"room.rerollSetup\"},\"out\":\"bad rid\"},{\"msg\":{\"setupRevision\":0x3ff0000000000000,\"t\":\"room.rerollSetup\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"room.cancelReroll\",\"voteId\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"room.cancelReroll\"},\"out\":\"bad field voteId\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"room.cancelReroll\",\"voteId\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"room.cancelReroll\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"room.cancelReroll\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"room.cancelReroll\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"room.cancelReroll\",\"voteId\":0x3ff0000000000000,\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"entries\":{},\"t\":\"room.loadout\"},\"out\":null},{\"msg\":{\"t\":\"room.loadout\"},\"out\":\"bad field entries\"},{\"msg\":{\"entries\":{},\"t\":\"room.loadout\"},\"out\":null},{\"msg\":{\"entries\":{},\"rid\":0x3ff0000000000000,\"t\":\"room.loadout\"},\"out\":null},{\"msg\":{\"entries\":{},\"rid\":0xbff0000000000000,\"t\":\"room.loadout\"},\"out\":\"bad rid\"},{\"msg\":{\"entries\":{},\"rid\":0x41e0000000200000,\"t\":\"room.loadout\"},\"out\":\"bad rid\"},{\"msg\":{\"entries\":{},\"rid\":0x3ff8000000000000,\"t\":\"room.loadout\"},\"out\":\"bad rid\"},{\"msg\":{\"entries\":{},\"t\":\"room.loadout\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"skins\":{\"char_1_a\":\"s\"},\"t\":\"room.skins\"},\"out\":null},{\"msg\":{\"t\":\"room.skins\"},\"out\":\"bad field skins\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"skins\":{\"char_1_a\":\"s\"},\"t\":\"room.skins\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"skins\":{\"char_1_a\":\"s\"},\"t\":\"room.skins\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"skins\":{\"char_1_a\":\"s\"},\"t\":\"room.skins\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"skins\":{\"char_1_a\":\"s\"},\"t\":\"room.skins\"},\"out\":\"bad rid\"},{\"msg\":{\"skins\":{\"char_1_a\":\"s\"},\"t\":\"room.skins\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"notOwned\":[],\"t\":\"room.ownership\"},\"out\":null},{\"msg\":{\"t\":\"room.ownership\"},\"out\":\"bad field notOwned\"},{\"msg\":{\"notOwned\":[],\"rid\":0x3ff0000000000000,\"t\":\"room.ownership\"},\"out\":null},{\"msg\":{\"notOwned\":[],\"rid\":0xbff0000000000000,\"t\":\"room.ownership\"},\"out\":\"bad rid\"},{\"msg\":{\"notOwned\":[],\"rid\":0x41e0000000200000,\"t\":\"room.ownership\"},\"out\":\"bad rid\"},{\"msg\":{\"notOwned\":[],\"rid\":0x3ff8000000000000,\"t\":\"room.ownership\"},\"out\":\"bad rid\"},{\"msg\":{\"notOwned\":[],\"t\":\"room.ownership\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"picks\":{},\"t\":\"room.diy\"},\"out\":null},{\"msg\":{\"t\":\"room.diy\"},\"out\":\"bad field picks\"},{\"msg\":{\"picks\":{},\"rid\":0x3ff0000000000000,\"t\":\"room.diy\"},\"out\":null},{\"msg\":{\"picks\":{},\"rid\":0xbff0000000000000,\"t\":\"room.diy\"},\"out\":\"bad rid\"},{\"msg\":{\"picks\":{},\"rid\":0x41e0000000200000,\"t\":\"room.diy\"},\"out\":\"bad rid\"},{\"msg\":{\"picks\":{},\"rid\":0x3ff8000000000000,\"t\":\"room.diy\"},\"out\":\"bad rid\"},{\"msg\":{\"picks\":{},\"t\":\"room.diy\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"charId\":\"char_1_a\",\"t\":\"room.card\"},\"out\":null},{\"msg\":{\"t\":\"room.card\"},\"out\":\"bad field charId\"},{\"msg\":{\"charId\":\"char_1_a\",\"rid\":0x3ff0000000000000,\"t\":\"room.card\"},\"out\":null},{\"msg\":{\"charId\":\"char_1_a\",\"rid\":0xbff0000000000000,\"t\":\"room.card\"},\"out\":\"bad rid\"},{\"msg\":{\"charId\":\"char_1_a\",\"rid\":0x41e0000000200000,\"t\":\"room.card\"},\"out\":\"bad rid\"},{\"msg\":{\"charId\":\"char_1_a\",\"rid\":0x3ff8000000000000,\"t\":\"room.card\"},\"out\":\"bad rid\"},{\"msg\":{\"charId\":\"char_1_a\",\"t\":\"room.card\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"code\":\"ABCD\",\"t\":\"room.spectate\"},\"out\":null},{\"msg\":{\"code\":\"ABCD\",\"t\":\"room.spectate\"},\"out\":null},{\"msg\":{\"t\":\"room.spectate\"},\"out\":\"bad field code\"},{\"msg\":{\"code\":\"ABCD\",\"rid\":0x3ff0000000000000,\"t\":\"room.spectate\"},\"out\":null},{\"msg\":{\"code\":\"ABCD\",\"rid\":0xbff0000000000000,\"t\":\"room.spectate\"},\"out\":\"bad rid\"},{\"msg\":{\"code\":\"ABCD\",\"rid\":0x41e0000000200000,\"t\":\"room.spectate\"},\"out\":\"bad rid\"},{\"msg\":{\"code\":\"ABCD\",\"rid\":0x3ff8000000000000,\"t\":\"room.spectate\"},\"out\":\"bad rid\"},{\"msg\":{\"code\":\"ABCD\",\"t\":\"room.spectate\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"playerId\":\"p\",\"t\":\"room.removeSpectator\"},\"out\":null},{\"msg\":{\"t\":\"room.removeSpectator\"},\"out\":\"bad field playerId\"},{\"msg\":{\"playerId\":\"p\",\"rid\":0x3ff0000000000000,\"t\":\"room.removeSpectator\"},\"out\":null},{\"msg\":{\"playerId\":\"p\",\"rid\":0xbff0000000000000,\"t\":\"room.removeSpectator\"},\"out\":\"bad rid\"},{\"msg\":{\"playerId\":\"p\",\"rid\":0x41e0000000200000,\"t\":\"room.removeSpectator\"},\"out\":\"bad rid\"},{\"msg\":{\"playerId\":\"p\",\"rid\":0x3ff8000000000000,\"t\":\"room.removeSpectator\"},\"out\":\"bad rid\"},{\"msg\":{\"playerId\":\"p\",\"t\":\"room.removeSpectator\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"plugins\":[{\"id\":\"abc\",\"settings\":{\"a\":0x3ff0000000000000}}],\"t\":\"room.setPlugins\"},\"out\":null},{\"msg\":{\"t\":\"room.setPlugins\"},\"out\":\"bad field plugins\"},{\"msg\":{\"plugins\":[{\"id\":\"abc\",\"settings\":{\"a\":0x3ff0000000000000}}],\"rid\":0x3ff0000000000000,\"t\":\"room.setPlugins\"},\"out\":null},{\"msg\":{\"plugins\":[{\"id\":\"abc\",\"settings\":{\"a\":0x3ff0000000000000}}],\"rid\":0xbff0000000000000,\"t\":\"room.setPlugins\"},\"out\":\"bad rid\"},{\"msg\":{\"plugins\":[{\"id\":\"abc\",\"settings\":{\"a\":0x3ff0000000000000}}],\"rid\":0x41e0000000200000,\"t\":\"room.setPlugins\"},\"out\":\"bad rid\"},{\"msg\":{\"plugins\":[{\"id\":\"abc\",\"settings\":{\"a\":0x3ff0000000000000}}],\"rid\":0x3ff8000000000000,\"t\":\"room.setPlugins\"},\"out\":\"bad rid\"},{\"msg\":{\"plugins\":[{\"id\":\"abc\",\"settings\":{\"a\":0x3ff0000000000000}}],\"t\":\"room.setPlugins\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"modeId\":\"m\",\"t\":\"room.setMode\"},\"out\":null},{\"msg\":{\"t\":\"room.setMode\"},\"out\":\"bad field modeId\"},{\"msg\":{\"modeId\":\"m\",\"rid\":0x3ff0000000000000,\"t\":\"room.setMode\"},\"out\":null},{\"msg\":{\"modeId\":\"m\",\"rid\":0xbff0000000000000,\"t\":\"room.setMode\"},\"out\":\"bad rid\"},{\"msg\":{\"modeId\":\"m\",\"rid\":0x41e0000000200000,\"t\":\"room.setMode\"},\"out\":\"bad rid\"},{\"msg\":{\"modeId\":\"m\",\"rid\":0x3ff8000000000000,\"t\":\"room.setMode\"},\"out\":\"bad rid\"},{\"msg\":{\"modeId\":\"m\",\"t\":\"room.setMode\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"accept\":true,\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"t\":\"room.consent\"},\"out\":null},{\"msg\":{\"accept\":true,\"t\":\"room.consent\"},\"out\":\"bad field cs\"},{\"msg\":{\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"t\":\"room.consent\"},\"out\":\"bad field accept\"},{\"msg\":{\"accept\":true,\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"rid\":0x3ff0000000000000,\"t\":\"room.consent\"},\"out\":null},{\"msg\":{\"accept\":true,\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"rid\":0xbff0000000000000,\"t\":\"room.consent\"},\"out\":\"bad rid\"},{\"msg\":{\"accept\":true,\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"rid\":0x41e0000000200000,\"t\":\"room.consent\"},\"out\":\"bad rid\"},{\"msg\":{\"accept\":true,\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"rid\":0x3ff8000000000000,\"t\":\"room.consent\"},\"out\":\"bad rid\"},{\"msg\":{\"accept\":true,\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"t\":\"room.consent\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"t\":\"room.contentReady\"},\"out\":null},{\"msg\":{\"t\":\"room.contentReady\"},\"out\":\"bad field cs\"},{\"msg\":{\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"t\":\"room.contentReady\"},\"out\":null},{\"msg\":{\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"rid\":0x3ff0000000000000,\"t\":\"room.contentReady\"},\"out\":null},{\"msg\":{\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"rid\":0xbff0000000000000,\"t\":\"room.contentReady\"},\"out\":\"bad rid\"},{\"msg\":{\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"rid\":0x41e0000000200000,\"t\":\"room.contentReady\"},\"out\":\"bad rid\"},{\"msg\":{\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"rid\":0x3ff8000000000000,\"t\":\"room.contentReady\"},\"out\":\"bad rid\"},{\"msg\":{\"cs\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"t\":\"room.contentReady\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.infoReady\"},\"out\":null},{\"msg\":{\"t\":\"g.infoReady\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.infoReady\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.infoReady\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.infoReady\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.infoReady\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.infoReady\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"setupRevision\":0x3ff0000000000000,\"t\":\"g.bondGroup\"},\"out\":null},{\"msg\":{\"setupRevision\":0x3ff0000000000000,\"t\":\"g.bondGroup\"},\"out\":\"bad field idx\"},{\"msg\":{\"idx\":0x0000000000000000,\"t\":\"g.bondGroup\"},\"out\":\"bad field setupRevision\"},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0x3ff0000000000000,\"setupRevision\":0x3ff0000000000000,\"t\":\"g.bondGroup\"},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0xbff0000000000000,\"setupRevision\":0x3ff0000000000000,\"t\":\"g.bondGroup\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0x41e0000000200000,\"setupRevision\":0x3ff0000000000000,\"t\":\"g.bondGroup\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0x3ff8000000000000,\"setupRevision\":0x3ff0000000000000,\"t\":\"g.bondGroup\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"setupRevision\":0x3ff0000000000000,\"t\":\"g.bondGroup\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"slots\":[],\"t\":\"g.diyBring\"},\"out\":null},{\"msg\":{\"t\":\"g.diyBring\"},\"out\":\"bad field slots\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"slots\":[],\"t\":\"g.diyBring\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"slots\":[],\"t\":\"g.diyBring\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"slots\":[],\"t\":\"g.diyBring\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"slots\":[],\"t\":\"g.diyBring\"},\"out\":\"bad rid\"},{\"msg\":{\"slots\":[],\"t\":\"g.diyBring\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"agree\":true,\"t\":\"g.rerollVote\",\"voteId\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"agree\":true,\"t\":\"g.rerollVote\"},\"out\":\"bad field voteId\"},{\"msg\":{\"t\":\"g.rerollVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad field agree\"},{\"msg\":{\"agree\":true,\"rid\":0x3ff0000000000000,\"t\":\"g.rerollVote\",\"voteId\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"agree\":true,\"rid\":0xbff0000000000000,\"t\":\"g.rerollVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"agree\":true,\"rid\":0x41e0000000200000,\"t\":\"g.rerollVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"agree\":true,\"rid\":0x3ff8000000000000,\"t\":\"g.rerollVote\",\"voteId\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"agree\":true,\"t\":\"g.rerollVote\",\"voteId\":0x3ff0000000000000,\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"bandId\":\"b\",\"t\":\"g.band\"},\"out\":null},{\"msg\":{\"t\":\"g.band\"},\"out\":\"bad field bandId\"},{\"msg\":{\"bandId\":\"b\",\"rid\":0x3ff0000000000000,\"t\":\"g.band\"},\"out\":null},{\"msg\":{\"bandId\":\"b\",\"rid\":0xbff0000000000000,\"t\":\"g.band\"},\"out\":\"bad rid\"},{\"msg\":{\"bandId\":\"b\",\"rid\":0x41e0000000200000,\"t\":\"g.band\"},\"out\":\"bad rid\"},{\"msg\":{\"bandId\":\"b\",\"rid\":0x3ff8000000000000,\"t\":\"g.band\"},\"out\":\"bad rid\"},{\"msg\":{\"bandId\":\"b\",\"t\":\"g.band\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.bandSkip\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.bandSkip\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.bandSkip\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.bandSkip\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.bandSkip\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.bandSkip\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.bandFocus\"},\"out\":null},{\"msg\":{\"t\":\"g.bandFocus\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.bandFocus\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.bandFocus\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.bandFocus\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.bandFocus\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.bandFocus\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"slot\":0x3ff0000000000000,\"t\":\"g.buy\"},\"out\":null},{\"msg\":{\"t\":\"g.buy\"},\"out\":\"bad field slot\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"slot\":0x3ff0000000000000,\"t\":\"g.buy\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"slot\":0x3ff0000000000000,\"t\":\"g.buy\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"slot\":0x3ff0000000000000,\"t\":\"g.buy\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"slot\":0x3ff0000000000000,\"t\":\"g.buy\"},\"out\":\"bad rid\"},{\"msg\":{\"slot\":0x3ff0000000000000,\"t\":\"g.buy\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.refresh\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.refresh\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.refresh\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.refresh\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.refresh\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.refresh\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.freeze\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.freeze\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.freeze\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.freeze\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.freeze\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.freeze\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.levelUp\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.levelUp\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.levelUp\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.levelUp\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.levelUp\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.levelUp\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.sell\",\"uid\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.sell\"},\"out\":\"bad field uid\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.sell\",\"uid\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.sell\",\"uid\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.sell\",\"uid\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.sell\",\"uid\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.sell\",\"uid\":0x3ff0000000000000,\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.move\",\"to\":{\"area\":\"board\",\"col\":0x0000000000000000,\"row\":0x0000000000000000},\"uid\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.move\",\"to\":{\"area\":\"board\",\"col\":0x0000000000000000,\"row\":0x0000000000000000}},\"out\":\"bad field uid\"},{\"msg\":{\"t\":\"g.move\",\"uid\":0x3ff0000000000000},\"out\":\"bad field to\"},{\"msg\":{\"t\":\"g.move\",\"to\":{\"area\":\"board\",\"col\":0x0000000000000000,\"row\":0x0000000000000000},\"uid\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.move\",\"to\":{\"area\":\"board\",\"col\":0x0000000000000000,\"row\":0x0000000000000000},\"uid\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.move\",\"to\":{\"area\":\"board\",\"col\":0x0000000000000000,\"row\":0x0000000000000000},\"uid\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.move\",\"to\":{\"area\":\"board\",\"col\":0x0000000000000000,\"row\":0x0000000000000000},\"uid\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.move\",\"to\":{\"area\":\"board\",\"col\":0x0000000000000000,\"row\":0x0000000000000000},\"uid\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.move\",\"to\":{\"area\":\"board\",\"col\":0x0000000000000000,\"row\":0x0000000000000000},\"uid\":0x3ff0000000000000,\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"t\":\"g.equip\",\"targetUid\":0x4000000000000000},\"out\":null},{\"msg\":{\"t\":\"g.equip\",\"targetUid\":0x4000000000000000},\"out\":\"bad field itemUid\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"t\":\"g.equip\"},\"out\":\"bad field targetUid\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"t\":\"g.equip\",\"targetUid\":0x4000000000000000},\"out\":null},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"rid\":0x3ff0000000000000,\"t\":\"g.equip\",\"targetUid\":0x4000000000000000},\"out\":null},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"rid\":0xbff0000000000000,\"t\":\"g.equip\",\"targetUid\":0x4000000000000000},\"out\":\"bad rid\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"rid\":0x41e0000000200000,\"t\":\"g.equip\",\"targetUid\":0x4000000000000000},\"out\":\"bad rid\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"rid\":0x3ff8000000000000,\"t\":\"g.equip\",\"targetUid\":0x4000000000000000},\"out\":\"bad rid\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"t\":\"g.equip\",\"targetUid\":0x4000000000000000,\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"col\":0x0000000000000000,\"itemUid\":0x3ff0000000000000,\"row\":0x0000000000000000,\"t\":\"g.art\"},\"out\":null},{\"msg\":{\"col\":0x0000000000000000,\"row\":0x0000000000000000,\"t\":\"g.art\"},\"out\":\"bad field itemUid\"},{\"msg\":{\"col\":0x0000000000000000,\"itemUid\":0x3ff0000000000000,\"t\":\"g.art\"},\"out\":\"bad field row\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"row\":0x0000000000000000,\"t\":\"g.art\"},\"out\":\"bad field col\"},{\"msg\":{\"col\":0x0000000000000000,\"itemUid\":0x3ff0000000000000,\"row\":0x0000000000000000,\"t\":\"g.art\"},\"out\":null},{\"msg\":{\"col\":0x0000000000000000,\"itemUid\":0x3ff0000000000000,\"rid\":0x3ff0000000000000,\"row\":0x0000000000000000,\"t\":\"g.art\"},\"out\":null},{\"msg\":{\"col\":0x0000000000000000,\"itemUid\":0x3ff0000000000000,\"rid\":0xbff0000000000000,\"row\":0x0000000000000000,\"t\":\"g.art\"},\"out\":\"bad rid\"},{\"msg\":{\"col\":0x0000000000000000,\"itemUid\":0x3ff0000000000000,\"rid\":0x41e0000000200000,\"row\":0x0000000000000000,\"t\":\"g.art\"},\"out\":\"bad rid\"},{\"msg\":{\"col\":0x0000000000000000,\"itemUid\":0x3ff0000000000000,\"rid\":0x3ff8000000000000,\"row\":0x0000000000000000,\"t\":\"g.art\"},\"out\":\"bad rid\"},{\"msg\":{\"col\":0x0000000000000000,\"itemUid\":0x3ff0000000000000,\"row\":0x0000000000000000,\"t\":\"g.art\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.destroy\",\"uid\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.destroy\"},\"out\":\"bad field uid\"},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.destroy\",\"uid\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.destroy\",\"uid\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.destroy\",\"uid\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.destroy\",\"uid\":0x3ff0000000000000},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.destroy\",\"uid\":0x3ff0000000000000,\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"t\":\"g.unequip\"},\"out\":null},{\"msg\":{\"t\":\"g.unequip\"},\"out\":\"bad field itemUid\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"rid\":0x3ff0000000000000,\"t\":\"g.unequip\"},\"out\":null},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"rid\":0xbff0000000000000,\"t\":\"g.unequip\"},\"out\":\"bad rid\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"rid\":0x41e0000000200000,\"t\":\"g.unequip\"},\"out\":\"bad rid\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"rid\":0x3ff8000000000000,\"t\":\"g.unequip\"},\"out\":\"bad rid\"},{\"msg\":{\"itemUid\":0x3ff0000000000000,\"t\":\"g.unequip\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"t\":\"g.reward\"},\"out\":null},{\"msg\":{\"t\":\"g.reward\"},\"out\":\"bad field idx\"},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0x3ff0000000000000,\"t\":\"g.reward\"},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0xbff0000000000000,\"t\":\"g.reward\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0x41e0000000200000,\"t\":\"g.reward\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0x3ff8000000000000,\"t\":\"g.reward\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"t\":\"g.reward\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"t\":\"g.choice\"},\"out\":null},{\"msg\":{\"t\":\"g.choice\"},\"out\":\"bad field idx\"},{\"msg\":{\"idx\":0x0000000000000000,\"t\":\"g.choice\"},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0x3ff0000000000000,\"t\":\"g.choice\"},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0xbff0000000000000,\"t\":\"g.choice\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0x41e0000000200000,\"t\":\"g.choice\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"rid\":0x3ff8000000000000,\"t\":\"g.choice\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"t\":\"g.choice\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offer\"},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offer\"},\"out\":\"bad field offerId\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"seq\":0x0000000000000000,\"t\":\"g.offer\"},\"out\":\"bad field pluginId\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"t\":\"g.offer\"},\"out\":\"bad field seq\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offer\"},\"out\":null},{\"msg\":{\"offerId\":\"o\",\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offer\"},\"out\":\"bad field idx\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"rid\":0x3ff0000000000000,\"seq\":0x0000000000000000,\"t\":\"g.offer\"},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"rid\":0xbff0000000000000,\"seq\":0x0000000000000000,\"t\":\"g.offer\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"rid\":0x41e0000000200000,\"seq\":0x0000000000000000,\"t\":\"g.offer\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"rid\":0x3ff8000000000000,\"seq\":0x0000000000000000,\"t\":\"g.offer\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offer\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\"},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\"},\"out\":\"bad field offerId\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\"},\"out\":\"bad field pluginId\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"t\":\"g.offerRefresh\"},\"out\":\"bad field seq\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\"},\"out\":null},{\"msg\":{\"offerId\":\"o\",\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\"},\"out\":\"bad field idx\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"rid\":0x3ff0000000000000,\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\"},\"out\":null},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"rid\":0xbff0000000000000,\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"rid\":0x41e0000000200000,\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"rid\":0x3ff8000000000000,\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\"},\"out\":\"bad rid\"},{\"msg\":{\"idx\":0x0000000000000000,\"offerId\":\"o\",\"pluginId\":\"p\",\"seq\":0x0000000000000000,\"t\":\"g.offerRefresh\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"ready\":true,\"t\":\"g.ready\"},\"out\":null},{\"msg\":{\"t\":\"g.ready\"},\"out\":\"bad field ready\"},{\"msg\":{\"ready\":true,\"rid\":0x3ff0000000000000,\"t\":\"g.ready\"},\"out\":null},{\"msg\":{\"ready\":true,\"rid\":0xbff0000000000000,\"t\":\"g.ready\"},\"out\":\"bad rid\"},{\"msg\":{\"ready\":true,\"rid\":0x41e0000000200000,\"t\":\"g.ready\"},\"out\":\"bad rid\"},{\"msg\":{\"ready\":true,\"rid\":0x3ff8000000000000,\"t\":\"g.ready\"},\"out\":\"bad rid\"},{\"msg\":{\"ready\":true,\"t\":\"g.ready\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"id\":\"autochess_battle_happy\",\"t\":\"g.emote\"},\"out\":null},{\"msg\":{\"t\":\"g.emote\"},\"out\":\"bad field id\"},{\"msg\":{\"id\":\"autochess_battle_happy\",\"rid\":0x3ff0000000000000,\"t\":\"g.emote\"},\"out\":null},{\"msg\":{\"id\":\"autochess_battle_happy\",\"rid\":0xbff0000000000000,\"t\":\"g.emote\"},\"out\":\"bad rid\"},{\"msg\":{\"id\":\"autochess_battle_happy\",\"rid\":0x41e0000000200000,\"t\":\"g.emote\"},\"out\":\"bad rid\"},{\"msg\":{\"id\":\"autochess_battle_happy\",\"rid\":0x3ff8000000000000,\"t\":\"g.emote\"},\"out\":\"bad rid\"},{\"msg\":{\"id\":\"autochess_battle_happy\",\"t\":\"g.emote\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"fieldId\":\"f\",\"t\":\"g.watch\"},\"out\":null},{\"msg\":{\"t\":\"g.watch\"},\"out\":\"bad field fieldId\"},{\"msg\":{\"fieldId\":\"f\",\"t\":\"g.watch\"},\"out\":null},{\"msg\":{\"fieldId\":\"f\",\"rid\":0x3ff0000000000000,\"t\":\"g.watch\"},\"out\":null},{\"msg\":{\"fieldId\":\"f\",\"rid\":0xbff0000000000000,\"t\":\"g.watch\"},\"out\":\"bad rid\"},{\"msg\":{\"fieldId\":\"f\",\"rid\":0x41e0000000200000,\"t\":\"g.watch\"},\"out\":\"bad rid\"},{\"msg\":{\"fieldId\":\"f\",\"rid\":0x3ff8000000000000,\"t\":\"g.watch\"},\"out\":\"bad rid\"},{\"msg\":{\"fieldId\":\"f\",\"t\":\"g.watch\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"on\":true,\"t\":\"g.autoplay\"},\"out\":null},{\"msg\":{\"t\":\"g.autoplay\"},\"out\":\"bad field on\"},{\"msg\":{\"on\":true,\"rid\":0x3ff0000000000000,\"t\":\"g.autoplay\"},\"out\":null},{\"msg\":{\"on\":true,\"rid\":0xbff0000000000000,\"t\":\"g.autoplay\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x41e0000000200000,\"t\":\"g.autoplay\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x3ff8000000000000,\"t\":\"g.autoplay\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"t\":\"g.autoplay\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"on\":true,\"t\":\"g.pause\"},\"out\":null},{\"msg\":{\"t\":\"g.pause\"},\"out\":\"bad field on\"},{\"msg\":{\"on\":true,\"rid\":0x3ff0000000000000,\"t\":\"g.pause\"},\"out\":null},{\"msg\":{\"on\":true,\"rid\":0xbff0000000000000,\"t\":\"g.pause\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x41e0000000200000,\"t\":\"g.pause\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"rid\":0x3ff8000000000000,\"t\":\"g.pause\"},\"out\":\"bad rid\"},{\"msg\":{\"on\":true,\"t\":\"g.pause\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.unitStats\"},\"out\":null},{\"msg\":{\"t\":\"g.unitStats\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.unitStats\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.unitStats\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.unitStats\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.unitStats\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.unitStats\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"g.leave\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"g.leave\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"g.leave\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"g.leave\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"g.leave\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"g.leave\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":null},{\"msg\":{\"t\":\"g.test\"},\"out\":\"bad field cmd\"},{\"msg\":{\"cmd\":\"funds\",\"t\":\"g.test\"},\"out\":null},{\"msg\":{\"cmd\":\"funds\",\"rid\":0x3ff0000000000000,\"t\":\"g.test\"},\"out\":null},{\"msg\":{\"cmd\":\"funds\",\"rid\":0xbff0000000000000,\"t\":\"g.test\"},\"out\":\"bad rid\"},{\"msg\":{\"cmd\":\"funds\",\"rid\":0x41e0000000200000,\"t\":\"g.test\"},\"out\":\"bad rid\"},{\"msg\":{\"cmd\":\"funds\",\"rid\":0x3ff8000000000000,\"t\":\"g.test\"},\"out\":\"bad rid\"},{\"msg\":{\"cmd\":\"funds\",\"t\":\"g.test\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":\"bad field battleId\"},{\"msg\":{\"battleId\":\"b\",\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":\"bad field gt\"},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":\"bad field killed\"},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\"},\"out\":\"bad field total\"},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"rid\":0x3ff0000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"rid\":0xbff0000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":\"bad rid\"},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"rid\":0x41e0000000200000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":\"bad rid\"},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"rid\":0x3ff8000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000},\"out\":\"bad rid\"},{\"msg\":{\"battleId\":\"b\",\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"t\":\"b.progress\",\"total\":0x0000000000000000,\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"result\":{\"perPlayer\":{\"p1\":{\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":false,\"total\":0x0000000000000000,\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x3ff0000000000000},\"t\":\"b.result\"},\"out\":null},{\"msg\":{\"result\":{\"perPlayer\":{\"p1\":{\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":false,\"total\":0x0000000000000000,\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x3ff0000000000000},\"t\":\"b.result\"},\"out\":\"bad field battleId\"},{\"msg\":{\"battleId\":\"b\",\"t\":\"b.result\"},\"out\":\"bad field result\"},{\"msg\":{\"battleId\":\"b\",\"result\":{\"perPlayer\":{\"p1\":{\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":false,\"total\":0x0000000000000000,\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x3ff0000000000000},\"t\":\"b.result\"},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"result\":{\"perPlayer\":{\"p1\":{\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":false,\"total\":0x0000000000000000,\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x3ff0000000000000},\"rid\":0x3ff0000000000000,\"t\":\"b.result\"},\"out\":null},{\"msg\":{\"battleId\":\"b\",\"result\":{\"perPlayer\":{\"p1\":{\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":false,\"total\":0x0000000000000000,\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x3ff0000000000000},\"rid\":0xbff0000000000000,\"t\":\"b.result\"},\"out\":\"bad rid\"},{\"msg\":{\"battleId\":\"b\",\"result\":{\"perPlayer\":{\"p1\":{\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":false,\"total\":0x0000000000000000,\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x3ff0000000000000},\"rid\":0x41e0000000200000,\"t\":\"b.result\"},\"out\":\"bad rid\"},{\"msg\":{\"battleId\":\"b\",\"result\":{\"perPlayer\":{\"p1\":{\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":false,\"total\":0x0000000000000000,\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x3ff0000000000000},\"rid\":0x3ff8000000000000,\"t\":\"b.result\"},\"out\":\"bad rid\"},{\"msg\":{\"battleId\":\"b\",\"result\":{\"perPlayer\":{\"p1\":{\"killed\":0x0000000000000000,\"layerGains\":{},\"leaked\":[],\"perfect\":false,\"total\":0x0000000000000000,\"unitsEnd\":[]}},\"reason\":\"cleared\",\"time\":0x3ff0000000000000},\"t\":\"b.result\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"b.rehearsalResult\",\"taskId\":\"t\"},\"out\":null},{\"msg\":{\"t\":\"b.rehearsalResult\"},\"out\":\"bad field taskId\"},{\"msg\":{\"t\":\"b.rehearsalResult\",\"taskId\":\"t\"},\"out\":null},{\"msg\":{\"t\":\"b.rehearsalResult\",\"taskId\":\"t\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"b.rehearsalResult\",\"taskId\":\"t\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"b.rehearsalResult\",\"taskId\":\"t\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"b.rehearsalResult\",\"taskId\":\"t\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"b.rehearsalResult\",\"taskId\":\"t\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"b.rehearsalResult\",\"taskId\":\"t\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":{\"t\":\"state.resync\"},\"out\":null},{\"msg\":{\"rid\":0x3ff0000000000000,\"t\":\"state.resync\"},\"out\":null},{\"msg\":{\"rid\":0xbff0000000000000,\"t\":\"state.resync\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x41e0000000200000,\"t\":\"state.resync\"},\"out\":\"bad rid\"},{\"msg\":{\"rid\":0x3ff8000000000000,\"t\":\"state.resync\"},\"out\":\"bad rid\"},{\"msg\":{\"t\":\"state.resync\",\"zz\":0x3ff0000000000000},\"out\":null},{\"msg\":null,\"out\":\"not an object\"},{\"msg\":\"x\",\"out\":\"not an object\"},{\"msg\":[],\"out\":\"not an object\"},{\"msg\":{},\"out\":\"unknown type undefined\"},{\"msg\":{\"t\":\"nope\"},\"out\":\"unknown type nope\"},{\"msg\":{\"t\":0x4014000000000000},\"out\":\"unknown type 5\"},{\"msg\":{\"c\":\"x\",\"t\":\"ping\"},\"out\":\"bad field c\"}]"
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Stronghold.Server</AssemblyName>
+    <RootNamespace>Stronghold.Server</RootNamespace>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)..\..\artifacts\Stronghold.Server\bin\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)..\..\artifacts\Stronghold.Server\obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Stronghold.Sim\Stronghold.Sim.csproj" />
+  </ItemGroup>
+</Project>

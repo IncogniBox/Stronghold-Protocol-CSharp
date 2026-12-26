@@ -1,0 +1,72 @@
+{
+ "items": [
+  {
+   "name": "bounty.battles",
+   "want": "[0x4000000000000000,0x4014000000000000,0x3ff0000000000000]"
+  },
+  {
+   "name": "bounty.card",
+   "want": "{\"coin\":0x4008000000000000,\"count\":0x4000000000000000,\"desc\":\"接下来两场作战\",\"descRaw\":\"接下来<@ba.vup>两场作战</>\",\"enemyKey\":\"en\",\"id\":\"eff1\",\"kind\":\"bounty\",\"name\":\"N\",\"payout\":0x4010000000000000,\"rounds\":0x4000000000000000,\"tier\":0x4000000000000000}"
+  },
+  {
+   "name": "bounty.cardPlain",
+   "want": "{\"coin\":null,\"count\":null,\"desc\":\"\",\"descRaw\":\"后续的<@ba.vdown>每场</>作战\",\"enemyKey\":null,\"id\":\"eff1\",\"kind\":\"bounty\",\"name\":\"N\",\"payout\":null,\"rounds\":0x4000000000000000,\"tier\":null}"
+  },
+  {
+   "name": "bounty.multi",
+   "want": "[true,true,false]"
+  },
+  {
+   "name": "bounty.text-empty",
+   "want": "\"\""
+  },
+  {
+   "name": "bounty.text-normal",
+   "want": "\"之后的每场作战\""
+  },
+  {
+   "name": "bounty.text-other",
+   "want": "\"下场作战\""
+  },
+  {
+   "name": "bounty.text-plain",
+   "want": "\"接下来两场作战\""
+  },
+  {
+   "name": "bounty.text-rich",
+   "want": "\"接下来的<@ba.vdown>每场</>作战\""
+  },
+  {
+   "name": "effects.view",
+   "want": "[{\"desc\":\"D\",\"iconId\":\"iB\",\"iconKind\":\"band\",\"id\":\"effB\",\"name\":\"B\"},{\"counter\":0x0000000000000000,\"desc\":\"\",\"iconId\":\"e1\",\"iconKind\":\"choice\",\"id\":\"e1\",\"name\":\"e1\"},{\"counter\":0x4000000000000000,\"desc\":\"D3\",\"iconId\":\"i3\",\"iconKind\":\"choice\",\"id\":\"e3\",\"name\":\"E3\"},{\"counter\":0x4014000000000000,\"counterText\":\"还剩 5 场作战\",\"desc\":\"接下来<@ba.vup>两场作战</>\",\"iconId\":\"eff1\",\"iconKind\":\"choice\",\"id\":\"b1\",\"name\":\"悬赏\"},{\"counter\":null,\"counterText\":\"之后的每场作战\",\"desc\":\"之后每场作战\",\"iconId\":\"zz\",\"iconKind\":\"choice\",\"id\":\"b2\",\"name\":\"B2\"},{\"counter\":null,\"counterText\":\"之后的每场作战\",\"desc\":\"之后的每场作战\",\"iconId\":\"bounty\",\"iconKind\":\"choice\",\"id\":\"b3\",\"name\":\"B3\"}]"
+  },
+  {
+   "name": "piece.chess",
+   "want": "{\"col\":0x4010000000000000,\"count\":0x3ff0000000000000,\"dir\":\"RIGHT\",\"golden\":false,\"id\":\"c1\",\"items\":[{\"id\":\"e1\",\"uid\":0x4000000000000000}],\"kind\":\"chess\",\"ownerUid\":null,\"row\":0x4024000000000000,\"skin\":\"skinA\",\"tier\":null,\"uid\":0x3ff0000000000000}"
+  },
+  {
+   "name": "piece.item",
+   "want": "{\"count\":0x3ff0000000000000,\"golden\":false,\"id\":\"e1\",\"items\":[],\"kind\":\"item\",\"ownerUid\":null,\"tier\":null,\"uid\":0x4014000000000000}"
+  },
+  {
+   "name": "piece.noInherit",
+   "want": "{\"count\":0x3ff0000000000000,\"golden\":false,\"id\":\"c1\",\"items\":[{\"id\":\"e2\",\"uid\":0x401c000000000000}],\"kind\":\"chess\",\"ownerUid\":null,\"skin\":\"skinA\",\"tier\":null,\"uid\":0x4018000000000000}"
+  },
+  {
+   "name": "piece.plain",
+   "want": "{\"count\":0x3ff0000000000000,\"golden\":false,\"id\":\"c2\",\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"tier\":null,\"uid\":0x4008000000000000}"
+  },
+  {
+   "name": "piece.token",
+   "want": "{\"count\":0x3ff0000000000000,\"golden\":false,\"id\":\"tk\",\"items\":[],\"kind\":\"token\",\"ownerUid\":0x3ff0000000000000,\"tier\":null,\"uid\":0x4010000000000000}"
+  },
+  {
+   "name": "private.bounty",
+   "want": "{\"alive\":true,\"bandId\":\"band1\",\"board\":[{\"col\":0x401c000000000000,\"count\":0x3ff0000000000000,\"dir\":\"RIGHT\",\"golden\":false,\"id\":\"tk\",\"items\":[],\"kind\":\"token\",\"ownerUid\":0x4024000000000000,\"row\":0x4026000000000000,\"skin\":\"skinA\",\"tier\":null,\"uid\":0x4028000000000000},{\"col\":0x4010000000000000,\"count\":0x3ff0000000000000,\"dir\":\"UP\",\"golden\":false,\"id\":\"c1\",\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"row\":0x4024000000000000,\"skin\":\"skinA\",\"tier\":null,\"uid\":0x4024000000000000}],\"boardOps\":[],\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"count\":0x3ff0000000000000,\"countsHand\":false,\"layers\":0x4008000000000000,\"thresholds\":[0x3ff0000000000000],\"tier\":0x3ff0000000000000}],\"bossMate\":{\"playerId\":\"p2\"},\"canReady\":false,\"deployCap\":0x4020000000000000,\"deployCount\":0x3ff0000000000000,\"diy\":{\"slot1\":{\"charId\":\"x\",\"skillIndex\":0x3ff0000000000000,\"uniEquipId\":\"m\"}},\"diyBanned\":[\"slot2\"],\"effects\":[{\"desc\":\"D\",\"iconId\":\"iB\",\"iconKind\":\"band\",\"id\":\"effB\",\"name\":\"B\"}],\"funds\":0x4028000000000000,\"hand\":[{\"count\":0x3ff0000000000000,\"golden\":false,\"id\":\"c1\",\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"skin\":\"skinA\",\"tier\":null,\"uid\":0x4024000000000000},null,null,null,null,null,null,null,null,null],\"loadout\":{\"c1\":{\"module\":\"none\",\"skill\":0x3ff0000000000000}},\"lp\":0x403e000000000000,\"nextEnemies\":[\"e1\"],\"ops\":{\"ch1\":{\"cultivate\":0x4008000000000000,\"potential\":0x4014000000000000}},\"personalChoice\":{\"cards\":[{\"coin\":0x4000000000000000,\"count\":0x3ff0000000000000,\"desc\":\"接下来两场作战\",\"descRaw\":\"接下来<@ba.vup>两场作战</>\",\"enemyKey\":\"k\",\"id\":\"eff1\",\"kind\":\"bounty\",\"name\":\"Card\",\"payout\":0x4008000000000000,\"rounds\":0x4000000000000000,\"tier\":0x3ff0000000000000}],\"id\":\"pc1\",\"round\":0x4008000000000000,\"sourceItemId\":\"item9\"},\"playerId\":\"p1\",\"prepMapChars\":[{\"x\":0x3ff0000000000000}],\"ready\":true,\"seat\":0x4000000000000000,\"shop\":{\"freeRefreshes\":0x3ff0000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4008000000000000,\"item\":0x3ff0000000000000},\"level\":0x4000000000000000,\"maxLevel\":0x4018000000000000,\"refreshPrice\":0x0000000000000000,\"refreshSeq\":0x0000000000000000,\"rewardOffer\":{\"label\":null,\"queued\":0x0000000000000000,\"slots\":[{\"id\":\"c1\",\"kind\":\"chess\",\"price\":0x0000000000000000,\"sold\":false},{\"id\":\"e1\",\"kind\":\"item\",\"price\":0x3ff0000000000000,\"sold\":true}],\"source\":\"merge\",\"tier\":0x4000000000000000},\"slots\":[{\"basePrice\":0x4000000000000000,\"frozen\":false,\"id\":\"c1\",\"kind\":\"chess\",\"price\":0x4000000000000000,\"sold\":false},{\"basePrice\":0x3ff0000000000000,\"frozen\":true,\"id\":\"e1\",\"kind\":\"item\",\"price\":0x3ff0000000000000,\"sold\":true},null],\"specialRefresh\":false,\"specialRefreshArmed\":false,\"upgradePrice\":0x4008000000000000},\"standIns\":[\"s1\"],\"stats\":{\"dmgDealt\":0x4008000000000000,\"gold\":0x4010000000000000,\"kills\":0x4008000000000000,\"leaks\":0x3ff0000000000000,\"merges\":0x4018000000000000,\"refreshes\":0x4014000000000000},\"t\":\"m.private\",\"temp\":[{\"count\":0x4000000000000000,\"golden\":false,\"id\":\"tk\",\"items\":[],\"kind\":\"token\",\"ownerUid\":0x4024000000000000,\"skin\":\"skinA\",\"tier\":null,\"uid\":0x4026000000000000},null,null,null,null]}"
+  },
+  {
+   "name": "private.recon",
+   "want": "{\"alive\":true,\"bandId\":\"band1\",\"board\":[],\"boardOps\":[],\"bonds\":[{\"active\":true,\"bondId\":\"b1\",\"count\":0x3ff0000000000000,\"countsHand\":false,\"layers\":0x0000000000000000,\"thresholds\":[0x3ff0000000000000],\"tier\":0x3ff0000000000000}],\"bossMate\":{\"playerId\":\"p2\"},\"canReady\":false,\"deployCap\":0x4020000000000000,\"deployCount\":0x0000000000000000,\"diy\":{\"slot1\":{\"charId\":\"x\",\"skillIndex\":0x3ff0000000000000,\"uniEquipId\":\"m\"}},\"diyBanned\":[\"slot2\"],\"effects\":[{\"desc\":\"D\",\"iconId\":\"iB\",\"iconKind\":\"band\",\"id\":\"effB\",\"name\":\"B\"}],\"funds\":0x4028000000000000,\"hand\":[{\"count\":0x3ff0000000000000,\"golden\":false,\"id\":\"c1\",\"items\":[],\"kind\":\"chess\",\"ownerUid\":null,\"skin\":\"skinA\",\"tier\":null,\"uid\":0x4024000000000000},null,null,null,null,null,null,null,null,null],\"loadout\":{\"c1\":{\"module\":\"none\",\"skill\":0x3ff0000000000000}},\"lp\":0x403e000000000000,\"nextEnemies\":[\"e1\"],\"ops\":{\"ch1\":{\"cultivate\":0x4008000000000000,\"potential\":0x4014000000000000}},\"personalChoice\":{\"cards\":[{\"coin\":null,\"count\":null,\"desc\":\"\",\"descRaw\":null,\"enemyKey\":null,\"id\":null,\"kind\":\"bounty\",\"name\":\"\",\"payout\":null,\"rounds\":0x3ff0000000000000,\"tier\":null},{\"coin\":null,\"count\":null,\"desc\":\"D2\",\"descRaw\":null,\"enemyKey\":null,\"id\":null,\"kind\":\"bounty\",\"name\":\"T2\",\"payout\":null,\"rounds\":0x3ff0000000000000,\"tier\":null}],\"id\":\"pc2\",\"round\":0x4010000000000000,\"sourceItemId\":null},\"playerId\":\"p1\",\"prepMapChars\":[{\"x\":0x3ff0000000000000}],\"ready\":true,\"seat\":0x4000000000000000,\"shop\":{\"freeRefreshes\":0x3ff0000000000000,\"frozen\":false,\"layout\":{\"chess\":0x4008000000000000,\"item\":0x3ff0000000000000},\"level\":0x4000000000000000,\"maxLevel\":0x4018000000000000,\"refreshPrice\":0x0000000000000000,\"refreshSeq\":0x0000000000000000,\"rewardOffer\":null,\"slots\":[],\"specialRefresh\":false,\"specialRefreshArmed\":false,\"upgradePrice\":0x4008000000000000},\"standIns\":[\"s1\"],\"stats\":{\"dmgDealt\":0x4008000000000000,\"gold\":0x4010000000000000,\"kills\":0x4008000000000000,\"leaks\":0x3ff0000000000000,\"merges\":0x4018000000000000,\"refreshes\":0x4014000000000000},\"t\":\"m.private\",\"temp\":[null,null,null,null,null]}"
+  }
+ ]
+}

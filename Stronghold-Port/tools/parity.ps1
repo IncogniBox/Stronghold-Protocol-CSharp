@@ -1,0 +1,408 @@
+﻿# tools/parity.ps1 — 一键重生成对拍基线并跑 C# 对拍。
+#
+#   .\tools\parity.ps1            # 生成 dump + 运行比较
+#   .\tools\parity.ps1 -NoGen     # 只跑比较（dump 已提交在 reference/parity/）
+#
+# 任何一项不一致都会以非 0 退出。
+param([switch]$NoGen)
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot -Parent
+Set-Location $root
+
+if (-not $NoGen) {
+    node tools/gen-constants.mjs
+    node tools/dump-math.mjs
+    node tools/dump-dir.mjs
+    node tools/dump-grid.mjs
+    node tools/dump-body.mjs
+    node tools/dump-potential.mjs
+    node tools/dump-loadout.mjs
+    node tools/dump-standin.mjs
+    node tools/dump-diy.mjs
+    node tools/dump-simdata.mjs
+    node tools/dump-units.mjs
+    node tools/dump-damage.mjs
+    node tools/dump-targeting.mjs
+    node tools/dump-skills.mjs
+    node tools/dump-ai.mjs
+    node tools/dump-battle.mjs
+    node tools/dump-professions.mjs
+    node tools/dump-players.mjs
+    node tools/dump-status.mjs
+    node tools/dump-queries.mjs
+    node tools/dump-deploy.mjs
+    node tools/dump-lifecycle.mjs
+    node tools/dump-displacement.mjs
+    node tools/dump-traitmods.mjs
+    node tools/dump-content.mjs
+    node tools/dump-generic.mjs
+    node tools/dump-battleinit.mjs
+    node tools/dump-spec.mjs
+    node tools/dump-kits.mjs
+    node tools/dump-bonds.mjs
+node tools/dump-bondtimers.mjs
+    node tools/dump-bands.mjs
+    node tools/dump-garrisons.mjs
+    node tools/dump-choices.mjs
+    node tools/dump-rehearsal.mjs
+    node tools/dump-official-bounds.mjs
+    node tools/dump-dsl.mjs
+    node tools/dump-extensions.mjs
+    node tools/dump-groundpaths.mjs
+    node tools/dump-support-meta.mjs
+    node tools/dump-bondaddon-meta.mjs
+    node tools/dump-items-meta.mjs
+    node tools/dump-garrisons-meta.mjs
+node tools/dump-garrisonupgrades.mjs
+    node tools/dump-bands-meta.mjs
+    node tools/dump-bondscore-meta.mjs
+    node tools/dump-choices-meta.mjs
+    node tools/dump-contentmeta.mjs
+    node tools/dump-specresult.mjs
+    node tools/dump-battle-run.mjs
+    node tools/dump-battle-waves.mjs
+    node tools/dump-interp.mjs
+    node tools/dump-projection.mjs
+    node tools/dump-style.mjs
+    node tools/dump-pick.mjs
+    node tools/dump-render-drag.mjs
+    node tools/dump-combat-metrics.mjs
+    node tools/dump-fxkinds.mjs
+    node tools/dump-render-extra.mjs
+    node tools/dump-fxcamera.mjs
+    node tools/dump-fxproj.mjs
+    node tools/dump-fxnumbers.mjs
+    node tools/dump-fxrings.mjs
+    node tools/dump-fxzones.mjs
+    node tools/dump-fxbeams.mjs
+    node tools/dump-fxlocks.mjs
+    node tools/dump-fxpops.mjs
+    node tools/dump-fxparticles.mjs
+    node tools/dump-promote.mjs
+    node tools/dump-fxsim.mjs
+    node tools/dump-vfx-rng.mjs
+    node tools/dump-vfx-math.mjs
+    node tools/dump-vfx-curves.mjs
+    node tools/dump-vfx-flight.mjs
+    node tools/dump-vfx-tier.mjs
+    node tools/dump-vfx-shapes.mjs
+    node tools/dump-vfx-clips.mjs
+    node tools/dump-vfx-materials.mjs
+    node tools/dump-vfx-library.mjs
+    node tools/dump-vfx-psys.mjs
+    node tools/dump-vfx-geom.mjs
+    node tools/dump-vfx-effect.mjs
+    node tools/dump-vfx-system.mjs
+    node tools/dump-vfx-pluginformat.mjs
+    node tools/dump-vfx-pluginvalidate.mjs
+    node tools/dump-vfx-wiring.mjs
+    node tools/dump-vfx-mounts.mjs
+    node tools/dump-vfx-yuwall.mjs
+    node tools/dump-vfx-funnels.mjs
+    node tools/dump-vfx-pluginlibrary.mjs
+    node tools/dump-vfx-skillresolve.mjs
+    node tools/dump-vfx-skillplan.mjs
+    node tools/dump-vfx-talents.mjs
+    node tools/dump-vfx-talentfx.mjs
+    node tools/dump-vfx-skillfx.mjs
+    node tools/dump-vfx-skillfxrunner.mjs
+    node tools/dump-vfx-funnelfx.mjs
+    node tools/dump-vfx-wiringrunner.mjs
+    node tools/dump-vfx-pluginplayer.mjs
+    node tools/dump-vfx-skillattack.mjs
+    node tools/dump-vfx-yuwallrunner.mjs
+    node tools/dump-vfx-units.mjs
+    node tools/dump-vfx-tiles.mjs
+    node tools/dump-vfx-pen.mjs
+    node tools/dump-vfx-textures.mjs
+    node tools/dump-vfx-prep.mjs
+    node tools/dump-vfx-prepfield.mjs
+    node tools/dump-vfx-boardatlas.mjs
+    node tools/dump-vfx-boardlayout.mjs
+    node tools/dump-vfx-boardobj.mjs
+    node tools/dump-shared-placement.mjs
+    node tools/dump-ui-facing.mjs
+    node tools/dump-ui-loadout.mjs
+    node tools/dump-ui-standin.mjs
+    node tools/dump-ui-placement.mjs
+    node tools/dump-ui-phases.mjs
+    node tools/dump-ui-camera.mjs
+    node tools/dump-ui-shop.mjs
+    node tools/dump-ui-diy.mjs
+    node tools/dump-ui-result.mjs
+    node tools/dump-ui-panel.mjs
+    node tools/dump-ui-watch.mjs
+    node tools/dump-ui-format.mjs
+    node tools/dump-ui-enemies.mjs
+    node tools/dump-ui-bonds.mjs
+    node tools/dump-ui-terrain.mjs
+    node tools/dump-ui-shortcuts.mjs
+    node tools/dump-ui-settings.mjs
+    node --experimental-loader ./tools/underframe-stub-loader.mjs tools/dump-ui-underframe.mjs
+    node tools/dump-shared-bandbonds.mjs
+    node tools/dump-shared-assetpaths.mjs
+    node tools/dump-ui-matchstatus.mjs
+    node tools/dump-ui-combatmetrics.mjs
+    node --experimental-loader ./tools/observe-stub-loader.mjs tools/dump-observe.mjs
+    node --experimental-loader ./tools/observe-stub-loader.mjs tools/dump-watchbonds.mjs
+    node tools/dump-ui-ownership.mjs
+    node tools/dump-ui-diymodel.mjs
+    node tools/dump-ui-loadoutmodel.mjs
+    node tools/dump-ui-abilitylines.mjs
+    node tools/dump-ui-playername.mjs
+    node tools/dump-ui-titlehex.mjs
+    node tools/dump-ui-asseturls.mjs
+    node --experimental-loader ./tools/observe-stub-loader.mjs tools/dump-ui-skins.mjs
+    node tools/dump-ui-richtext.mjs
+    node --experimental-loader ./tools/observe-stub-loader.mjs tools/dump-ui-uiplugins.mjs
+    node tools/dump-i18npacks.mjs
+    node tools/dump-i18n.mjs
+    node tools/dump-testaudit.mjs
+    node tools/dump-testdock.mjs
+    node tools/dump-testconsole.mjs
+    node tools/dump-numberinput.mjs
+    node tools/dump-seatart.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-equipreplace.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-ui-banners.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-ui-effects.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-choiceoverlay.mjs
+    node tools/dump-ui-device.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-bossplates.mjs
+    node tools/dump-buildguard.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-emotewheel.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-matchinfo.mjs
+    node tools/dump-hudlogic.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-shopbar.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-teampanel.mjs
+    node tools/dump-matchpopups.mjs
+    node tools/dump-pluginsettings.mjs
+    node tools/dump-loadoutsync.mjs
+    node tools/dump-operatorvoice.mjs
+    node tools/dump-fallbackfield.mjs
+    node tools/dump-fieldhost.mjs
+    node tools/dump-checkbuttons.mjs
+    node tools/dump-facingstripe.mjs
+    node tools/dump-tilescreen.mjs
+    node tools/dump-viewbridge.mjs
+    node tools/dump-holdpiece.mjs
+    node tools/dump-toasts.mjs
+    node tools/dump-toasterrors.mjs
+    node tools/dump-plugintag.mjs
+    node tools/dump-langui.mjs
+    node tools/dump-pluginpanel.mjs
+    node tools/dump-compat.mjs
+    node tools/dump-settle.mjs
+    node tools/dump-sweep.mjs
+    node tools/dump-result.mjs
+    node tools/dump-ui-stats.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-ui-detailpanel.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-ui-ticker.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-ui-misc.mjs
+    node tools/dump-pluginerrors.mjs
+    node tools/dump-theme.mjs
+    node tools/dump-sha256.mjs
+    node tools/dump-identity.mjs
+    node tools/dump-notices.mjs
+    node tools/dump-rules.mjs
+    node tools/dump-manifest.mjs
+    node tools/dump-packmanifest.mjs
+    node tools/dump-pluginmanifest.mjs
+    node tools/dump-pluginindex.mjs
+    node tools/dump-pluginlimits.mjs
+    node tools/dump-packs.mjs
+    node tools/dump-order.mjs
+    node tools/dump-datautils.mjs
+    node tools/dump-patch.mjs
+    node tools/dump-recordsSchema.mjs
+    node tools/dump-skillspec.mjs
+    node tools/dump-scriptcheck.mjs
+    node tools/dump-catalog.mjs
+    node tools/dump-offers.mjs
+    node tools/dump-steps.mjs
+    node tools/dump-scriptload.mjs
+    node tools/dump-sandbox.mjs
+    node tools/dump-limits.mjs
+    node tools/dump-boundsappend.mjs
+    node tools/dump-validaterefs.mjs
+    node tools/dump-validatedata.mjs
+    node tools/dump-ui.mjs
+    node tools/dump-ui2.mjs
+    node tools/dump-visual.mjs
+    node tools/dump-surface.mjs
+    node tools/dump-records.mjs
+    node tools/dump-textnumber.mjs
+    node tools/dump-testmode.mjs
+    node tools/dump-i18ndata.mjs
+    node tools/dump-scenario.mjs
+    node tools/dump-protocolextras.mjs
+    node tools/dump-protocolc2s.mjs
+    node tools/dump-settings-ui.mjs
+    node --experimental-loader ./tools/turnstub-loader.mjs tools/dump-turnprompts.mjs
+    node tools/dump-roomseats.mjs
+    node tools/dump-lobbycodes.mjs
+    node tools/dump-banddraft.mjs
+node tools/dump-commanddisplay.mjs
+node tools/dump-bandprogress.mjs
+node tools/dump-itemprogress.mjs
+    node tools/dump-loadouthelpers.mjs
+    node --experimental-loader ./tools/cultivation-loader.mjs tools/dump-cultivation.mjs
+    node tools/dump-lobbyinfo.mjs
+    node tools/dump-lobbyextras.mjs
+    node tools/dump-artgates.mjs
+    node tools/dump-underframeplates.mjs
+    node tools/dump-emotecatalog.mjs
+    node tools/dump-guide.mjs
+    node tools/dump-fieldmount.mjs
+    node --experimental-loader ./tools/fieldmount-loader.mjs tools/dump-fieldmount-view.mjs
+    node tools/dump-fallbacklayout.mjs
+    node tools/dump-fieldwatch.mjs
+    node tools/dump-fallbackdrag.mjs
+    node tools/dump-combathud.mjs
+    node tools/dump-enemydrawer.mjs
+    node tools/dump-emoteview.mjs
+    node tools/dump-roomextras.mjs
+    node tools/dump-gameactions.mjs
+    node tools/dump-setupreroll.mjs
+    node tools/dump-protocolscene.mjs
+    node tools/dump-battlemusic.mjs
+    node --experimental-loader ./tools/observe-stub-loader.mjs tools/dump-skinpicker.mjs
+    node tools/dump-screenassist.mjs
+    node tools/dump-screenstatus.mjs
+    node tools/dump-briefing.mjs
+    node tools/dump-recordslocal.mjs
+    node tools/dump-gamecomponents.mjs
+    node tools/dump-pluginframehost.mjs
+    node tools/dump-ownershipscreen.mjs
+    node tools/dump-componentsui.mjs
+    node tools/dump-settingswrite.mjs
+    node tools/dump-gamescreenbits.mjs
+    node tools/dump-battlerunner.mjs
+    node tools/dump-loadoutwrites.mjs
+    node tools/dump-viewplan.mjs
+    node tools/dump-battlesimload.mjs
+    node tools/dump-uiextras.mjs
+    node tools/dump-workshopassets.mjs
+    node tools/dump-workshoploadchecks.mjs
+    node tools/dump-workshopdeclarations.mjs
+    node tools/dump-workshoptouched.mjs
+    node tools/dump-workshophooks.mjs
+    node tools/dump-serverdata.mjs
+    node tools/dump-officialboundssnap.mjs
+    node tools/dump-serverdataload.mjs
+    node tools/dump-serverdatastore.mjs
+    node tools/dump-operatorTraits.mjs
+    node tools/dump-fieldrange.mjs
+    node tools/dump-renderinfo.mjs
+    node tools/dump-renderappbits.mjs
+    node --experimental-loader ./tools/detailpanel-stub-loader.mjs tools/dump-uicomponents.mjs
+    node tools/dump-vfxavailable.mjs
+    node tools/dump-forgeshim.mjs
+    node tools/dump-fxfonts.mjs
+    node tools/dump-matchboard.mjs
+    node tools/dump-matchpool.mjs
+    node tools/dump-matchscheduler.mjs
+    node tools/dump-matchplayerpieces.mjs
+    node tools/dump-matchplayerbasics.mjs
+    node tools/dump-matchplayeracquire.mjs
+    node tools/dump-matchplayeracquire2.mjs
+    node tools/dump-matchplayerplacement.mjs
+    node tools/dump-matchplayerprep.mjs
+    node tools/dump-matchplayereconomy.mjs
+    node tools/dump-matchplayeritems.mjs
+    node tools/dump-matchbondsmeta.mjs
+    node tools/dump-matchplayerround.mjs
+    node tools/dump-matchplayerviews.mjs
+    node tools/dump-matchplayerdiy.mjs
+    node tools/dump-matchwaves.mjs
+    node tools/dump-matchunite.mjs
+    node tools/dump-matchresults.mjs
+    node tools/dump-matchfinal.mjs
+    node tools/dump-matchbotemotes.mjs
+    node --experimental-loader ./tools/stub-match-loader.mjs tools/dump-matchtesttrace.mjs
+    node tools/dump-gamedata.mjs
+    node tools/dump-matchchoices.mjs
+    node tools/dump-matchfields.mjs
+    node tools/dump-matchdslmeta.mjs
+    node tools/dump-matchmetapack.mjs
+    node tools/dump-matchinvariants.mjs
+    node tools/dump-matchoperatortraits2.mjs
+    node tools/dump-matchchoicesapply.mjs
+    node tools/dump-matchcore.mjs
+    node tools/dump-matchbuiltinmeta.mjs
+    node tools/dump-matchoffers.mjs
+    node tools/dump-matchpause.mjs
+    node tools/dump-matchsetupvote.mjs
+    node tools/dump-matchwatch.mjs
+    node tools/dump-matchviews.mjs
+    node tools/dump-matchviewsenemies.mjs
+    node tools/dump-matchviewprep.mjs
+    node tools/dump-matchuniteleft.mjs
+    node tools/dump-matchinfrarules.mjs
+    node tools/dump-matchspdraft.mjs
+    node tools/dump-matchcombat.mjs
+    node tools/dump-matchclientcombat.mjs
+    node tools/dump-matchprep.mjs
+    node tools/dump-matchpublicview.mjs
+    node tools/dump-matchuniteopts.mjs
+    node tools/dump-matchccsched.mjs
+    node tools/dump-matchreports.mjs
+    node tools/dump-matchreportsresult.mjs
+    node tools/dump-matchccstop.mjs
+    node tools/dump-matchbossrounds.mjs
+    node tools/dump-matchfieldrun.mjs
+    node tools/dump-matchfieldrunner.mjs
+    node tools/dump-matchcombatstart.mjs
+    node tools/dump-matchccrun.mjs
+    node tools/dump-matchcombatclient.mjs
+    node tools/dump-matchbosshandover.mjs
+    node tools/dump-matchbossend.mjs
+    node tools/dump-matchbosstick.mjs
+    node tools/dump-matchbossfinish.mjs
+    node tools/dump-matchbossstart.mjs
+    node tools/dump-matchunittick.mjs
+    node tools/dump-matchunitestart.mjs
+    node tools/dump-matchphaseflow.mjs
+    node tools/dump-matchroundstart.mjs
+    node tools/dump-matchbanddraftflow.mjs
+    node tools/dump-matchsettle.mjs
+    node tools/dump-matchfinish.mjs
+    node tools/dump-matchbotmodel.mjs
+    node tools/dump-matchbotfield.mjs
+    node tools/dump-matchbotbond.mjs
+    node tools/dump-matchbotbuyscore.mjs
+    node tools/dump-matchbotcard.mjs
+    node tools/dump-matchbotrefresh.mjs
+    node tools/dump-matchbotplan.mjs
+    node tools/dump-matchbotvalue.mjs
+    node tools/dump-matchbotsell.mjs
+    node tools/dump-matchbotlineup.mjs
+    node tools/dump-matchbotjunk.mjs
+    node tools/dump-matchbotlevel.mjs
+    node tools/dump-matchbotcell.mjs
+    node tools/dump-matchbotitem.mjs
+    node tools/dump-matchbotarrange.mjs
+    node tools/dump-matchbotbuy.mjs
+    node tools/dump-matchbotitems.mjs
+    node tools/dump-matchbotprep.mjs
+    node tools/dump-matchbotrehearsal.mjs
+    node tools/dump-matchplayerpreview.mjs
+    node tools/dump-matchpreview.mjs
+    node tools/dump-matcheffectctx.mjs
+    node tools/dump-matcheffectdispatcher.mjs
+    node tools/dump-matcheffecthelpers.mjs
+    node tools/dump-matchbootstrap.mjs
+    node tools/dump-matchsession.mjs
+    node tools/dump-matchmessaging.mjs
+    node tools/dump-matchrehearsal.mjs
+    node tools/dump-matchbanddraft.mjs
+    node tools/dump-matchintents.mjs
+    node tools/dump-matchtestcommands.mjs
+    node tools/dump-matchplatformflow.mjs
+    node tools/dump-forge.mjs
+    node tools/dump-forgeplan.mjs
+    node tools/dump-forgeunit.mjs
+    node tools/dump-golden.mjs
+}
+
+dotnet run --project src/Stronghold.Sim.Parity -- $root
+exit $LASTEXITCODE

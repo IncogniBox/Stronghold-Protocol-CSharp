@@ -1,0 +1,242 @@
+{
+ "items": [
+  {
+   "name": "flags.0",
+   "want": "{\"soloUntimed\":true}"
+  },
+  {
+   "name": "lists.0",
+   "want": "{\"alive\":[\"p0\",\"p1\"],\"humans\":[\"p0\"]}"
+  },
+  {
+   "name": "medic.0",
+   "want": "false"
+  },
+  {
+   "name": "uid.0",
+   "want": "[0x3ff0000000000000,0x4000000000000000,0x4008000000000000]"
+  },
+  {
+   "name": "scaled.0",
+   "want": "[0x0000000000000000,0x0000000000000000,0x3ff0000000000000,0x4000000000000000,0x4008000000000000,0x402a000000000000,0x4040800000000000]"
+  },
+  {
+   "name": "bonds.0",
+   "want": "[[\"lateranoShip\",true,true],[\"swiftShip\",true,true],[\"nope\",false,false]]"
+  },
+  {
+   "name": "flags.1",
+   "want": "{\"soloUntimed\":true}"
+  },
+  {
+   "name": "lists.1",
+   "want": "{\"alive\":[\"p0\"],\"humans\":[\"p0\"]}"
+  },
+  {
+   "name": "medic.1",
+   "want": "false"
+  },
+  {
+   "name": "uid.1",
+   "want": "[0x4045000000000000,0x4045800000000000,0x4046000000000000]"
+  },
+  {
+   "name": "scaled.1",
+   "want": "[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x3ff0000000000000,0x3ff0000000000000,0x4018000000000000,0x4031000000000000]"
+  },
+  {
+   "name": "bonds.1",
+   "want": "[[\"lateranoShip\",false,false]]"
+  },
+  {
+   "name": "flags.2",
+   "want": "{\"soloUntimed\":false}"
+  },
+  {
+   "name": "lists.2",
+   "want": "{\"alive\":[\"p0\",\"p1\"],\"humans\":[\"p2\"]}"
+  },
+  {
+   "name": "medic.2",
+   "want": "false"
+  },
+  {
+   "name": "uid.2",
+   "want": "[0x4020000000000000,0x4022000000000000,0x4024000000000000]"
+  },
+  {
+   "name": "scaled.2",
+   "want": "[0x0000000000000000,0x3ff0000000000000,0x3ff0000000000000,0x4008000000000000,0x4014000000000000,0x4039000000000000,0x4050800000000000]"
+  },
+  {
+   "name": "bonds.2",
+   "want": "[]"
+  },
+  {
+   "name": "flags.3",
+   "want": "{\"soloUntimed\":false}"
+  },
+  {
+   "name": "lists.3",
+   "want": "{\"alive\":[\"p0\",\"p1\"],\"humans\":[\"p0\",\"p1\"]}"
+  },
+  {
+   "name": "medic.3",
+   "want": "true"
+  },
+  {
+   "name": "uid.3",
+   "want": "[0x3ff0000000000000,0x4000000000000000,0x4008000000000000]"
+  },
+  {
+   "name": "scaled.3",
+   "want": "[0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000]"
+  },
+  {
+   "name": "bonds.3",
+   "want": "[]"
+  }
+ ],
+ "probes": {
+  "cases": [
+   {
+    "isSolo": true,
+    "loneHuman": false,
+    "timerScale": 1,
+    "uidSeq": 0,
+    "order": [
+     {
+      "playerId": "p0",
+      "isBot": false,
+      "alive": true,
+      "left": false,
+      "bandId": null
+     },
+     {
+      "playerId": "p1",
+      "isBot": true,
+      "alive": true,
+      "left": false,
+      "bandId": null
+     }
+    ],
+    "pool": [
+     "chess_char_1_01_a"
+    ],
+    "bonds": [
+     "lateranoShip",
+     "swiftShip",
+     "nope"
+    ],
+    "rounds": [
+     1,
+     5
+    ]
+   },
+   {
+    "isSolo": false,
+    "loneHuman": true,
+    "timerScale": 0.5,
+    "uidSeq": 41,
+    "order": [
+     {
+      "playerId": "p0",
+      "isBot": false,
+      "alive": true,
+      "left": false,
+      "bandId": null
+     },
+     {
+      "playerId": "p1",
+      "isBot": true,
+      "alive": false,
+      "left": false,
+      "bandId": null
+     }
+    ],
+    "pool": [],
+    "bonds": [
+     "lateranoShip"
+    ],
+    "rounds": [
+     1,
+     5
+    ]
+   },
+   {
+    "isSolo": false,
+    "loneHuman": false,
+    "timerScale": 2,
+    "uidSeq": 7,
+    "order": [
+     {
+      "playerId": "p0",
+      "isBot": false,
+      "alive": true,
+      "left": true,
+      "bandId": null
+     },
+     {
+      "playerId": "p1",
+      "isBot": true,
+      "alive": true,
+      "left": false,
+      "bandId": null
+     },
+     {
+      "playerId": "p2",
+      "isBot": false,
+      "alive": false,
+      "left": false,
+      "bandId": null
+     }
+    ],
+    "pool": [
+     "chess_char_1_01_a"
+    ],
+    "bonds": [],
+    "rounds": [
+     1
+    ]
+   },
+   {
+    "isSolo": false,
+    "loneHuman": false,
+    "timerScale": 0,
+    "uidSeq": 0,
+    "order": [
+     {
+      "playerId": "p0",
+      "isBot": false,
+      "alive": true,
+      "left": false,
+      "bandId": "band_amedic"
+     },
+     {
+      "playerId": "p1",
+      "isBot": false,
+      "alive": true,
+      "left": false,
+      "bandId": "band_x"
+     }
+    ],
+    "pool": [],
+    "bonds": [],
+    "rounds": [
+     1,
+     3,
+     9
+    ]
+   }
+  ],
+  "scaleInputs": [
+   -3,
+   0.4,
+   0.5,
+   1.5,
+   2.5,
+   12.7,
+   33
+  ]
+ }
+}

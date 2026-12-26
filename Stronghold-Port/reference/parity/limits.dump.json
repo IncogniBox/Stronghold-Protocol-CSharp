@@ -1,0 +1,279 @@
+{
+ "checks": [
+  {
+   "name": "limits",
+   "out": "{\"bounds\":[{\"out\":\"0x4050000000000000\",\"v\":null},{\"out\":\"0x4050000000000000\",\"v\":0x0000000000000000},{\"out\":\"0x4050000000000000\",\"v\":0x3ff0000000000000},{\"out\":\"0x4050000000000000\",\"v\":0x4014000000000000},{\"out\":\"0x4050000000000000\",\"v\":0x4016000000000000},{\"out\":\"0x4050000000000000\",\"v\":0x401999999999999a},{\"out\":\"0x4084000000000000\",\"v\":0x4050000000000000},{\"out\":\"0x408f400000000000\",\"v\":0x4059000000000000},{\"out\":\"0x4050000000000000\",\"v\":0xbff0000000000000},{\"out\":\"0x4050000000000000\",\"v\":0xc059000000000000},{\"out\":\"0x4050000000000000\",\"v\":\"5\"},{\"out\":\"0x4050000000000000\",\"v\":\" 5 \"},{\"out\":\"0x4050000000000000\",\"v\":\"abc\"},{\"out\":\"0x4050000000000000\",\"v\":\"\"},{\"out\":\"0x4050000000000000\",\"v\":true},{\"out\":\"0x4050000000000000\",\"v\":false},{\"out\":\"0x4050000000000000\",\"v\":\"Infinity\"},{\"out\":\"0x4050000000000000\",\"v\":{}}],\"constants\":\"{\\\"PLUGIN_ACTION_UNITS\\\":0x4049000000000000,\\\"PLUGIN_BOUND_FACTOR\\\":0x4024000000000000,\\\"PLUGIN_BOUND_FLOOR\\\":0x4050000000000000,\\\"PLUGIN_GAIN_COUNT_KEYS\\\":[\\\"global_special_choice_gain_equip\\\",\\\"single_special_choice_gain_bond_chess\\\"],\\\"PLUGIN_GAIN_COUNT_MAX\\\":0x4040000000000000,\\\"PLUGIN_OFFERS_MAX_WINDOW_SEC\\\":0x4072c00000000000,\\\"PLUGIN_OFFERS_PER_PLUGIN\\\":0x4040000000000000,\\\"PLUGIN_OFFER_SLOTS\\\":0x4018000000000000,\\\"PLUGIN_SPAWN_ENTRIES\\\":0x4050000000000000,\\\"PLUGIN_SPAWN_TOTAL\\\":0x4082c00000000000,\\\"PLUGIN_TIMES_MAX\\\":0x4059000000000000}\",\"counts\":[{\"fallback\":0x0000000000000000,\"max\":0x4024000000000000,\"out\":\"0x4014000000000000\",\"value\":0x4014000000000000},{\"fallback\":0x0000000000000000,\"max\":0x4024000000000000,\"out\":\"0x0000000000000000\",\"value\":0xc014000000000000},{\"fallback\":0x0000000000000000,\"max\":0x4024000000000000,\"out\":\"0x4024000000000000\",\"value\":0x402e000000000000},{\"fallback\":0x0000000000000000,\"max\":0x4024000000000000,\"out\":\"0x4004000000000000\",\"value\":0x4004000000000000},{\"fallback\":0x0000000000000000,\"max\":0x4024000000000000,\"out\":\"0x4014000000000000\",\"value\":\"5\"},{\"fallback\":0x401c000000000000,\"max\":0x4024000000000000,\"out\":\"0x401c000000000000\",\"value\":\"abc\"},{\"fallback\":0x401c000000000000,\"max\":0x4024000000000000,\"out\":\"0x0000000000000000\",\"value\":null},{\"fallback\":0x401c000000000000,\"max\":0x4024000000000000,\"out\":\"0x3ff0000000000000\",\"value\":true},{\"fallback\":0x401c000000000000,\"max\":0x4024000000000000,\"out\":\"0x0000000000000000\",\"value\":false},{\"fallback\":0x401c000000000000,\"max\":0x4024000000000000,\"out\":\"0x401c000000000000\",\"value\":{}},{\"fallback\":0x401c000000000000,\"max\":0x4024000000000000,\"out\":\"0x0000000000000000\",\"value\":[]},{\"fallback\":0x401c000000000000,\"max\":0x4024000000000000,\"out\":\"0x4014000000000000\",\"value\":[0x4014000000000000]},{\"fallback\":0x401c000000000000,\"max\":0x4024000000000000,\"out\":\"0x0000000000000000\",\"value\":\"\"},{\"fallback\":0x0000000000000000,\"max\":0x4024000000000000,\"out\":\"0x4024000000000000\",\"value\":0x41cdcd6500000000}],\"keys\":[{\"key\":\"interval\",\"out\":\"true\"},{\"key\":\"a.interval\",\"out\":\"true\"},{\"key\":\"a@interval\",\"out\":\"true\"},{\"key\":\"interval2\",\"out\":\"false\"},{\"key\":\"xinterval\",\"out\":\"false\"},{\"key\":\".interval\",\"out\":\"true\"},{\"key\":\"interval.\",\"out\":\"false\"},{\"key\":\"INTERVAL\",\"out\":\"false\"},{\"key\":\"cost\",\"out\":\"true\"},{\"key\":\"a.cost\",\"out\":\"true\"},{\"key\":\"a@cost\",\"out\":\"false\"},{\"key\":\"cost2\",\"out\":\"false\"},{\"key\":\"xcost\",\"out\":\"false\"},{\"key\":\".cost\",\"out\":\"true\"},{\"key\":\"cost.\",\"out\":\"false\"},{\"key\":\"costly\",\"out\":\"false\"},{\"key\":\"coin_cnt\",\"out\":\"true\"},{\"key\":\"coin_cnt2\",\"out\":\"false\"},{\"key\":\"period\",\"out\":\"true\"},{\"key\":\"a.period\",\"out\":\"true\"},{\"key\":\"a@period\",\"out\":\"true\"},{\"key\":\"periods\",\"out\":\"false\"},{\"key\":\"\",\"out\":\"false\"},{\"key\":null,\"out\":\"false\"},{\"key\":0x4014000000000000,\"out\":\"false\"},{\"key\":true,\"out\":\"false\"}]}",
+   "spec": {
+    "constants": "{\"PLUGIN_ACTION_UNITS\":0x4049000000000000,\"PLUGIN_BOUND_FACTOR\":0x4024000000000000,\"PLUGIN_BOUND_FLOOR\":0x4050000000000000,\"PLUGIN_GAIN_COUNT_KEYS\":[\"global_special_choice_gain_equip\",\"single_special_choice_gain_bond_chess\"],\"PLUGIN_GAIN_COUNT_MAX\":0x4040000000000000,\"PLUGIN_OFFERS_MAX_WINDOW_SEC\":0x4072c00000000000,\"PLUGIN_OFFERS_PER_PLUGIN\":0x4040000000000000,\"PLUGIN_OFFER_SLOTS\":0x4018000000000000,\"PLUGIN_SPAWN_ENTRIES\":0x4050000000000000,\"PLUGIN_SPAWN_TOTAL\":0x4082c00000000000,\"PLUGIN_TIMES_MAX\":0x4059000000000000}",
+    "bounds": [
+     {
+      "v": null,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": 0,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": 1,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": 5,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": 5.5,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": 6.4,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": 64,
+      "out": "0x4084000000000000"
+     },
+     {
+      "v": 100,
+      "out": "0x408f400000000000"
+     },
+     {
+      "v": -1,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": -100,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": "5",
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": " 5 ",
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": "abc",
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": "",
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": true,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": false,
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": "Infinity",
+      "out": "0x4050000000000000"
+     },
+     {
+      "v": {},
+      "out": "0x4050000000000000"
+     }
+    ],
+    "counts": [
+     {
+      "value": 5,
+      "max": 10,
+      "fallback": 0,
+      "out": "0x4014000000000000"
+     },
+     {
+      "value": -5,
+      "max": 10,
+      "fallback": 0,
+      "out": "0x0000000000000000"
+     },
+     {
+      "value": 15,
+      "max": 10,
+      "fallback": 0,
+      "out": "0x4024000000000000"
+     },
+     {
+      "value": 2.5,
+      "max": 10,
+      "fallback": 0,
+      "out": "0x4004000000000000"
+     },
+     {
+      "value": "5",
+      "max": 10,
+      "fallback": 0,
+      "out": "0x4014000000000000"
+     },
+     {
+      "value": "abc",
+      "max": 10,
+      "fallback": 7,
+      "out": "0x401c000000000000"
+     },
+     {
+      "value": null,
+      "max": 10,
+      "fallback": 7,
+      "out": "0x0000000000000000"
+     },
+     {
+      "value": true,
+      "max": 10,
+      "fallback": 7,
+      "out": "0x3ff0000000000000"
+     },
+     {
+      "value": false,
+      "max": 10,
+      "fallback": 7,
+      "out": "0x0000000000000000"
+     },
+     {
+      "value": {},
+      "max": 10,
+      "fallback": 7,
+      "out": "0x401c000000000000"
+     },
+     {
+      "value": [],
+      "max": 10,
+      "fallback": 7,
+      "out": "0x0000000000000000"
+     },
+     {
+      "value": [
+       5
+      ],
+      "max": 10,
+      "fallback": 7,
+      "out": "0x4014000000000000"
+     },
+     {
+      "value": "",
+      "max": 10,
+      "fallback": 7,
+      "out": "0x0000000000000000"
+     },
+     {
+      "value": 1000000000,
+      "max": 10,
+      "fallback": 0,
+      "out": "0x4024000000000000"
+     }
+    ],
+    "keys": [
+     {
+      "key": "interval",
+      "out": "true"
+     },
+     {
+      "key": "a.interval",
+      "out": "true"
+     },
+     {
+      "key": "a@interval",
+      "out": "true"
+     },
+     {
+      "key": "interval2",
+      "out": "false"
+     },
+     {
+      "key": "xinterval",
+      "out": "false"
+     },
+     {
+      "key": ".interval",
+      "out": "true"
+     },
+     {
+      "key": "interval.",
+      "out": "false"
+     },
+     {
+      "key": "INTERVAL",
+      "out": "false"
+     },
+     {
+      "key": "cost",
+      "out": "true"
+     },
+     {
+      "key": "a.cost",
+      "out": "true"
+     },
+     {
+      "key": "a@cost",
+      "out": "false"
+     },
+     {
+      "key": "cost2",
+      "out": "false"
+     },
+     {
+      "key": "xcost",
+      "out": "false"
+     },
+     {
+      "key": ".cost",
+      "out": "true"
+     },
+     {
+      "key": "cost.",
+      "out": "false"
+     },
+     {
+      "key": "costly",
+      "out": "false"
+     },
+     {
+      "key": "coin_cnt",
+      "out": "true"
+     },
+     {
+      "key": "coin_cnt2",
+      "out": "false"
+     },
+     {
+      "key": "period",
+      "out": "true"
+     },
+     {
+      "key": "a.period",
+      "out": "true"
+     },
+     {
+      "key": "a@period",
+      "out": "true"
+     },
+     {
+      "key": "periods",
+      "out": "false"
+     },
+     {
+      "key": "",
+      "out": "false"
+     },
+     {
+      "key": null,
+      "out": "false"
+     },
+     {
+      "key": 5,
+      "out": "false"
+     },
+     {
+      "key": true,
+      "out": "false"
+     }
+    ]
+   }
+  }
+ ]
+}

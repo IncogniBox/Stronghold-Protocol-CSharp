@@ -1,0 +1,876 @@
+{
+ "checks": [
+  {
+   "name": "i18ndata",
+   "spec": {
+    "OVERLAY_VERSION": 1,
+    "hashes": [
+     {
+      "s": "",
+      "out": "fp"
+     },
+     {
+      "s": "a",
+      "out": "7g"
+     },
+     {
+      "s": "攻击力",
+      "out": "ig"
+     },
+     {
+      "s": "abc",
+      "out": "az"
+     },
+     {
+      "s": "你好世界",
+      "out": "t0"
+     },
+     {
+      "s": "😀",
+      "out": "dk"
+     },
+     {
+      "s": "\u0000",
+      "out": "4f"
+     },
+     {
+      "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "out": "xh"
+     },
+     {
+      "s": 123,
+      "out": "0b"
+     },
+     {
+      "s": null,
+      "out": "gk"
+     },
+     {
+      "s": true,
+      "out": "39"
+     }
+    ],
+    "walk": [
+     {
+      "ov": null,
+      "out": []
+     },
+     {
+      "ov": "x",
+      "out": [
+       [
+        [],
+        "x"
+       ]
+      ]
+     },
+     {
+      "ov": [],
+      "out": []
+     },
+     {
+      "ov": {},
+      "out": []
+     },
+     {
+      "ov": {
+       "a": "甲",
+       "b": {
+        "c": "乙"
+       },
+       "_h": "zz"
+      },
+      "out": [
+       [
+        [
+         "a"
+        ],
+        "甲"
+       ],
+       [
+        [
+         "b",
+         "c"
+        ],
+        "乙"
+       ]
+      ]
+     },
+     {
+      "ov": {
+       "arr": [
+        "x",
+        null,
+        "y"
+       ],
+       "obj": {
+        "z": "子"
+       }
+      },
+      "out": [
+       [
+        [
+         "arr",
+         0
+        ],
+        "x"
+       ],
+       [
+        [
+         "arr",
+         2
+        ],
+        "y"
+       ],
+       [
+        [
+         "obj",
+         "z"
+        ],
+        "子"
+       ]
+      ]
+     },
+     {
+      "ov": {
+       "": "空键"
+      },
+      "out": [
+       [
+        [
+         ""
+        ],
+        "空键"
+       ]
+      ]
+     }
+    ],
+    "paths": [
+     {
+      "base": null,
+      "path": [],
+      "out": null
+     },
+     {
+      "base": {
+       "a": 1,
+       "b": {
+        "c": "x"
+       }
+      },
+      "path": [
+       "a"
+      ],
+      "out": 1
+     },
+     {
+      "base": {
+       "a": 1,
+       "b": {
+        "c": "x"
+       }
+      },
+      "path": [
+       "b",
+       "c"
+      ],
+      "out": "x"
+     },
+     {
+      "base": {
+       "b": {
+        "c": "x"
+       }
+      },
+      "path": [
+       "b",
+       "z"
+      ]
+     },
+     {
+      "base": [
+       10,
+       20,
+       30
+      ],
+      "path": [
+       1
+      ],
+      "out": 20
+     },
+     {
+      "base": [
+       10,
+       20,
+       30
+      ],
+      "path": [
+       5
+      ]
+     },
+     {
+      "base": [
+       {
+        "x": "y"
+       }
+      ],
+      "path": [
+       0,
+       "x"
+      ],
+      "out": "y"
+     },
+     {
+      "base": "str",
+      "path": [
+       "0"
+      ]
+     },
+     {
+      "base": null,
+      "path": [
+       "a"
+      ]
+     },
+     {
+      "base": {
+       "a": null
+      },
+      "path": [
+       "a",
+       "b"
+      ]
+     },
+     {
+      "base": {
+       "a": {
+        "0": "z"
+       }
+      },
+      "path": [
+       "a",
+       0
+      ],
+      "out": "z"
+     }
+    ],
+    "builds": [
+     {
+      "leaves": [],
+      "out": null
+     },
+     {
+      "leaves": [
+       {
+        "path": [],
+        "zh": "中文",
+        "en": "English"
+       }
+      ],
+      "out": {
+       "_s": "English",
+       "_h": "a5"
+      }
+     },
+     {
+      "leaves": [
+       {
+        "path": [
+         "name"
+        ],
+        "zh": "名字",
+        "en": "Name"
+       }
+      ],
+      "out": {
+       "name": "Name",
+       "_h": "1p"
+      }
+     },
+     {
+      "leaves": [
+       {
+        "path": [
+         "a"
+        ],
+        "zh": "甲",
+        "en": "A"
+       },
+       {
+        "path": [
+         "b",
+         "c"
+        ],
+        "zh": "乙",
+        "en": "B"
+       }
+      ],
+      "out": {
+       "a": "A",
+       "b": {
+        "c": "B"
+       },
+       "_h": "6dbo"
+      }
+     },
+     {
+      "leaves": [
+       {
+        "path": [
+         "arr",
+         1
+        ],
+        "zh": "一",
+        "en": "one"
+       },
+       {
+        "path": [
+         "arr",
+         3
+        ],
+        "zh": "三",
+        "en": "three"
+       }
+      ],
+      "out": {
+       "arr": [
+        null,
+        "one",
+        null,
+        "three"
+       ],
+       "_h": "sfn8"
+      }
+     },
+     {
+      "leaves": [
+       {
+        "path": [
+         "arr",
+         0,
+         "x"
+        ],
+        "zh": "叉",
+        "en": "x"
+       }
+      ],
+      "out": {
+       "arr": [
+        {
+         "x": "x"
+        }
+       ],
+       "_h": "es"
+      }
+     },
+     {
+      "leaves": [
+       {
+        "path": [
+         "a"
+        ],
+        "zh": "甲",
+        "en": "A"
+       },
+       {
+        "path": [
+         "a"
+        ],
+        "zh": "甲2",
+        "en": "A2"
+       }
+      ],
+      "out": {
+       "a": "A2",
+       "_h": "dx"
+      }
+     },
+     {
+      "leaves": [
+       {
+        "path": [
+         0
+        ],
+        "zh": "零",
+        "en": "zero"
+       }
+      ],
+      "out": {
+       "0": "zero",
+       "_h": "i1"
+      }
+     },
+     {
+      "leaves": [
+       {
+        "path": [
+         "deep",
+         0,
+         "k"
+        ],
+        "zh": "深",
+        "en": "deep"
+       }
+      ],
+      "out": {
+       "deep": [
+        {
+         "k": "deep"
+        }
+       ],
+       "_h": "q4"
+      }
+     }
+    ],
+    "apply": [
+     {
+      "name": "both",
+      "base": {
+       "name": "甲",
+       "nested": {
+        "x": "乙",
+        "y": "丙"
+       },
+       "list": [
+        "一",
+        "二"
+       ],
+       "keep": "留"
+      },
+      "ov": {
+       "name": "A",
+       "nested": {
+        "x": "X"
+       },
+       "list": [
+        "one"
+       ],
+       "_h": "6dbosf"
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 3,
+      "stale": 0,
+      "value": {
+       "name": "A",
+       "nested": {
+        "x": "X",
+        "y": "丙"
+       },
+       "list": [
+        "one",
+        "二"
+       ],
+       "keep": "留"
+      }
+     },
+     {
+      "name": "stale-first",
+      "base": {
+       "name": "甲",
+       "nested": {
+        "x": "乙",
+        "y": "丙"
+       },
+       "list": [
+        "一",
+        "二"
+       ],
+       "keep": "留"
+      },
+      "ov": {
+       "name": "A",
+       "nested": {
+        "x": "X"
+       },
+       "_h": "zzbo"
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 1,
+      "stale": 1,
+      "value": {
+       "name": "甲",
+       "nested": {
+        "x": "X",
+        "y": "丙"
+       },
+       "list": [
+        "一",
+        "二"
+       ],
+       "keep": "留"
+      }
+     },
+     {
+      "name": "s-form",
+      "base": "旧",
+      "ov": {
+       "_s": "new",
+       "_h": "2u"
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 1,
+      "stale": 0,
+      "value": "new"
+     },
+     {
+      "name": "s-stale",
+      "base": "旧",
+      "ov": {
+       "_s": "new",
+       "_h": "nj"
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 0,
+      "stale": 1,
+      "value": "旧"
+     },
+     {
+      "name": "s-not-string",
+      "base": 5,
+      "ov": {
+       "_s": "new",
+       "_h": "y8"
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 0,
+      "stale": 1,
+      "value": 5
+     },
+     {
+      "name": "ov-not-object",
+      "base": {
+       "name": "甲",
+       "nested": {
+        "x": "乙",
+        "y": "丙"
+       },
+       "list": [
+        "一",
+        "二"
+       ],
+       "keep": "留"
+      },
+      "ov": "x",
+      "onto": null,
+      "hasOnto": false,
+      "applied": 0,
+      "stale": 0,
+      "value": {
+       "name": "甲",
+       "nested": {
+        "x": "乙",
+        "y": "丙"
+       },
+       "list": [
+        "一",
+        "二"
+       ],
+       "keep": "留"
+      }
+     },
+     {
+      "name": "base-scalar",
+      "base": 5,
+      "ov": {
+       "a": "b"
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 0,
+      "stale": 0,
+      "value": 5
+     },
+     {
+      "name": "onto",
+      "base": {
+       "name": "甲",
+       "nested": {
+        "x": "乙",
+        "y": "丙"
+       },
+       "list": [
+        "一",
+        "二"
+       ],
+       "keep": "留"
+      },
+      "ov": {
+       "name": "A",
+       "nested": {
+        "x": "X"
+       },
+       "list": [
+        "one"
+       ],
+       "_h": "6dbosf"
+      },
+      "onto": {
+       "name": "占位",
+       "nested": {
+        "x": "占"
+       },
+       "list": [
+        "占"
+       ],
+       "extra": 1
+      },
+      "hasOnto": true,
+      "applied": 3,
+      "stale": 0,
+      "value": {
+       "name": "A",
+       "nested": {
+        "x": "X"
+       },
+       "list": [
+        "one"
+       ],
+       "extra": 1
+      }
+     },
+     {
+      "name": "array-ov",
+      "base": [
+       "一",
+       "二",
+       "三"
+      ],
+      "ov": {
+       "0": "one",
+       "2": "three",
+       "_h": "sfn8"
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 2,
+      "stale": 0,
+      "value": [
+       "one",
+       "二",
+       "three"
+      ]
+     },
+     {
+      "name": "array-mismatch",
+      "base": {
+       "a": "一"
+      },
+      "ov": {
+       "0": "one",
+       "_h": "sf"
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 0,
+      "stale": 1,
+      "value": {
+       "a": "一"
+      }
+     },
+     {
+      "name": "non-numeric-key",
+      "base": [
+       "一"
+      ],
+      "ov": {
+       "x": "X",
+       "_h": "sf"
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 0,
+      "stale": 1,
+      "value": [
+       "一"
+      ]
+     },
+     {
+      "name": "deep-object-t",
+      "base": {
+       "a": "一"
+      },
+      "ov": {
+       "a": {
+        "b": "x"
+       },
+       "_h": ""
+      },
+      "onto": {
+       "a": {
+        "b": "占"
+       }
+      },
+      "hasOnto": true,
+      "applied": 0,
+      "stale": 1,
+      "value": {
+       "a": {
+        "b": "占"
+       }
+      }
+     }
+    ],
+    "fileApply": [
+     {
+      "name": "both",
+      "json": {
+       "r1": {
+        "name": "甲",
+        "v": [
+         "一"
+        ]
+       },
+       "r2": {
+        "name": "乙"
+       }
+      },
+      "ov": {
+       "r1": {
+        "name": "A",
+        "_h": "6d"
+       },
+       "r2": {
+        "name": "B",
+        "_h": "bo"
+       },
+       "r3": {
+        "name": "C",
+        "_h": "zz"
+       }
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 2,
+      "stale": 0,
+      "value": {
+       "r1": {
+        "name": "A",
+        "v": [
+         "一"
+        ]
+       },
+       "r2": {
+        "name": "B"
+       }
+      }
+     },
+     {
+      "name": "onto",
+      "json": {
+       "r1": {
+        "name": "甲",
+        "v": [
+         "一"
+        ]
+       },
+       "r2": {
+        "name": "乙"
+       }
+      },
+      "ov": {
+       "r1": {
+        "name": "A",
+        "_h": "6d"
+       },
+       "r2": {
+        "name": "B",
+        "_h": "bo"
+       },
+       "r3": {
+        "name": "C",
+        "_h": "zz"
+       }
+      },
+      "onto": {
+       "r1": {
+        "name": "占",
+        "v": [
+         "占"
+        ]
+       },
+       "r2": {
+        "name": "占"
+       },
+       "r9": 1
+      },
+      "hasOnto": true,
+      "applied": 2,
+      "stale": 0,
+      "value": {
+       "r1": {
+        "name": "A",
+        "v": [
+         "占"
+        ]
+       },
+       "r2": {
+        "name": "B"
+       },
+       "r9": 1
+      }
+     },
+     {
+      "name": "not-object",
+      "json": "x",
+      "ov": {
+       "r1": {
+        "name": "A",
+        "_h": "6d"
+       },
+       "r2": {
+        "name": "B",
+        "_h": "bo"
+       },
+       "r3": {
+        "name": "C",
+        "_h": "zz"
+       }
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 0,
+      "stale": 0,
+      "value": "x"
+     },
+     {
+      "name": "null-json",
+      "json": null,
+      "ov": {
+       "r1": {
+        "name": "A",
+        "_h": "6d"
+       },
+       "r2": {
+        "name": "B",
+        "_h": "bo"
+       },
+       "r3": {
+        "name": "C",
+        "_h": "zz"
+       }
+      },
+      "onto": null,
+      "hasOnto": false,
+      "applied": 0,
+      "stale": 0,
+      "value": null
+     }
+    ]
+   },
+   "outs": {
+    "OVERLAY_VERSION": "0x3ff0000000000000",
+    "hashes": "[{\"out\":\"fp\",\"s\":\"\"},{\"out\":\"7g\",\"s\":\"a\"},{\"out\":\"ig\",\"s\":\"攻击力\"},{\"out\":\"az\",\"s\":\"abc\"},{\"out\":\"t0\",\"s\":\"你好世界\"},{\"out\":\"dk\",\"s\":\"😀\"},{\"out\":\"4f\",\"s\":\"\\u0000\"},{\"out\":\"xh\",\"s\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"},{\"out\":\"0b\",\"s\":0x405ec00000000000},{\"out\":\"gk\",\"s\":null},{\"out\":\"39\",\"s\":true}]",
+    "walk": "[{\"out\":[],\"ov\":null},{\"out\":[[[],\"x\"]],\"ov\":\"x\"},{\"out\":[],\"ov\":[]},{\"out\":[],\"ov\":{}},{\"out\":[[[\"a\"],\"甲\"],[[\"b\",\"c\"],\"乙\"]],\"ov\":{\"_h\":\"zz\",\"a\":\"甲\",\"b\":{\"c\":\"乙\"}}},{\"out\":[[[\"arr\",0x0000000000000000],\"x\"],[[\"arr\",0x4000000000000000],\"y\"],[[\"obj\",\"z\"],\"子\"]],\"ov\":{\"arr\":[\"x\",null,\"y\"],\"obj\":{\"z\":\"子\"}}},{\"out\":[[[\"\"],\"空键\"]],\"ov\":{\"\":\"空键\"}}]",
+    "paths": "[{\"base\":null,\"out\":null,\"path\":[]},{\"base\":{\"a\":0x3ff0000000000000,\"b\":{\"c\":\"x\"}},\"out\":0x3ff0000000000000,\"path\":[\"a\"]},{\"base\":{\"a\":0x3ff0000000000000,\"b\":{\"c\":\"x\"}},\"out\":\"x\",\"path\":[\"b\",\"c\"]},{\"base\":{\"b\":{\"c\":\"x\"}},\"out\":null,\"path\":[\"b\",\"z\"]},{\"base\":[0x4024000000000000,0x4034000000000000,0x403e000000000000],\"out\":0x4034000000000000,\"path\":[0x3ff0000000000000]},{\"base\":[0x4024000000000000,0x4034000000000000,0x403e000000000000],\"out\":null,\"path\":[0x4014000000000000]},{\"base\":[{\"x\":\"y\"}],\"out\":\"y\",\"path\":[0x0000000000000000,\"x\"]},{\"base\":\"str\",\"out\":null,\"path\":[\"0\"]},{\"base\":null,\"out\":null,\"path\":[\"a\"]},{\"base\":{\"a\":null},\"out\":null,\"path\":[\"a\",\"b\"]},{\"base\":{\"a\":{\"0\":\"z\"}},\"out\":\"z\",\"path\":[\"a\",0x0000000000000000]}]",
+    "builds": "[{\"leaves\":[],\"out\":null},{\"leaves\":[{\"en\":\"English\",\"path\":[],\"zh\":\"中文\"}],\"out\":{\"_h\":\"a5\",\"_s\":\"English\"}},{\"leaves\":[{\"en\":\"Name\",\"path\":[\"name\"],\"zh\":\"名字\"}],\"out\":{\"_h\":\"1p\",\"name\":\"Name\"}},{\"leaves\":[{\"en\":\"A\",\"path\":[\"a\"],\"zh\":\"甲\"},{\"en\":\"B\",\"path\":[\"b\",\"c\"],\"zh\":\"乙\"}],\"out\":{\"_h\":\"6dbo\",\"a\":\"A\",\"b\":{\"c\":\"B\"}}},{\"leaves\":[{\"en\":\"one\",\"path\":[\"arr\",0x3ff0000000000000],\"zh\":\"一\"},{\"en\":\"three\",\"path\":[\"arr\",0x4008000000000000],\"zh\":\"三\"}],\"out\":{\"_h\":\"sfn8\",\"arr\":[null,\"one\",null,\"three\"]}},{\"leaves\":[{\"en\":\"x\",\"path\":[\"arr\",0x0000000000000000,\"x\"],\"zh\":\"叉\"}],\"out\":{\"_h\":\"es\",\"arr\":[{\"x\":\"x\"}]}},{\"leaves\":[{\"en\":\"A\",\"path\":[\"a\"],\"zh\":\"甲\"},{\"en\":\"A2\",\"path\":[\"a\"],\"zh\":\"甲2\"}],\"out\":{\"_h\":\"dx\",\"a\":\"A2\"}},{\"leaves\":[{\"en\":\"zero\",\"path\":[0x0000000000000000],\"zh\":\"零\"}],\"out\":{\"0\":\"zero\",\"_h\":\"i1\"}},{\"leaves\":[{\"en\":\"deep\",\"path\":[\"deep\",0x0000000000000000,\"k\"],\"zh\":\"深\"}],\"out\":{\"_h\":\"q4\",\"deep\":[{\"k\":\"deep\"}]}}]",
+    "apply": "[{\"applied\":0x4008000000000000,\"base\":{\"keep\":\"留\",\"list\":[\"一\",\"二\"],\"name\":\"甲\",\"nested\":{\"x\":\"乙\",\"y\":\"丙\"}},\"hasOnto\":false,\"name\":\"both\",\"onto\":null,\"ov\":{\"_h\":\"6dbosf\",\"list\":[\"one\"],\"name\":\"A\",\"nested\":{\"x\":\"X\"}},\"stale\":0x0000000000000000,\"value\":{\"keep\":\"留\",\"list\":[\"one\",\"二\"],\"name\":\"A\",\"nested\":{\"x\":\"X\",\"y\":\"丙\"}}},{\"applied\":0x3ff0000000000000,\"base\":{\"keep\":\"留\",\"list\":[\"一\",\"二\"],\"name\":\"甲\",\"nested\":{\"x\":\"乙\",\"y\":\"丙\"}},\"hasOnto\":false,\"name\":\"stale-first\",\"onto\":null,\"ov\":{\"_h\":\"zzbo\",\"name\":\"A\",\"nested\":{\"x\":\"X\"}},\"stale\":0x3ff0000000000000,\"value\":{\"keep\":\"留\",\"list\":[\"一\",\"二\"],\"name\":\"甲\",\"nested\":{\"x\":\"X\",\"y\":\"丙\"}}},{\"applied\":0x3ff0000000000000,\"base\":\"旧\",\"hasOnto\":false,\"name\":\"s-form\",\"onto\":null,\"ov\":{\"_h\":\"2u\",\"_s\":\"new\"},\"stale\":0x0000000000000000,\"value\":\"new\"},{\"applied\":0x0000000000000000,\"base\":\"旧\",\"hasOnto\":false,\"name\":\"s-stale\",\"onto\":null,\"ov\":{\"_h\":\"nj\",\"_s\":\"new\"},\"stale\":0x3ff0000000000000,\"value\":\"旧\"},{\"applied\":0x0000000000000000,\"base\":0x4014000000000000,\"hasOnto\":false,\"name\":\"s-not-string\",\"onto\":null,\"ov\":{\"_h\":\"y8\",\"_s\":\"new\"},\"stale\":0x3ff0000000000000,\"value\":0x4014000000000000},{\"applied\":0x0000000000000000,\"base\":{\"keep\":\"留\",\"list\":[\"一\",\"二\"],\"name\":\"甲\",\"nested\":{\"x\":\"乙\",\"y\":\"丙\"}},\"hasOnto\":false,\"name\":\"ov-not-object\",\"onto\":null,\"ov\":\"x\",\"stale\":0x0000000000000000,\"value\":{\"keep\":\"留\",\"list\":[\"一\",\"二\"],\"name\":\"甲\",\"nested\":{\"x\":\"乙\",\"y\":\"丙\"}}},{\"applied\":0x0000000000000000,\"base\":0x4014000000000000,\"hasOnto\":false,\"name\":\"base-scalar\",\"onto\":null,\"ov\":{\"a\":\"b\"},\"stale\":0x0000000000000000,\"value\":0x4014000000000000},{\"applied\":0x4008000000000000,\"base\":{\"keep\":\"留\",\"list\":[\"一\",\"二\"],\"name\":\"甲\",\"nested\":{\"x\":\"乙\",\"y\":\"丙\"}},\"hasOnto\":true,\"name\":\"onto\",\"onto\":{\"extra\":0x3ff0000000000000,\"list\":[\"占\"],\"name\":\"占位\",\"nested\":{\"x\":\"占\"}},\"ov\":{\"_h\":\"6dbosf\",\"list\":[\"one\"],\"name\":\"A\",\"nested\":{\"x\":\"X\"}},\"stale\":0x0000000000000000,\"value\":{\"extra\":0x3ff0000000000000,\"list\":[\"one\"],\"name\":\"A\",\"nested\":{\"x\":\"X\"}}},{\"applied\":0x4000000000000000,\"base\":[\"一\",\"二\",\"三\"],\"hasOnto\":false,\"name\":\"array-ov\",\"onto\":null,\"ov\":{\"0\":\"one\",\"2\":\"three\",\"_h\":\"sfn8\"},\"stale\":0x0000000000000000,\"value\":[\"one\",\"二\",\"three\"]},{\"applied\":0x0000000000000000,\"base\":{\"a\":\"一\"},\"hasOnto\":false,\"name\":\"array-mismatch\",\"onto\":null,\"ov\":{\"0\":\"one\",\"_h\":\"sf\"},\"stale\":0x3ff0000000000000,\"value\":{\"a\":\"一\"}},{\"applied\":0x0000000000000000,\"base\":[\"一\"],\"hasOnto\":false,\"name\":\"non-numeric-key\",\"onto\":null,\"ov\":{\"_h\":\"sf\",\"x\":\"X\"},\"stale\":0x3ff0000000000000,\"value\":[\"一\"]},{\"applied\":0x0000000000000000,\"base\":{\"a\":\"一\"},\"hasOnto\":true,\"name\":\"deep-object-t\",\"onto\":{\"a\":{\"b\":\"占\"}},\"ov\":{\"_h\":\"\",\"a\":{\"b\":\"x\"}},\"stale\":0x3ff0000000000000,\"value\":{\"a\":{\"b\":\"占\"}}}]",
+    "fileApply": "[{\"applied\":0x4000000000000000,\"hasOnto\":false,\"json\":{\"r1\":{\"name\":\"甲\",\"v\":[\"一\"]},\"r2\":{\"name\":\"乙\"}},\"name\":\"both\",\"onto\":null,\"ov\":{\"r1\":{\"_h\":\"6d\",\"name\":\"A\"},\"r2\":{\"_h\":\"bo\",\"name\":\"B\"},\"r3\":{\"_h\":\"zz\",\"name\":\"C\"}},\"stale\":0x0000000000000000,\"value\":{\"r1\":{\"name\":\"A\",\"v\":[\"一\"]},\"r2\":{\"name\":\"B\"}}},{\"applied\":0x4000000000000000,\"hasOnto\":true,\"json\":{\"r1\":{\"name\":\"甲\",\"v\":[\"一\"]},\"r2\":{\"name\":\"乙\"}},\"name\":\"onto\",\"onto\":{\"r1\":{\"name\":\"占\",\"v\":[\"占\"]},\"r2\":{\"name\":\"占\"},\"r9\":0x3ff0000000000000},\"ov\":{\"r1\":{\"_h\":\"6d\",\"name\":\"A\"},\"r2\":{\"_h\":\"bo\",\"name\":\"B\"},\"r3\":{\"_h\":\"zz\",\"name\":\"C\"}},\"stale\":0x0000000000000000,\"value\":{\"r1\":{\"name\":\"A\",\"v\":[\"占\"]},\"r2\":{\"name\":\"B\"},\"r9\":0x3ff0000000000000}},{\"applied\":0x0000000000000000,\"hasOnto\":false,\"json\":\"x\",\"name\":\"not-object\",\"onto\":null,\"ov\":{\"r1\":{\"_h\":\"6d\",\"name\":\"A\"},\"r2\":{\"_h\":\"bo\",\"name\":\"B\"},\"r3\":{\"_h\":\"zz\",\"name\":\"C\"}},\"stale\":0x0000000000000000,\"value\":\"x\"},{\"applied\":0x0000000000000000,\"hasOnto\":false,\"json\":null,\"name\":\"null-json\",\"onto\":null,\"ov\":{\"r1\":{\"_h\":\"6d\",\"name\":\"A\"},\"r2\":{\"_h\":\"bo\",\"name\":\"B\"},\"r3\":{\"_h\":\"zz\",\"name\":\"C\"}},\"stale\":0x0000000000000000,\"value\":null}]"
+   }
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "items": [
+  {
+   "name": "art.badDir",
+   "want": "{\"detail\":\"bad dir\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "art.limit",
+   "want": "{\"detail\":\"art limit\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "art.noEffect",
+   "want": "{\"detail\":\"effect not available\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "art.notArt",
+   "want": "{\"detail\":\"not an art\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "art.outOfField",
+   "want": "{\"error\":\"BAD_TILE\"}"
+  },
+  {
+   "name": "art.state",
+   "want": "{\"arts\":0x3ff0000000000000,\"board\":[[\"10,5\",0x4000000000000000,\"c1\",[]],[\"9,5\",0x4008000000000000,\"c2\",[]],[\"11,5\",0x4010000000000000,\"c3\",[]]],\"equipped\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onArt\",0x3ff0000000000000,null,null],[\"repay\",\"a1\",0x3ff0000000000000],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "art.up",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "capacity.e1",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "capacity.e2",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "capacity.e3",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "capacity.state",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x4010000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4010000000000000,0x4014000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onEquip\",0x4000000000000000,0x3ff0000000000000,null],[\"recompute\"],[\"item\",\"onEquip\",0x4008000000000000,0x3ff0000000000000,null],[\"recompute\"],[\"item\",\"onDestroy\",0x4000000000000000,0x3ff0000000000000,\"replace\"],[\"repay\",\"e1\",0x3ff0000000000000],[\"item\",\"onEquip\",0x4010000000000000,0x3ff0000000000000,null],[\"recompute\"],[\"item\",\"onDestroy\",0x4008000000000000,0x3ff0000000000000,\"replace\"],[\"repay\",\"e2\",0x3ff0000000000000],[\"item\",\"onEquip\",0x4014000000000000,0x3ff0000000000000,null],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "capacity.wide",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "consume.keep",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "consume.keepState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x4008000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4008000000000000,0x4010000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onEquip\",0x4010000000000000,0x3ff0000000000000,null],[\"item\",\"onDestroy\",0x4000000000000000,0x3ff0000000000000,\"replace\"],[\"repay\",\"e1\",0x3ff0000000000000],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "consume.noEffect",
+   "want": "{\"detail\":\"effect not available\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "consume.ok",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "consume.refuse",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "consume.refuseState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x4000000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4000000000000000,0x4008000000000000]],[0x4010000000000000,\"cons1\",[]],null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onEquip\",0x4010000000000000,0x3ff0000000000000,null]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "consume.state",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x4008000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4008000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onEquip\",0x4010000000000000,0x3ff0000000000000,null],[\"item\",\"onDestroy\",0x4000000000000000,0x3ff0000000000000,\"replace\"],[\"repay\",\"e1\",0x3ff0000000000000],[\"repay\",\"cons1\",0x3ff0000000000000],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "destroy.chess",
+   "want": "{\"detail\":\"only items can be destroyed\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "destroy.equipped",
+   "want": "{\"detail\":\"equipped items are locked\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "destroy.equippedState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x3ff0000000000000,\"hand\":[[0x4000000000000000,\"c1\",[0x4008000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "destroy.hand",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "destroy.handState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x0000000000000000,\"hand\":[null,null,null,null,null,null,null,null,null,null],\"log\":[[\"repay\",\"e1\",0x3ff0000000000000],[\"item\",\"onDestroy\",0x3ff0000000000000,null,\"player\"],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "destroy.missing",
+   "want": "{\"detail\":\"only items can be destroyed\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "equip.badReplace",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "equip.badTarget",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "equip.first",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "equip.firstState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x3ff0000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4000000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onEquip\",0x4000000000000000,0x3ff0000000000000,null],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "equip.itemTarget",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "equip.merge",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "equip.mergeState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x3ff0000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[]],null,null,null,null,null,null,null,null,[0x4010000000000000,\"m1_b\",[]]],\"log\":[[\"dispatch\",\"onMerge\"],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "equip.missingItem",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "equip.notEquip",
+   "want": "{\"detail\":\"not equipment\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "equip.replaceState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x4010000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4010000000000000,0x4018000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onDestroy\",0x4008000000000000,0x3ff0000000000000,\"replace\"],[\"repay\",\"e2\",0x3ff0000000000000],[\"item\",\"onEquip\",0x4018000000000000,0x3ff0000000000000,null],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "equip.replaceUid",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "equip.second",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "equip.secondState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x4000000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4000000000000000,0x4008000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onEquip\",0x4008000000000000,0x3ff0000000000000,null],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "equip.third",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "equip.thirdState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x4008000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4008000000000000,0x4010000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onDestroy\",0x4000000000000000,0x3ff0000000000000,\"replace\"],[\"repay\",\"e1\",0x3ff0000000000000],[\"item\",\"onEquip\",0x4010000000000000,0x3ff0000000000000,null],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "plus.morph",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "plus.policy",
+   "want": "{\"occupies\":false}"
+  },
+  {
+   "name": "plus.replaceMorph",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "plus.secondMorph",
+   "want": "{\"detail\":\"morph already equipped\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "plus.state",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x4008000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4000000000000000,0x4008000000000000,0x4010000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onEquip\",0x4000000000000000,0x3ff0000000000000,null],[\"recompute\"],[\"item\",\"onEquip\",0x4008000000000000,0x3ff0000000000000,null],[\"recompute\"],[\"item\",\"onEquip\",0x4010000000000000,0x3ff0000000000000,null],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "plus.third",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "plus.thirdState",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x4010000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[0x4008000000000000,0x4010000000000000,0x4018000000000000]],null,null,null,null,null,null,null,null,null],\"log\":[[\"item\",\"onDestroy\",0x4000000000000000,0x3ff0000000000000,\"replace\"],[\"repay\",\"e1\",0x3ff0000000000000],[\"item\",\"onEquip\",0x4018000000000000,0x3ff0000000000000,null],[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  },
+  {
+   "name": "unequip.locked",
+   "want": "{\"detail\":\"equipped items are locked\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "unequip.notEquipped",
+   "want": "{\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "unequip.ok",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "unequip.player",
+   "want": "{\"detail\":\"equipped items are locked\",\"error\":\"BAD_TARGET\"}"
+  },
+  {
+   "name": "unequip.state",
+   "want": "{\"arts\":0x0000000000000000,\"board\":[],\"equipped\":0x3ff0000000000000,\"hand\":[[0x3ff0000000000000,\"c1\",[]],null,null,null,null,null,null,null,null,[0x4000000000000000,\"e1\",[]]],\"log\":[[\"recompute\"]],\"temp\":[null,null,null,null,null]}"
+  }
+ ]
+}

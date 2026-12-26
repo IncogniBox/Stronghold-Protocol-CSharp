@@ -1,0 +1,439 @@
+{
+ "checks": [
+  {
+   "name": "i18n",
+   "out": "{\"errText\":{\"ALREADY\":\"已完成该操作\",\"BAD_MSG\":\"无效的请求\",\"BAD_TARGET\":\"无效的目标\",\"BAD_TILE\":\"无法部署在该位置\",\"BOARD_FULL\":\"已达到部署上限\",\"CONTENT_NOT_READY\":\"仍有博士未载入房间的插件内容\",\"ELIMINATED\":\"你已被淘汰\",\"HAND_FULL\":\"整备区已满\",\"INTERNAL\":\"服务器内部错误\",\"MAX_LEVEL\":\"调度中心已达最高等级\",\"NOT_HOST\":\"只有房主可以操作\",\"NOT_IN_ROOM\":\"你不在房间中\",\"NOT_READY\":\"仍有玩家未就绪\",\"NOT_YOUR_TURN\":\"尚未轮到你\",\"NO_FUNDS\":\"资金不足\",\"PLUGIN_BLOCKED\":\"该插件不能在房间中启用\",\"PLUGIN_BUSY\":\"本服务器同时运行的插件组合已达上限，请稍后再试\",\"PLUGIN_CONFLICT\":\"所选插件互相冲突\",\"PLUGIN_CONSENT\":\"还有玩家未同意运行受信任插件\",\"PLUGIN_DEPENDENCY\":\"缺少该插件需要的其他插件\",\"PLUGIN_INCOMPATIBLE\":\"该插件不适配本服务器的游戏版本\",\"PLUGIN_LIMIT\":\"所选插件的素材总量超出本服务器的上限\",\"PLUGIN_RULE_CONFLICT\":\"两个插件把同一个规则开关设成了不同的选项\",\"PLUGIN_SCRIPTS_DISABLED\":\"服主没有启用脚本插件\",\"PLUGIN_SCRIPT_CHECK\":\"脚本未通过兼容性检查\",\"PLUGIN_SCRIPT_CONFLICT\":\"两个插件注册了同一个效果\",\"PLUGIN_SCRIPT_OVERRIDE\":\"插件未声明要替换的官方技能\",\"PLUGIN_TRUST_PIN\":\"插件的锁文件或文件内容与服主钉住的哈希不符\",\"PLUGIN_TRUST_PUBLIC\":\"公网监听默认禁止受信任插件\",\"PLUGIN_UNKNOWN\":\"本服务器没有安装该插件\",\"RATE\":\"操作过于频繁\",\"ROOM_CODE_TAKEN\":\"固定同盟密钥已被另一个房间占用，请先关闭那个房间\",\"ROOM_FULL\":\"房间已满\",\"ROOM_NOT_FOUND\":\"未找到该同盟密钥对应的房间\",\"ROOM_STARTED\":\"模拟已开始\",\"SERVER_FULL\":\"服务器已满\",\"SESSION_IN_USE\":\"此对局仍在其他窗口中，或当前浏览器无法安全恢复。请关闭原窗口后重试。\",\"SOLD_OUT\":\"已售出\",\"SPECTATOR\":\"观战中无法进行该操作\",\"TEMP_NOT_EMPTY\":\"临时整备区不为空\",\"TEST_CONFIRM\":\"这是测试房间，不计入任何记录。确认加入？\",\"TEST_DISABLED\":\"测试模式未开启\",\"TEST_FORBIDDEN\":\"这不是测试房间\",\"VERSION_UNKNOWN\":\"本服务器没有启用该版本\",\"VERSION_UNSUPPORTED\":\"该版本不能用于当前房间，请检查模拟方式与插件支持的版本\",\"VERSION_VOTE\":\"切换版本投票进行中，请等投票结束\",\"WRONG_PHASE\":\"当前阶段无法进行该操作\"},\"format\":[\"\",\"没有占位符\",\"甲\",\"{a}\",\"{a}\",\"{a}\",\"A{b}\",\"3\",\"1.5\",\"-0.5\",\"true\",\"\",\"x、y\",\"x、y、z\",\"\",\"名字\",\"\",\"\",\"\",\"other\",\"other\",\"дней\",\"{n|one:a|two:b}\",\"{n|a|b|c}\",\"b\",\"other\",\"甲号\",\"{1}{2}\",\"{a}\",\"第 14 回合 · 最终攻势\",\"x\",\"x\",\"x\",\"A 1 B 2 C\"],\"forms\":[{\"one\":\"second\",\"other\":\"seconds\"},{\"few\":\"дня\",\"many\":\"дней\",\"one\":\"день\",\"other\":\"дня\"},{\"one\":\"b\",\"other\":\"c\",\"zero\":\"a\"},null,null,null,{\"few\":\"c\",\"one\":\"a\",\"other\":\"b\"},null,null,{\"one\":\"\",\"other\":\"\"},null],\"listSep\":[\"x、y\",\"x、y\",\"x、y\",\"x、y\"],\"plural\":[\"other\",\"other\",\"other\",\"other\",\"one\",\"other\",\"other\",\"one\",\"one\"],\"t\":[\"成功\",\"这一级商店要 2 个干员和 3 个装备\",\"\",\"x\",\"a、b层\",\"甲\"],\"tName\":[\"甲\",\"甲\",\"<en>甲\",\"\",\"\",\"<zh-TW>甲\"]}",
+   "spec": {
+    "format": [
+     {
+      "tpl": null,
+      "params": {
+       "a": 1
+      },
+      "lang": null
+     },
+     {
+      "tpl": "没有占位符",
+      "params": {
+       "a": 1
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": "甲"
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {},
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": null,
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": "str",
+      "lang": null
+     },
+     {
+      "tpl": "{a}{b}",
+      "params": {
+       "a": "A"
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": 3
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": 1.5
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": -0.5
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": true
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": null
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": [
+        "x",
+        "y"
+       ]
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": [
+        "x",
+        "",
+        [
+         "y",
+         "z"
+        ]
+       ]
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": []
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": {
+        "dn": "名字"
+       }
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": {
+        "x": 1
+       }
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": {
+        "dn": ""
+       }
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": {
+        "dn": null
+       }
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{n|one|other}",
+      "params": {
+       "n": 1
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{n|one|other}",
+      "params": {
+       "n": 2
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{n|one:день|few:дня|other:дней}",
+      "params": {
+       "n": 1
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{n|one:a|two:b}",
+      "params": {
+       "n": 5
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{n|a|b|c}",
+      "params": {
+       "n": 1
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{n|a|b}",
+      "params": {
+       "n": 0
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a|one|other}",
+      "params": {
+       "a": "1"
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{0}号",
+      "params": [
+       "甲",
+       "乙"
+      ],
+      "lang": null
+     },
+     {
+      "tpl": "{1}{2}",
+      "params": [
+       "甲"
+      ],
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": [
+       "甲",
+       "乙"
+      ],
+      "lang": null
+     },
+     {
+      "tpl": "第 {r} 回合 · 最终攻势",
+      "params": {
+       "r": 14
+      },
+      "lang": null
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": "x"
+      },
+      "lang": "en"
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": "x"
+      },
+      "lang": "zh-TW"
+     },
+     {
+      "tpl": "{a}",
+      "params": {
+       "a": "x"
+      },
+      "lang": "zz"
+     },
+     {
+      "tpl": "A {a} B {b} C",
+      "params": {
+       "a": 1,
+       "b": 2
+      },
+      "lang": null
+     }
+    ],
+    "forms": [
+     "|second|seconds",
+     "|one:день|few:дня|many:дней|other:дня",
+     "|zero:a|one:b|other:c",
+     "|a|b|c",
+     "|one:a",
+     "|other:a|other:b",
+     "|one:a|other:b|few:c",
+     "",
+     "|a",
+     "|one:|other:",
+     "x|a|b"
+    ],
+    "plural": [
+     [
+      "zh",
+      1
+     ],
+     [
+      "zh",
+      2
+     ],
+     [
+      "zh",
+      1.5
+     ],
+     [
+      "zh-TW",
+      1
+     ],
+     [
+      "en",
+      1
+     ],
+     [
+      "en",
+      2
+     ],
+     [
+      "en",
+      1.5
+     ],
+     [
+      "zz",
+      1
+     ],
+     [
+      "",
+      1
+     ]
+    ],
+    "langs": [
+     "zh",
+     "en",
+     "zh-TW",
+     "zz"
+    ],
+    "tCases": [
+     {
+      "id": "成功",
+      "params": null
+     },
+     {
+      "id": "这一级商店要 {chess} 个干员和 {item} 个装备",
+      "params": {
+       "chess": 2,
+       "item": 3
+      }
+     },
+     {
+      "id": null,
+      "params": {
+       "a": 1
+      }
+     },
+     {
+      "id": "x",
+      "params": {
+       "a": 1
+      }
+     },
+     {
+      "id": "{n}层",
+      "params": {
+       "n": [
+        "a",
+        "b"
+       ]
+      }
+     },
+     {
+      "id": "{a}",
+      "params": {
+       "a": {
+        "dn": "甲"
+       }
+      }
+     }
+    ],
+    "tNames": [
+     {
+      "name": "甲",
+      "lang": null
+     },
+     {
+      "name": "甲",
+      "lang": "zh"
+     },
+     {
+      "name": "甲",
+      "lang": "en"
+     },
+     {
+      "name": "",
+      "lang": "en"
+     },
+     {
+      "name": null,
+      "lang": "en"
+     },
+     {
+      "name": "甲",
+      "lang": "zh-TW"
+     }
+    ],
+    "errText": {
+     "SESSION_IN_USE": "此对局仍在其他窗口中，或当前浏览器无法安全恢复。请关闭原窗口后重试。",
+     "BAD_MSG": "无效的请求",
+     "RATE": "操作过于频繁",
+     "NOT_IN_ROOM": "你不在房间中",
+     "ROOM_NOT_FOUND": "未找到该同盟密钥对应的房间",
+     "ROOM_FULL": "房间已满",
+     "SERVER_FULL": "服务器已满",
+     "ROOM_STARTED": "模拟已开始",
+     "NOT_HOST": "只有房主可以操作",
+     "NOT_READY": "仍有玩家未就绪",
+     "ROOM_CODE_TAKEN": "固定同盟密钥已被另一个房间占用，请先关闭那个房间",
+     "WRONG_PHASE": "当前阶段无法进行该操作",
+     "NO_FUNDS": "资金不足",
+     "HAND_FULL": "整备区已满",
+     "BOARD_FULL": "已达到部署上限",
+     "BAD_TILE": "无法部署在该位置",
+     "BAD_TARGET": "无效的目标",
+     "SOLD_OUT": "已售出",
+     "MAX_LEVEL": "调度中心已达最高等级",
+     "NOT_YOUR_TURN": "尚未轮到你",
+     "ALREADY": "已完成该操作",
+     "TEMP_NOT_EMPTY": "临时整备区不为空",
+     "ELIMINATED": "你已被淘汰",
+     "SPECTATOR": "观战中无法进行该操作",
+     "INTERNAL": "服务器内部错误",
+     "PLUGIN_UNKNOWN": "本服务器没有安装该插件",
+     "PLUGIN_BLOCKED": "该插件不能在房间中启用",
+     "PLUGIN_DEPENDENCY": "缺少该插件需要的其他插件",
+     "PLUGIN_CONFLICT": "所选插件互相冲突",
+     "PLUGIN_LIMIT": "所选插件的素材总量超出本服务器的上限",
+     "PLUGIN_RULE_CONFLICT": "两个插件把同一个规则开关设成了不同的选项",
+     "PLUGIN_INCOMPATIBLE": "该插件不适配本服务器的游戏版本",
+     "PLUGIN_BUSY": "本服务器同时运行的插件组合已达上限，请稍后再试",
+     "PLUGIN_CONSENT": "还有玩家未同意运行受信任插件",
+     "PLUGIN_SCRIPTS_DISABLED": "服主没有启用脚本插件",
+     "PLUGIN_TRUST_PIN": "插件的锁文件或文件内容与服主钉住的哈希不符",
+     "PLUGIN_TRUST_PUBLIC": "公网监听默认禁止受信任插件",
+     "PLUGIN_SCRIPT_CONFLICT": "两个插件注册了同一个效果",
+     "PLUGIN_SCRIPT_OVERRIDE": "插件未声明要替换的官方技能",
+     "PLUGIN_SCRIPT_CHECK": "脚本未通过兼容性检查",
+     "CONTENT_NOT_READY": "仍有博士未载入房间的插件内容",
+     "TEST_CONFIRM": "这是测试房间，不计入任何记录。确认加入？",
+     "TEST_DISABLED": "测试模式未开启",
+     "TEST_FORBIDDEN": "这不是测试房间",
+     "VERSION_UNKNOWN": "本服务器没有启用该版本",
+     "VERSION_UNSUPPORTED": "该版本不能用于当前房间，请检查模拟方式与插件支持的版本",
+     "VERSION_VOTE": "切换版本投票进行中，请等投票结束"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "checks": [
+  {
+   "name": "uicomponents",
+   "spec": {
+    "assets": {
+     "ui": {
+      "shopCard/img_chess_level_1": "/ui/tier1.png",
+      "shopCard/img_chess_level_3": "/ui/tier3.png"
+     }
+    },
+    "tables": {
+     "assets": {
+      "ui": {
+       "shopCard/img_chess_level_1": "/ui/tier1.png",
+       "shopCard/img_chess_level_3": "/ui/tier3.png"
+      }
+     },
+     "config": {
+      "modes": {
+       "mode_multi_hard": {
+        "id": "mode_multi_hard"
+       }
+      }
+     },
+     "chess": {
+      "c1": {
+       "chessId": "c1"
+      },
+      "bad": 0
+     },
+     "tokens": {
+      "t1": {
+       "tokenId": "t1"
+      }
+     },
+     "factions": {
+      "f1": {
+       "id": "f1"
+      }
+     },
+     "choices": {
+      "k1": true
+     },
+     "backups": {
+      "tokens": {
+       "bt1": {
+        "tokenId": "bt1"
+       }
+      }
+     }
+    },
+    "tiers": [
+     {
+      "which": "num",
+      "v": 1
+     },
+     {
+      "which": "num",
+      "v": 2
+     },
+     {
+      "which": "num",
+      "v": 3
+     },
+     {
+      "which": "num",
+      "v": 6
+     },
+     {
+      "which": "num",
+      "v": 7
+     },
+     {
+      "which": "num",
+      "v": 0
+     },
+     {
+      "which": "num",
+      "v": -1
+     },
+     {
+      "which": "num",
+      "v": 3.5
+     },
+     {
+      "which": "str",
+      "v": "3"
+     },
+     {
+      "which": "str",
+      "v": "x"
+     },
+     {
+      "which": "null"
+     },
+     {
+      "which": "bool",
+      "v": true
+     }
+    ],
+    "diys": [
+     {
+      "name": "present",
+      "id": "bt1"
+     },
+     {
+      "name": "missing",
+      "id": "nope"
+     },
+     {
+      "name": "number",
+      "id": 5
+     },
+     {
+      "name": "null",
+      "id": null
+     }
+    ]
+   },
+   "out": "{\"diys\":[{\"got\":{\"tokenId\":\"bt1\"},\"name\":\"present\"},{\"got\":null,\"name\":\"missing\"},{\"got\":null,\"name\":\"number\"},{\"got\":null,\"name\":\"null\"}],\"gameFiles\":[\"config\",\"assets\",\"chess\",\"bonds\",\"items\",\"bands\",\"enemies\",\"bosses\",\"stages\",\"tokens\",\"choices\",\"effects\",\"garrisons\",\"factions\",\"local\",\"backups\"],\"lookups\":{\"backups\":{\"tokens\":{\"bt1\":{\"tokenId\":\"bt1\"}}},\"band\":null,\"bond\":null,\"boss\":null,\"chess\":{\"chessId\":\"c1\"},\"chessFalsy\":0x0000000000000000,\"chessMissing\":null,\"choices\":{\"k1\":true},\"config\":{\"modes\":{\"mode_multi_hard\":{\"id\":\"mode_multi_hard\"}}},\"effect\":null,\"enemy\":null,\"factions\":{\"f1\":{\"id\":\"f1\"}},\"garrison\":null,\"item\":null,\"list\":[],\"m\":{\"ui\":{\"shopCard/img_chess_level_1\":\"/ui/tier1.png\",\"shopCard/img_chess_level_3\":\"/ui/tier3.png\"}},\"ready\":false,\"stage\":null,\"tokenBackup\":{\"tokenId\":\"bt1\"},\"tokenDirect\":{\"tokenId\":\"t1\"},\"tokenMissing\":null},\"tiers\":[{\"got\":\"/ui/tier1.png\",\"tag\":{\"v\":0x3ff0000000000000,\"which\":\"num\"}},{\"got\":\"/local/ui/battle/img_chess_level_2.png\",\"tag\":{\"v\":0x4000000000000000,\"which\":\"num\"}},{\"got\":\"/ui/tier3.png\",\"tag\":{\"v\":0x4008000000000000,\"which\":\"num\"}},{\"got\":\"/local/ui/battle/img_chess_level_6.png\",\"tag\":{\"v\":0x4018000000000000,\"which\":\"num\"}},{\"got\":\"/local/ui/battle/img_chess_level_7.png\",\"tag\":{\"v\":0x401c000000000000,\"which\":\"num\"}},{\"got\":\"/local/ui/battle/img_chess_level_0.png\",\"tag\":{\"v\":0x0000000000000000,\"which\":\"num\"}},{\"got\":\"/local/ui/battle/img_chess_level_-1.png\",\"tag\":{\"v\":0xbff0000000000000,\"which\":\"num\"}},{\"got\":\"/local/ui/battle/img_chess_level_3.5.png\",\"tag\":{\"v\":0x400c000000000000,\"which\":\"num\"}},{\"got\":\"/ui/tier3.png\",\"tag\":{\"v\":\"3\",\"which\":\"str\"}},{\"got\":\"/local/ui/battle/img_chess_level_x.png\",\"tag\":{\"v\":\"x\",\"which\":\"str\"}},{\"got\":\"/local/ui/battle/img_chess_level_null.png\",\"tag\":{\"which\":\"null\"}},{\"got\":\"/local/ui/battle/img_chess_level_true.png\",\"tag\":{\"v\":true,\"which\":\"bool\"}}]}"
+  }
+ ]
+}

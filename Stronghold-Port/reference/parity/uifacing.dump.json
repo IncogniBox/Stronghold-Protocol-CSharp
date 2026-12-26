@@ -1,0 +1,1057 @@
+{
+ "checks": [
+  {
+   "name": "uifacing",
+   "out": "{\"art\":[true,false,true,true,false,false,true],\"boardDir\":[\"UP\",\"LEFT\",\"RIGHT\",\"DOWN\",null,null,\"LEFT\"],\"constants\":{\"DEAD_ZONE_TILES\":0x3fe0000000000000,\"DEFAULT_DIR\":\"RIGHT\",\"DIRS\":[\"UP\",\"RIGHT\",\"DOWN\",\"LEFT\"],\"DIR_LABEL\":{\"DOWN\":\"下\",\"LEFT\":\"左\",\"RIGHT\":\"右\",\"UP\":\"上\"},\"DIR_VEC\":{\"DOWN\":{\"dc\":0x0000000000000000,\"dr\":0xbff0000000000000},\"LEFT\":{\"dc\":0xbff0000000000000,\"dr\":0x0000000000000000},\"RIGHT\":{\"dc\":0x3ff0000000000000,\"dr\":0x0000000000000000},\"UP\":{\"dc\":0x0000000000000000,\"dr\":0x3ff0000000000000}}},\"delta\":[null,\"RIGHT\",\"LEFT\",\"RIGHT\",\"UP\",\"DOWN\",null],\"destroy\":[true,false,false,false,false,false],\"intent\":[{\"fields\":{\"dir\":\"UP\",\"to\":{\"area\":\"board\",\"col\":0x4010000000000000,\"dir\":\"UP\",\"row\":0x4008000000000000},\"uid\":0x4022000000000000},\"t\":\"g.move\"},{\"fields\":{\"dir\":\"RIGHT\",\"to\":{\"area\":\"board\",\"col\":0x0000000000000000,\"dir\":\"RIGHT\",\"row\":0x0000000000000000},\"uid\":0x4008000000000000},\"t\":\"g.move\"},{\"fields\":{\"col\":0x401c000000000000,\"dir\":\"LEFT\",\"itemUid\":0x4014000000000000,\"row\":0x4000000000000000},\"t\":\"g.art\"}],\"keys\":[\"UP\",\"RIGHT\",\"DOWN\",\"LEFT\",null,null],\"needs\":[true,false,false,false,true,true,true,false,false,false,false],\"norm\":[\"UP\",\"RIGHT\",\"LEFT\",\"RIGHT\",\"DOWN\",\"LEFT\",\"RIGHT\",\"RIGHT\",\"RIGHT\",\"UP\"],\"normFallback\":[\"DOWN\",\"DOWN\",\"DOWN\"],\"pieceDirs\":[\"RIGHT\",\"RIGHT\",\"UP\",\"LEFT\",\"RIGHT\",\"LEFT\",\"RIGHT\"],\"preview\":[[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x4000000000000000]],[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],[[0x3ff0000000000000,0x3ff0000000000000]],null,null,null,[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],null,null],\"range\":[[[0x4014000000000000,0x4018000000000000],[0x4014000000000000,0x401c000000000000],[0x4018000000000000,0x4018000000000000]],[[0x4014000000000000,0x4018000000000000],[0x4018000000000000,0x4018000000000000],[0x4014000000000000,0x4014000000000000]],[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x0000000000000000]],[[0x4008000000000000,0x4008000000000000],[0x4008000000000000,0x4014000000000000],[0x4010000000000000,0x4014000000000000],[0x4008000000000000,0x4018000000000000],[0x4008000000000000,0x401c000000000000],[0x4010000000000000,0x4018000000000000],[0x4010000000000000,0x401c000000000000]],[[0x4008000000000000,0x4008000000000000],[0x4008000000000000,0x4014000000000000],[0x4010000000000000,0x4014000000000000]],[[0x4000000000000000,0x4000000000000000],[0x4000000000000000,0x3ff0000000000000]],[],[]],\"retreat\":[[{\"area\":\"hand\",\"idx\":0x4000000000000000},{\"area\":\"hand\",\"idx\":0x4000000000000000}],[{\"area\":\"hand\",\"idx\":0x4008000000000000},{\"area\":\"hand\",\"idx\":0x4008000000000000}],[{\"area\":\"hand\",\"idx\":0x4008000000000000},{\"area\":\"hand\",\"idx\":0x4008000000000000}],[{\"area\":\"hand\",\"idx\":0x0000000000000000},{\"area\":\"hand\",\"idx\":0x0000000000000000}]],\"rot\":[[0x0000000000000000,0x3ff0000000000000],[0x3ff0000000000000,0x0000000000000000],[0x0000000000000000,0xbff0000000000000],[0xbff0000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000],[0x0000000000000000,0x0000000000000000],[0x4000000000000000,0x0000000000000000],[0x4010000000000000,0x4008000000000000],[0x0000000000000000,0x4000000000000000]],\"shared\":{\"clamp\":[0x4008000000000000,0x0000000000000000,0x4000000000000000,0x4004000000000000],\"int\":[0x4008000000000000,0x0000000000000000,0x401c000000000000,0x4022000000000000,0xc000000000000000],\"isObj\":[false,true,true,false,false,false],\"keys\":[\"1,2\",\"-1,0\",\"3.5,2\"],\"players\":[[{\"seat\":0x0000000000000000},{\"seat\":0x0000000000000000},{\"seat\":0x4000000000000000}],[],[]]},\"under\":[{\"destroy\":false,\"retreat\":true,\"sell\":0x4008000000000000},{\"destroy\":false,\"retreat\":false,\"sell\":0x3ff0000000000000},{\"destroy\":false,\"retreat\":true,\"sell\":null},null,{\"destroy\":true,\"retreat\":false,\"sell\":null},null,null,null,null]}",
+   "spec": {
+    "entries": [
+     [
+      1,
+      {
+       "area": "board",
+       "piece": {
+        "kind": "chess",
+        "id": "c1",
+        "uid": 1
+       }
+      }
+     ],
+     [
+      2,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "chess",
+        "id": "c2",
+        "uid": 2,
+        "items": [
+         {
+          "uid": 7
+         }
+        ]
+       }
+      }
+     ],
+     [
+      3,
+      {
+       "area": "board",
+       "piece": {
+        "kind": "token",
+        "id": "t1",
+        "uid": 3
+       }
+      }
+     ],
+     [
+      4,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "token",
+        "id": "t1",
+        "uid": 4,
+        "ownerUid": 1
+       }
+      }
+     ],
+     [
+      5,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "item",
+        "id": "i1",
+        "uid": 5
+       }
+      }
+     ],
+     [
+      6,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "item",
+        "id": "i2",
+        "uid": 6
+       },
+       "equipped": true
+      }
+     ],
+     [
+      7,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "item",
+        "id": "i3",
+        "uid": 7
+       }
+      }
+     ],
+     [
+      8,
+      {
+       "area": "board",
+       "piece": {
+        "kind": "item",
+        "id": "i4",
+        "uid": 8
+       }
+      }
+     ],
+     [
+      9,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "chess",
+        "id": "c3",
+        "uid": 9
+       }
+      }
+     ]
+    ],
+    "handBase": [
+     [
+      0,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "chess",
+        "id": "c2",
+        "uid": 2,
+        "items": [
+         {
+          "uid": 7
+         }
+        ]
+       }
+      }
+     ],
+     [
+      1,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "item",
+        "id": "i1",
+        "uid": 5
+       }
+      }
+     ]
+    ],
+    "full": [
+     [
+      0,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "token",
+        "id": "t1",
+        "uid": 4,
+        "ownerUid": 1
+       }
+      }
+     ],
+     [
+      1,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "chess",
+        "id": "c2",
+        "uid": 2,
+        "items": [
+         {
+          "uid": 7
+         }
+        ]
+       }
+      }
+     ],
+     [
+      2,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "item",
+        "id": "i1",
+        "uid": 5
+       }
+      }
+     ]
+    ],
+    "fullNoOwner": [
+     [
+      0,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "chess",
+        "id": "c2",
+        "uid": 2,
+        "items": [
+         {
+          "uid": 7
+         }
+        ]
+       }
+      }
+     ],
+     [
+      1,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "item",
+        "id": "i1",
+        "uid": 5
+       }
+      }
+     ],
+     [
+      2,
+      {
+       "area": "hand",
+       "piece": {
+        "kind": "chess",
+        "id": "c2",
+        "uid": 2,
+        "items": [
+         {
+          "uid": 7
+         }
+        ]
+       }
+      }
+     ]
+    ],
+    "chess": {
+     "c1": {
+      "sellPrice": 3
+     },
+     "c2": {},
+     "c3": {
+      "sellPrice": 1.5
+     }
+    },
+    "item": {
+     "i1": {
+      "itemType": "MAGIC",
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     "i2": {
+      "itemType": "MAGIC",
+      "rangeGrid": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     "i3": {
+      "itemType": "MAGIC",
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     },
+     "i4": {
+      "itemType": "EQUIP",
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    },
+    "token": {
+     "t1": {
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    },
+    "norm": [
+     "up",
+     "Right",
+     " left ",
+     "LEFTDOWN",
+     "DOWN",
+     -1,
+     1,
+     0,
+     null,
+     "UP"
+    ],
+    "rot": [
+     [
+      0,
+      1,
+      "RIGHT"
+     ],
+     [
+      0,
+      1,
+      "UP"
+     ],
+     [
+      0,
+      1,
+      "LEFT"
+     ],
+     [
+      0,
+      1,
+      "DOWN"
+     ],
+     [
+      0,
+      1,
+      "bogus"
+     ],
+     [
+      0,
+      0,
+      "UP"
+     ],
+     [
+      -2,
+      0,
+      "LEFT"
+     ],
+     [
+      3,
+      -4,
+      "DOWN"
+     ],
+     [
+      0,
+      2,
+      "RIGHT"
+     ]
+    ],
+    "ranges": [
+     {
+      "grid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "row": 5,
+      "col": 6,
+      "dir": "RIGHT",
+      "extend": 0
+     },
+     {
+      "grid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "row": 5,
+      "col": 6,
+      "dir": "UP",
+      "extend": 0
+     },
+     {
+      "grid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "row": 0,
+      "col": 0,
+      "dir": "UP",
+      "extend": 0
+     },
+     {
+      "grid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "row": 3,
+      "col": 3,
+      "dir": "RIGHT",
+      "extend": 2
+     },
+     {
+      "grid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "row": 3,
+      "col": 3,
+      "dir": "RIGHT",
+      "extend": 1.5
+     },
+     {
+      "grid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        "x",
+        1
+       ],
+       [
+        0
+       ],
+       null
+      ],
+      "row": 2,
+      "col": 2,
+      "dir": "LEFT",
+      "extend": 1
+     },
+     {
+      "grid": null,
+      "row": 2,
+      "col": 2,
+      "dir": "RIGHT",
+      "extend": 0
+     },
+     {
+      "grid": [
+       [
+        0,
+        -3
+       ]
+      ],
+      "row": 0,
+      "col": 0,
+      "dir": "RIGHT",
+      "extend": 1,
+      "rows": 4,
+      "cols": 4
+     }
+    ],
+    "deltas": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      5,
+      0,
+      0
+     ],
+     [
+      -5,
+      0,
+      0
+     ],
+     [
+      2,
+      2,
+      0
+     ],
+     [
+      1,
+      -2,
+      0
+     ],
+     [
+      1,
+      3,
+      0
+     ],
+     [
+      5,
+      0,
+      6
+     ]
+    ],
+    "boardDirs": [
+     [
+      "UP",
+      false
+     ],
+     [
+      "RIGHT",
+      true
+     ],
+     [
+      "LEFT",
+      true
+     ],
+     [
+      "DOWN",
+      true
+     ],
+     [
+      null,
+      true
+     ],
+     [
+      "x",
+      true
+     ],
+     [
+      1,
+      true
+     ]
+    ],
+    "keys": [
+     "ArrowUp",
+     "ArrowRight",
+     "ArrowDown",
+     "ArrowLeft",
+     "a",
+     null
+    ],
+    "pieceDirs": [
+     null,
+     {},
+     {
+      "dir": "up"
+     },
+     {
+      "dir": "LEFT"
+     },
+     {
+      "dir": 1
+     },
+     {
+      "dir": -1
+     },
+     {
+      "dir": "nope"
+     }
+    ],
+    "previews": [
+     {
+      "piece": {
+       "kind": "chess",
+       "id": "p1"
+      },
+      "getChess": true
+     },
+     {
+      "piece": {
+       "kind": "chess",
+       "id": "p2"
+      },
+      "getChess": true
+     },
+     {
+      "piece": {
+       "kind": "chess",
+       "id": "p3"
+      },
+      "getChess": true
+     },
+     {
+      "piece": {
+       "kind": "chess",
+       "id": "p4"
+      },
+      "getChess": true,
+      "chessRecord": true
+     },
+     {
+      "piece": {
+       "kind": "chess",
+       "id": "p5"
+      },
+      "getChess": true
+     },
+     {
+      "piece": {
+       "kind": "chess",
+       "id": "p6"
+      },
+      "getChess": true
+     },
+     {
+      "piece": {
+       "kind": "chess",
+       "id": "p7"
+      },
+      "getChess": false
+     },
+     {
+      "piece": {
+       "kind": "token",
+       "id": "t1"
+      },
+      "getToken": true
+     },
+     {
+      "piece": {
+       "kind": "item",
+       "id": "i1"
+      },
+      "getItem": true
+     },
+     {
+      "piece": {
+       "kind": "item",
+       "id": "i4"
+      },
+      "getItem": true
+     },
+     {
+      "piece": null,
+      "getChess": true
+     }
+    ],
+    "previewRecs": {
+     "p1": {
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     "p2": {
+      "rangeGrid": [
+       [
+        0,
+        0
+       ]
+      ],
+      "skill": {
+       "rangeGrid": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       "passiveRange": true
+      }
+     },
+     "p3": {
+      "rangeGrid": [
+       [
+        0,
+        0
+       ]
+      ],
+      "trait": {
+       "bb": {
+        "ability_range_forward_extend": 1
+       }
+      }
+     },
+     "p4": {
+      "rangeGrid": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     "p5": {
+      "rangeGrid": []
+     }
+    },
+    "arts": [
+     {
+      "itemType": "MAGIC",
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "itemType": "MAGIC",
+      "rangeGrid": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "itemType": "MAGIC",
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     },
+     {
+      "itemType": "EQUIP",
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     null,
+     {},
+     {
+      "rangeGrid": [
+       [
+        "x",
+        1
+       ]
+      ]
+     }
+    ],
+    "needs": [
+     {
+      "uid": 1,
+      "target": {
+       "area": "board"
+      },
+      "res": {
+       "ok": true,
+       "action": "move"
+      }
+     },
+     {
+      "uid": 1,
+      "target": {
+       "area": "board"
+      },
+      "res": {
+       "ok": true,
+       "action": "place"
+      }
+     },
+     {
+      "uid": 1,
+      "target": {
+       "area": "hand"
+      },
+      "res": {
+       "ok": true,
+       "action": "move"
+      }
+     },
+     {
+      "uid": 1,
+      "target": {
+       "area": "board"
+      },
+      "res": {
+       "ok": false,
+       "action": "move"
+      }
+     },
+     {
+      "uid": 3,
+      "target": {
+       "area": "board"
+      },
+      "res": {
+       "ok": true,
+       "action": "swap"
+      }
+     },
+     {
+      "uid": 3,
+      "target": {
+       "area": "board"
+      },
+      "res": {
+       "ok": true,
+       "action": "orient"
+      }
+     },
+     {
+      "uid": 5,
+      "target": {
+       "area": "board"
+      },
+      "res": {
+       "ok": true,
+       "action": "art"
+      }
+     },
+     {
+      "uid": 6,
+      "target": {
+       "area": "board"
+      },
+      "res": {
+       "ok": true,
+       "action": "art"
+      }
+     },
+     {
+      "uid": 5,
+      "target": {
+       "area": "board"
+      },
+      "res": {
+       "ok": true,
+       "action": "equip"
+      }
+     },
+     {
+      "uid": 99,
+      "target": {
+       "area": "board"
+      },
+      "res": {
+       "ok": true,
+       "action": "move"
+      }
+     },
+     {
+      "uid": 1,
+      "target": null,
+      "res": {
+       "ok": true,
+       "action": "move"
+      }
+     }
+    ],
+    "intents": [
+     {
+      "piece": {
+       "kind": "chess",
+       "uid": 9
+      },
+      "target": {
+       "row": 3,
+       "col": 4
+      },
+      "dir": "up"
+     },
+     {
+      "piece": {
+       "kind": "token",
+       "uid": 3
+      },
+      "target": {
+       "row": 0,
+       "col": 0
+      },
+      "dir": null
+     },
+     {
+      "piece": {
+       "kind": "item",
+       "uid": 5
+      },
+      "target": {
+       "row": 2,
+       "col": 7
+      },
+      "dir": "LEFT"
+     }
+    ],
+    "destroyUids": [
+     5,
+     6,
+     7,
+     8,
+     2,
+     99
+    ],
+    "underUids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     99
+    ],
+    "retreatUids": [
+     1,
+     3
+    ],
+    "sharedPlayers": [
+     {
+      "players": [
+       {
+        "seat": 2
+       },
+       {
+        "seat": 0
+       },
+       null,
+       {
+        "seat": 0
+       },
+       5
+      ]
+     },
+     {
+      "players": "x"
+     },
+     null
+    ],
+    "sharedIsObj": [
+     null,
+     {},
+     [],
+     "x",
+     5,
+     true
+    ],
+    "sharedInt": [
+     [
+      3,
+      0
+     ],
+     [
+      3.5,
+      0
+     ],
+     [
+      "3",
+      7
+     ],
+     [
+      null,
+      9
+     ],
+     [
+      -2,
+      0
+     ]
+    ],
+    "sharedClamp": [
+     [
+      5,
+      0,
+      3
+     ],
+     [
+      -1,
+      0,
+      3
+     ],
+     [
+      2,
+      0,
+      3
+     ],
+     [
+      2.5,
+      0,
+      3
+     ]
+    ],
+    "sharedKeys": [
+     [
+      1,
+      2
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      3.5,
+      2
+     ]
+    ]
+   }
+  }
+ ]
+}

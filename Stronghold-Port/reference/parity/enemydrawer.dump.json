@@ -1,0 +1,162 @@
+{
+ "checks": [
+  {
+   "name": "enemydrawer",
+   "spec": {
+    "rows": [
+     [
+      {
+       "count": 2
+      },
+      {
+       "count": 3
+      }
+     ],
+     [
+      {
+       "count": "4"
+      },
+      {
+       "count": null
+      }
+     ],
+     [],
+     [
+      {},
+      {
+       "count": 1
+      }
+     ]
+    ],
+    "bosses": {
+     "b1": {
+      "enemyKey": "b1",
+      "name": "官邸领袖"
+     },
+     "b2": {
+      "name": ""
+     }
+    },
+    "enemies": {
+     "e1": {
+      "name": "重构首领"
+     },
+     "e2": {},
+     "e3": {
+      "name": 0
+     }
+    },
+    "pubs": [
+     {
+      "bossId": "b1"
+     },
+     {
+      "bossId": "e1",
+      "recon": true
+     },
+     {
+      "bossId": "e2",
+      "recon": true
+     },
+     {
+      "bossId": "b1",
+      "recon": true
+     },
+     {
+      "bossId": "x"
+     },
+     {
+      "bossId": ""
+     },
+     {},
+     {
+      "bossId": "e3",
+      "recon": true
+     }
+    ],
+    "tags": [
+     "boss",
+     "bounty",
+     "escort",
+     "other",
+     "",
+     0,
+     null
+    ],
+    "types": {
+     "f1": {
+      "name": "特训敌人·测试阵营"
+     },
+     "f2": {
+      "name": "普通"
+     },
+     "f3": {}
+    },
+    "factions": [
+     "f1",
+     "f2",
+     "f3",
+     "f4"
+    ],
+    "ranks": [
+     "ELITE",
+     "NORMAL",
+     "elite",
+     ""
+    ],
+    "rounds": [
+     5,
+     0,
+     null,
+     "7"
+    ],
+    "chipRows": [
+     {
+      "tag": "boss",
+      "rank": "ELITE",
+      "fly": true,
+      "acTypes": [
+       "f1",
+       "f4"
+      ]
+     },
+     {
+      "tag": "other",
+      "rank": "NORMAL",
+      "fly": false,
+      "acTypes": []
+     },
+     {
+      "rank": "ELITE",
+      "acTypes": [
+       "f3"
+      ]
+     },
+     {
+      "tag": "escort",
+      "acTypes": []
+     }
+    ],
+    "headers": [
+     [
+      {
+       "round": 3
+      },
+      5
+     ],
+     [
+      {},
+      0
+     ],
+     [
+      {
+       "round": "x"
+      },
+      2
+     ]
+    ]
+   },
+   "out": "{\"bosses\":[{\"enemyKey\":\"b1\",\"name\":\"官邸领袖\"},null,null,{\"enemyKey\":\"b1\",\"name\":\"官邸领袖\"},null,null,null,null],\"chips\":[[{\"kind\":\"tag\",\"text\":\"领袖\"},{\"kind\":\"elite\",\"text\":\"精英\"},{\"kind\":\"fly\",\"text\":\"空中\"},{\"kind\":\"faction\",\"text\":\"测试阵营\"},{\"kind\":\"faction\",\"text\":\"f4\"}],[{\"kind\":\"tag\",\"text\":\"other\"}],[{\"kind\":\"elite\",\"text\":\"精英\"},{\"kind\":\"faction\",\"text\":\"f3\"}],[{\"kind\":\"tag\",\"text\":\"护卫\"}]],\"factions\":[\"测试阵营\",\"普通\",\"f3\",\"f4\"],\"headers\":[\"第 3 回合 · 即将迎击 5 名敌人\",\"第 - 回合 · 即将迎击 0 名敌人\",\"第 x 回合 · 即将迎击 2 名敌人\"],\"ranks\":[\"erow--elite\",\"erow--normal\",\"erow--elite\",\"erow--\"],\"rounds\":[0x4014000000000000,0x0000000000000000,\"-\",\"7\"],\"tags\":[\"领袖\",\"悬赏\",\"护卫\",\"other\",\"\",\"0\",\"\"],\"totals\":[0x4014000000000000,\"04null\",0x0000000000000000,0x7ff8000000000000]}"
+  }
+ ]
+}

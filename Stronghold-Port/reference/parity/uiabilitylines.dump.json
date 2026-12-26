@@ -1,0 +1,72 @@
+{
+ "checks": [
+  {
+   "name": "abilitylines",
+   "out": "{\"rows\":[[[],[]],[[],[]],[[{\"off\":false,\"text\":\"a\"}],[{\"off\":false,\"text\":\"a\"}]],[[{\"off\":false,\"text\":\"x\"}],[{\"off\":false,\"text\":\"x\"}]],[[{\"off\":false,\"text\":\"y\"}],[{\"off\":false,\"text\":\"y\"}]],[[{\"off\":false,\"text\":\"y\"}],[{\"off\":false,\"text\":\"y\"}]],[[{\"off\":false,\"text\":\"x\"}],[{\"off\":true,\"text\":\"x\"}]],[[{\"off\":false,\"text\":\"y\"}],[{\"off\":false,\"text\":\"y\"}]],[[{\"off\":false,\"text\":\"\"}],[{\"off\":false,\"text\":\"\"}]],[[{\"off\":false,\"text\":\"\"}],[{\"off\":false,\"text\":\"\"}]],[[{\"off\":false,\"text\":\"a\"},{\"off\":false,\"text\":\"b\"}],[{\"off\":false,\"text\":\"a\"},{\"off\":true,\"text\":\"b\"}]],[[{\"off\":false,\"text\":\"\"}],[{\"off\":true,\"text\":\"\"}]],[[{\"off\":false,\"text\":\"fallback\"}],[{\"off\":false,\"text\":\"fallback\"}]],[[{\"off\":false,\"text\":\"\"}],[{\"off\":false,\"text\":\"\"}]]]}",
+   "spec": {
+    "cases": [
+     null,
+     [],
+     [
+      "a"
+     ],
+     [
+      {
+       "textRaw": "x"
+      }
+     ],
+     [
+      {
+       "text": "y"
+      }
+     ],
+     [
+      {
+       "textRaw": "",
+       "text": "y"
+      }
+     ],
+     [
+      {
+       "textRaw": "x",
+       "format": "SILENCE"
+      }
+     ],
+     [
+      {
+       "text": "y",
+       "format": "OTHER"
+      }
+     ],
+     [
+      null
+     ],
+     [
+      5
+     ],
+     [
+      "a",
+      {
+       "textRaw": "b",
+       "format": "SILENCE"
+      }
+     ],
+     [
+      {
+       "format": "SILENCE"
+      }
+     ],
+     [
+      {
+       "textRaw": 0,
+       "text": "fallback"
+      }
+     ],
+     [
+      ""
+     ]
+    ]
+   }
+  }
+ ]
+}

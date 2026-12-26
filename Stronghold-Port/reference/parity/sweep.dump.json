@@ -1,0 +1,608 @@
+{
+ "checks": [
+  {
+   "name": "grade",
+   "out": "[\"E\",\"E\",\"D\",\"C\",\"E\",\"D\",\"S\",\"A\",\"—\",\"—\",\"D\",\"SS\",\"—\",\"D\",\"—\",\"X\",\"Y\",null,\"W\"]",
+   "spec": {
+    "cases": [
+     {
+      "key": "maxHp",
+      "v": 0
+     },
+     {
+      "key": "maxHp",
+      "v": 999
+     },
+     {
+      "key": "maxHp",
+      "v": 1000
+     },
+     {
+      "key": "maxHp",
+      "v": 3500
+     },
+     {
+      "key": "interval",
+      "v": 6.9
+     },
+     {
+      "key": "interval",
+      "v": 5
+     },
+     {
+      "key": "interval",
+      "v": 0.8
+     },
+     {
+      "key": "res",
+      "v": "50"
+     },
+     {
+      "key": "res",
+      "v": "x"
+     },
+     {
+      "key": "res",
+      "v": null
+     },
+     {
+      "key": "res",
+      "v": true
+     },
+     {
+      "key": "moveSpeed",
+      "v": 2
+     },
+     {
+      "key": null,
+      "v": 1
+     },
+     {
+      "key": "elementRes",
+      "v": 3
+     },
+     {
+      "key": "min",
+      "v": 1
+     },
+     {
+      "key": "atk",
+      "v": 99,
+      "levels": [
+       {
+        "level": "X",
+        "atk": [
+         0,
+         100
+        ]
+       },
+       {
+        "level": "Y",
+        "atk": [
+         100,
+         null
+        ]
+       }
+      ]
+     },
+     {
+      "key": "atk",
+      "v": 100,
+      "levels": [
+       {
+        "level": "X",
+        "atk": [
+         0,
+         100
+        ]
+       },
+       {
+        "level": "Y",
+        "atk": [
+         100,
+         null
+        ]
+       }
+      ]
+     },
+     {
+      "key": "atk",
+      "v": 5,
+      "levels": [
+       {
+        "atk": [
+         0,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "key": "atk",
+      "v": 5,
+      "levels": [
+       {
+        "level": "Z",
+        "atk": "bad"
+       },
+       {
+        "level": "W",
+        "atk": [
+         0,
+         10
+        ]
+       }
+      ]
+     }
+    ],
+    "levels": [
+     {
+      "level": "E",
+      "maxHp": [
+       0,
+       1000
+      ],
+      "atk": [
+       0,
+       200
+      ],
+      "def": [
+       0,
+       100
+      ],
+      "res": [
+       0,
+       1
+      ],
+      "moveSpeed": [
+       0,
+       0.3
+      ],
+      "interval": [
+       6.9,
+       null
+      ],
+      "elementRes": [
+       0,
+       1
+      ],
+      "elementDmgRes": [
+       0,
+       1
+      ]
+     },
+     {
+      "level": "D",
+      "maxHp": [
+       1000,
+       3500
+      ],
+      "atk": [
+       200,
+       300
+      ],
+      "def": [
+       100,
+       200
+      ],
+      "res": [
+       1,
+       10
+      ],
+      "moveSpeed": [
+       0.3,
+       0.5
+      ],
+      "interval": [
+       5,
+       6.9
+      ],
+      "elementRes": [
+       1,
+       10
+      ],
+      "elementDmgRes": [
+       1,
+       10
+      ]
+     },
+     {
+      "level": "C",
+      "maxHp": [
+       3500,
+       5000
+      ],
+      "atk": [
+       300,
+       500
+      ],
+      "def": [
+       200,
+       500
+      ],
+      "res": [
+       10,
+       20
+      ],
+      "moveSpeed": [
+       0.5,
+       0.7
+      ],
+      "interval": [
+       3.5,
+       5
+      ],
+      "elementRes": [
+       10,
+       20
+      ],
+      "elementDmgRes": [
+       10,
+       20
+      ]
+     },
+     {
+      "level": "B",
+      "maxHp": [
+       5000,
+       8000
+      ],
+      "atk": [
+       500,
+       700
+      ],
+      "def": [
+       500,
+       800
+      ],
+      "res": [
+       20,
+       30
+      ],
+      "moveSpeed": [
+       0.7,
+       0.9
+      ],
+      "interval": [
+       2.6,
+       3.5
+      ],
+      "elementRes": [
+       20,
+       30
+      ],
+      "elementDmgRes": [
+       20,
+       30
+      ]
+     },
+     {
+      "level": "B+",
+      "maxHp": [
+       8000,
+       12000
+      ],
+      "atk": [
+       700,
+       1000
+      ],
+      "def": [
+       800,
+       1000
+      ],
+      "res": [
+       30,
+       50
+      ],
+      "moveSpeed": [
+       0.9,
+       1
+      ],
+      "interval": [
+       1.7,
+       2.6
+      ],
+      "elementRes": [
+       30,
+       50
+      ],
+      "elementDmgRes": [
+       30,
+       50
+      ]
+     },
+     {
+      "level": "A",
+      "maxHp": [
+       12000,
+       25000
+      ],
+      "atk": [
+       1000,
+       1500
+      ],
+      "def": [
+       1000,
+       1200
+      ],
+      "res": [
+       50,
+       60
+      ],
+      "moveSpeed": [
+       1,
+       1.2
+      ],
+      "interval": [
+       1.2,
+       1.7
+      ],
+      "elementRes": [
+       50,
+       60
+      ],
+      "elementDmgRes": [
+       50,
+       60
+      ]
+     },
+     {
+      "level": "A+",
+      "maxHp": [
+       25000,
+       100000
+      ],
+      "atk": [
+       1500,
+       2000
+      ],
+      "def": [
+       1200,
+       2000
+      ],
+      "res": [
+       60,
+       70
+      ],
+      "moveSpeed": [
+       1.2,
+       1.5
+      ],
+      "interval": [
+       1,
+       1.2
+      ],
+      "elementRes": [
+       60,
+       70
+      ],
+      "elementDmgRes": [
+       60,
+       70
+      ]
+     },
+     {
+      "level": "S",
+      "maxHp": [
+       100000,
+       250000
+      ],
+      "atk": [
+       2000,
+       3000
+      ],
+      "def": [
+       2000,
+       3000
+      ],
+      "res": [
+       70,
+       80
+      ],
+      "moveSpeed": [
+       1.5,
+       1.8
+      ],
+      "interval": [
+       0.8,
+       1
+      ],
+      "elementRes": [
+       70,
+       80
+      ],
+      "elementDmgRes": [
+       70,
+       80
+      ]
+     },
+     {
+      "level": "S+",
+      "maxHp": [
+       250000,
+       500000
+      ],
+      "atk": [
+       3000,
+       5000
+      ],
+      "def": [
+       3000,
+       5000
+      ],
+      "res": [
+       80,
+       90
+      ],
+      "moveSpeed": [
+       1.8,
+       2
+      ],
+      "interval": [
+       0.5,
+       0.8
+      ],
+      "elementRes": [
+       80,
+       90
+      ],
+      "elementDmgRes": [
+       80,
+       90
+      ]
+     },
+     {
+      "level": "SS",
+      "maxHp": [
+       500000,
+       null
+      ],
+      "atk": [
+       5000,
+       null
+      ],
+      "def": [
+       5000,
+       null
+      ],
+      "res": [
+       90,
+       null
+      ],
+      "moveSpeed": [
+       2,
+       null
+      ],
+      "interval": [
+       0,
+       0.5
+      ],
+      "elementRes": [
+       90,
+       null
+      ],
+      "elementDmgRes": [
+       90,
+       null
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "codex",
+   "out": "[[],[\"enemy_2\",\"enemy_2_b\",\"enemy_10\",\"x\"],[\"enemy_1\",\"enemy_1_hidden\"],[\"enemy_2\"],[]]",
+   "spec": {
+    "cases": [
+     {
+      "list": null
+     },
+     {
+      "list": [
+       {
+        "key": "enemy_10",
+        "name": "A"
+       },
+       {
+        "key": "enemy_2",
+        "name": "B"
+       },
+       {
+        "key": "enemy_2_b",
+        "name": "B2"
+       },
+       {
+        "key": "x",
+        "name": "X"
+       }
+      ]
+     },
+     {
+      "list": [
+       {
+        "key": "enemy_1",
+        "handbookIndex": 5,
+        "name": "N"
+       },
+       {
+        "key": "enemy_1_alt",
+        "handbookIndex": 5,
+        "name": "N"
+       },
+       {
+        "key": "enemy_1_hidden",
+        "handbookIndex": 5,
+        "name": "N2"
+       },
+       {
+        "key": "enemy_3",
+        "handbookIndex": 5,
+        "name": "N"
+       }
+      ]
+     },
+     {
+      "list": [
+       {
+        "key": "enemy_1",
+        "tokenOnly": true
+       },
+       {
+        "key": "enemy_2"
+       }
+      ]
+     },
+     {
+      "list": [
+       null,
+       "x",
+       {
+        "name": "no key"
+       },
+       {
+        "key": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "bosskeys",
+   "out": "[[],[],[\"a\"],[\"a\",\"b\"],[]]",
+   "spec": {
+    "cases": [
+     null,
+     {},
+     {
+      "enemyKey": "a"
+     },
+     {
+      "enemyKey": "a",
+      "escortsByTemplate": {
+       "t1": [
+        {
+         "key": "b"
+        },
+        {
+         "key": "a"
+        }
+       ],
+       "t2": [
+        {
+         "key": ""
+        },
+        {
+         "key": 5
+        }
+       ]
+      }
+     },
+     {
+      "enemyKey": 5
+     }
+    ]
+   }
+  }
+ ]
+}

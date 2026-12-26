@@ -1,0 +1,194 @@
+{
+ "checks": [
+  {
+   "name": "lobbyinfo",
+   "spec": {
+    "stages": {
+     "st1": {
+      "name": "战场#03 (上半) 额外"
+     },
+     "st2": {
+      "name": "  x y"
+     },
+     "st3": {
+      "name": ""
+     },
+     "st4": {
+      "name": 5
+     }
+    },
+    "modes": {
+     "mode_single_funny": {
+      "code": "AC-9",
+      "desc": "配置里的说明",
+      "effectDescList": [
+       "·效果一",
+       "• 效果二",
+       "   ",
+       "普通"
+      ],
+      "lastRound": 7,
+      "stages": [
+       "act1autochess_m02"
+      ]
+     },
+     "mode_multi_hard": {
+      "code": "AC-8",
+      "desc": "",
+      "effectDescList": "x",
+      "lastRound": "9"
+     },
+     "mode_multi_abyss": {
+      "code": 5,
+      "desc": 5,
+      "effectDescList": [],
+      "stages": []
+     },
+     "mode_recon_abyss": {
+      "code": "AC-R",
+      "desc": "重构",
+      "lastRound": 20
+     }
+    },
+    "ids": [
+     null,
+     "",
+     "act1autochess_m01",
+     "act2autochess_m05",
+     "act1autochess_m123",
+     "act1autochess_m1x",
+     "st1",
+     "st2",
+     "st3",
+     "st4",
+     5,
+     "zz"
+    ],
+    "notes": [
+     null,
+     [],
+     [
+      "a"
+     ],
+     [
+      "a",
+      "b"
+     ],
+     [
+      "a",
+      null,
+      5
+     ],
+     [
+      null
+     ],
+     8,
+     1,
+     0,
+     1.5,
+     "x",
+     true
+    ],
+    "diffs": [
+     [
+      "solo",
+      "FUNNY",
+      false,
+      "blitz"
+     ],
+     [
+      "solo",
+      "NORMAL",
+      false,
+      "blitz"
+     ],
+     [
+      "solo",
+      "HARD",
+      false,
+      "blitz"
+     ],
+     [
+      "solo",
+      "ABYSS",
+      false,
+      "blitz"
+     ],
+     [
+      "single",
+      "HARD",
+      false,
+      "blitz"
+     ],
+     [
+      "coop",
+      "FUNNY",
+      false,
+      "blitz"
+     ],
+     [
+      "coop",
+      "HARD",
+      false,
+      "blitz"
+     ],
+     [
+      "coop",
+      "ABYSS",
+      false,
+      "blitz"
+     ],
+     [
+      "multi",
+      "NORMAL",
+      false,
+      "blitz"
+     ],
+     [
+      "x",
+      "FUNNY",
+      false,
+      "blitz"
+     ],
+     [
+      "coop",
+      "zzz",
+      false,
+      "blitz"
+     ],
+     [
+      "coop",
+      null,
+      false,
+      "blitz"
+     ],
+     [
+      "coop",
+      "HARD",
+      true,
+      "blitz"
+     ],
+     [
+      "coop",
+      "HARD",
+      true,
+      "endurance"
+     ],
+     [
+      "coop",
+      "HARD",
+      true,
+      "marathon"
+     ],
+     [
+      "solo",
+      "FUNNY",
+      true,
+      "x"
+     ]
+    ]
+   },
+   "out": "{\"diffs\":[{\"code\":\"AC-9\",\"desc\":\"配置里的说明\",\"effects\":[\"效果一\",\"效果二\",\"普通\"],\"hidden\":false,\"rounds\":0x401c000000000000,\"stageNote\":\"战场固定为 战场#02\"},{\"code\":\"AC-2\",\"desc\":\"敌方攻击强度较高的模拟训练\",\"effects\":[\"可使用盟约数增加\",\"大幅增加奖励\"],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共8张）\"},{\"code\":\"AC-3\",\"desc\":\"敌方攻击强度极高的模拟训练\",\"effects\":[\"作战环境困难\",\"出现更加危险的敌人\"],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共7张）\"},{\"code\":\"AC-4\",\"desc\":\"敌方攻击强度到达极限的模拟训练\",\"effects\":[\"作战环境无比困难\",\"出现极度危险的敌人\"],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共7张）\"},{\"code\":\"AC-8\",\"desc\":\"\",\"effects\":[\"作战环境困难\",\"出现更加危险的敌人\"],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共7张）\"},{\"code\":\"AC-1\",\"desc\":\"敌方攻击强度较低的模拟训练\",\"effects\":[\"作战环境较为温和\",\"常规奖励\"],\"hidden\":false,\"rounds\":0x402c000000000000,\"stageNote\":\"战场固定为 战场#01\"},{\"code\":\"AC-8\",\"desc\":\"\",\"effects\":[\"作战环境困难\",\"出现更加危险的敌人\"],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共7张）\"},{\"code\":\"AC-4\",\"desc\":\"敌方攻击强度到达极限的模拟训练\",\"effects\":[],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共7张）\"},{\"code\":\"AC-2\",\"desc\":\"敌方攻击强度较高的模拟训练\",\"effects\":[\"可使用盟约数增加\",\"大幅增加奖励\"],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共8张）\"},{\"code\":\"AC-1\",\"desc\":\"敌方攻击强度较低的模拟训练\",\"effects\":[\"作战环境较为温和\",\"常规奖励\"],\"hidden\":false,\"rounds\":0x402c000000000000,\"stageNote\":\"战场固定为 战场#01\"},{\"code\":\"\",\"desc\":\"\",\"effects\":[],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"\"},{\"code\":\"\",\"desc\":\"\",\"effects\":[],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"\"},{\"code\":\"AC-8\",\"desc\":\"\",\"effects\":[\"作战环境困难\",\"出现更加危险的敌人\"],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共7张）\"},{\"code\":\"AC-8\",\"desc\":\"\",\"effects\":[\"作战环境困难\",\"出现更加危险的敌人\"],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共7张）\"},{\"code\":\"AC-8\",\"desc\":\"\",\"effects\":[\"作战环境困难\",\"出现更加危险的敌人\"],\"hidden\":true,\"rounds\":0x402c000000000000,\"stageNote\":\"战场随机（共7张）\"},{\"code\":\"AC-9\",\"desc\":\"配置里的说明\",\"effects\":[\"效果一\",\"效果二\",\"普通\"],\"hidden\":false,\"rounds\":0x401c000000000000,\"stageNote\":\"战场固定为 战场#02\"}],\"labels\":[\"\",\"\",\"战场#01\",\"战场#09\",\"战场#123\",\"\",\"战场#03 (上半)\",\"\",\"\",\"\",\"\",\"\"],\"modeText\":{\"multi\":{\"ABYSS\":{\"code\":\"AC-4\",\"desc\":\"敌方攻击强度到达极限的模拟训练\",\"effects\":[\"作战环境无比困难\",\"出现极度危险的敌人\"]},\"FUNNY\":{\"code\":\"AC-1\",\"desc\":\"敌方攻击强度较低的模拟训练\",\"effects\":[\"作战环境较为温和\",\"常规奖励\"]},\"HARD\":{\"code\":\"AC-3\",\"desc\":\"敌方攻击强度极高的模拟训练\",\"effects\":[\"作战环境困难\",\"出现更加危险的敌人\"]},\"NORMAL\":{\"code\":\"AC-2\",\"desc\":\"敌方攻击强度较高的模拟训练\",\"effects\":[\"可使用盟约数增加\",\"大幅增加奖励\"]}},\"single\":{\"ABYSS\":{\"code\":\"AC-4\",\"desc\":\"敌方攻击强度到达极限的模拟训练\",\"effects\":[\"作战环境无比困难\",\"出现极度危险的敌人\"]},\"FUNNY\":{\"code\":\"AC-1\",\"desc\":\"时长较短的模拟训练\",\"effects\":[\"可以快速完成作战\",\"常规奖励\"]},\"HARD\":{\"code\":\"AC-3\",\"desc\":\"敌方攻击强度极高的模拟训练\",\"effects\":[\"作战环境困难\",\"出现更加危险的敌人\"]},\"NORMAL\":{\"code\":\"AC-2\",\"desc\":\"敌方攻击强度较高的模拟训练\",\"effects\":[\"可使用盟约数增加\",\"大幅增加奖励\"]}}},\"notes\":[\"\",\"\",\"战场固定\",\"战场随机（共2张）\",\"战场固定\",\"\",\"战场随机（共8张）\",\"\",\"\",\"\",\"\",\"\"],\"stagePool\":{\"ABYSS\":0x401c000000000000,\"FUNNY\":[\"act1autochess_m01\"],\"HARD\":0x401c000000000000,\"NORMAL\":0x4020000000000000}}"
+  }
+ ]
+}

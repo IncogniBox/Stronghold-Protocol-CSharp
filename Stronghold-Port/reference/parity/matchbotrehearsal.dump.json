@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "name": "distinct",
+   "want": "[{\"1\":\"10,4\",\"2\":\"11,4\"},{\"1\":\"10,4\",\"2\":\"11,4\"},{\"1\":\"12,8\"}]"
+  },
+  {
+   "name": "rehearsal",
+   "want": "{\"before\":{\"cap\":0x4097700000000000,\"done\":false,\"inputs\":0x4008000000000000,\"plans\":0x4008000000000000},\"best\":{\"1\":\"10,4\"},\"done\":true,\"inputs\":[[[{\"chessId\":\"chess_char_1_01_a\",\"col\":0x4010000000000000,\"dir\":\"RIGHT\",\"row\":0x4024000000000000,\"uid\":\"1\"}]],[[{\"chessId\":\"chess_char_1_01_a\",\"col\":0x4020000000000000,\"dir\":\"RIGHT\",\"row\":0x4028000000000000,\"uid\":\"1\"}]],[[{\"chessId\":\"chess_char_1_01_a\",\"col\":0x4020000000000000,\"dir\":\"RIGHT\",\"row\":0x4024000000000000,\"uid\":\"1\"}]]]}"
+  },
+  {
+   "name": "rehearse",
+   "want": "{\"1\":\"10,4\"}"
+  },
+  {
+   "name": "gates",
+   "want": "{\"fallback\":{\"1\":\"10,4\"},\"noWave\":false,\"off\":false,\"onePlan\":false}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "distinct"
+  },
+  {
+   "name": "rehearsal"
+  },
+  {
+   "name": "rehearse"
+  },
+  {
+   "name": "gates"
+  }
+ ]
+}

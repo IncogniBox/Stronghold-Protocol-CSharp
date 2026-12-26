@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "name": "new.0",
+   "want": "{\"log\":[],\"opts\":{\"bossHitLimit\":null,\"content\":\"kits\",\"data\":\"DS\",\"keys\":[\"content\",\"data\",\"fieldId\",\"kind\",\"logger\",\"morphPairing\",\"resourceNumbers\",\"seed\"],\"kitOwners\":null,\"kits\":null,\"logger\":{\"warn\":{}},\"morphPairing\":\"plus\",\"quiet\":null,\"seed\":0x4045000000000000,\"tokenKits\":null}}"
+  },
+  {
+   "name": "new.1",
+   "want": "{\"log\":[],\"opts\":{\"bossHitLimit\":null,\"content\":\"kits\",\"data\":\"DS\",\"keys\":[\"content\",\"data\",\"fieldId\",\"kind\",\"kits\",\"logger\",\"quiet\",\"resourceNumbers\"],\"kitOwners\":null,\"kits\":{\"own\":0x4000000000000000},\"logger\":{},\"morphPairing\":null,\"quiet\":true,\"seed\":null,\"tokenKits\":null}}"
+  },
+  {
+   "name": "new.err",
+   "want": "{\"isDead\":true,\"log\":[[\"reportError\",\"battle n:p2 construct\",\"boom\"]],\"reason\":\"forced\"}"
+  },
+  {
+   "name": "new.errPreview",
+   "want": "{\"isDead\":true,\"log\":[[\"reportError\",\"battle n:p2 construct\",\"boom\"]]}"
+  },
+  {
+   "name": "start",
+   "want": "{\"deadline\":0x0000000000000000,\"done\":{\"done\":true,\"fields\":[false,false,false],\"ticks\":0x4000000000000000},\"fields\":[{\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"live\":false,\"players\":[\"p0\"]},{\"fieldId\":\"n:p1\",\"kind\":\"normal\",\"live\":false,\"players\":[\"p1\"]},{\"fieldId\":\"n:p2\",\"kind\":\"normal\",\"live\":false,\"players\":[\"p2\"]}],\"lastResults\":0x0000000000000000,\"log\":[[\"dispatch\",\"p0\",\"onBattleStart\"],[\"dispatch\",\"p1\",\"onBattleStart\"],[\"dispatch\",\"p2\",\"onBattleStart\"],[\"defaultWatch\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"markPublic\"],[\"combatDone\"]],\"phase\":\"COMBAT\",\"runner\":{\"done\":true,\"ticks\":0x4000000000000000}}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "new.base"
+  },
+  {
+   "name": "new.preview"
+  },
+  {
+   "name": "new.err"
+  },
+  {
+   "name": "start",
+   "alive": 3,
+   "timeLimit": 90
+  }
+ ]
+}

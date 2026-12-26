@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "name": "flow.DELAYS",
+   "want": "{\"BOT_ACTION\":0x408c200000000000,\"BOT_STAGGER\":0x4075e00000000000,\"COMBAT_END\":0x4097700000000000,\"PUBLIC_THROTTLE\":0x4059000000000000,\"ROUND_START\":0x409f400000000000,\"SETTLE\":0x40a7700000000000}"
+  },
+  {
+   "name": "flow.OK",
+   "want": "{\"ok\":true}"
+  },
+  {
+   "name": "flow.consts",
+   "want": "{\"BAND_TURN_SECONDS\":0x4049000000000000,\"BOSS_CLOCK_MS\":0x406f400000000000,\"FLOW_TICKER_PRIORITY\":0x4039000000000000}"
+  },
+  {
+   "name": "flow.fail",
+   "want": "{\"error\":\"E_CODE\"}"
+  },
+  {
+   "name": "flow.failDetail",
+   "want": "{\"detail\":\"why\",\"error\":\"E_CODE\"}"
+  },
+  {
+   "name": "vsock.advance109",
+   "want": "{\"errors\":[\"boom\"],\"executed\":0x4014000000000000,\"log\":[[\"b\",0x408f400000000000],[\"iv\",0x4090680000000000],[\"a\",0x4091300000000000],[\"iv\",0x4091300000000000]],\"nextAt\":0x4091f80000000000,\"now\":0x4091540000000000,\"pending\":0x3ff0000000000000}"
+  },
+  {
+   "name": "vsock.advance309",
+   "want": "{\"errors\":[\"boom\"],\"executed\":0x4014000000000000,\"log\":[[\"b\",0x408f400000000000],[\"iv\",0x4090680000000000],[\"a\",0x4091300000000000],[\"iv\",0x4091300000000000]],\"nextAt\":null,\"now\":0x4094740000000000,\"pending\":0x0000000000000000}"
+  },
+  {
+   "name": "vsock.advance49",
+   "want": "{\"errors\":[\"boom\"],\"executed\":0x4000000000000000,\"log\":[[\"b\",0x408f400000000000]],\"nextAt\":0x4090680000000000,\"now\":0x4090640000000000,\"pending\":0x4000000000000000}"
+  },
+  {
+   "name": "vsock.afterDispose",
+   "want": "null"
+  },
+  {
+   "name": "vsock.clamp.huge",
+   "want": "0x41e0000001200000"
+  },
+  {
+   "name": "vsock.clamp.nan",
+   "want": "0x4024000000000000"
+  },
+  {
+   "name": "vsock.clamp.neg",
+   "want": "0x4024000000000000"
+  },
+  {
+   "name": "vsock.clamp.str",
+   "want": "0x41e0000003a00000"
+  },
+  {
+   "name": "vsock.clamp.zero",
+   "want": "0x4024000000000000"
+  },
+  {
+   "name": "vsock.clearInterval",
+   "want": "{\"errors\":[\"boom\"],\"executed\":0x4014000000000000,\"nextAt\":null,\"now\":0x4091540000000000,\"pending\":0x0000000000000000}"
+  },
+  {
+   "name": "vsock.clearTimeout.after",
+   "want": "{\"errors\":[],\"executed\":0x3ff0000000000000,\"log\":[[\"after\"]],\"nextAt\":null,\"now\":0x4054000000000000,\"pending\":0x0000000000000000}"
+  },
+  {
+   "name": "vsock.clearTimeout.before",
+   "want": "{\"errors\":[],\"executed\":0x0000000000000000,\"nextAt\":0x4054000000000000,\"now\":0x0000000000000000,\"pending\":0x3ff0000000000000}"
+  },
+  {
+   "name": "vsock.dispose",
+   "want": "{\"errors\":[],\"executed\":0x0000000000000000,\"nextAt\":null,\"now\":0x0000000000000000,\"pending\":0x0000000000000000}"
+  },
+  {
+   "name": "vsock.empty",
+   "want": "{\"errors\":[],\"executed\":0x0000000000000000,\"nextAt\":null,\"now\":0x4278bcfe56800000,\"pending\":0x0000000000000000}"
+  },
+  {
+   "name": "vsock.flags",
+   "want": "{\"instant\":false,\"virtual\":true}"
+  },
+  {
+   "name": "vsock.init",
+   "want": "{\"errors\":[],\"executed\":0x0000000000000000,\"nextAt\":null,\"now\":0x408f400000000000,\"pending\":0x0000000000000000}"
+  },
+  {
+   "name": "vsock.intervalSelf",
+   "want": "{\"errors\":[],\"executed\":0x4008000000000000,\"hits\":[0x4024000000000000,0x4034000000000000,0x403e000000000000],\"nextAt\":null,\"now\":0x403e000000000000,\"pending\":0x0000000000000000}"
+  },
+  {
+   "name": "vsock.queued",
+   "want": "{\"errors\":[],\"executed\":0x0000000000000000,\"nextAt\":0x408f400000000000,\"now\":0x408f400000000000,\"pending\":0x4010000000000000}"
+  },
+  {
+   "name": "vsock.runAll",
+   "want": "{\"errors\":[],\"executed\":0x4008000000000000,\"n\":0x3ff0000000000000,\"n5\":0x4008000000000000,\"nextAt\":null,\"now\":0x4039000000000000,\"pending\":0x0000000000000000}"
+  },
+  {
+   "name": "vsock.runUntil",
+   "want": "{\"errors\":[],\"executed\":0x4000000000000000,\"n5\":0x4000000000000000,\"nextAt\":0x4039000000000000,\"now\":0x402e000000000000,\"ok\":true,\"pending\":0x3ff0000000000000}"
+  }
+ ]
+}

@@ -1,0 +1,821 @@
+{
+ "items": [
+  {
+   "name": "uniteLeft.0",
+   "want": "null"
+  },
+  {
+   "name": "uniteLeft.1",
+   "want": "null"
+  },
+  {
+   "name": "uniteLeft.2",
+   "want": "null"
+  },
+  {
+   "name": "uniteLeft.3",
+   "want": "0x4000000000000000"
+  },
+  {
+   "name": "uniteLeft.4",
+   "want": "0x4000000000000000"
+  },
+  {
+   "name": "uniteLeft.5",
+   "want": "0x0000000000000000"
+  },
+  {
+   "name": "uniteLeft.6",
+   "want": "0x4000000000000000"
+  },
+  {
+   "name": "uniteLeft.7",
+   "want": "0x4000000000000000"
+  },
+  {
+   "name": "uniteLeft.8",
+   "want": "0x3ff0000000000000"
+  },
+  {
+   "name": "uniteLeft.9",
+   "want": "0x4010000000000000"
+  },
+  {
+   "name": "uniteLeft.10",
+   "want": "0x4008000000000000"
+  },
+  {
+   "name": "uniteLeft.11",
+   "want": "0x3ff0000000000000"
+  },
+  {
+   "name": "uniteLeft.12",
+   "want": "0x4000000000000000"
+  },
+  {
+   "name": "uniteLeft.13",
+   "want": "0x4008000000000000"
+  },
+  {
+   "name": "uniteLeft.14",
+   "want": "null"
+  }
+ ],
+ "probes": {
+  "cases": [
+   {
+    "phase": "PREP",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": false,
+      "result": null,
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {},
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": false,
+      "result": null,
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {},
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p1"
+      ],
+      "leaked": [],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": false,
+      "result": null,
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {},
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {
+       "p0": 1
+      }
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": true,
+      "result": {
+       "perPlayer": {
+        "p0": {
+         "leaked": [
+          {
+           "sourcePlayerId": "p0"
+          },
+          {
+           "sourcePlayerId": "p1"
+          },
+          {
+           "sourcePlayerId": "p0",
+           "uniteRuntime": true
+          }
+         ]
+        },
+        "p1": {
+         "leaked": []
+        }
+       }
+      },
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {
+     "p0": 2,
+     "p1": 1
+    },
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": true,
+      "result": {
+       "synthetic": true
+      },
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {
+     "p0": 2,
+     "p1": 1
+    },
+    "lastResults": {
+     "p0": {
+      "leaked": [
+       {},
+       {
+        "counted": false
+       },
+       {}
+      ]
+     }
+    },
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": true,
+      "result": {
+       "synthetic": true
+      },
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {},
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": false,
+      "result": null,
+      "mode": null,
+      "timeline": null,
+      "progress": {
+       "left": {
+        "p0": 3
+       }
+      },
+      "battle": null
+     }
+    ],
+    "bounds": {
+     "p0": 2
+    },
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": false,
+      "result": null,
+      "mode": null,
+      "timeline": null,
+      "progress": {
+       "left": {
+        "p0": 9
+       }
+      },
+      "battle": null
+     }
+    ],
+    "bounds": {
+     "p0": 2,
+     "p1": 1
+    },
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": false,
+      "result": null,
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {
+     "p0": 2,
+     "p1": 1
+    },
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {
+       "p0": 2
+      }
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": false,
+      "result": null,
+      "mode": null,
+      "timeline": null,
+      "progress": {
+       "left": {
+        "p0": 2.9
+       }
+      },
+      "battle": null
+     }
+    ],
+    "bounds": {
+     "p0": 5
+    },
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": false,
+      "result": null,
+      "mode": "server",
+      "timeline": [
+       [
+        0,
+        1,
+        10,
+        0,
+        {
+         "p0": 4,
+         "p1": 1
+        }
+       ],
+       [
+        5,
+        2,
+        10,
+        1,
+        {
+         "p0": 1
+        }
+       ]
+      ],
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {
+     "p0": 3
+    },
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": false,
+      "result": null,
+      "mode": "server",
+      "timeline": [
+       [
+        0,
+        1,
+        10,
+        0
+       ]
+      ],
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {
+     "p0": 2,
+     "p1": 1
+    },
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": false,
+      "done": false,
+      "result": null,
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": {
+       "finished": true,
+       "result": {
+        "perPlayer": {
+         "p0": {
+          "leaked": [
+           {
+            "sourcePlayerId": "p0"
+           },
+           {
+            "sourcePlayerId": "p0"
+           }
+          ]
+         }
+        }
+       },
+       "perPlayer": null,
+       "pending": [],
+       "enemies": [],
+       "left": {
+        "p0": 2
+       }
+      }
+     }
+    ],
+    "bounds": {
+     "p0": 2,
+     "p1": 1
+    },
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p0",
+    "variant": false,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": false,
+      "done": false,
+      "result": null,
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": {
+       "finished": false,
+       "result": null,
+       "perPlayer": {
+        "p0": {
+         "leaked": [
+          {
+           "sourcePlayerId": "p0"
+          }
+         ]
+        }
+       },
+       "pending": [
+        {
+         "sourcePlayerId": "p0"
+        }
+       ],
+       "enemies": [
+        {
+         "alive": true,
+         "counted": true,
+         "sourcePlayerId": "p0"
+        },
+        {
+         "alive": false,
+         "counted": true,
+         "sourcePlayerId": "p0"
+        }
+       ],
+       "left": {
+        "p0": 3
+       }
+      }
+     }
+    ],
+    "bounds": {
+     "p0": 10
+    },
+    "lastResults": null,
+    "elapsed": 0
+   },
+   {
+    "phase": "UNITE",
+    "target": "p2",
+    "variant": true,
+    "plans": [
+     {
+      "leakers": [
+       "p0"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 2,
+        "sourcePlayerId": "p0"
+       },
+       {
+        "enemyKey": "enemy_1005_yokai",
+        "count": 1,
+        "sourcePlayerId": "p1"
+       }
+      ],
+      "notReentered": {}
+     },
+     {
+      "leakers": [
+       "p2"
+      ],
+      "leaked": [
+       {
+        "enemyKey": "enemy_1422_lrsldr",
+        "count": 1,
+        "sourcePlayerId": "p2"
+       }
+      ],
+      "notReentered": {}
+     }
+    ],
+    "fields": [
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": true,
+      "result": {
+       "perPlayer": {
+        "p0": {
+         "leaked": [
+          {
+           "sourcePlayerId": "p0"
+          }
+         ]
+        }
+       }
+      },
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": null
+     },
+     {
+      "kind": "unite",
+      "cc": true,
+      "done": true,
+      "result": {
+       "perPlayer": {
+        "p2": {
+         "leaked": [
+          {
+           "sourcePlayerId": "p2"
+          },
+          {
+           "sourcePlayerId": "p2"
+          }
+         ]
+        }
+       }
+      },
+      "mode": null,
+      "timeline": null,
+      "progress": null,
+      "battle": null
+     }
+    ],
+    "bounds": {
+     "p2": 1
+    },
+    "lastResults": null,
+    "elapsed": 0
+   }
+  ]
+ }
+}

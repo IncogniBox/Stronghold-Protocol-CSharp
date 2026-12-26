@@ -1,0 +1,76 @@
+{
+ "items": [
+  {
+   "name": "openTeamLp",
+   "want": "{\"at\":[0x4008000000000000,0x4016cccccccccccd,0x0000000000000000],\"teamLp\":0x4021666666666666}"
+  },
+  {
+   "name": "bounties.perfect",
+   "want": "{\"bounties\":[{\"card\":{\"coin\":0x4014000000000000,\"payout\":\"perfect\"},\"roundsLeft\":0x3ff0000000000000},{\"card\":{\"coin\":0x4022000000000000,\"payout\":\"normal\"},\"roundsLeft\":0x4000000000000000}],\"dirtied\":0x3ff0000000000000,\"fundsGained\":0x403c000000000000,\"pendingFunds\":0x4038000000000000}"
+  },
+  {
+   "name": "bounties.plain",
+   "want": "{\"bounties\":[{\"card\":{\"coin\":0x4014000000000000,\"payout\":\"perfect\"},\"roundsLeft\":0x3ff0000000000000}],\"dirtied\":0x3ff0000000000000,\"fundsGained\":0x4008000000000000,\"pendingFunds\":0x4008000000000000}"
+  },
+  {
+   "name": "bounties.none",
+   "want": "{\"bounties\":[],\"dirtied\":0x0000000000000000,\"fundsGained\":0x4010000000000000,\"pendingFunds\":0x0000000000000000}"
+  },
+  {
+   "name": "bounties.zero",
+   "want": "{\"bounties\":[],\"dirtied\":0x3ff0000000000000,\"fundsGained\":0x0000000000000000,\"pendingFunds\":0x0000000000000000}"
+  },
+  {
+   "name": "tick.force",
+   "want": "{\"forced\":[\"forced\"],\"log\":[[\"overtime\",0x4000000000000000,0x4062c00000000000],[\"broadcast\",{\"acked\":{\"undefined\":null},\"hp\":0x407f400000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x0000000000000000}],[\"flush\"]],\"pubTimer\":\"t0\",\"timers\":[[\"t0\",0x0000000000000000]]}"
+  },
+  {
+   "name": "tick.cc",
+   "want": "{\"forced\":[],\"log\":[[\"overtime\",0x3ff0000000000000,0x4062c00000000000],[\"broadcast\",{\"acked\":{\"undefined\":null},\"hp\":0x407f400000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":0x4059000000000000}]],\"pubTimer\":\"t0\",\"timers\":[[\"t0\",0x0000000000000000]]}"
+  },
+  {
+   "name": "tick.markPublic",
+   "want": "{\"forced\":[],\"log\":[[\"overtime\",0x3ff0000000000000,0x4062c00000000000],[\"markPublic\"]]}"
+  },
+  {
+   "name": "tick.flush30",
+   "want": "{\"forced\":[],\"log\":[[\"overtime\",0x3ff0000000000000,0x4062c00000000000],[\"markPublic\"],[\"flush\"]]}"
+  },
+  {
+   "name": "tick.nullLp",
+   "want": "{\"forced\":[\"forced\"],\"log\":[[\"overtime\",0x0000000000000000,0x4062c00000000000],[\"broadcast\",{\"acked\":{\"undefined\":null},\"hp\":0x407f400000000000,\"max\":0x408f400000000000,\"t\":\"b.pool\",\"teamLp\":null}],[\"flush\"]],\"pubTimer\":\"t0\",\"timers\":[[\"t0\",0x0000000000000000]]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "openTeamLp"
+  },
+  {
+   "name": "bounties.perfect"
+  },
+  {
+   "name": "bounties.plain"
+  },
+  {
+   "name": "bounties.none"
+  },
+  {
+   "name": "bounties.zero"
+  },
+  {
+   "name": "tick.force"
+  },
+  {
+   "name": "tick.cc"
+  },
+  {
+   "name": "tick.markPublic"
+  },
+  {
+   "name": "tick.flush30"
+  },
+  {
+   "name": "tick.nullLp"
+  }
+ ]
+}

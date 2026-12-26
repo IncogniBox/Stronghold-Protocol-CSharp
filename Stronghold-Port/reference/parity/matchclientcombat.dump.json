@@ -1,0 +1,840 @@
+{
+ "items": [
+  {
+   "name": "cc.0",
+   "want": "{\"authority\":null,\"battle\":null,\"battleId\":\"M1.4.1.n:p0\",\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"cc\":true,\"credit\":null,\"deadlineTimer\":null,\"demoted\":[],\"done\":false,\"doneTimer\":null,\"endGt\":null,\"fieldId\":\"n:p0\",\"heldResult\":null,\"kind\":\"normal\",\"lastProgressAt\":0x40f86a0000000000,\"leaksBy\":null,\"live\":true,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000,\"mode\":null,\"players\":[\"p0\"],\"progress\":{\"done\":false,\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"leaks\":0x0000000000000000,\"resolved\":null,\"total\":0x4018000000000000},\"result\":null,\"resultSource\":null,\"spec\":{\"battleId\":\"M1.4.1.n:p0\",\"boss\":null,\"bossId\":null,\"content\":\"full\",\"enemyOverrides\":{},\"fieldId\":\"n:p0\",\"flags\":{\"layerGainsEnabled\":true},\"kind\":\"normal\",\"modeId\":\"mode_multi_hard\",\"players\":[{\"playerId\":\"p0\",\"units\":[]}],\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"round\":0x4010000000000000,\"routes\":[],\"seed\":0x405ec00000000000,\"spawns\":[{\"count\":0x400599999999999a,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x3ff0000000000000},{\"count\":0x0000000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x4000000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"boss\",\"time\":0x4008000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"part\",\"time\":0x4010000000000000},{\"count\":0x3ff0000000000000,\"countInTotal\":false,\"enemyKey\":\"enemy_1422_lrsldr\",\"time\":0x4014000000000000},{\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1005_yokai\",\"interval\":0x3ff0000000000000,\"routeIndex\":0x3ff0000000000000,\"time\":0x4018000000000000}],\"stageId\":\"act1autochess_m01\",\"timeLimit\":0x404e000000000000,\"v\":0x3ff0000000000000,\"waveId\":\"w1\"},\"startAt\":0x40f86a0000000000,\"timeline\":null,\"waitTimer\":null}"
+  },
+  {
+   "name": "byBattle.0",
+   "want": "true"
+  },
+  {
+   "name": "byBattle.0.miss",
+   "want": "null"
+  },
+  {
+   "name": "cc.1",
+   "want": "{\"authority\":null,\"battle\":null,\"battleId\":\"M1.4.1.n:p_0+p_1\",\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"cc\":true,\"credit\":null,\"deadlineTimer\":null,\"demoted\":[],\"done\":false,\"doneTimer\":null,\"endGt\":null,\"fieldId\":\"n:p_0+p_1\",\"heldResult\":null,\"kind\":\"normal\",\"lastProgressAt\":0x40f86a0000000000,\"leaksBy\":null,\"live\":true,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000,\"mode\":null,\"players\":[\"p0\",\"p1\"],\"progress\":{\"done\":false,\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"leaks\":0x0000000000000000,\"resolved\":null,\"total\":0x4018000000000000},\"result\":null,\"resultSource\":null,\"spec\":{\"battleId\":\"M1.4.1.n:p_0+p_1\",\"boss\":null,\"bossId\":null,\"content\":\"full\",\"enemyOverrides\":{},\"fieldId\":\"n:p_0+p_1\",\"flags\":{\"layerGainsEnabled\":true},\"kind\":\"normal\",\"modeId\":\"mode_multi_hard\",\"players\":[{\"playerId\":\"p0\"},{\"playerId\":\"p1\"}],\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"round\":0x4010000000000000,\"routes\":[],\"seed\":0x405ec00000000000,\"spawns\":[{\"count\":0x400599999999999a,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x3ff0000000000000},{\"count\":0x0000000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x4000000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"boss\",\"time\":0x4008000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"part\",\"time\":0x4010000000000000},{\"count\":0x3ff0000000000000,\"countInTotal\":false,\"enemyKey\":\"enemy_1422_lrsldr\",\"time\":0x4014000000000000},{\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1005_yokai\",\"interval\":0x3ff0000000000000,\"routeIndex\":0x3ff0000000000000,\"time\":0x4018000000000000}],\"stageId\":\"act1autochess_m01\",\"timeLimit\":0x404e000000000000,\"v\":0x3ff0000000000000,\"waveId\":\"w1\"},\"startAt\":0x40f86a0000000000,\"timeline\":null,\"waitTimer\":null}"
+  },
+  {
+   "name": "byBattle.1",
+   "want": "true"
+  },
+  {
+   "name": "byBattle.1.miss",
+   "want": "null"
+  },
+  {
+   "name": "cc.2",
+   "want": "{\"authority\":null,\"battle\":null,\"battleId\":\"M1.4.1\",\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"cc\":true,\"credit\":null,\"deadlineTimer\":null,\"demoted\":[],\"done\":false,\"doneTimer\":null,\"endGt\":null,\"fieldId\":\"n:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"heldResult\":null,\"kind\":\"normal\",\"lastProgressAt\":0x40f86a0000000000,\"leaksBy\":null,\"live\":true,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000,\"mode\":null,\"players\":[\"p0\"],\"progress\":{\"done\":false,\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"leaks\":0x0000000000000000,\"resolved\":null,\"total\":0x4018000000000000},\"result\":null,\"resultSource\":null,\"spec\":{\"battleId\":\"M1.4.1\",\"boss\":null,\"bossId\":null,\"content\":\"full\",\"enemyOverrides\":{},\"fieldId\":\"n:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"flags\":{\"layerGainsEnabled\":true},\"kind\":\"normal\",\"modeId\":\"mode_multi_hard\",\"players\":[{\"playerId\":\"p0\",\"units\":[]}],\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"round\":0x4010000000000000,\"routes\":[],\"seed\":0x405ec00000000000,\"spawns\":[{\"count\":0x400599999999999a,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x3ff0000000000000},{\"count\":0x0000000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x4000000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"boss\",\"time\":0x4008000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"part\",\"time\":0x4010000000000000},{\"count\":0x3ff0000000000000,\"countInTotal\":false,\"enemyKey\":\"enemy_1422_lrsldr\",\"time\":0x4014000000000000},{\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1005_yokai\",\"interval\":0x3ff0000000000000,\"routeIndex\":0x3ff0000000000000,\"time\":0x4018000000000000}],\"stageId\":\"act1autochess_m01\",\"timeLimit\":0x404e000000000000,\"v\":0x3ff0000000000000,\"waveId\":\"w1\"},\"startAt\":0x40f86a0000000000,\"timeline\":null,\"waitTimer\":null}"
+  },
+  {
+   "name": "byBattle.2",
+   "want": "true"
+  },
+  {
+   "name": "byBattle.2.miss",
+   "want": "null"
+  },
+  {
+   "name": "cc.3",
+   "want": "{\"authority\":null,\"battle\":null,\"battleId\":\"M1.4.1.n:b\",\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"cc\":true,\"credit\":null,\"deadlineTimer\":null,\"demoted\":[],\"done\":false,\"doneTimer\":null,\"endGt\":null,\"fieldId\":\"n:b\",\"heldResult\":null,\"kind\":\"boss\",\"lastProgressAt\":0x40f86a0000000000,\"leaksBy\":null,\"live\":true,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000,\"mode\":null,\"players\":[\"p0\",\"p1\"],\"progress\":{\"done\":false,\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"leaks\":0x0000000000000000,\"resolved\":null,\"total\":0x4018000000000000},\"result\":null,\"resultSource\":null,\"spec\":{\"battleId\":\"M1.4.1.n:b\",\"boss\":{\"poolHp\":0x408f400000000000,\"poolMax\":0x408f400000000000},\"bossId\":null,\"content\":\"full\",\"enemyOverrides\":{},\"fieldId\":\"n:b\",\"flags\":{\"layerGainsEnabled\":true},\"kind\":\"boss\",\"modeId\":\"mode_multi_hard\",\"players\":[{\"playerId\":\"p0\",\"units\":[]}],\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"round\":0x4010000000000000,\"routes\":[],\"seed\":0x405ec00000000000,\"spawns\":[{\"count\":0x400599999999999a,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x3ff0000000000000},{\"count\":0x0000000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x4000000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"boss\",\"time\":0x4008000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"part\",\"time\":0x4010000000000000},{\"count\":0x3ff0000000000000,\"countInTotal\":false,\"enemyKey\":\"enemy_1422_lrsldr\",\"time\":0x4014000000000000},{\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1005_yokai\",\"interval\":0x3ff0000000000000,\"routeIndex\":0x3ff0000000000000,\"time\":0x4018000000000000}],\"stageId\":\"act1autochess_m01\",\"timeLimit\":null,\"v\":0x3ff0000000000000,\"waveId\":\"w1\"},\"startAt\":0x40f86a0000000000,\"timeline\":null,\"waitTimer\":null}"
+  },
+  {
+   "name": "byBattle.3",
+   "want": "true"
+  },
+  {
+   "name": "byBattle.3.miss",
+   "want": "null"
+  },
+  {
+   "name": "cc.4",
+   "want": "{\"authority\":null,\"battle\":null,\"battleId\":\"M1.4.8.n:w\",\"bossAcked\":0x0000000000000000,\"bossBy\":{},\"bossReported\":null,\"cc\":true,\"credit\":null,\"deadlineTimer\":null,\"demoted\":[],\"done\":false,\"doneTimer\":null,\"endGt\":null,\"fieldId\":\"n:w\",\"heldResult\":null,\"kind\":\"normal\",\"lastProgressAt\":0x40f86a0000000000,\"leaksBy\":null,\"live\":true,\"lpAcked\":0x0000000000000000,\"lpCum\":0x0000000000000000,\"lpReported\":0x0000000000000000,\"mode\":null,\"players\":[\"p0\"],\"progress\":{\"done\":false,\"gt\":0x0000000000000000,\"killed\":0x0000000000000000,\"leaks\":0x0000000000000000,\"resolved\":null,\"total\":0x4018000000000000},\"result\":null,\"resultSource\":null,\"spec\":{\"battleId\":\"M1.4.8.n:w\",\"boss\":null,\"bossId\":null,\"content\":\"full\",\"enemyOverrides\":{},\"fieldId\":\"n:w\",\"flags\":{\"layerGainsEnabled\":true},\"kind\":\"normal\",\"modeId\":\"mode_multi_hard\",\"players\":[{\"playerId\":\"p0\",\"units\":[]}],\"rect\":{\"c0\":0x0000000000000000,\"c1\":0x4024000000000000,\"r0\":0x4022000000000000,\"r1\":0x4028000000000000},\"round\":0x4010000000000000,\"routes\":[],\"seed\":0x405ec00000000000,\"spawns\":[{\"count\":0x400599999999999a,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x3ff0000000000000},{\"count\":0x0000000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"routeIndex\":0x0000000000000000,\"time\":0x4000000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"boss\",\"time\":0x4008000000000000},{\"count\":0x3ff0000000000000,\"enemyKey\":\"enemy_1422_lrsldr\",\"tag\":\"part\",\"time\":0x4010000000000000},{\"count\":0x3ff0000000000000,\"countInTotal\":false,\"enemyKey\":\"enemy_1422_lrsldr\",\"time\":0x4014000000000000},{\"count\":0x4008000000000000,\"enemyKey\":\"enemy_1005_yokai\",\"interval\":0x3ff0000000000000,\"routeIndex\":0x3ff0000000000000,\"time\":0x4018000000000000}],\"stageId\":\"act1autochess_m01\",\"timeLimit\":0x404e000000000000,\"v\":0x3ff0000000000000,\"waveId\":\"w1\"},\"startAt\":0x40f86a0000000000,\"timeline\":null,\"waitTimer\":null}"
+  },
+  {
+   "name": "byBattle.4",
+   "want": "true"
+  },
+  {
+   "name": "byBattle.4.miss",
+   "want": "null"
+  },
+  {
+   "name": "elapsed.0",
+   "want": "0x4034000000000000"
+  },
+  {
+   "name": "elapsed.1",
+   "want": "0x404e000000000000"
+  },
+  {
+   "name": "elapsed.2",
+   "want": "0x4069000000000000"
+  },
+  {
+   "name": "elapsed.3",
+   "want": "0x4014000000000000"
+  },
+  {
+   "name": "elapsed.4",
+   "want": "0x401e000000000000"
+  },
+  {
+   "name": "elapsed.5",
+   "want": "0x4069000000000000"
+  },
+  {
+   "name": "authority.0",
+   "want": "\"p1\""
+  },
+  {
+   "name": "authority.1",
+   "want": "\"p0\""
+  },
+  {
+   "name": "authority.2",
+   "want": "\"p0\""
+  },
+  {
+   "name": "authority.3",
+   "want": "\"p0\""
+  },
+  {
+   "name": "authority.4",
+   "want": "\"p0\""
+  },
+  {
+   "name": "authority.5",
+   "want": "null"
+  },
+  {
+   "name": "start.0",
+   "want": "{\"authoritative\":false,\"battleId\":\"M1.4.1\",\"done\":false,\"elapsed\":0x4034000000000000,\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"serverNow\":0x40f86a0000000000,\"spec\":{\"timeLimit\":0x404e000000000000},\"speed\":0x4000000000000000,\"startAt\":0x40f86a0000000000,\"t\":\"b.start\",\"watch\":false}"
+  },
+  {
+   "name": "start.1",
+   "want": "{\"authoritative\":true,\"battleId\":\"M1.4.1\",\"done\":false,\"elapsed\":0x4034000000000000,\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"serverNow\":0x40f86a0000000000,\"spec\":{\"timeLimit\":0x404e000000000000},\"speed\":0x4000000000000000,\"startAt\":0x40f86a0000000000,\"t\":\"b.start\",\"watch\":false}"
+  },
+  {
+   "name": "start.2",
+   "want": "{\"authoritative\":false,\"battleId\":\"M1.4.1\",\"done\":false,\"elapsed\":0x4034000000000000,\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"serverNow\":0x40f86a0000000000,\"spec\":{\"timeLimit\":0x404e000000000000},\"speed\":0x4000000000000000,\"startAt\":0x40f86a0000000000,\"t\":\"b.start\",\"watch\":true}"
+  },
+  {
+   "name": "start.3",
+   "want": "{\"authoritative\":false,\"battleId\":\"M1.4.1\",\"done\":false,\"elapsed\":0x4034000000000000,\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"serverNow\":0x40f86a0000000000,\"spec\":{\"spectator\":true,\"timeLimit\":0x404e000000000000},\"speed\":0x4000000000000000,\"startAt\":0x40f86a0000000000,\"t\":\"b.start\",\"watch\":false}"
+  },
+  {
+   "name": "start.4",
+   "want": "{\"authoritative\":true,\"battleId\":\"M1.4.1\",\"done\":false,\"elapsed\":0x4049000000000000,\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"serverNow\":0x40f86a0000000000,\"spec\":{\"spectator\":true,\"timeLimit\":0x404e000000000000},\"speed\":0x4000000000000000,\"startAt\":0x40f86a0000000000,\"t\":\"b.start\",\"watch\":false}"
+  },
+  {
+   "name": "start.5",
+   "want": "{\"authoritative\":false,\"battleId\":\"M1.4.1\",\"done\":true,\"elapsed\":0x4034000000000000,\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"serverNow\":0x40f86a0000000000,\"spec\":{\"timeLimit\":0x404e000000000000},\"speed\":0x4000000000000000,\"startAt\":0x40f86a0000000000,\"t\":\"b.start\",\"watch\":false}"
+  }
+ ],
+ "probes": {
+  "cc": [
+   {
+    "case": 0,
+    "fieldId": "n:p0",
+    "kind": "normal",
+    "players": [
+     "p0"
+    ],
+    "opts": {
+     "seed": 123,
+     "kind": "normal",
+     "modeId": "mode_multi_hard",
+     "round": 4,
+     "stageId": "act1autochess_m01",
+     "rect": {
+      "r0": 9,
+      "r1": 12,
+      "c0": 0,
+      "c1": 10
+     },
+     "timeLimit": 60,
+     "players": [
+      {
+       "playerId": "p0",
+       "units": []
+      }
+     ],
+     "spawns": [
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 1,
+       "count": 2.7,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 2,
+       "count": 0,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 3,
+       "count": 1,
+       "tag": "boss"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 4,
+       "count": 1,
+       "tag": "part"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 5,
+       "count": 1,
+       "countInTotal": false
+      },
+      {
+       "enemyKey": "enemy_1005_yokai",
+       "time": 6,
+       "count": 3,
+       "interval": 1,
+       "routeIndex": 1
+      }
+     ],
+     "routes": [],
+     "flags": {
+      "layerGainsEnabled": true
+     },
+     "enemyOverrides": {},
+     "waveId": "w1"
+    },
+    "boss": null,
+    "battlePrefix": "M1",
+    "round": 4,
+    "seq0": 0,
+    "content": "full",
+    "kits": null,
+    "wbattle": null,
+    "mods": null,
+    "morphPairing": null,
+    "rules": null,
+    "cs": null,
+    "vs": null,
+    "now": 100000
+   },
+   {
+    "case": 1,
+    "fieldId": "n:p_0+p_1",
+    "kind": "normal",
+    "players": [
+     "p0",
+     "p1"
+    ],
+    "opts": {
+     "seed": 123,
+     "kind": "normal",
+     "modeId": "mode_multi_hard",
+     "round": 4,
+     "stageId": "act1autochess_m01",
+     "rect": {
+      "r0": 9,
+      "r1": 12,
+      "c0": 0,
+      "c1": 10
+     },
+     "timeLimit": 60,
+     "players": [
+      {
+       "playerId": "p0"
+      },
+      {
+       "playerId": "p1"
+      }
+     ],
+     "spawns": [
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 1,
+       "count": 2.7,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 2,
+       "count": 0,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 3,
+       "count": 1,
+       "tag": "boss"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 4,
+       "count": 1,
+       "tag": "part"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 5,
+       "count": 1,
+       "countInTotal": false
+      },
+      {
+       "enemyKey": "enemy_1005_yokai",
+       "time": 6,
+       "count": 3,
+       "interval": 1,
+       "routeIndex": 1
+      }
+     ],
+     "routes": [],
+     "flags": {
+      "layerGainsEnabled": true
+     },
+     "enemyOverrides": {},
+     "waveId": "w1"
+    },
+    "boss": null,
+    "battlePrefix": "M1",
+    "round": 4,
+    "seq0": 0,
+    "content": "full",
+    "kits": null,
+    "wbattle": null,
+    "mods": null,
+    "morphPairing": null,
+    "rules": null,
+    "cs": null,
+    "vs": null,
+    "now": 100000
+   },
+   {
+    "case": 2,
+    "fieldId": "n:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "kind": "normal",
+    "players": [
+     "p0"
+    ],
+    "opts": {
+     "seed": 123,
+     "kind": "normal",
+     "modeId": "mode_multi_hard",
+     "round": 4,
+     "stageId": "act1autochess_m01",
+     "rect": {
+      "r0": 9,
+      "r1": 12,
+      "c0": 0,
+      "c1": 10
+     },
+     "timeLimit": 60,
+     "players": [
+      {
+       "playerId": "p0",
+       "units": []
+      }
+     ],
+     "spawns": [
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 1,
+       "count": 2.7,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 2,
+       "count": 0,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 3,
+       "count": 1,
+       "tag": "boss"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 4,
+       "count": 1,
+       "tag": "part"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 5,
+       "count": 1,
+       "countInTotal": false
+      },
+      {
+       "enemyKey": "enemy_1005_yokai",
+       "time": 6,
+       "count": 3,
+       "interval": 1,
+       "routeIndex": 1
+      }
+     ],
+     "routes": [],
+     "flags": {
+      "layerGainsEnabled": true
+     },
+     "enemyOverrides": {},
+     "waveId": "w1"
+    },
+    "boss": null,
+    "battlePrefix": "M1",
+    "round": 4,
+    "seq0": 0,
+    "content": "full",
+    "kits": null,
+    "wbattle": null,
+    "mods": null,
+    "morphPairing": null,
+    "rules": null,
+    "cs": null,
+    "vs": null,
+    "now": 100000
+   },
+   {
+    "case": 3,
+    "fieldId": "n:b",
+    "kind": "boss",
+    "players": [
+     "p0",
+     "p1"
+    ],
+    "opts": {
+     "seed": 123,
+     "kind": "boss",
+     "modeId": "mode_multi_hard",
+     "round": 4,
+     "stageId": "act1autochess_m01",
+     "rect": {
+      "r0": 9,
+      "r1": 12,
+      "c0": 0,
+      "c1": 10
+     },
+     "timeLimit": null,
+     "players": [
+      {
+       "playerId": "p0",
+       "units": []
+      }
+     ],
+     "spawns": [
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 1,
+       "count": 2.7,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 2,
+       "count": 0,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 3,
+       "count": 1,
+       "tag": "boss"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 4,
+       "count": 1,
+       "tag": "part"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 5,
+       "count": 1,
+       "countInTotal": false
+      },
+      {
+       "enemyKey": "enemy_1005_yokai",
+       "time": 6,
+       "count": 3,
+       "interval": 1,
+       "routeIndex": 1
+      }
+     ],
+     "routes": [],
+     "flags": {
+      "layerGainsEnabled": true
+     },
+     "enemyOverrides": {},
+     "waveId": "w1"
+    },
+    "boss": {
+     "poolHp": 1000,
+     "poolMax": 1000
+    },
+    "battlePrefix": "M1",
+    "round": 4,
+    "seq0": 0,
+    "content": "full",
+    "kits": null,
+    "wbattle": null,
+    "mods": null,
+    "morphPairing": null,
+    "rules": null,
+    "cs": null,
+    "vs": null,
+    "now": 100000
+   },
+   {
+    "case": 4,
+    "fieldId": "n:w",
+    "kind": "normal",
+    "players": [
+     "p0"
+    ],
+    "opts": {
+     "seed": 123,
+     "kind": "normal",
+     "modeId": "mode_multi_hard",
+     "round": 4,
+     "stageId": "act1autochess_m01",
+     "rect": {
+      "r0": 9,
+      "r1": 12,
+      "c0": 0,
+      "c1": 10
+     },
+     "timeLimit": 60,
+     "players": [
+      {
+       "playerId": "p0",
+       "units": []
+      }
+     ],
+     "spawns": [
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 1,
+       "count": 2.7,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 2,
+       "count": 0,
+       "routeIndex": 0
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 3,
+       "count": 1,
+       "tag": "boss"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 4,
+       "count": 1,
+       "tag": "part"
+      },
+      {
+       "enemyKey": "enemy_1422_lrsldr",
+       "time": 5,
+       "count": 1,
+       "countInTotal": false
+      },
+      {
+       "enemyKey": "enemy_1005_yokai",
+       "time": 6,
+       "count": 3,
+       "interval": 1,
+       "routeIndex": 1
+      }
+     ],
+     "routes": [],
+     "flags": {
+      "layerGainsEnabled": true
+     },
+     "enemyOverrides": {},
+     "waveId": "w1"
+    },
+    "boss": null,
+    "battlePrefix": "M1",
+    "round": 4,
+    "seq0": 7,
+    "content": "full",
+    "kits": [
+     {
+      "id": "k1",
+      "pack": "p",
+      "url": "u"
+     }
+    ],
+    "wbattle": [
+     {
+      "id": "b1",
+      "url": "u2"
+     }
+    ],
+    "mods": {
+     "tag": "x"
+    },
+    "morphPairing": "plus",
+    "rules": {
+     "options": {
+      "morphPairing": "official"
+     }
+    },
+    "cs": "abcdef0123456789",
+    "vs": "0011223344556677",
+    "now": 100000
+   }
+  ],
+  "elapsed": [
+   {
+    "startAt": 100000,
+    "clock": 110000,
+    "speed": 2,
+    "spec": {
+     "timeLimit": 60
+    },
+    "done": false
+   },
+   {
+    "startAt": 100000,
+    "clock": 200000,
+    "speed": 2,
+    "spec": {
+     "timeLimit": 60
+    },
+    "done": false
+   },
+   {
+    "startAt": 100000,
+    "clock": 200000,
+    "speed": 2,
+    "spec": {
+     "timeLimit": 0
+    },
+    "done": false
+   },
+   {
+    "startAt": 100000,
+    "clock": 200000,
+    "speed": 2,
+    "spec": {
+     "timeLimit": 60
+    },
+    "endGt": 5,
+    "done": false
+   },
+   {
+    "startAt": 100000,
+    "clock": 200000,
+    "speed": 2,
+    "spec": {
+     "timeLimit": 60
+    },
+    "endGt": 5,
+    "done": true,
+    "result": {
+     "time": 7.5
+    }
+   },
+   {
+    "startAt": 100000,
+    "clock": 200000,
+    "speed": 2,
+    "spec": null,
+    "done": true,
+    "result": {}
+   }
+  ],
+  "authority": [
+   {
+    "players": {
+     "p0": {
+      "seat": 3,
+      "connected": true
+     },
+     "p1": {
+      "seat": 1,
+      "connected": true
+     },
+     "p2": {
+      "seat": 2,
+      "connected": false
+     }
+    },
+    "players2": [
+     "p0",
+     "p1",
+     "p2"
+    ],
+    "flags": {},
+    "demoted": null,
+    "exclude": null
+   },
+   {
+    "players": {
+     "p0": {
+      "seat": 3,
+      "connected": true
+     },
+     "p1": {
+      "seat": 1,
+      "connected": true
+     }
+    },
+    "players2": [
+     "p0",
+     "p1"
+    ],
+    "flags": {},
+    "demoted": null,
+    "exclude": "p1"
+   },
+   {
+    "players": {
+     "p0": {
+      "seat": 3,
+      "connected": true
+     },
+     "p1": {
+      "seat": 1,
+      "connected": true
+     }
+    },
+    "players2": [
+     "p0",
+     "p1"
+    ],
+    "flags": {},
+    "demoted": [
+     "p1"
+    ],
+    "exclude": null
+   },
+   {
+    "players": {
+     "p0": {
+      "seat": 3,
+      "connected": true
+     },
+     "p1": {
+      "seat": 1,
+      "connected": true,
+      "isBot": true
+     }
+    },
+    "players2": [
+     "p0",
+     "p1"
+    ],
+    "flags": {},
+    "demoted": null,
+    "exclude": null
+   },
+   {
+    "players": {
+     "p0": {
+      "seat": 3,
+      "connected": true
+     },
+     "p1": {
+      "seat": 1,
+      "connected": true,
+      "left": true
+     }
+    },
+    "players2": [
+     "p0",
+     "p1"
+    ],
+    "flags": {},
+    "demoted": null,
+    "exclude": null
+   },
+   {
+    "players": {
+     "p0": {
+      "seat": 3,
+      "connected": false
+     }
+    },
+    "players2": [
+     "p0",
+     "p9"
+    ],
+    "flags": {},
+    "demoted": null,
+    "exclude": null
+   }
+  ],
+  "start": [
+   {
+    "mode": null,
+    "authority": null,
+    "pid": "p0",
+    "watch": false,
+    "clock": 110000
+   },
+   {
+    "mode": "client",
+    "authority": "p0",
+    "pid": "p0",
+    "watch": false,
+    "clock": 110000
+   },
+   {
+    "mode": "client",
+    "authority": "p0",
+    "pid": "p0",
+    "watch": true,
+    "clock": 110000
+   },
+   {
+    "mode": "client",
+    "authority": "p0",
+    "pid": "p1",
+    "watch": false,
+    "clock": 110000
+   },
+   {
+    "mode": "client",
+    "authority": "p0",
+    "pid": "p0",
+    "watch": false,
+    "clock": 125000,
+    "spectators": [
+     "p0"
+    ]
+   },
+   {
+    "mode": "client",
+    "authority": "p0",
+    "pid": "p0",
+    "watch": false,
+    "done": true,
+    "clock": 110000
+   }
+  ],
+  "byBattle": [
+   {
+    "case": 0
+   },
+   {
+    "case": 1
+   },
+   {
+    "case": 2
+   },
+   {
+    "case": 3
+   },
+   {
+    "case": 4
+   }
+  ]
+ }
+}

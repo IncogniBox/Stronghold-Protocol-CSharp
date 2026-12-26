@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "name": "client.base",
+   "want": "{\"deadline\":0x40e6760000000000,\"fields\":[{\"authority\":\"p0\",\"battleId\":\"b.1.1.n:p0\",\"fieldId\":\"n:p0\",\"hasSpec\":true,\"kind\":\"normal\",\"live\":true,\"mode\":\"client\",\"players\":[\"p0\"]},{\"authority\":\"p1\",\"battleId\":\"b.1.2.n:p1\",\"fieldId\":\"n:p1\",\"hasSpec\":true,\"kind\":\"normal\",\"live\":true,\"mode\":\"client\",\"players\":[\"p1\"]}],\"lastResults\":0x0000000000000000,\"log\":[[\"send\",\"p0\",\"b.start\",\"n:p0\",false],[\"send\",\"p1\",\"b.start\",\"n:p1\",false],[\"send\",\"p9\",\"b.start\",\"n:p0\",true],[\"markPublic\"]],\"phase\":\"COMBAT\",\"watchers\":[[\"p0\",\"n:p0\"],[\"p1\",\"n:p1\"],[\"p9\",\"n:p0\"]]}"
+  },
+  {
+   "name": "client.follow",
+   "want": "{\"deadline\":0x40e6760000000000,\"fields\":[{\"authority\":\"p0\",\"battleId\":\"b.1.1.n:p0\",\"fieldId\":\"n:p0\",\"hasSpec\":true,\"kind\":\"normal\",\"live\":true,\"mode\":\"client\",\"players\":[\"p0\"]},{\"authority\":\"p1\",\"battleId\":\"b.1.2.n:p1\",\"fieldId\":\"n:p1\",\"hasSpec\":true,\"kind\":\"normal\",\"live\":true,\"mode\":\"client\",\"players\":[\"p1\"]}],\"lastResults\":0x0000000000000000,\"log\":[[\"send\",\"p0\",\"b.start\",\"n:p0\",false],[\"send\",\"p1\",\"b.start\",\"n:p1\",false],[\"send\",\"p9\",\"b.start\",\"n:p1\",true],[\"markPublic\"]],\"phase\":\"COMBAT\",\"watchers\":[[\"p0\",\"n:p0\"],[\"p1\",\"n:p1\"],[\"p9\",\"n:p1\"]]}"
+  },
+  {
+   "name": "client.bots",
+   "want": "{\"deadline\":0x40e6760000000000,\"fields\":[{\"authority\":null,\"battleId\":\"b.1.1.n:p0\",\"fieldId\":\"n:p0\",\"hasSpec\":true,\"kind\":\"normal\",\"live\":true,\"mode\":null,\"players\":[\"p0\"]},{\"authority\":null,\"battleId\":\"b.1.2.n:p1\",\"fieldId\":\"n:p1\",\"hasSpec\":true,\"kind\":\"normal\",\"live\":true,\"mode\":null,\"players\":[\"p1\"]}],\"lastResults\":0x0000000000000000,\"log\":[[\"runOnServer\",\"n:p0\",\"no-human\"],[\"runOnServer\",\"n:p1\",\"no-human\"],[\"markPublic\"]],\"phase\":\"COMBAT\",\"watchers\":[]}"
+  },
+  {
+   "name": "client.instant",
+   "want": "{\"deadline\":0x0000000000000000,\"log\":[[\"send\",\"p0\",\"b.start\",\"n:p0\",false],[\"markPublic\"]],\"watchers\":[[\"p0\",\"n:p0\"]]}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "client.base"
+  },
+  {
+   "name": "client.follow"
+  },
+  {
+   "name": "client.bots"
+  },
+  {
+   "name": "client.instant"
+  }
+ ]
+}

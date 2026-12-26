@@ -1,0 +1,1176 @@
+{
+ "checks": [
+  {
+   "name": "validatedata",
+   "out": "[{\"muts\":[],\"name\":\"base\",\"out\":\"[]\",\"vanilla\":false},{\"muts\":[],\"name\":\"base vanilla\",\"out\":\"[]\",\"vanilla\":true},{\"muts\":[{\"del\":true,\"path\":[\"enemies\"]}],\"name\":\"drop enemies\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"data table required\\\",\\\"path\\\":\\\"enemies\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"chessId\"],\"value\":\"nope\"}],\"name\":\"chess key mismatch\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"record must have chessId = its map key\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"stats\"],\"value\":null}],\"name\":\"chess stats null\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"numeric core stats and positive maxHp/bat required\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a.stats\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"rangeGrid\"],\"value\":null}],\"name\":\"chess rangeGrid null\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"range grid required\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a.rangeGrid\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"trait\"],\"value\":null}],\"name\":\"chess trait null\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"trait and talents required\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skills\"],\"value\":[]}],\"name\":\"chess skills empty\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"skills required\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a.skills\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skills\"],\"value\":[{\"bb\":{\"attack@atk_scale\":0x3ffd99999999999a,\"attack@trigger_time\":0x4010000000000000},\"bbStr\":{},\"desc\":\"每次攻击造成相当于攻击力185%的物理伤害\\n攻击装有4发弹药，打完后结束（可随时停止技能）\",\"descRaw\":\"每次攻击造成相当于攻击力<@ba.vup>185%</>的物理伤害\\n<@ba.rem>攻击装有4发弹药，打完后结束（可随时停止技能）</>\",\"duration\":0x0000000000000000,\"durationType\":\"AMMO\",\"iconId\":\"skchr_inside_1\",\"increment\":0x3ff0000000000000,\"index\":0x0000000000000000,\"initSp\":0x0000000000000000,\"isDefault\":false,\"level\":0x4010000000000000,\"maxChargeTime\":0x3ff0000000000000,\"name\":\"“不惹麻烦”\",\"overrideTokenKey\":null,\"prefabId\":\"skchr_inside_1\",\"rangeGrid\":null,\"rangeId\":null,\"skillId\":\"skchr_inside_1\",\"skillType\":\"AUTO\",\"spCost\":0x402c000000000000,\"spType\":\"INCREASE_WHEN_ATTACK\",\"trigger\":{\"customRangeGrid\":null,\"rawRule\":\"DEFAULT\",\"rule\":\"DEFAULT\"}},{\"bb\":{\"attack@atk_scale\":0x3ffd99999999999a,\"attack@trigger_time\":0x4010000000000000},\"bbStr\":{},\"desc\":\"每次攻击造成相当于攻击力185%的物理伤害\\n攻击装有4发弹药，打完后结束（可随时停止技能）\",\"descRaw\":\"每次攻击造成相当于攻击力<@ba.vup>185%</>的物理伤害\\n<@ba.rem>攻击装有4发弹药，打完后结束（可随时停止技能）</>\",\"duration\":0x0000000000000000,\"durationType\":\"AMMO\",\"iconId\":\"skchr_inside_1\",\"increment\":0x3ff0000000000000,\"index\":0x0000000000000000,\"initSp\":0x0000000000000000,\"isDefault\":false,\"level\":0x4010000000000000,\"maxChargeTime\":0x3ff0000000000000,\"name\":\"“不惹麻烦”\",\"overrideTokenKey\":null,\"prefabId\":\"skchr_inside_1\",\"rangeGrid\":null,\"rangeId\":null,\"skillId\":\"skchr_inside_1\",\"skillType\":\"AUTO\",\"spCost\":0x402c000000000000,\"spType\":\"INCREASE_WHEN_ATTACK\",\"trigger\":{\"customRangeGrid\":null,\"rawRule\":\"DEFAULT\",\"rule\":\"DEFAULT\"}}]}],\"name\":\"chess skills duplicate\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"skill id, unique index and blackboard required\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a.skills\\\"},{\\\"code\\\":\\\"PLUGIN_RECORD_SKILLS\\\",\\\"message\\\":\\\"exactly one default equal to skill required\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a\\\"},{\\\"code\\\":\\\"PLUGIN_RECORD_SKILLS\\\",\\\"message\\\":\\\"skill differs from default skills[] entry\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skills\",0x0000000000000000,\"skillType\"],\"value\":\"NOPE\"}],\"name\":\"chess skill type\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"skills required\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a.skills\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"talentMods\"],\"value\":{}},{\"path\":[\"chess\",\"chess_char_1_01_a\",\"kitRef\"],\"value\":\"kit_x\"}],\"name\":\"chess talentMods with kitRef\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_SKILL_SPEC\\\",\\\"message\\\":\\\"talentMods belong with a JSON SkillSpec, not kitRef\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"dsl\"],\"value\":{\"rules\":[]}}],\"name\":\"chess dsl without validator\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DSL_SHAPE\\\",\\\"message\\\":\\\"a DSL record needs the content-set builder to check it (no validator given)\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"baseId\"],\"value\":\"nope\"}],\"name\":\"chess pair\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_PAIR\\\",\\\"message\\\":\\\"inconsistent normal/elite pair\\\",\\\"path\\\":\\\"chess_char_1_01_a\\\"},{\\\"code\\\":\\\"PLUGIN_DATA_PAIR\\\",\\\"message\\\":\\\"inconsistent normal/elite pair\\\",\\\"path\\\":\\\"chess_char_1_01_b\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"backups\",\"units\",\"char_600_cpione\",\"forms\"],\"value\":null}],\"name\":\"backups forms null\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"unit forms required\\\",\\\"path\\\":\\\"char_600_cpione\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"spawns\"],\"value\":[{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4000000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000}]}],\"name\":\"waves spawns 65\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_LIMIT\\\",\\\"message\\\":\\\"spawn entries exceed 64\\\",\\\"path\\\":\\\"waves.act1autochess_01.spawns\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"spawns\"],\"value\":[{\"count\":0x4082c80000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000}]}],\"name\":\"waves count 601\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_LIMIT\\\",\\\"message\\\":\\\"spawn count exceeds 600\\\",\\\"path\\\":\\\"waves.act1autochess_01.spawns\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"spawns\"],\"value\":[{\"count\":0x4079000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000},{\"count\":0x4079000000000000,\"interval\":0x4014000000000000,\"key\":\"enemy_1007_slime\",\"routeIndex\":0x0000000000000000,\"time\":0x4008000000000000}]}],\"name\":\"waves sum 800\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_LIMIT\\\",\\\"message\\\":\\\"spawn count sum exceeds 600\\\",\\\"path\\\":\\\"waves.act1autochess_01.spawns\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"routes\"],\"value\":[{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x3ff0000000000000]},{\"checkpoints\":[],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"WALK\",\"start\":[0x4022000000000000,0x4024000000000000]},{\"checkpoints\":[[0x4022000000000000,0x4022000000000000],[0x4028000000000000,0x4022000000000000],[0x4028000000000000,0x401c000000000000],[0x4022000000000000,0x401c000000000000],[0x4022000000000000,0x4014000000000000],[0x4028000000000000,0x4014000000000000],[0x4028000000000000,0x4010000000000000],[0x4022000000000000,0x4010000000000000]],\"end\":[0x4022000000000000,0x4000000000000000],\"motion\":\"FLY\",\"start\":[0x4022000000000000,0x4024000000000000]}]}],\"name\":\"waves route\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"route start/end must be tile coordinates\\\",\\\"path\\\":\\\"act1autochess_01\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"branches\"],\"value\":{\"B1\":[null]}}],\"name\":\"waves branch\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"array required\\\",\\\"path\\\":\\\"act1autochess_01.branches.B1[0]\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"stages\",\"act1autochess_m01\",\"rows\"],\"value\":[\"~~~~~~~~~~~~~~~~~~~~~\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\",\"aaaaaaaaaa#aaaaaaaaaa\"]}],\"name\":\"stage glyph\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"unknown tile glyph\\\",\\\"path\\\":\\\"act1autochess_m01\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"config\",\"modes\"],\"value\":null}],\"name\":\"config modes null\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"missing config, backups, factions or choices fields\\\",\\\"path\\\":\\\"data\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"config\",\"modes\",\"mode_training_1\",\"rounds\"],\"value\":null}],\"name\":\"mode rounds null\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"rounds required\\\",\\\"path\\\":\\\"mode_training_1\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"enemies\",\"enemy_1000_gopro_2\",\"skills\"],\"value\":\"x\"}],\"name\":\"enemy skills string\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_TYPE\\\",\\\"message\\\":\\\"skills must be an array\\\",\\\"path\\\":\\\"enemy_1000_gopro_2.skills\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"enemies\",\"enemy_1000_gopro_2\",\"talents\",\"bb\",\"times\"],\"value\":0x4059400000000000}],\"name\":\"enemy times 101\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_LIMIT\\\",\\\"message\\\":\\\"times exceeds 100\\\",\\\"path\\\":\\\"enemy_1000_gopro_2.talents.bb.times\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"effects\",\"aceffect_band_21\",\"buffs\"],\"value\":[{\"bb\":{\"count\":0x4059000000000000},\"key\":\"global_special_choice_gain_equip\"}]}],\"name\":\"effect gain count\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_LIMIT\\\",\\\"message\\\":\\\"gain count exceeds 32\\\",\\\"path\\\":\\\"aceffect_band_21.global_special_choice_gain_equip\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"items\",\"chess_item_1_01_e_a\",\"effectRef\"],\"value\":\"nope\"}],\"name\":\"item effectRef\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_EFFECT_REF\\\",\\\"message\\\":\\\"effectRef must name an official record\\\",\\\"path\\\":\\\"items.chess_item_1_01_e_a\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"garrisons\",\"zzz_new\"],\"value\":{\"effectKey\":\"nope\",\"garrisonId\":\"zzz_new\"}}],\"name\":\"garrison effectKey\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_EFFECT_REF\\\",\\\"message\\\":\\\"unknown garrison effectKey\\\",\\\"path\\\":\\\"zzz_new\\\"}]\",\"vanilla\":true},{\"muts\":[{\"path\":[\"effects\",\"zzz_new\"],\"value\":{\"buffs\":[{\"key\":\"nope\"}],\"effectId\":\"zzz_new\"}}],\"name\":\"effect buff key\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_EFFECT_REF\\\",\\\"message\\\":\\\"unknown effect buff key\\\",\\\"path\\\":\\\"zzz_new\\\"}]\",\"vanilla\":true},{\"muts\":[{\"path\":[\"config\",\"modes\",\"mode_training_1\",\"inactiveEnemyKeys\"],\"value\":[\"nope\"]}],\"name\":\"mode inactive enemy\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REFERENCE\\\",\\\"message\\\":\\\"unknown enemy nope\\\",\\\"path\\\":\\\"mode_training_1\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"config\",\"modes\",\"mode_training_1\",\"bossWeights\"],\"value\":{\"nope\":0x3ff0000000000000}}],\"name\":\"mode boss weight\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REFERENCE\\\",\\\"message\\\":\\\"unknown boss nope\\\",\\\"path\\\":\\\"mode_training_1\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\",\"bb\",\"atk\"],\"value\":0x41cdcd6500000000}],\"name\":\"bounds bb\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_RECORD_SKILLS\\\",\\\"message\\\":\\\"skill differs from default skills[] entry\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a\\\"},{\\\"code\\\":\\\"PLUGIN_DATA_BOUND\\\",\\\"message\\\":\\\"黑板 atk 的值 1000000000 超过上限 300（原版最大 30）\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a.skill.bb.atk\\\"}]\",\"vanilla\":true},{\"muts\":[{\"path\":[\"config\",\"economy\",\"rewardOffer\",\"count\"],\"value\":0x401c000000000000}],\"name\":\"bounds offer\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_BOUND\\\",\\\"message\\\":\\\"字段 config.economy.rewardOffer.count 的值 7 不是 1 到 6 的整数（一次招募最多显示 6 个）\\\",\\\"path\\\":\\\"config.economy.rewardOffer.count\\\"}]\",\"vanilla\":true},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"bonds\"],\"value\":\"x\"}],\"name\":\"chess bonds string\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REQUIRED\\\",\\\"message\\\":\\\"array required\\\",\\\"path\\\":\\\"chess.chess_char_1_01_a.bonds\\\"}]\",\"vanilla\":false},{\"muts\":[{\"path\":[\"bonds\",\"yanShip\",\"thresholds\"],\"value\":[]}],\"name\":\"bond thresholds missing\",\"out\":\"[{\\\"code\\\":\\\"PLUGIN_DATA_REFERENCE\\\",\\\"message\\\":\\\"bond yanShip: no thresholds\\\",\\\"path\\\":\\\"data\\\"}]\",\"vanilla\":false}]",
+   "spec": [
+    {
+     "name": "base",
+     "muts": [],
+     "vanilla": false,
+     "out": "[]"
+    },
+    {
+     "name": "base vanilla",
+     "muts": [],
+     "vanilla": true,
+     "out": "[]"
+    },
+    {
+     "name": "drop enemies",
+     "muts": [
+      {
+       "path": [
+        "enemies"
+       ],
+       "del": true
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"data table required\",\"path\":\"enemies\"}]"
+    },
+    {
+     "name": "chess key mismatch",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "chessId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"record must have chessId = its map key\",\"path\":\"chess.chess_char_1_01_a\"}]"
+    },
+    {
+     "name": "chess stats null",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "stats"
+       ],
+       "value": null
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"numeric core stats and positive maxHp/bat required\",\"path\":\"chess.chess_char_1_01_a.stats\"}]"
+    },
+    {
+     "name": "chess rangeGrid null",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "rangeGrid"
+       ],
+       "value": null
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"range grid required\",\"path\":\"chess.chess_char_1_01_a.rangeGrid\"}]"
+    },
+    {
+     "name": "chess trait null",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "trait"
+       ],
+       "value": null
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"trait and talents required\",\"path\":\"chess.chess_char_1_01_a\"}]"
+    },
+    {
+     "name": "chess skills empty",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "skills"
+       ],
+       "value": []
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"skills required\",\"path\":\"chess.chess_char_1_01_a.skills\"}]"
+    },
+    {
+     "name": "chess skills duplicate",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "skills"
+       ],
+       "value": [
+        {
+         "skillId": "skchr_inside_1",
+         "iconId": "skchr_inside_1",
+         "name": "“不惹麻烦”",
+         "level": 4,
+         "desc": "每次攻击造成相当于攻击力185%的物理伤害\n攻击装有4发弹药，打完后结束（可随时停止技能）",
+         "descRaw": "每次攻击造成相当于攻击力<@ba.vup>185%</>的物理伤害\n<@ba.rem>攻击装有4发弹药，打完后结束（可随时停止技能）</>",
+         "skillType": "AUTO",
+         "durationType": "AMMO",
+         "duration": 0,
+         "spType": "INCREASE_WHEN_ATTACK",
+         "spCost": 14,
+         "initSp": 0,
+         "maxChargeTime": 1,
+         "increment": 1,
+         "bb": {
+          "attack@atk_scale": 1.85,
+          "attack@trigger_time": 4
+         },
+         "bbStr": {},
+         "rangeId": null,
+         "rangeGrid": null,
+         "prefabId": "skchr_inside_1",
+         "trigger": {
+          "rule": "DEFAULT",
+          "rawRule": "DEFAULT",
+          "customRangeGrid": null
+         },
+         "index": 0,
+         "overrideTokenKey": null,
+         "isDefault": false
+        },
+        {
+         "skillId": "skchr_inside_1",
+         "iconId": "skchr_inside_1",
+         "name": "“不惹麻烦”",
+         "level": 4,
+         "desc": "每次攻击造成相当于攻击力185%的物理伤害\n攻击装有4发弹药，打完后结束（可随时停止技能）",
+         "descRaw": "每次攻击造成相当于攻击力<@ba.vup>185%</>的物理伤害\n<@ba.rem>攻击装有4发弹药，打完后结束（可随时停止技能）</>",
+         "skillType": "AUTO",
+         "durationType": "AMMO",
+         "duration": 0,
+         "spType": "INCREASE_WHEN_ATTACK",
+         "spCost": 14,
+         "initSp": 0,
+         "maxChargeTime": 1,
+         "increment": 1,
+         "bb": {
+          "attack@atk_scale": 1.85,
+          "attack@trigger_time": 4
+         },
+         "bbStr": {},
+         "rangeId": null,
+         "rangeGrid": null,
+         "prefabId": "skchr_inside_1",
+         "trigger": {
+          "rule": "DEFAULT",
+          "rawRule": "DEFAULT",
+          "customRangeGrid": null
+         },
+         "index": 0,
+         "overrideTokenKey": null,
+         "isDefault": false
+        }
+       ]
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"skill id, unique index and blackboard required\",\"path\":\"chess.chess_char_1_01_a.skills\"},{\"code\":\"PLUGIN_RECORD_SKILLS\",\"message\":\"exactly one default equal to skill required\",\"path\":\"chess.chess_char_1_01_a\"},{\"code\":\"PLUGIN_RECORD_SKILLS\",\"message\":\"skill differs from default skills[] entry\",\"path\":\"chess.chess_char_1_01_a\"}]"
+    },
+    {
+     "name": "chess skill type",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "skills",
+        0,
+        "skillType"
+       ],
+       "value": "NOPE"
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"skills required\",\"path\":\"chess.chess_char_1_01_a.skills\"}]"
+    },
+    {
+     "name": "chess talentMods with kitRef",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "talentMods"
+       ],
+       "value": {}
+      },
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "kitRef"
+       ],
+       "value": "kit_x"
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_SKILL_SPEC\",\"message\":\"talentMods belong with a JSON SkillSpec, not kitRef\",\"path\":\"chess.chess_char_1_01_a\"}]"
+    },
+    {
+     "name": "chess dsl without validator",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "dsl"
+       ],
+       "value": {
+        "rules": []
+       }
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DSL_SHAPE\",\"message\":\"a DSL record needs the content-set builder to check it (no validator given)\",\"path\":\"chess.chess_char_1_01_a\"}]"
+    },
+    {
+     "name": "chess pair",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "baseId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_PAIR\",\"message\":\"inconsistent normal/elite pair\",\"path\":\"chess_char_1_01_a\"},{\"code\":\"PLUGIN_DATA_PAIR\",\"message\":\"inconsistent normal/elite pair\",\"path\":\"chess_char_1_01_b\"}]"
+    },
+    {
+     "name": "backups forms null",
+     "muts": [
+      {
+       "path": [
+        "backups",
+        "units",
+        "char_600_cpione",
+        "forms"
+       ],
+       "value": null
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"unit forms required\",\"path\":\"char_600_cpione\"}]"
+    },
+    {
+     "name": "waves spawns 65",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "spawns"
+       ],
+       "value": [
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 2,
+         "interval": 5,
+         "routeIndex": 0
+        }
+       ]
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_LIMIT\",\"message\":\"spawn entries exceed 64\",\"path\":\"waves.act1autochess_01.spawns\"}]"
+    },
+    {
+     "name": "waves count 601",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "spawns"
+       ],
+       "value": [
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 601,
+         "interval": 5,
+         "routeIndex": 0
+        }
+       ]
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_LIMIT\",\"message\":\"spawn count exceeds 600\",\"path\":\"waves.act1autochess_01.spawns\"}]"
+    },
+    {
+     "name": "waves sum 800",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "spawns"
+       ],
+       "value": [
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 400,
+         "interval": 5,
+         "routeIndex": 0
+        },
+        {
+         "time": 3,
+         "key": "enemy_1007_slime",
+         "count": 400,
+         "interval": 5,
+         "routeIndex": 0
+        }
+       ]
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_LIMIT\",\"message\":\"spawn count sum exceeds 600\",\"path\":\"waves.act1autochess_01.spawns\"}]"
+    },
+    {
+     "name": "waves route",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "routes"
+       ],
+       "value": [
+        {
+         "motion": "WALK",
+         "start": [
+          1
+         ],
+         "end": [
+          9,
+          2
+         ],
+         "checkpoints": []
+        },
+        {
+         "motion": "WALK",
+         "start": [
+          9,
+          10
+         ],
+         "end": [
+          9,
+          2
+         ],
+         "checkpoints": []
+        },
+        {
+         "motion": "FLY",
+         "start": [
+          9,
+          10
+         ],
+         "end": [
+          9,
+          2
+         ],
+         "checkpoints": [
+          [
+           9,
+           9
+          ],
+          [
+           12,
+           9
+          ],
+          [
+           12,
+           7
+          ],
+          [
+           9,
+           7
+          ],
+          [
+           9,
+           5
+          ],
+          [
+           12,
+           5
+          ],
+          [
+           12,
+           4
+          ],
+          [
+           9,
+           4
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"route start/end must be tile coordinates\",\"path\":\"act1autochess_01\"}]"
+    },
+    {
+     "name": "waves branch",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "branches"
+       ],
+       "value": {
+        "B1": [
+         null
+        ]
+       }
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"array required\",\"path\":\"act1autochess_01.branches.B1[0]\"}]"
+    },
+    {
+     "name": "stage glyph",
+     "muts": [
+      {
+       "path": [
+        "stages",
+        "act1autochess_m01",
+        "rows"
+       ],
+       "value": [
+        "~~~~~~~~~~~~~~~~~~~~~",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa",
+        "aaaaaaaaaa#aaaaaaaaaa"
+       ]
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"unknown tile glyph\",\"path\":\"act1autochess_m01\"}]"
+    },
+    {
+     "name": "config modes null",
+     "muts": [
+      {
+       "path": [
+        "config",
+        "modes"
+       ],
+       "value": null
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"missing config, backups, factions or choices fields\",\"path\":\"data\"}]"
+    },
+    {
+     "name": "mode rounds null",
+     "muts": [
+      {
+       "path": [
+        "config",
+        "modes",
+        "mode_training_1",
+        "rounds"
+       ],
+       "value": null
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"rounds required\",\"path\":\"mode_training_1\"}]"
+    },
+    {
+     "name": "enemy skills string",
+     "muts": [
+      {
+       "path": [
+        "enemies",
+        "enemy_1000_gopro_2",
+        "skills"
+       ],
+       "value": "x"
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_TYPE\",\"message\":\"skills must be an array\",\"path\":\"enemy_1000_gopro_2.skills\"}]"
+    },
+    {
+     "name": "enemy times 101",
+     "muts": [
+      {
+       "path": [
+        "enemies",
+        "enemy_1000_gopro_2",
+        "talents",
+        "bb",
+        "times"
+       ],
+       "value": 101
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_LIMIT\",\"message\":\"times exceeds 100\",\"path\":\"enemy_1000_gopro_2.talents.bb.times\"}]"
+    },
+    {
+     "name": "effect gain count",
+     "muts": [
+      {
+       "path": [
+        "effects",
+        "aceffect_band_21",
+        "buffs"
+       ],
+       "value": [
+        {
+         "key": "global_special_choice_gain_equip",
+         "bb": {
+          "count": 100
+         }
+        }
+       ]
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_LIMIT\",\"message\":\"gain count exceeds 32\",\"path\":\"aceffect_band_21.global_special_choice_gain_equip\"}]"
+    },
+    {
+     "name": "item effectRef",
+     "muts": [
+      {
+       "path": [
+        "items",
+        "chess_item_1_01_e_a",
+        "effectRef"
+       ],
+       "value": "nope"
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_EFFECT_REF\",\"message\":\"effectRef must name an official record\",\"path\":\"items.chess_item_1_01_e_a\"}]"
+    },
+    {
+     "name": "garrison effectKey",
+     "muts": [
+      {
+       "path": [
+        "garrisons",
+        "zzz_new"
+       ],
+       "value": {
+        "garrisonId": "zzz_new",
+        "effectKey": "nope"
+       }
+      }
+     ],
+     "vanilla": true,
+     "out": "[{\"code\":\"PLUGIN_EFFECT_REF\",\"message\":\"unknown garrison effectKey\",\"path\":\"zzz_new\"}]"
+    },
+    {
+     "name": "effect buff key",
+     "muts": [
+      {
+       "path": [
+        "effects",
+        "zzz_new"
+       ],
+       "value": {
+        "effectId": "zzz_new",
+        "buffs": [
+         {
+          "key": "nope"
+         }
+        ]
+       }
+      }
+     ],
+     "vanilla": true,
+     "out": "[{\"code\":\"PLUGIN_EFFECT_REF\",\"message\":\"unknown effect buff key\",\"path\":\"zzz_new\"}]"
+    },
+    {
+     "name": "mode inactive enemy",
+     "muts": [
+      {
+       "path": [
+        "config",
+        "modes",
+        "mode_training_1",
+        "inactiveEnemyKeys"
+       ],
+       "value": [
+        "nope"
+       ]
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REFERENCE\",\"message\":\"unknown enemy nope\",\"path\":\"mode_training_1\"}]"
+    },
+    {
+     "name": "mode boss weight",
+     "muts": [
+      {
+       "path": [
+        "config",
+        "modes",
+        "mode_training_1",
+        "bossWeights"
+       ],
+       "value": {
+        "nope": 1
+       }
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REFERENCE\",\"message\":\"unknown boss nope\",\"path\":\"mode_training_1\"}]"
+    },
+    {
+     "name": "bounds bb",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "skill",
+        "bb",
+        "atk"
+       ],
+       "value": 1000000000
+      }
+     ],
+     "vanilla": true,
+     "out": "[{\"code\":\"PLUGIN_RECORD_SKILLS\",\"message\":\"skill differs from default skills[] entry\",\"path\":\"chess.chess_char_1_01_a\"},{\"code\":\"PLUGIN_DATA_BOUND\",\"message\":\"黑板 atk 的值 1000000000 超过上限 300（原版最大 30）\",\"path\":\"chess.chess_char_1_01_a.skill.bb.atk\"}]"
+    },
+    {
+     "name": "bounds offer",
+     "muts": [
+      {
+       "path": [
+        "config",
+        "economy",
+        "rewardOffer",
+        "count"
+       ],
+       "value": 7
+      }
+     ],
+     "vanilla": true,
+     "out": "[{\"code\":\"PLUGIN_DATA_BOUND\",\"message\":\"字段 config.economy.rewardOffer.count 的值 7 不是 1 到 6 的整数（一次招募最多显示 6 个）\",\"path\":\"config.economy.rewardOffer.count\"}]"
+    },
+    {
+     "name": "chess bonds string",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "bonds"
+       ],
+       "value": "x"
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REQUIRED\",\"message\":\"array required\",\"path\":\"chess.chess_char_1_01_a.bonds\"}]"
+    },
+    {
+     "name": "bond thresholds missing",
+     "muts": [
+      {
+       "path": [
+        "bonds",
+        "yanShip",
+        "thresholds"
+       ],
+       "value": []
+      }
+     ],
+     "vanilla": false,
+     "out": "[{\"code\":\"PLUGIN_DATA_REFERENCE\",\"message\":\"bond yanShip: no thresholds\",\"path\":\"data\"}]"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "checks": [
+  {
+   "name": "loadouthelpers",
+   "spec": {
+    "statusCases": [
+     {
+      "tab": "diy",
+      "status": {}
+     },
+     {
+      "tab": "diy",
+      "status": {
+       "chess": "missing"
+      }
+     },
+     {
+      "tab": "diy",
+      "status": {
+       "chess": "ready",
+       "backups": "missing"
+      }
+     },
+     {
+      "tab": "chess",
+      "status": {
+       "backups": "missing"
+      }
+     },
+     {
+      "tab": "chess",
+      "status": {
+       "chess": "missing"
+      }
+     },
+     {
+      "tab": "ops",
+      "status": {
+       "chess": "missing",
+       "backups": "missing"
+      }
+     }
+    ],
+    "refusals": [
+     {
+      "kind": "diy",
+      "ready": false,
+      "status": {}
+     },
+     {
+      "kind": "diy",
+      "ready": true,
+      "status": {}
+     },
+     {
+      "kind": "diy",
+      "ready": true,
+      "status": {
+       "chess": "missing"
+      }
+     },
+     {
+      "kind": "chess",
+      "ready": true,
+      "status": {
+       "backups": "missing"
+      }
+     },
+     {
+      "kind": "chess",
+      "ready": true,
+      "status": {
+       "chess": "missing"
+      }
+     }
+    ],
+    "opsRefusals": [
+     {
+      "ops": null,
+      "ready": true,
+      "status": {}
+     },
+     {
+      "ops": {},
+      "ready": false,
+      "status": {}
+     },
+     {
+      "ops": {},
+      "ready": true,
+      "status": {}
+     },
+     {
+      "ops": {
+       "a": 1
+      },
+      "ready": true,
+      "status": {
+       "chess": "missing"
+      }
+     },
+     {
+      "ops": {
+       "a": 1
+      },
+      "ready": true,
+      "status": {
+       "backups": "missing"
+      }
+     }
+    ],
+    "autoClose": [
+     {
+      "st": null,
+      "phase": "PREP",
+      "inMatch": false,
+      "wasInMatch": false
+     },
+     {
+      "st": {},
+      "phase": "PREP",
+      "inMatch": false,
+      "wasInMatch": false
+     },
+     {
+      "st": {
+       "open": false,
+       "from": "briefing"
+      },
+      "phase": "PREP",
+      "inMatch": false,
+      "wasInMatch": false
+     },
+     {
+      "st": {
+       "open": true,
+       "from": "briefing"
+      },
+      "phase": "INFO_CHECK",
+      "inMatch": true,
+      "wasInMatch": true
+     },
+     {
+      "st": {
+       "open": true,
+       "from": "briefing"
+      },
+      "phase": "PREP",
+      "inMatch": true,
+      "wasInMatch": true
+     },
+     {
+      "st": {
+       "open": true,
+       "from": "briefing"
+      },
+      "phase": null,
+      "inMatch": true,
+      "wasInMatch": true
+     },
+     {
+      "st": {
+       "open": true,
+       "from": "prep"
+      },
+      "phase": "PREP",
+      "inMatch": true,
+      "wasInMatch": true
+     },
+     {
+      "st": {
+       "open": true,
+       "from": "prep"
+      },
+      "phase": "PREP",
+      "inMatch": true,
+      "wasInMatch": true,
+      "ready": true
+     },
+     {
+      "st": {
+       "open": true,
+       "from": "prep"
+      },
+      "phase": "COMBAT",
+      "inMatch": true,
+      "wasInMatch": true
+     },
+     {
+      "st": {
+       "open": true,
+       "from": "lobby"
+      },
+      "phase": "PREP",
+      "inMatch": true,
+      "wasInMatch": false
+     },
+     {
+      "st": {
+       "open": true,
+       "from": "lobby"
+      },
+      "phase": "PREP",
+      "inMatch": true,
+      "wasInMatch": true
+     }
+    ],
+    "badges": [
+     {
+      "entries": null,
+      "getChess": false,
+      "ops": null
+     },
+     {
+      "entries": {},
+      "getChess": false,
+      "ops": null
+     },
+     {
+      "entries": {
+       "a": 1,
+       "b": 2
+      },
+      "getChess": false,
+      "ops": {
+       "x": 1
+      }
+     },
+     {
+      "entries": {
+       "a": 1
+      },
+      "getChess": false,
+      "ops": null
+     },
+     {
+      "entries": {},
+      "getChess": true,
+      "ops": {}
+     },
+     {
+      "entries": {
+       "a": 1
+      },
+      "getChess": true,
+      "ops": null
+     }
+    ]
+   },
+   "out": "{\"autoClose\":[false,false,false,false,true,false,false,true,true,true,false],\"badge\":[0x0000000000000000,0x0000000000000000,0x4008000000000000,0x3ff0000000000000,0x0000000000000000,0x0000000000000000],\"missing\":[[],[\"chess\"],[\"backups\"],[],[\"chess\"],[\"chess\"]],\"opsRefusal\":[null,{\"text\":\"干员数据仍在载入，请稍候再导入\",\"tone\":\"warn\"},null,{\"text\":\"导入失败：游戏数据没有载入，未做任何改动。请刷新页面；仍不行时，请检查广告拦截插件和网络\",\"tone\":\"error\"},{\"text\":\"导入失败：游戏数据没有载入，未做任何改动。请刷新页面；仍不行时，请检查广告拦截插件和网络\",\"tone\":\"error\"}],\"refusal\":[{\"text\":\"干员数据仍在载入，请稍候再导入\",\"tone\":\"warn\"},null,{\"text\":\"导入失败：游戏数据没有载入，未做任何改动。请刷新页面；仍不行时，请检查广告拦截插件和网络\",\"tone\":\"error\"},null,{\"text\":\"导入失败：游戏数据没有载入，未做任何改动。请刷新页面；仍不行时，请检查广告拦截插件和网络\",\"tone\":\"error\"}]}"
+  }
+ ]
+}

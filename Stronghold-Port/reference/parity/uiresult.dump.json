@@ -1,0 +1,354 @@
+{
+ "checks": [
+  {
+   "name": "uiresult",
+   "out": "[{\"bossId\":\"b2\",\"difficulty\":\"normal\",\"durationMs\":0x4093480000000000,\"hiddenBossId\":\"hb\",\"hiddenCleared\":true,\"hiddenReached\":true,\"lastRound\":0x4022000000000000,\"modeId\":\"m2\",\"players\":[{\"alive\":false,\"bandId\":\"b2\",\"bonds\":[],\"isBot\":true,\"left\":false,\"lineup\":[{\"uid\":0x4000000000000000}],\"lp\":0x0000000000000000,\"lpShared\":true,\"name\":\"乙\",\"playerId\":\"p2\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4014000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000},{\"alive\":true,\"bandId\":\"b1\",\"bonds\":[{\"id\":\"x\"}],\"isBot\":false,\"left\":false,\"lineup\":[{\"uid\":0x3ff0000000000000}],\"lp\":0x4028000000000000,\"lpShared\":true,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x4014000000000000,\"roundsPassed\":0x4014000000000000,\"seat\":0x3ff0000000000000,\"stats\":{\"kills\":0x4008000000000000},\"title\":{\"id\":\"t1\"},\"trophies\":0x4000000000000000}],\"roundsPassed\":0x4014000000000000,\"victory\":true},{\"bossId\":\"boss\",\"difficulty\":\"hard\",\"durationMs\":null,\"hiddenBossId\":\"hb\",\"hiddenCleared\":false,\"hiddenReached\":false,\"lastRound\":0x4022000000000000,\"modeId\":\"m1\",\"players\":[{\"alive\":true,\"bandId\":\"b1\",\"bonds\":[{\"id\":\"x\"}],\"isBot\":false,\"left\":false,\"lineup\":[{\"uid\":0x0000000000000000},{\"uid\":0x3ff0000000000000},{\"uid\":0x4000000000000000},{\"uid\":0x4008000000000000},{\"uid\":0x4010000000000000},{\"uid\":0x4014000000000000},{\"uid\":0x4018000000000000},{\"uid\":0x401c000000000000},{\"uid\":0x4020000000000000},{\"uid\":0x4022000000000000},{\"uid\":0x4024000000000000},{\"uid\":0x4026000000000000}],\"lp\":0x402e000000000000,\"lpShared\":true,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x4000000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":{\"id\":\"t\",\"name\":\"N\"},\"trophies\":0x0000000000000000},{\"alive\":true,\"bandId\":null,\"bonds\":[],\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":0x402e000000000000,\"lpShared\":true,\"name\":\"博士\",\"playerId\":\"zz\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x4014000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000}],\"roundsPassed\":0x4000000000000000,\"victory\":false},{\"bossId\":\"boss\",\"difficulty\":\"hard\",\"durationMs\":null,\"hiddenBossId\":\"hb\",\"hiddenCleared\":false,\"hiddenReached\":false,\"lastRound\":0x4022000000000000,\"modeId\":\"m1\",\"players\":[],\"roundsPassed\":0x0000000000000000,\"victory\":false},{\"bossId\":\"boss\",\"difficulty\":\"hard\",\"durationMs\":null,\"hiddenBossId\":\"hb\",\"hiddenCleared\":false,\"hiddenReached\":false,\"lastRound\":0x4022000000000000,\"modeId\":\"m1\",\"players\":[],\"roundsPassed\":0x0000000000000000,\"victory\":false},{\"bossId\":null,\"difficulty\":null,\"durationMs\":null,\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"lastRound\":0x402c000000000000,\"modeId\":null,\"players\":[],\"roundsPassed\":0x0000000000000000,\"victory\":false},{\"bossId\":\"boss\",\"difficulty\":\"hard\",\"durationMs\":null,\"hiddenBossId\":\"hb\",\"hiddenCleared\":true,\"hiddenReached\":true,\"lastRound\":0x4008000000000000,\"modeId\":\"m1\",\"players\":[{\"alive\":true,\"bandId\":\"b1\",\"bonds\":[{\"id\":\"x\"}],\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":0x402e000000000000,\"lpShared\":true,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x401c000000000000,\"seat\":0x0000000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000}],\"roundsPassed\":0x401c000000000000,\"victory\":false},{\"bossId\":\"boss\",\"difficulty\":\"hard\",\"durationMs\":null,\"hiddenBossId\":\"hb\",\"hiddenCleared\":false,\"hiddenReached\":true,\"lastRound\":0x4022000000000000,\"modeId\":\"m1\",\"players\":[],\"roundsPassed\":0x0000000000000000,\"victory\":false},{\"bossId\":null,\"difficulty\":null,\"durationMs\":null,\"hiddenBossId\":null,\"hiddenCleared\":false,\"hiddenReached\":false,\"lastRound\":0x402c000000000000,\"modeId\":null,\"players\":[{\"alive\":true,\"bandId\":null,\"bonds\":[],\"isBot\":false,\"left\":false,\"lineup\":[],\"lp\":null,\"lpShared\":false,\"name\":\"甲\",\"playerId\":\"p1\",\"reward\":0x0000000000000000,\"roundsPassed\":0x0000000000000000,\"seat\":0x4010000000000000,\"stats\":{},\"title\":null,\"trophies\":0x0000000000000000}],\"roundsPassed\":0x0000000000000000,\"victory\":false}]",
+   "spec": {
+    "cases": [
+     [
+      {
+       "victory": true,
+       "teamLp": 12,
+       "roundsPassed": 5,
+       "hiddenCleared": true,
+       "difficulty": "normal",
+       "modeId": "m2",
+       "bossId": "b2",
+       "durationMs": 1234,
+       "players": [
+        {
+         "playerId": "p1",
+         "seat": 1,
+         "title": "t1",
+         "lineup": [
+          {
+           "uid": 1
+          },
+          5
+         ],
+         "stats": {
+          "kills": 3
+         },
+         "trophies": 2,
+         "reward": 5,
+         "left": false
+        },
+        {
+         "playerId": "p2",
+         "seat": 0,
+         "alive": false,
+         "lp": 4,
+         "board": [
+          {
+           "uid": 2
+          },
+          null
+         ],
+         "isBot": 1
+        }
+       ]
+      },
+      {
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "alive": true,
+         "lp": 7,
+         "bandId": "b2"
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "lp": 9,
+         "bandId": "b1",
+         "bonds": [
+          {
+           "id": "x"
+          }
+         ]
+        }
+       ],
+       "teamLp": 15,
+       "lastRound": 9,
+       "difficulty": "hard",
+       "modeId": "m1",
+       "bossId": "boss",
+       "hiddenBossId": "hb"
+      }
+     ],
+     [
+      {
+       "players": [
+        {
+         "playerId": "p1",
+         "title": {
+          "id": "t",
+          "name": "N"
+         },
+         "lineup": [
+          {
+           "uid": 0
+          },
+          {
+           "uid": 1
+          },
+          {
+           "uid": 2
+          },
+          {
+           "uid": 3
+          },
+          {
+           "uid": 4
+          },
+          {
+           "uid": 5
+          },
+          {
+           "uid": 6
+          },
+          {
+           "uid": 7
+          },
+          {
+           "uid": 8
+          },
+          {
+           "uid": 9
+          },
+          {
+           "uid": 10
+          },
+          {
+           "uid": 11
+          },
+          {
+           "uid": 12
+          },
+          {
+           "uid": 13
+          }
+         ],
+         "roundsPassed": 2
+        },
+        {
+         "playerId": "zz",
+         "seat": 5
+        }
+       ]
+      },
+      {
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "alive": true,
+         "lp": 7,
+         "bandId": "b2"
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "lp": 9,
+         "bandId": "b1",
+         "bonds": [
+          {
+           "id": "x"
+          }
+         ]
+        }
+       ],
+       "teamLp": 15,
+       "lastRound": 9,
+       "difficulty": "hard",
+       "modeId": "m1",
+       "bossId": "boss",
+       "hiddenBossId": "hb"
+      }
+     ],
+     [
+      {},
+      {
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "alive": true,
+         "lp": 7,
+         "bandId": "b2"
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "lp": 9,
+         "bandId": "b1",
+         "bonds": [
+          {
+           "id": "x"
+          }
+         ]
+        }
+       ],
+       "teamLp": 15,
+       "lastRound": 9,
+       "difficulty": "hard",
+       "modeId": "m1",
+       "bossId": "boss",
+       "hiddenBossId": "hb"
+      }
+     ],
+     [
+      null,
+      {
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "alive": true,
+         "lp": 7,
+         "bandId": "b2"
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "lp": 9,
+         "bandId": "b1",
+         "bonds": [
+          {
+           "id": "x"
+          }
+         ]
+        }
+       ],
+       "teamLp": 15,
+       "lastRound": 9,
+       "difficulty": "hard",
+       "modeId": "m1",
+       "bossId": "boss",
+       "hiddenBossId": "hb"
+      }
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      {
+       "hiddenReached": false,
+       "hiddenCleared": true,
+       "lastRound": 3,
+       "players": [
+        {
+         "playerId": "p1",
+         "roundsPassed": 7
+        }
+       ]
+      },
+      {
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "alive": true,
+         "lp": 7,
+         "bandId": "b2"
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "lp": 9,
+         "bandId": "b1",
+         "bonds": [
+          {
+           "id": "x"
+          }
+         ]
+        }
+       ],
+       "teamLp": 15,
+       "lastRound": 9,
+       "difficulty": "hard",
+       "modeId": "m1",
+       "bossId": "boss",
+       "hiddenBossId": "hb"
+      }
+     ],
+     [
+      {
+       "hiddenReached": true,
+       "players": "x",
+       "durationMs": "9"
+      },
+      {
+       "players": [
+        {
+         "playerId": "p2",
+         "seat": 1,
+         "name": "乙",
+         "alive": true,
+         "lp": 7,
+         "bandId": "b2"
+        },
+        {
+         "playerId": "p1",
+         "seat": 0,
+         "name": "甲",
+         "alive": true,
+         "lp": 9,
+         "bandId": "b1",
+         "bonds": [
+          {
+           "id": "x"
+          }
+         ]
+        }
+       ],
+       "teamLp": 15,
+       "lastRound": 9,
+       "difficulty": "hard",
+       "modeId": "m1",
+       "bossId": "boss",
+       "hiddenBossId": "hb"
+      }
+     ],
+     [
+      {
+       "players": [
+        {
+         "playerId": "p1",
+         "name": "",
+         "seat": "2"
+        }
+       ]
+      },
+      {
+       "players": [
+        {
+         "playerId": "p1",
+         "name": "甲",
+         "seat": 4
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

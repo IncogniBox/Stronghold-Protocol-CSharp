@@ -1,0 +1,367 @@
+{
+ "checks": [
+  {
+   "name": "workshophooks",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-decl",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a"
+        }
+       ]
+      }
+     },
+     {
+      "name": "ok-create",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      },
+      "script": {
+       "/w/a/hook.mjs": {
+        "exports": "create"
+       }
+      }
+     },
+     {
+      "name": "ok-default",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      },
+      "script": {
+       "/w/a/hook.mjs": {
+        "exports": "default"
+       }
+      }
+     },
+     {
+      "name": "path-outside",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "../hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "module-missing",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "nope.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "policy-missing",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "nope.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "policy-bad-json",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "bad.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "unknown-type",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "nope.type"
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "import-throws",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      },
+      "script": {
+       "/w/a/hook.mjs": {
+        "throws": "boom"
+       }
+      }
+     },
+     {
+      "name": "no-factory",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      },
+      "script": {
+       "/w/a/hook.mjs": {
+        "exports": "none"
+       }
+      }
+     },
+     {
+      "name": "policy-refused",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      },
+      "script": {
+       "/w/a/hook.mjs": {
+        "exports": "create",
+        "validate": "string"
+       }
+      }
+     },
+     {
+      "name": "policy-throws",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      },
+      "script": {
+       "/w/a/hook.mjs": {
+        "exports": "create",
+        "validate": "throw"
+       }
+      }
+     },
+     {
+      "name": "validate-ok",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      },
+      "script": {
+       "/w/a/hook.mjs": {
+        "exports": "create",
+        "validate": "ok"
+       }
+      }
+     },
+     {
+      "name": "two-packs",
+      "loaded": {
+       "packs": [
+        {
+         "id": "b",
+         "dir": "/w/b",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        },
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "server": {
+          "preDispatch": {
+           "module": "hook.mjs",
+           "policy": "policy.json",
+           "intercepts": [
+            "room.join"
+           ]
+          }
+         }
+        }
+       ]
+      },
+      "script": {
+       "/w/a/hook.mjs": {
+        "exports": "create"
+       },
+       "/w/b/hook.mjs": {
+        "exports": "create"
+       }
+      }
+     }
+    ],
+    "files": {
+     "/w/a/hook.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/a/policy.json": {
+      "isFile": true,
+      "text": "{\"version\":1}"
+     },
+     "/w/a/bad.json": {
+      "isFile": true,
+      "text": "{ nope"
+     },
+     "/w/b/hook.mjs": {
+      "isFile": true,
+      "text": ""
+     },
+     "/w/b/policy.json": {
+      "isFile": true,
+      "text": "{\"version\":1}"
+     }
+    },
+    "c2s": {
+     "room.join": 1,
+     "g.move": 1
+    }
+   },
+   "out": "[{\"errors\":[],\"hooks\":[]},{\"errors\":[],\"hooks\":[{\"create\":\"FN\",\"intercepts\":[\"room.join\"],\"module\":\"hook.mjs\",\"pack\":\"a\",\"policy\":{\"version\":0x3ff0000000000000},\"policyFile\":\"policy.json\"}]},{\"errors\":[],\"hooks\":[{\"create\":\"FN\",\"intercepts\":[\"room.join\"],\"module\":\"hook.mjs\",\"pack\":\"a\",\"policy\":{\"version\":0x3ff0000000000000},\"policyFile\":\"policy.json\"}]},{\"errors\":[{\"code\":\"PREDISPATCH_BAD_PATH\",\"pack\":\"a\",\"reason\":\"server.preDispatch paths must resolve inside the pack (module \\\"../hook.mjs\\\", policy \\\"policy.json\\\") (the loader already refuses the whole pack for this; reaching here means the pack changed on disk after it was listed, or the loader object was hand-built)\"}],\"hooks\":[]},{\"errors\":[{\"code\":\"PREDISPATCH_BAD_MODULE\",\"pack\":\"a\",\"reason\":\"server.preDispatch.module \\\"nope.mjs\\\" is not a readable file inside the pack (the loader already refuses the whole pack for this; reaching here means the pack changed on disk after it was listed, or the loader object was hand-built)\"}],\"hooks\":[]},{\"errors\":[{\"code\":\"PREDISPATCH_BAD_POLICY\",\"pack\":\"a\",\"reason\":\"server.preDispatch.policy \\\"nope.json\\\" is not a readable file inside the pack (the loader already refuses the whole pack for this; reaching here means the pack changed on disk after it was listed, or the loader object was hand-built)\"}],\"hooks\":[]},{\"errors\":[{\"code\":\"PREDISPATCH_BAD_POLICY\",\"pack\":\"a\",\"reason\":\"server.preDispatch.policy \\\"bad.json\\\" is not readable JSON: parse failed (the loader already refuses the whole pack for this; reaching here means the pack changed on disk after it was listed, or the loader object was hand-built)\"}],\"hooks\":[]},{\"errors\":[{\"code\":\"PREDISPATCH_UNKNOWN_TYPE\",\"pack\":\"a\",\"reason\":\"server.preDispatch.intercepts: \\\"nope.type\\\" — not a message type of the protocol this server runs (shared/protocol.js C2S) (the loader already refuses the whole pack for this; reaching here means the pack changed on disk after it was listed, or the loader object was hand-built)\"}],\"hooks\":[]},{\"errors\":[{\"code\":\"PREDISPATCH_BAD_MODULE\",\"pack\":\"a\",\"reason\":\"server.preDispatch.module \\\"hook.mjs\\\" failed to import: boom (the declared hook cannot be installed, so the startup assembly path drops this pack from the loaded set — a pack that declares a gate it does not have must not look loaded)\"}],\"hooks\":[]},{\"errors\":[{\"code\":\"PREDISPATCH_BAD_MODULE\",\"pack\":\"a\",\"reason\":\"server.preDispatch.module \\\"hook.mjs\\\" must export createPreDispatch(deps) (or default-export that function) (the declared hook cannot be installed, so the startup assembly path drops this pack from the loaded set — a pack that declares a gate it does not have must not look loaded)\"}],\"hooks\":[]},{\"errors\":[{\"code\":\"PREDISPATCH_BAD_POLICY\",\"pack\":\"a\",\"reason\":\"server.preDispatch.module \\\"hook.mjs\\\" refused its own policy \\\"policy.json\\\": nope (the declared hook cannot be installed, so the startup assembly path drops this pack from the loaded set — a pack that declares a gate it does not have must not look loaded)\"}],\"hooks\":[]},{\"errors\":[{\"code\":\"PREDISPATCH_BAD_POLICY\",\"pack\":\"a\",\"reason\":\"server.preDispatch.module \\\"hook.mjs\\\" refused its own policy \\\"policy.json\\\": validatePolicy threw: kaput (the declared hook cannot be installed, so the startup assembly path drops this pack from the loaded set — a pack that declares a gate it does not have must not look loaded)\"}],\"hooks\":[]},{\"errors\":[],\"hooks\":[{\"create\":\"FN\",\"intercepts\":[\"room.join\"],\"module\":\"hook.mjs\",\"pack\":\"a\",\"policy\":{\"version\":0x3ff0000000000000},\"policyFile\":\"policy.json\"}]},{\"errors\":[],\"hooks\":[{\"create\":\"FN\",\"intercepts\":[\"room.join\"],\"module\":\"hook.mjs\",\"pack\":\"a\",\"policy\":{\"version\":0x3ff0000000000000},\"policyFile\":\"policy.json\"},{\"create\":\"FN\",\"intercepts\":[\"room.join\"],\"module\":\"hook.mjs\",\"pack\":\"b\",\"policy\":{\"version\":0x3ff0000000000000},\"policyFile\":\"policy.json\"}]}]"
+  }
+ ]
+}

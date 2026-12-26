@@ -1,0 +1,835 @@
+{
+ "checks": [
+  {
+   "name": "validaterefs",
+   "out": "[{\"muts\":[],\"name\":\"base\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[]\"},{\"muts\":[],\"name\":\"base no owned skills\",\"opts\":{\"officialOwnedSkills\":false},\"out\":\"[]\"},{\"muts\":[{\"del\":true,\"path\":[\"enemies\",\"enemy_1000_gopro_2\"]}],\"name\":\"base drop enemy\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"wave act1autochess_escaped_multi: enemy enemy_1000_gopro_2 missing\\\",\\\"wave act1autochess_escaped_single: enemy enemy_1000_gopro_2 missing\\\",\\\"faction enemy_1325_cbgpro_2: enemy enemy_1000_gopro_2 missing\\\"]\"},{\"muts\":[{\"del\":true,\"path\":[\"bonds\",\"yanShip\"]}],\"name\":\"base drop bond\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_03_a: bond yanShip missing\\\",\\\"chess chess_char_1_03_b: bond yanShip missing\\\",\\\"chess chess_char_2_04_a: bond yanShip missing\\\",\\\"chess chess_char_2_04_b: bond yanShip missing\\\",\\\"chess chess_char_3_03_a: bond yanShip missing\\\",\\\"chess chess_char_3_03_b: bond yanShip missing\\\",\\\"chess chess_char_3_04_a: bond yanShip missing\\\",\\\"chess chess_char_3_04_b: bond yanShip missing\\\",\\\"chess chess_char_4_15_a: bond yanShip missing\\\",\\\"chess chess_char_4_15_b: bond yanShip missing\\\",\\\"chess chess_char_4_17_a: bond yanShip missing\\\",\\\"chess chess_char_4_17_b: bond yanShip missing\\\",\\\"chess chess_char_5_03_a: bond yanShip missing\\\",\\\"chess chess_char_5_03_b: bond yanShip missing\\\",\\\"chess chess_char_5_12_a: bond yanShip missing\\\",\\\"chess chess_char_5_12_b: bond yanShip missing\\\",\\\"chess chess_char_5_23_a: bond yanShip missing\\\",\\\"chess chess_char_5_23_b: bond yanShip missing\\\",\\\"chess chess_char_6_03_a: bond yanShip missing\\\",\\\"chess chess_char_6_03_b: bond yanShip missing\\\",\\\"chess chess_char_6_15_a: bond yanShip missing\\\",\\\"chess chess_char_6_15_b: bond yanShip missing\\\",\\\"DIY pick char_010_chen: bond yanShip missing\\\",\\\"DIY pick char_017_huang: bond yanShip missing\\\",\\\"DIY pick char_225_haak: bond yanShip missing\\\",\\\"DIY pick char_322_lmlee: bond yanShip missing\\\",\\\"DIY pick char_1013_chen2: bond yanShip missing\\\",\\\"DIY pick char_1043_leizi2: bond yanShip missing\\\",\\\"DIY pick char_1044_hsgma2: bond yanShip missing\\\",\\\"DIY pick char_1050_chen3: bond yanShip missing\\\",\\\"DIY pick char_2014_nian: bond yanShip missing\\\",\\\"DIY pick char_2023_ling: bond yanShip missing\\\",\\\"DIY pick char_2024_chyue: bond yanShip missing\\\",\\\"DIY pick char_2025_shu: bond yanShip missing\\\",\\\"DIY pick char_2027_wang: bond yanShip missing\\\",\\\"DIY pick char_4080_lin: bond yanShip missing\\\",\\\"DIY pick char_4121_zuole: bond yanShip missing\\\",\\\"item chess_item_3_04_e_a: giveBond yanShip missing\\\",\\\"item chess_item_3_04_e_b: giveBond yanShip missing\\\",\\\"item chess_item_6_03_e_a: requiresBond yanShip missing\\\",\\\"item chess_item_6_03_e_b: requiresBond yanShip missing\\\",\\\"band band_duyaoy: bond yanShip missing\\\",\\\"mode mode_training_1: bond yanShip missing\\\",\\\"mode mode_single_funny: bond yanShip missing\\\",\\\"mode mode_single_normal: bond yanShip missing\\\",\\\"mode mode_single_hard: bond yanShip missing\\\",\\\"mode mode_single_abyss: bond yanShip missing\\\",\\\"mode mode_multi_funny: bond yanShip missing\\\",\\\"mode mode_multi_normal: bond yanShip missing\\\",\\\"mode mode_multi_hard: bond yanShip missing\\\",\\\"mode mode_multi_abyss: bond yanShip missing\\\"]\"},{\"muts\":[{\"del\":true,\"path\":[\"effects\",\"aceffect_band_21\"]}],\"name\":\"base drop effect\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"band band_bldsk: effect missing\\\"]\"},{\"muts\":[{\"del\":true,\"path\":[\"tokens\",\"token_10000_silent_healrb\"]}],\"name\":\"base drop token\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_2_02_a: token token_10000_silent_healrb missing\\\",\\\"chess chess_char_2_02_b: token token_10000_silent_healrb missing\\\"]\"},{\"muts\":[{\"del\":true,\"path\":[\"stages\",\"act1autochess_m01\"]}],\"name\":\"base drop stage\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"mode mode_training_1: stage act1autochess_m01 missing\\\",\\\"mode mode_single_funny: stage act1autochess_m01 missing\\\",\\\"mode mode_single_normal: stage act1autochess_m01 missing\\\",\\\"mode mode_multi_funny: stage act1autochess_m01 missing\\\",\\\"mode mode_multi_normal: stage act1autochess_m01 missing\\\"]\"},{\"muts\":[{\"del\":true,\"path\":[\"bosses\",\"boss_1\"]}],\"name\":\"base drop boss\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"baseId\"],\"value\":\"nope\"}],\"name\":\"chess baseId\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: baseId missing\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"goldenId\"],\"value\":\"nope\"}],\"name\":\"chess goldenId\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: goldenId missing\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"bonds\"],\"value\":[\"nope\"]}],\"name\":\"chess bonds\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: bond nope missing\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"garrisonIds\"],\"value\":[\"nope\"]}],\"name\":\"chess garrisons\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: garrison nope missing\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"tokens\"],\"value\":[\"nope\"]}],\"name\":\"chess tokens\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: token nope missing\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"talents\"],\"value\":[{\"tokenKey\":\"zzz\"}]}],\"name\":\"chess talent token\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: talent token zzz not in tokens\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"stats\"],\"value\":null}],\"name\":\"chess no stats\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: no stats\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"skill\"],\"value\":null}],\"name\":\"chess no skill\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: no resolvable skill\\\",\\\"chess chess_char_1_01_a: skills[] without exactly one default = skill\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"rangeGrid\"],\"value\":null}],\"name\":\"chess no rangeGrid\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: no range grid\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"placement\"],\"value\":\"MELEE\"}],\"name\":\"chess placement\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: placement is not a data field\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"placeOnRanged\"],\"value\":false}],\"name\":\"chess placeOnRanged false\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: placeOnRanged must be true when present\\\"]\"},{\"muts\":[{\"path\":[\"chess\",\"chess_char_1_01_a\",\"position\"],\"value\":\"RANGED\"},{\"path\":[\"chess\",\"chess_char_1_01_a\",\"placeOnRanged\"],\"value\":true}],\"name\":\"chess placeOnRanged ranged\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"chess chess_char_1_01_a: placeOnRanged on a non-MELEE record\\\"]\"},{\"muts\":[{\"path\":[\"bonds\",\"yanShip\",\"thresholds\"],\"value\":[]}],\"name\":\"bond thresholds\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"bond yanShip: no thresholds\\\"]\"},{\"muts\":[{\"path\":[\"bonds\",\"yanShip\",\"effectId\"],\"value\":\"nope\"}],\"name\":\"bond effect\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"bond yanShip: effect nope missing\\\"]\"},{\"muts\":[{\"path\":[\"bonds\",\"yanShip\",\"members\"],\"value\":[\"nope\"]}],\"name\":\"bond member\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"bond yanShip: member nope missing\\\"]\"},{\"muts\":[{\"path\":[\"items\",\"chess_item_1_01_e_a\",\"effectId\"],\"value\":\"nope\"}],\"name\":\"item effect\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"item chess_item_1_01_e_a: effect missing\\\"]\"},{\"muts\":[{\"path\":[\"items\",\"chess_item_1_01_e_a\",\"goldenId\"],\"value\":\"nope\"}],\"name\":\"item golden\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"item chess_item_1_01_e_a: golden missing\\\"]\"},{\"muts\":[{\"path\":[\"items\",\"chess_item_1_01_e_a\",\"giveBondId\"],\"value\":\"nope\"}],\"name\":\"item giveBond\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"item chess_item_1_01_e_a: giveBond nope missing\\\"]\"},{\"muts\":[{\"path\":[\"items\",\"chess_item_1_01_e_a\",\"requiresBondId\"],\"value\":\"nope\"}],\"name\":\"item requiresBond\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"item chess_item_1_01_e_a: requiresBond nope missing\\\"]\"},{\"muts\":[{\"path\":[\"bands\",\"band_bldsk\",\"effectId\"],\"value\":\"nope\"}],\"name\":\"band effect\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"band band_bldsk: effect missing\\\"]\"},{\"muts\":[{\"path\":[\"bands\",\"band_bldsk\",\"bondIds\"],\"value\":[\"nope\"]}],\"name\":\"band bond\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"band band_bldsk: bond nope missing\\\"]\"},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"spawns\"],\"value\":[{\"count\":0x3ff0000000000000,\"interval\":0x0000000000000000,\"key\":\"nope\",\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000}]}],\"name\":\"wave enemy\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"wave act1autochess_01: enemy nope missing\\\"]\"},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"spawns\"],\"value\":[{\"count\":0x3ff0000000000000,\"interval\":0x0000000000000000,\"key\":\"enemy_1000_gopro_2\",\"routeIndex\":0x4058c00000000000,\"time\":0x0000000000000000}]}],\"name\":\"wave route\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"wave act1autochess_01: route 99 missing\\\"]\"},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"overrides\",\"nope\"],\"value\":{}}],\"name\":\"wave override\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"wave act1autochess_01: override for unknown enemy nope\\\"]\"},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"branches\",\"B1\"],\"value\":[[{\"count\":0x3ff0000000000000,\"interval\":0x0000000000000000,\"key\":\"nope\",\"routeIndex\":0x0000000000000000,\"time\":0x0000000000000000}]]}],\"name\":\"wave branch enemy\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"wave act1autochess_01 branch B1: enemy nope missing\\\"]\"},{\"muts\":[{\"path\":[\"waves\",\"act1autochess_01\",\"branches\",\"B1\"],\"value\":[[{\"count\":0x3ff0000000000000,\"interval\":0x0000000000000000,\"key\":\"enemy_1000_gopro_2\",\"routeIndex\":0x4058c00000000000,\"time\":0x0000000000000000}]]}],\"name\":\"wave branch route\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"wave act1autochess_01 branch B1: extraRoute 99 missing\\\"]\"},{\"muts\":[{\"path\":[\"stages\",\"act1autochess_m01\",\"rows\"],\"value\":[\"x\"]}],\"name\":\"stage rows\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"stage act1autochess_m01: not 19x21\\\"]\"},{\"muts\":[{\"path\":[\"stages\",\"act1autochess_m01\",\"rows\"],\"value\":[\"?????????????????????\"]}],\"name\":\"stage glyph\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"stage act1autochess_m01: not 19x21\\\",\\\"stage act1autochess_m01: unknown tile glyph\\\"]\"},{\"muts\":[{\"path\":[\"config\",\"modes\",\"mode_training_1\",\"stages\"],\"value\":[\"nope\"]}],\"name\":\"mode stage\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"mode mode_training_1: stage nope missing\\\"]\"},{\"muts\":[{\"path\":[\"config\",\"modes\",\"mode_training_1\",\"activeBondIds\"],\"value\":[\"nope\"]}],\"name\":\"mode bond\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"mode mode_training_1: bond nope missing\\\"]\"},{\"muts\":[{\"path\":[\"config\",\"modes\",\"mode_training_1\",\"rounds\"],\"value\":{\"1\":{\"template\":\"nope\"}}}],\"name\":\"mode template\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"mode mode_training_1 round 1: template nope missing\\\"]\"},{\"muts\":[{\"path\":[\"bosses\",\"boss_1\",\"enemyKey\"],\"value\":\"nope\"}],\"name\":\"boss enemy\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"boss boss_1: enemy missing\\\"]\"},{\"muts\":[{\"path\":[\"factions\",\"entries\",\"enemy_1005_yokai_3\",\"key\"],\"value\":\"nope\"}],\"name\":\"faction enemy\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"faction nope: enemy nope missing\\\"]\"},{\"muts\":[{\"path\":[\"choices\",\"pools\"],\"value\":{\"zzz\":{\"items\":[\"nope\"]}}}],\"name\":\"pool entry\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"pool zzz: unresolved entry nope\\\"]\"},{\"muts\":[{\"path\":[\"tokens\",\"token_10000_silent_healrb\",\"stats\"],\"value\":null}],\"name\":\"token stats\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"token token_10000_silent_healrb: no stats\\\"]\"},{\"muts\":[{\"path\":[\"enemies\",\"enemy_1000_gopro_2\",\"stats\",\"maxHp\"],\"value\":0x0000000000000000}],\"name\":\"enemy stats\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"enemy enemy_1000_gopro_2: bad core stats {\\\\\\\"maxHp\\\\\\\":0,\\\\\\\"bat\\\\\\\":1.4,\\\\\\\"aspd\\\\\\\":100,\\\\\\\"moveSpeed\\\\\\\":1.9,\\\\\\\"lpr\\\\\\\":1}\\\"]\"},{\"muts\":[{\"path\":[\"enemies\",\"enemy_1000_gopro_2\",\"stats\",\"rangeRadius\"],\"value\":0xbff0000000000000}],\"name\":\"enemy rangeRadius\",\"opts\":{\"officialOwnedSkills\":true},\"out\":\"[\\\"enemy enemy_1000_gopro_2: rangeRadius -1 (MELEE)\\\"]\"}]",
+   "spec": [
+    {
+     "name": "base",
+     "muts": [],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[]"
+    },
+    {
+     "name": "base no owned skills",
+     "muts": [],
+     "opts": {
+      "officialOwnedSkills": false
+     },
+     "out": "[]"
+    },
+    {
+     "name": "base drop enemy",
+     "muts": [
+      {
+       "path": [
+        "enemies",
+        "enemy_1000_gopro_2"
+       ],
+       "del": true
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"wave act1autochess_escaped_multi: enemy enemy_1000_gopro_2 missing\",\"wave act1autochess_escaped_single: enemy enemy_1000_gopro_2 missing\",\"faction enemy_1325_cbgpro_2: enemy enemy_1000_gopro_2 missing\"]"
+    },
+    {
+     "name": "base drop bond",
+     "muts": [
+      {
+       "path": [
+        "bonds",
+        "yanShip"
+       ],
+       "del": true
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_03_a: bond yanShip missing\",\"chess chess_char_1_03_b: bond yanShip missing\",\"chess chess_char_2_04_a: bond yanShip missing\",\"chess chess_char_2_04_b: bond yanShip missing\",\"chess chess_char_3_03_a: bond yanShip missing\",\"chess chess_char_3_03_b: bond yanShip missing\",\"chess chess_char_3_04_a: bond yanShip missing\",\"chess chess_char_3_04_b: bond yanShip missing\",\"chess chess_char_4_15_a: bond yanShip missing\",\"chess chess_char_4_15_b: bond yanShip missing\",\"chess chess_char_4_17_a: bond yanShip missing\",\"chess chess_char_4_17_b: bond yanShip missing\",\"chess chess_char_5_03_a: bond yanShip missing\",\"chess chess_char_5_03_b: bond yanShip missing\",\"chess chess_char_5_12_a: bond yanShip missing\",\"chess chess_char_5_12_b: bond yanShip missing\",\"chess chess_char_5_23_a: bond yanShip missing\",\"chess chess_char_5_23_b: bond yanShip missing\",\"chess chess_char_6_03_a: bond yanShip missing\",\"chess chess_char_6_03_b: bond yanShip missing\",\"chess chess_char_6_15_a: bond yanShip missing\",\"chess chess_char_6_15_b: bond yanShip missing\",\"DIY pick char_010_chen: bond yanShip missing\",\"DIY pick char_017_huang: bond yanShip missing\",\"DIY pick char_225_haak: bond yanShip missing\",\"DIY pick char_322_lmlee: bond yanShip missing\",\"DIY pick char_1013_chen2: bond yanShip missing\",\"DIY pick char_1043_leizi2: bond yanShip missing\",\"DIY pick char_1044_hsgma2: bond yanShip missing\",\"DIY pick char_1050_chen3: bond yanShip missing\",\"DIY pick char_2014_nian: bond yanShip missing\",\"DIY pick char_2023_ling: bond yanShip missing\",\"DIY pick char_2024_chyue: bond yanShip missing\",\"DIY pick char_2025_shu: bond yanShip missing\",\"DIY pick char_2027_wang: bond yanShip missing\",\"DIY pick char_4080_lin: bond yanShip missing\",\"DIY pick char_4121_zuole: bond yanShip missing\",\"item chess_item_3_04_e_a: giveBond yanShip missing\",\"item chess_item_3_04_e_b: giveBond yanShip missing\",\"item chess_item_6_03_e_a: requiresBond yanShip missing\",\"item chess_item_6_03_e_b: requiresBond yanShip missing\",\"band band_duyaoy: bond yanShip missing\",\"mode mode_training_1: bond yanShip missing\",\"mode mode_single_funny: bond yanShip missing\",\"mode mode_single_normal: bond yanShip missing\",\"mode mode_single_hard: bond yanShip missing\",\"mode mode_single_abyss: bond yanShip missing\",\"mode mode_multi_funny: bond yanShip missing\",\"mode mode_multi_normal: bond yanShip missing\",\"mode mode_multi_hard: bond yanShip missing\",\"mode mode_multi_abyss: bond yanShip missing\"]"
+    },
+    {
+     "name": "base drop effect",
+     "muts": [
+      {
+       "path": [
+        "effects",
+        "aceffect_band_21"
+       ],
+       "del": true
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"band band_bldsk: effect missing\"]"
+    },
+    {
+     "name": "base drop token",
+     "muts": [
+      {
+       "path": [
+        "tokens",
+        "token_10000_silent_healrb"
+       ],
+       "del": true
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_2_02_a: token token_10000_silent_healrb missing\",\"chess chess_char_2_02_b: token token_10000_silent_healrb missing\"]"
+    },
+    {
+     "name": "base drop stage",
+     "muts": [
+      {
+       "path": [
+        "stages",
+        "act1autochess_m01"
+       ],
+       "del": true
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"mode mode_training_1: stage act1autochess_m01 missing\",\"mode mode_single_funny: stage act1autochess_m01 missing\",\"mode mode_single_normal: stage act1autochess_m01 missing\",\"mode mode_multi_funny: stage act1autochess_m01 missing\",\"mode mode_multi_normal: stage act1autochess_m01 missing\"]"
+    },
+    {
+     "name": "base drop boss",
+     "muts": [
+      {
+       "path": [
+        "bosses",
+        "boss_1"
+       ],
+       "del": true
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[]"
+    },
+    {
+     "name": "chess baseId",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "baseId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: baseId missing\"]"
+    },
+    {
+     "name": "chess goldenId",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "goldenId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: goldenId missing\"]"
+    },
+    {
+     "name": "chess bonds",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "bonds"
+       ],
+       "value": [
+        "nope"
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: bond nope missing\"]"
+    },
+    {
+     "name": "chess garrisons",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "garrisonIds"
+       ],
+       "value": [
+        "nope"
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: garrison nope missing\"]"
+    },
+    {
+     "name": "chess tokens",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "tokens"
+       ],
+       "value": [
+        "nope"
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: token nope missing\"]"
+    },
+    {
+     "name": "chess talent token",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "talents"
+       ],
+       "value": [
+        {
+         "tokenKey": "zzz"
+        }
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: talent token zzz not in tokens\"]"
+    },
+    {
+     "name": "chess no stats",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "stats"
+       ],
+       "value": null
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: no stats\"]"
+    },
+    {
+     "name": "chess no skill",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "skill"
+       ],
+       "value": null
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: no resolvable skill\",\"chess chess_char_1_01_a: skills[] without exactly one default = skill\"]"
+    },
+    {
+     "name": "chess no rangeGrid",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "rangeGrid"
+       ],
+       "value": null
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: no range grid\"]"
+    },
+    {
+     "name": "chess placement",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "placement"
+       ],
+       "value": "MELEE"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: placement is not a data field\"]"
+    },
+    {
+     "name": "chess placeOnRanged false",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "placeOnRanged"
+       ],
+       "value": false
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: placeOnRanged must be true when present\"]"
+    },
+    {
+     "name": "chess placeOnRanged ranged",
+     "muts": [
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "position"
+       ],
+       "value": "RANGED"
+      },
+      {
+       "path": [
+        "chess",
+        "chess_char_1_01_a",
+        "placeOnRanged"
+       ],
+       "value": true
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"chess chess_char_1_01_a: placeOnRanged on a non-MELEE record\"]"
+    },
+    {
+     "name": "bond thresholds",
+     "muts": [
+      {
+       "path": [
+        "bonds",
+        "yanShip",
+        "thresholds"
+       ],
+       "value": []
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"bond yanShip: no thresholds\"]"
+    },
+    {
+     "name": "bond effect",
+     "muts": [
+      {
+       "path": [
+        "bonds",
+        "yanShip",
+        "effectId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"bond yanShip: effect nope missing\"]"
+    },
+    {
+     "name": "bond member",
+     "muts": [
+      {
+       "path": [
+        "bonds",
+        "yanShip",
+        "members"
+       ],
+       "value": [
+        "nope"
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"bond yanShip: member nope missing\"]"
+    },
+    {
+     "name": "item effect",
+     "muts": [
+      {
+       "path": [
+        "items",
+        "chess_item_1_01_e_a",
+        "effectId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"item chess_item_1_01_e_a: effect missing\"]"
+    },
+    {
+     "name": "item golden",
+     "muts": [
+      {
+       "path": [
+        "items",
+        "chess_item_1_01_e_a",
+        "goldenId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"item chess_item_1_01_e_a: golden missing\"]"
+    },
+    {
+     "name": "item giveBond",
+     "muts": [
+      {
+       "path": [
+        "items",
+        "chess_item_1_01_e_a",
+        "giveBondId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"item chess_item_1_01_e_a: giveBond nope missing\"]"
+    },
+    {
+     "name": "item requiresBond",
+     "muts": [
+      {
+       "path": [
+        "items",
+        "chess_item_1_01_e_a",
+        "requiresBondId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"item chess_item_1_01_e_a: requiresBond nope missing\"]"
+    },
+    {
+     "name": "band effect",
+     "muts": [
+      {
+       "path": [
+        "bands",
+        "band_bldsk",
+        "effectId"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"band band_bldsk: effect missing\"]"
+    },
+    {
+     "name": "band bond",
+     "muts": [
+      {
+       "path": [
+        "bands",
+        "band_bldsk",
+        "bondIds"
+       ],
+       "value": [
+        "nope"
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"band band_bldsk: bond nope missing\"]"
+    },
+    {
+     "name": "wave enemy",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "spawns"
+       ],
+       "value": [
+        {
+         "key": "nope",
+         "routeIndex": 0,
+         "time": 0,
+         "interval": 0,
+         "count": 1
+        }
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"wave act1autochess_01: enemy nope missing\"]"
+    },
+    {
+     "name": "wave route",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "spawns"
+       ],
+       "value": [
+        {
+         "key": "enemy_1000_gopro_2",
+         "routeIndex": 99,
+         "time": 0,
+         "interval": 0,
+         "count": 1
+        }
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"wave act1autochess_01: route 99 missing\"]"
+    },
+    {
+     "name": "wave override",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "overrides",
+        "nope"
+       ],
+       "value": {}
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"wave act1autochess_01: override for unknown enemy nope\"]"
+    },
+    {
+     "name": "wave branch enemy",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "branches",
+        "B1"
+       ],
+       "value": [
+        [
+         {
+          "key": "nope",
+          "routeIndex": 0,
+          "time": 0,
+          "interval": 0,
+          "count": 1
+         }
+        ]
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"wave act1autochess_01 branch B1: enemy nope missing\"]"
+    },
+    {
+     "name": "wave branch route",
+     "muts": [
+      {
+       "path": [
+        "waves",
+        "act1autochess_01",
+        "branches",
+        "B1"
+       ],
+       "value": [
+        [
+         {
+          "key": "enemy_1000_gopro_2",
+          "routeIndex": 99,
+          "time": 0,
+          "interval": 0,
+          "count": 1
+         }
+        ]
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"wave act1autochess_01 branch B1: extraRoute 99 missing\"]"
+    },
+    {
+     "name": "stage rows",
+     "muts": [
+      {
+       "path": [
+        "stages",
+        "act1autochess_m01",
+        "rows"
+       ],
+       "value": [
+        "x"
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"stage act1autochess_m01: not 19x21\"]"
+    },
+    {
+     "name": "stage glyph",
+     "muts": [
+      {
+       "path": [
+        "stages",
+        "act1autochess_m01",
+        "rows"
+       ],
+       "value": [
+        "?????????????????????"
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"stage act1autochess_m01: not 19x21\",\"stage act1autochess_m01: unknown tile glyph\"]"
+    },
+    {
+     "name": "mode stage",
+     "muts": [
+      {
+       "path": [
+        "config",
+        "modes",
+        "mode_training_1",
+        "stages"
+       ],
+       "value": [
+        "nope"
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"mode mode_training_1: stage nope missing\"]"
+    },
+    {
+     "name": "mode bond",
+     "muts": [
+      {
+       "path": [
+        "config",
+        "modes",
+        "mode_training_1",
+        "activeBondIds"
+       ],
+       "value": [
+        "nope"
+       ]
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"mode mode_training_1: bond nope missing\"]"
+    },
+    {
+     "name": "mode template",
+     "muts": [
+      {
+       "path": [
+        "config",
+        "modes",
+        "mode_training_1",
+        "rounds"
+       ],
+       "value": {
+        "1": {
+         "template": "nope"
+        }
+       }
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"mode mode_training_1 round 1: template nope missing\"]"
+    },
+    {
+     "name": "boss enemy",
+     "muts": [
+      {
+       "path": [
+        "bosses",
+        "boss_1",
+        "enemyKey"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"boss boss_1: enemy missing\"]"
+    },
+    {
+     "name": "faction enemy",
+     "muts": [
+      {
+       "path": [
+        "factions",
+        "entries",
+        "enemy_1005_yokai_3",
+        "key"
+       ],
+       "value": "nope"
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"faction nope: enemy nope missing\"]"
+    },
+    {
+     "name": "pool entry",
+     "muts": [
+      {
+       "path": [
+        "choices",
+        "pools"
+       ],
+       "value": {
+        "zzz": {
+         "items": [
+          "nope"
+         ]
+        }
+       }
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"pool zzz: unresolved entry nope\"]"
+    },
+    {
+     "name": "token stats",
+     "muts": [
+      {
+       "path": [
+        "tokens",
+        "token_10000_silent_healrb",
+        "stats"
+       ],
+       "value": null
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"token token_10000_silent_healrb: no stats\"]"
+    },
+    {
+     "name": "enemy stats",
+     "muts": [
+      {
+       "path": [
+        "enemies",
+        "enemy_1000_gopro_2",
+        "stats",
+        "maxHp"
+       ],
+       "value": 0
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"enemy enemy_1000_gopro_2: bad core stats {\\\"maxHp\\\":0,\\\"bat\\\":1.4,\\\"aspd\\\":100,\\\"moveSpeed\\\":1.9,\\\"lpr\\\":1}\"]"
+    },
+    {
+     "name": "enemy rangeRadius",
+     "muts": [
+      {
+       "path": [
+        "enemies",
+        "enemy_1000_gopro_2",
+        "stats",
+        "rangeRadius"
+       ],
+       "value": -1
+      }
+     ],
+     "opts": {
+      "officialOwnedSkills": true
+     },
+     "out": "[\"enemy enemy_1000_gopro_2: rangeRadius -1 (MELEE)\"]"
+    }
+   ]
+  }
+ ]
+}

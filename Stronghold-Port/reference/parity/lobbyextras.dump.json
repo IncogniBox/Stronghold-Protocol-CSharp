@@ -1,0 +1,72 @@
+{
+ "checks": [
+  {
+   "name": "lobbyextras",
+   "spec": {
+    "recent": [
+     null,
+     [],
+     [
+      "ABCD",
+      "EFGH",
+      "IJKL",
+      "MNOP",
+      "QRST"
+     ],
+     [
+      "abcd",
+      "ABCD",
+      "A1B2",
+      "AB",
+      "ABCDEFG"
+     ],
+     "x",
+     [
+      "ABCD",
+      5,
+      "EFGH"
+     ]
+    ],
+    "remember": [
+     [
+      "ABCD",
+      "EFGH"
+     ],
+     [
+      null,
+      "ABCD"
+     ],
+     [
+      [
+       "ABCD",
+       "EFGH"
+      ],
+      "ABCD"
+     ],
+     [
+      [
+       "ABCD",
+       "EFGH"
+      ],
+      "ZZZZ9"
+     ],
+     [
+      [
+       "ABCD",
+       "EFGH"
+      ],
+      "efgh"
+     ],
+     [
+      [
+       "AB",
+       "CD"
+      ],
+      "EFGH"
+     ]
+    ]
+   },
+   "out": "{\"historyPage\":0x4049000000000000,\"recent\":[[],[],[\"ABCD\",\"EFGH\",\"IJKL\",\"MNOP\"],[\"ABCD\",\"A1B2\"],[],[\"ABCD\",\"EFGH\"]],\"remember\":[[\"EFGH\"],[\"ABCD\"],[\"ABCD\",\"EFGH\"],[\"ABCD\",\"EFGH\"],[\"ABCD\",\"EFGH\"],[\"EFGH\"]]}"
+  }
+ ]
+}

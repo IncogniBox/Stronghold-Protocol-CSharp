@@ -1,0 +1,274 @@
+{
+ "checks": [
+  {
+   "name": "vfxwall.consts",
+   "out": "{\"source\":\"yu_skill3_range_01_source\"}",
+   "spec": {}
+  },
+  {
+   "name": "vfxwall.source",
+   "out": "{\"cases\":[true,true,false,false,false,false,false,false,false]}",
+   "spec": {
+    "keys": [
+     "yu_skill3_range_01_source",
+     "YU_SKILL3_RANGE_01_SOURCE",
+     "yu_skill3_range_01_source_nian_12",
+     "yu_skill3_range_01_sourcex",
+     "yu_skill3_range_01",
+     "",
+     null,
+     5,
+     "yu_skill3_range_01_source_"
+    ]
+   }
+  },
+  {
+   "name": "vfxwall.rect",
+   "out": "{\"cases\":[{\"c0\":0x4000000000000000,\"c1\":0x4028000000000000,\"r0\":0x4008000000000000,\"r1\":0x4020000000000000},{\"c0\":0x0000000000000000,\"c1\":0x4034000000000000,\"r0\":0x0000000000000000,\"r1\":0x4032000000000000},null,null,null,null,null]}",
+   "spec": {
+    "rects": [
+     {
+      "r0": 2.2,
+      "r1": 8.8,
+      "c0": 1.1,
+      "c1": 12.9
+     },
+     {
+      "r0": -3,
+      "r1": 30,
+      "c0": -1,
+      "c1": 40
+     },
+     {
+      "r0": 8,
+      "r1": 3,
+      "c0": 1,
+      "c1": 5
+     },
+     {
+      "r0": 2,
+      "r1": 3,
+      "c0": 9,
+      "c1": 5
+     },
+     {
+      "r0": 2,
+      "r1": 3,
+      "c0": 9
+     },
+     {},
+     null
+    ]
+   }
+  },
+  {
+   "name": "vfxwall.layout",
+   "out": "{\"cases\":[{\"label\":\"h-right\",\"out\":[{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4000000000000000},{\"key\":\"yuvertleft\",\"x\":0x401199999999999a,\"y\":0x4000000000000000},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4008000000000000},{\"key\":\"yuvertleft\",\"x\":0x401199999999999a,\"y\":0x4008000000000000},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4010000000000000},{\"key\":\"yuvertleft\",\"x\":0x401199999999999a,\"y\":0x4010000000000000},{\"edge\":true,\"key\":\"yudownl\",\"x\":0x401199999999999a,\"y\":0x3ff0000000000000},{\"edge\":true,\"key\":\"yuupl\",\"x\":0x401199999999999a,\"y\":0x4014000000000000}]},{\"label\":\"h-up\",\"out\":[{\"root\":true,\"x\":0x4008000000000000,\"y\":0x4010000000000000},{\"key\":\"yuhoriz\",\"x\":0x4008000000000000,\"y\":0x401199999999999a},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4010000000000000},{\"key\":\"yuhoriz\",\"x\":0x4010000000000000,\"y\":0x401199999999999a},{\"root\":true,\"x\":0x4014000000000000,\"y\":0x4010000000000000},{\"key\":\"yuhoriz\",\"x\":0x4014000000000000,\"y\":0x401199999999999a},{\"root\":true,\"x\":0x4018000000000000,\"y\":0x4010000000000000},{\"key\":\"yuhoriz\",\"x\":0x4018000000000000,\"y\":0x401199999999999a},{\"edge\":true,\"key\":\"yuedgel\",\"x\":0x4000000000000000,\"y\":0x401199999999999a},{\"edge\":true,\"key\":\"yuedger\",\"x\":0x401c000000000000,\"y\":0x401199999999999a}]},{\"label\":\"h-down\",\"out\":[{\"root\":true,\"x\":0x4008000000000000,\"y\":0x4008000000000000},{\"key\":\"yuhoriz\",\"x\":0x4008000000000000,\"y\":0x4004cccccccccccd},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4008000000000000},{\"key\":\"yuhoriz\",\"x\":0x4010000000000000,\"y\":0x4004cccccccccccd},{\"root\":true,\"x\":0x4014000000000000,\"y\":0x4008000000000000},{\"key\":\"yuhoriz\",\"x\":0x4014000000000000,\"y\":0x4004cccccccccccd},{\"root\":true,\"x\":0x4018000000000000,\"y\":0x4008000000000000},{\"key\":\"yuhoriz\",\"x\":0x4018000000000000,\"y\":0x4004cccccccccccd},{\"edge\":true,\"key\":\"yuedgel\",\"x\":0x4000000000000000,\"y\":0x4004cccccccccccd},{\"edge\":true,\"key\":\"yuedger\",\"x\":0x401c000000000000,\"y\":0x4004cccccccccccd}]},{\"label\":\"v-left\",\"out\":[{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4000000000000000},{\"key\":\"yuvertleft\",\"x\":0x400ccccccccccccd,\"y\":0x4000000000000000},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4008000000000000},{\"key\":\"yuvertleft\",\"x\":0x400ccccccccccccd,\"y\":0x4008000000000000},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4010000000000000},{\"key\":\"yuvertleft\",\"x\":0x400ccccccccccccd,\"y\":0x4010000000000000},{\"edge\":true,\"key\":\"yudownl\",\"x\":0x400ccccccccccccd,\"y\":0x3ff0000000000000},{\"edge\":true,\"key\":\"yuupl\",\"x\":0x400ccccccccccccd,\"y\":0x4014000000000000}]},{\"label\":\"v-right\",\"out\":[{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4000000000000000},{\"key\":\"yuvertright\",\"x\":0x401199999999999a,\"y\":0x4000000000000000},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4008000000000000},{\"key\":\"yuvertright\",\"x\":0x401199999999999a,\"y\":0x4008000000000000},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4010000000000000},{\"key\":\"yuvertright\",\"x\":0x401199999999999a,\"y\":0x4010000000000000},{\"edge\":true,\"key\":\"yudownr\",\"x\":0x401199999999999a,\"y\":0x3ff0000000000000},{\"edge\":true,\"key\":\"yuupr\",\"x\":0x401199999999999a,\"y\":0x4014000000000000}]},{\"label\":\"outside\",\"out\":[]},{\"label\":\"no-offset\",\"out\":[{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4000000000000000},{\"key\":null,\"x\":0x4010000000000000,\"y\":0x4000000000000000},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4008000000000000},{\"key\":null,\"x\":0x4010000000000000,\"y\":0x4008000000000000},{\"root\":true,\"x\":0x4010000000000000,\"y\":0x4010000000000000},{\"key\":null,\"x\":0x4010000000000000,\"y\":0x4010000000000000},{\"edge\":true,\"key\":null,\"x\":0x4010000000000000,\"y\":0x3ff0000000000000},{\"edge\":true,\"key\":null,\"x\":0x4010000000000000,\"y\":0x4014000000000000}]},{\"label\":\"bad-rect\",\"out\":[]}]}",
+   "spec": {
+    "cases": [
+     {
+      "label": "h-right",
+      "v": {
+       "x": 4,
+       "y": 3,
+       "dir": "RIGHT"
+      },
+      "rect": {
+       "r0": 2,
+       "r1": 4,
+       "c0": 3,
+       "c1": 6
+      },
+      "cfg": {
+       "_offset": 0.4,
+       "_effectWhenHorizontal": "YuHoriz",
+       "_effectVerticalWhenAtWorldLeft": "YuVertLeft",
+       "_effectVerticalWhenAtWorldRight": "YuVertRight",
+       "_effectEdgeWhenHorizontalLeft": "YuEdgeL",
+       "_effectEdgeWhenHorizontalRight": "YuEdgeR",
+       "_effectEdgeWhenVerticalWorldLeftDown": "YuDownL",
+       "_effectEdgeWhenVerticalWorldLeftUp": "YuUpL",
+       "_effectEdgeWhenVerticalWorldRightDown": "YuDownR",
+       "_effectEdgeWhenVerticalWorldRightUp": "YuUpR"
+      },
+      "cameraX": 10
+     },
+     {
+      "label": "h-up",
+      "v": {
+       "x": 4.4,
+       "y": 3.6,
+       "dir": "UP"
+      },
+      "rect": {
+       "r0": 2,
+       "r1": 4,
+       "c0": 3,
+       "c1": 6
+      },
+      "cfg": {
+       "_offset": 0.4,
+       "_effectWhenHorizontal": "YuHoriz",
+       "_effectVerticalWhenAtWorldLeft": "YuVertLeft",
+       "_effectVerticalWhenAtWorldRight": "YuVertRight",
+       "_effectEdgeWhenHorizontalLeft": "YuEdgeL",
+       "_effectEdgeWhenHorizontalRight": "YuEdgeR",
+       "_effectEdgeWhenVerticalWorldLeftDown": "YuDownL",
+       "_effectEdgeWhenVerticalWorldLeftUp": "YuUpL",
+       "_effectEdgeWhenVerticalWorldRightDown": "YuDownR",
+       "_effectEdgeWhenVerticalWorldRightUp": "YuUpR"
+      },
+      "cameraX": 10
+     },
+     {
+      "label": "h-down",
+      "v": {
+       "x": 4,
+       "y": 3,
+       "dir": "DOWN"
+      },
+      "rect": {
+       "r0": 2,
+       "r1": 4,
+       "c0": 3,
+       "c1": 6
+      },
+      "cfg": {
+       "_offset": 0.4,
+       "_effectWhenHorizontal": "YuHoriz",
+       "_effectVerticalWhenAtWorldLeft": "YuVertLeft",
+       "_effectVerticalWhenAtWorldRight": "YuVertRight",
+       "_effectEdgeWhenHorizontalLeft": "YuEdgeL",
+       "_effectEdgeWhenHorizontalRight": "YuEdgeR",
+       "_effectEdgeWhenVerticalWorldLeftDown": "YuDownL",
+       "_effectEdgeWhenVerticalWorldLeftUp": "YuUpL",
+       "_effectEdgeWhenVerticalWorldRightDown": "YuDownR",
+       "_effectEdgeWhenVerticalWorldRightUp": "YuUpR"
+      },
+      "cameraX": 10
+     },
+     {
+      "label": "v-left",
+      "v": {
+       "x": 4,
+       "y": 3,
+       "dir": "LEFT"
+      },
+      "rect": {
+       "r0": 2,
+       "r1": 4,
+       "c0": 3,
+       "c1": 6
+      },
+      "cfg": {
+       "_offset": 0.4,
+       "_effectWhenHorizontal": "YuHoriz",
+       "_effectVerticalWhenAtWorldLeft": "YuVertLeft",
+       "_effectVerticalWhenAtWorldRight": "YuVertRight",
+       "_effectEdgeWhenHorizontalLeft": "YuEdgeL",
+       "_effectEdgeWhenHorizontalRight": "YuEdgeR",
+       "_effectEdgeWhenVerticalWorldLeftDown": "YuDownL",
+       "_effectEdgeWhenVerticalWorldLeftUp": "YuUpL",
+       "_effectEdgeWhenVerticalWorldRightDown": "YuDownR",
+       "_effectEdgeWhenVerticalWorldRightUp": "YuUpR"
+      },
+      "cameraX": 10
+     },
+     {
+      "label": "v-right",
+      "v": {
+       "x": 4,
+       "y": 3
+      },
+      "rect": {
+       "r0": 2,
+       "r1": 4,
+       "c0": 3,
+       "c1": 6
+      },
+      "cfg": {
+       "_offset": 0.4,
+       "_effectWhenHorizontal": "YuHoriz",
+       "_effectVerticalWhenAtWorldLeft": "YuVertLeft",
+       "_effectVerticalWhenAtWorldRight": "YuVertRight",
+       "_effectEdgeWhenHorizontalLeft": "YuEdgeL",
+       "_effectEdgeWhenHorizontalRight": "YuEdgeR",
+       "_effectEdgeWhenVerticalWorldLeftDown": "YuDownL",
+       "_effectEdgeWhenVerticalWorldLeftUp": "YuUpL",
+       "_effectEdgeWhenVerticalWorldRightDown": "YuDownR",
+       "_effectEdgeWhenVerticalWorldRightUp": "YuUpR"
+      },
+      "cameraX": 2
+     },
+     {
+      "label": "outside",
+      "v": {
+       "x": 12,
+       "y": 3,
+       "dir": "UP"
+      },
+      "rect": {
+       "r0": 2,
+       "r1": 4,
+       "c0": 3,
+       "c1": 6
+      },
+      "cfg": {
+       "_offset": 0.4,
+       "_effectWhenHorizontal": "YuHoriz",
+       "_effectVerticalWhenAtWorldLeft": "YuVertLeft",
+       "_effectVerticalWhenAtWorldRight": "YuVertRight",
+       "_effectEdgeWhenHorizontalLeft": "YuEdgeL",
+       "_effectEdgeWhenHorizontalRight": "YuEdgeR",
+       "_effectEdgeWhenVerticalWorldLeftDown": "YuDownL",
+       "_effectEdgeWhenVerticalWorldLeftUp": "YuUpL",
+       "_effectEdgeWhenVerticalWorldRightDown": "YuDownR",
+       "_effectEdgeWhenVerticalWorldRightUp": "YuUpR"
+      },
+      "cameraX": 10
+     },
+     {
+      "label": "no-offset",
+      "v": {
+       "x": 4,
+       "y": 3,
+       "dir": "RIGHT"
+      },
+      "rect": {
+       "r0": 2,
+       "r1": 4,
+       "c0": 3,
+       "c1": 6
+      },
+      "cfg": {
+       "_effectWhenHorizontal": "h"
+      },
+      "cameraX": 10
+     },
+     {
+      "label": "bad-rect",
+      "v": {
+       "x": 4,
+       "y": 3,
+       "dir": "RIGHT"
+      },
+      "rect": null,
+      "cfg": {
+       "_offset": 0.4,
+       "_effectWhenHorizontal": "YuHoriz",
+       "_effectVerticalWhenAtWorldLeft": "YuVertLeft",
+       "_effectVerticalWhenAtWorldRight": "YuVertRight",
+       "_effectEdgeWhenHorizontalLeft": "YuEdgeL",
+       "_effectEdgeWhenHorizontalRight": "YuEdgeR",
+       "_effectEdgeWhenVerticalWorldLeftDown": "YuDownL",
+       "_effectEdgeWhenVerticalWorldLeftUp": "YuUpL",
+       "_effectEdgeWhenVerticalWorldRightDown": "YuDownR",
+       "_effectEdgeWhenVerticalWorldRightUp": "YuUpR"
+      },
+      "cameraX": 10
+     }
+    ]
+   }
+  }
+ ]
+}

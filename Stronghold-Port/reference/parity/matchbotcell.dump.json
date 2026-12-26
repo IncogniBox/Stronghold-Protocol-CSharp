@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "name": "slotFree",
+   "want": "{\"empty\":true,\"full\":false}"
+  },
+  {
+   "name": "cellTarget",
+   "want": "{\"uid\":0x4000000000000000}"
+  },
+  {
+   "name": "cellNone",
+   "want": "{\"uid\":null}"
+  },
+  {
+   "name": "lastPerfect",
+   "want": "{\"clean\":true,\"leak\":false,\"noFlag\":true,\"none\":false,\"notPerfect\":false,\"uncounted\":true}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "slotFree"
+  },
+  {
+   "name": "cellTarget"
+  },
+  {
+   "name": "cellNone"
+  },
+  {
+   "name": "lastPerfect"
+  }
+ ]
+}

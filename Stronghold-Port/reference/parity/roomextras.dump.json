@@ -1,0 +1,220 @@
+{
+ "checks": [
+  {
+   "name": "roomextras",
+   "spec": {
+    "names": [
+     null,
+     "",
+     "   ",
+     "ab",
+     " 张三 ",
+     "a\nb",
+     "\u0000x",
+     "😀",
+     5
+    ],
+    "assets": [
+     null,
+     [],
+     {},
+     {
+      "ui": {
+       "titleBackdrop": "/ui/title.png"
+      }
+     },
+     {
+      "ui": {
+       "titleBackdrop": {
+        "url": "/ui/t.png"
+       }
+      }
+     },
+     {
+      "ui": {
+       "titleBackdrop": {
+        "path": ""
+       },
+       "entry/bkg_01": {
+        "src": "/ui/b1.png"
+       }
+      }
+     },
+     {
+      "ui": [
+       "/x/ui/entry_bkg_02.png",
+       "/y/other.png"
+      ]
+     },
+     {
+      "files": [
+       "/a/ui/titleBackdrop.webp"
+      ]
+     },
+     {
+      "ui": [
+       {
+        "url": "/a/ui/TITLE.png"
+       }
+      ],
+      "files": [
+       "/b/ui/entry.png"
+      ]
+     },
+     {
+      "ui": {
+       "other": "/ui/o.png"
+      },
+      "files": [
+       "/c/ui/entry_bkg_01.png"
+      ]
+     }
+    ],
+    "assetNames": [
+     [
+      "titleBackdrop",
+      "entry/bkg_01"
+     ],
+     [
+      "entry"
+     ],
+     [
+      "nomatch"
+     ]
+    ],
+    "links": [
+     [
+      {
+       "origin": "https://x.test",
+       "pathname": "/game"
+      },
+      "ABCD",
+      false,
+      "n1"
+     ],
+     [
+      {
+       "origin": "https://x.test",
+       "pathname": "/game"
+      },
+      "A B&?",
+      false,
+      "n1"
+     ],
+     [
+      {
+       "origin": "https://x.test",
+       "pathname": "/"
+      },
+      "码#1",
+      true,
+      "nodeA"
+     ],
+     [
+      null,
+      "ABCD",
+      true,
+      "nodeB"
+     ],
+     [
+      {
+       "origin": "o",
+       "pathname": ""
+      },
+      "",
+      false,
+      "x"
+     ],
+     [
+      {
+       "origin": "o"
+      },
+      "A!()*~",
+      true,
+      "z"
+     ]
+    ],
+    "rooms": [
+     {
+      "hostId": "me",
+      "seats": [
+       {
+        "playerId": "me"
+       },
+       {
+        "isBot": true,
+        "ready": true
+       }
+      ]
+     },
+     {
+      "hostId": "me",
+      "seats": [
+       {
+        "playerId": "me",
+        "ready": true
+       }
+      ]
+     },
+     {
+      "hostId": "me",
+      "seats": [
+       {
+        "playerId": "other",
+        "ready": true
+       }
+      ]
+     },
+     {
+      "hostId": "me",
+      "seats": [
+       {
+        "playerId": "other",
+        "ready": 1
+       }
+      ]
+     },
+     {
+      "hostId": "me",
+      "inMatch": true,
+      "seats": []
+     },
+     {
+      "hostId": "other",
+      "seats": []
+     },
+     {
+      "seats": []
+     },
+     null,
+     {
+      "hostId": "me",
+      "mode": "solo",
+      "seats": [
+       {
+        "ready": true
+       }
+      ]
+     },
+     {
+      "hostId": "me",
+      "seatCap": 2,
+      "seats": [
+       null,
+       {
+        "playerId": "x"
+       }
+      ]
+     }
+    ],
+    "myIds": [
+     "me",
+     "other",
+     1,
+     null
+    ]
+   },
+   "out": "{\"assets\":[[null,null,null],[null,null,null],[null,null,null],[\"/ui/title.png\",null,null],[\"/ui/t.png\",null,null],[\"/ui/b1.png\",null,null],[null,\"/x/ui/entry_bkg_02.png\",null],[\"/a/ui/titleBackdrop.webp\",null,null],[null,\"/b/ui/entry.png\",null],[null,\"/c/ui/entry_bkg_01.png\",null]],\"edits\":[[true,false,false,false],[false,false,false,false],[false,false,false,false],[true,false,false,false],[false,false,false,false],[false,true,false,false],[false,false,false,false],[false,false,false,false],[false,false,false,false],[true,false,false,false]],\"enters\":[{\"calls\":[],\"ok\":false},{\"calls\":[],\"ok\":false},{\"calls\":[],\"ok\":false},{\"calls\":[[\"save\",\"ab\"],[\"entered\",true],[\"store\",\"ab\"],[\"net\",\"ab\"]],\"ok\":true},{\"calls\":[[\"save\",\"张三\"],[\"entered\",true],[\"store\",\"张三\"],[\"net\",\"张三\"]],\"ok\":true},{\"calls\":[[\"save\",\"a b\"],[\"entered\",true],[\"store\",\"a b\"],[\"net\",\"a b\"]],\"ok\":true},{\"calls\":[[\"save\",\"x\"],[\"entered\",true],[\"store\",\"x\"],[\"net\",\"x\"]],\"ok\":true},{\"calls\":[[\"save\",\"😀\"],[\"entered\",true],[\"store\",\"😀\"],[\"net\",\"😀\"]],\"ok\":true},{\"calls\":[[\"save\",\"5\"],[\"entered\",true],[\"store\",\"5\"],[\"net\",\"5\"]],\"ok\":true}],\"links\":[\"https://x.test/game?room=ABCD\",\"https://x.test/game?room=A%20B%26%3F\",\"https://x.test/?room=%E7%A0%81%231&node=nodeA\",\"?room=ABCD&node=nodeB\",\"o?room=\",\"oundefined?room=A!()*~&node=z\"]}"
+  }
+ ]
+}

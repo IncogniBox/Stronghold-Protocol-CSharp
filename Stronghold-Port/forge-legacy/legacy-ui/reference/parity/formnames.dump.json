@@ -1,0 +1,149 @@
+{
+ "checks": [
+  {
+   "name": "formnames",
+   "spec": {
+    "FIRST_PARTY_FORM_NAMES": {
+     "char_1023_ghost2": [
+      "doll"
+     ],
+     "char_4016_kazema": [
+      "doll"
+     ],
+     "enemy_10081_mpplai": [
+      "translator_fuchou",
+      "translator_shushi",
+      "translator_youling"
+     ],
+     "enemy_1040_bombd": [
+      "bombed"
+     ],
+     "enemy_1116_liprr": [
+      "liberty",
+      "warning"
+     ],
+     "enemy_1116_liprr_2": [
+      "liberty",
+      "warning"
+     ],
+     "enemy_1118_lidbox_2": [
+      "liberty",
+      "warning"
+     ],
+     "enemy_1119_vofsd": [
+      "liberty",
+      "warning"
+     ],
+     "enemy_1121_lifbos": [
+      "liberty",
+      "warning"
+     ],
+     "enemy_1121_lifbos_2": [
+      "liberty",
+      "warning"
+     ],
+     "enemy_1172_dugago": [
+      "fly",
+      "stone"
+     ],
+     "enemy_1172_dugago_2": [
+      "fly",
+      "stone"
+     ],
+     "enemy_1288_duskls": [
+      "husk",
+      "revived"
+     ],
+     "enemy_1288_duskls_2": [
+      "husk",
+      "revived"
+     ],
+     "enemy_1292_duskld": [
+      "husk",
+      "revived"
+     ],
+     "enemy_1512_mcmstr": [
+      "form2",
+      "reborn"
+     ],
+     "enemy_1516_jakill": [
+      "form2",
+      "reborn"
+     ],
+     "enemy_1517_xi": [
+      "form2",
+      "reborn"
+     ],
+     "enemy_1525_blkswb": [
+      "form2",
+      "reborn"
+     ],
+     "enemy_1535_wlfmster": [
+      "form2",
+      "reborn"
+     ],
+     "enemy_1539_reid": [
+      "form2",
+      "reborn"
+     ],
+     "enemy_2025_syufo": [
+      "crawl"
+     ],
+     "enemy_9008_acbunn": [
+      "revealed"
+     ],
+     "enemy_9010_acpupp": [
+      "husk",
+      "revived"
+     ],
+     "enemy_9011_acrefr": [
+      "stopped"
+     ],
+     "token_10030_mlyss_wtrman": [
+      "Default",
+      "Melee",
+      "Range"
+     ]
+    },
+    "query": [
+     {
+      "spineId": null,
+      "out": {}
+     },
+     {
+      "spineId": "",
+      "out": {}
+     },
+     {
+      "spineId": "char_1023_ghost2",
+      "out": {}
+     },
+     {
+      "spineId": "enemy_1116_liprr",
+      "out": {}
+     },
+     {
+      "spineId": "enemy_1040_bombd",
+      "out": {}
+     },
+     {
+      "spineId": "nope",
+      "out": {}
+     },
+     {
+      "spineId": "token_10030_mlyss_wtrman",
+      "out": {}
+     },
+     {
+      "spineId": 5,
+      "out": {}
+     }
+    ]
+   },
+   "outs": {
+    "FIRST_PARTY_FORM_NAMES": "{\"char_1023_ghost2\":[\"doll\"],\"char_4016_kazema\":[\"doll\"],\"enemy_10081_mpplai\":[\"translator_fuchou\",\"translator_shushi\",\"translator_youling\"],\"enemy_1040_bombd\":[\"bombed\"],\"enemy_1116_liprr\":[\"liberty\",\"warning\"],\"enemy_1116_liprr_2\":[\"liberty\",\"warning\"],\"enemy_1118_lidbox_2\":[\"liberty\",\"warning\"],\"enemy_1119_vofsd\":[\"liberty\",\"warning\"],\"enemy_1121_lifbos\":[\"liberty\",\"warning\"],\"enemy_1121_lifbos_2\":[\"liberty\",\"warning\"],\"enemy_1172_dugago\":[\"fly\",\"stone\"],\"enemy_1172_dugago_2\":[\"fly\",\"stone\"],\"enemy_1288_duskls\":[\"husk\",\"revived\"],\"enemy_1288_duskls_2\":[\"husk\",\"revived\"],\"enemy_1292_duskld\":[\"husk\",\"revived\"],\"enemy_1512_mcmstr\":[\"form2\",\"reborn\"],\"enemy_1516_jakill\":[\"form2\",\"reborn\"],\"enemy_1517_xi\":[\"form2\",\"reborn\"],\"enemy_1525_blkswb\":[\"form2\",\"reborn\"],\"enemy_1535_wlfmster\":[\"form2\",\"reborn\"],\"enemy_1539_reid\":[\"form2\",\"reborn\"],\"enemy_2025_syufo\":[\"crawl\"],\"enemy_9008_acbunn\":[\"revealed\"],\"enemy_9010_acpupp\":[\"husk\",\"revived\"],\"enemy_9011_acrefr\":[\"stopped\"],\"token_10030_mlyss_wtrman\":[\"Default\",\"Melee\",\"Range\"]}",
+    "query": "[{\"out\":{\"__set\":[]},\"spineId\":null},{\"out\":{\"__set\":[]},\"spineId\":\"\"},{\"out\":{\"__set\":[\"doll\"]},\"spineId\":\"char_1023_ghost2\"},{\"out\":{\"__set\":[\"liberty\",\"warning\"]},\"spineId\":\"enemy_1116_liprr\"},{\"out\":{\"__set\":[\"bombed\"]},\"spineId\":\"enemy_1040_bombd\"},{\"out\":{\"__set\":[]},\"spineId\":\"nope\"},{\"out\":{\"__set\":[\"Default\",\"Melee\",\"Range\"]},\"spineId\":\"token_10030_mlyss_wtrman\"},{\"out\":{\"__set\":[]},\"spineId\":0x4014000000000000}]"
+   }
+  }
+ ]
+}

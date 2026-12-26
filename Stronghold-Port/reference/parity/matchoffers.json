@@ -1,0 +1,2496 @@
+{
+ "items": [
+  {
+   "name": "OFFER_CLOSED",
+   "want": "[\"settled\",\"timeout\",\"none\"]"
+  },
+  {
+   "name": "scenario.open-basic",
+   "want": "{\"final\":{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]},\"log\":[[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"players\":0x4008000000000000,\"pluginId\":\"pgA\",\"quorum\":\"all\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x0000000000000000,\"name\":\"坏装备\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"diyFor\",\"icon\":\"chess\",\"id\":\"c8\",\"idx\":0x3ff0000000000000,\"name\":\"自选已开\",\"remaining\":0x3ff0000000000000}]},{\"picked\":false,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x3ff0000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x3ff0000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x0000000000000000,\"name\":\"自选槽\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x3ff0000000000000,\"name\":\"装备 i1\",\"remaining\":0x3ff0000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x4008000000000000,\"windowSec\":0x4014000000000000}]],[\"state\",{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}],[\"blocking\",true],[\"fire\",0x3ff0000000000000],[\"chess\",\"p1\",\"chess_diy2\",\"offer:pgA:o1\"],[\"dirty\",\"p1\"],[\"item\",\"p2\",\"i1\",\"offer:pgA:o1\"],[\"dirty\",\"p2\"],[\"item\",\"p3\",\"i1\",\"offer:pgA:o1\"],[\"dirty\",\"p3\"],[\"cancel\",0x3ff0000000000000],[\"public\"],[\"views\",[]],[\"blocking\",false],[\"state\",{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]}]]}"
+  },
+  {
+   "name": "scenario.picks",
+   "want": "{\"final\":{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[\"chess_a\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[[\"p1\",0x3ff0000000000000,false],[\"p2\",0x3ff0000000000000,false]],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]},\"log\":[[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"pick\",\"p1\",{\"error\":\"BAD_TARGET\"}],[\"chess\",\"p1\",\"chess_diy2\",\"offer:pgA:o1\"],[\"dirty\",\"p1\"],[\"public\"],[\"pick\",\"p1\",{\"ok\":true}],[\"pick\",\"p3\",{\"error\":\"BAD_TARGET\"}],[\"pick\",\"p3\",{\"detail\":\"slot changed\",\"error\":\"BAD_TARGET\"}],[\"chess\",\"p2\",\"chess_a\",\"offer:pgA:o1\"],[\"dirty\",\"p2\"],[\"public\"],[\"pick\",\"p2\",{\"ok\":true}],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"players\":0x4008000000000000,\"pluginId\":\"pgA\",\"quorum\":\"all\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":true,\"playerId\":\"p1\",\"slots\":[{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x0000000000000000,\"name\":\"坏装备\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"diyFor\",\"icon\":\"chess\",\"id\":\"c8\",\"idx\":0x3ff0000000000000,\"name\":\"自选已开\",\"remaining\":0x3ff0000000000000}]},{\"picked\":true,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x3ff0000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x3ff0000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x0000000000000000,\"name\":\"自选槽\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x3ff0000000000000,\"name\":\"装备 i1\",\"remaining\":0x3ff0000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x3ff0000000000000,\"windowSec\":0x4014000000000000}]],[\"state\",{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[\"chess_a\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[[\"p1\",0x3ff0000000000000,false],[\"p2\",0x3ff0000000000000,false]],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}]]}"
+  },
+  {
+   "name": "scenario.refresh",
+   "want": "{\"final\":{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c7\",\"c8\",\"c6\"]],[\"p2\",[\"c5\",\"c6\",\"c0\"]],[\"p3\",[\"c7\",\"c0\",\"c2\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x3ff0000000000000,0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000,0x3ff0000000000000]],[\"p3\",[0x0000000000000000,0x3ff0000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4008000000000000}]},\"log\":[[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"public\"],[\"refresh\",\"p1\",{\"ok\":true}],[\"refresh\",\"p1\",{\"error\":\"RATE\"}],[\"public\"],[\"refresh\",\"p2\",{\"ok\":true}],[\"refresh\",\"p2\",{\"error\":\"RATE\"}],[\"public\"],[\"refresh\",\"p3\",{\"ok\":true}],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"players\":0x4008000000000000,\"pluginId\":\"pgA\",\"quorum\":\"all\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x0000000000000000,\"name\":\"自选槽\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"diyFor\",\"icon\":\"chess\",\"id\":\"c8\",\"idx\":0x3ff0000000000000,\"name\":\"自选已开\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x4000000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x3ff0000000000000}]},{\"picked\":false,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x3ff0000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"+5\",\"icon\":\"funds\",\"id\":\"c0\",\"idx\":0x4000000000000000,\"name\":\"资金 5\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x0000000000000000,\"name\":\"自选槽\",\"remaining\":0x3ff0000000000000},{\"available\":true,\"desc\":\"+5\",\"icon\":\"funds\",\"id\":\"c0\",\"idx\":0x3ff0000000000000,\"name\":\"资金 5\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"+3 下回合\",\"icon\":\"funds\",\"id\":\"c2\",\"idx\":0x4000000000000000,\"name\":\"延迟 3\",\"remaining\":0x3ff0000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x4008000000000000,\"windowSec\":0x4014000000000000}]],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c7\",\"c8\",\"c6\"]],[\"p2\",[\"c5\",\"c6\",\"c0\"]],[\"p3\",[\"c7\",\"c0\",\"c2\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x3ff0000000000000,0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000,0x3ff0000000000000]],[\"p3\",[0x0000000000000000,0x3ff0000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4008000000000000}]}]]}"
+  },
+  {
+   "name": "scenario.refresh-none",
+   "want": "{\"final\":{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]},\"log\":[[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"refresh\",\"p1\",{\"error\":\"RATE\"}],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}]]}"
+  },
+  {
+   "name": "scenario.quorum-majority",
+   "want": "{\"final\":{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\"]],[\"p2\",[\"c5\"]],[\"p3\",[\"c7\"]]],\"picks\":[[\"p2\",0x0000000000000000,false]],\"refreshUsed\":[[\"p1\",[0x0000000000000000]],[\"p2\",[0x0000000000000000]],[\"p3\",[0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x3ff0000000000000}]},\"log\":[[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"pick\",\"p1\",{\"error\":\"BAD_TARGET\"}],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"players\":0x4008000000000000,\"pluginId\":\"pgA\",\"quorum\":\"majority\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x0000000000000000,\"name\":\"坏装备\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x0000000000000000,\"name\":\"自选槽\",\"remaining\":0x0000000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x4008000000000000,\"windowSec\":0x4014000000000000}]],[\"blocking\",true],[\"item\",\"p2\",\"i1\",\"offer:pgA:o1\"],[\"dirty\",\"p2\"],[\"public\"],[\"pick\",\"p2\",{\"ok\":true}],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"players\":0x4008000000000000,\"pluginId\":\"pgA\",\"quorum\":\"majority\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x0000000000000000,\"name\":\"坏装备\",\"remaining\":0x0000000000000000}]},{\"picked\":true,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x0000000000000000,\"name\":\"自选槽\",\"remaining\":0x0000000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x4000000000000000,\"windowSec\":0x4014000000000000}]],[\"blocking\",true],[\"pick\",\"p3\",{\"error\":\"BAD_TARGET\"}],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\"]],[\"p2\",[\"c5\"]],[\"p3\",[\"c7\"]]],\"picks\":[[\"p2\",0x0000000000000000,false]],\"refreshUsed\":[[\"p1\",[0x0000000000000000]],[\"p2\",[0x0000000000000000]],[\"p3\",[0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x3ff0000000000000}]}]]}"
+  },
+  {
+   "name": "scenario.timeout-auto",
+   "want": "{\"final\":{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]},\"log\":[[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"item\",\"p2\",\"i1\",\"offer:pgA:o1\"],[\"dirty\",\"p2\"],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"players\":0x4000000000000000,\"pluginId\":\"pgA\",\"quorum\":\"all\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x0000000000000000,\"name\":\"坏装备\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"diyFor\",\"icon\":\"chess\",\"id\":\"c8\",\"idx\":0x3ff0000000000000,\"name\":\"自选已开\",\"remaining\":0x0000000000000000}]},{\"picked\":true,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x3ff0000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x0000000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x3ff0000000000000,\"windowSec\":0x4014000000000000}]],[\"state\",{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]]],\"picks\":[[\"p2\",0x0000000000000000,true]],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}],[\"fire\",0x3ff0000000000000],[\"chess\",\"p1\",\"chess_diy2\",\"offer:pgA:o1\"],[\"dirty\",\"p1\"],[\"cancel\",0x3ff0000000000000],[\"public\"],[\"views\",[]],[\"state\",{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]}]]}"
+  },
+  {
+   "name": "scenario.timeout-skip",
+   "want": "{\"final\":{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]},\"log\":[[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]]],\"picks\":[[\"p2\",\"n\",true]],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}],[\"fire\",0x3ff0000000000000],[\"cancel\",0x3ff0000000000000],[\"public\"],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]}]]}"
+  },
+  {
+   "name": "scenario.unavailable",
+   "want": "{\"final\":{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]},\"log\":[[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"players\":0x4008000000000000,\"pluginId\":\"pgA\",\"quorum\":\"all\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":false,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000},{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x3ff0000000000000,\"name\":\"自选槽\",\"remaining\":0x0000000000000000},{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x4000000000000000,\"name\":\"坏装备\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p2\",\"slots\":[{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x0000000000000000,\"name\":\"自选槽\",\"remaining\":0x0000000000000000},{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x3ff0000000000000,\"name\":\"坏装备\",\"remaining\":0x0000000000000000},{\"available\":false,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x4000000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x0000000000000000,\"name\":\"坏装备\",\"remaining\":0x0000000000000000},{\"available\":false,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x3ff0000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000},{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x4000000000000000,\"name\":\"自选槽\",\"remaining\":0x0000000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x4008000000000000,\"windowSec\":0x4014000000000000}]],[\"pick\",\"p1\",{\"error\":\"BAD_TARGET\"}],[\"fire\",0x3ff0000000000000],[\"cancel\",0x3ff0000000000000],[\"public\"],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]}]]}"
+  },
+  {
+   "name": "scenario.acquire-fail",
+   "want": "{\"final\":{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]},\"log\":[[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"players\":0x4008000000000000,\"pluginId\":\"pgA\",\"quorum\":\"all\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x3ff0000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x0000000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x3ff0000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x3ff0000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x0000000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x4008000000000000,\"windowSec\":0x4014000000000000}]],[\"fire\",0x3ff0000000000000],[\"item\",\"p1\",\"i1\",\"offer:pgA:o1\"],[\"dirty\",\"p1\"],[\"item\",\"p2\",\"i1\",\"offer:pgA:o1\"],[\"dirty\",\"p2\"],[\"item\",\"p3\",\"i1\",\"offer:pgA:o1\"],[\"dirty\",\"p3\"],[\"cancel\",0x3ff0000000000000],[\"public\"],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]}]]}"
+  },
+  {
+   "name": "scenario.held-resume",
+   "want": "{\"final\":{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[\"chess_a\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":true,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[[\"p2\",0x3ff0000000000000,false]],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]},\"log\":[[\"arm\"],[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"blocking\",true],[\"pick\",\"p1\",{\"error\":\"BAD_TARGET\"}],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[\"chess_a\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":true,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}],[\"chess\",\"p2\",\"chess_a\",\"offer:pgA:o1\"],[\"dirty\",\"p2\"],[\"public\"],[\"pick\",\"p2\",{\"ok\":true}],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[\"chess_a\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":true,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[[\"p2\",0x3ff0000000000000,false]],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}],[\"pick\",\"p3\",{\"error\":\"BAD_TARGET\"}],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"players\":0x4008000000000000,\"pluginId\":\"pgA\",\"quorum\":\"all\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x0000000000000000,\"name\":\"坏装备\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"diyFor\",\"icon\":\"chess\",\"id\":\"c8\",\"idx\":0x3ff0000000000000,\"name\":\"自选已开\",\"remaining\":0x0000000000000000}]},{\"picked\":true,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x3ff0000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x0000000000000000,\"name\":\"自选槽\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x3ff0000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x4000000000000000,\"windowSec\":0x4014000000000000}]],[\"blocking\",true],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[\"chess_a\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":true,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[[\"p2\",0x3ff0000000000000,false]],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[\"chess_a\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":true,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[[\"p2\",0x3ff0000000000000,false]],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}]]}"
+  },
+  {
+   "name": "scenario.rounds-and-declared",
+   "want": "{\"final\":{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o2\",\"options\":[[\"p1\",[\"c5\",\"c1\"]],[\"p2\",[\"c5\",\"c4\"]],[\"p3\",[\"c4\",\"c9\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]},\"log\":[[\"declared\",\"prep\",0x3ff0000000000000,true],[\"declared\",\"prep\",0x4000000000000000,false],[\"declared\",\"battleCheck\",0x4000000000000000,true],[\"declared\",\"battleCheck\",0x4008000000000000,false],[\"later\",0x3ff0000000000000,0x40b3880000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o2\",\"options\":[[\"p1\",[\"c5\",\"c1\"]],[\"p2\",[\"c5\",\"c4\"]],[\"p3\",[\"c4\",\"c9\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}],[\"open\",\"none\"],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b3880000000000,\"id\":\"o2\",\"options\":[[\"p1\",[\"c5\",\"c1\"]],[\"p2\",[\"c5\",\"c4\"]],[\"p3\",[\"c4\",\"c9\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}]]}"
+  },
+  {
+   "name": "scenario.dispose",
+   "want": "{\"final\":{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]},\"log\":[[\"arm\"],[\"later\",0x3ff0000000000000,0x40a7700000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":true,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40a7700000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}],[\"cancel\",0x3ff0000000000000],[\"dispose\"],[\"state\",{\"players\":[{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]}],[\"blocking\",false],[\"pick\",\"p1\",{\"error\":\"WRONG_PHASE\"}]]}"
+  },
+  {
+   "name": "scenario.multiple-windows",
+   "want": "{\"final\":{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x4014000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x3ff0000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]},\"log\":[[\"later\",0x3ff0000000000000,0x40b7700000000000],[\"public\"],[\"later\",0x4000000000000000,0x40af400000000000],[\"public\"],[\"public\"],[\"open\",\"open\"],[\"views\",[{\"at\":\"prep\",\"deadline\":0x40b7700000000000,\"id\":\"o1\",\"players\":0x4008000000000000,\"pluginId\":\"pgA\",\"quorum\":\"all\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x0000000000000000,\"name\":\"坏装备\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"diyFor\",\"icon\":\"chess\",\"id\":\"c8\",\"idx\":0x3ff0000000000000,\"name\":\"自选已开\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x0000000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"获得 chess_a\",\"icon\":\"chess\",\"id\":\"c6\",\"idx\":0x3ff0000000000000,\"name\":\"干员 chess_a\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":false,\"desc\":\"diy\",\"icon\":\"chess\",\"id\":\"c7\",\"idx\":0x0000000000000000,\"name\":\"自选槽\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x3ff0000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000}]}],\"seq\":0x0000000000000000,\"waiting\":0x4008000000000000,\"windowSec\":0x4018000000000000},{\"at\":\"prep\",\"deadline\":0x40af400000000000,\"id\":\"o2\",\"players\":0x4008000000000000,\"pluginId\":\"pgB\",\"quorum\":\"none\",\"round\":0x3ff0000000000000,\"seats\":[{\"picked\":false,\"playerId\":\"p1\",\"slots\":[{\"available\":true,\"desc\":\"+5\",\"icon\":\"funds\",\"id\":\"c0\",\"idx\":0x0000000000000000,\"name\":\"资金 5\",\"remaining\":0x0000000000000000},{\"available\":false,\"desc\":\"i9\",\"icon\":\"item\",\"id\":\"c9\",\"idx\":0x3ff0000000000000,\"name\":\"坏装备\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p2\",\"slots\":[{\"available\":true,\"desc\":\"+1 免费刷新\",\"icon\":\"refresh\",\"id\":\"c3\",\"idx\":0x0000000000000000,\"name\":\"刷新 1\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"获得 i1\",\"icon\":\"item\",\"id\":\"c5\",\"idx\":0x3ff0000000000000,\"name\":\"装备 i1\",\"remaining\":0x0000000000000000}]},{\"picked\":false,\"playerId\":\"p3\",\"slots\":[{\"available\":true,\"desc\":\"diyFor\",\"icon\":\"chess\",\"id\":\"c8\",\"idx\":0x0000000000000000,\"name\":\"自选已开\",\"remaining\":0x0000000000000000},{\"available\":true,\"desc\":\"+5\",\"icon\":\"funds\",\"id\":\"c0\",\"idx\":0x3ff0000000000000,\"name\":\"资金 5\",\"remaining\":0x0000000000000000}]}],\"seq\":0x3ff0000000000000,\"waiting\":0x4008000000000000,\"windowSec\":0x4010000000000000}]],[\"state\",{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000,0x4000000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b7700000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000},{\"closed\":false,\"deadline\":0x40af400000000000,\"id\":\"o2\",\"options\":[[\"p1\",[\"c0\",\"c9\"]],[\"p2\",[\"c3\",\"c5\"]],[\"p3\",[\"c8\",\"c0\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x3ff0000000000000,\"slots\":0x4000000000000000}]}],[\"pick\",\"p1\",{\"error\":\"BAD_TARGET\"}],[\"pick\",\"p2\",{\"error\":\"WRONG_PHASE\"}],[\"state\",{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000,0x4000000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b7700000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000},{\"closed\":false,\"deadline\":0x40af400000000000,\"id\":\"o2\",\"options\":[[\"p1\",[\"c0\",\"c9\"]],[\"p2\",[\"c3\",\"c5\"]],[\"p3\",[\"c8\",\"c0\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x3ff0000000000000,\"slots\":0x4000000000000000}]}],[\"fire\",0x4000000000000000],[\"funds\",\"p1\",0x4014000000000000,\"offer:pgB:o2\"],[\"dirty\",\"p1\"],[\"dirty\",\"p2\"],[\"chess\",\"p3\",\"chess_diy2\",\"offer:pgB:o2\"],[\"dirty\",\"p3\"],[\"cancel\",0x4000000000000000],[\"public\"],[\"state\",{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x4014000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x3ff0000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[0x3ff0000000000000],\"windows\":[{\"closed\":false,\"deadline\":0x40b7700000000000,\"id\":\"o1\",\"options\":[[\"p1\",[\"c9\",\"c8\"]],[\"p2\",[\"c5\",\"c6\"]],[\"p3\",[\"c7\",\"c5\"]]],\"picks\":[],\"refreshUsed\":[[\"p1\",[0x0000000000000000,0x0000000000000000]],[\"p2\",[0x0000000000000000,0x0000000000000000]],[\"p3\",[0x0000000000000000,0x0000000000000000]]],\"seq\":0x0000000000000000,\"slots\":0x4000000000000000}]}],[\"fire\",0x3ff0000000000000],[\"chess\",\"p1\",\"chess_diy2\",\"offer:pgA:o1\"],[\"dirty\",\"p1\"],[\"item\",\"p2\",\"i1\",\"offer:pgA:o1\"],[\"dirty\",\"p2\"],[\"item\",\"p3\",\"i1\",\"offer:pgA:o1\"],[\"dirty\",\"p3\"],[\"cancel\",0x3ff0000000000000],[\"public\"],[\"state\",{\"players\":[{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x4014000000000000,\"items\":[],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p1\"},{\"chess\":[],\"free\":0x3ff0000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p2\"},{\"chess\":[\"chess_diy2\"],\"free\":0x0000000000000000,\"funds\":0x0000000000000000,\"items\":[\"i1\"],\"layers\":{},\"pending\":0x0000000000000000,\"playerId\":\"p3\"}],\"resume\":false,\"resumeTimer\":false,\"timers\":[],\"windows\":[]}]]}"
+  }
+ ],
+ "probes": {
+  "scenarios": [
+   {
+    "name": "open-basic",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": {
+       "perSlot": 1
+      },
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "blocking"
+     },
+     {
+      "op": "tick",
+      "ms": 5000
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "blocking"
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "picks",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": {
+       "perSlot": 1
+      },
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 1
+     },
+     {
+      "op": "pick",
+      "pid": "p3",
+      "offer": "o1",
+      "idx": 5
+     },
+     {
+      "op": "pick",
+      "pid": "p3",
+      "offer": "o1",
+      "idx": 0,
+      "cardId": "nope"
+     },
+     {
+      "op": "pick",
+      "pid": "p2",
+      "offer": "o1",
+      "idx": 1
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "refresh",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 3,
+      "refresh": {
+       "perSlot": 1
+      },
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "refresh",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "refresh",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "refresh",
+      "pid": "p2",
+      "offer": "o1",
+      "idx": 2
+     },
+     {
+      "op": "refresh",
+      "pid": "p2",
+      "offer": "o1",
+      "idx": 2
+     },
+     {
+      "op": "refresh",
+      "pid": "p3",
+      "offer": "o1",
+      "idx": 1
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "refresh-none",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "refresh",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "quorum-majority",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "majority",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 1,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "blocking"
+     },
+     {
+      "op": "pick",
+      "pid": "p2",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "blocking"
+     },
+     {
+      "op": "pick",
+      "pid": "p3",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "timeout-auto",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1,
+      "bot": true
+     },
+     {
+      "playerId": "p3",
+      "seat": 2,
+      "left": true
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "tick",
+      "ms": 5000
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "timeout-skip",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "skip",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1,
+      "bot": true
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "tick",
+      "ms": 5000
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "unavailable",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 3,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "canGain": [],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "tick",
+      "ms": 5000
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "acquire-fail",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": {
+     "chess": [
+      "chess_a"
+     ]
+    },
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "tick",
+      "ms": 5000
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "held-resume",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "resume"
+     },
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "blocking"
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "pick",
+      "pid": "p2",
+      "offer": "o1",
+      "idx": 1
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "pick",
+      "pid": "p3",
+      "offer": "o1",
+      "idx": 0
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "blocking"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "rounds-and-declared",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": [
+         1
+        ]
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": [
+        1
+       ]
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     },
+     {
+      "pluginId": "pgA",
+      "id": "o2",
+      "rel": "o2",
+      "when": {
+       "at": [
+        "battleCheck"
+       ],
+       "rounds": {
+        "kind": "every",
+        "every": 2
+       }
+      },
+      "rounds": {
+       "kind": "every",
+       "every": 2
+      },
+      "windowSec": 5,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "declared",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "declared",
+      "at": "prep",
+      "round": 2
+     },
+     {
+      "op": "declared",
+      "at": "battleCheck",
+      "round": 2
+     },
+     {
+      "op": "declared",
+      "at": "battleCheck",
+      "round": 3
+     },
+     {
+      "op": "open",
+      "at": "battleCheck",
+      "round": 2
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 2
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "dispose",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 3,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "resume"
+     },
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "dispose"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "blocking"
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 0
+     }
+    ],
+    "seed": 12345
+   },
+   {
+    "name": "multiple-windows",
+    "offers": [
+     {
+      "pluginId": "pgA",
+      "id": "o1",
+      "rel": "o1",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 6,
+      "quorum": "all",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     },
+     {
+      "pluginId": "pgB",
+      "id": "o2",
+      "rel": "o2",
+      "when": {
+       "at": [
+        "prep"
+       ],
+       "rounds": {
+        "kind": "list",
+        "rounds": []
+       }
+      },
+      "rounds": {
+       "kind": "list",
+       "rounds": []
+      },
+      "windowSec": 4,
+      "quorum": "none",
+      "onTimeout": "auto",
+      "defer": [],
+      "slots": 2,
+      "refresh": null,
+      "shared": null,
+      "options": {
+       "source": "cards.json"
+      },
+      "cards": [
+       {
+        "id": "c0",
+        "name": "资金 5",
+        "desc": "+5",
+        "icon": "funds",
+        "effect": {
+         "funds": 5
+        }
+       },
+       {
+        "id": "c1",
+        "name": "资金 7",
+        "desc": "+7",
+        "icon": "funds",
+        "effect": {
+         "funds": 7
+        }
+       },
+       {
+        "id": "c2",
+        "name": "延迟 3",
+        "desc": "+3 下回合",
+        "icon": "funds",
+        "effect": {
+         "pendingFunds": 3
+        }
+       },
+       {
+        "id": "c3",
+        "name": "刷新 1",
+        "desc": "+1 免费刷新",
+        "icon": "refresh",
+        "effect": {
+         "freeRefresh": 1
+        }
+       },
+       {
+        "id": "c4",
+        "name": "盟约 2",
+        "desc": "+2 层",
+        "icon": "layers",
+        "effect": {
+         "layers": {
+          "bond": "yanShip",
+          "count": 2
+         }
+        }
+       },
+       {
+        "id": "c5",
+        "name": "装备 i1",
+        "desc": "获得 i1",
+        "icon": "item",
+        "effect": {
+         "item": "i1"
+        }
+       },
+       {
+        "id": "c6",
+        "name": "干员 chess_a",
+        "desc": "获得 chess_a",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_a"
+        }
+       },
+       {
+        "id": "c7",
+        "name": "自选槽",
+        "desc": "diy",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy"
+        }
+       },
+       {
+        "id": "c8",
+        "name": "自选已开",
+        "desc": "diyFor",
+        "icon": "chess",
+        "effect": {
+         "chess": "chess_diy2"
+        }
+       },
+       {
+        "id": "c9",
+        "name": "坏装备",
+        "desc": "i9",
+        "icon": "item",
+        "effect": {
+         "item": "i9"
+        }
+       }
+      ]
+     }
+    ],
+    "players": [
+     {
+      "playerId": "p1",
+      "seat": 0
+     },
+     {
+      "playerId": "p2",
+      "seat": 1
+     },
+     {
+      "playerId": "p3",
+      "seat": 2
+     }
+    ],
+    "failAcquire": null,
+    "ops": [
+     {
+      "op": "open",
+      "at": "prep",
+      "round": 1
+     },
+     {
+      "op": "view"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "pick",
+      "pid": "p1",
+      "offer": "o1",
+      "idx": 0,
+      "identity": {
+       "pluginId": "pgA",
+       "seq": 0
+      }
+     },
+     {
+      "op": "pick",
+      "pid": "p2",
+      "offer": "o1",
+      "idx": 1,
+      "identity": {
+       "pluginId": "pgB",
+       "seq": 0
+      }
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "tick",
+      "ms": 4000
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "state"
+     },
+     {
+      "op": "tick",
+      "ms": 2000
+     },
+     {
+      "op": "fire"
+     },
+     {
+      "op": "state"
+     }
+    ],
+    "seed": 12345
+   }
+  ]
+ }
+}

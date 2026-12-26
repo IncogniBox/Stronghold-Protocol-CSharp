@@ -1,0 +1,814 @@
+{
+ "items": [
+  {
+   "name": "run.0",
+   "want": "{\"ev\":{\"income\":0x401c000000000000},\"keys\":[\"onBattleResult\",\"onBuy\",\"onIncome\",\"onLevelUp\",\"onMerge\",\"onRefresh\",\"onRoundStart\",\"onSold\"],\"log\":[[\"funds\",0x4008000000000000],[\"layers\",\"yanShip\",0x4000000000000000,\"plugin:fx\"],[\"item\",\"chess_item_1_01_e_a\",\"plugin:fx\"],[\"layers\",\"yanShip\",0x4008000000000000,\"plugin:fx\"],[\"funds\",0xc000000000000000],[\"layers\",\"sargonShip\",0x4010000000000000,\"plugin:fx\"]]}"
+  },
+  {
+   "name": "run.1",
+   "want": "{\"ev\":{},\"keys\":[\"onBattleResult\",\"onBuy\",\"onIncome\",\"onLevelUp\",\"onMerge\",\"onRefresh\",\"onRoundStart\",\"onSold\"],\"log\":[[\"funds\",0x4008000000000000],[\"layers\",\"yanShip\",0x4000000000000000,\"plugin:fx\"],[\"item\",\"chess_item_1_01_e_a\",\"plugin:fx\"],[\"funds\",0x3ff0000000000000],[\"funds\",0xc000000000000000],[\"layers\",\"sargonShip\",0x4010000000000000,\"plugin:fx\"]]}"
+  },
+  {
+   "name": "run.2",
+   "want": "{\"ev\":{\"income\":0x401c000000000000},\"keys\":[\"onBattleResult\",\"onBuy\",\"onIncome\",\"onLevelUp\",\"onMerge\",\"onRefresh\",\"onRoundStart\",\"onSold\"],\"log\":[]}"
+  },
+  {
+   "name": "run.3",
+   "want": "{\"ev\":{\"income\":0x4014000000000000},\"keys\":[\"onIncome\",\"onRoundStart\"],\"log\":[]}"
+  },
+  {
+   "name": "run.4",
+   "want": "{\"ev\":{\"income\":0x4014000000000000},\"keys\":[\"onIncome\",\"onRoundStart\"],\"log\":[[\"funds\",0x4018000000000000],[\"item\",\"chess_item_1_01_e_a\",\"plugin:fx\"]]}"
+  },
+  {
+   "name": "run.5",
+   "want": "{\"ev\":{\"income\":0x4014000000000000},\"keys\":[\"onIncome\",\"onRoundStart\"],\"log\":[]}"
+  },
+  {
+   "name": "run.6",
+   "want": "{\"error\":{\"code\":\"PLUGIN_DSL_VERSION\",\"message\":\"PLUGIN_DSL_VERSION dsl: PLUGIN_DSL_VERSION dsl: 只接受 dsl 版本 1\"}}"
+  },
+  {
+   "name": "run.7",
+   "want": "{\"error\":{\"code\":\"PLUGIN_DSL_TRIGGER\",\"message\":\"PLUGIN_DSL_TRIGGER meta.on[0].when: PLUGIN_DSL_TRIGGER meta.on[0].when: 未知备战触发器 bogus\"}}"
+  },
+  {
+   "name": "run.8",
+   "want": "{\"error\":{\"code\":\"PLUGIN_DSL_META\",\"message\":\"PLUGIN_DSL_META meta: 备战规格需要 meta.on\"}}"
+  },
+  {
+   "name": "run.9",
+   "want": "{\"ev\":{},\"keys\":[\"onRoundStart\"],\"log\":[]}"
+  },
+  {
+   "name": "run.10",
+   "want": "{\"error\":{\"code\":\"PLUGIN_DSL_PLUGIN_ID\",\"message\":\"PLUGIN_DSL_PLUGIN_ID pluginId: 规格里的 pluginId 与宿主不一致，不能用来占用别的插件的预算\"}}"
+  },
+  {
+   "name": "run.11",
+   "want": "{\"error\":{\"code\":\"PLUGIN_DSL_META\",\"message\":\"PLUGIN_DSL_META meta.key: PLUGIN_DSL_META meta.key: 插件键只接受 effect:<插件 id>:<本地名>\"}}"
+  },
+  {
+   "name": "register.0",
+   "want": "{\"registered\":[[\"effect:fx:m1\",[\"onBattleResult\",\"onBuy\",\"onIncome\",\"onLevelUp\",\"onMerge\",\"onRefresh\",\"onRoundStart\",\"onSold\"]]]}"
+  },
+  {
+   "name": "register.1",
+   "want": "{\"registered\":[[\"effect:fx:m2\",[\"onIncome\",\"onRoundStart\"]]]}"
+  },
+  {
+   "name": "register.2",
+   "want": "{\"error\":{\"code\":\"PLUGIN_DSL_META\",\"message\":\"PLUGIN_DSL_META meta.key: PLUGIN_DSL_META meta.key: 插件键只接受 effect:<插件 id>:<本地名>\"},\"registered\":[]}"
+  },
+  {
+   "name": "register.3",
+   "want": "{\"registered\":[[\"effect:fx:m\",[\"onRoundStart\"]]]}"
+  },
+  {
+   "name": "hooks",
+   "want": "[\"onRoundStart\",\"onIncome\",\"onBuy\",\"onSold\",\"onRefresh\",\"onMerge\",\"onLevelUp\",\"onBattleResult\"]"
+  }
+ ],
+ "probes": {
+  "specs": [
+   {
+    "dsl": 1,
+    "pluginId": "fx",
+    "budget": 10,
+    "meta": {
+     "key": "effect:fx:m1",
+     "on": [
+      {
+       "when": "roundStart",
+       "do": [
+        {
+         "funds": {
+          "amount": 3
+         }
+        },
+        {
+         "layers": {
+          "bond": "yanShip",
+          "amount": 2
+         }
+        },
+        {
+         "gainItem": {
+          "item": "chess_item_1_01_e_a"
+         }
+        }
+       ]
+      },
+      {
+       "when": "income",
+       "if": {
+        "round": 5
+       },
+       "do": [
+        {
+         "funds": {
+          "amount": 7,
+          "setIncome": true
+         }
+        }
+       ]
+      },
+      {
+       "when": "roundStart",
+       "if": {
+        "round": 3
+       },
+       "do": [
+        {
+         "funds": {
+          "amount": 1
+         }
+        }
+       ]
+      },
+      {
+       "when": "buy",
+       "if": {
+        "bondActive": {
+         "id": "yanShip",
+         "tier": 2
+        }
+       },
+       "do": [
+        {
+         "layers": {
+          "bond": "yanShip",
+          "amount": {
+           "add": [
+            1,
+            2
+           ]
+          }
+         }
+        }
+       ]
+      },
+      {
+       "when": "sell",
+       "if": {
+        "chance": 1
+       },
+       "do": [
+        {
+         "funds": {
+          "amount": -2
+         }
+        }
+       ]
+      },
+      {
+       "when": "refresh",
+       "if": {
+        "chance": 0
+       },
+       "do": [
+        {
+         "funds": {
+          "amount": 9
+         }
+        }
+       ]
+      },
+      {
+       "when": "merge",
+       "do": []
+      },
+      {
+       "when": "levelUp",
+       "do": [
+        {
+         "gainItem": {
+          "item": ""
+         }
+        },
+        {
+         "layers": {
+          "bond": "yanShip",
+          "amount": 0
+         }
+        }
+       ]
+      },
+      {
+       "when": "battleResult",
+       "do": [
+        {
+         "layers": {
+          "bond": "sargonShip",
+          "amount": 4
+         }
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "dsl": 1,
+    "pluginId": "fx",
+    "meta": {
+     "key": "effect:fx:m2",
+     "on": [
+      {
+       "when": "roundStart",
+       "if": {
+        "bondActive": "sargonShip"
+       },
+       "do": [
+        {
+         "funds": {
+          "amount": {
+           "mul": [
+            2,
+            3
+           ]
+          }
+         }
+        },
+        {
+         "gainItem": {
+          "item": "chess_item_1_01_e_a"
+         }
+        }
+       ]
+      },
+      {
+       "when": "roundStart",
+       "if": {
+        "bondActive": {
+         "id": "lateranoShip",
+         "tier": 9
+        }
+       },
+       "do": [
+        {
+         "funds": {
+          "amount": 50
+         }
+        }
+       ]
+      },
+      {
+       "when": "income",
+       "do": [
+        {
+         "funds": {
+          "amount": 5,
+          "setIncome": true
+         }
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "dsl": 2,
+    "pluginId": "fx",
+    "meta": {
+     "key": "effect:fx:m",
+     "on": []
+    }
+   },
+   {
+    "dsl": 1,
+    "pluginId": "fx",
+    "meta": {
+     "key": "effect:fx:m",
+     "on": [
+      {
+       "when": "bogus",
+       "do": []
+      }
+     ]
+    }
+   },
+   {
+    "dsl": 1,
+    "pluginId": "fx"
+   },
+   {
+    "dsl": 1,
+    "meta": {
+     "key": "effect:fx:m",
+     "on": [
+      {
+       "when": "roundStart",
+       "do": []
+      }
+     ]
+    }
+   },
+   {
+    "dsl": 1,
+    "pluginId": "bar",
+    "meta": {
+     "key": "effect:fx:m",
+     "on": [
+      {
+       "when": "roundStart",
+       "do": []
+      }
+     ]
+    }
+   },
+   {
+    "dsl": 1,
+    "pluginId": "fx",
+    "meta": {
+     "key": "band:fx:m",
+     "on": [
+      {
+       "when": "roundStart",
+       "do": []
+      }
+     ]
+    }
+   }
+  ],
+  "cases": [
+   {
+    "spec": 0,
+    "ctx": {
+     "round": 5,
+     "seed": 7,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 3
+      },
+      "sargonShip": {
+       "active": false,
+       "tier": 1
+      }
+     },
+     "bondActive": {
+      "yanShip": true,
+      "sargonShip": false
+     },
+     "has": {
+      "rng": true,
+      "bond": true,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 0,
+    "ctx": {
+     "round": 3,
+     "seed": 11,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 1
+      },
+      "sargonShip": {
+       "active": true,
+       "tier": 2
+      }
+     },
+     "bondActive": {},
+     "has": {
+      "rng": true,
+      "bond": false,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 0,
+    "ctx": {
+     "round": 5,
+     "seed": 1,
+     "bonds": {},
+     "bondActive": {},
+     "has": {
+      "rng": false,
+      "bond": false,
+      "bonds": false,
+      "bondActive": false,
+      "addFunds": false,
+      "addLayers": false,
+      "grantItem": false
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 1,
+    "ctx": {
+     "round": 5,
+     "seed": 7,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 3
+      },
+      "sargonShip": {
+       "active": false,
+       "tier": 1
+      }
+     },
+     "bondActive": {
+      "yanShip": true,
+      "sargonShip": false
+     },
+     "has": {
+      "rng": true,
+      "bond": true,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 1,
+    "ctx": {
+     "round": 3,
+     "seed": 11,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 1
+      },
+      "sargonShip": {
+       "active": true,
+       "tier": 2
+      }
+     },
+     "bondActive": {},
+     "has": {
+      "rng": true,
+      "bond": false,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 1,
+    "ctx": {
+     "round": 5,
+     "seed": 1,
+     "bonds": {},
+     "bondActive": {},
+     "has": {
+      "rng": false,
+      "bond": false,
+      "bonds": false,
+      "bondActive": false,
+      "addFunds": false,
+      "addLayers": false,
+      "grantItem": false
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 2,
+    "ctx": {
+     "round": 5,
+     "seed": 7,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 3
+      },
+      "sargonShip": {
+       "active": false,
+       "tier": 1
+      }
+     },
+     "bondActive": {
+      "yanShip": true,
+      "sargonShip": false
+     },
+     "has": {
+      "rng": true,
+      "bond": true,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 3,
+    "ctx": {
+     "round": 5,
+     "seed": 7,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 3
+      },
+      "sargonShip": {
+       "active": false,
+       "tier": 1
+      }
+     },
+     "bondActive": {
+      "yanShip": true,
+      "sargonShip": false
+     },
+     "has": {
+      "rng": true,
+      "bond": true,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 4,
+    "ctx": {
+     "round": 5,
+     "seed": 7,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 3
+      },
+      "sargonShip": {
+       "active": false,
+       "tier": 1
+      }
+     },
+     "bondActive": {
+      "yanShip": true,
+      "sargonShip": false
+     },
+     "has": {
+      "rng": true,
+      "bond": true,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 5,
+    "ctx": {
+     "round": 5,
+     "seed": 7,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 3
+      },
+      "sargonShip": {
+       "active": false,
+       "tier": 1
+      }
+     },
+     "bondActive": {
+      "yanShip": true,
+      "sargonShip": false
+     },
+     "has": {
+      "rng": true,
+      "bond": true,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 6,
+    "ctx": {
+     "round": 5,
+     "seed": 7,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 3
+      },
+      "sargonShip": {
+       "active": false,
+       "tier": 1
+      }
+     },
+     "bondActive": {
+      "yanShip": true,
+      "sargonShip": false
+     },
+     "has": {
+      "rng": true,
+      "bond": true,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   },
+   {
+    "spec": 7,
+    "ctx": {
+     "round": 5,
+     "seed": 7,
+     "bonds": {
+      "yanShip": {
+       "active": true,
+       "tier": 3
+      },
+      "sargonShip": {
+       "active": false,
+       "tier": 1
+      }
+     },
+     "bondActive": {
+      "yanShip": true,
+      "sargonShip": false
+     },
+     "has": {
+      "rng": true,
+      "bond": true,
+      "bonds": true,
+      "bondActive": true,
+      "addFunds": true,
+      "addLayers": true,
+      "grantItem": true
+     }
+    },
+    "hooks": [
+     "onRoundStart",
+     "onIncome",
+     "onBuy",
+     "onSold",
+     "onRefresh",
+     "onMerge",
+     "onLevelUp",
+     "onBattleResult"
+    ]
+   }
+  ],
+  "registerCases": [
+   {
+    "spec": 0,
+    "opts": {
+     "pluginId": "fx"
+    }
+   },
+   {
+    "spec": 1,
+    "opts": {
+     "pluginId": "fx"
+    }
+   },
+   {
+    "spec": 7,
+    "opts": {
+     "pluginId": "fx"
+    }
+   },
+   {
+    "spec": 5,
+    "opts": {
+     "pluginId": "fx"
+    }
+   }
+  ],
+  "itemId": "chess_item_1_01_e_a"
+ }
+}

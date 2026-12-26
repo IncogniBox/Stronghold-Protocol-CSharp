@@ -1,0 +1,80 @@
+{
+ "items": [
+  {
+   "name": "runner.instant",
+   "want": "{\"doneLog\":{\"crashes\":0x0000000000000000,\"done\":true,\"live\":[false],\"stopped\":false,\"ticks\":0x4014000000000000,\"time\":0x3fc5555555555555},\"drained\":0x4000000000000000,\"log\":[[\"markPublic\"]],\"sum\":{\"crashes\":0x0000000000000000,\"done\":true,\"live\":[false],\"stopped\":false,\"ticks\":0x4014000000000000,\"time\":0x3fc5555555555555}}"
+  },
+  {
+   "name": "runner.pump",
+   "want": "{\"afterFirst\":{\"crashes\":0x0000000000000000,\"done\":false,\"live\":[true,true],\"stopped\":false,\"ticks\":0x4008000000000000,\"time\":0x3fb999999999999a},\"afterPause\":{\"crashes\":0x0000000000000000,\"done\":false,\"live\":[true,true],\"stopped\":false,\"ticks\":0x4008000000000000,\"time\":0x3fb999999999999a},\"afterResume\":{\"crashes\":0x0000000000000000,\"done\":false,\"live\":[true,true],\"stopped\":false,\"ticks\":0x4018000000000000,\"time\":0x3fc999999999999a},\"log\":[]}"
+  },
+  {
+   "name": "runner.crash",
+   "want": "{\"dead\":false,\"log\":[[\"reportError\",\"field f1 step\",\"boom\"],[\"markPublic\"],[\"markPublic\"],[\"clearInterval\",\"i1\"],[\"onDone\"]],\"result\":{\"perPlayer\":{\"p0\":{\"killed\":0x4000000000000000,\"total\":0x4024000000000000}},\"time\":0x3fa1111111111111},\"sum\":{\"crashes\":0x3ff0000000000000,\"done\":true,\"live\":[false],\"stopped\":false,\"ticks\":0x4000000000000000,\"time\":0x3fb1111111111111}}"
+  },
+  {
+   "name": "runner.emit",
+   "want": "{\"drained\":0x3ff0000000000000,\"log\":[[\"send\",\"p0\",\"b.snap\",\"f1\"]],\"sum\":{\"crashes\":0x0000000000000000,\"done\":false,\"live\":[true],\"stopped\":false,\"ticks\":0x4008000000000000,\"time\":0x3fb999999999999a}}"
+  },
+  {
+   "name": "runner.dead",
+   "want": "{\"done\":0x3ff0000000000000,\"log\":[]}"
+  },
+  {
+   "name": "pacer.pump",
+   "want": "{\"done\":false,\"log\":[],\"steps\":0x4008000000000000,\"ticks\":0x4008000000000000}"
+  },
+  {
+   "name": "pacer.skip",
+   "want": "{\"done\":true,\"doneLog\":[[\"done\",\"b1\"]],\"entries\":0x0000000000000000,\"log\":[[\"clearInterval\",\"i1\"]],\"steps\":0x4034000000000000,\"ticks\":0x4034000000000000}"
+  },
+  {
+   "name": "pacer.budget",
+   "want": "{\"after\":{\"skipTicks\":0x4040800000000000,\"skipped\":0x4014000000000000,\"steps\":0x4014000000000000},\"armed\":{\"budget\":0x4000000000000000,\"skipTicks\":0x403e000000000000,\"skipped\":0x0000000000000000},\"log\":[[\"onTick\"]]}"
+  },
+  {
+   "name": "pacer.remove",
+   "want": "{\"entries\":0x0000000000000000,\"log\":[[\"clearInterval\",\"i1\"]]}"
+  },
+  {
+   "name": "pacer.stop",
+   "want": "{\"entries\":0x0000000000000000,\"log\":[[\"clearInterval\",\"i1\"],[\"clearInterval\",\"i2\"]],\"stopped\":true}"
+  },
+  {
+   "name": "pacer.crash",
+   "want": "{\"done\":true,\"finished\":true,\"log\":[[\"reportError\",\"pacer skip\",\"boom\"],[\"clearInterval\",\"i1\"],[\"done\",\"b1\"]],\"steps\":0x4008000000000000}"
+  }
+ ],
+ "probes": [
+  {
+   "name": "runner.instant"
+  },
+  {
+   "name": "runner.pump"
+  },
+  {
+   "name": "runner.crash"
+  },
+  {
+   "name": "runner.emit"
+  },
+  {
+   "name": "runner.dead"
+  },
+  {
+   "name": "pacer.pump"
+  },
+  {
+   "name": "pacer.skip"
+  },
+  {
+   "name": "pacer.budget"
+  },
+  {
+   "name": "pacer.stop"
+  },
+  {
+   "name": "pacer.crash"
+  }
+ ]
+}

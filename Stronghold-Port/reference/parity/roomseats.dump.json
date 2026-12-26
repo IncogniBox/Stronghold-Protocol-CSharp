@@ -1,0 +1,156 @@
+{
+ "checks": [
+  {
+   "name": "roomseats",
+   "spec": {
+    "rooms": [
+     null,
+     {},
+     {
+      "mode": "solo"
+     },
+     {
+      "mode": "solo",
+      "seats": [
+       {
+        "playerId": "p"
+       }
+      ]
+     },
+     {
+      "mode": "coop",
+      "seats": [
+       {
+        "playerId": "p1"
+       },
+       null,
+       {
+        "playerId": "p2",
+        "seat": 9
+       }
+      ]
+     },
+     {
+      "mode": "coop",
+      "seatCap": 6,
+      "seats": [
+       {
+        "playerId": "a"
+       },
+       {
+        "playerId": "b"
+       }
+      ]
+     },
+     {
+      "mode": "coop",
+      "seatCap": 0
+     },
+     {
+      "mode": "coop",
+      "seatCap": -3
+     },
+     {
+      "mode": "coop",
+      "seatCap": 1.5
+     },
+     {
+      "mode": "coop",
+      "seatCap": 1000000000
+     },
+     {
+      "mode": "coop",
+      "seatCap": 2,
+      "seats": "x"
+     },
+     {
+      "mode": "coop",
+      "seatCap": 3,
+      "seats": [
+       5,
+       "x",
+       [],
+       {
+        "seat": 2.5
+       }
+      ]
+     },
+     {
+      "mode": "coop",
+      "seatCap": 4,
+      "seats": [
+       {
+        "seat": 1
+       },
+       {
+        "seat": "2"
+       },
+       {
+        "seat": 0
+       }
+      ]
+     }
+    ],
+    "myIds": [
+     "p1",
+     null,
+     "zz"
+    ],
+    "ai": [
+     [
+      null,
+      "p1"
+     ],
+     [
+      {},
+      "p1"
+     ],
+     [
+      {
+       "mode": "solo"
+      },
+      "p1"
+     ],
+     [
+      {
+       "mode": "coop"
+      },
+      "p1"
+     ],
+     [
+      {
+       "mode": "coop",
+       "aiPicksLast": true,
+       "hostId": "p1"
+      },
+      "p1"
+     ],
+     [
+      {
+       "mode": "coop",
+       "aiPicksLast": true,
+       "hostId": "p1"
+      },
+      "p2"
+     ],
+     [
+      {
+       "mode": "coop",
+       "aiPicksLast": 1,
+       "hostId": null
+      },
+      "p1"
+     ],
+     [
+      {
+       "mode": "coop",
+       "aiPicksLast": true
+      },
+      "p1"
+     ]
+    ]
+   },
+   "out": "{\"ai\":[null,{\"editable\":false,\"on\":false},null,{\"editable\":false,\"on\":false},{\"editable\":true,\"on\":true},{\"editable\":false,\"on\":true},{\"editable\":false,\"on\":false},{\"editable\":false,\"on\":true}],\"maxSeats\":0x4010000000000000,\"seats\":[[null,null,null,null],[null,null,null,null],[null],[{\"playerId\":\"p\",\"seat\":0x0000000000000000}],[{\"playerId\":\"p1\",\"seat\":0x0000000000000000},null,{\"playerId\":\"p2\",\"seat\":0x4022000000000000},null],[{\"playerId\":\"a\",\"seat\":0x0000000000000000},{\"playerId\":\"b\",\"seat\":0x3ff0000000000000},null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,null,null],[null,null,{\"seat\":0x4000000000000000},{\"seat\":0x4008000000000000}],[{\"seat\":0x3ff0000000000000},{\"seat\":0x3ff0000000000000},{\"seat\":0x0000000000000000},null]]}"
+  }
+ ]
+}

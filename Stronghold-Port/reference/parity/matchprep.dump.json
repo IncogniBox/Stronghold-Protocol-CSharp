@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "name": "ready.0",
+   "want": "{\"log\":[[\"markPublic\"],[\"later\",0x0000000000000000],[\"cancelRehearsal\"],[\"setDeadline\",0x0000000000000000],[\"resolveTemp\",\"p0\"],[\"resolveTemp\",\"p1\"],[\"onPrepEnd\",\"p0\",0x4010000000000000],[\"onPrepEnd\",\"p1\",0x4010000000000000],[\"endPrep\",\"p0\"],[\"endPrep\",\"p1\"],[\"startCombat\"]],\"queued\":false,\"ready\":[[\"p0\",true],[\"p1\",true]]}"
+  },
+  {
+   "name": "ready.1",
+   "want": "{\"log\":[[\"markPublic\"],[\"later\",0x0000000000000000]],\"queued\":true,\"ready\":[[\"p0\",true],[\"p1\",true]]}"
+  },
+  {
+   "name": "ready.2",
+   "want": "{\"log\":[[\"markPublic\"]],\"queued\":false,\"ready\":[[\"p0\",true],[\"p1\",false]]}"
+  },
+  {
+   "name": "ready.3",
+   "want": "{\"log\":[[\"markPublic\"]],\"queued\":false,\"ready\":[]}"
+  },
+  {
+   "name": "ready.4",
+   "want": "{\"log\":[[\"markPublic\"]],\"queued\":false,\"ready\":[[\"p0\",true]]}"
+  },
+  {
+   "name": "ready.5",
+   "want": "{\"log\":[[\"markPublic\"]],\"queued\":true,\"ready\":[[\"p0\",true]]}"
+  },
+  {
+   "name": "ready.6",
+   "want": "{\"log\":[[\"markPublic\"],[\"later\",0x0000000000000000]],\"queued\":false,\"ready\":[[\"p0\",true],[\"p1\",false]]}"
+  },
+  {
+   "name": "deadline.0",
+   "want": "{\"log\":[[\"autoPickCommands\",\"p1\"],[\"autoPick\",\"p1\",\"random\"],[\"resolveTemp\",\"p1\"],[\"dirty\",\"p1\"],[\"cancelRehearsal\"],[\"setDeadline\",0x0000000000000000],[\"resolveTemp\",\"p0\"],[\"resolveTemp\",\"p1\"],[\"onPrepEnd\",\"p0\",0x4010000000000000],[\"onPrepEnd\",\"p1\",0x4010000000000000],[\"endPrep\",\"p0\"],[\"endPrep\",\"p1\"],[\"startCombat\"]],\"ready\":[[\"p0\",true],[\"p1\",true]]}"
+  },
+  {
+   "name": "deadline.1",
+   "want": "{\"log\":[[\"autoPickCommands\",\"p0\"],[\"autoPick\",\"p0\",\"random\"],[\"resolveTemp\",\"p0\"],[\"dirty\",\"p0\"],[\"cancelRehearsal\"],[\"setDeadline\",0x0000000000000000],[\"resolveTemp\",\"p0\"],[\"onPrepEnd\",\"p0\",0x4010000000000000],[\"endPrep\",\"p0\"],[\"startCombat\"]],\"ready\":[[\"p0\",true]]}"
+  },
+  {
+   "name": "deadline.2",
+   "want": "{\"log\":[],\"ready\":[[\"p0\",false]]}"
+  },
+  {
+   "name": "end.0",
+   "want": "{\"hiddenLayerSum\":0x401c000000000000,\"log\":[[\"cancelRehearsal\"],[\"setDeadline\",0x0000000000000000],[\"resolveTemp\",\"p0\"],[\"resolveTemp\",\"p1\"],[\"onPrepEnd\",\"p0\",0x402c000000000000],[\"onPrepEnd\",\"p1\",0x402c000000000000],[\"endPrep\",\"p0\"],[\"endPrep\",\"p1\"],[\"startFinalAssault\",false]]}"
+  },
+  {
+   "name": "end.1",
+   "want": "{\"hiddenLayerSum\":0x0000000000000000,\"log\":[[\"cancelRehearsal\"],[\"setDeadline\",0x0000000000000000],[\"resolveTemp\",\"p0\"],[\"onPrepEnd\",\"p0\",0x4014000000000000],[\"endPrep\",\"p0\"],[\"startCombat\"]]}"
+  },
+  {
+   "name": "end.2",
+   "want": "{\"hiddenLayerSum\":0x0000000000000000,\"log\":[[\"cancelRehearsal\"],[\"setDeadline\",0x0000000000000000],[\"resolveTemp\",\"p0\"],[\"onPrepEnd\",\"p0\",0x4018000000000000],[\"endPrep\",\"p0\"],[\"startFinalAssault\",true]]}"
+  },
+  {
+   "name": "end.3",
+   "want": "{\"hiddenLayerSum\":0x0000000000000000,\"log\":[[\"cancelRehearsal\"],[\"setDeadline\",0x0000000000000000],[\"resolveTemp\",\"p0\"],[\"resolveTemp\",\"p1\"],[\"onPrepEnd\",\"p0\",0x4010000000000000],[\"onPrepEnd\",\"p1\",0x4010000000000000],[\"endPrep\",\"p0\"],[\"endPrep\",\"p1\"],[\"startCombat\"]]}"
+  },
+  {
+   "name": "end.4",
+   "want": "{\"hiddenLayerSum\":0x0000000000000000,\"log\":[]}"
+  },
+  {
+   "name": "enter.0",
+   "want": "{\"log\":[[\"itemMerges\",\"p0\"],[\"recompute\",\"p0\"],[\"onPrepStart\",\"p0\",0x4010000000000000],[\"recompute\",\"p0\"],[\"itemMerges\",\"p1\"],[\"recompute\",\"p1\"],[\"onPrepStart\",\"p1\",0x4010000000000000],[\"recompute\",\"p1\"],[\"itemMerges\",\"p2\"],[\"recompute\",\"p2\"],[\"onPrepStart\",\"p2\",0x4010000000000000],[\"recompute\",\"p2\"],[\"setDeadline\",0x403e000000000000],[\"scheduleBotPrep\",\"p1\",0x0000000000000000],[\"scheduleBotPrep\",\"p2\",0x3ff0000000000000],[\"markPublic\"]],\"phase\":\"PREP\",\"ready\":[[\"p0\",false],[\"p1\",false],[\"p2\",false]],\"sp\":null}"
+  },
+  {
+   "name": "enter.1",
+   "want": "{\"log\":[[\"setDeadline\",null],[\"markPublic\"]],\"phase\":\"PREP\",\"ready\":[],\"sp\":null}"
+  }
+ ],
+ "probes": {
+  "seconds": [],
+  "ready": [
+   {
+    "phase": "PREP",
+    "alive": [
+     {
+      "id": "p0",
+      "ready": true
+     },
+     {
+      "id": "p1",
+      "ready": true
+     }
+    ],
+    "run": "now"
+   },
+   {
+    "phase": "PREP",
+    "alive": [
+     {
+      "id": "p0",
+      "ready": true
+     },
+     {
+      "id": "p1",
+      "ready": true
+     }
+    ],
+    "run": "never"
+   },
+   {
+    "phase": "PREP",
+    "alive": [
+     {
+      "id": "p0",
+      "ready": true
+     },
+     {
+      "id": "p1",
+      "ready": false
+     }
+    ],
+    "run": "now"
+   },
+   {
+    "phase": "PREP",
+    "alive": [],
+    "run": "now"
+   },
+   {
+    "phase": "COMBAT",
+    "alive": [
+     {
+      "id": "p0",
+      "ready": true
+     }
+    ],
+    "run": "now"
+   },
+   {
+    "phase": "PREP",
+    "queued": true,
+    "alive": [
+     {
+      "id": "p0",
+      "ready": true
+     }
+    ],
+    "run": "now"
+   },
+   {
+    "phase": "PREP",
+    "alive": [
+     {
+      "id": "p0",
+      "ready": true
+     },
+     {
+      "id": "p1",
+      "ready": true
+     }
+    ],
+    "run": "afterUnready"
+   }
+  ],
+  "maybe": [],
+  "deadline": [
+   {
+    "phase": "PREP",
+    "alive": [
+     {
+      "id": "p0",
+      "ready": true
+     },
+     {
+      "id": "p1",
+      "ready": false
+     }
+    ]
+   },
+   {
+    "phase": "PREP",
+    "alive": [
+     {
+      "id": "p0",
+      "ready": false
+     }
+    ]
+   },
+   {
+    "phase": "COMBAT",
+    "alive": [
+     {
+      "id": "p0",
+      "ready": false
+     }
+    ]
+   }
+  ],
+  "end": [
+   {
+    "phase": "PREP",
+    "round": 14,
+    "bossRound": 14,
+    "alive": [
+     {
+      "id": "p0",
+      "activated": 3
+     },
+     {
+      "id": "p1",
+      "activated": 4
+     }
+    ]
+   },
+   {
+    "phase": "PREP",
+    "round": 5,
+    "devBossRound": 5,
+    "alive": [
+     {
+      "id": "p0",
+      "activated": 2
+     }
+    ]
+   },
+   {
+    "phase": "PREP",
+    "round": 6,
+    "hiddenRound": 6,
+    "alive": [
+     {
+      "id": "p0",
+      "activated": 1
+     }
+    ]
+   },
+   {
+    "phase": "PREP",
+    "round": 4,
+    "alive": [
+     {
+      "id": "p0"
+     },
+     {
+      "id": "p1"
+     }
+    ]
+   },
+   {
+    "phase": "COMBAT",
+    "round": 4,
+    "alive": [
+     {
+      "id": "p0"
+     }
+    ]
+   }
+  ],
+  "enter": [
+   {
+    "phase": "COMBAT",
+    "sp": {
+     "stale": 1
+    },
+    "declared": 30,
+    "run": "now",
+    "alive": [
+     {
+      "id": "p0",
+      "ready": true
+     },
+     {
+      "id": "p1",
+      "bot": true
+     },
+     {
+      "id": "p2",
+      "bot": true,
+      "ready": true
+     }
+    ]
+   },
+   {
+    "phase": "COMBAT",
+    "declared": null,
+    "fallback": true,
+    "timer": 25,
+    "run": "now",
+    "alive": []
+   }
+  ]
+ }
+}

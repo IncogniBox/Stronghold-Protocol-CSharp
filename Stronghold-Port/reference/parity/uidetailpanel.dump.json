@@ -1,0 +1,691 @@
+{
+ "checks": [
+  {
+   "name": "uidetailpanel",
+   "out": "{\"grid\":[[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],[],[[0x0000000000000000,0x0000000000000000]],null,[[0x0000000000000000,0x0000000000000000]],[[0x3ff0000000000000,0xbff0000000000000]]],\"live\":[{\"sub\":null,\"title\":null,\"tone\":null,\"v\":\"100\"},{\"sub\":null,\"title\":null,\"tone\":null,\"v\":\"—\"},{\"sub\":\"+20\",\"title\":\"基础 100\",\"tone\":\"up\",\"v\":\"120\"},{\"sub\":\"−10\",\"title\":\"基础 100\",\"tone\":\"down\",\"v\":\"90\"},{\"sub\":\"−0.20\",\"title\":\"基础 1\",\"tone\":\"up\",\"v\":\"1\"},{\"sub\":\"+0.20\",\"title\":\"基础 1\",\"tone\":\"down\",\"v\":\"1\"},{\"sub\":\"+0.2\",\"title\":\"基础 10\",\"tone\":\"up\",\"v\":\"10\"},{\"sub\":\"+0.1\",\"title\":\"基础 1\",\"tone\":\"up\",\"v\":\"1\"},{\"sub\":null,\"title\":\"基础 100\",\"tone\":null,\"v\":\"100\"},{\"sub\":null,\"title\":null,\"tone\":null,\"v\":\"120\"},{\"sub\":null,\"title\":null,\"tone\":null,\"v\":\"100\"},{\"sub\":\"+20\",\"title\":\"基础 #100\",\"tone\":\"up\",\"v\":\"#120\"}],\"preview\":[{\"chess\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":true,\"id\":\"m1\"},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"uniEquipId\":\"m2\"}],\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x0000000000000000]],\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"statsBase\":{\"atk\":0x4069000000000000,\"maxHp\":0x409f400000000000},\"talents\":[{\"name\":\"精锐天赋\"}],\"trait\":{\"desc\":\"精锐特性\",\"moduleDesc\":\"模组追加\"}},\"elite\":true,\"lo\":{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":{\"id\":\"m1\",\"name\":\"M1\",\"none\":false,\"typeName\":\"\"},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":true,\"id\":\"m1\"},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"uniEquipId\":\"m2\"}],\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x0000000000000000]],\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"statsBase\":{\"atk\":0x4069000000000000,\"maxHp\":0x409f400000000000},\"talents\":[{\"name\":\"精锐天赋\"}],\"trait\":{\"desc\":\"精锐特性\",\"moduleDesc\":\"模组追加\"}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":true,\"id\":\"m1\"},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"uniEquipId\":\"m2\"}],\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x0000000000000000]],\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"statsBase\":{\"atk\":0x4069000000000000,\"maxHp\":0x409f400000000000},\"talents\":[{\"name\":\"精锐天赋\"}],\"trait\":{\"desc\":\"精锐特性\",\"moduleDesc\":\"模组追加\"}},\"talents\":[{\"name\":\"精锐天赋\"}],\"trait\":\"精锐特性\\n模组追加\"},{\"chess\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"elite\":false,\"lo\":{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"talents\":[{\"name\":\"天赋一\"}],\"trait\":\"职业特性\"},{\"chess\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"elite\":false,\"lo\":{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"talents\":[{\"name\":\"天赋一\"}],\"trait\":\"职业特性\"},null,{\"chess\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":true,\"id\":\"m1\"},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"uniEquipId\":\"m2\"}],\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x0000000000000000]],\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"statsBase\":{\"atk\":0x4069000000000000,\"maxHp\":0x409f400000000000},\"talents\":[{\"name\":\"精锐天赋\"}],\"trait\":{\"desc\":\"精锐特性\",\"moduleDesc\":\"模组追加\"}},\"elite\":true,\"lo\":{\"changed\":true,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":false,\"defaultSkill\":true,\"module\":{\"id\":\"none\",\"name\":\"未装备模组\",\"none\":true,\"typeName\":\"\"},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":false,\"id\":null,\"level\":0x0000000000000000,\"name\":null,\"type\":null},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"uniEquipId\":\"m2\"}],\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x0000000000000000]],\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"stats\":{\"atk\":0x4069000000000000,\"maxHp\":0x409f400000000000},\"statsBase\":{\"atk\":0x4069000000000000,\"maxHp\":0x409f400000000000},\"talents\":[{\"name\":\"精锐天赋\"}],\"trait\":{\"desc\":\"精锐特性\",\"moduleDesc\":\"模组追加\"}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"g1\",\"isGolden\":true,\"module\":{\"active\":false,\"id\":null,\"level\":0x0000000000000000,\"name\":null,\"type\":null},\"modules\":[{\"isDefault\":true,\"name\":\"M1\",\"uniEquipId\":\"m1\"},{\"name\":\"M2\",\"uniEquipId\":\"m2\"}],\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x3ff0000000000000,0x0000000000000000]],\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x4000000000000000,\"name\":\"S2\"}],\"stats\":{\"atk\":0x4069000000000000,\"maxHp\":0x409f400000000000},\"statsBase\":{\"atk\":0x4069000000000000,\"maxHp\":0x409f400000000000},\"talents\":[{\"name\":\"精锐天赋\"}],\"trait\":{\"desc\":\"精锐特性\",\"moduleDesc\":\"模组追加\"}},\"talents\":[{\"name\":\"精锐天赋\"}],\"trait\":\"精锐特性\\n模组追加\"},{\"chess\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"elite\":false,\"lo\":{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4000000000000000,\"potential\":0x4008000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"talents\":[{\"name\":\"天赋一\"}],\"trait\":\"职业特性\"},{\"chess\":{\"baseId\":\"n2\",\"charId\":\"char_n2\",\"chessId\":\"n2\",\"stats\":{\"atk\":0x4049000000000000}},\"elite\":false,\"lo\":{\"changed\":false,\"choices\":0x0000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n2\",\"charId\":\"char_n2\",\"chessId\":\"n2\",\"stats\":{\"atk\":0x4049000000000000}},\"skill\":null,\"skillIndex\":null},\"record\":{\"baseId\":\"n2\",\"charId\":\"char_n2\",\"chessId\":\"n2\",\"stats\":{\"atk\":0x4049000000000000}},\"talents\":[],\"trait\":\"\"},{\"chess\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"elite\":false,\"lo\":{\"changed\":false,\"choices\":0x4000000000000000,\"cultivation\":{\"cultivate\":0x4008000000000000,\"potential\":0x4018000000000000},\"defaultModule\":true,\"defaultSkill\":true,\"module\":null,\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"skill\":{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},\"skillIndex\":0x0000000000000000},\"record\":{\"baseId\":\"n1\",\"charId\":\"char_n1\",\"chessId\":\"n1\",\"goldenId\":\"g1\",\"rangeGrid\":[[0x0000000000000000,0x0000000000000000],[0x0000000000000000,0x3ff0000000000000]],\"skill\":{\"index\":0x0000000000000000,\"name\":\"S0\"},\"skills\":[{\"index\":0x0000000000000000,\"isDefault\":true,\"name\":\"S0\"},{\"index\":0x3ff0000000000000,\"name\":\"S1\"}],\"stats\":{\"atk\":0x4059000000000000,\"maxHp\":0x408f400000000000},\"talents\":[{\"name\":\"天赋一\"},{\"hidden\":true,\"name\":\"隐藏\"}],\"trait\":{\"desc\":\"职业特性\"}},\"talents\":[{\"name\":\"天赋一\"}],\"trait\":\"职业特性\"}],\"rangeFit\":{\"cols\":0x4018000000000000,\"rows\":0x401c000000000000},\"styles\":[\"grid-template-columns:repeat(1, var(--rg))\",\"grid-template-columns:repeat(6, var(--rg))\",\"grid-template-columns:repeat(7, var(--rg));gap:0;--rg:max(1px, min(.14rem, calc((6 * .14rem + 10px) / 7), calc((7 * .14rem + 12px) / 7)))\",\"grid-template-columns:repeat(6, var(--rg));gap:0;--rg:max(1px, min(.14rem, calc((6 * .14rem + 10px) / 6), calc((7 * .14rem + 12px) / 8)))\",\"grid-template-columns:repeat(21, var(--rg));gap:0;--rg:max(1px, min(.14rem, calc((6 * .14rem + 10px) / 21), calc((7 * .14rem + 12px) / 3)))\",\"grid-template-columns:repeat(3, var(--rg));gap:0;--rg:max(1px, min(.14rem, calc((6 * .14rem + 10px) / 3), calc((7 * .14rem + 12px) / 9)))\",\"grid-template-columns:repeat(0, var(--rg))\",\"grid-template-columns:repeat(10, var(--rg));gap:0;--rg:max(1px, min(.14rem, calc((6 * .14rem + 10px) / 10), calc((7 * .14rem + 12px) / 10)))\"],\"talents\":[[],[],[{\"name\":\"A\"},{\"hidden\":false,\"name\":\"C\"}],[]],\"tone\":[\"up\",null,\"up\",null,\"up\",\"down\",null,\"up\",\"up\",\"down\",\"up\",\"down\",\"down\",null,null,\"up\"],\"trait\":[\"R\",\"D\",\"\",\"\",\"D\",\"D\\nM\",\"X\",\"Y\",\"D\",\"\"]}",
+   "spec": {
+    "boxes": [
+     {
+      "cols": 1,
+      "rows": 1
+     },
+     {
+      "cols": 6,
+      "rows": 7
+     },
+     {
+      "cols": 7,
+      "rows": 7
+     },
+     {
+      "cols": 6,
+      "rows": 8
+     },
+     {
+      "cols": 21,
+      "rows": 3
+     },
+     {
+      "cols": 3,
+      "rows": 9
+     },
+     {
+      "cols": 0,
+      "rows": 0
+     },
+     {
+      "cols": 10,
+      "rows": 10
+     }
+    ],
+    "gridCases": [
+     [
+      {
+       "range": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      null,
+      null
+     ],
+     [
+      {
+       "range": []
+      },
+      null,
+      {
+       "rangeGrid": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ],
+     [
+      null,
+      {
+       "rangeGrid": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ],
+     [
+      null,
+      {
+       "rangeGrid": []
+      },
+      {
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ],
+     [
+      null,
+      null,
+      {
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      {
+       "range": "x"
+      },
+      null,
+      {
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "range": [
+        [
+         1,
+         -1
+        ]
+       ]
+      },
+      {
+       "rangeGrid": [
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      null
+     ]
+    ],
+    "toneCases": [
+     [
+      "atk",
+      120,
+      100
+     ],
+     [
+      "atk",
+      100.2,
+      100
+     ],
+     [
+      "atk",
+      100.6,
+      100
+     ],
+     [
+      "atk",
+      99.6,
+      100
+     ],
+     [
+      "interval",
+      0.8,
+      1
+     ],
+     [
+      "interval",
+      1.2,
+      1
+     ],
+     [
+      "interval",
+      1.003,
+      1
+     ],
+     [
+      "res",
+      10.15,
+      10.1
+     ],
+     [
+      "res",
+      10.3,
+      10.1
+     ],
+     [
+      "res",
+      10.03,
+      10.1
+     ],
+     [
+      "moveSpeed",
+      1.13,
+      1
+     ],
+     [
+      "moveSpeed",
+      0.9,
+      1
+     ],
+     [
+      "blockCnt",
+      2,
+      3
+     ],
+     [
+      "atk",
+      "x",
+      100
+     ],
+     [
+      "atk",
+      120,
+      null
+     ],
+     [
+      null,
+      120,
+      100
+     ]
+    ],
+    "liveCases": [
+     [
+      null,
+      "atk",
+      100,
+      null
+     ],
+     [
+      null,
+      "atk",
+      null,
+      null
+     ],
+     [
+      {
+       "atk": 120,
+       "base": {
+        "atk": 100
+       }
+      },
+      "atk",
+      100,
+      null
+     ],
+     [
+      {
+       "atk": 90,
+       "base": {
+        "atk": 100
+       }
+      },
+      "atk",
+      100,
+      null
+     ],
+     [
+      {
+       "interval": 0.8,
+       "base": {
+        "interval": 1
+       }
+      },
+      "interval",
+      1,
+      null
+     ],
+     [
+      {
+       "interval": 1.2,
+       "base": {
+        "interval": 1
+       }
+      },
+      "interval",
+      1,
+      null
+     ],
+     [
+      {
+       "res": 10.3,
+       "base": {
+        "res": 10.1
+       }
+      },
+      "res",
+      10,
+      null
+     ],
+     [
+      {
+       "moveSpeed": 1.13,
+       "base": {
+        "moveSpeed": 1
+       }
+      },
+      "moveSpeed",
+      1,
+      null
+     ],
+     [
+      {
+       "atk": 100,
+       "base": {
+        "atk": 100
+       }
+      },
+      "atk",
+      100,
+      null
+     ],
+     [
+      {
+       "atk": 120
+      },
+      "atk",
+      100,
+      null
+     ],
+     [
+      {
+       "atk": "120",
+       "base": {
+        "atk": 100
+       }
+      },
+      "atk",
+      100,
+      null
+     ],
+     [
+      {
+       "atk": 120,
+       "base": {
+        "atk": 100
+       }
+      },
+      "atk",
+      100,
+      "hash"
+     ]
+    ],
+    "traitCases": [
+     [
+      {
+       "trait": {
+        "desc": "D",
+        "descRaw": "R"
+       }
+      },
+      false,
+      null
+     ],
+     [
+      {
+       "trait": {
+        "desc": "D"
+       }
+      },
+      false,
+      null
+     ],
+     [
+      {
+       "trait": {}
+      },
+      false,
+      null
+     ],
+     [
+      {},
+      false,
+      null
+     ],
+     [
+      {
+       "trait": {
+        "desc": "D"
+       }
+      },
+      true,
+      null
+     ],
+     [
+      {
+       "trait": {
+        "desc": "D",
+        "moduleDesc": "M"
+       }
+      },
+      true,
+      null
+     ],
+     [
+      {
+       "trait": {
+        "desc": "D"
+       }
+      },
+      true,
+      {
+       "record": {
+        "trait": {
+         "desc": "X"
+        }
+       }
+      }
+     ],
+     [
+      {
+       "trait": {
+        "desc": "D"
+       }
+      },
+      false,
+      {
+       "record": {
+        "trait": {
+         "descRaw": "Y"
+        }
+       }
+      }
+     ],
+     [
+      {
+       "trait": {
+        "desc": "D"
+       }
+      },
+      false,
+      {
+       "record": null
+      }
+     ],
+     [
+      {
+       "trait": {
+        "descRaw": ""
+       }
+      },
+      false,
+      null
+     ]
+    ],
+    "talentCases": [
+     null,
+     {
+      "talents": []
+     },
+     {
+      "talents": [
+       {
+        "name": "A"
+       },
+       {
+        "name": "B",
+        "hidden": true
+       },
+       {
+        "desc": "x"
+       },
+       null,
+       {
+        "name": ""
+       },
+       {
+        "name": "C",
+        "hidden": false
+       }
+      ]
+     },
+     {
+      "talents": "x"
+     }
+    ],
+    "chess": {
+     "n1": {
+      "chessId": "n1",
+      "baseId": "n1",
+      "charId": "char_n1",
+      "goldenId": "g1",
+      "skill": {
+       "index": 0,
+       "name": "S0"
+      },
+      "skills": [
+       {
+        "index": 0,
+        "name": "S0",
+        "isDefault": true
+       },
+       {
+        "index": 1,
+        "name": "S1"
+       }
+      ],
+      "stats": {
+       "atk": 100,
+       "maxHp": 1000
+      },
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "trait": {
+       "desc": "职业特性"
+      },
+      "talents": [
+       {
+        "name": "天赋一"
+       },
+       {
+        "name": "隐藏",
+        "hidden": true
+       }
+      ]
+     },
+     "g1": {
+      "chessId": "g1",
+      "baseId": "n1",
+      "charId": "char_n1",
+      "isGolden": true,
+      "skills": [
+       {
+        "index": 0,
+        "name": "S0",
+        "isDefault": true
+       },
+       {
+        "index": 2,
+        "name": "S2"
+       }
+      ],
+      "modules": [
+       {
+        "uniEquipId": "m1",
+        "isDefault": true,
+        "name": "M1"
+       },
+       {
+        "uniEquipId": "m2",
+        "name": "M2"
+       }
+      ],
+      "module": {
+       "active": true,
+       "id": "m1"
+      },
+      "statsBase": {
+       "atk": 200,
+       "maxHp": 2000
+      },
+      "rangeGrid": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "trait": {
+       "desc": "精锐特性",
+       "moduleDesc": "模组追加"
+      },
+      "talents": [
+       {
+        "name": "精锐天赋"
+       }
+      ]
+     },
+     "n2": {
+      "chessId": "n2",
+      "baseId": "n2",
+      "charId": "char_n2",
+      "stats": {
+       "atk": 50
+      }
+     }
+    },
+    "previewCases": [
+     {
+      "base": "n1",
+      "golden": "g1",
+      "entries": {
+       "n1": {
+        "skill": 1
+       }
+      },
+      "level": "elite",
+      "ops": null
+     },
+     {
+      "base": "n1",
+      "golden": "g1",
+      "entries": {
+       "n1": {
+        "skill": 1,
+        "module": "m2"
+       }
+      },
+      "level": "normal",
+      "ops": null
+     },
+     {
+      "base": "n1",
+      "golden": null,
+      "entries": null,
+      "level": "elite",
+      "ops": null
+     },
+     {
+      "base": null,
+      "golden": null,
+      "entries": null,
+      "level": "elite",
+      "ops": null
+     },
+     {
+      "base": "n1",
+      "golden": "g1",
+      "entries": {
+       "n1": {
+        "module": "none"
+       }
+      },
+      "level": "elite",
+      "ops": null
+     },
+     {
+      "base": "n1",
+      "golden": null,
+      "entries": null,
+      "level": "normal",
+      "ops": {
+       "char_n1": {
+        "potential": 3,
+        "cultivate": 2
+       }
+      }
+     },
+     {
+      "base": "n2",
+      "golden": null,
+      "entries": null,
+      "level": "normal",
+      "ops": null
+     },
+     {
+      "base": "n1",
+      "golden": null,
+      "entries": null,
+      "level": "normal",
+      "ops": null
+     }
+    ]
+   }
+  }
+ ]
+}

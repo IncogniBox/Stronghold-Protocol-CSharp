@@ -1,0 +1,183 @@
+{
+ "checks": [
+  {
+   "name": "officialboundssnap",
+   "spec": {
+    "cases": [
+     {
+      "name": "not-installed",
+      "op": "none"
+     },
+     {
+      "name": "install-ok",
+      "op": "install",
+      "snap": {
+       "v": 1,
+       "bb": {
+        "atk": 100,
+        "hp": 0,
+        "bad": -1,
+        "nan": null,
+        "bigger": 250
+       },
+       "fields": {
+        "range": 3
+       },
+       "bbMin": {
+        "atk": 5
+       },
+       "fieldMin": {
+        "range": 1
+       },
+       "text": {
+        "p1": 40
+       }
+      }
+     },
+     {
+      "name": "install-empty",
+      "op": "install",
+      "snap": {}
+     },
+     {
+      "name": "install-null",
+      "op": "install",
+      "snap": null
+     },
+     {
+      "name": "install-wrong-version",
+      "op": "install",
+      "snap": {
+       "v": 2,
+       "bb": {
+        "atk": 100
+       }
+      }
+     },
+     {
+      "name": "apply-ok",
+      "op": "apply",
+      "set": {
+       "bounds": {
+        "v": 1,
+        "bb": {
+         "atk": 100,
+         "hp": 0,
+         "bad": -1,
+         "nan": null,
+         "bigger": 250
+        },
+        "fields": {
+         "range": 3
+        },
+        "bbMin": {
+         "atk": 5
+        },
+        "fieldMin": {
+         "range": 1
+        },
+        "text": {
+         "p1": 40
+        }
+       }
+      }
+     },
+     {
+      "name": "apply-missing",
+      "op": "apply",
+      "set": {}
+     },
+     {
+      "name": "apply-wrong-version",
+      "op": "apply",
+      "set": {
+       "bounds": {
+        "v": 0
+       }
+      }
+     },
+     {
+      "name": "forget-then-ready",
+      "op": "install-forget",
+      "snap": {
+       "v": 1,
+       "bb": {
+        "atk": 100,
+        "hp": 0,
+        "bad": -1,
+        "nan": null,
+        "bigger": 250
+       },
+       "fields": {
+        "range": 3
+       },
+       "bbMin": {
+        "atk": 5
+       },
+       "fieldMin": {
+        "range": 1
+       },
+       "text": {
+        "p1": 40
+       }
+      }
+     },
+     {
+      "name": "export-empty",
+      "op": "export",
+      "snap": null
+     },
+     {
+      "name": "export-installed",
+      "op": "export",
+      "snap": {
+       "v": 1,
+       "bb": {
+        "atk": 100,
+        "hp": 0,
+        "bad": -1,
+        "nan": null,
+        "bigger": 250
+       },
+       "fields": {
+        "range": 3
+       },
+       "bbMin": {
+        "atk": 5
+       },
+       "fieldMin": {
+        "range": 1
+       },
+       "text": {
+        "p1": 40
+       }
+      }
+     }
+    ],
+    "snap": {
+     "v": 1,
+     "bb": {
+      "atk": 100,
+      "hp": 0,
+      "bad": -1,
+      "nan": null,
+      "bigger": 250
+     },
+     "fields": {
+      "range": 3
+     },
+     "bbMin": {
+      "atk": 5
+     },
+     "fieldMin": {
+      "range": 1
+     },
+     "text": {
+      "p1": 40
+     }
+    }
+   },
+   "out": "[{\"exported\":null,\"probe\":{\"bbAtk\":null,\"bbBad\":null,\"bbMissing\":null,\"field\":null,\"posMin\":0x0000000000000000,\"range\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":false}},{\"exported\":null,\"probe\":{\"bbAtk\":0x4059000000000000,\"bbBad\":null,\"bbMissing\":null,\"field\":0x4008000000000000,\"posMin\":0x4014000000000000,\"range\":{\"max\":0x408f400000000000,\"min\":0xc08f400000000000,\"officialMax\":0x4059000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":true}},{\"exported\":null,\"probe\":{\"bbAtk\":null,\"bbBad\":null,\"bbMissing\":null,\"field\":null,\"posMin\":0x0000000000000000,\"range\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":true}},{\"exported\":null,\"probe\":{\"bbAtk\":null,\"bbBad\":null,\"bbMissing\":null,\"field\":null,\"posMin\":0x0000000000000000,\"range\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":true}},{\"exported\":null,\"probe\":{\"bbAtk\":null,\"bbBad\":null,\"bbMissing\":null,\"field\":null,\"posMin\":0x0000000000000000,\"range\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":true}},{\"exported\":null,\"probe\":{\"bbAtk\":0x4059000000000000,\"bbBad\":null,\"bbMissing\":null,\"field\":0x4008000000000000,\"posMin\":0x4014000000000000,\"range\":{\"max\":0x408f400000000000,\"min\":0xc08f400000000000,\"officialMax\":0x4059000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":true}},{\"exported\":null,\"probe\":{\"bbAtk\":null,\"bbBad\":null,\"bbMissing\":null,\"field\":null,\"posMin\":0x0000000000000000,\"range\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":false}},{\"exported\":null,\"probe\":{\"bbAtk\":null,\"bbBad\":null,\"bbMissing\":null,\"field\":null,\"posMin\":0x0000000000000000,\"range\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":false}},{\"exported\":null,\"probe\":{\"bbAtk\":null,\"bbBad\":null,\"bbMissing\":null,\"field\":null,\"posMin\":0x0000000000000000,\"range\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":false}},{\"exported\":{\"bb\":{},\"bbMin\":{},\"fieldMin\":{},\"fields\":{},\"text\":{},\"v\":0x3ff0000000000000},\"probe\":{\"bbAtk\":null,\"bbBad\":null,\"bbMissing\":null,\"field\":null,\"posMin\":0x0000000000000000,\"range\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":false}},{\"exported\":{\"bb\":{\"atk\":0x4059000000000000,\"bigger\":0x406f400000000000,\"hp\":0x0000000000000000},\"bbMin\":{\"atk\":0x4014000000000000},\"fieldMin\":{\"range\":0x3ff0000000000000},\"fields\":{\"range\":0x4008000000000000},\"text\":{\"p1\":0x4044000000000000},\"v\":0x3ff0000000000000},\"probe\":{\"bbAtk\":null,\"bbBad\":null,\"bbMissing\":null,\"field\":null,\"posMin\":0x0000000000000000,\"range\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"rangeTime\":{\"max\":0x4050000000000000,\"min\":0xc050000000000000,\"officialMax\":0x0000000000000000,\"positiveMin\":0x0000000000000000},\"ready\":false}}]"
+  }
+ ]
+}

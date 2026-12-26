@@ -1,0 +1,1160 @@
+{
+ "checks": [
+  {
+   "name": "pluginmanifest",
+   "out": "{\"cases\":[{\"issues\":[{\"code\":\"PLUGIN_MANIFEST_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"the manifest is not a JSON object\"}],\"manifest\":null,\"problems\":[\"the manifest is not a JSON object\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"manifest\"],\"code\":\"PLUGIN_MANIFEST_VERSION\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"manifest\\\": 2 (plugin.json is manifest 2; pack.json in packs/ is the older manifest 1)\"}],\"manifest\":null,\"problems\":[\"no \\\"manifest\\\": 2 (plugin.json is manifest 2; pack.json in packs/ is the older manifest 1)\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"manifest\"],\"code\":\"PLUGIN_MANIFEST_VERSION\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"manifest\\\": 1 is not 2, the version this game reads\"}],\"manifest\":null,\"problems\":[\"\\\"manifest\\\": 1 is not 2, the version this game reads\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"class\"],\"code\":\"PLUGIN_CLASS\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"class\\\" (lang, cosmetic, content, script, ui, trusted)\"}],\"manifest\":null,\"problems\":[\"no \\\"class\\\" (lang, cosmetic, content, script, ui, trusted)\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"class\"],\"code\":\"PLUGIN_CLASS\",\"level\":\"problem\",\"params\":{},\"text\":\"unknown class \\\"nope\\\" (known: lang, cosmetic, content, script, ui, trusted)\"}],\"manifest\":null,\"problems\":[\"unknown class \\\"nope\\\" (known: lang, cosmetic, content, script, ui, trusted)\"],\"warnings\":[]},{\"issues\":[{\"at\":[\"class\"],\"code\":\"PLUGIN_CLASS\",\"level\":\"problem\",\"params\":{},\"text\":\"unknown class 5 (known: lang, cosmetic, content, script, ui, trusted)\"}],\"manifest\":null,\"problems\":[\"unknown class 5 (known: lang, cosmetic, content, script, ui, trusted)\"],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"code\":\"PLUGIN_ID\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"undefined\\\" is not a plugin id (2–32 lower-case letters, digits and -, the folder name decides)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"undefined\\\" is not a plugin id (2–32 lower-case letters, digits and -, the folder name decides)\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"p-one\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"id\"],\"code\":\"PLUGIN_ID_MISMATCH\",\"level\":\"warning\",\"params\":{\"id\":\"p-one\"},\"text\":\"\\\"id\\\": \\\"other\\\" is not \\\"p-one\\\" (the folder name decides)\"},{\"at\":[\"foo\"],\"code\":\"PLUGIN_FIELD_UNKNOWN\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"foo\\\" is not a field of manifest 2 (ignored)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"p-one\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"\\\"id\\\": \\\"other\\\" is not \\\"p-one\\\" (the folder name decides)\",\"\\\"foo\\\" is not a field of manifest 2 (ignored)\",\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"complete\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"Japanese\",\"entry\":{},\"fallback\":[],\"files\":{},\"homepage\":\"\",\"id\":\"lang-ja\",\"lang\":\"ja\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x4000000000000000,\"name\":\"日本語\",\"names\":{},\"numberUnits\":null,\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"}],\"manifest\":null,\"problems\":[\"no \\\"files.ui\\\"\"],\"warnings\":[]},{\"draft\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"N\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"lang-zh\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"zh\\\" is the source language (the msgids), never a pack\"},{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"}],\"manifest\":null,\"problems\":[\"\\\"zh\\\" is the source language (the msgids), never a pack\",\"no \\\"files.ui\\\"\"],\"warnings\":[]},{\"draft\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"N\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"lang-n\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"lang\\\" (the language code)\"},{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"}],\"manifest\":null,\"problems\":[\"no \\\"lang\\\" (the language code)\",\"no \\\"files.ui\\\"\"],\"warnings\":[]},{\"draft\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"complete\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"J\",\"entry\":{},\"fallback\":[],\"files\":{\"data\":\"d.json\",\"ui\":\"ui.json\"},\"homepage\":\"\",\"id\":\"lang-ja\",\"lang\":\"ja\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{},\"numberUnits\":null,\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"1.0.0\"},\"issues\":[],\"manifest\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"complete\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"J\",\"entry\":{},\"fallback\":[],\"files\":{\"data\":\"d.json\",\"ui\":\"ui.json\"},\"homepage\":\"\",\"id\":\"lang-ja\",\"lang\":\"ja\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{},\"numberUnits\":null,\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[]},{\"draft\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"complete\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"J\",\"entry\":{},\"fallback\":[],\"files\":{},\"homepage\":\"\",\"id\":\"lang-ja\",\"lang\":\"ja\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{},\"numberUnits\":null,\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"},{\"at\":[\"files\",\"nope\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"files.nope\\\" is not a role of a lang plugin (ignored)\"}],\"manifest\":null,\"problems\":[\"no \\\"files.ui\\\"\"],\"warnings\":[\"\\\"files.nope\\\" is not a role of a lang plugin (ignored)\"]},{\"draft\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"complete\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"J\",\"entry\":{},\"fallback\":[],\"files\":{},\"homepage\":\"\",\"id\":\"lang-ja\",\"lang\":\"ja\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{},\"numberUnits\":null,\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"files.ui\\\": \\\"../ui.json\\\" is not a path inside the plugin folder\"}],\"manifest\":null,\"problems\":[\"\\\"files.ui\\\": \\\"../ui.json\\\" is not a path inside the plugin folder\"],\"warnings\":[]},{\"draft\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"complete\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"J\",\"entry\":{},\"fallback\":[],\"files\":{},\"homepage\":\"\",\"id\":\"lang-ja\",\"lang\":\"ja\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{},\"numberUnits\":null,\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"}],\"manifest\":null,\"problems\":[\"no \\\"files.ui\\\"\"],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{\"en\":\"d\"},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"en\":\"C\",\"ja\":\"シー\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"en\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"name\",\"bad code\"],\"code\":\"PLUGIN_TEXT\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"name.bad code\\\" is not a language code with a text (ignored)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{\"en\":\"d\"},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"en\":\"C\",\"ja\":\"シー\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"en\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"\\\"name.bad code\\\" is not a language code with a text (ignored)\",\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"en\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"sourceLang\"],\"code\":\"PLUGIN_LANG_CODE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"sourceLang\\\": \\\"bad code\\\" is not a language code\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"sourceLang\\\": \\\"bad code\\\" is not a language code\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"cont\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"cont\",\"names\":{},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"name\"],\"code\":\"PLUGIN_TEXT\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"name\\\" is neither a text nor { <lang>: text } (ignored)\"},{\"at\":[\"description\"],\"code\":\"PLUGIN_TEXT\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"description\\\" is neither a text nor { <lang>: text } (ignored)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"cont\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"cont\",\"names\":{},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"\\\"name\\\" is neither a text nor { <lang>: text } (ignored)\",\"\\\"description\\\" is neither a text nor { <lang>: text } (ignored)\",\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":null,\"app\":\"abc\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0\"},\"issues\":[{\"at\":[\"version\"],\"code\":\"PLUGIN_VERSION\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"version\\\": \\\"1.0\\\" is not a semantic version (1.0.0, 0.2.1-beta.1 …)\"},{\"at\":[\"app\"],\"code\":\"PLUGIN_APP\",\"level\":\"problem\",\"params\":{\"app\":\"0.4.2\"},\"text\":\"\\\"app\\\": \\\"abc\\\" is not a version range (\\\">=0.4.0 <0.5.0\\\", \\\"0.4.x\\\" …)\"},{\"at\":[\"api\"],\"code\":\"PLUGIN_API\",\"level\":\"problem\",\"params\":{\"current\":0x4000000000000000,\"min\":0x3ff0000000000000},\"text\":\"\\\"api\\\": 1.5 is not an integer\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"version\\\": \\\"1.0\\\" is not a semantic version (1.0.0, 0.2.1-beta.1 …)\",\"\\\"app\\\": \\\"abc\\\" is not a version range (\\\">=0.4.0 <0.5.0\\\", \\\"0.4.x\\\" …)\",\"\\\"api\\\": 1.5 is not an integer\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":null,\"app\":\">=9.0.0\",\"authors\":[],\"class\":\"content\",\"compatible\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"0.2.1-beta.1\"},\"issues\":[{\"at\":[\"app\"],\"code\":\"PLUGIN_APP_MISMATCH\",\"level\":\"warning\",\"params\":{\"app\":\"0.4.2\",\"range\":\">=9.0.0\"},\"text\":\"made for app >=9.0.0; this is 0.4.2\"},{\"at\":[\"api\"],\"code\":\"PLUGIN_API\",\"level\":\"problem\",\"params\":{\"current\":0x4000000000000000,\"min\":0x3ff0000000000000},\"text\":\"\\\"api\\\": 0 is not supported (this game: 1–2)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"api\\\": 0 is not supported (this game: 1–2)\"],\"warnings\":[\"made for app >=9.0.0; this is 0.4.2\",\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x4000000000000000,\"app\":\">=0.3.0 <0.4.0\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x4000000000000000,\"app\":\">=0.3.0 <0.4.0\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x4000000000000000,\"app\":\">=0.3.0\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"offers\"],\"code\":\"PLUGIN_PART_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"offers\\\" is not a .json path or a list of 1–256 of them\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"offers\\\" is not a .json path or a list of 1–256 of them\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":null,\"app\":\">=0.3.0\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"api\"],\"code\":\"PLUGIN_API\",\"level\":\"problem\",\"params\":{\"current\":0x3ff0000000000000,\"min\":0x3ff0000000000000},\"text\":\"\\\"api\\\": 2 is not supported (this game: 1–1)\"},{\"at\":[\"offers\"],\"code\":\"PLUGIN_PART_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"offers\\\" is not a .json path or a list of 1–256 of them\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"api\\\": 2 is not supported (this game: 1–1)\",\"\\\"offers\\\" is not a .json path or a list of 1–256 of them\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"scope\"],\"code\":\"PLUGIN_SCOPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"scope\\\": [\\\"server\\\"] — a content plugin's scope is \\\"room\\\"\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"scope\\\": [\\\"server\\\"] — a content plugin's scope is \\\"room\\\"\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"scope\"],\"code\":\"PLUGIN_SCOPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"scope\\\": [] — a content plugin's scope is \\\"room\\\"\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"scope\\\": [] — a content plugin's scope is \\\"room\\\"\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"scope\"],\"code\":\"PLUGIN_SCOPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"scope\\\": [\\\"room\\\",\\\"room\\\"] — a content plugin's scope is \\\"room\\\"\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"scope\\\": [\\\"room\\\",\\\"room\\\"] — a content plugin's scope is \\\"room\\\"\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"https://example.com/x\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"https://example.com/x\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"homepage\"],\"code\":\"PLUGIN_HOMEPAGE\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"homepage\\\": \\\"ftp://example.com\\\" is not an http(s) address (ignored)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"\\\"homepage\\\": \\\"ftp://example.com\\\" is not an http(s) address (ignored)\",\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{\"other-p\":\">=2.0.0\"},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{\"other-p\":\">=1.0.0\",\"z-p\":\"*\"},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"requires\",\"bad id\"],\"code\":\"PLUGIN_DEPS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"requires\\\": \\\"bad id\\\" is not a plugin id\"},{\"at\":[\"requires\",\"cont\"],\"code\":\"PLUGIN_DEPS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"requires\\\" names the plugin itself\"},{\"at\":[\"optional\",\"x\"],\"code\":\"PLUGIN_DEPS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"optional\\\": \\\"x\\\" is not a plugin id\"},{\"at\":[\"conflicts\",\"other-p\"],\"code\":\"PLUGIN_DEPS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"other-p\\\" is both required and a conflict\"},{\"at\":[\"loadAfter\"],\"code\":\"PLUGIN_ORDER_HINTS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"loadAfter\\\": \\\"a\\\" is not a plugin id\"},{\"at\":[\"loadAfter\"],\"code\":\"PLUGIN_ORDER_HINTS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"loadAfter\\\" names the plugin itself\"},{\"at\":[\"loadAfter\"],\"code\":\"PLUGIN_ORDER_HINTS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"loadAfter\\\": \\\"a\\\" is not a plugin id\"},{\"at\":[\"loadBefore\"],\"code\":\"PLUGIN_ORDER_HINTS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"loadBefore\\\": \\\"a\\\" is not a plugin id\"},{\"at\":[\"priority\"],\"code\":\"PLUGIN_ORDER_HINTS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"priority\\\": 1.5 is not an integer within ±1000\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"requires\\\": \\\"bad id\\\" is not a plugin id\",\"\\\"requires\\\" names the plugin itself\",\"\\\"optional\\\": \\\"x\\\" is not a plugin id\",\"\\\"other-p\\\" is both required and a conflict\",\"\\\"loadAfter\\\": \\\"a\\\" is not a plugin id\",\"\\\"loadAfter\\\" names the plugin itself\",\"\\\"loadAfter\\\": \\\"a\\\" is not a plugin id\",\"\\\"loadBefore\\\": \\\"a\\\" is not a plugin id\",\"\\\"priority\\\": 1.5 is not an integer within ±1000\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0xc034000000000000,\"requires\":{\"other-p\":\"^1.2.0\"},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0xc034000000000000,\"requires\":{\"other-p\":\"^1.2.0\"},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"requires\"],\"code\":\"PLUGIN_DEPS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"requires\\\" is not { \\\"<plugin id>\\\": \\\"<version range>\\\" }\"},{\"at\":[\"loadAfter\"],\"code\":\"PLUGIN_ORDER_HINTS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"loadAfter\\\" is not a list of at most 32 plugin ids\"},{\"at\":[\"priority\"],\"code\":\"PLUGIN_ORDER_HINTS\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"priority\\\": \\\"x\\\" is not an integer within ±1000\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"requires\\\" is not { \\\"<plugin id>\\\": \\\"<version range>\\\" }\",\"\\\"loadAfter\\\" is not a list of at most 32 plugin ids\",\"\\\"priority\\\": \\\"x\\\" is not an integer within ±1000\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{\"count\":{\"default\":0x4010000000000000,\"label\":{},\"max\":0x4024000000000000,\"min\":0x0000000000000000,\"step\":0x4000000000000000,\"type\":\"integer\"},\"flag\":{\"default\":false,\"label\":{},\"type\":\"boolean\"},\"flag2\":{\"default\":false,\"label\":{},\"type\":\"boolean\"},\"labelled\":{\"default\":false,\"label\":{\"en\":\"L\"},\"type\":\"boolean\"},\"mode\":{\"default\":\"b\",\"label\":{},\"options\":[\"a\",\"b\"],\"type\":\"enum\"},\"ratio\":{\"default\":0x3ff0000000000000,\"label\":{},\"max\":0x4000000000000000,\"min\":0x3fe0000000000000,\"type\":\"number\"}},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"settings\",\"badflag\",\"default\"],\"code\":\"PLUGIN_SETTING\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"settings.badflag\\\": the default of a boolean is true or false\"},{\"at\":[\"settings\",\"badenum\",\"options\"],\"code\":\"PLUGIN_SETTING\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"settings.badenum\\\": \\\"options\\\" is not a list of 1–32 different texts (≤ 64 characters), numbers or booleans\"},{\"at\":[\"settings\",\"badrange\",\"min\"],\"code\":\"PLUGIN_SETTING\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"settings.badrange\\\": an integer needs \\\"min\\\" ≤ \\\"max\\\" (integers within ±1000000000)\"},{\"at\":[\"settings\",\"offgrid\",\"default\"],\"code\":\"PLUGIN_SETTING\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"settings.offgrid\\\": the default is not a value between min and max on its step\"},{\"at\":[\"settings\",\"notype\",\"type\"],\"code\":\"PLUGIN_SETTING\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"settings.notype\\\": \\\"type\\\" undefined is not one of boolean, integer, number, enum\"},{\"at\":[\"settings\",\"9x\"],\"code\":\"PLUGIN_SETTING\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"settings.9x\\\": a key is a letter, then letters, digits or _ (≤ 32)\"},{\"at\":[\"settings\",\"labelled\",\"extra\"],\"code\":\"PLUGIN_SETTING_FIELD\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"settings.labelled\\\".extra is not a setting field (ignored)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"settings.badflag\\\": the default of a boolean is true or false\",\"\\\"settings.badenum\\\": \\\"options\\\" is not a list of 1–32 different texts (≤ 64 characters), numbers or booleans\",\"\\\"settings.badrange\\\": an integer needs \\\"min\\\" ≤ \\\"max\\\" (integers within ±1000000000)\",\"\\\"settings.offgrid\\\": the default is not a value between min and max on its step\",\"\\\"settings.notype\\\": \\\"type\\\" undefined is not one of boolean, integer, number, enum\",\"\\\"settings.9x\\\": a key is a letter, then letters, digits or _ (≤ 32)\"],\"warnings\":[\"\\\"settings.labelled\\\".extra is not a setting field (ignored)\",\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"settings\"],\"code\":\"PLUGIN_SETTING\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"settings\\\" is not { \\\"<key>\\\": { \\\"type\\\": … } }\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"settings\\\" is not { \\\"<key>\\\": { \\\"type\\\": … } }\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{\"data\":{\"files\":[\"data/a.json\"]}},\"permissions\":[\"data.add\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{\"data\":{\"files\":[\"data/a.json\"]}},\"permissions\":[\"data.add\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{\"data\":{\"files\":[\"a.json\",\"b.json\"]}},\"permissions\":[\"data.patch\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{\"data\":{\"files\":[\"a.json\",\"b.json\"]}},\"permissions\":[\"data.patch\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"data\"],\"code\":\"PLUGIN_PART_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"data\\\" is not a .json path or a list of 1–256 of them\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"data\\\" is not a .json path or a list of 1–256 of them\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{\"data\":{\"files\":[]},\"i18n\":{\"files\":[\"i18n/ja.json\",\"nope.json\"],\"langs\":{\"ja\":\"i18n/ja.json\",\"xx-YY-ZZ\":\"nope.json\"}}},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"data\"],\"code\":\"PLUGIN_PART_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"data\\\": a.txt is not a .json file\"},{\"at\":[\"data\"],\"code\":\"PLUGIN_PERMISSION_MISSING\",\"level\":\"problem\",\"params\":{\"need\":\"data.patch\",\"needs\":[\"data.patch\",\"data.add\"]},\"text\":\"\\\"data\\\" needs the permission \\\"data.patch\\\" or \\\"data.add\\\"\"}],\"manifest\":null,\"problems\":[\"\\\"data\\\": a.txt is not a .json file\",\"\\\"data\\\" needs the permission \\\"data.patch\\\" or \\\"data.add\\\"\"],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"i18n\"],\"code\":\"PLUGIN_PART_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"i18n\\\" is not { \\\"<lang>\\\": \\\"<file>.json\\\" }\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"i18n\\\" is not { \\\"<lang>\\\": \\\"<file>.json\\\" }\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"cosmetic\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"A\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cos\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"A\",\"names\":{\"zh\":\"A\"},\"optional\":{},\"parts\":{\"assets\":{\"files\":[\"img/a.png\"],\"inline\":{\"images\":{\"a\":\"img/a.png\"},\"ref\":\"x/y.json\"}}},\"permissions\":[\"assets.add\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\",\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"assets\",\"version\":\"1.0.0\"},\"issues\":[],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"cosmetic\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"A\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cos\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"A\",\"names\":{\"zh\":\"A\"},\"optional\":{},\"parts\":{\"assets\":{\"files\":[\"img/a.png\"],\"inline\":{\"images\":{\"a\":\"img/a.png\"},\"ref\":\"x/y.json\"}}},\"permissions\":[\"assets.add\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\",\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"assets\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"cosmetic\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"A\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cos\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"A\",\"names\":{\"zh\":\"A\"},\"optional\":{},\"parts\":{\"assets\":{\"files\":[\"b.ogg\"],\"inline\":{\"bad\":\"../a.png\",\"ok\":[\"b.ogg\",0x4008000000000000],\"txt\":\"a.txt\"}}},\"permissions\":[\"assets.override\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\",\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"assets\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"assets\",\"bad\"],\"code\":\"PLUGIN_ASSET_FILE\",\"level\":\"problem\",\"params\":{},\"text\":\"assets.bad: \\\"../a.png\\\" is not a path inside the plugin folder\"},{\"at\":[\"assets\",\"txt\"],\"code\":\"PLUGIN_ASSET_FILE\",\"file\":\"a.txt\",\"level\":\"problem\",\"params\":{},\"text\":\"assets.txt: a.txt is not an image, a Spine file, audio or a font (.png .jpg .webp .skel .atlas .mp3 .ogg .woff2)\"}],\"manifest\":null,\"problems\":[\"assets.bad: \\\"../a.png\\\" is not a path inside the plugin folder\",\"assets.txt: a.txt is not an image, a Spine file, audio or a font (.png .jpg .webp .skel .atlas .mp3 .ogg .woff2)\"],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"cosmetic\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"A\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cos\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"A\",\"names\":{\"zh\":\"A\"},\"optional\":{},\"parts\":{\"theme\":{\"files\":[],\"inline\":{\"vars\":{\"--bg-0\":\"#101010\"}},\"themeVars\":{\"--bg-0\":\"#101010\"}}},\"permissions\":[\"theme\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\",\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"themeVars\":{\"--bg-0\":\"#101010\"},\"type\":\"assets\",\"version\":\"1.0.0\"},\"issues\":[],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"cosmetic\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"A\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cos\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"A\",\"names\":{\"zh\":\"A\"},\"optional\":{},\"parts\":{\"theme\":{\"files\":[],\"inline\":{\"vars\":{\"--bg-0\":\"#101010\"}},\"themeVars\":{\"--bg-0\":\"#101010\"}}},\"permissions\":[\"theme\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\",\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"themeVars\":{\"--bg-0\":\"#101010\"},\"type\":\"assets\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"cosmetic\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"A\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cos\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"A\",\"names\":{\"zh\":\"A\"},\"optional\":{},\"parts\":{\"theme\":{\"files\":[],\"inline\":{\"--bg-0\":\"#101010\",\"--nope\":\"1\"}}},\"permissions\":[\"theme\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\",\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"assets\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"theme\",\"vars\",\"--nope\"],\"code\":\"PLUGIN_THEME_NAME\",\"level\":\"problem\",\"params\":{\"name\":\"--nope\"},\"text\":\"\\\"theme\\\" names a variable that is not a design token of this installation\"}],\"manifest\":null,\"problems\":[\"\\\"theme\\\" names a variable that is not a design token of this installation\"],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{\"assets\":{\"files\":[\"x.json\"]}},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"assets\"],\"code\":\"PLUGIN_PERMISSION_MISSING\",\"level\":\"problem\",\"params\":{\"need\":\"assets.override\",\"needs\":[\"assets.override\",\"assets.add\"]},\"text\":\"\\\"assets\\\" needs the permission \\\"assets.override\\\" or \\\"assets.add\\\"\"}],\"manifest\":null,\"problems\":[\"\\\"assets\\\" needs the permission \\\"assets.override\\\" or \\\"assets.add\\\"\"],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"theme\"],\"code\":\"PLUGIN_PART_CLASS\",\"level\":\"problem\",\"params\":{\"class\":\"content\"},\"text\":\"\\\"theme\\\" is not something a content plugin carries (cosmetic, trusted)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"theme\\\" is not something a content plugin carries (cosmetic, trusted)\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"ui\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"U\",\"entry\":{\"client\":\"frame/index.html\"},\"files\":{},\"homepage\":\"\",\"id\":\"ui-one\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"U\",\"names\":{\"zh\":\"U\"},\"optional\":{},\"parts\":{},\"permissions\":[\"ui.frame\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[\"hud.right\"],\"sourceLang\":\"zh\",\"type\":\"ui\",\"version\":\"1.0.0\"},\"issues\":[],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"ui\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"U\",\"entry\":{\"client\":\"frame/index.html\"},\"files\":{},\"homepage\":\"\",\"id\":\"ui-one\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"U\",\"names\":{\"zh\":\"U\"},\"optional\":{},\"parts\":{},\"permissions\":[\"ui.frame\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[\"hud.right\"],\"sourceLang\":\"zh\",\"type\":\"ui\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"ui\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"U\",\"entry\":{\"client\":\"frame/index.html\"},\"files\":{},\"homepage\":\"\",\"id\":\"ui-one\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"U\",\"names\":{\"zh\":\"U\"},\"optional\":{},\"parts\":{},\"permissions\":[\"ui.frame\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"ui\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"slots\"],\"code\":\"PLUGIN_UI_NO_SLOT\",\"level\":\"warning\",\"params\":{},\"text\":\"requests no slot (the host will not grant one)\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"ui\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"U\",\"entry\":{\"client\":\"frame/index.html\"},\"files\":{},\"homepage\":\"\",\"id\":\"ui-one\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"U\",\"names\":{\"zh\":\"U\"},\"optional\":{},\"parts\":{},\"permissions\":[\"ui.frame\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"ui\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"requests no slot (the host will not grant one)\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"ui\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"U\",\"entry\":{\"client\":\"index.html\"},\"files\":{},\"homepage\":\"\",\"id\":\"ui-one\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"U\",\"names\":{\"zh\":\"U\"},\"optional\":{},\"parts\":{},\"permissions\":[\"ui.frame\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"ui\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"slots\"],\"code\":\"PLUGIN_UI_SLOTS\",\"level\":\"problem\",\"params\":{\"detail\":\"\\\"slots\\\": [\\\"hud.right\\\",\\\"hud.right\\\"] — a ui plugin lists hud.right, result.tab, stats.tab, room.panel (one each)\"},\"text\":\"\\\"slots\\\": [\\\"hud.right\\\",\\\"hud.right\\\"] — a ui plugin lists hud.right, result.tab, stats.tab, room.panel (one each)\"}],\"manifest\":null,\"problems\":[\"\\\"slots\\\": [\\\"hud.right\\\",\\\"hud.right\\\"] — a ui plugin lists hud.right, result.tab, stats.tab, room.panel (one each)\"],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"ui\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"U\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"ui-one\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"U\",\"names\":{\"zh\":\"U\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[\"hud.right\"],\"sourceLang\":\"zh\",\"type\":\"ui\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"entry\",\"client\"],\"code\":\"PLUGIN_ENTRY\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"entry.client\\\" is required for a ui plugin (an .html file)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"ui\"},\"text\":\"carries nothing a ui plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"entry.client\\\" is required for a ui plugin (an .html file)\"],\"warnings\":[\"carries nothing a ui plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"entry\",\"client\"],\"code\":\"PLUGIN_ENTRY\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"entry.client\\\" is not something a content plugin has (ui, trusted)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"entry.client\\\" is not something a content plugin has (ui, trusted)\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"entry\",\"nope\"],\"code\":\"PLUGIN_ENTRY\",\"level\":\"warning\",\"params\":{},\"text\":\"\\\"entry.nope\\\" is not an entry point (ignored)\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"\\\"entry.nope\\\" is not an entry point (ignored)\",\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"entry\"],\"code\":\"PLUGIN_ENTRY\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"entry\\\" is not { \\\"sim\\\" | \\\"meta\\\" | \\\"client\\\" | \\\"server\\\": \\\"<path>\\\" }\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"entry\\\" is not { \\\"sim\\\" | \\\"meta\\\" | \\\"client\\\" | \\\"server\\\": \\\"<path>\\\" }\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x4000000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"script\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"S\",\"entry\":{\"meta\":\"meta.js\",\"sim\":\"sim.js\"},\"files\":{},\"homepage\":\"\",\"id\":\"scr\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"S\",\"names\":{\"zh\":\"S\"},\"optional\":{},\"overrides\":[\"kit_1\",\"kit-2\"],\"parts\":{},\"permissions\":[\"sim.code\",\"meta.code\",\"mode.code\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"script\",\"version\":\"1.0.0\"},\"issues\":[],\"manifest\":{\"api\":0x4000000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"script\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"S\",\"entry\":{\"meta\":\"meta.js\",\"sim\":\"sim.js\"},\"files\":{},\"homepage\":\"\",\"id\":\"scr\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"S\",\"names\":{\"zh\":\"S\"},\"optional\":{},\"overrides\":[\"kit_1\",\"kit-2\"],\"parts\":{},\"permissions\":[\"sim.code\",\"meta.code\",\"mode.code\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"script\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[]},{\"draft\":{\"api\":0x4000000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"script\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"S\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"scr\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"S\",\"names\":{\"zh\":\"S\"},\"optional\":{},\"overrides\":[\"bad id\"],\"parts\":{},\"permissions\":[\"sim.code\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"script\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"entry\",\"sim\"],\"code\":\"PLUGIN_ENTRY\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"entry.sim\\\": \\\"sim.ts\\\" is not a .js file inside the plugin folder\"},{\"at\":[\"permissions\"],\"code\":\"PLUGIN_PERMISSION_UNUSED\",\"level\":\"warning\",\"params\":{\"permission\":\"sim.code\"},\"text\":\"the permission \\\"sim.code\\\" is declared but nothing in the manifest uses it\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"script\"},\"text\":\"carries nothing a script plugin is made of\"},{\"at\":[\"overrides\"],\"code\":\"PLUGIN_SCRIPT_OVERRIDE\",\"level\":\"problem\",\"params\":{},\"text\":\"overrides must list official kit ids\"}],\"manifest\":null,\"problems\":[\"\\\"entry.sim\\\": \\\"sim.ts\\\" is not a .js file inside the plugin folder\",\"overrides must list official kit ids\"],\"warnings\":[\"the permission \\\"sim.code\\\" is declared but nothing in the manifest uses it\",\"carries nothing a script plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"trusted\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"T\",\"entry\":{\"client\":\"ui.js\",\"server\":\"srv.js\"},\"files\":{},\"homepage\":\"\",\"id\":\"tr\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"T\",\"names\":{\"zh\":\"T\"},\"optional\":{},\"parts\":{},\"permissions\":[\"trusted.page\",\"trusted.server\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"server\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"trusted\",\"version\":\"1.0.0\"},\"issues\":[],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"trusted\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"T\",\"entry\":{\"client\":\"ui.js\",\"server\":\"srv.js\"},\"files\":{},\"homepage\":\"\",\"id\":\"tr\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"T\",\"names\":{\"zh\":\"T\"},\"optional\":{},\"parts\":{},\"permissions\":[\"trusted.page\",\"trusted.server\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"server\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"trusted\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"overrides\":[\"kit\"],\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"},{\"at\":[\"overrides\"],\"code\":\"PLUGIN_SCRIPT_OVERRIDE\",\"level\":\"problem\",\"params\":{},\"text\":\"overrides must list official kit ids\"}],\"manifest\":null,\"problems\":[\"overrides must list official kit ids\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{\"data\":{\"files\":[\"a.json\"]}},\"permissions\":[\"dsl\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"permissions\"],\"code\":\"PLUGIN_PERMISSION\",\"level\":\"problem\",\"params\":{\"class\":\"content\",\"permission\":\"nope\",\"where\":\"nope\"},\"text\":\"unknown permission \\\"nope\\\" (known: assets.override, assets.add, theme, data.patch, data.add, dsl, offers, sim.code, meta.code, mode.code, ui.frame, trusted.page, trusted.server)\"},{\"at\":[\"permissions\"],\"code\":\"PLUGIN_PERMISSION\",\"level\":\"problem\",\"params\":{\"class\":\"content\",\"permission\":\"5\",\"where\":\"5\"},\"text\":\"unknown permission 5 (known: assets.override, assets.add, theme, data.patch, data.add, dsl, offers, sim.code, meta.code, mode.code, ui.frame, trusted.page, trusted.server)\"},{\"at\":[\"data\"],\"code\":\"PLUGIN_PERMISSION_MISSING\",\"level\":\"problem\",\"params\":{\"need\":\"data.patch\",\"needs\":[\"data.patch\",\"data.add\"]},\"text\":\"\\\"data\\\" needs the permission \\\"data.patch\\\" or \\\"data.add\\\"\"},{\"at\":[\"permissions\"],\"code\":\"PLUGIN_PERMISSION_UNUSED\",\"level\":\"warning\",\"params\":{\"permission\":\"dsl\"},\"text\":\"the permission \\\"dsl\\\" is declared but nothing in the manifest uses it\"}],\"manifest\":null,\"problems\":[\"unknown permission \\\"nope\\\" (known: assets.override, assets.add, theme, data.patch, data.add, dsl, offers, sim.code, meta.code, mode.code, ui.frame, trusted.page, trusted.server)\",\"unknown permission 5 (known: assets.override, assets.add, theme, data.patch, data.add, dsl, offers, sim.code, meta.code, mode.code, ui.frame, trusted.page, trusted.server)\",\"\\\"data\\\" needs the permission \\\"data.patch\\\" or \\\"data.add\\\"\"],\"warnings\":[\"the permission \\\"dsl\\\" is declared but nothing in the manifest uses it\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{\"data\":{\"files\":[\"a.json\"]}},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"permissions\"],\"code\":\"PLUGIN_PERMISSION\",\"level\":\"problem\",\"params\":{\"class\":\"content\",\"permission\":\"ui.frame\",\"where\":\"ui.frame\"},\"text\":\"the permission \\\"ui.frame\\\" is not one a content plugin may have\"},{\"at\":[\"data\"],\"code\":\"PLUGIN_PERMISSION_MISSING\",\"level\":\"problem\",\"params\":{\"need\":\"data.patch\",\"needs\":[\"data.patch\",\"data.add\"]},\"text\":\"\\\"data\\\" needs the permission \\\"data.patch\\\" or \\\"data.add\\\"\"}],\"manifest\":null,\"problems\":[\"the permission \\\"ui.frame\\\" is not one a content plugin may have\",\"\\\"data\\\" needs the permission \\\"data.patch\\\" or \\\"data.add\\\"\"],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[\"data.add\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"permissions\"],\"code\":\"PLUGIN_PERMISSION_UNUSED\",\"level\":\"warning\",\"params\":{\"permission\":\"data.add\"},\"text\":\"the permission \\\"data.add\\\" is declared but nothing in the manifest uses it\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[\"data.add\"],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"the permission \\\"data.add\\\" is declared but nothing in the manifest uses it\",\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"permissions\"],\"code\":\"PLUGIN_PERMISSION\",\"level\":\"problem\",\"params\":{\"class\":\"content\"},\"text\":\"\\\"permissions\\\" is not a list\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"permissions\\\" is not a list\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"lang\"],\"code\":\"PLUGIN_LANG_ONLY\",\"level\":\"problem\",\"params\":{\"class\":\"content\"},\"text\":\"\\\"lang\\\" belongs to a lang plugin, not a content one\"},{\"at\":[\"base\"],\"code\":\"PLUGIN_LANG_ONLY\",\"level\":\"problem\",\"params\":{\"class\":\"content\"},\"text\":\"\\\"base\\\" belongs to a lang plugin, not a content one\"},{\"at\":[\"fallback\"],\"code\":\"PLUGIN_LANG_ONLY\",\"level\":\"problem\",\"params\":{\"class\":\"content\"},\"text\":\"\\\"fallback\\\" belongs to a lang plugin, not a content one\"},{\"at\":[\"complete\"],\"code\":\"PLUGIN_LANG_ONLY\",\"level\":\"problem\",\"params\":{\"class\":\"content\"},\"text\":\"\\\"complete\\\" belongs to a lang plugin, not a content one\"},{\"at\":[\"machineTranslated\"],\"code\":\"PLUGIN_LANG_ONLY\",\"level\":\"problem\",\"params\":{\"class\":\"content\"},\"text\":\"\\\"machineTranslated\\\" belongs to a lang plugin, not a content one\"},{\"at\":[\"numberUnits\"],\"code\":\"PLUGIN_LANG_ONLY\",\"level\":\"problem\",\"params\":{\"class\":\"content\"},\"text\":\"\\\"numberUnits\\\" belongs to a lang plugin, not a content one\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"lang\\\" belongs to a lang plugin, not a content one\",\"\\\"base\\\" belongs to a lang plugin, not a content one\",\"\\\"fallback\\\" belongs to a lang plugin, not a content one\",\"\\\"complete\\\" belongs to a lang plugin, not a content one\",\"\\\"machineTranslated\\\" belongs to a lang plugin, not a content one\",\"\\\"numberUnits\\\" belongs to a lang plugin, not a content one\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"notices\",\"1\",\"id\"],\"code\":\"PLUGIN_NOTICE_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"notices\\\" is not a list of { id, title, body }\"},{\"at\":[\"notices\",\"1\",\"title\"],\"code\":\"PLUGIN_NOTICE_TEXT\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"notices\\\" has a title or a body that is empty or not plain text\"},{\"at\":[\"notices\",\"1\",\"body\"],\"code\":\"PLUGIN_NOTICE_TEXT\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"notices\\\" has a title or a body that is empty or not plain text\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"notices\\\" is not a list of { id, title, body }\",\"\\\"notices\\\" has a title or a body that is empty or not plain text\",\"\\\"notices\\\" has a title or a body that is empty or not plain text\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"notices\"],\"code\":\"PLUGIN_NOTICE_SHAPE\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"notices\\\" is not a list of { id, title, body }\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"\\\"notices\\\" is not a list of { id, title, body }\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"rules\":{\"shopBias\":\"bondBias\"},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"rules\":{\"shopBias\":\"bondBias\"},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"rules\"],\"code\":\"PLUGIN_RULES\",\"level\":\"problem\",\"params\":{},\"text\":\"unknown rule switch \\\"nope\\\"\"},{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":null,\"problems\":[\"unknown rule switch \\\"nope\\\"\"],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"issues\":[{\"code\":\"PLUGIN_EMPTY\",\"level\":\"warning\",\"params\":{\"class\":\"content\"},\"text\":\"carries nothing a content plugin is made of\"}],\"manifest\":{\"api\":0x3ff0000000000000,\"app\":\"*\",\"authors\":[],\"class\":\"content\",\"compatible\":true,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"C\",\"entry\":{},\"files\":{},\"homepage\":\"\",\"id\":\"cont\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"manifest\":0x4000000000000000,\"name\":\"C\",\"names\":{\"zh\":\"C\"},\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"room\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"data\",\"version\":\"1.0.0\"},\"problems\":[],\"warnings\":[\"carries nothing a content plugin is made of\"]},{\"draft\":{\"api\":null,\"app\":\"\",\"authors\":[],\"class\":\"lang\",\"compatible\":true,\"complete\":false,\"conflicts\":{},\"credits\":\"\",\"description\":{},\"englishName\":\"J\",\"entry\":{},\"fallback\":[],\"files\":{},\"homepage\":\"\",\"id\":\"lang-ja\",\"lang\":\"ja\",\"license\":\"\",\"loadAfter\":[],\"loadBefore\":[],\"machineTranslated\":false,\"manifest\":0x4000000000000000,\"name\":\"N\",\"names\":{},\"numberUnits\":null,\"optional\":{},\"parts\":{},\"permissions\":[],\"priority\":0x0000000000000000,\"requires\":{},\"scope\":[\"personal\"],\"settings\":{},\"slots\":[],\"sourceLang\":\"zh\",\"type\":\"lang\",\"version\":\"1.0.0\"},\"issues\":[{\"at\":[\"rules\"],\"code\":\"PLUGIN_RULES\",\"level\":\"problem\",\"params\":{},\"text\":\"\\\"rules\\\" belongs to a gameplay plugin, not a lang one\"},{\"at\":[\"files\",\"ui\"],\"code\":\"PLUGIN_LANG_FILES\",\"level\":\"problem\",\"params\":{},\"text\":\"no \\\"files.ui\\\"\"}],\"manifest\":null,\"problems\":[\"\\\"rules\\\" belongs to a gameplay plugin, not a lang one\",\"no \\\"files.ui\\\"\"],\"warnings\":[]}]}",
+   "spec": {
+    "cases": [
+     [
+      null,
+      {
+       "id": "p-one"
+      }
+     ],
+     [
+      {},
+      {
+       "id": "p-one"
+      }
+     ],
+     [
+      {
+       "manifest": 1
+      },
+      {
+       "id": "p-one"
+      }
+     ],
+     [
+      {
+       "manifest": 2
+      },
+      {
+       "id": "p-one"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "nope"
+      },
+      {
+       "id": "p-one"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": 5
+      },
+      {
+       "id": "p-one"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1
+      },
+      {}
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "id": "other",
+       "foo": 1
+      },
+      {
+       "id": "p-one"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "lang",
+       "name": "日本語",
+       "englishName": "Japanese",
+       "version": "1.0.0",
+       "lang": "ja"
+      },
+      {
+       "id": "lang-ja"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "lang",
+       "name": "N",
+       "version": "1.0.0",
+       "lang": "zh"
+      },
+      {
+       "id": "lang-zh"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "lang",
+       "name": "N",
+       "version": "1.0.0"
+      },
+      {
+       "id": "lang-n"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "lang",
+       "name": "N",
+       "englishName": "J",
+       "version": "1.0.0",
+       "lang": "ja",
+       "files": {
+        "ui": "ui.json",
+        "data": "d.json"
+       }
+      },
+      {
+       "id": "lang-ja"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "lang",
+       "name": "N",
+       "englishName": "J",
+       "version": "1.0.0",
+       "lang": "ja",
+       "files": {
+        "nope": "x.json"
+       }
+      },
+      {
+       "id": "lang-ja"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "lang",
+       "name": "N",
+       "englishName": "J",
+       "version": "1.0.0",
+       "lang": "ja",
+       "files": {
+        "ui": "../ui.json"
+       }
+      },
+      {
+       "id": "lang-ja"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "lang",
+       "name": "N",
+       "version": "1.0.0",
+       "lang": "ja",
+       "englishName": "J"
+      },
+      {
+       "id": "lang-ja"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": {
+        "en": "C",
+        "ja": "シー",
+        "bad code": "x"
+       },
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "description": "d",
+       "sourceLang": "en"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": {
+        "en": "C"
+       },
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "sourceLang": "bad code"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": 5,
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "description": [
+        "x"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0",
+       "app": "abc",
+       "api": 1.5
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "0.2.1-beta.1",
+       "app": ">=9.0.0",
+       "api": 0
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": ">=0.3.0 <0.4.0",
+       "api": 2
+      },
+      {
+       "id": "cont",
+       "app": "0.3.1"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": ">=0.3.0",
+       "api": 2,
+       "offers": {}
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": ">=0.3.0",
+       "api": 2,
+       "offers": {}
+      },
+      {
+       "id": "cont",
+       "api": {
+        "min": 1,
+        "current": 1
+       }
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "scope": [
+        "server"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "scope": []
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "scope": [
+        "room",
+        "room"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "scope": "room"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "homepage": "https://example.com/x"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "homepage": "ftp://example.com"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "requires": {
+        "other-p": ">=1.0.0",
+        "bad id": "*",
+        "cont": "1.0.0",
+        "z-p": ""
+       },
+       "optional": {
+        "x": 1
+       },
+       "conflicts": {
+        "other-p": ">=2.0.0"
+       },
+       "loadAfter": [
+        "a",
+        "cont",
+        "a"
+       ],
+       "loadBefore": [
+        "a"
+       ],
+       "priority": 1.5
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "requires": {
+        "other-p": "^1.2.0"
+       },
+       "optional": {},
+       "conflicts": {},
+       "loadAfter": [],
+       "loadBefore": [],
+       "priority": -20
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "requires": null,
+       "loadAfter": "a",
+       "priority": "x"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "settings": {
+        "flag": {
+         "type": "boolean"
+        },
+        "flag2": {
+         "type": "boolean",
+         "default": false
+        },
+        "badflag": {
+         "type": "boolean",
+         "default": 1
+        },
+        "count": {
+         "type": "integer",
+         "min": 0,
+         "max": 10,
+         "step": 2,
+         "default": 4
+        },
+        "ratio": {
+         "type": "number",
+         "min": 0.5,
+         "max": 2,
+         "default": 1
+        },
+        "mode": {
+         "type": "enum",
+         "options": [
+          "a",
+          "b"
+         ],
+         "default": "b"
+        },
+        "badenum": {
+         "type": "enum",
+         "options": []
+        },
+        "badrange": {
+         "type": "integer",
+         "min": 10,
+         "max": 1
+        },
+        "offgrid": {
+         "type": "integer",
+         "min": 1,
+         "max": 10,
+         "step": 3,
+         "default": 2
+        },
+        "notype": {
+         "default": 1
+        },
+        "9x": {
+         "type": "boolean"
+        },
+        "labelled": {
+         "type": "boolean",
+         "label": {
+          "en": "L"
+         },
+         "extra": 1
+        }
+       }
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "settings": []
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "data": "data/a.json",
+       "permissions": [
+        "data.add"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "data": [
+        "a.json",
+        "b.json",
+        "a.json"
+       ],
+       "permissions": [
+        "data.patch"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "data": [],
+       "permissions": []
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "data": "a.txt",
+       "i18n": {
+        "ja": "i18n/ja.json",
+        "xx-YY_zz": "nope.json"
+       }
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "i18n": "x.json"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "cosmetic",
+       "name": "A",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "assets": {
+        "images": {
+         "a": "img/a.png"
+        },
+        "ref": "x/y.json"
+       },
+       "permissions": [
+        "assets.add"
+       ]
+      },
+      {
+       "id": "cos"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "cosmetic",
+       "name": "A",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "assets": {
+        "bad": "../a.png",
+        "txt": "a.txt",
+        "ok": [
+         "b.ogg",
+         3
+        ]
+       },
+       "permissions": [
+        "assets.override"
+       ]
+      },
+      {
+       "id": "cos"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "cosmetic",
+       "name": "A",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "theme": {
+        "vars": {
+         "--bg-0": "#101010"
+        }
+       },
+       "permissions": [
+        "theme"
+       ]
+      },
+      {
+       "id": "cos"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "cosmetic",
+       "name": "A",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "theme": {
+        "--bg-0": "#101010",
+        "--nope": "1"
+       },
+       "permissions": [
+        "theme"
+       ]
+      },
+      {
+       "id": "cos"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "assets": "x.json"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "theme": {
+        "vars": {}
+       },
+       "permissions": []
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "ui",
+       "name": "U",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "entry": {
+        "client": "frame/index.html"
+       },
+       "slots": [
+        "hud.right"
+       ],
+       "permissions": [
+        "ui.frame"
+       ]
+      },
+      {
+       "id": "ui-one"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "ui",
+       "name": "U",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "entry": {
+        "client": "frame/index.html"
+       },
+       "permissions": [
+        "ui.frame"
+       ]
+      },
+      {
+       "id": "ui-one"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "ui",
+       "name": "U",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "entry": {
+        "client": "index.html"
+       },
+       "slots": [
+        "hud.right",
+        "hud.right"
+       ],
+       "permissions": [
+        "ui.frame"
+       ]
+      },
+      {
+       "id": "ui-one"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "ui",
+       "name": "U",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "slots": [
+        "hud.right"
+       ],
+       "permissions": []
+      },
+      {
+       "id": "ui-one"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "entry": {
+        "client": "x.html"
+       }
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "entry": {
+        "nope": "x.js"
+       }
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "entry": "x.js"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "script",
+       "name": "S",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 2,
+       "entry": {
+        "sim": "sim.js",
+        "meta": "meta.js"
+       },
+       "permissions": [
+        "sim.code",
+        "meta.code",
+        "mode.code"
+       ],
+       "overrides": [
+        "kit_1",
+        "kit-2"
+       ]
+      },
+      {
+       "id": "scr"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "script",
+       "name": "S",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 2,
+       "entry": {
+        "sim": "sim.ts"
+       },
+       "permissions": [
+        "sim.code"
+       ],
+       "overrides": [
+        "bad id"
+       ]
+      },
+      {
+       "id": "scr"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "trusted",
+       "name": "T",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "entry": {
+        "client": "ui.js",
+        "server": "srv.js"
+       },
+       "permissions": [
+        "trusted.page",
+        "trusted.server"
+       ]
+      },
+      {
+       "id": "tr"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "overrides": [
+        "kit"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "data": "a.json",
+       "permissions": [
+        "nope",
+        5,
+        "dsl"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "data": "a.json",
+       "permissions": [
+        "ui.frame"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "permissions": [
+        "data.add",
+        "data.add"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "permissions": "data.add"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "lang": "ja",
+       "base": "en",
+       "fallback": [
+        "fr"
+       ],
+       "complete": true,
+       "machineTranslated": "yes",
+       "numberUnits": [
+        "万",
+        "亿"
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "notices": [
+        {
+         "id": "n-1",
+         "title": "T",
+         "body": "B"
+        },
+        {
+         "id": "bad id"
+        }
+       ]
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "notices": "x"
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "rules": {
+        "shopBias": "bondBias"
+       }
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "rules": {
+        "nope": "x"
+       }
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "content",
+       "name": "C",
+       "version": "1.0.0",
+       "app": "*",
+       "api": 1,
+       "rules": {}
+      },
+      {
+       "id": "cont"
+      }
+     ],
+     [
+      {
+       "manifest": 2,
+       "class": "lang",
+       "name": "N",
+       "englishName": "J",
+       "version": "1.0.0",
+       "lang": "ja",
+       "rules": {
+        "unequip": "allow"
+       }
+      },
+      {
+       "id": "lang-ja"
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

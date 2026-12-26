@@ -1,0 +1,343 @@
+{
+ "checks": [
+  {
+   "name": "workshopkits",
+   "spec": {
+    "cases": [
+     {
+      "name": "no-packs",
+      "loaded": {}
+     },
+     {
+      "name": "no-kits-dir",
+      "loaded": {
+       "packs": [
+        {
+         "id": "z",
+         "dir": "/w/z"
+        }
+       ]
+      }
+     },
+     {
+      "name": "own-chess",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "files": {
+          "chess": {
+           "c1": {}
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "own-token",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "files": {
+          "tokens": {
+           "c1": {}
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "own-operators",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "operators": {
+          "c1": {}
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "known-chess",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a"
+        }
+       ]
+      },
+      "known": [
+       "c1"
+      ]
+     },
+     {
+      "name": "known-token",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a"
+        }
+       ]
+      },
+      "knownToken": [
+       "c1"
+      ]
+     },
+     {
+      "name": "ambiguous",
+      "loaded": {
+       "packs": [
+        {
+         "id": "c",
+         "dir": "/w/c"
+        }
+       ]
+      },
+      "known": [
+       "amb"
+      ],
+      "knownToken": [
+       "amb"
+      ]
+     },
+     {
+      "name": "collision",
+      "loaded": {
+       "packs": [
+        {
+         "id": "b",
+         "dir": "/w/b",
+         "files": {
+          "chess": {
+           "c1": {}
+          }
+         }
+        },
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "files": {
+          "chess": {
+           "c1": {}
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "no-target",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a"
+        }
+       ]
+      },
+      "known": [
+       "other"
+      ]
+     },
+     {
+      "name": "official-undeclared",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a"
+        }
+       ]
+      },
+      "known": [
+       "c1"
+      ]
+     },
+     {
+      "name": "declared-chess",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "overrides": [
+          "chess:c1"
+         ]
+        }
+       ]
+      },
+      "known": [
+       "c1"
+      ]
+     },
+     {
+      "name": "declared-tokens",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "overrides": [
+          "tokens:c1"
+         ]
+        }
+       ]
+      },
+      "knownToken": [
+       "c1"
+      ]
+     },
+     {
+      "name": "budget",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "files": {
+          "chess": {
+           "c1": {}
+          }
+         },
+         "callBudget": {
+          "max": 100
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "budget-not-integer",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "files": {
+          "chess": {
+           "c1": {}
+          }
+         },
+         "callBudget": {
+          "max": 2.5
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "import-issue",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "files": {
+          "chess": {
+           "c1": {}
+          }
+         }
+        }
+       ]
+      },
+      "sources": {
+       "/w/a/kits/c1.js": "import x from 'left-pad';\nexport default () => ({});"
+      }
+     },
+     {
+      "name": "two-spaces-same-name",
+      "loaded": {
+       "packs": [
+        {
+         "id": "a",
+         "dir": "/w/a",
+         "files": {
+          "chess": {
+           "c1": {}
+          }
+         }
+        },
+        {
+         "id": "d",
+         "dir": "/w/d",
+         "files": {
+          "tokens": {
+           "c1": {}
+          }
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "tree": {
+     "/w/a/kits": [
+      {
+       "name": "c1.js",
+       "kind": "f"
+      },
+      {
+       "name": "_h.js",
+       "kind": "f"
+      },
+      {
+       "name": "sub",
+       "kind": "d"
+      },
+      {
+       "name": "notes.txt",
+       "kind": "f"
+      }
+     ],
+     "/w/a/kits/sub": [
+      {
+       "name": "x.js",
+       "kind": "f"
+      }
+     ],
+     "/w/b/kits": [
+      {
+       "name": "c1.js",
+       "kind": "f"
+      }
+     ],
+     "/w/c/kits": [
+      {
+       "name": "amb.js",
+       "kind": "f"
+      }
+     ],
+     "/w/d/kits": [
+      {
+       "name": "c1.js",
+       "kind": "f"
+      }
+     ],
+     "/w/e/kits": [
+      {
+       "name": "c1.js",
+       "kind": "f"
+      }
+     ],
+     "/w/z": [
+      {
+       "name": "pack.json",
+       "kind": "f"
+      }
+     ]
+    }
+   },
+   "out": "[{\"accepted\":[],\"budgets\":{},\"errors\":[],\"owners\":{},\"tokenOwners\":{}},{\"accepted\":[],\"budgets\":{},\"errors\":[],\"owners\":{},\"tokenOwners\":{}},{\"accepted\":[{\"budget\":null,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"a\",\"space\":\"chess\"}],\"budgets\":{},\"errors\":[],\"owners\":{\"c1\":\"a\"},\"tokenOwners\":{}},{\"accepted\":[{\"budget\":null,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"a\",\"space\":\"token\"}],\"budgets\":{},\"errors\":[],\"owners\":{},\"tokenOwners\":{\"c1\":\"a\"}},{\"accepted\":[{\"budget\":null,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"a\",\"space\":\"chess\"}],\"budgets\":{},\"errors\":[],\"owners\":{\"c1\":\"a\"},\"tokenOwners\":{}},{\"accepted\":[],\"budgets\":{},\"errors\":[{\"code\":\"KIT_OFFICIAL_OVERRIDE_UNDECLARED\",\"id\":\"c1\",\"pack\":\"a\",\"reason\":\"a chess record carries this id but this pack does not own it — replacing another pack's or an official kit requires \\\"chess:c1\\\" in pack.json overrides\"}],\"owners\":{},\"tokenOwners\":{}},{\"accepted\":[],\"budgets\":{},\"errors\":[{\"code\":\"KIT_OFFICIAL_OVERRIDE_UNDECLARED\",\"id\":\"c1\",\"pack\":\"a\",\"reason\":\"a summon carries this id but this pack does not own it — replacing another pack's or an official kit requires \\\"tokens:c1\\\" in pack.json overrides\"}],\"owners\":{},\"tokenOwners\":{}},{\"accepted\":[],\"budgets\":{},\"errors\":[{\"code\":\"KIT_TARGET_AMBIGUOUS\",\"id\":\"amb\",\"pack\":\"c\",\"reason\":\"\\\"amb\\\" is both a chess id and a summon's token id, so the loader cannot tell which one this kit is for — it would be installed as the operator kit and the token would silently keep its own behaviour; rename the record, or let the two spaces keep different ids\"}],\"owners\":{},\"tokenOwners\":{}},{\"accepted\":[{\"budget\":null,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"a\",\"space\":\"chess\"}],\"budgets\":{},\"errors\":[{\"code\":\"KIT_ID_COLLISION\",\"definedBy\":\"a\",\"id\":\"c1\",\"pack\":\"b\",\"reason\":\"kit \\\"c1\\\" is already defined by pack \\\"a\\\" — two packs must not ship the same kit id; rename this file, or drop one of the two packs\"}],\"owners\":{\"c1\":\"a\"},\"tokenOwners\":{}},{\"accepted\":[],\"budgets\":{},\"errors\":[{\"code\":\"KIT_NO_TARGET\",\"id\":\"c1\",\"pack\":\"a\",\"reason\":\"no chess record and no summon carries this id, so the kit would never be used\"}],\"owners\":{},\"tokenOwners\":{}},{\"accepted\":[],\"budgets\":{},\"errors\":[{\"code\":\"KIT_OFFICIAL_OVERRIDE_UNDECLARED\",\"id\":\"c1\",\"pack\":\"a\",\"reason\":\"a chess record carries this id but this pack does not own it — replacing another pack's or an official kit requires \\\"chess:c1\\\" in pack.json overrides\"}],\"owners\":{},\"tokenOwners\":{}},{\"accepted\":[{\"budget\":null,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"a\",\"space\":\"chess\"}],\"budgets\":{},\"errors\":[],\"owners\":{\"c1\":\"a\"},\"tokenOwners\":{}},{\"accepted\":[{\"budget\":null,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"a\",\"space\":\"token\"}],\"budgets\":{},\"errors\":[],\"owners\":{},\"tokenOwners\":{\"c1\":\"a\"}},{\"accepted\":[{\"budget\":0x4059000000000000,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"a\",\"space\":\"chess\"}],\"budgets\":{\"a\":0x4059000000000000},\"errors\":[],\"owners\":{\"c1\":\"a\"},\"tokenOwners\":{}},{\"accepted\":[{\"budget\":null,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"a\",\"space\":\"chess\"}],\"budgets\":{},\"errors\":[],\"owners\":{\"c1\":\"a\"},\"tokenOwners\":{}},{\"accepted\":[],\"budgets\":{},\"errors\":[{\"code\":\"KIT_IMPORT\",\"id\":\"c1\",\"pack\":\"a\",\"reason\":\"import \\\"left-pad\\\" 不在白名单里：裸模块名 \\\"left-pad\\\" 未开放（只能 import 引擎给出的 SDK 与那几个纯函数模块）；白名单：@kit/tier1.js, @kit/tier2.js, @kit/tier3.js, @kit/tier4.js, @kit/tier5.js, @kit/tier6.js, @kit/summoner.js, @sim/constants.js, @sim/dir.js, @sim/targeting.js, @sim/detmath.js, @sim/body.js, @sim/professions.js, @ops/op-shwaz.js, @ops/op-ray.js, @ops/op-aglna2.js, @ops/op-thumpy.js, @ops/op-aphris.js, @ops/op-nasti.js, @ops/op-jesca2.js, @ops/op-heyak.js, @ops/op-chen2.js, @ops/op-lin.js, @battle/index.js, @battle/mod.js；也可以用 ./… 开头的相对路径 import 本包 kits/ 下的文件（如 ./lib/util.js），不得含 \\\"..\\\"、不得带 %、必须 .js\"}],\"owners\":{},\"tokenOwners\":{}},{\"accepted\":[{\"budget\":null,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"a\",\"space\":\"chess\"},{\"budget\":null,\"id\":\"c1\",\"name\":\"c1.js\",\"pack\":\"d\",\"space\":\"token\"}],\"budgets\":{},\"errors\":[],\"owners\":{\"c1\":\"a\"},\"tokenOwners\":{\"c1\":\"d\"}}]"
+  }
+ ]
+}

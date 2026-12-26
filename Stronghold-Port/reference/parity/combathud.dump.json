@@ -1,0 +1,257 @@
+{
+ "checks": [
+  {
+   "name": "combathud",
+   "spec": {
+    "progress": [
+     {
+      "done": true,
+      "killed": 5,
+      "total": 9
+     },
+     {
+      "done": false,
+      "resolved": 3,
+      "total": 9
+     },
+     {
+      "done": false,
+      "killed": 3,
+      "total": 9
+     },
+     {
+      "done": false,
+      "resolved": null,
+      "killed": 3,
+      "total": 9
+     },
+     {
+      "done": false,
+      "resolved": 0,
+      "total": 0
+     },
+     {
+      "done": false,
+      "resolved": "3",
+      "total": "9"
+     },
+     {
+      "done": false,
+      "resolved": 3
+     },
+     {
+      "done": false,
+      "total": 9
+     },
+     {
+      "done": 1,
+      "killed": 1,
+      "total": 2
+     }
+    ],
+    "layers": [
+     {
+      "layers": [
+       {
+        "key": "ALL"
+       },
+       {
+        "key": "L"
+       },
+       {
+        "key": "R"
+       }
+      ],
+      "layer": "L"
+     },
+     {
+      "layers": [
+       {
+        "key": "ALL"
+       },
+       {
+        "key": "L"
+       },
+       {
+        "key": "R"
+       }
+      ],
+      "layer": "ALL"
+     },
+     {
+      "layers": [
+       {
+        "key": "ALL"
+       },
+       {
+        "key": "L"
+       },
+       {
+        "key": "R"
+       }
+      ],
+      "layer": null
+     },
+     {
+      "layers": [
+       {
+        "key": "ALL"
+       },
+       {
+        "key": "L"
+       },
+       {
+        "key": "R"
+       }
+      ],
+      "layer": "X"
+     },
+     {
+      "layers": [
+       {
+        "key": "L"
+       },
+       {
+        "key": "R"
+       }
+      ],
+      "layer": "L"
+     },
+     {
+      "layers": [],
+      "layer": "L"
+     },
+     {
+      "layers": null,
+      "layer": "L"
+     },
+     {
+      "layers": [
+       {
+        "key": "ALL"
+       },
+       {
+        "key": "L"
+       }
+      ],
+      "layer": ""
+     }
+    ],
+    "stepLayers": [
+     [
+      {
+       "key": "ALL"
+      },
+      {
+       "key": "L"
+      },
+      {
+       "key": "R"
+      }
+     ],
+     [
+      {
+       "key": "L"
+      },
+      {
+       "key": "R"
+      }
+     ],
+     []
+    ],
+    "stepCalls": [
+     [
+      0,
+      1,
+      true
+     ],
+     [
+      0,
+      -1,
+      true
+     ],
+     [
+      2,
+      1,
+      true
+     ],
+     [
+      2,
+      -1,
+      true
+     ],
+     [
+      1,
+      1,
+      true
+     ],
+     [
+      0,
+      1,
+      false
+     ],
+     [
+      3,
+      1,
+      true
+     ],
+     [
+      0,
+      5,
+      true
+     ],
+     [
+      0,
+      -5,
+      true
+     ]
+    ],
+    "flags": [
+     [
+      true,
+      false,
+      false,
+      0
+     ],
+     [
+      true,
+      true,
+      false,
+      0
+     ],
+     [
+      false,
+      false,
+      true,
+      0
+     ],
+     [
+      true,
+      false,
+      true,
+      3
+     ],
+     [
+      false,
+      true,
+      false,
+      3
+     ],
+     [
+      false,
+      false,
+      false,
+      0
+     ],
+     [
+      true,
+      false,
+      true,
+      1
+     ]
+    ]
+   },
+   "out": "{\"flags\":[{\"halves\":false,\"observingPill\":false,\"spectatorNote\":false,\"waiting\":true},{\"halves\":false,\"observingPill\":true,\"spectatorNote\":false,\"waiting\":false},{\"halves\":false,\"observingPill\":false,\"spectatorNote\":true,\"waiting\":false},{\"halves\":true,\"observingPill\":false,\"spectatorNote\":true,\"waiting\":true},{\"halves\":true,\"observingPill\":false,\"spectatorNote\":false,\"waiting\":false},{\"halves\":false,\"observingPill\":false,\"spectatorNote\":false,\"waiting\":false},{\"halves\":true,\"observingPill\":false,\"spectatorNote\":true,\"waiting\":true}],\"indices\":[0x3ff0000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000,0x0000000000000000],\"progress\":[{\"done\":true,\"text\":null},{\"done\":false,\"text\":\"3/9\"},{\"done\":false,\"text\":\"3/9\"},{\"done\":false,\"text\":\"3/9\"},{\"done\":false,\"text\":\"0/0\"},{\"done\":false,\"text\":\"3/9\"},{\"done\":false,\"text\":\"•••\"},{\"done\":false,\"text\":\"•••\"},{\"done\":true,\"text\":null}],\"steps\":[[{\"changed\":true,\"key\":\"L\"},{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null},{\"changed\":true,\"key\":\"L\"},{\"changed\":true,\"key\":\"R\"},{\"changed\":false,\"key\":null},{\"changed\":true,\"key\":\"R\"},{\"changed\":true,\"key\":\"R\"},{\"changed\":false,\"key\":null}],[{\"changed\":true,\"key\":\"R\"},{\"changed\":false,\"key\":null},{\"changed\":true,\"key\":\"R\"},{\"changed\":true,\"key\":\"R\"},{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null},{\"changed\":true,\"key\":\"R\"},{\"changed\":true,\"key\":\"R\"},{\"changed\":false,\"key\":null}],[{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null},{\"changed\":false,\"key\":null}]]}"
+  }
+ ]
+}

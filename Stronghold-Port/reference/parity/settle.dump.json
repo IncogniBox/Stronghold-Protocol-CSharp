@@ -1,0 +1,1273 @@
+{
+ "checks": [
+  {
+   "name": "level",
+   "out": "[{\"into\":0x0000000000000000,\"lv\":0x0000000000000000,\"max\":false,\"need\":0x4024000000000000},{\"into\":0x4022000000000000,\"lv\":0x0000000000000000,\"max\":false,\"need\":0x4024000000000000},{\"into\":0x0000000000000000,\"lv\":0x3ff0000000000000,\"max\":false,\"need\":0x402e000000000000},{\"into\":0x402c000000000000,\"lv\":0x3ff0000000000000,\"max\":false,\"need\":0x402e000000000000},{\"into\":0x0000000000000000,\"lv\":0x4000000000000000,\"max\":false,\"need\":0x4041800000000000},{\"into\":0x4041000000000000,\"lv\":0x4000000000000000,\"max\":false,\"need\":0x4041800000000000},{\"into\":0x0000000000000000,\"lv\":0x4014000000000000,\"max\":true,\"need\":0x0000000000000000},{\"into\":0x0000000000000000,\"lv\":0x4014000000000000,\"max\":true,\"need\":0x0000000000000000},{\"into\":0x4000000000000000,\"lv\":0x3ff0000000000000,\"max\":false,\"need\":0x402e000000000000}]",
+   "spec": {
+    "milestones": [
+     {
+      "tokens": 10,
+      "level": 1
+     },
+     {
+      "tokens": 25
+     },
+     {
+      "tokens": 60,
+      "level": 5
+     }
+    ],
+    "cases": [
+     {
+      "total": 0
+     },
+     {
+      "total": 9
+     },
+     {
+      "total": 10
+     },
+     {
+      "total": 24
+     },
+     {
+      "total": 25
+     },
+     {
+      "total": 59
+     },
+     {
+      "total": 60
+     },
+     {
+      "total": 100
+     },
+     {
+      "total": "12"
+     }
+    ]
+   }
+  },
+  {
+   "name": "day",
+   "out": "[\"1970-1-1\",\"2023-11-15\",\"2024-10-27\",\"2023-11-15\"]",
+   "spec": {
+    "cases": [
+     {
+      "ts": 0,
+      "reset": 4
+     },
+     {
+      "ts": 1700000000000,
+      "reset": 4
+     },
+     {
+      "ts": 1730000000000,
+      "reset": 4
+     },
+     {
+      "ts": 1700000000000,
+      "reset": 0
+     }
+    ]
+   }
+  },
+  {
+   "name": "points",
+   "out": "[0x4024000000000000,0x4024000000000000,0x4034000000000000,0x4034000000000000,0x403e000000000000,0x403e000000000000,0x4034000000000000]",
+   "spec": {
+    "table": [
+     {
+      "round": 0,
+      "dailyPoint": 10
+     },
+     {
+      "round": 5,
+      "dailyPoint": 20
+     },
+     {
+      "round": 10,
+      "dailyPoint": 30
+     }
+    ],
+    "cases": [
+     0,
+     4,
+     5,
+     9,
+     10,
+     20,
+     "5"
+    ]
+   }
+  },
+  {
+   "name": "progress",
+   "out": "[{\"after\":0x405c400000000000,\"before\":0x4059400000000000,\"bonus\":0x0000000000000000,\"counted\":true,\"daily\":{\"name\":\"每日目标\",\"need\":0x4039000000000000,\"today\":0x4039000000000000},\"gain\":0x4028000000000000,\"trophies\":0x4024000000000000},{\"after\":0x4059400000000000,\"before\":0x4059400000000000,\"bonus\":0x0000000000000000,\"counted\":false,\"daily\":{\"name\":\"每日目标\",\"need\":0x4039000000000000,\"today\":0x4039000000000000},\"gain\":0x0000000000000000,\"trophies\":0x401c000000000000},{\"after\":0x4059c00000000000,\"before\":0x4056c00000000000,\"bonus\":0x0000000000000000,\"counted\":true,\"daily\":null,\"gain\":0x4028000000000000,\"trophies\":0x401c000000000000},{\"after\":0x0000000000000000,\"before\":0x0000000000000000,\"bonus\":0x0000000000000000,\"counted\":true,\"daily\":null,\"gain\":0x0000000000000000,\"trophies\":0x0000000000000000},{\"after\":0x4059400000000000,\"before\":0x4059400000000000,\"bonus\":0x0000000000000000,\"counted\":true,\"daily\":{\"name\":\"每日目标\",\"need\":0x4039000000000000,\"today\":0x4039000000000000},\"gain\":0x0000000000000000,\"trophies\":0x401c000000000000},{\"after\":0x404f800000000000,\"before\":0x4049800000000000,\"bonus\":0x0000000000000000,\"counted\":true,\"daily\":{\"name\":\"每日目标\",\"need\":0x4039000000000000,\"today\":0x4039000000000000},\"gain\":0x4028000000000000,\"trophies\":0x4008000000000000},{\"after\":0x4052000000000000,\"before\":0x4049000000000000,\"bonus\":0x4024000000000000,\"counted\":true,\"daily\":{\"name\":\"每日目标\",\"need\":0x4039000000000000,\"today\":0x4039000000000000},\"gain\":0x4028000000000000,\"trophies\":0x4010000000000000}]",
+   "spec": {
+    "records": [
+     null,
+     {
+      "id": "r1",
+      "t": 1699999999000,
+      "selfId": "p1",
+      "players": [
+       {
+        "playerId": "p1",
+        "reward": 30,
+        "trophies": 2,
+        "roundsPassed": 5
+       }
+      ]
+     },
+     {
+      "id": "r2",
+      "t": 1699999998000,
+      "selfId": "p9",
+      "players": [
+       {
+        "playerId": "p2",
+        "isBot": true,
+        "reward": 5
+       },
+       {
+        "playerId": "p9",
+        "reward": 7,
+        "trophies": 1,
+        "roundsPassed": 10
+       }
+      ]
+     },
+     {
+      "id": "r3",
+      "t": 1699999997000,
+      "players": [
+       {
+        "reward": 4
+       }
+      ]
+     },
+     {
+      "id": "r4",
+      "t": 1699999996000,
+      "end": "quit",
+      "players": [
+       {
+        "reward": 100
+       }
+      ]
+     },
+     {
+      "id": "r5",
+      "t": 1699999995000,
+      "test": true,
+      "players": [
+       {
+        "reward": 100
+       }
+      ]
+     },
+     {
+      "id": "r6",
+      "t": 1699999994000,
+      "content": {},
+      "players": [
+       {
+        "reward": 100
+       }
+      ]
+     },
+     {
+      "id": "cur",
+      "t": 1699999993000,
+      "players": [
+       {
+        "reward": 100
+       }
+      ]
+     },
+     {
+      "id": "r7",
+      "t": 1700000001000,
+      "players": [
+       {
+        "reward": 100
+       }
+      ]
+     },
+     {
+      "id": "r8",
+      "t": "x",
+      "players": [
+       {
+        "reward": 100
+       }
+      ]
+     },
+     {
+      "id": "r9",
+      "t": 1699999992000,
+      "version": "act3autochess@V3_1",
+      "players": [
+       {
+        "reward": 50,
+        "trophies": 4,
+        "roundsPassed": 5
+       }
+      ]
+     }
+    ],
+    "cases": [
+     {
+      "records": [
+       null,
+       {
+        "id": "r1",
+        "t": 1699999999000,
+        "selfId": "p1",
+        "players": [
+         {
+          "playerId": "p1",
+          "reward": 30,
+          "trophies": 2,
+          "roundsPassed": 5
+         }
+        ]
+       },
+       {
+        "id": "r2",
+        "t": 1699999998000,
+        "selfId": "p9",
+        "players": [
+         {
+          "playerId": "p2",
+          "isBot": true,
+          "reward": 5
+         },
+         {
+          "playerId": "p9",
+          "reward": 7,
+          "trophies": 1,
+          "roundsPassed": 10
+         }
+        ]
+       },
+       {
+        "id": "r3",
+        "t": 1699999997000,
+        "players": [
+         {
+          "reward": 4
+         }
+        ]
+       },
+       {
+        "id": "r4",
+        "t": 1699999996000,
+        "end": "quit",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r5",
+        "t": 1699999995000,
+        "test": true,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r6",
+        "t": 1699999994000,
+        "content": {},
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "cur",
+        "t": 1699999993000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r7",
+        "t": 1700000001000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r8",
+        "t": "x",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r9",
+        "t": 1699999992000,
+        "version": "act3autochess@V3_1",
+        "players": [
+         {
+          "reward": 50,
+          "trophies": 4,
+          "roundsPassed": 5
+         }
+        ]
+       }
+      ],
+      "opts": {
+       "id": "cur",
+       "gain": 12,
+       "rounds": 10,
+       "trophies": 3,
+       "at": 1700000000000,
+       "counted": true,
+       "rewards": {
+        "daily": {
+         "name": "每日目标",
+         "need": 25,
+         "bonus": 10,
+         "resetHour": 4
+        },
+        "baseByRoundsPassed": [
+         {
+          "round": 0,
+          "dailyPoint": 10
+         },
+         {
+          "round": 5,
+          "dailyPoint": 20
+         },
+         {
+          "round": 10,
+          "dailyPoint": 30
+         }
+        ]
+       }
+      }
+     },
+     {
+      "records": [
+       null,
+       {
+        "id": "r1",
+        "t": 1699999999000,
+        "selfId": "p1",
+        "players": [
+         {
+          "playerId": "p1",
+          "reward": 30,
+          "trophies": 2,
+          "roundsPassed": 5
+         }
+        ]
+       },
+       {
+        "id": "r2",
+        "t": 1699999998000,
+        "selfId": "p9",
+        "players": [
+         {
+          "playerId": "p2",
+          "isBot": true,
+          "reward": 5
+         },
+         {
+          "playerId": "p9",
+          "reward": 7,
+          "trophies": 1,
+          "roundsPassed": 10
+         }
+        ]
+       },
+       {
+        "id": "r3",
+        "t": 1699999997000,
+        "players": [
+         {
+          "reward": 4
+         }
+        ]
+       },
+       {
+        "id": "r4",
+        "t": 1699999996000,
+        "end": "quit",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r5",
+        "t": 1699999995000,
+        "test": true,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r6",
+        "t": 1699999994000,
+        "content": {},
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "cur",
+        "t": 1699999993000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r7",
+        "t": 1700000001000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r8",
+        "t": "x",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r9",
+        "t": 1699999992000,
+        "version": "act3autochess@V3_1",
+        "players": [
+         {
+          "reward": 50,
+          "trophies": 4,
+          "roundsPassed": 5
+         }
+        ]
+       }
+      ],
+      "opts": {
+       "id": "cur",
+       "gain": 12,
+       "rounds": 0,
+       "trophies": 3,
+       "at": 1700000000000,
+       "counted": false,
+       "rewards": {
+        "daily": {
+         "name": "每日目标",
+         "need": 25,
+         "bonus": 10,
+         "resetHour": 4
+        },
+        "baseByRoundsPassed": [
+         {
+          "round": 0,
+          "dailyPoint": 10
+         },
+         {
+          "round": 5,
+          "dailyPoint": 20
+         },
+         {
+          "round": 10,
+          "dailyPoint": 30
+         }
+        ]
+       }
+      }
+     },
+     {
+      "records": [
+       null,
+       {
+        "id": "r1",
+        "t": 1699999999000,
+        "selfId": "p1",
+        "players": [
+         {
+          "playerId": "p1",
+          "reward": 30,
+          "trophies": 2,
+          "roundsPassed": 5
+         }
+        ]
+       },
+       {
+        "id": "r2",
+        "t": 1699999998000,
+        "selfId": "p9",
+        "players": [
+         {
+          "playerId": "p2",
+          "isBot": true,
+          "reward": 5
+         },
+         {
+          "playerId": "p9",
+          "reward": 7,
+          "trophies": 1,
+          "roundsPassed": 10
+         }
+        ]
+       },
+       {
+        "id": "r3",
+        "t": 1699999997000,
+        "players": [
+         {
+          "reward": 4
+         }
+        ]
+       },
+       {
+        "id": "r4",
+        "t": 1699999996000,
+        "end": "quit",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r5",
+        "t": 1699999995000,
+        "test": true,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r6",
+        "t": 1699999994000,
+        "content": {},
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "cur",
+        "t": 1699999993000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r7",
+        "t": 1700000001000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r8",
+        "t": "x",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r9",
+        "t": 1699999992000,
+        "version": "act3autochess@V3_1",
+        "players": [
+         {
+          "reward": 50,
+          "trophies": 4,
+          "roundsPassed": 5
+         }
+        ]
+       }
+      ],
+      "opts": {
+       "id": "cur",
+       "gain": 12,
+       "rounds": 5,
+       "at": 1700000000000,
+       "rewards": {
+        "daily": {
+         "name": "每日目标",
+         "need": 0,
+         "bonus": 10,
+         "resetHour": 4
+        },
+        "baseByRoundsPassed": [
+         {
+          "round": 0,
+          "dailyPoint": 10
+         },
+         {
+          "round": 5,
+          "dailyPoint": 20
+         },
+         {
+          "round": 10,
+          "dailyPoint": 30
+         }
+        ]
+       }
+      }
+     },
+     {
+      "records": [],
+      "opts": {
+       "at": 1700000000000,
+       "rewards": null
+      }
+     },
+     {
+      "records": [
+       null,
+       {
+        "id": "r1",
+        "t": 1699999999000,
+        "selfId": "p1",
+        "players": [
+         {
+          "playerId": "p1",
+          "reward": 30,
+          "trophies": 2,
+          "roundsPassed": 5
+         }
+        ]
+       },
+       {
+        "id": "r2",
+        "t": 1699999998000,
+        "selfId": "p9",
+        "players": [
+         {
+          "playerId": "p2",
+          "isBot": true,
+          "reward": 5
+         },
+         {
+          "playerId": "p9",
+          "reward": 7,
+          "trophies": 1,
+          "roundsPassed": 10
+         }
+        ]
+       },
+       {
+        "id": "r3",
+        "t": 1699999997000,
+        "players": [
+         {
+          "reward": 4
+         }
+        ]
+       },
+       {
+        "id": "r4",
+        "t": 1699999996000,
+        "end": "quit",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r5",
+        "t": 1699999995000,
+        "test": true,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r6",
+        "t": 1699999994000,
+        "content": {},
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "cur",
+        "t": 1699999993000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r7",
+        "t": 1700000001000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r8",
+        "t": "x",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r9",
+        "t": 1699999992000,
+        "version": "act3autochess@V3_1",
+        "players": [
+         {
+          "reward": 50,
+          "trophies": 4,
+          "roundsPassed": 5
+         }
+        ]
+       }
+      ],
+      "opts": {
+       "id": "cur",
+       "gain": 0,
+       "rounds": 10,
+       "at": 1700000000000,
+       "rewards": {
+        "daily": {
+         "name": "每日目标",
+         "need": 25,
+         "bonus": 10,
+         "resetHour": 4
+        },
+        "baseByRoundsPassed": [
+         {
+          "round": 0,
+          "dailyPoint": 10
+         },
+         {
+          "round": 5,
+          "dailyPoint": 20
+         },
+         {
+          "round": 10,
+          "dailyPoint": 30
+         }
+        ]
+       }
+      }
+     },
+     {
+      "records": [
+       null,
+       {
+        "id": "r1",
+        "t": 1699999999000,
+        "selfId": "p1",
+        "players": [
+         {
+          "playerId": "p1",
+          "reward": 30,
+          "trophies": 2,
+          "roundsPassed": 5
+         }
+        ]
+       },
+       {
+        "id": "r2",
+        "t": 1699999998000,
+        "selfId": "p9",
+        "players": [
+         {
+          "playerId": "p2",
+          "isBot": true,
+          "reward": 5
+         },
+         {
+          "playerId": "p9",
+          "reward": 7,
+          "trophies": 1,
+          "roundsPassed": 10
+         }
+        ]
+       },
+       {
+        "id": "r3",
+        "t": 1699999997000,
+        "players": [
+         {
+          "reward": 4
+         }
+        ]
+       },
+       {
+        "id": "r4",
+        "t": 1699999996000,
+        "end": "quit",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r5",
+        "t": 1699999995000,
+        "test": true,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r6",
+        "t": 1699999994000,
+        "content": {},
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "cur",
+        "t": 1699999993000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r7",
+        "t": 1700000001000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r8",
+        "t": "x",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r9",
+        "t": 1699999992000,
+        "version": "act3autochess@V3_1",
+        "players": [
+         {
+          "reward": 50,
+          "trophies": 4,
+          "roundsPassed": 5
+         }
+        ]
+       }
+      ],
+      "opts": {
+       "id": "cur",
+       "gain": 12,
+       "rounds": 10,
+       "at": 1700000000000,
+       "rewards": {
+        "daily": {
+         "name": "每日目标",
+         "need": 25,
+         "bonus": 10,
+         "resetHour": 4
+        },
+        "baseByRoundsPassed": [
+         {
+          "round": 0,
+          "dailyPoint": 10
+         },
+         {
+          "round": 5,
+          "dailyPoint": 20
+         },
+         {
+          "round": 10,
+          "dailyPoint": 30
+         }
+        ]
+       },
+       "season": "act2autochess"
+      }
+     },
+     {
+      "records": [
+       null,
+       {
+        "id": "r1",
+        "t": 1699999999000,
+        "selfId": "p1",
+        "players": [
+         {
+          "playerId": "p1",
+          "reward": 30,
+          "trophies": 2,
+          "roundsPassed": 5
+         }
+        ]
+       },
+       {
+        "id": "r2",
+        "t": 1699999998000,
+        "selfId": "p9",
+        "players": [
+         {
+          "playerId": "p2",
+          "isBot": true,
+          "reward": 5
+         },
+         {
+          "playerId": "p9",
+          "reward": 7,
+          "trophies": 1,
+          "roundsPassed": 10
+         }
+        ]
+       },
+       {
+        "id": "r3",
+        "t": 1699999997000,
+        "players": [
+         {
+          "reward": 4
+         }
+        ]
+       },
+       {
+        "id": "r4",
+        "t": 1699999996000,
+        "end": "quit",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r5",
+        "t": 1699999995000,
+        "test": true,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r6",
+        "t": 1699999994000,
+        "content": {},
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "cur",
+        "t": 1699999993000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r7",
+        "t": 1700000001000,
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r8",
+        "t": "x",
+        "players": [
+         {
+          "reward": 100
+         }
+        ]
+       },
+       {
+        "id": "r9",
+        "t": 1699999992000,
+        "version": "act3autochess@V3_1",
+        "players": [
+         {
+          "reward": 50,
+          "trophies": 4,
+          "roundsPassed": 5
+         }
+        ]
+       }
+      ],
+      "opts": {
+       "id": "cur",
+       "gain": 12,
+       "rounds": 10,
+       "at": 1700000000000,
+       "rewards": {
+        "daily": {
+         "name": "每日目标",
+         "need": 25,
+         "bonus": 10,
+         "resetHour": 4
+        },
+        "baseByRoundsPassed": [
+         {
+          "round": 0,
+          "dailyPoint": 10
+         },
+         {
+          "round": 5,
+          "dailyPoint": 20
+         },
+         {
+          "round": 10,
+          "dailyPoint": 30
+         }
+        ]
+       },
+       "season": "act3autochess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "oplevel",
+   "out": "[{\"level\":\"—\",\"phase\":null},{\"level\":\"—\",\"phase\":null},{\"level\":\"—\",\"phase\":null},{\"level\":\"—\",\"phase\":null},{\"level\":0x404b800000000000,\"phase\":0x4000000000000000},{\"level\":0x0000000000000000,\"phase\":0x0000000000000000},{\"level\":\"60\",\"phase\":null},{\"level\":\"—\",\"phase\":\"E2\"}]",
+   "spec": {
+    "cases": [
+     null,
+     {},
+     {
+      "status": null
+     },
+     {
+      "status": {}
+     },
+     {
+      "status": {
+       "phase": 2,
+       "level": 55
+      }
+     },
+     {
+      "status": {
+       "phase": 0,
+       "level": 0
+      }
+     },
+     {
+      "status": {
+       "level": "60"
+      }
+     },
+     {
+      "status": {
+       "phase": "E2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "ace",
+   "out": "[null,null,{\"tier\":0x3ff0000000000000},{\"golden\":true,\"tier\":0x4000000000000000},{\"tier\":\"3\"}]",
+   "spec": {
+    "cases": [
+     null,
+     [],
+     [
+      {
+       "kind": "token",
+       "tier": 6,
+       "golden": true
+      },
+      {
+       "tier": 1
+      }
+     ],
+     [
+      {
+       "tier": 2,
+       "golden": false
+      },
+      {
+       "tier": 1,
+       "golden": true
+      },
+      {
+       "tier": 2,
+       "golden": true
+      }
+     ],
+     [
+      {
+       "tier": "3"
+      },
+      {}
+     ]
+    ]
+   }
+  },
+  {
+   "name": "dur",
+   "out": "[\"00时00分00秒\",\"00时00分00秒\",\"00时00分01秒\",\"01时10分54秒\",\"—\",\"—\",\"—\",\"00时59分59秒\"]",
+   "spec": {
+    "cases": [
+     0,
+     999,
+     1000,
+     4254000,
+     -1,
+     "x",
+     null,
+     3599999
+    ]
+   }
+  },
+  {
+   "name": "date",
+   "out": "[\"1970/01/01 08:00\",\"2023/11/15 06:13\",\"—\",\"1970/01/01 08:00\",\"2100/01/01 08:00\"]",
+   "spec": {
+    "cases": [
+     0,
+     1700000000000,
+     "x",
+     null,
+     4102444800000
+    ]
+   }
+  },
+  {
+   "name": "intro",
+   "out": "0x4097700000000000",
+   "spec": {}
+  },
+  {
+   "name": "row",
+   "out": "[true,false,true,false,false,false,false,true]",
+   "spec": {
+    "cases": [
+     [
+      null,
+      null,
+      true
+     ],
+     [
+      {
+       "victory": false
+      },
+      {
+       "alive": true
+      },
+      true
+     ],
+     [
+      {
+       "victory": true
+      },
+      {
+       "alive": false,
+       "left": true
+      },
+      false
+     ],
+     [
+      {
+       "victory": "x"
+      },
+      {
+       "alive": false
+      },
+      true
+     ],
+     [
+      null,
+      {
+       "alive": false
+      },
+      true
+     ],
+     [
+      null,
+      {
+       "left": 1
+      },
+      true
+     ],
+     [
+      null,
+      {
+       "alive": true,
+       "left": false
+      },
+      false
+     ],
+     [
+      {},
+      {
+       "alive": true,
+       "left": 0
+      },
+      true
+     ]
+    ]
+   }
+  }
+ ]
+}

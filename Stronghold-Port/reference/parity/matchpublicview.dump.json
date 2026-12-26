@@ -1,0 +1,993 @@
+{
+ "items": [
+  {
+   "name": "view.0",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":true,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"ready\"},{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":true,\"lp\":0x4034000000000000,\"name\":\"Pp1\",\"playerId\":\"p1\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"acting\"}],\"rerollVote\":null,\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\"}"
+  },
+  {
+   "name": "view.1",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"INFO_CHECK\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":true,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"ready\"},{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp1\",\"playerId\":\"p1\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"deciding\"}],\"rerollVote\":null,\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\"}"
+  },
+  {
+   "name": "view.2",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"client\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[{\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"live\":false,\"players\":[\"p0\"],\"progress\":{\"done\":true,\"killed\":0x4008000000000000,\"resolved\":0x4010000000000000,\"total\":0x4014000000000000}}],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"COMBAT\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_b\",\"boardCount\":0x4010000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":\"n:p0\",\"isBot\":false,\"lp\":0x0000000000000000,\"name\":\"Pp0\",\"pendingLp\":0x3ff0000000000000,\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"done\"},{\"alive\":false,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":true,\"lp\":0x4034000000000000,\"name\":\"Pp1\",\"playerId\":\"p1\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"dead\"}],\"rerollVote\":null,\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\"}"
+  },
+  {
+   "name": "view.3",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[{\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"],\"progress\":{\"done\":false,\"killed\":0x4000000000000000,\"resolved\":0x4000000000000000,\"total\":0x4024000000000000}}],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"COMBAT\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":\"n:p0\",\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"combat\"}],\"rerollVote\":null,\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\"}"
+  },
+  {
+   "name": "view.4",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"client\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[{\"fieldId\":\"n:p0\",\"kind\":\"normal\",\"live\":true,\"players\":[\"p0\"],\"progress\":{\"done\":false,\"killed\":0x4008000000000000,\"resolved\":0x4008000000000000,\"total\":0x4024000000000000}}],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"COMBAT\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":\"n:p0\",\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"combat\"}],\"rerollVote\":null,\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\"}"
+  },
+  {
+   "name": "view.5",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"UNITE\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x3ff0000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"helping\"},{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp1\",\"pendingLp\":0x4008000000000000,\"playerId\":\"p1\",\"ready\":false,\"seat\":0x4000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"done\",\"uniteLeft\":0x4008000000000000}],\"rerollVote\":null,\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\",\"unite\":{\"helpers\":[\"p0\"],\"leakers\":[\"p1\"]}}"
+  },
+  {
+   "name": "view.6",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"SETTLE\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"done\"}],\"rerollVote\":null,\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\",\"uniteResult\":{\"helpers\":[\"p0\"],\"leakers\":[\"p1\"],\"losses\":{\"p0\":0x0000000000000000,\"p1\":0x4000000000000000},\"through\":0x4000000000000000}}"
+  },
+  {
+   "name": "view.7",
+   "want": "{\"bannedChess\":[\"char_x\"],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x405ec00000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[\"bond_a\",\"bond_b\",\"bond_c\"],\"draft\":{\"order\":[\"p1\",\"p0\"],\"picks\":{\"p1\":\"band_b\"},\"skipsLeft\":{\"p1\":0x3ff0000000000000},\"turn\":\"p0\",\"turnDeadline\":0x407c800000000000,\"turnSeconds\":0x4049000000000000,\"untimed\":false},\"drawnDisabledBonds\":[\"bond_b\",\"bond_a\"],\"factions\":[\"FLY\",\"TIMES\",\"ELEMENT\"],\"fields\":[],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"offers\":[{\"slot\":\"x\"}],\"paused\":false,\"phase\":\"BAND_DRAFT\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"deciding\"},{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":true,\"lp\":0x4034000000000000,\"name\":\"Pp1\",\"playerId\":\"p1\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"ready\"}],\"rerollVote\":{\"agreed\":[\"p1\"],\"id\":0x401c000000000000,\"proposerId\":\"p0\",\"voters\":[\"p0\",\"p1\"]},\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\",\"teamLp\":0x4043000000000000}"
+  },
+  {
+   "name": "view.8",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"SP_DRAFT\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"deciding\"},{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp1\",\"playerId\":\"p1\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"acting\"}],\"rerollVote\":null,\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"sp\":{\"cards\":[{\"desc\":\"a\",\"id\":\"ch_a\",\"idx\":0x0000000000000000,\"kind\":\"tactic\",\"name\":\"A\",\"soldOut\":false,\"tacticKind\":null,\"team\":null,\"tier\":0x3ff0000000000000},{\"desc\":\"b\",\"id\":\"item_a\",\"idx\":0x3ff0000000000000,\"kind\":\"item\",\"name\":\"B\",\"price\":0x0000000000000000,\"soldOut\":false,\"tier\":0x4000000000000000}],\"desc\":\"d\",\"eventId\":\"ev\",\"family\":\"fam\",\"name\":\"机变\",\"order\":[\"p0\",\"p1\"],\"picks\":{},\"taken\":{},\"turn\":\"p0\",\"untimed\":false},\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\"}"
+  },
+  {
+   "name": "view.9",
+   "want": "{\"bannedChess\":[],\"bossHp\":{\"hp\":0x405ec00000000000,\"max\":0x407f500000000000},\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[],\"hiddenBossId\":\"hidden_x\",\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"overtimeAt\":0x40c3878000000000,\"paused\":false,\"phase\":\"FINAL_ASSAULT\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"done\"}],\"rerollVote\":null,\"round\":0x402c000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\"}"
+  },
+  {
+   "name": "view.10",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":[[\"p0\",\"p1\"]],\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"acting\"}],\"rerollVote\":null,\"round\":0x4008000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":true,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\"}"
+  },
+  {
+   "name": "view.11",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":[[\"p0\",\"p1\"]],\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"acting\"},{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp1\",\"playerId\":\"p1\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"acting\"}],\"rerollVote\":null,\"round\":0x402e000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\"}"
+  },
+  {
+   "name": "view.12",
+   "want": "{\"bannedChess\":[],\"bossId\":\"boss_x\",\"bossPairs\":null,\"bossRound\":0x402c000000000000,\"combatMode\":\"server\",\"deadline\":0x0000000000000000,\"difficulty\":\"HARD\",\"disabledBonds\":[],\"drawnDisabledBonds\":[],\"factions\":[\"FLY\",\"TIMES\"],\"fields\":[],\"hiddenBossId\":null,\"hiddenRound\":0x402e000000000000,\"lastRound\":0x402c000000000000,\"modeId\":\"mode_multi_hard\",\"paused\":false,\"phase\":\"PREP\",\"players\":[{\"alive\":true,\"autoplay\":false,\"bandId\":\"band_a\",\"boardCount\":0x0000000000000000,\"bonds\":[],\"connected\":true,\"fieldId\":null,\"isBot\":false,\"lp\":0x4034000000000000,\"name\":\"Pp0\",\"playerId\":\"p0\",\"ready\":false,\"seat\":0x0000000000000000,\"shopLevel\":0x4008000000000000,\"status\":\"acting\"}],\"rerollVote\":null,\"round\":0x4010000000000000,\"serverNow\":0x408f400000000000,\"setupRevision\":0x0000000000000000,\"spRound\":false,\"stageId\":\"act1autochess_m01\",\"t\":\"m.public\",\"test\":true,\"testActions\":0x4008000000000000,\"testLog\":[{\"args\":{\"x\":0x3ff0000000000000},\"at\":0x4069000000000000,\"cmd\":\"funds\",\"ok\":true,\"playerId\":\"p0\",\"seq\":0x3ff0000000000000},{\"args\":[],\"at\":0x0000000000000000,\"cmd\":\"round\",\"code\":\"BAD\",\"detail\":\"why\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4000000000000000},{\"args\":[],\"at\":0x4082c00000000000,\"cmd\":\"lp\",\"ok\":false,\"playerId\":\"p0\",\"seq\":0x4008000000000000}],\"testTimers\":false}"
+  }
+ ],
+ "probes": {
+  "view": [
+   {
+    "phase": "PREP",
+    "round": 4,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0",
+      "ready": true
+     },
+     {
+      "id": "p1",
+      "bot": true
+     }
+    ],
+    "fields": [],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "INFO_CHECK",
+    "round": 4,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0",
+      "infoReady": true
+     },
+     {
+      "id": "p1"
+     }
+    ],
+    "fields": [],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "COMBAT",
+    "round": 4,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": true,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0",
+      "lp": -3,
+      "bandId": "band_b",
+      "units": 4
+     },
+     {
+      "id": "p1",
+      "bot": true,
+      "alive": false
+     }
+    ],
+    "fields": [
+     {
+      "cc": true,
+      "fieldId": "n:p0",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "live": false,
+      "done": true,
+      "result": {
+       "perPlayer": {
+        "p0": {
+         "killed": 3,
+         "total": 5,
+         "resolved": 4,
+         "leaked": [
+          {
+           "enemyKey": "e"
+          }
+         ]
+        }
+       },
+       "resolved": 4,
+       "synthetic": false
+      },
+      "progress": {
+       "killed": 1,
+       "total": 6,
+       "resolved": null
+      }
+     }
+    ],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": [
+     [
+      "p0",
+      {
+       "leaked": [
+        {
+         "enemyKey": "e"
+        },
+        {
+         "enemyKey": "e",
+         "counted": false
+        }
+       ],
+       "perfect": false
+      }
+     ]
+    ]
+   },
+   {
+    "phase": "COMBAT",
+    "round": 4,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [
+     {
+      "cc": false,
+      "fieldId": "n:p0",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "live": true,
+      "battle": {
+       "total": 10,
+       "killed": 2,
+       "resolved": 2,
+       "finished": false
+      }
+     }
+    ],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "COMBAT",
+    "round": 4,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": true,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [
+     {
+      "cc": true,
+      "fieldId": "n:p0",
+      "kind": "normal",
+      "players": [
+       "p0"
+      ],
+      "live": true,
+      "mode": "server",
+      "progress": {
+       "killed": 0,
+       "total": 10,
+       "resolved": null
+      },
+      "timeline": [
+       [
+        0,
+        0,
+        10,
+        0
+       ],
+       [
+        2,
+        3,
+        10,
+        3
+       ]
+      ]
+     }
+    ],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "UNITE",
+    "round": 4,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0",
+      "seat": 1
+     },
+     {
+      "id": "p1",
+      "seat": 2
+     }
+    ],
+    "fields": [],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": {
+     "helpers": [
+      {
+       "playerId": "p0"
+      }
+     ],
+     "leakers": [
+      {
+       "playerId": "p1"
+      }
+     ]
+    },
+    "uniteLeft": {
+     "p1": 3
+    },
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "SETTLE",
+    "round": 4,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": {
+     "through": 2,
+     "helpers": [
+      "p0"
+     ],
+     "leakers": [
+      "p1"
+     ],
+     "losses": {
+      "p0": 0,
+      "p1": 2
+     }
+    },
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "BAND_DRAFT",
+    "round": 4,
+    "dev": false,
+    "deadline": 123,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": {
+     "id": 7,
+     "proposerId": "p0",
+     "voters": [
+      "p0",
+      "p1"
+     ],
+     "agreed": [
+      "p1"
+     ]
+    },
+    "factions": [
+     "FLY",
+     "TIMES",
+     "ELEMENT"
+    ],
+    "disabledBonds": [
+     "bond_b",
+     "bond_a"
+    ],
+    "staticInactiveBonds": [
+     "bond_a",
+     "bond_c"
+    ],
+    "bannedChess": [
+     "char_x"
+    ],
+    "removedBonds": [
+     "bond_z",
+     "bond_y"
+    ],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0"
+     },
+     {
+      "id": "p1",
+      "bot": true
+     }
+    ],
+    "fields": [],
+    "offers": [
+     {
+      "a": 1
+     }
+    ],
+    "offerViews": [
+     {
+      "slot": "x"
+     }
+    ],
+    "teamLp": 37.6,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": {
+     "order": [
+      "p1",
+      "p0"
+     ],
+     "picks": {
+      "p1": "band_b"
+     },
+     "skipsLeft": {
+      "p1": 1
+     },
+     "turnDeadline": 456,
+     "untimed": false
+    },
+    "draftTurn": "p0",
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "SP_DRAFT",
+    "round": 4,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0"
+     },
+     {
+      "id": "p1"
+     }
+    ],
+    "fields": [],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": {
+     "family": "fam",
+     "name": "机变",
+     "desc": "d",
+     "eventId": "ev",
+     "cards": [
+      {
+       "idx": 0,
+       "kind": "tactic",
+       "id": "ch_a",
+       "name": "A",
+       "desc": "a",
+       "tier": 1
+      },
+      {
+       "idx": 1,
+       "kind": "item",
+       "id": "item_a",
+       "name": "B",
+       "desc": "b",
+       "tier": 2
+      }
+     ],
+     "order": [
+      "p0",
+      "p1"
+     ],
+     "picks": {},
+     "taken": {},
+     "untimed": false
+    },
+    "spTurn": "p0",
+    "canGain": [
+     "item_a"
+    ],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "FINAL_ASSAULT",
+    "round": 14,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": "hidden_x",
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": 9999,
+    "bossPool": {
+     "hp": 123.4,
+     "maxHp": 500.6
+    },
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "PREP",
+    "round": 3,
+    "dev": true,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": 9,
+    "bossWaves": [
+     {
+      "players": [
+       "p0",
+       "p1"
+      ]
+     }
+    ],
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": "BOSS",
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "PREP",
+    "round": 15,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": [
+     [
+      "p0",
+      "p1"
+     ]
+    ],
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0"
+     },
+     {
+      "id": "p1"
+     }
+    ],
+    "fields": [],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": false,
+    "testActions": 0,
+    "testTimers": true,
+    "testLog": [],
+    "startedAt": 0,
+    "elapsed": 3,
+    "lastResults": []
+   },
+   {
+    "phase": "PREP",
+    "round": 4,
+    "dev": false,
+    "deadline": 0,
+    "now": 1000,
+    "difficulty": "HARD",
+    "setupRevision": 0,
+    "setupVote": null,
+    "factions": [
+     "FLY",
+     "TIMES"
+    ],
+    "disabledBonds": [],
+    "staticInactiveBonds": [],
+    "bannedChess": [],
+    "removedBonds": [],
+    "hiddenBossId": null,
+    "devBossRound": null,
+    "bossWaves": null,
+    "bossPairs": null,
+    "clientCombat": false,
+    "paused": false,
+    "devRoundKind": null,
+    "players": [
+     {
+      "id": "p0"
+     }
+    ],
+    "fields": [],
+    "offers": [],
+    "offerViews": [],
+    "teamLp": null,
+    "overtimeAt": null,
+    "bossPool": null,
+    "draft": null,
+    "draftTurn": null,
+    "sp": null,
+    "spTurn": null,
+    "canGain": [],
+    "unitePlan": null,
+    "uniteLeft": null,
+    "uniteResultView": null,
+    "test": true,
+    "testActions": 3,
+    "testTimers": false,
+    "testLog": [
+     {
+      "seq": 1,
+      "playerId": "p0",
+      "cmd": "funds",
+      "args": {
+       "x": 1
+      },
+      "at": 5200,
+      "ok": true
+     },
+     {
+      "seq": 2,
+      "playerId": "p0",
+      "cmd": "round",
+      "args": [],
+      "at": 4000,
+      "ok": false,
+      "code": "BAD",
+      "detail": "why"
+     },
+     {
+      "seq": 3,
+      "playerId": "p0",
+      "cmd": "lp",
+      "args": [],
+      "at": 5600,
+      "ok": false
+     }
+    ],
+    "startedAt": 5000,
+    "elapsed": 3,
+    "lastResults": []
+   }
+  ]
+ }
+}
